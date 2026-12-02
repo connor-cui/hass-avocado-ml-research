@@ -1,0 +1,13 @@
+{
+  "title": "Study 2b: bounded mixture-density neural posterior estimation for Gwanpua ethylene parameters (Hass barrels)",
+  "written": "2026-12-02, before any Study 2b model was trained",
+  "status": "Follow-up designed AFTER seeing Study 2 results: the Gaussian NPE put posterior mass outside the prior support (T02 log kdiff q95 4.41 > bound 3.31) and missed two exact-MCMC medians by about 0.45 where the exact posterior is skewed. The reference (results_study2/posthoc_mcmc.json) was computed and viewed before this protocol. Therefore this is a preregistered method follow-up, not an independent confirmation.",
+  "model": "Same inputs, simulation bank, held-out 1,000 SBC rows, training/validation split, noise model (lognormal sigma ~ U(0.1,0.5) added on the fly), optimiser, 40 epochs, batch 512 and seed as study2_npe.py. Change only the posterior family: parameters mapped to an unbounded space u = atanh((theta - published)/3.05) (prior support +/-3; the bank clips draws at +/-3), posterior over u = mixture of K = 8 full-covariance Gaussians (mixture density network); samples mapped back with theta = published + 3.05 tanh(u), so all mass lies inside the support.",
+  "checks": {
+    "sbc": "1,000 held-out simulations, 199 posterior draws each (ranks 0..199, 10 equal bins of 20); coverage of central 50/80/95% intervals; rank chi-square per parameter (critical 16.92, 9 df).",
+    "reference": "Exact-ODE MCMC reference = pooled draws of the 4 post-hoc ensembles in results_study2/posthoc_mcmc.json for GWA18-T02 and GWA18-T05 (posterior medians and 5/95% quantiles as stored there).",
+    "support": "fraction of real-barrel posterior draws outside |theta - published| <= 3 (must be 0 by construction)"
+  },
+  "success": "PRIMARY: (a) SBC coverage within +/-5 percentage points of 50/80/95% for all 4 parameters AND (b) for both T02 and T05, every parameter's NPE posterior median within 0.3 of the reference median and 90% intervals overlapping. SECONDARY (reported, not required): rank chi-square below 16.92 for all parameters; per-parameter improvement in median gap over the Gaussian NPE.",
+  "reporting": "Reported whatever the outcome, alongside the Gaussian Study 2 results."
+}
