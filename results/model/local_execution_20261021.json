@@ -1,0 +1,49 @@
+{
+  "interpreter": "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "started_utc": "2026-10-22T03:07:19.012575+00:00",
+  "finished_utc": "2026-10-22T03:08:09.115485+00:00",
+  "exit_code": 0,
+  "notebooks": [
+    {
+      "path": "synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb",
+      "code_cells": 2,
+      "all_cells_executed": true,
+      "saved_error_outputs": 0,
+      "source_unchanged": true,
+      "sha256": "eec4454bd4fad11fc993043544ff0baf82b6210f0947cc74aa3af1c1a046c686",
+      "modified_local": "2026-10-21T23:07:22.693917"
+    },
+    {
+      "path": "synthetic_data/Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+      "code_cells": 1,
+      "all_cells_executed": true,
+      "saved_error_outputs": 0,
+      "source_unchanged": true,
+      "sha256": "44f94e9974557bc8080be05349c49885818bd7542702818e2c447cb3559c8024",
+      "modified_local": "2026-10-21T23:07:27.342868"
+    },
+    {
+      "path": "model/baseline/Synthetic_Data_Tomato.ipynb",
+      "code_cells": 21,
+      "all_cells_executed": true,
+      "saved_error_outputs": 0,
+      "source_unchanged": true,
+      "sha256": "9fc3f6dc6af89efe602e5e8f61f2db02ed1fe0bf8983d204c53dcfaabc3ba6f5",
+      "modified_local": "2026-10-21T23:08:03.294299"
+    },
+    {
+      "path": "model/validation/Chat_Tomato_Validation.ipynb",
+      "code_cells": 16,
+      "all_cells_executed": true,
+      "saved_error_outputs": 0,
+      "source_unchanged": true,
+      "sha256": "d5fd6856d8d06d73bd197e3d84caef91cd727a587b187b3578c6aa1403b40859",
+      "modified_local": "2026-10-21T23:08:08.860846"
+    }
+  ],
+  "protected_files_unchanged": {
+    "model/baseline/Model_Final.ipynb": "f6d3b8425a59a7c7136ab9463bf850b5982909e1a64fc04451111c69cf4efe73",
+    "image_detection/Image_Detection_Final.ipynb": "2ecaa146fdc0a9cd705a2f550e894e60f99c60af8332bb74dce891460734abb6"
+  }
+}

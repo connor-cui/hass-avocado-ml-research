@@ -1,0 +1,5 @@
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 2/5
+synthetic_data: 10,000 rows × 3 columns; 2,000 copies per recorded day.
+Selected noise SD: 5%. Boundary corrections: {'negative_emissions_clipped': 0, 'hues_wrapped': 0}
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 4/5
+PASS: synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb executed in memory; source notebook preserved.

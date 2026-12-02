@@ -1,0 +1,37 @@
+v2: simulated 300000 runs in 1049 s, kept 167552 (48.1% in the physiological range)
+epoch 10: validation RMSE 0.1200
+epoch 20: validation RMSE 0.1350
+epoch 30: validation RMSE 0.1047
+epoch 40: validation RMSE 0.0900
+epoch 50: validation RMSE 0.0983
+epoch 60: validation RMSE 0.0907
+epoch 70: validation RMSE 0.0846
+epoch 80: validation RMSE 0.0925
+epoch 90: validation RMSE 0.0879
+epoch 100: validation RMSE 0.0860
+epoch 110: validation RMSE 0.0830
+epoch 120: validation RMSE 0.0773
+epoch 130: validation RMSE 0.0817
+epoch 140: validation RMSE 0.0773
+epoch 150: validation RMSE 0.0770
+{
+  "rmse_all": 0.07698950288509275,
+  "rmse_relevant_peak_le_60": 0.04154119701262959,
+  "p95_abs_error_relevant": 0.05705934794979181,
+  "max_abs_error_relevant": 2.471968559496033,
+  "relevant_fraction": 0.824,
+  "ode_ms_per_curve": 18.05649995803833,
+  "emulator_us_per_curve_batched": 30.608892440795902,
+  "speedup": 589.910268493492,
+  "acceptance_rmse_threshold": 0.05,
+  "passes_rmse": true,
+  "version": 2,
+  "training_runs": 167552,
+  "raw_runs": 300000,
+  "validation_runs": 5000,
+  "simulation_seconds": 1048.824559211731,
+  "training_seconds": 1583.9245343208313,
+  "epochs": 150,
+  "warm_start": "emulator_v1.npz",
+  "model_core_sha256": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee"
+}

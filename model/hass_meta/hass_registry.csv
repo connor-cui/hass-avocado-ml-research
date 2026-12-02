@@ -1,0 +1,29 @@
+study,harvest,condition,T_C,endpoint,days,at_last_reading,n_units,derivation
+Gwanpua 2018,NZ 2017,Cal; 20°C; supplied 1ppm ethylene (not rate),20.0,ethylene peak,6.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 10°C; supplied 1ppm ethylene (not rate),10.0,ethylene peak,14.0,True,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 20°C; supplied 10ppm ethylene (not rate),20.0,ethylene peak,4.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 20°C; supplied Air ethylene (not rate),20.0,ethylene peak,6.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 5°C; supplied Air ethylene (not rate),5.0,ethylene peak,21.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 5°C; supplied 1ppm ethylene (not rate),5.0,ethylene peak,4.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 10°C; supplied Air ethylene (not rate),10.0,ethylene peak,10.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Val; 10°C; supplied 0.06ppm ethylene (not rate),10.0,ethylene peak,14.0,True,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Val; 20°C; supplied 0.06ppm ethylene (not rate),20.0,ethylene peak,3.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 10°C; supplied 10ppm ethylene (not rate),10.0,ethylene peak,3.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Gwanpua 2018,NZ 2017,Cal; 5°C; supplied 10ppm ethylene (not rate),5.0,ethylene peak,11.0,False,1,day of maximum digitized ethylene reading (barrel of 20 fruit)
+Eaks 1983,California (pooled seasons),"Eaks 1983 | Hass | 4 weeks at 0°C, then 20°C",20.0,ethylene peak after storage,2.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Eaks 1983,California (pooled seasons),"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",20.0,ethylene peak after storage,1.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Eaks 1983,California (pooled seasons),"Eaks 1983 | Hass | 6 weeks at 0°C, then 20°C",20.0,ethylene peak after storage,2.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Eaks 1983,California (pooled seasons),"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",20.0,ethylene peak after storage,2.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Eaks 1983,California (pooled seasons),Eaks 1983 | Hass | direct 20°C control,20.0,ethylene peak after storage,8.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Eaks 1983,California (pooled seasons),"Eaks 1983 | Hass | 6 weeks at 10°C, then 20°C",20.0,ethylene peak after storage,1.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Eaks 1983,California (pooled seasons),"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",20.0,ethylene peak after storage,7.0,False,1,day of maximum digitized ethylene at 20 C after cold storage (not used for temperature)
+Xavier 2024,Portugal 2022,T10,10.0,stage 3 (visual),10.0,False,175,median first day of stage >= 3 over fruit with observed event
+Xavier 2024,Portugal 2022,T10,10.0,stage 5 (visual),21.0,False,155,median first day of stage >= 5 over fruit with observed event
+Xavier 2024,Portugal 2022,T20,20.0,stage 3 (visual),4.0,False,135,median first day of stage >= 3 over fruit with observed event
+Xavier 2024,Portugal 2022,T20,20.0,stage 5 (visual),9.0,False,127,median first day of stage >= 5 over fruit with observed event
+Xavier 2024,Portugal 2022,Tamb,18.7,stage 3 (visual),4.0,False,136,median first day of stage >= 3 over fruit with observed event
+Xavier 2024,Portugal 2022,Tamb,18.7,stage 5 (visual),8.0,False,128,median first day of stage >= 5 over fruit with observed event
+Landahl & Terry (Cranfield),Spain,Spain box non,18.0,firmness half-time (LDV),2.321309655937847,False,100,linear interpolation of the median-fruit frequency half-way point
+Landahl & Terry (Cranfield),Spain,Spain ethyl,18.0,firmness half-time (LDV),2.4387287024901703,False,100,linear interpolation of the median-fruit frequency half-way point
+Landahl & Terry (Cranfield),Spain,Spain noBox,18.0,firmness half-time (LDV),2.389281507656066,False,100,linear interpolation of the median-fruit frequency half-way point
+Landahl & Terry (Cranfield),Chile,Chile noBox,12.0,firmness half-time (LDV),3.0636942675159236,False,60,linear interpolation of the median-fruit frequency half-way point

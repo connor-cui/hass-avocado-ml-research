@@ -1,0 +1,34 @@
+{
+  "title": "Three direct machine-learning applications to the Gwanpua (2018) Hass ripening model",
+  "written": "2026-12-03, before any model in this folder was fitted. All three are reported whatever the outcome (no selective reporting); each has its own success criterion fixed here.",
+  "status": "EXPLORATORY: every dataset used was previously analysed in this project (Cranfield in model/hass_cranfield_firmness v2; Gwanpua barrels in model/Hass Avocado ML phases). Success here = method works on these data; confirmation needs unseen data.",
+  "environment": ".venv_dl (Python 3.12, PyTorch CPU) created for this work; .venv untouched.",
+  "study_1_UDE": {
+    "question": "Can a neural network placed inside the Gwanpua softening equation learn the softening behaviour of commercial cold-chained Hass that the published equation misses, and can it be turned back into a readable law?",
+    "data": "Cranfield LDV, fruit level (mean of 3 impact spots): Spain 300 fruit, days 0,2,3,4,6, 18 C, treatments ethyl / box non / noBox; Chile 59 fruit, 12 C (previously viewed, secondary).",
+    "model": "normalised firmness phi(t), phi(0)=1, dphi/dt = -r(t) * phi, with r(t) = softplus(NN(x(t))). x(t) = [published-Gwanpua softening-enzyme state Esoft(t)/100, log10 internal ethylene C2H4(t), climacteric fraction fclim(t), Arrhenius thermal time tau(t) (Ea 66.7 kJ/mol, Tref 20 C), chamber ethylene (uL/L)] from the published 8-state model run for that treatment and temperature (inputs are mechanism outputs; the NN replaces only the softening-rate term). NN: 5 -> 16 -> 16 -> 1, tanh. Observation: y_i(t) = a + lambda*y_i0 + b*log(rho + (1-rho)*phi(t)) + e, Gaussian; a, lambda, b, rho learned. RK4, dt 0.05 day, PyTorch autograd, Adam, weight decay chosen by inner fruit-grouped CV from {1e-4, 1e-3, 1e-2}.",
+    "symbolic_step": "sparse regression (sequential thresholded least squares) of the learned r on a library {1, Esoft, Esoft^2, log C2H4, fclim, tau, exp(-tau), Esoft*tau}; threshold by inner CV; the resulting closed-form law is refitted in the ODE and scored like the UDE",
+    "validation": "Spain 5-fold CV grouped by fruit (same folds as hass_cranfield_firmness v2); Spain leave-one-treatment-out; Chile external (secondary, viewed). Forecast from day 0 only (k = 1).",
+    "baselines": "from hass_cranfield_firmness results_v2 on identical fruit/folds: GP 78.8, MLP 79.9, population mean 86.3, mechanism rate-refit 93.9, mechanism published 105.6 Hz (k = 1, CV); LOTO values likewise",
+    "success": "UDE CV MAE <= 81.8 Hz (best pure ML + 3) AND <= 83.9 Hz (mechanism rate-refit - 10) AND symbolic law CV MAE within 5 Hz of the UDE"
+  },
+  "study_2_NPE": {
+    "question": "Can a neural posterior estimator calibrate the Gwanpua ethylene model on a barrel in milliseconds with calibrated uncertainty, and what can barrel ethylene data identify?",
+    "data": "Gwanpua 2018 barrel ethylene efflux (integrated master) with digitised outlet-gas histories (model/Hass Avocado ML/chamber_ethylene/histories.csv); barrels whose history exists (scenario variants as listed there; T07 blocked).",
+    "simulator": "model/Hass Avocado ML/step_2/mechanism.py (published 8-state equations) with each barrel's outlet-gas history; theta = (log Vmax, log kdiff_ref, log kclim_ref, logit fclim0); other parameters published",
+    "prior": "theta ~ N(published values on the transformed scale, SD 1.0) truncated to +-3 SD; observation noise lognormal with sigma ~ U(0.1, 0.5) on log(efflux + 0.01)",
+    "network": "inputs: the barrel's log-efflux readings on its sampling days placed on a 0-25 day grid with a mask, temperature, barrel-design id; output: Gaussian posterior (mean and Cholesky factor) over theta; trained on >= 100,000 simulations by maximum likelihood (Adam)",
+    "validation": "simulation-based calibration (SBC) on 1,000 held-out simulations: coverage of 50/80/95% intervals and rank uniformity; comparison with an exact-ODE MCMC posterior on 2 real barrels; posterior predictive check of each real barrel's readings",
+    "success": "SBC coverage within 5 percentage points of nominal at 50/80/95% for all 4 parameters AND on real barrels the NPE and MCMC 90% intervals overlap with medians within 0.3 (transformed scale)"
+  },
+  "study_3_emulator_hierarchical": {
+    "question": "Does hierarchical Bayesian calibration of the Gwanpua ethylene model across barrels (made feasible by a neural emulator) forecast a held-out barrel better than refitting a single shared parameter set?",
+    "data": "same barrels as study 2",
+    "emulator": "MLP mapping (theta, barrel-design id) -> log-efflux on each barrel's sampling days; acceptance: held-out RMSE < 0.05 log units over realistic curves; every reported prediction re-simulated with the exact ODE",
+    "model": "theta_b ~ N(mu, diag tau^2), tau ~ HalfNormal(1); Gaussian likelihood on log(efflux + 0.01); MCMC (project's tested samplers)",
+    "validation": "leave-one-barrel-out: forecast the held-out barrel's efflux from its design only (population predictive) and from its first 2 readings",
+    "baselines": "shared-parameter least-squares refit on the training barrels (fair fold-refit baseline) and the published parameters (in-sample, optimistic, reported for context)",
+    "success": "hierarchical LOBO MAE (nmol/kg/s, equal barrel weight) lower than the fold-refit baseline by >= 0.01 with the paired difference favouring the hierarchical model in a majority of barrels"
+  },
+  "reporting": "One combined report with all three results (success or failure), deviations, and an independent adversarial review of each."
+}

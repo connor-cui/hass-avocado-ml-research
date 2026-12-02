@@ -1,0 +1,32 @@
+study,series,storage_temperature_C,storage_days,ripening_temperature_C,day_at_ripening,ethylene_uL_kg_h,kind,source_object
+Meir1997,control unstored,20,0,20,,160,peak_height,Table 2 (time to peak 4.5 d)
+Meir1997,3 wk 5C unwrapped,5,21,20,,61,peak_height,Table 2 (time to peak 2.0 d)
+Meir1997,3 wk 7C unwrapped,7,21,20,,102,peak_height,Table 2 (time to peak 2.0 d)
+Meir1997,4.5 wk 5C unwrapped,5,31.5,20,,19,peak_height,Table 2 (time to peak 2.6 d)
+Meir1997,4.5 wk 7C unwrapped,7,31.5,20,,22,peak_height,Table 2 (time to peak 1.8 d)
+Meir1997,6 wk 5C unwrapped,5,42,20,,30,peak_height,Table 2 (time to peak 1.2 d)
+Meir1997,6 wk 7C unwrapped,7,42,20,,28,peak_height,Table 2 (time to peak 1.0 d)
+Blakey2011,28 d 1C pooled,1,28,21,2,97.8,curve_point,Table 13
+Blakey2011,28 d 1C pooled,1,28,21,5,90.5,curve_point,Table 13
+Blakey2011,28 d 1C pooled,1,28,21,7,113.6,curve_point,Table 13
+Blakey2011,28 d 5.5C pooled,5.5,28,21,2,89.4,curve_point,Table 13
+Blakey2011,28 d 5.5C pooled,5.5,28,21,5,119.6,curve_point,Table 13
+Blakey2011,28 d 5.5C pooled,5.5,28,21,7,188.4,curve_point,Table 13
+Zauberman1973,air control 6C 15 d,6,15,20,1,23.7,curve_point,Fig. 1 dash-dot (digitised)
+Zauberman1973,air control 6C 15 d,6,15,20,2,134.7,curve_point,Fig. 1 dash-dot (digitised)
+Zauberman1973,air control 6C 15 d,6,15,20,3,130.5,curve_point,Fig. 1 dash-dot (digitised)
+Zauberman1973,air control 6C 15 d,6,15,20,4,46.0,curve_point,Fig. 1 dash-dot (digitised)
+Zauberman1973,air control 6C 15 d,6,15,20,5,21.0,curve_point,Fig. 1 dash-dot (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,1,11.2,curve_point,Fig. 5 filled circles (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,2,38.2,curve_point,Fig. 5 filled circles (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,3,40.0,curve_point,Fig. 5 filled circles (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,4,36.1,curve_point,Fig. 5 filled circles (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,5,23.7,curve_point,Fig. 5 filled circles (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,6,21.3,curve_point,Fig. 5 filled circles (digitised)
+Mare2002,RA 5.5C 18 d,5.5,18,20,7,22.6,curve_point,Fig. 5 filled circles (digitised)
+RuizAracil2024,control 0 d,20,0,20,5,23.6,curve_point,Fig. 2B control (digitised)
+RuizAracil2024,control 7 d 5C,5,7,20,5,38.9,curve_point,Fig. 2B control (digitised)
+RuizAracil2024,control 14 d 5C,5,14,20,5,11.9,curve_point,Fig. 2B control (digitised)
+RuizAracil2024,control 21 d 5C,5,21,20,5,6.7,curve_point,Fig. 2B control (digitised)
+RuizAracil2024,control 28 d 5C,5,28,20,5,5.7,curve_point,Fig. 2B control (digitised)
+RuizAracil2024,control 35 d 5C,5,35,20,5,4.5,curve_point,Fig. 2B control (digitised)

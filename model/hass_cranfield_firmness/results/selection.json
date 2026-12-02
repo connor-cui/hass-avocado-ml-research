@@ -1,0 +1,19 @@
+{
+  "best_pure_ml_on_spain_cv": "mlp",
+  "rule": "lowest mean of k=1 and k=2 fruit-grouped CV MAE among ridge, gp, mlp",
+  "values": {
+    "mlp": [
+      98.9,
+      104.5
+    ],
+    "gp": [
+      98.9,
+      106.6
+    ],
+    "ridge": [
+      100.8,
+      109.5
+    ]
+  },
+  "note": "ready-to-eat accuracy is ~1.0 for every non-persistence model on Spain because nearly all readings from day 2 are below the 7 lbf threshold; it is reported as uninformative."
+}

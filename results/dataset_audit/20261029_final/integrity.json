@@ -1,0 +1,14 @@
+{
+  "protected_files_checked": 64,
+  "all_research_sources_unchanged": true,
+  "authorized_documentation_changes": [
+    {
+      "path": "data/experimental/DATA_AUTHORITY.md",
+      "before": "9f24a9a86b58dc03dbec54f51d848c0ea280c442e792d7412e819f5eedbb7f4b",
+      "after": "a7c867d52eee6f62ee921a539451d5fa130085b153d91af267587bef6e174827"
+    }
+  ],
+  "original_master_columns_A_to_J_unchanged": true,
+  "master_rows": 536,
+  "original_image_detector_sha256": "54ad1b66c65657b065bb68bebea3310bac341ef4606c7da1cc278d589ca842e9"
+}

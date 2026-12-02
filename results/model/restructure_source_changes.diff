@@ -1,0 +1,414 @@
+--- Synthetic_Data_Tomato.ipynb
++++ model\baseline\Synthetic_Data_Tomato.ipynb
+@@ -258,11 +258,22 @@
+ sensitivity=pd.DataFrame(sensitivity_records)
+ print("LSODA/BDF output agreement passed. Sensitivity is a local diagnostic, not parameter certainty.")
+ 
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ import nbformat
+-audit_out=Path("output/tomato_current"); audit_out.mkdir(parents=True,exist_ok=True)
+-definition_source="\n".join(c.source for c in nbformat.read("Synthetic_Data_Tomato.ipynb",as_version=4).cells
++audit_out=PROJECT_ROOT/"results/model/current"; audit_out.mkdir(parents=True,exist_ok=True)
++definition_source="\n".join(c.source for c in nbformat.read(PROJECT_ROOT/"model/baseline/Synthetic_Data_Tomato.ipynb",as_version=4).cells
+     if c.cell_type=="code" and "model-definition" in c.metadata.get("tags",[]))
+ definition_hash=hashlib.sha256(definition_source.encode()).hexdigest()
++(PROJECT_ROOT/"data/synthetic").mkdir(parents=True,exist_ok=True)
+ frames=[]
+ for scenario_id,(parameters,emission,hue) in enumerate(zip([p_fit]+scenario_parameters,
+         [ethylene_best]+ethylene_ensemble,[states_best[4]]+hue_ensemble)):
+@@ -272,12 +283,12 @@
+     for name,value in zip(PARAMETER_NAMES,parameters): frame[name]=value
+     frames.append(frame)
+ synthetic=pd.concat(frames,ignore_index=True)
+-daily.to_csv("cherry_tomato_daily_synthetic.csv",index=False)
+-synthetic.to_csv("cherry_tomato_synthetic.csv",index=False)
+-scenario_percentiles.to_csv("cherry_tomato_synthetic_scenario_envelope.csv",index=False)
+-sensitivity.to_csv("cherry_tomato_sensitivity_summary.csv",index=False)
++daily.to_csv(PROJECT_ROOT/"data/synthetic/cherry_tomato_daily_synthetic.csv",index=False)
++synthetic.to_csv(PROJECT_ROOT/"data/synthetic/cherry_tomato_synthetic.csv",index=False)
++scenario_percentiles.to_csv(PROJECT_ROOT/"data/synthetic/cherry_tomato_synthetic_scenario_envelope.csv",index=False)
++sensitivity.to_csv(PROJECT_ROOT/"results/model/cherry_tomato_sensitivity_summary.csv",index=False)
+ fit_starts.to_csv(audit_out/"fit_diagnostics.csv",index=False)
+-metadata=dict(authoritative_model="Synthetic_Data_Tomato.ipynb",definition_hash=definition_hash,
++metadata=dict(authoritative_model="model/baseline/Synthetic_Data_Tomato.ipynb",definition_hash=definition_hash,
+     seed=RANDOM_SEED,parameter_order=PARAMETER_NAMES,fitted_parameters=p_fit.tolist(),
+     calibration=calibration.to_dict(orient="records"),peak_day=peak_day,peak_value=peak_value,
+     sampling=dict(candidates=N_CANDIDATES,optimizer_starts=N_OPTIMIZER_STARTS,accepted=N_SCENARIOS,
+@@ -288,8 +299,8 @@
+ (audit_out/"run_metadata.json").write_text(json.dumps(metadata,indent=2),encoding="utf-8")
+ 
+ # 14. FOUR SELF-EXPLANATORY FIGURES
+-fig_dir = Path("figures")
+-fig_dir.mkdir(exist_ok=True)
++fig_dir = PROJECT_ROOT/"results/model"
++fig_dir.mkdir(parents=True,exist_ok=True)
+ 
+ def finish_figure(fig,filename,caption):
+     fig.text(.5,.025,caption,ha="center",va="bottom",fontsize=10)
+--- Chat_Tomato_Validation.ipynb
++++ model\validation\Chat_Tomato_Validation.ipynb
+@@ -1,3 +1,13 @@
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ from pathlib import Path
+ import json, hashlib
+ import nbformat
+@@ -5,9 +15,9 @@
+ import pandas as pd
+ import matplotlib.pyplot as plt
+ from IPython.display import display, Markdown
+-source=nbformat.read("Synthetic_Data_Tomato.ipynb",as_version=4)
++source=nbformat.read(PROJECT_ROOT/"model/baseline/Synthetic_Data_Tomato.ipynb",as_version=4)
+ definition_source="\n".join(c.source for c in source.cells if c.cell_type=="code" and "model-definition" in c.metadata.get("tags",[]))
+-metadata=json.loads(Path("output/tomato_current/run_metadata.json").read_text())
++metadata=json.loads((PROJECT_ROOT/"results/model/current/run_metadata.json").read_text())
+ assert hashlib.sha256(definition_source.encode()).hexdigest()==metadata["definition_hash"],"Rerun model after definition changes."
+ model={"__name__":"tomato_shared_model"}
+ exec(compile(definition_source,"shared notebook definitions","exec"),model)
+@@ -16,7 +26,7 @@
+ t_obs,ethylene_obs,hue_obs=(model[k] for k in ["t_obs","ethylene_obs","hue_obs"])
+ PARAMETER_NAMES,RANDOM_SEED=model["PARAMETER_NAMES"],model["RANDOM_SEED"]
+ p_fit=np.array(metadata["fitted_parameters"])
+-saved=pd.read_csv("cherry_tomato_synthetic.csv").query("scenario_id == 0")
++saved=pd.read_csv(PROJECT_ROOT/"data/synthetic/cherry_tomato_synthetic.csv").query("scenario_id == 0")
+ t_dense=saved.day.to_numpy()
+ states_best,ethylene_best=simulate(p_fit,t_dense)
+ np.testing.assert_allclose(ethylene_best,saved.ethylene_ul_kg_h,rtol=1e-7,atol=1e-7)
+@@ -37,8 +47,8 @@
+ 
+ # Resume only results with identical model, evaluation code and library versions.
+ import pickle
+-checkpoint_path=Path("tmp/tomato_evaluation_checkpoint.pkl")
+-evaluation_code="\n".join(c.source for c in nbformat.read("Chat_Tomato_Validation.ipynb",4).cells if c.cell_type=="code")
++checkpoint_path=(PROJECT_ROOT/"results/model/validation/tomato_evaluation_checkpoint.pkl")
++evaluation_code="\n".join(c.source for c in nbformat.read(PROJECT_ROOT/"model/validation/Chat_Tomato_Validation.ipynb",4).cells if c.cell_type=="code")
+ checkpoint_key=hashlib.sha256((definition_source+evaluation_code+json.dumps(metadata,sort_keys=True)).encode()).hexdigest()
+ checkpoint={"key":checkpoint_key,"fits":{},"recovery":{}}
+ if checkpoint_path.exists():
+@@ -111,7 +121,7 @@
+ evaluation_records.extend(comparison.to_dict(orient="records"))
+ display(comparison)
+ 
+-full_starts=pd.read_csv("output/tomato_current/fit_diagnostics.csv")
++full_starts=pd.read_csv(PROJECT_ROOT/"results/model/current/fit_diagnostics.csv")
+ real_ranges,real_weak=parameter_stability(full_starts)
+ display(real_ranges)
+ profile_records=[]
+@@ -194,7 +204,7 @@
+ print(external_status)
+ evaluation_records.append(dict(section="external_validation",status="unavailable",reason=external_status))
+ 
+-fig_dir=Path("figures"); fig_dir.mkdir(exist_ok=True)
++fig_dir=PROJECT_ROOT/"results/model/validation"; fig_dir.mkdir(parents=True,exist_ok=True)
+ def finish_eval(fig,name,caption):
+     fig.text(.5,.02,caption,ha="center",va="bottom",fontsize=10)
+     fig.tight_layout(rect=(0,.19,1,1)); fig.savefig(fig_dir/name,dpi=150)
+@@ -233,7 +243,7 @@
+ axes[0].invert_yaxis()
+ finish_eval(fig,"evaluation_04_recovery.png","This tests parameter-estimation robustness when the equations are assumed correct.\nIt is not validation against new fruit; 2% and 5% are hypothetical observation-noise levels.")
+ 
+-pd.DataFrame(evaluation_records).to_csv("output/tomato_current/model_evaluation_results.csv",index=False)
++pd.DataFrame(evaluation_records).to_csv(PROJECT_ROOT/"results/model/validation/model_evaluation_results.csv",index=False)
+ print("Saved one consolidated evaluation table; real and synthetic sections remain separate.")
+ 
+ mech=anchored_scores.loc["mechanistic","RMSE"]; naive=anchored_scores.loc["straight-line baseline","RMSE"]
+--- Image_Detection_Final.ipynb
++++ image_detection\Image_Detection_Final.ipynb
+@@ -1,3 +1,13 @@
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ from pathlib import Path
+ from itertools import product
+ import hashlib
+@@ -11,8 +21,10 @@
+ # 1. IMAGES, REFERENCES AND AUGMENTATION SETTINGS
+ # ============================================================
+ IMAGE_DIR = Path(r"C:\Users\cslha\OneDrive\Cherry_Tomato_Images")
+-OUT = Path("output/cherry_tomato_images")
+-(OUT / "training").mkdir(parents=True, exist_ok=True)
++OUT = PROJECT_ROOT/"results/image_detection"
++TRAINING_DIR = PROJECT_ROOT/"data/images/augmented"
++OUT.mkdir(parents=True, exist_ok=True)
++TRAINING_DIR.mkdir(parents=True, exist_ok=True)
+ SEED, COPIES_PER_IMAGE = 2026, 100
+ # Split SOURCE images first; copies of a source must never cross the split.
+ TRAIN_DAYS, CHECK_DAYS = [0, 5, 9], [3, 7]
+@@ -111,7 +123,7 @@
+         seed = SEED + 10000*day + copy
+         augmented, settings = augment(images[day], seed)
+         name = f"day_{day:02d}_copy_{copy:03d}.png"
+-        path = OUT / "training" / name
++        path = TRAINING_DIR / name
+         existing = cv2.imread(str(path)) if path.exists() else None
+         if existing is None or not np.array_equal(existing, augmented):
+             if not cv2.imwrite(str(path), augmented):
+@@ -190,7 +202,7 @@
+ # ============================================================
+ # 5. SIMPLE RESULTS AND ONE IMAGE COMPARISON
+ # ============================================================
+-print(f"Saved {len(training)} synthetic training images to {OUT/'training'}")
++print(f"Saved {len(training)} synthetic training images to {TRAINING_DIR}")
+ print("Tuned detector settings:", best)
+ print(results.round(3).to_string(index=False))
+ print(f"Held-out reference RMSE: original settings {baseline_rmse:.3f}; tuned settings {tuned_rmse:.3f} degrees.")
+--- gaussian_observation_noise.py
++++ synthetic_data\gaussian_observation_noise.py
+@@ -15,7 +15,7 @@
+ from copy import deepcopy
+ import numpy as np
+ import pandas as pd
+-from synthetic_data_io import (COLUMNS, EMISSION, GenerationResult, positive_integer,
++from synthetic_data.synthetic_data_io import (COLUMNS, EMISSION, GenerationResult, positive_integer,
+                                uncertainty_sd, validate_data, validate_metadata, runtime_provenance)
+ 
+ 
+--- gwanpua2018_ode_parameter_sampling.py
++++ synthetic_data\gwanpua2018_ode_parameter_sampling.py
+@@ -19,13 +19,13 @@
+ import numpy as np
+ import pandas as pd
+ from scipy.integrate import solve_ivp
+-import ethylene_model_core as tomato
+-from synthetic_data_io import (ROOT, COLUMNS, EMISSION, GenerationResult,
++from model import ethylene_model_core as tomato
++from synthetic_data.synthetic_data_io import (ROOT, COLUMNS, EMISSION, GenerationResult,
+                                convert_emission, positive_integer, TIME_ORIGINS, runtime_provenance)
+ 
+ REFERENCE_HASH = "dbdc1a070a82bd6b68c0706c70227c5737c01d7dbde2469d19c64bbf78e4219e"
+ TOMATO_HASH = "90378f7d8150020c82739eaa8c4eaa6e6ffa2b08f1cba04d942fc49859216553"
+-TOMATO_NOTEBOOK_HASH = "1d09ca5b0ccde9fef2daea2a6b83ddd84118c458e84f734964adda8aa4da36e4"
++TOMATO_NOTEBOOK_HASH = "7c94919d72ef93d977a5e0d41cda90f42a295baffec1e9e4ddd7355c4d30d550"
+ PARAMETERS_8 = ("Vmax_C2H4", "kdiff_ref", "kclim_ref", "kEsoft_ref", "kEHue_ref")
+ STATES_8 = ("C2H4", "fclim", "Esoft", "Esoft_pre", "F", "EHue", "EHue_pre", "Hue")
+ STATES_5 = ("C2H4", "fclim", "EHue", "EHue_pre", "Hue")
+@@ -44,7 +44,7 @@
+     File hash pins the reviewed reference. AST selection is for isolation, not
+     a sandbox for untrusted notebooks. No equations are reconstructed here.
+     """
+-    document = json.loads(_verify_file("Model_Final.ipynb", REFERENCE_HASH))
++    document = json.loads(_verify_file("model/baseline/Model_Final.ipynb", REFERENCE_HASH))
+     source = "\n".join(textwrap.dedent("".join(cell["source"]))
+                        for cell in document["cells"] if cell["cell_type"] == "code")
+     tree = ast.parse(source)
+@@ -110,8 +110,8 @@
+         if config.solver not in {"LSODA", "RK45", "DOP853", "Radau", "BDF"}:
+             raise ValueError("Unsupported solve_ivp method.")
+         if config.model == "tomato_five_state":
+-            _verify_file("ethylene_model_core.py", TOMATO_HASH)
+-            _verify_file("Synthetic_Data_Tomato.ipynb", TOMATO_NOTEBOOK_HASH)
++            _verify_file("model/ethylene_model_core.py", TOMATO_HASH)
++            _verify_file("model/baseline/Synthetic_Data_Tomato.ipynb", TOMATO_NOTEBOOK_HASH)
+             if config.storage_temperature_k != tomato.T or config.external_ethylene_mol_m3 != tomato.C2H4out:
+                 raise ValueError("The frozen tomato model supports only 298.15 K and external ethylene zero.")
+             if config.initial_state is not None:
+--- synthetic_data_io.py
++++ synthetic_data\synthetic_data_io.py
+@@ -18,7 +18,8 @@
+ import numpy as np
+ import pandas as pd
+ 
+-ROOT = Path(__file__).resolve().parent
++SOURCE_DIR = Path(__file__).resolve().parent
++ROOT = SOURCE_DIR.parent
+ COLUMNS = ["Fruit", "Time (days)", "Ethylene (ppm)", "Ethylene (µL/kg/h)",
+            "Temp (°C)", "Std Dev", "Reference", "Image"]
+ EMISSION = COLUMNS[3]
+@@ -212,7 +213,7 @@
+             packages[name] = None  # Gaussian noise and table IO do not need SciPy.
+     return {"python": sys.version.split()[0],
+             "packages": packages,
+-            "source_sha256": {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
++            "source_sha256": {name: hashlib.sha256((SOURCE_DIR / name).read_bytes()).hexdigest()
+                               for name in ("synthetic_data_io.py", *module_names)}}
+ 
+ 
+--- scripts/test_synthetic_data.py
++++ tests\test_synthetic_data.py
+@@ -18,12 +18,12 @@
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(ROOT))
+-from synthetic_data_io import (COLUMNS, EMISSION, R_GAS, convert_emission,
++from synthetic_data.synthetic_data_io import (COLUMNS, EMISSION, R_GAS, convert_emission,
+                                inside_project, read_table, uncertainty_sd,
+                                validate_data, validate_metadata, write_result)
+-import gaussian_observation_noise as gaussian
+-import gwanpua2018_ode_parameter_sampling as mechanistic
+-import ethylene_model_core as core
++from synthetic_data import gaussian_observation_noise as gaussian
++from synthetic_data import gwanpua2018_ode_parameter_sampling as mechanistic
++from model import ethylene_model_core as core
+ 
+ 
+ def fixture():
+@@ -431,7 +431,7 @@
+ 
+ class ExportAndIntegrityTests(unittest.TestCase):
+     def setUp(self):
+-        parent = ROOT / "tmp" / "synthetic_task1"
++        parent = ROOT / "tmp" / "test_synthetic_data"
+         parent.mkdir(parents=True, exist_ok=True)
+         self.temporary = tempfile.TemporaryDirectory(prefix="contract-tests-", dir=parent)
+         self.addCleanup(self.temporary.cleanup)
+@@ -525,23 +525,23 @@
+         info = result.settings["software"]
+         self.assertIn("scipy", info["packages"])
+         self.assertEqual(info["source_sha256"]["gaussian_observation_noise.py"],
+-                         hashlib.sha256((ROOT / "gaussian_observation_noise.py").read_bytes()).hexdigest())
++                         hashlib.sha256((ROOT / "synthetic_data/gaussian_observation_noise.py").read_bytes()).hexdigest())
+ 
+     def test_xlsx_dependency_branch(self):
+-        with patch("synthetic_data_io.importlib.util.find_spec", return_value=None):
++        with patch("synthetic_data.synthetic_data_io.importlib.util.find_spec", return_value=None):
+             with self.assertRaisesRegex(RuntimeError, "openpyxl"):
+                 read_table(self.directory / "absent.xlsx")
+ 
+     def test_protected_hashes(self):
+-        protected = {"Synthetic_Data_Tomato.ipynb": mechanistic.TOMATO_NOTEBOOK_HASH,
+-                     "Model_Final.ipynb": mechanistic.REFERENCE_HASH,
+-                     "ethylene_model_core.py": mechanistic.TOMATO_HASH,
+-                     "Image_Detection_Final.ipynb": "84cc190367dde7086cfceff8ae29dd02604660df8101fd291dbfb96c51b96cdc"}
++        protected = {"model/baseline/Synthetic_Data_Tomato.ipynb": mechanistic.TOMATO_NOTEBOOK_HASH,
++                     "model/baseline/Model_Final.ipynb": mechanistic.REFERENCE_HASH,
++                     "model/ethylene_model_core.py": mechanistic.TOMATO_HASH,
++                     "image_detection/Image_Detection_Final.ipynb": "73ea945311233d02c686f9b2922e70584e8598f96010d88d91034d75450f786e"}
+         # Also audit historical files while this run's record exists; reusable
+         # contract tests do not depend on retaining a temporary timing record.
+-        record_path = ROOT / "tmp" / "synthetic_task1" / "work_record.json"
++        record_path = ROOT / "results/model/restructure_audit.json"
+         if record_path.exists():
+-            protected.update(json.loads(record_path.read_text())["protected_sha256"])
++            protected.update(json.loads(record_path.read_text())["protected_after_sha256"])
+         for name, expected in protected.items():
+             with self.subTest(name=name):
+                 self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), expected)
+--- AugGuide_GaussianNoise_SyntheticData.ipynb
++++ synthetic_data\AugGuide_GaussianNoise_SyntheticData.ipynb
+@@ -1,3 +1,13 @@
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ import numpy as np
+ SEED = 2026
+ np.random.seed(SEED)
+@@ -28,7 +38,7 @@
+ import pandas as pd
+ import matplotlib.pyplot as plt
+ from IPython.display import display, Markdown
+-import ethylene_model_core as model
++from model import ethylene_model_core as model
+ real = pd.DataFrame({"day": model.t_obs.copy(), "ethylene": model.ethylene_obs.copy(),
+                      "hue": model.hue_obs.copy(), "source": "MEASURED"})
+ assert model.PARAMETER_NAMES == ["Vmax_C2H4", "kdiff_ref", "kclim_ref", "kEHue_ref", "fclim_0"]
+@@ -37,8 +47,8 @@
+ display(real)
+ assert (df == pd.DataFrame(data)).all().all()
+ 
+-from synthetic_data_io import COLUMNS, EMISSION
+-from gaussian_observation_noise import NoiseConfig, generate
++from synthetic_data.synthetic_data_io import COLUMNS, EMISSION
++from synthetic_data.gaussian_observation_noise import NoiseConfig, generate
+ N_COPIES = 5
+ noise_factor = 0.02
+ # Existing observations are reused only for this teaching example, not the future spreadsheet.
+--- Wendering_ParameterSampling_SyntheticData.ipynb
++++ synthetic_data\Wendering_ParameterSampling_SyntheticData.ipynb
+@@ -1,8 +1,18 @@
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ import numpy as np
+ import pandas as pd
+ import matplotlib.pyplot as plt
+ from IPython.display import display, Markdown
+-import ethylene_model_core as model
++from model import ethylene_model_core as model
+ real = pd.DataFrame({"day": model.t_obs.copy(), "ethylene": model.ethylene_obs.copy(),
+                      "hue": model.hue_obs.copy(), "source": "MEASURED"})
+ assert model.PARAMETER_NAMES == ["Vmax_C2H4", "kdiff_ref", "kclim_ref", "kEHue_ref", "fclim_0"]
+@@ -15,7 +25,7 @@
+          "Sets initial climacteric fraction and affects later progression"]
+ display(pd.DataFrame({"parameter": model.PARAMETER_NAMES, "baseline": baseline_parameters, "plain_language_role": roles}))
+ 
+-from gwanpua2018_ode_parameter_sampling import SamplingConfig, ModelAdapter, generate
++from synthetic_data.gwanpua2018_ode_parameter_sampling import SamplingConfig, ModelAdapter, generate
+ SEED = 2026
+ N_SCENARIOS = 300
+ scenario_times = np.linspace(0, 9, 37)
+--- Gwanpua_MechanisticInterpolation_SyntheticData.ipynb
++++ synthetic_data\Gwanpua_MechanisticInterpolation_SyntheticData.ipynb
+@@ -1,8 +1,18 @@
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ import numpy as np
+ import pandas as pd
+ import matplotlib.pyplot as plt
+ from IPython.display import display, Markdown
+-import ethylene_model_core as model
++from model import ethylene_model_core as model
+ real = pd.DataFrame({"day": model.t_obs.copy(), "ethylene": model.ethylene_obs.copy(),
+                      "hue": model.hue_obs.copy(), "source": "MEASURED"})
+ assert model.PARAMETER_NAMES == ["Vmax_C2H4", "kdiff_ref", "kclim_ref", "kEHue_ref", "fclim_0"]
+--- SyntheticData_Methods_Overview.ipynb
++++ synthetic_data\SyntheticData_Methods_Overview.ipynb
+@@ -1,3 +1,13 @@
++# Resolve project paths when launched from the project or a notebook subfolder.
++from pathlib import Path
++import sys
++PROJECT_ROOT = next((p for p in (Path.cwd().resolve(), *Path.cwd().resolve().parents)
++                     if (p / "requirements.txt").is_file() and (p / "model").is_dir()), None)
++if PROJECT_ROOT is None:
++    raise RuntimeError("Run this notebook from inside the CODEX_EDITING project.")
++if str(PROJECT_ROOT) not in sys.path:
++    sys.path.insert(0, str(PROJECT_ROOT))
++
+ import pandas as pd
+ from IPython.display import display
+ comparison = pd.DataFrame([

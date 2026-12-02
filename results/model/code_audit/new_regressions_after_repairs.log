@@ -1,0 +1,19 @@
+test_bad_image_dtype_and_settings_have_clear_errors (__main__.ImageMathematicsTests.test_bad_image_dtype_and_settings_have_clear_errors) ... ok
+test_empty_nonfinite_and_undefined_hue_rejected (__main__.ImageMathematicsTests.test_empty_nonfinite_and_undefined_hue_rejected) ... ok
+test_known_fruit_mask_background_and_glare (__main__.ImageMathematicsTests.test_known_fruit_mask_background_and_glare) ... ok
+test_red_wrap_and_unequal_pixel_weight (__main__.ImageMathematicsTests.test_red_wrap_and_unequal_pixel_weight) ... ok
+test_efflux_is_not_internal_concentration_or_net_storage_exchange (__main__.IndependentEquationTests.test_efflux_is_not_internal_concentration_or_net_storage_exchange) ... ok
+test_eight_state_derivative_and_temperature_from_paper (__main__.IndependentEquationTests.test_eight_state_derivative_and_temperature_from_paper) ... ok
+test_five_state_derivative_from_paper_equations (__main__.IndependentEquationTests.test_five_state_derivative_from_paper_equations) ... ok
+test_ideal_gas_conversion_independent_of_storage_temperature (__main__.IndependentEquationTests.test_ideal_gas_conversion_independent_of_storage_temperature) ... ok
+test_incomplete_successful_solver_is_rejected (__main__.IndependentEquationTests.test_incomplete_successful_solver_is_rejected) ... ok
+test_csv_preserves_numeric_looking_identifiers (__main__.StatisticalAndIOTests.test_csv_preserves_numeric_looking_identifiers) ... ok
+test_environment_output_path_rejected (__main__.StatisticalAndIOTests.test_environment_output_path_rejected) ... ok
+test_numpy_normal_receives_sd_not_variance (__main__.StatisticalAndIOTests.test_numpy_normal_receives_sd_not_variance) ... ok
+test_reference_notebook_output_changes_do_not_change_equations (__main__.StatisticalAndIOTests.test_reference_notebook_output_changes_do_not_change_equations) ... ok
+test_zero_boundary_bias_matches_explicit_policy (__main__.StatisticalAndIOTests.test_zero_boundary_bias_matches_explicit_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.651s
+
+OK

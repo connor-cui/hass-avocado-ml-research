@@ -1,0 +1,18 @@
+V1_T10+T20_to_Tamb full 83
+V1_T10+T20_to_Tamb no_frailty 9
+V1_T10+T20_to_Tamb no_misclassification 107
+V1_T10+T20_to_Tamb shared_Ea 86
+V1_T10+T20_to_Tamb temperature_free 48
+V2_T20_to_T10 full 29
+V2_T20_to_T10 no_frailty 2
+V2_T20_to_T10 no_misclassification 23
+V2_T10_to_T20 full 56
+V2_T10_to_T20 no_frailty 4
+V2_T10_to_T20 no_misclassification 36
+V3_fold0 full 148
+V3_fold1 full 196
+V3_fold2 full 179
+V3_fold3 full 152
+V3_fold4 full 153
+done
+exit 0

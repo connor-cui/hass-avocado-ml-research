@@ -1,0 +1,12 @@
+{
+  "role": "Exploratory real-data coverage extension, declared before execution",
+  "data": "The existing 25 extra Figure 3 observations in T01, T04, T07 and T09; 55 unique means in nine same-harvest barrels including the primary five",
+  "qualification": "These extra groups lack complete verified chamber forcing but retain verified protocol labels. They are eligible for protocol-only prediction, not full measured-input replay.",
+  "treatment_representation": "One-hot nominal categories: air control, 1 uL/L, 10 uL/L. The <0.05 bound is not treated as an exact measured concentration.",
+  "comparison": "Matched categorical models with either the five- or nine-barrel training pool; each outer primary barrel stays excluded",
+  "test": "Only the same original thirty primary observations, unchanged",
+  "tuning": "Leave one real training barrel out; four or eight groups depending on the training pool",
+  "models": ["Linear", "quadratic Ridge", "XGBoost", "weighted Gaussian Process"],
+  "methods": ["Real only", "Repeat x8", "Gaussian 5% x8"],
+  "restriction": "No replay history is invented. This does not create independent harvests or a fresh external test set. New outer errors cannot select a claimed external winner."
+}

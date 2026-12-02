@@ -1,0 +1,33 @@
+{
+  "description": "Paths are relative to this project folder. Protected roots are read-only scientific references; every writer in src/common.py refuses to write inside them.",
+  "paths": {
+    "workspace_root": "../..",
+    "python": "../../.venv/Scripts/python.exe",
+    "hass_ml": "../Hass Avocado ML",
+    "phase4": "../Hass Avocado ML/research_phase_4_2026_11_14",
+    "phase4_src": "../Hass Avocado ML/research_phase_4_2026_11_14/src",
+    "phase4_frozen": "../Hass Avocado ML/research_phase_4_2026_11_14/frozen",
+    "phase4_final": "../Hass Avocado ML/research_phase_4_2026_11_14/results/final",
+    "phase4_data": "../Hass Avocado ML/research_phase_4_2026_11_14/data",
+    "phase4_audits": "../Hass Avocado ML/research_phase_4_2026_11_14/audits",
+    "phase3": "../Hass Avocado ML/research_phase_3_2026_11_11",
+    "direct_ml": "../Hass Avocado ML/direct_ml",
+    "mechanism": "../Hass Avocado ML/step_2/mechanism.py",
+    "baseline": "../baseline",
+    "original_launcher": "../Hass Avocado ML/Hass_Avocado_ML.py",
+    "gwanpua_pdf": "../../papers/ethylene_modeling/Gwanpua_2018_Hass_Ethylene_Model.pdf"
+  },
+  "protected_roots": [
+    "../Hass Avocado ML",
+    "../baseline",
+    "../validation",
+    "../../WT_synthetic_data",
+    "../../WT_synthetic_data_simplified",
+    "../../papers"
+  ],
+  "dependency_roots": [
+    "../Hass Avocado ML",
+    "../baseline"
+  ],
+  "integrity_policy": "dependency_roots are executed or read by this pipeline: any change, addition or removal since the baseline or during a run fails the run. The remaining protected_roots are watched: this pipeline never writes there (common.guard), but other projects may legitimately change them, so drift is recorded as a warning. Use `run_pipeline.py rebaseline --reason ...` to accept a deliberate change (creates a new baseline version; older baselines are never overwritten)."
+}

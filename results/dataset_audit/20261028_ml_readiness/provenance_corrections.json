@@ -1,0 +1,392 @@
+[
+  {
+    "observation_id": "ECLN-d67f084ad72f",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-cc843a52e410",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-bbc16de27ce0",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-a2dc28cf4dc0",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-817923e2ee94",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-961e239f298c",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fd60320ca16d",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-16c5de164750",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-67e887a97925",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-32d118b9d901",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-b8dd72f46c3e",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fc6344b740f8",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-4ed56b5c14f9",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-2c672061219e",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-74195ddf7239",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fb3b15b6478c",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-6cc6f2ba1533",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ad35c4e68905",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-32b2f28721c7",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-60a6ce559a15",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-1b41de703cb8",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ed8ca528fac4",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-4e2600e6ac62",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-d9ee4085a7be",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-7ae03d7881ed",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-a523ecb6f0fb",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ffa001ed8df4",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-eaabc8cc6a02",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-054d73c340a9",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-dd51c9672a91",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-363799bd7a39",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-a6998f332a06",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fbd1460fc9ad",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-d4f539c8d555",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-646d2e0d0652",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-31ea115691e4",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-bd67d75af38f",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-8337e70e1b35",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-51748685cc42",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-9fd0f707a321",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-e22e933aadcd",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-1eebee9bdd58",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ef29a93d3ec4",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-6f7d26981b21",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fdaa73e3cd69",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-b1895baadd62",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-1c117f3b0ab5",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-a070ac8d22b7",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-077aa1a37e10",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-4ff7829ba05e",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fc591943c448",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-4aa5fc269c76",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-69f90a28da36",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ac0b1e7550db",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-fe2863c8142f",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-b81b4fbbbf2c",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-f77ea8ec3932",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-4ccd1a4db246",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-7f906ba5aafb",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-800a415f37c1",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-e9a3c40b7b36",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ba162b5ccc8c",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-ac113a950fc8",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-1403b7b423b2",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  },
+  {
+    "observation_id": "ECLN-075731270c06",
+    "old": "measured",
+    "new": "digitized",
+    "reason": "Manual pixel digitization is digitized, even without the word graph."
+  }
+]

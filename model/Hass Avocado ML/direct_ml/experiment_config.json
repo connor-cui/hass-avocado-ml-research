@@ -1,0 +1,41 @@
+{
+  "seed": 20261109,
+  "target_scale_nmol_kg_s": 0.1,
+  "primary": ["T02", "T03", "T05", "T06", "T08"],
+  "conditional": ["T01", "T04", "T09"],
+  "base_features": ["storage_day", "temperature_C", "inlet_numeric_uL_L"],
+  "replay_feature": "outlet_last_uL_L",
+  "exposure_feature": "outlet_integral_uL_L_day",
+  "core": {
+    "Mean": {"family": "mean", "grid": [{}]},
+    "Time profile": {"family": "time", "grid": [{}]},
+    "Linear": {"family": "linear", "grid": [{}]},
+    "Ridge": {"family": "ridge", "grid": [{"alpha": 10}, {"alpha": 1}, {"alpha": 0.1}]},
+    "Ridge quadratic": {"family": "ridge", "quadratic": true, "grid": [{"alpha": 10}, {"alpha": 1}, {"alpha": 0.1}]},
+    "Random Forest": {"family": "forest", "grid": [
+      {"n_estimators": 64, "max_depth": 2, "min_samples_leaf": 4, "max_features": 1.0},
+      {"n_estimators": 64, "max_depth": 3, "min_samples_leaf": 2, "max_features": 0.75}]},
+    "XGBoost": {"family": "boost", "grid": [
+      {"n_estimators": 48, "max_depth": 1, "min_child_weight": 4, "learning_rate": 0.05, "reg_lambda": 5},
+      {"n_estimators": 72, "max_depth": 2, "min_child_weight": 3, "learning_rate": 0.06, "reg_lambda": 3}]},
+    "Gaussian Process": {"family": "gp", "grid": [
+      {"kernel": "matern", "length": 1.6, "noise": 0.20},
+      {"kernel": "matern", "length": 1.6, "noise": 0.08},
+      {"kernel": "matern", "length": 0.8, "noise": 0.20},
+      {"kernel": "rbf", "length": 1.6, "noise": 0.20}]}
+  },
+  "ablations": [
+    {"name": "Ridge log", "base": "Ridge", "log_target": true},
+    {"name": "GP log", "base": "Gaussian Process", "log_target": true},
+    {"name": "Ridge cumulative", "base": "Ridge", "extra": "exposure", "replay_only": true},
+    {"name": "GP cumulative", "base": "Gaussian Process", "extra": "exposure", "replay_only": true},
+    {"name": "Ridge plus V0", "base": "Ridge", "extra": "mechanism", "replay_only": true},
+    {"name": "GP plus V0", "base": "Gaussian Process", "extra": "mechanism", "replay_only": true}
+  ],
+  "exploratory": [
+    {"name": "Ridge thermal clock", "base": "Ridge quadratic", "thermal_clock": true},
+    {"name": "Ridge log outlet", "base": "Ridge", "log_outlet": true, "replay_only": true}
+  ],
+  "expanded_families": ["Mean", "Ridge quadratic", "Gaussian Process"],
+  "conditional_scenarios": ["assumption_low", "assumption_high"]
+}

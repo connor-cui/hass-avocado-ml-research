@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "finished_local": "2026-11-11T23:55:51.152594-05:00",
+  "source_files_compiled_and_snapshotted": 16,
+  "required_files_checked": 15,
+  "frozen_models_hash_checked": 18,
+  "protected_files_unchanged": 8842,
+  "scored_prediction_rows": 5124,
+  "macro_rows": 252,
+  "all_missing_counts_zero": true,
+  "report_main_metric_values_checked": 14,
+  "outside_project_working_directory_cli_passed": true,
+  "five_figures_visually_inspected": true,
+  "frozen_manifest_sha256": "8a2439b4ab3e8f100486dea10f2109d94d13af2718fbc9b43514e739853b0e8b",
+  "external_spec_sha256": "7fd40944f11f3473386f0bb066c81f6c4b297ceed7fd809aeb1953e581c5a1e3",
+  "verification_evidence": {
+    "audits/gate_1.json": "dcd7db9b27cde022b24f6fb6b39c413f30f8529f2539a0f7e97fa14b06441e78",
+    "audits/gate_2.json": "67000b9ae55946c5f360c8f905ef05e6c1529f5ef774d0ca3508a190197bf167",
+    "audits/gate_3.json": "50cc6456e27111a254e9357e893941d313d0bbd6b937c6d298b8da45b9331d94",
+    "audits/final_repeatability.json": "1e337a1b63b82cf623b3223d4b2a62d4ecd0b2f567199d937082820f2692c539",
+    "audits/frozen_interface_verification.json": "ded1d647be77d74701d15d769fd6608ca9cb86add36016cceefaf0a290f2e0eb",
+    "results/final/verification.json": "0bb5aa295b7c6bfabdff4ec23907d3bf3424ea7991c40120e0e7c479cbee02ef",
+    "results/policies_final/verification.json": "8548637cd2b8c07f0b4484267d7ae84d33e2df23a8f3c6ee00b362eb77d2c950"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "rmse_all": 0.10818511005271032,
+  "rmse_relevant_peak_le_60": 0.08618354969518358,
+  "p95_abs_error_relevant": 0.09426639137539913,
+  "max_abs_error_relevant": 5.285632508264152,
+  "relevant_fraction": 0.824,
+  "ode_ms_per_curve": 20.744317770004272,
+  "emulator_us_per_curve_batched": 39.98756408691406,
+  "speedup": 518.7692284760315,
+  "acceptance_rmse_threshold": 0.05,
+  "passes_rmse": false,
+  "training_runs": 60000,
+  "validation_runs": 5000,
+  "failed_fraction_train": 0.0,
+  "simulation_seconds": 83.36888408660889,
+  "training_seconds": 2431.918794631958,
+  "epochs": 400,
+  "model_core_sha256": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee"
+}

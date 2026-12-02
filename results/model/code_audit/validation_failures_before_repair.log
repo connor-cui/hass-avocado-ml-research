@@ -1,0 +1,37 @@
+test_validation_retains_failed_training_and_prediction_with_complete_columns (test_scientific_audit.StatisticalAndIOTests.test_validation_retains_failed_training_and_prediction_with_complete_columns) ... ERROR
+test_recovery_retains_all_failed_attempts_without_aborting_summary (test_scientific_audit.StatisticalAndIOTests.test_recovery_retains_all_failed_attempts_without_aborting_summary) ... ERROR
+
+======================================================================
+ERROR: test_validation_retains_failed_training_and_prediction_with_complete_columns (test_scientific_audit.StatisticalAndIOTests.test_validation_retains_failed_training_and_prediction_with_complete_columns)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_scientific_audit.py", line 292, in test_validation_retains_failed_training_and_prediction_with_complete_columns
+    record=scope['evaluate_fold']([0,1,2],3,'forward')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "validation failure tests", line 34, in evaluate_fold
+  File "validation failure tests", line 25, in fit_training
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_scientific_audit.py", line 289, in <lambda>
+    'fit_data':lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate failed fit'))}
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_scientific_audit.py", line 289, in <genexpr>
+    'fit_data':lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate failed fit'))}
+RuntimeError: deliberate failed fit
+
+======================================================================
+ERROR: test_recovery_retains_all_failed_attempts_without_aborting_summary (test_scientific_audit.StatisticalAndIOTests.test_recovery_retains_all_failed_attempts_without_aborting_summary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_scientific_audit.py", line 313, in test_recovery_retains_all_failed_attempts_without_aborting_summary
+    exec(compile(source,'recovery failure test','exec'),scope)
+  File "recovery failure test", line 13, in <module>
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_scientific_audit.py", line 310, in <lambda>
+    'fit_data':lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate recovery failure')),
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_scientific_audit.py", line 310, in <genexpr>
+    'fit_data':lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate recovery failure')),
+RuntimeError: deliberate recovery failure
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.013s
+
+FAILED (errors=2)

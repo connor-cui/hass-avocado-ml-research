@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-11",
+  "spreadsheet_id": "1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA",
+  "tab": "Hass Research Inventory 2026-11-11",
+  "existing_hass_rows": 140,
+  "new_accepted_external_rows": 0,
+  "rows": [
+    [
+      "Source ID",
+      "Source / dataset",
+      "Access verified",
+      "Existing real rows",
+      "Intended role",
+      "Eligibility / limitation",
+      "Next action",
+      "Source URL"
+    ],
+    [
+      "Gwanpua2018_Fig3",
+      "Gwanpua Figure 3",
+      "Local + live Sheet",
+      55,
+      "Development",
+      "30 primary replay points / 5 barrels; 55 protocol points / 9 barrels; one harvest",
+      "Keep grouped development splits; train-only transformations",
+      "https://doi.org/10.1016/j.postharvbio.2017.10.002"
+    ],
+    [
+      "Gwanpua2018_Fig8B",
+      "Gwanpua Figure 8B",
+      "Local + live Sheet",
+      10,
+      "Viewed same-harvest reanalysis",
+      "Previously inspected targets; not new external validation",
+      "Keep separate from confirmation",
+      "https://doi.org/10.1016/j.postharvbio.2017.10.002"
+    ],
+    [
+      "Eaks1983",
+      "Eaks Figures 4 and 6",
+      "Local + live Sheet",
+      69,
+      "Exploratory transfer / separate study",
+      "68 retained in saved separate study; disputed source point; pooled curves; native uL/kg/h",
+      "Resolve point and assay/phase map; do not claim separate within-Eaks fits validate Gwanpua",
+      "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf"
+    ],
+    [
+      "MenaChacon2025",
+      "Mena-Chacon Table 1",
+      "Local + live Sheet",
+      6,
+      "Endpoint compatibility check",
+      "Not full trajectories; cold-endpoint assay temperature and +/- type unresolved",
+      "Clarify metadata; keep native endpoint units",
+      "https://www.scielo.org.mx/pdf/rcsh/v31/2007-4034-rcsh-31-e25003.pdf"
+    ],
+    [
+      "Eaks1978",
+      "Hass 20–40 C ethylene study",
+      "Full original paper opened",
+      0,
+      "Priority retrospective transfer candidate",
+      "No accepted numerical extraction yet; flow-through differs from jar assay; hotter arms outside training support; curves viewed during discovery",
+      "Double-trace measurements; review 20 C compatibility; seek unopened harvest for confirmation",
+      "https://www.avocadosource.com/Journals/ASHS/ASHS_1978_103_PG_576-578.pdf"
+    ],
+    [
+      "Hertog2003",
+      "Modified-atmosphere gas exchange / quality",
+      "Full original paper opened",
+      0,
+      "Background; exclude direct ethylene scoring",
+      "Respiration/quality and volatile discussion do not establish compatible ethylene target curves",
+      "Do not convert respiration or carbon gaps into measured ethylene",
+      "https://www.avocadosource.com/Journals/Elsevier/phbiotech_2003_29_41-53_Hertog.pdf"
+    ],
+    [
+      "Ochoa2009",
+      "1-MCP softening study",
+      "Full original paper opened",
+      0,
+      "Separate firmness / maturity question",
+      "Softening endpoint; raw data access not established; cannot directly validate ethylene flux",
+      "Pursue only if matched outcome study is explicitly added",
+      "https://www.avocadosource.com/journals/elsevier/phbiotech_2009_51_67-72_ochoasalvador2009.pdf"
+    ],
+    [
+      "Xavier2024",
+      "Hass photographic ripening dataset",
+      "Article + repository metadata opened",
+      0,
+      "Optional image-task resource",
+      "Payload not downloaded; matched ethylene targets not established",
+      "Keep separate from ethylene training/validation",
+      "https://data.mendeley.com/datasets/3xd9n945v8/1"
+    ],
+    [
+      "NewHarvest",
+      "New independent compatible harvest",
+      "Not acquired",
+      0,
+      "Confirmatory external validation",
+      "Required before a new-harvest performance claim",
+      "Freeze protocol/model before target access; record maturity, assay and gas inputs",
+      ""
+    ]
+  ]
+}

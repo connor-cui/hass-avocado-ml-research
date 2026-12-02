@@ -1,0 +1,68 @@
+{
+  "method": "Windows VS Code UI controlled through @oai/sky; actual notebook Run All commands",
+  "notebooks": [
+    {
+      "path": "synthetic_data/Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+      "environment": "project .venv, Python 3.12.14",
+      "observed_result": "SUCCESS: synthetic_data contains 10,000 rows × 3 columns.",
+      "ui_execution_confirmed": true,
+      "preexisting_unsaved_buffer_preserved": true
+    },
+    {
+      "path": "synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb",
+      "environment": "project .venv, Python 3.12.14; also a successful standalone Python 3.14.5 run",
+      "observed_result": "Standalone run reported synthetic_data: 10,000 rows × 3 columns; 2,000 copies per recorded day. Both plots rendered. Project .venv run also completed and displayed the final histogram.",
+      "ui_execution_confirmed": true,
+      "preexisting_unsaved_buffer_preserved": true
+    },
+    {
+      "path": "model/baseline/Synthetic_Data_Tomato.ipynb",
+      "environment": "project .venv, Python 3.12.14",
+      "observed_result": "Full execution completed; final calibration output and model peak 29.52 µL/kg/h near day 6.75 rendered.",
+      "ui_execution_confirmed": true,
+      "saved_executed_code_cells": 21,
+      "saved_error_outputs": 0
+    }
+  ],
+  "source_verification": {
+    "all_notebook_sources_unchanged": true,
+    "protected_hass_and_image_notebooks_byte_identical": true,
+    "after": {
+      "model/baseline/Synthetic_Data_Tomato.ipynb": {
+        "sha256": "2026d3da84ef642d45476896d64f77cdf03726d409c0eaa01948a3a5ffeeff27",
+        "source_sha256": "eded1b7b543c0e1c81b6ad2a7fea7495f1a05bba95907fb519d50871aa4f59c5",
+        "executed_code_cells": 21,
+        "error_outputs": 0
+      },
+      "synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb": {
+        "sha256": "eec4454bd4fad11fc993043544ff0baf82b6210f0947cc74aa3af1c1a046c686",
+        "source_sha256": "274155503932533568fc20b976c3a9f8725fcab5a9813ac2248d3b62fb64600d",
+        "executed_code_cells": 2,
+        "error_outputs": 0
+      },
+      "synthetic_data/Gwanpua2018_HassEthylene_MonteCarlo.ipynb": {
+        "sha256": "44f94e9974557bc8080be05349c49885818bd7542702818e2c447cb3559c8024",
+        "source_sha256": "7dc781074c7f71259cf813806b7a3520c41f7f9cccc1dfde75d8ab562089ac83",
+        "executed_code_cells": 1,
+        "error_outputs": 0
+      },
+      "model/baseline/Model_Final.ipynb": {
+        "sha256": "f6d3b8425a59a7c7136ab9463bf850b5982909e1a64fc04451111c69cf4efe73",
+        "source_sha256": "150c6947638564f53ca28265ff0396593b63112d4b4dede05c06c191f1e36f7f",
+        "executed_code_cells": 2,
+        "error_outputs": 0
+      },
+      "image_detection/Image_Detection_Final.ipynb": {
+        "sha256": "2ecaa146fdc0a9cd705a2f550e894e60f99c60af8332bb74dce891460734abb6",
+        "source_sha256": "8d7cb7e826da618597aca75b8e005a74a21c3b751d34ac9a30f0c9ecc7a0cb4a",
+        "executed_code_cells": 1,
+        "error_outputs": 0
+      }
+    }
+  },
+  "limitations": [
+    "A separate Python 3.14.5 Monte Carlo kernel died. The fresh VS Code window subsequently reported termination for reason 'oom'. This does not establish a Python/SciPy incompatibility; memory pressure is a demonstrated environment limitation.",
+    "The crashed test window was closed. The original project window remained responsive; no preexisting unsaved tabs were discarded or saved over current sources.",
+    "The validation notebook was previously executed through the local notebook runner, not through the VS Code UI during this check."
+  ]
+}

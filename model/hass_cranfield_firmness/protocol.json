@@ -1,0 +1,52 @@
+{
+  "title": "Does a mechanistic ripening model let per-fruit firmness forecasts transfer to a new harvest and temperature where machine learning alone cannot?",
+  "written": "2026-11-30, before any model was fitted to these data. Seen beforehand: file structure, day-wise medians of Spain frequencies per treatment, between-day correlations, and the first ~10 rows of the Chile file.",
+  "data": {
+    "source": "Landahl & Terry, 'Images of Hass avocados from Spain and Chile', Cranfield CORD, doi 10.17862/cranfield.rd.11764188, CC BY 4.0; paper Landahl & Terry (2020) Biosystems Engineering 194:251-260 and Acta Hort. 945 (2012) 239-245.",
+    "spain_repeated": "Spain LDV_repeated.csv: 900 fruit (300 per treatment: ethyl = 100 uL/L ethylene 24 h in a box; box non = closed box, untreated; noBox = open tray), resonant frequency (Hz, 'maxfreq' at seed end and stem end) at day codes 1,3,4,5,7 = storage days 0,2,3,4,6, 18 C. Fruit identity = (treatment, number); numbers 1-300 within a treatment are distinct fruit (checked: same-day correlation between blocks ~0; between-day correlation of the same number 0.3-0.5).",
+    "spain_destructive": "Spain LDV_destructive.csv: 131 fruit measured by LDV then destructively (max load lbf, modulus, bioyield N, water, sugars), days 0,2,3,4,6, three treatments. Used ONLY for the frequency-to-firmness calibration.",
+    "chile": "size18size22_Chile.csv: 60 fruit (sizes 18 and 22) with frequency on days 0,1,3,5,7,9,11 at 12 C; destructive max load for 24 other fruit on days 0 and 11. UNTOUCHED EXTERNAL TEST: different origin, harvest, size mix and temperature. No model is fitted, tuned or selected on it; it is run once after the Spain analysis is frozen.",
+    "measurement": "Per fruit-day value = mean of the two lasers' maxfreq; a laser reading < 250 Hz or > 2500 Hz is a failed impact and dropped (the other laser is used). A fruit-day with both failed is missing."
+  },
+  "targets": {
+    "primary": "forecast each fruit's later frequencies (Hz) from its first k readings; error = mean absolute error over the fruit's later readings, averaged per fruit, then over fruit (equal fruit weight).",
+    "k_values": [
+      1,
+      2
+    ],
+    "secondary": [
+      "ready-to-eat call per later reading: predicted vs observed frequency below the threshold equivalent to 7 lbf max load (from the destructive calibration, fitted on Spain destructive data only); reported as accuracy and Brier score",
+      "80% predictive interval coverage",
+      "bias (prediction minus observation)"
+    ]
+  },
+  "models": {
+    "population_mean": "mean trajectory by day (Spain: per treatment) from training fruit, shifted to match the fruit's own first reading",
+    "persistence": "last observed reading carried forward",
+    "ridge": "pure ML: ridge regression from the first k readings (+ treatment one-hot in Spain) to each later reading, lambda by inner CV",
+    "gp": "pure ML: Gaussian process regression on (first k readings, target day, treatment), ARD kernel, marginal likelihood",
+    "mlp": "deep learning baseline: ensemble of 5 small MLPs (2x32 tanh) on the same inputs, early stopping on an inner split",
+    "mechanistic": "Gwanpua (2018) firmness branch, published Table 2 kinetics and activation energies, unchanged (model/Hass Avocado ML/step_2/mechanism.py rhs). Per fruit: maturity fclim0 and initial firmness F0 (random effects). Measurement: frequency = a + b * log(F), F = Ffix + (F0 - Ffix) r(t; fclim0, T, chamber). Population: normal on logit fclim0 and log F0, a, b, noise sd, and one closed-box chamber-ethylene level, all fitted by marginal likelihood (grid quadrature over the per-fruit pair) on training fruit only. Chamber: ethyl = 100 uL/L for day 0-1 then 0; box non = fitted constant; noBox = 0. A fruit's forecast is its exact posterior on the grid given its first k readings.",
+    "mechanistic_rate_refit": "secondary variant: as above plus one global multiplier on all three ripening rates fitted on training fruit",
+    "hybrid": "ridge on the residuals of the mechanistic forecast, same inputs + the mechanistic forecast, fitted inside each training fold (cross-fitted mechanistic forecasts)"
+  },
+  "validation": {
+    "spain_cv": "5-fold cross-validation grouped by fruit, stratified by treatment; every population quantity, calibration and hyperparameter refit inside each training fold",
+    "spain_leave_one_treatment_out": "train on two treatments, test on the third (shift in ethylene exposure); secondary",
+    "chile_external": "train every model on all Spain fruit, then forecast Chile once with k = 1 (day 0) and k = 2 (days 0, 1). Chile temperature 12 C enters only the mechanism (Arrhenius, published activation energies). ML models have no temperature input that varies in training, which is the point being tested.",
+    "comparisons_confirmatory": [
+      "C1: Chile, mechanistic vs best pure-ML model chosen on Spain CV (k = 1 and k = 2)",
+      "C2: Spain CV, hybrid vs mechanistic and vs best pure-ML (k = 1 and k = 2)"
+    ],
+    "statistics": "per-fruit paired differences of MAE with a fruit-level bootstrap 95% interval (fruit are independent units here); practical margin 25 Hz (about one tenth of a typical day-to-day change)",
+    "honesty_rules": "Chile is run exactly once per model after this file and the Spain results are frozen (hashes recorded in results/freeze.json). Any change after that is reported as a deviation with both results."
+  },
+  "amendments": [
+    {
+      "number": 1,
+      "date": "2026-11-30",
+      "change": "Mechanistic model per-fruit random effects changed from (logit fclim0, log F0) to (logit fclim0, log Esoft0) with the per-fruit frequency offset integrated analytically (Gaussian) and a global firmness-floor ratio rho; grid 33 x 10 points taken from cached exact-ODE tables; fit by L-BFGS-B on the exact marginal likelihood, closed-box level from {0, 0.3, 3, 30} uL/L with warm starts; rate-multiplier candidates for the rate-refit variant {0.5, 1, 2, 4, 8}. Mechanistic fits are done once per training split and reused for k = 1 and k = 2. GP hyperparameters are fitted on 400 rows with 2 restarts.",
+      "reason": "Development fits on all Spain fruit (no forecast scored, no CV run) showed the original parameterisation cannot reproduce softening that starts at day 0: residual SD 248 Hz with published rates, population maturity collapsed to a single value and the closed-box level at its maximum; rate multipliers up to 8x still left 145 Hz. Freeing the initial softening-enzyme level (Gwanpua Table 2: Esoft0 = 0.50 +/- 0.77 %, the least certain initial value; Gwanpua p21 proposes initial values as batch/fruit specific) keeps the published equations and kinetics. With it, development fits give residual SD about 121-134 Hz, population spreads at their lower bounds (between-fruit timing differences are not distinguishable from reading noise; same-fruit between-day correlation is only 0.3-0.5) and the best likelihood near a 2x rate multiplier. Runtime changes were needed for cross-validation to be feasible; they change no model definition."
+    }
+  ]
+}

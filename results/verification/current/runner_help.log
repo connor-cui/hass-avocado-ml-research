@@ -1,0 +1,16 @@
+usage: run_notebooks.py [-h] [--no-save]
+                        [--working-directory WORKING_DIRECTORY]
+                        [notebooks ...]
+
+Execute the existing notebooks in separate fresh Jupyter kernels.
+
+positional arguments:
+  notebooks
+
+options:
+  -h, --help            show this help message and exit
+  --no-save             Execute in memory, preserving source notebooks and
+                        their saved outputs.
+  --working-directory WORKING_DIRECTORY
+                        Project-relative kernel working directory; defaults to
+                        the project root.

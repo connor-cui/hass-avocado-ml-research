@@ -1,0 +1,33 @@
+{
+  "recorded_utc": "2026-11-11T09:45:44.941152+00:00",
+  "question": "Does relative-target squared error downweight the high-emission curves in a way that explains physical-unit error?",
+  "models": [
+    "B2 shape ridge / Ridge quadratic",
+    "B3 thermal shape / Ridge quadratic"
+  ],
+  "losses": [
+    "relative error",
+    "physical-error-weighted shape"
+  ],
+  "amplitude": "fixed full temperature+dose Ridge penalty 10, to isolate the loss change",
+  "shape_penalties": [
+    10,
+    1,
+    0.1
+  ],
+  "methods": {
+    "protocol": [
+      "Real only",
+      "Gaussian 5% x8",
+      "Timing"
+    ],
+    "replay": [
+      "Real only",
+      "Gaussian 5% x8",
+      "Mechanistic"
+    ]
+  },
+  "weight_formula": "multiply each parent/copy weight by its real training curve scale squared, then normalize total weight back to real row count",
+  "validation": "same five outer groups, training-only inner tuning; test targets unchanged",
+  "role": "exploratory controlled loss ablation, not external validation"
+}

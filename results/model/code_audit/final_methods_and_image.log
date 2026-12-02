@@ -1,0 +1,53 @@
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 3/16
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 5/16
+         age        income  credit_score
+0  24.784141  41159.766182    657.974691
+1  29.164276  50298.152739    695.553640
+2  35.218099  59004.124760    748.890050
+3  39.989412  67765.378065    790.261906
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 7/16
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 9/16
+Created 25 pairs. Negative emissions corrected: 0; hues wrapped: 0.
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 11/16
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 13/16
+PASS: original data, unchanged times, counts, ranges and source labels.
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 15/16
+PASS: synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb executed and saved (134,487 bytes).
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 5/12
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 7/12
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 9/12
+PASS: five measured rows preserved; five predictions; exactly days 0–9.
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 11/12
+PASS: synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb executed and saved (158,307 bytes).
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 5/17
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 7/17
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 9/17
+Attempted 300; successful 300; rejected 0.
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 11/17
+PASS: attempted count, parameter constraints, finite outputs and scenario labels.
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 13/17
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 15/17
+PASS: synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb executed and saved (213,356 bytes).
+synthetic_data/SyntheticData_Methods_Overview.ipynb: cell 3/7
+PASS: synthetic_data/SyntheticData_Methods_Overview.ipynb executed and saved (13,501 bytes).
+image_detection/Image_Detection_Final.ipynb: cell 2/2
+Saved 300 synthetic training images to D:\Connor's_Drive\Codex_Editing\data\images\augmented
+Tuned detector settings: {'square_divisor': 3.5, 'down_shift': 0.1, 'glare_pct': 96}
+ day             split  reference_hue  baseline_hue  tuned_hue  baseline_error  tuned_error
+   0          training          65.38        65.374     65.374          -0.006       -0.006
+   3 held_out_original          51.56        51.536     51.536          -0.024       -0.024
+   5          training          33.72        33.761     33.761           0.041        0.041
+   7 held_out_original          23.38        23.352     23.352          -0.028       -0.028
+   9          training          14.12        14.288     14.288           0.168        0.168
+Held-out reference RMSE: original settings 0.026; tuned settings 0.026 degrees.
+These copies test small camera changes, not new tomatoes or new ripening days.
+The kinetic notebook keeps its supplied hue/ethylene measurements; it is not refitted to these copies.
+Signed drift compares a copy with its ORIGINAL; reference error compares with the supplied label.
+            copies  failures  mean_signed_drift  max_absolute_drift  mean_reference_error
+source_day                                                                               
+0              100         0            -0.0380              0.0792               -0.0436
+5              100         0            -0.0376              0.0922                0.0034
+9              100         0             0.0127              0.1130                0.1809
+Shared-channel noise tests a narrow perturbation; it does not reproduce all camera noise.
+Figure asks: which pixels are measured, and does a small image change alter their hue?
+PASS: image_detection/Image_Detection_Final.ipynb executed and saved (471,695 bytes).

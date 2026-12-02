@@ -1,0 +1,36 @@
+{
+  "scientific_function_asts_unchanged": {
+    "synthetic_data/gaussian_observation_noise.py": true,
+    "synthetic_data/gwanpua2018_ode_parameter_sampling.py": true
+  },
+  "canonical_core_hash_unchanged": true,
+  "scenario_numeric_rows": 27391,
+  "scenario_numeric_columns": 9,
+  "scenario_max_abs_difference": 0.0,
+  "supported_interpreter": "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+  "terminal_tests": {
+    "passed": 103,
+    "failed": 0,
+    "log": "regression_resumed.log",
+    "seconds": 54.351
+  },
+  "vscode_notebooks": "All eight executed from Project: execute all eight notebooks in the real VS Code Debug Console; final PASS displayed for image pipeline",
+  "manual_jupyter": "AugGuide notebook Run All; .venv Python 3.12.14 selected in UI; seven saved executed code cells; no errors",
+  "system_python314": "Both direct imports exited 0 with process-only OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1. Default-thread attempt had OpenBLAS memory allocation errors. This is startup coverage, not validation of Python 3.14 scientific results.",
+  "vscode_regression": "PASS: physically launched Project: all regression tests with F5 in reopened Codex_Editing VS Code window. Debug Console displayed Ran 103 tests in 52.164s, OK; debugging stopped normally.",
+  "resumed_repairs": [
+    "Stream SHA-256 environment-file checks with hashlib.file_digest instead of loading up to 81 MiB per file",
+    "Disable debugpy subprocess auto-attachment for the regression profile; fixture subprocesses remain tested normally"
+  ],
+  "cause_limit": "The precise cause of the editor hang was not established; these changes reduce memory/debugger overhead but are not claimed as a proven editor-crash fix.",
+  "last_verified_utc": "2026-10-17T06:19:42.952703+00:00",
+  "vscode_regression_result": {
+    "passed": 103,
+    "failed": 0,
+    "seconds": 52.164,
+    "configuration": "Project: all regression tests",
+    "console": "VS Code Debug Console",
+    "verified_utc": "2026-10-17T06:19:42.952703+00:00"
+  },
+  "status": "COMPLETE: terminal and actual-editor execution verified"
+}

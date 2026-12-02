@@ -1,0 +1,28 @@
+[
+  {
+    "case": "actual_reference_cell",
+    "observed": "unexpected indent (Model_Final.ipynb, line 1)",
+    "type": "IndentationError"
+  },
+  {
+    "case": "antipodal_hues_0_90_opencv",
+    "observed": 45.0,
+    "expected": "reject undefined circular mean"
+  },
+  {
+    "case": "incomplete_successful_solver",
+    "requested": 2,
+    "returned": 1,
+    "expected": "reject incomplete time grid"
+  },
+  {
+    "case": "preserved_environment_write_destination",
+    "observed": "D:\\Connor's_Drive\\Codex_Editing\\tmp\\tomato_runtime\\audit_fixture",
+    "expected": "reject environment path"
+  },
+  {
+    "case": "reference_output_only_edit",
+    "observed": "model/baseline/Model_Final.ipynb changed: review model provenance and adapter parity before use.",
+    "expected": "accept identical scientific definitions"
+  }
+]

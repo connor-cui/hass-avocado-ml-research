@@ -1,0 +1,146 @@
+{
+  "purpose": "Local normalized-residual sensitivity diagnostic; not confidence intervals or parameter posterior",
+  "parameter_coordinates": [
+    "log(Vmax)",
+    "log(kdiff_ref)",
+    "log(kclim_ref)",
+    "log(kEHue_ref)",
+    "logit(fclim_0)"
+  ],
+  "normalization": "Same per-output maximum scale as calibration; no experimental error weighting",
+  "results": [
+    {
+      "transformed_step": 0.001,
+      "singular_values": [
+        7.1924952418773325,
+        0.9949964336434388,
+        0.4013839442388201,
+        0.14056922400751543,
+        0.00033393502478275245
+      ],
+      "condition_number": 21538.60693874966,
+      "weakest_direction": [
+        -0.1660909588246773,
+        -0.6642205004557011,
+        0.06396507565503215,
+        -0.6088362488446167,
+        -0.3955398985694609
+      ],
+      "initialization_row_maxabs": 6.776263578034403e-18
+    },
+    {
+      "transformed_step": 0.0003,
+      "singular_values": [
+        7.192487568110333,
+        0.9949940656261295,
+        0.40138689868146893,
+        0.14056063137484967,
+        0.0003339335106154757
+      ],
+      "condition_number": 21538.68162214028,
+      "weakest_direction": [
+        -0.1660869341750121,
+        -0.6642005049299055,
+        0.0639642767350945,
+        -0.6088655450175846,
+        -0.3955301997817606
+      ],
+      "initialization_row_maxabs": 3.622630446416337e-13
+    },
+    {
+      "transformed_step": 0.0001,
+      "singular_values": [
+        7.1924960277768735,
+        0.9949957233025564,
+        0.40138810823354154,
+        0.14057125521741723,
+        0.00033389726033397193
+      ],
+      "condition_number": 21541.045352042627,
+      "weakest_direction": [
+        -0.1660891015801177,
+        -0.664215843541629,
+        0.06396451456076291,
+        -0.6088429156403373,
+        -0.39553832744270256
+      ],
+      "initialization_row_maxabs": 0.0
+    }
+  ],
+  "limitations": "Local linearized condition numbers depend on scaling, solver accuracy and step; rank at one fit does not establish global identifiability or tomato biology.",
+  "weak_direction_designed_perturbations": [
+    {
+      "designed_coordinate_step": -0.3,
+      "parameters": [
+        0.18125102959732667,
+        1.2039984374656116,
+        0.447299251945648,
+        0.03525549563596854,
+        0.27760398041168693
+      ],
+      "relative_parameter_changes": [
+        0.05108827547093578,
+        0.2204994393367173,
+        -0.019006340774790912,
+        0.20040579665100466,
+        0.09101175538646605
+      ],
+      "normalized_output_rmse": 0.01594664136706662
+    },
+    {
+      "designed_coordinate_step": -0.1,
+      "parameters": [
+        0.17532924168862202,
+        1.0542271593616215,
+        0.4530582450137668,
+        0.031213425684820925,
+        0.26202230538072807
+      ],
+      "relative_parameter_changes": [
+        0.016747384528174394,
+        0.06867552057861301,
+        -0.006376014077904468,
+        0.06277833992972741,
+        0.029774194591490444
+      ],
+      "normalized_output_rmse": 0.0020725656080146483
+    },
+    {
+      "designed_coordinate_step": 0.1,
+      "parameters": [
+        0.1696009289403818,
+        0.9230866660218708,
+        0.45889138531332935,
+        0.027634782192307528,
+        0.24701616043309768
+      ],
+      "relative_parameter_changes": [
+        -0.016471529490037502,
+        -0.06426227536439683,
+        0.006416928504385444,
+        -0.059070022008425885,
+        -0.02920147469328879
+      ],
+      "normalized_output_rmse": 0.000949140668287451
+    },
+    {
+      "designed_coordinate_step": 0.3,
+      "parameters": [
+        0.16405977018097775,
+        0.8082593826394574,
+        0.46479962749246,
+        0.024466432955087485,
+        0.232598552915884
+      ],
+      "relative_parameter_changes": [
+        -0.048605123530700456,
+        -0.18066328605324733,
+        0.01937458065712901,
+        -0.16694837463307322,
+        -0.08586413227658835
+      ],
+      "normalized_output_rmse": 0.009956180413180589
+    }
+  ],
+  "perturbation_warning": "Designed local perturbations, no optimization or uncertainty inference. Not independent measurements and never used to select the final fit."
+}

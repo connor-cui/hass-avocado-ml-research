@@ -1,0 +1,36 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+model/baseline/Model_Final.ipynb: cell 2/2
+PASS: model/baseline/Model_Final.ipynb executed and saved (108,564 bytes).
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 3/16
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 5/16
+         age        income  credit_score
+0  24.784141  41159.766182    657.974691
+1  29.164276  50298.152739    695.553640
+2  35.218099  59004.124760    748.890050
+3  39.989412  67765.378065    790.261906
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 7/16
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 9/16
+Created 25 pairs. Negative emissions corrected: 0; hues wrapped: 0.
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 11/16
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 13/16
+PASS: original data, unchanged times, counts, ranges and source labels.
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 15/16
+PASS: synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb executed and saved (134,487 bytes).
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 5/12
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 7/12
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 9/12
+PASS: five measured rows preserved; five predictions; exactly days 0–9.
+synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb: cell 11/12
+PASS: synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb executed and saved (158,307 bytes).
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 5/17
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 7/17
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 9/17
+Attempted 300; successful 300; rejected 0.
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 11/17
+PASS: attempted count, parameter constraints, finite outputs and scenario labels.
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 13/17
+synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb: cell 15/17
+PASS: synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb executed and saved (213,356 bytes).
+synthetic_data/SyntheticData_Methods_Overview.ipynb: cell 3/7
+PASS: synthetic_data/SyntheticData_Methods_Overview.ipynb executed and saved (13,407 bytes).

@@ -1,0 +1,1121 @@
+{
+  "review_scope": "139 candidates visually rechecked; 90 retained approximate skin masks,49 excluded. No independent pixel ground truth.",
+  "images": {
+    "MOU16-EXP-004-000_Fig1A_CTRL_d00_fruit01": {
+      "status": "reviewed",
+      "input_signature": "848d60b6c3c056eb954cb952212e8679bf2cddb989997d441a126ad7e432501e",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "e1deb3c1699b886629f59bf91ab05b3ac941da6a78db68670f24cf9da4726f8e",
+      "valid_mask_sha256": "90ca77cd440787d65fc515739c0a9dfe6baf487a40f7b8349e904160f928f323",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-000_Fig1A_CTRL_d00_fruit01_inspection.png"
+    },
+    "MOU16-EXP-004-003_Fig1A_CTRL_d03_fruit01": {
+      "status": "reviewed",
+      "input_signature": "f33be9a67eca23877935ec4e1738477584d51b56484130cfe713deb50a280305",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "76b43786ef4b5377ed706ea784f8c87137be67d54cc3f0f5f7cc93252bd415a4",
+      "valid_mask_sha256": "cdf381df7480b65bc85f070ee7c84d4c161abd513efc8c366a7b54c17ef61d5d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-003_Fig1A_CTRL_d03_fruit01_inspection.png"
+    },
+    "MOU16-EXP-004-006_Fig1A_CTRL_d06_fruit01": {
+      "status": "reviewed",
+      "input_signature": "a858bed4e37c82a73d1aee9c14433de89d687e34b102a6d9f5c57fc10710d4bb",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "6d277cb508171dea3ee1468f3e620284ec16d05a00c57e650d1f1e502c88c306",
+      "valid_mask_sha256": "80b9e8dacfc949f5be7429fb4260614f3ab806240ecc8569175a42f44364142e",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-006_Fig1A_CTRL_d06_fruit01_inspection.png"
+    },
+    "MOU16-EXP-004-009_Fig1A_CTRL_d09_fruit01": {
+      "status": "reviewed",
+      "input_signature": "cf9c01b55013e244e3fcb22be93ff66bcb572e82a6b979d8422350f191b0f091",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "19121324f247d3d8d4eebc355b19d11ffc0026d883a4007f81deda1f9b60a76f",
+      "valid_mask_sha256": "329550efdc4e33131d29511205608e538bdfd124c39088e67d22da0a21f81868",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-009_Fig1A_CTRL_d09_fruit01_inspection.png"
+    },
+    "MOU16-EXP-004-012_Fig1A_CTRL_d12_fruit01": {
+      "status": "reviewed",
+      "input_signature": "2b088c4264685e1b4a05769049a43d249e36d1df3076715b42eefe468a459d3a",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "1b352688913c606d4e4dab1e0b4b1523b62dc63b89dcf018ea4934dc768630f4",
+      "valid_mask_sha256": "26145778b659e1a3649595253cee088963267aa10d44d6c1f645146d640c2e9d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-012_Fig1A_CTRL_d12_fruit01_inspection.png"
+    },
+    "MOU16-EXP-004-015_Fig1A_CTRL_d15_fruit01": {
+      "status": "reviewed",
+      "input_signature": "6447334fc7256cb164f5d5c4348eebb6de7d13858edabdb6de746fae26c1b80d",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "b0bd141e849ee69ff361672bbd9d47c6b98a472ce40922edf07835ff0c4643ed",
+      "valid_mask_sha256": "ff5cabc479aef5f5f7a2da19cf1693261e1c2bf007ce4471254a145fbe1c553e",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-015_Fig1A_CTRL_d15_fruit01_inspection.png"
+    },
+    "MOU16-EXP-004-018_Fig1A_CTRL_d18_fruit01": {
+      "status": "reviewed",
+      "input_signature": "8d36b6a55c4850ba6efc4ef1b9e6c1b6e57653e9fc498b3495c34824d2fb274e",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "17b1fc1b078cc343497942729ebd6370648718b178f2c1c4f7e7cfa37ab60947",
+      "valid_mask_sha256": "758e612369dcc47b4926f16843efe9ee01e1823c29261d764b51423a22a6cd86",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MOU16-EXP-004/MOU16-EXP-004-018_Fig1A_CTRL_d18_fruit01_inspection.png"
+    },
+    "TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit01": {
+      "status": "reviewed",
+      "input_signature": "2622a129e0f73e6db4c794e29d3114d66c575115e45bf9bfd014ba1941f13761",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "355e3817d43d7bb3a7c84090cc5bf4e736183532b2927b89eea381aec0a5a389",
+      "valid_mask_sha256": "83c7b228dcab0c43829323dad134c10ad6560fb28aeaa4da300284bc1252b2a8",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit01_inspection.png"
+    },
+    "TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit02": {
+      "status": "reviewed",
+      "input_signature": "c07428dc35ed2f6fe71208c307d55cd71d3debcedac73ba39a2d62ac88de6746",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "bed3e446c071acf0ca449c92fc40917e7adc6c3175cbc039c24d69dceba939b9",
+      "valid_mask_sha256": "4b0e94bc51a710b40e378368294a79885690ef6806529b198a80520fab59fe0e",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit02_inspection.png"
+    },
+    "TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit03": {
+      "status": "reviewed",
+      "input_signature": "c3f04df4f12342d5567f2ac60ef355dcc8b860664a10c92e30b8bb2143e43485",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "26de07d59aea9d2cd3445f5590cd232e8c078e69d1f0c4a2067864529926cba7",
+      "valid_mask_sha256": "2684c8a13d0e63f09786c3cb2748ee0c08a32d1369d6eaa7cb9e32364cc7105d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit03_inspection.png"
+    },
+    "TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit04": {
+      "status": "excluded",
+      "input_signature": "cbdf28877e8e6f66ff8ac17efb6d6364755d3fbdc4e22db612fe9e94534f244f",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit05": {
+      "status": "reviewed",
+      "input_signature": "65510a81d5fe46f55e413df2c32ebfcf94979e8d522bccdc654aec316f34ae8c",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "85dcebaadf242e595589f4a6e96f40680932421b0230b871a500f5c0ee57f4c1",
+      "valid_mask_sha256": "084a18ef20ff75b6c35ea4b125056f7868eb5d2fe0137f716a4852a693ae9bc0",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-000_Fig1A_CTRL_d00_fruit05_inspection.png"
+    },
+    "TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit01": {
+      "status": "reviewed",
+      "input_signature": "18f94f42fc775e9f152e98373a4f05cfad57d54e7f18377e3e8bd6366ff856d3",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "74bdeee3d086e4c48aac5957d04772855a16cf5dd86ad97fcdc79fcf7847e9eb",
+      "valid_mask_sha256": "13bf4b47afd368842591c544b93b34c1de97e7e36f2be32ee25f64cedb498d6c",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit01_inspection.png"
+    },
+    "TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit02": {
+      "status": "reviewed",
+      "input_signature": "03403d0a6e5a4eee7f64d999e949786b2897837be9167eb6b124f98a55d9ec60",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "26ee788520aca31207b70ad9fcb718d173ccd9a027f8bc6f71daf332ee4c599f",
+      "valid_mask_sha256": "f7beb927c9510869e5f8bc80f4304a3132ec656d8d8f9cf94ad0e07ed90463cb",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit02_inspection.png"
+    },
+    "TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit03": {
+      "status": "reviewed",
+      "input_signature": "413df81a3dc9e2147e6ad67a254ae56d216b0a998f438f5f687597d6919e9f96",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "e0cca7261412dbb6e64eedad94eeb434ffe2219a61ee2bc266d068267271c6de",
+      "valid_mask_sha256": "95a6e3fcf68edcc8482111a9d65476b55d34dbe8d5ce5bf4cbc431fab11f6909",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit03_inspection.png"
+    },
+    "TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit04": {
+      "status": "excluded",
+      "input_signature": "768f0c5ff3ad6dc5d9d85de75836ae94b202c0ac999a614224afca2374f7d345",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit05": {
+      "status": "reviewed",
+      "input_signature": "5ed72a109652207f1bec0ffdada1c93c3b6b268d652c8a5d8373e616fa41bfe5",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "de7a08fad7f01e700d99102336f5a61f9d2189c243074e015c4f1021a6ba64f7",
+      "valid_mask_sha256": "45413e1906b663d278406d3b16af60ace9b6ad1b9b80f76681253081e86db07d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-001_Fig1A_CTRL_d01_fruit05_inspection.png"
+    },
+    "TOB21-EXP-001-002_Fig1A_CTRL_d02_fruit01": {
+      "status": "excluded",
+      "input_signature": "95828eccf403e77edb8fe662ca8e6e0ec3949db8bbf8b78c1af08690ac33123e",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Large calyx and blurred boundary make body geometry ambiguous"
+    },
+    "TOB21-EXP-001-002_Fig1A_CTRL_d02_fruit02": {
+      "status": "reviewed",
+      "input_signature": "532c20d5511a135adc97af2573e854b9f25b7168817337e0948927105252a3a1",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "f2b52124b0fa7229d9f314bbcb3c505e09d6aef1594580bf0500c5d75234d30c",
+      "valid_mask_sha256": "4c10f7bab22efc2a0968897f0a6b9b76666bc459ced2d46b28def25497eb5bfc",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-002_Fig1A_CTRL_d02_fruit02_inspection.png"
+    },
+    "TOB21-EXP-001-002_Fig1A_CTRL_d02_fruit03": {
+      "status": "excluded",
+      "input_signature": "c85a8384d78984ab440c70445342fa97128a3fd1e0f4ab102c0889033fe78402",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Calyx covers the shifted central sampling region"
+    },
+    "TOB21-EXP-001-002_Fig1A_CTRL_d02_fruit04": {
+      "status": "excluded",
+      "input_signature": "8127e568093e5ea4a00724e1a7d501adae12970133214522d3e2cadc7149ae4e",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-002_Fig1A_CTRL_d02_fruit05": {
+      "status": "excluded",
+      "input_signature": "6f3ae204ad64fb5d4f3001ec7afe7f1e19e8ea55317772df1ad11c4d08f4fa61",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit01": {
+      "status": "reviewed",
+      "input_signature": "aa29d4d91fcc4e9082a71845cf03d283b95cbb2b87475a8c56ed858f522e10b5",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "0ee90cc466654df2c567451a6d94f0d87ab0a5156828bebe516a7a970c3bb073",
+      "valid_mask_sha256": "3ee9d2152908e93285c115966c101c69d89b2571db9bf5e267da12a4af53fa28",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit01_inspection.png"
+    },
+    "TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit02": {
+      "status": "reviewed",
+      "input_signature": "f17db82a0d4cbc7bdba7b5856a046f2317c13dc7cd89d4130a690a9896b861f2",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "5355c9df8418969f80bbb05143cd954b88466a5caed34b5f98fa9080daae5ae8",
+      "valid_mask_sha256": "eb71446275422528e9d31c0d245e98080584310c222ddd93f37bea8254e13f73",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit02_inspection.png"
+    },
+    "TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit03": {
+      "status": "reviewed",
+      "input_signature": "020a3bae35615e8360e3fd2a87432ce8c9ef9c54b6ec3727152384c24a6fe925",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "acde381a176eb22b37143ddb2ff664286da0e4a17a3820b230ec4bac70b050a2",
+      "valid_mask_sha256": "e4b963f32c19acb886f5bff9379dc0307a9c5b07c269471acdb55f8954f89a3b",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit03_inspection.png"
+    },
+    "TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit04": {
+      "status": "excluded",
+      "input_signature": "3e36cdd26b77c4b86c9f2d9f3ca0865183f4cedf4e9b64cb22fe5e0bf8bdaff0",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-004_Fig1A_CTRL_d04_fruit05": {
+      "status": "excluded",
+      "input_signature": "961f7c6ce52f955a8df4f3fc71230d6405a44275e982769e72c07c2b515cd4c1",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-010_Fig1A_CTRL_d10_fruit01": {
+      "status": "excluded",
+      "input_signature": "b6297bee1ef22a51d2a4298f1aa0cf8089c6b74cd5db3c4fb5cd996382a13bec",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Upper fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-010_Fig1A_CTRL_d10_fruit02": {
+      "status": "excluded",
+      "input_signature": "81352a9fd8d6a03666bc8a8c314a6114f14135f9d0b59c397ecb25d68de88654",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Upper fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-010_Fig1A_CTRL_d10_fruit03": {
+      "status": "reviewed",
+      "input_signature": "5607845696036d565f03fa89895964092120ca823583bbcbe8e64b0c2576b880",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "0d78fc621c12c2f507b9e82fddf89561e6c4703c4d610cc6710fb20d5db23b2f",
+      "valid_mask_sha256": "11288cda5b4490573a8af9c0de9aa1dfc0bb17dbffab3d739b55f314116621d0",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-010_Fig1A_CTRL_d10_fruit03_inspection.png"
+    },
+    "TOB21-EXP-001-010_Fig1A_CTRL_d10_fruit04": {
+      "status": "excluded",
+      "input_signature": "f87bb310efe67df53774d4676d090fd9b75649cc952330b5cefffc9d8e99f329",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-010_Fig1A_CTRL_d10_fruit05": {
+      "status": "excluded",
+      "input_signature": "da7fb1ad5d4c52340aa81b660492ec9e4a384abf57145f425d75bda59928e92c",
+      "reviewed_at_utc": "2026-10-26T00:14:30.152461+00:00",
+      "decision": "Lower fruit boundary is cut by the source panel edge"
+    },
+    "TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit01": {
+      "status": "reviewed",
+      "input_signature": "fa17ad2941acb3eb4caf1fbed14da8420a0ac2cb02ec1a246eda9633e841b853",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "32a62b8341af5277694f6e78c414adff05b8a77f8262d2f0b8eaae4685328399",
+      "valid_mask_sha256": "e7a398e93a26183cc713359530493fef71212fcc91c9e5b8ff36ea046762b3c2",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit01_inspection.png"
+    },
+    "TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit02": {
+      "status": "reviewed",
+      "input_signature": "3727049c69bdb1d36b162f479c488cd73eee318f2b9c573a5983fece2de65412",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "9034039cb210f00150cf94aa90ce0373a35cf96d9c77126a8c7a3b22190ee8df",
+      "valid_mask_sha256": "c239d163eb14eec9c7d03bb2a9f20062be3aef1776e3d6e7e2214c19ee8a860d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit02_inspection.png"
+    },
+    "TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit03": {
+      "status": "reviewed",
+      "input_signature": "47c14d72ef6e44882dcd307d2cc20a46d71dcbd291a18637c8fd3d8a8bd597c5",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "a96cf887cc4cd195d15c651cb6edc62128f0f51732bc1fe59311acc9ad322107",
+      "valid_mask_sha256": "04dfc418fa4a05f94aee8bccbff4ee55357f49ae89e42d3e8c80f86ac4b6420b",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-001/TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit03_inspection.png"
+    },
+    "TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit04": {
+      "status": "excluded",
+      "input_signature": "e1bbaf8afcb55bcd6c9b2db9fc6b0b988a0f92ea2b1bff9b52f685fb132be315",
+      "reviewed_at_utc": "2026-10-26T00:14:30.165543+00:00",
+      "decision": "Large calyx crosses the central skin region in a blurred photograph"
+    },
+    "TOB21-EXP-001-014_Fig1A_CTRL_d14_fruit05": {
+      "status": "excluded",
+      "input_signature": "06fb335d74381c5ae8535feb17c7af7907d5d2a39febaa98c0480b9f9d729a03",
+      "reviewed_at_utc": "2026-10-26T00:14:30.168296+00:00",
+      "decision": "Large calyx crosses the central skin region in a blurred photograph"
+    },
+    "TOB21-EXP-002-000_Fig1D_CTRL_d00_fruit01": {
+      "status": "reviewed",
+      "input_signature": "f933a77c610d95e56d7ff40fe65a4379fa04d1b719f8a0d750bba72eaa876646",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "913e16d48f8df5028887af1f95706a1f6e5a4dda5b14e9922964e797bd1253d8",
+      "valid_mask_sha256": "b5b103193a1387aed676ae0baa68eada4be17ccf20be3a90b990adb8c6ff51f8",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-002/TOB21-EXP-002-000_Fig1D_CTRL_d00_fruit01_inspection.png"
+    },
+    "TOB21-EXP-002-000_Fig1D_CTRL_d00_fruit02": {
+      "status": "excluded",
+      "input_signature": "6db0f47ad12bedaeb3a94a488ea919eb555ceb4ddb6e76b25dd9edd215b3d0c7",
+      "reviewed_at_utc": "2026-10-26T00:14:30.169310+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-000_Fig1D_CTRL_d00_fruit03": {
+      "status": "reviewed",
+      "input_signature": "3f771a79470c2bbb42d573caa11eef805a3c7bb257fcab3bed22392b7e433bfc",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "fa53bb3c4af60fa8180d946e8bf9de6f8d6f59442e01d9ab4a5e8a655b5f455d",
+      "valid_mask_sha256": "66ad47cce6df78b68597b2fe3c24e1270d2de1152bbf88265b61b1edc87e8502",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-002/TOB21-EXP-002-000_Fig1D_CTRL_d00_fruit03_inspection.png"
+    },
+    "TOB21-EXP-002-000_Fig1D_CTRL_d00_fruit04": {
+      "status": "excluded",
+      "input_signature": "d7a596bf2f7aaade637a7bb6e7da516a7da09a60b50823db31f4276e9f507d96",
+      "reviewed_at_utc": "2026-10-26T00:14:30.169372+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-002_Fig1D_CTRL_d02_fruit01": {
+      "status": "reviewed",
+      "input_signature": "dccba80d8dbbbd133648c8cdbcd215355623cda26aa5f95ee488ede6b0329f0f",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "39b5ecb867e8ddaacb2d6823b0b8663460b5ebe4e9b011a47f36030f5391a688",
+      "valid_mask_sha256": "45ecff72a399711000705bf27fed28dccbf88af4e6b53ebc3c254aba2caca067",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-002/TOB21-EXP-002-002_Fig1D_CTRL_d02_fruit01_inspection.png"
+    },
+    "TOB21-EXP-002-002_Fig1D_CTRL_d02_fruit02": {
+      "status": "excluded",
+      "input_signature": "4b1653a7b25c5ba591b6f30f8f177a3ff29c8047e390ad68561c3774137ddc18",
+      "reviewed_at_utc": "2026-10-26T00:14:30.170446+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-002_Fig1D_CTRL_d02_fruit03": {
+      "status": "reviewed",
+      "input_signature": "1b76680071bcf03814da4873ebb786c27f14c4ed0f212428c32e6625583ad641",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "bb23ddea5c500499706c91099e3a714281b45abf7673f6870539806ac16a3bcc",
+      "valid_mask_sha256": "c22abc981d022b502c66fbc1d5c1063012275c1efae9db175a8aa13f11212e01",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-002/TOB21-EXP-002-002_Fig1D_CTRL_d02_fruit03_inspection.png"
+    },
+    "TOB21-EXP-002-002_Fig1D_CTRL_d02_fruit04": {
+      "status": "excluded",
+      "input_signature": "53a89a579fbe4be7be1bdfbc3d2d9c8b2fe29c40151376aa943c9260f21e9ee4",
+      "reviewed_at_utc": "2026-10-26T00:14:30.171520+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-004_Fig1D_CTRL_d04_fruit01": {
+      "status": "excluded",
+      "input_signature": "8170c87093a37795da0b9167ae2f1ee68c5d680eac43dec9deb3b3930d579c57",
+      "reviewed_at_utc": "2026-10-26T00:14:30.171520+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-004_Fig1D_CTRL_d04_fruit02": {
+      "status": "excluded",
+      "input_signature": "bdc35c0d61cb368ae942a0c76df582ab29916ea0a0f910e39a640eccbc31698d",
+      "reviewed_at_utc": "2026-10-26T00:14:30.171520+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-004_Fig1D_CTRL_d04_fruit03": {
+      "status": "excluded",
+      "input_signature": "0237c18d42efa68fec0f69d083578feead6a2b3c1ee0ee0064b93d0b73826c0f",
+      "reviewed_at_utc": "2026-10-26T00:14:30.172601+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-004_Fig1D_CTRL_d04_fruit04": {
+      "status": "excluded",
+      "input_signature": "5c31f30a675874e382f0335729cc3b649212f3d9ca3425d7b318f65ec09f8899",
+      "reviewed_at_utc": "2026-10-26T00:14:30.172601+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-006_Fig1D_CTRL_d06_fruit01": {
+      "status": "reviewed",
+      "input_signature": "5fe172221b37d89d8114efefc412bacdf9ae0094eaf20ef9f239e026e8c7759e",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "38c203b5615ea6a0d5786226751d3f0f717878e4ea0254467b8185827c98c5b5",
+      "valid_mask_sha256": "b64d23116f506c642a2533dce40ae9407347c03f3b85df633942baf81002e3bb",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-002/TOB21-EXP-002-006_Fig1D_CTRL_d06_fruit01_inspection.png"
+    },
+    "TOB21-EXP-002-006_Fig1D_CTRL_d06_fruit02": {
+      "status": "excluded",
+      "input_signature": "1ffacc748cb8913f814314a1f5300f2183a843ebc033eed6d6e57d115011dc82",
+      "reviewed_at_utc": "2026-10-26T00:14:30.173614+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-006_Fig1D_CTRL_d06_fruit03": {
+      "status": "excluded",
+      "input_signature": "09baa1edba9eabb9ea84fed25f16966853c091224527970c81d2b5ba4c2dd731",
+      "reviewed_at_utc": "2026-10-26T00:14:30.173614+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-006_Fig1D_CTRL_d06_fruit04": {
+      "status": "excluded",
+      "input_signature": "cc6b2345f7ece994845c6707d1e3c2cac80ef735c9ac60d49854b1d3db2b4093",
+      "reviewed_at_utc": "2026-10-26T00:14:30.173614+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-008_Fig1D_CTRL_d08_fruit01": {
+      "status": "reviewed",
+      "input_signature": "2f0bbd221686c342dee1cbd49cce218f2de9be53dfc6363a87134b5e6cca981e",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "dce0c20243cbfd875b54c5623e681fb2ea4333a11f3aa59296cfec62d5357cae",
+      "valid_mask_sha256": "04354819bdfc15b2f211983eac50c36fcc2d1453916142b3e092eb8ec9102c42",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/TOB21-EXP-002/TOB21-EXP-002-008_Fig1D_CTRL_d08_fruit01_inspection.png"
+    },
+    "TOB21-EXP-002-008_Fig1D_CTRL_d08_fruit02": {
+      "status": "excluded",
+      "input_signature": "3edac482498ce7b17e4582ae25adc6fca9a4f953d341c34e12e5a90c9ad5956d",
+      "reviewed_at_utc": "2026-10-26T00:14:30.174662+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-008_Fig1D_CTRL_d08_fruit03": {
+      "status": "excluded",
+      "input_signature": "d1bbfbf5913cc3d33236f81a119898d43d095e9fc6365c653fd60fd2fa84102f",
+      "reviewed_at_utc": "2026-10-26T00:14:30.174662+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "TOB21-EXP-002-008_Fig1D_CTRL_d08_fruit04": {
+      "status": "excluded",
+      "input_signature": "74625e6c8e45d189d0318ab46133a7eae070f2884af949e6960f3fd3d51b43b5",
+      "reviewed_at_utc": "2026-10-26T00:14:30.174662+00:00",
+      "decision": "Fruit is clipped at the crop edge or its blurred edge merges with panel/background; no defensible full boundary"
+    },
+    "CHE22-EXP-006-040_Fig1A_CTRL_d40_fruit01": {
+      "status": "reviewed",
+      "input_signature": "1377072fd1c281b2d384b2c93b9fa8ffa75f129e3e071da4e2c3cf3724252ee3",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "455c91cba86f38d87c40c94a30a04c6867bc04845a1430925955bd3a2abccc2e",
+      "valid_mask_sha256": "0b8cac3a154c916bd7a40985e0aa3c18f4ba0219ca49ef506908287708bf964c",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-006/CHE22-EXP-006-040_Fig1A_CTRL_d40_fruit01_inspection.png"
+    },
+    "CHE22-EXP-007-045_Fig1A_CTRL_d45_fruit01": {
+      "status": "reviewed",
+      "input_signature": "0bf56f57c857e22872a9573b62822bc308ea771f1f6f3b45a12b3b58f96e5fc7",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "441870789c203c38f5d63caede51209ebbdb63060802d18314d7c93ca1a3b26b",
+      "valid_mask_sha256": "4ba844a78649c2cd8a7387be6ee3aca1126a4717a0d307e395da8843d486e12e",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-007/CHE22-EXP-007-045_Fig1A_CTRL_d45_fruit01_inspection.png"
+    },
+    "CHE22-PDF-M82_ECLN-c42a90191f9e_Fig1A_CTRL_d20_fruit01": {
+      "status": "reviewed",
+      "input_signature": "b136876c7e2369eab8cd758c71670cc0d50c0591a9cbbec6f1bc422f638217d5",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "32070e46e009895f205bfc21439125034803ca039fb7c77ba9963e362490bf22",
+      "valid_mask_sha256": "6fcc594b9e10e9abd993b3c43468012dbda3d343a0e9146a4bf34f1a6a0b6647",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-M82/CHE22-PDF-M82_ECLN-c42a90191f9e_Fig1A_CTRL_d20_fruit01_inspection.png"
+    },
+    "CHE22-PDF-M82_ECLN-37d91995a8e0_Fig1A_CTRL_d30_fruit01": {
+      "status": "reviewed",
+      "input_signature": "be006fbcc970471a8d00d41691979bf408e24aa9b1a2503b15e4c4da4a20781c",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "5c8809c8b2f64e4909c924c576802ac0f1f78f62164e648f8504ec2fb3d35a8d",
+      "valid_mask_sha256": "096f206afac85d7fab357102b956fabab59167ba1047a5cfbaeabe44d55057be",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-M82/CHE22-PDF-M82_ECLN-37d91995a8e0_Fig1A_CTRL_d30_fruit01_inspection.png"
+    },
+    "CHE22-PDF-M82_ECLN-a4d2db4c78da_Fig1A_CTRL_d40_fruit01": {
+      "status": "reviewed",
+      "input_signature": "2770294a340eaa9588b9808e3ff8b74f8c6b86a8eb951c8866523e50212e49b9",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "9d45825f11da2f695e0e99cbd63aff84bdcf47b1188d8781b6edf7a03d5d44f4",
+      "valid_mask_sha256": "bacb7dcacec67b8b905c81400ed037dc9404588c85712e762234d166205acc23",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-M82/CHE22-PDF-M82_ECLN-a4d2db4c78da_Fig1A_CTRL_d40_fruit01_inspection.png"
+    },
+    "CHE22-PDF-M82_ECLN-706f57a71133_Fig1A_CTRL_d45_fruit01": {
+      "status": "reviewed",
+      "input_signature": "ccd5b65c91822299adb03c2a2dd6adf2cda7cb22e2ee90e8b57f07599089eb5a",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "ad45a6c6772cdb7b4261c6da7b40ce2a8fcd9236b3b1b29c2e470987eadc4d86",
+      "valid_mask_sha256": "2b5afaede335b217f3c110ae396cb79a3915635992a08ad5962fd2af5c9a2fbe",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-M82/CHE22-PDF-M82_ECLN-706f57a71133_Fig1A_CTRL_d45_fruit01_inspection.png"
+    },
+    "CHE22-PDF-M82_ECLN-336bb9cd0071_Fig1A_CTRL_d50_fruit01": {
+      "status": "reviewed",
+      "input_signature": "1436b772b603541880f52ef58c762eafba683a1ebff425de8982d322d9affd6b",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "f68c1017c9ef46a10f7895972c532fad4cbc58bde62f2a4c1cda6b753cd8f9a8",
+      "valid_mask_sha256": "21ba42a1ec43fcf9f836b4e933373d09048f8512a387341ee8cc1d241fa29d56",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-M82/CHE22-PDF-M82_ECLN-336bb9cd0071_Fig1A_CTRL_d50_fruit01_inspection.png"
+    },
+    "CHE22-PDF-M82_ECLN-86a1c774b71d_Fig1A_CTRL_d55_fruit01": {
+      "status": "reviewed",
+      "input_signature": "cc3dd5018525dd2ed6c86c0b8f5b4be8d033ed49ce9a1e231efae2276566abbf",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "487744643dd88b54bfb383266f7b801f5b1f37a74d7aec0a858cf972c60addd8",
+      "valid_mask_sha256": "acc119e4313dfd06716f3d14b2897c4bbda43a94a928e9fd30f2f187f60bbf5f",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-M82/CHE22-PDF-M82_ECLN-86a1c774b71d_Fig1A_CTRL_d55_fruit01_inspection.png"
+    },
+    "CHE22-PDF-AC_ECLN-68442fc59b22_Fig1A_CTRL_d20_fruit01": {
+      "status": "reviewed",
+      "input_signature": "5bd3d1620571306ddd93dd595da1914d272feae754874ac8e848e46459490ed4",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "0efe7b74315a5b21f2ca9565cab1029f968b5786729a90b61bb7f161d22e4226",
+      "valid_mask_sha256": "62114048525bc49021476e1d110ab8db3c87434f323c6b53b971390f8f20cae5",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-AC/CHE22-PDF-AC_ECLN-68442fc59b22_Fig1A_CTRL_d20_fruit01_inspection.png"
+    },
+    "CHE22-PDF-AC_ECLN-229201467b93_Fig1A_CTRL_d30_fruit01": {
+      "status": "reviewed",
+      "input_signature": "7a7b5102f0806dcdec0a0219c2a8952258157eb3338e1cc9d9abb80d2eaaa352",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "f314180020835e1d8aabff5586a2167475ecb27f25506b5607ee349869ee2c46",
+      "valid_mask_sha256": "7e825ad622712ca05d195e2e5fed0d42bdfbecf813e2108ac7dc9163650f1591",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-AC/CHE22-PDF-AC_ECLN-229201467b93_Fig1A_CTRL_d30_fruit01_inspection.png"
+    },
+    "CHE22-PDF-AC_ECLN-609daf2d0c8b_Fig1A_CTRL_d40_fruit01": {
+      "status": "reviewed",
+      "input_signature": "aedcbb88e021db7903023a23505b8a34fbb9e5febe20302029859a7060e7ee17",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "fb9285840f55d7c85b9f7889b96cbc064244a23992c504b1a44d9231bba3d637",
+      "valid_mask_sha256": "003812b7e49c0696a5e8660f45d60092664b67dc8937d7cda9d11713c7a4bdac",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-AC/CHE22-PDF-AC_ECLN-609daf2d0c8b_Fig1A_CTRL_d40_fruit01_inspection.png"
+    },
+    "CHE22-PDF-AC_ECLN-e58cd298c70f_Fig1A_CTRL_d45_fruit01": {
+      "status": "reviewed",
+      "input_signature": "2aa35bae5ebc11577bad7e25e463c6dc07e2c8600d73219c1ef1a6f21f020ce1",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "7a49f136f620c0d2a0b10299b3204af930d4e91af7cbaae0bbd242442eb3ff4a",
+      "valid_mask_sha256": "76dbfc0bc3719ff2d0057481431f2f7c2b1f86ad7199925ea87366cd2924ccf3",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-AC/CHE22-PDF-AC_ECLN-e58cd298c70f_Fig1A_CTRL_d45_fruit01_inspection.png"
+    },
+    "CHE22-PDF-AC_ECLN-df9b3245f29a_Fig1A_CTRL_d50_fruit01": {
+      "status": "reviewed",
+      "input_signature": "5195cb1db020b5c99853930320ea10acc55c32b59a2226a783106e2c678ef3cf",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "0a177e2e1f2299993a4945813b967558acc91b732321ba6f7dbd2dcf88020857",
+      "valid_mask_sha256": "dd03a38d29d5e8b245c29a5fb173c9bc06ca89a8bf8ec83f6a8b09ec8283e2bc",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-AC/CHE22-PDF-AC_ECLN-df9b3245f29a_Fig1A_CTRL_d50_fruit01_inspection.png"
+    },
+    "CHE22-PDF-AC_ECLN-7d6735929ac8_Fig1A_CTRL_d55_fruit01": {
+      "status": "reviewed",
+      "input_signature": "91f2770c4aa5d1917ba756e75825d86da52ad904012a97dc64b2fb287e3d326f",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "c5391997e037336c09c10722fdebe64522a27edcea58e08a4d355bf7c7934641",
+      "valid_mask_sha256": "928bbe567d895851d990a4e80e73879d94c01ac40adcc0115a0efb308b1e37fd",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-AC/CHE22-PDF-AC_ECLN-7d6735929ac8_Fig1A_CTRL_d55_fruit01_inspection.png"
+    },
+    "CHE22-PDF-MM_ECLN-bdba3e825fdb_Fig1A_CTRL_d20_fruit01": {
+      "status": "reviewed",
+      "input_signature": "eee34731a3222eacda409810a22981cd8d4ccaeca37ad4dca0104efabd0c81d6",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "e70f43676e8a8b76636546080a179eadb81bb12d085bd35048b374fe56035b2f",
+      "valid_mask_sha256": "af5446249e8effaa471cde0d4925fc4c188c4c77cab5fa751e8cc343e7f20672",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-MM/CHE22-PDF-MM_ECLN-bdba3e825fdb_Fig1A_CTRL_d20_fruit01_inspection.png"
+    },
+    "CHE22-PDF-MM_ECLN-35dbf09a58e7_Fig1A_CTRL_d30_fruit01": {
+      "status": "reviewed",
+      "input_signature": "fd2cadcbae15743fe0a74a8c7a7814f29c6bf8ada4a0f1f18cb03a77cbfc6fb7",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "d4e7ba11d10898d33b13435a23236e70951fde1063efd2e1b871472fe3137936",
+      "valid_mask_sha256": "6dca8243f8b1d7ecb589d3e08069b1a7b90ce441d43678dc0993a8ada80d7f07",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-MM/CHE22-PDF-MM_ECLN-35dbf09a58e7_Fig1A_CTRL_d30_fruit01_inspection.png"
+    },
+    "CHE22-PDF-MM_ECLN-87b5990acdb7_Fig1A_CTRL_d40_fruit01": {
+      "status": "reviewed",
+      "input_signature": "bbb1051343d29002eb3fa2107c2cec0ae03e6b64e51513a114b62e86d180e8f9",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "9fd1c2a16ea4a4532e3a66b3203883a495bdc81f9f22f20ff01b8d1135dc9f6c",
+      "valid_mask_sha256": "29b9c81e22a2322e5758771e2c0183b392edf77c24440803625d83b1a853b2e3",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-MM/CHE22-PDF-MM_ECLN-87b5990acdb7_Fig1A_CTRL_d40_fruit01_inspection.png"
+    },
+    "CHE22-PDF-MM_ECLN-30d975927cb7_Fig1A_CTRL_d45_fruit01": {
+      "status": "reviewed",
+      "input_signature": "71aa172e78626feb2689081d4617847683b0f93a2b1136258dcbfac0050dc232",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "d8f6a8e5e14c36353483c46f69cf9cb4e4273e011a730e4c28a02a6d21462c01",
+      "valid_mask_sha256": "60537ee5dfcd06b724515a1692d8311a2d14874b387ad572ec9190b75407b388",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-MM/CHE22-PDF-MM_ECLN-30d975927cb7_Fig1A_CTRL_d45_fruit01_inspection.png"
+    },
+    "CHE22-PDF-MM_ECLN-0d68b9ddf20c_Fig1A_CTRL_d50_fruit01": {
+      "status": "reviewed",
+      "input_signature": "c37214550c027ff39bdb1316428f5b2c2372f15ecf0e5851df0d9d9fd6acdc5c",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "52cbcd20becdab8485db6db99ab103cf958c0408096fbcfe2df421861bd33013",
+      "valid_mask_sha256": "7e1d8be1a942ffcd00aa72b99af9d5714af237c978a452fb32caeb9717aea54f",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-MM/CHE22-PDF-MM_ECLN-0d68b9ddf20c_Fig1A_CTRL_d50_fruit01_inspection.png"
+    },
+    "CHE22-PDF-MM_ECLN-a09f0714a0f0_Fig1A_CTRL_d55_fruit01": {
+      "status": "reviewed",
+      "input_signature": "bfadffc0ad9c051cb853311bf5ceba631945186395512fbcfdae9c69e3d2f858",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "48d89eb1ed08e440c10140ec7d7af0b41fc16aaea5f74c98ac2ceaaa3570028a",
+      "valid_mask_sha256": "331732954dcece6f894b7cdc0655c0e1f92f0b69c4566750f7aaaebef055fe07",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-PDF-MM/CHE22-PDF-MM_ECLN-a09f0714a0f0_Fig1A_CTRL_d55_fruit01_inspection.png"
+    },
+    "CHE22-EXP-006_ECLN-18fab9bc4ae2_Fig1A_CTRL_d20_fruit01": {
+      "status": "excluded",
+      "input_signature": "8246f6cb003a28d6e6b8c4502cdb0ec07355e744cb6939756475cf3b5ee5736b",
+      "reviewed_at_utc": "2026-10-26T00:14:30.181284+00:00",
+      "decision": "Immature fruit is very small and blurred beneath the calyx"
+    },
+    "CHE22-EXP-006_ECLN-4fc2245c6814_Fig1A_CTRL_d30_fruit01": {
+      "status": "reviewed",
+      "input_signature": "669d24fdb0e49f92926c4e2d5146638373745bc7a6d0892c8ff2c11aec747f1c",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "0d638fa123da65002b797b0a8578c981787b6fb2bcd8ed9e7c0ba400c28cff62",
+      "valid_mask_sha256": "3186af258d736b522918eb6181329bab3a77c75df6e73ad2336eb913c8d5bd04",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-006/CHE22-EXP-006_ECLN-4fc2245c6814_Fig1A_CTRL_d30_fruit01_inspection.png"
+    },
+    "CHE22-EXP-006_ECLN-7f6c65526851_Fig1A_CTRL_d45_fruit01": {
+      "status": "reviewed",
+      "input_signature": "0ef7fe786f5203709027c783d31d1a0d49a2aacf5e0cb7330a11cb2b3afd087d",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "e88c760d21795bdeff4179baabdbf7653b379474f6c9a766b341d0d0160a7fba",
+      "valid_mask_sha256": "76afca93795870324208ffb950654ee01ec67be27b0f82756d4321812781aa81",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-006/CHE22-EXP-006_ECLN-7f6c65526851_Fig1A_CTRL_d45_fruit01_inspection.png"
+    },
+    "CHE22-EXP-006_ECLN-ef30d646a41e_Fig1A_CTRL_d50_fruit01": {
+      "status": "reviewed",
+      "input_signature": "7319e6d8e02ad76b610db464ab444ee357d520de68b32409eabbaacf94f1fadc",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "fa1ae008b7062356c5c58d8130035fb5140ef91b3571b3be012f2b48f0b5cb4c",
+      "valid_mask_sha256": "aa57cf6895a8e281bd777dcaf4374f6a74121dbf11dca60194acd7a675f68a57",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-006/CHE22-EXP-006_ECLN-ef30d646a41e_Fig1A_CTRL_d50_fruit01_inspection.png"
+    },
+    "CHE22-EXP-006_ECLN-bbd509f55377_Fig1A_CTRL_d55_fruit01": {
+      "status": "reviewed",
+      "input_signature": "d48f126ad0afb6c27601dd14d4b02e9bb75235ecb4f4cc87b35e11af3127a798",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "c5c1701f951a0cc1be3d3634ec57b050ac68a9e1f87b7b37757e9de0fbc0dba7",
+      "valid_mask_sha256": "717bac5ec508d758d31977b85b67e619638d27df1ca89a8454f36c2e896c9900",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-006/CHE22-EXP-006_ECLN-bbd509f55377_Fig1A_CTRL_d55_fruit01_inspection.png"
+    },
+    "CHE22-EXP-007_ECLN-5c7569ac5d3b_Fig1A_CTRL_d20_fruit01": {
+      "status": "excluded",
+      "input_signature": "cde0d3d1a82e89b5b1cb014f03bbf2643ecd22a0a44296c44ee17a0595a107aa",
+      "reviewed_at_utc": "2026-10-26T00:14:30.181284+00:00",
+      "decision": "Immature fruit is very small and blurred beneath the calyx"
+    },
+    "CHE22-EXP-007_ECLN-efc3115e7712_Fig1A_CTRL_d30_fruit01": {
+      "status": "reviewed",
+      "input_signature": "da0c7989ade93716f22ce69f40667a3ff9a134c87649e07a3e27fa75dbf49cd8",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "8cabe0afe2d59c883649c3912a491176881b2e072c42741749b57294658633b9",
+      "valid_mask_sha256": "bd7330b25e0a5d8ef631889db3d2337f38ae9a431749f1f60bb501499ffe95bd",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-007/CHE22-EXP-007_ECLN-efc3115e7712_Fig1A_CTRL_d30_fruit01_inspection.png"
+    },
+    "CHE22-EXP-007_ECLN-f4532ca093fa_Fig1A_CTRL_d40_fruit01": {
+      "status": "reviewed",
+      "input_signature": "a70ba2d10f6af7cd5d2b23c7d319bfba5877af9504a60d4dfd30dcd8f1c1c163",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "9c8ff389945d86b6348c13f01387770440f9d81c713eb1624089ab80fed4e77d",
+      "valid_mask_sha256": "640cb0ec3376fc2d5c981fa279da6b08a05f14cfdde61b410489d85751b68376",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-007/CHE22-EXP-007_ECLN-f4532ca093fa_Fig1A_CTRL_d40_fruit01_inspection.png"
+    },
+    "CHE22-EXP-007_ECLN-1cf56fef1ba4_Fig1A_CTRL_d50_fruit01": {
+      "status": "reviewed",
+      "input_signature": "742f60aef6e8a7f13a1e5b3a5494f15b84d9f2c4b35ec6d4990e1e8c13618ab7",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "b4dbf842c652da79b48ce2794f31521c5ea776a91cea52e4698cb551c776aaca",
+      "valid_mask_sha256": "febcacf974d2631098773b55e128478cdb379c8394217684bd22974bb02b3911",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-007/CHE22-EXP-007_ECLN-1cf56fef1ba4_Fig1A_CTRL_d50_fruit01_inspection.png"
+    },
+    "CHE22-EXP-007_ECLN-563e95db658a_Fig1A_CTRL_d55_fruit01": {
+      "status": "reviewed",
+      "input_signature": "37c76f2b6df888ef1f4190e5eb874d96bb88b804704296fbd727a19867ecf039",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "ce02a00d179b5e3e7c0acc974ff77a35c2e8aafe9f91eea6c752b29f1e24db0f",
+      "valid_mask_sha256": "9974c3fe03ca4e7862420b362a98261628a55060408c4f939d7655c91a6166f7",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE22-EXP-007/CHE22-EXP-007_ECLN-563e95db658a_Fig1A_CTRL_d55_fruit01_inspection.png"
+    },
+    "CHE22-PDF-PEN_ECLN-115277774828_Fig1A_CTRL_d20_fruit01": {
+      "status": "excluded",
+      "input_signature": "45e7e50f0e048a43e86f56b2fc4639f342e537ca3bba4665b4eae9514089ffac",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution green fruit partly covered by a large calyx; boundary and skin cannot be separated reliably"
+    },
+    "CHE22-PDF-PEN_ECLN-8811add6cf67_Fig1A_CTRL_d30_fruit01": {
+      "status": "excluded",
+      "input_signature": "29d31b29a88d2a60301840d0a81b2b0041c0978a0ec044f4ab3822b7c3ff5a94",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution green fruit partly covered by a large calyx; boundary and skin cannot be separated reliably"
+    },
+    "CHE22-PDF-PEN_ECLN-ac529a6cd71f_Fig1A_CTRL_d40_fruit01": {
+      "status": "excluded",
+      "input_signature": "0c12fe6555e748ec9c81f3639e5ce5f208cbd07d8e898f01f0fe94111189cd91",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution green fruit partly covered by a large calyx; boundary and skin cannot be separated reliably"
+    },
+    "CHE22-PDF-PEN_ECLN-0ddb767eab7a_Fig1A_CTRL_d45_fruit01": {
+      "status": "excluded",
+      "input_signature": "b3286a16293861c41b41e839404f00b6a05435b7bb1d9ec193a6f7d444b0da04",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution green fruit partly covered by a large calyx; boundary and skin cannot be separated reliably"
+    },
+    "CHE22-PDF-PEN_ECLN-a5d2c5c03fa1_Fig1A_CTRL_d50_fruit01": {
+      "status": "excluded",
+      "input_signature": "c6fd516aeb8e695b4e99bf7d91d5d33a9e5ff9a1fa86660dc0acf14404a38f00",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution green fruit partly covered by a large calyx; boundary and skin cannot be separated reliably"
+    },
+    "CHE22-PDF-PEN_ECLN-cc0f9e15e0c8_Fig1A_CTRL_d55_fruit01": {
+      "status": "excluded",
+      "input_signature": "10cc0747238fcdcdf1cd9962027afa17be7d2755e6124ef0a3a3a4db189ccf80",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution green fruit partly covered by a large calyx; boundary and skin cannot be separated reliably"
+    },
+    "CHE22-PDF-PER_ECLN-0a5f2f81fe16_Fig1A_CTRL_d20_fruit01": {
+      "status": "excluded",
+      "input_signature": "da47e1f8357e4d3a3a7b25122f5a74b12e6b1362b566a05bf07e4ddd1929ff43",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution fruit edge and overlapping calyx do not support a consistent complete visible-body boundary"
+    },
+    "CHE22-PDF-PER_ECLN-2e0ef020461b_Fig1A_CTRL_d30_fruit01": {
+      "status": "excluded",
+      "input_signature": "467f9ef19ca2e823bc5d292df7cad997009300531dd6c4bfa921d848d8331542",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Large calyx crosses a low-resolution fruit; insufficient unambiguous central skin"
+    },
+    "CHE22-PDF-PER_ECLN-305a073f3e1a_Fig1A_CTRL_d40_fruit01": {
+      "status": "excluded",
+      "input_signature": "58d76560dfbabace6e8bd73d9a015471ae38d1cb7305c9b87bc96167ab34c09f",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Large calyx crosses a low-resolution fruit; insufficient unambiguous central skin"
+    },
+    "CHE22-PDF-PER_ECLN-44899cb84f50_Fig1A_CTRL_d45_fruit01": {
+      "status": "excluded",
+      "input_signature": "e44999dff62c897bee064b246dfd48f3efcafe1a6ca3fd1ebfd837b128f2af26",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution fruit edge and overlapping calyx do not support a consistent complete visible-body boundary"
+    },
+    "CHE22-PDF-PER_ECLN-4e1c74ed238d_Fig1A_CTRL_d50_fruit01": {
+      "status": "excluded",
+      "input_signature": "5bdeb539772ec42c00f36cfbe6aed48f4ba6176d817935faa9ceaee39fa9bea7",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Large calyx crosses a low-resolution fruit; insufficient unambiguous central skin"
+    },
+    "CHE22-PDF-PER_ECLN-5ec9476ec2b5_Fig1A_CTRL_d55_fruit01": {
+      "status": "excluded",
+      "input_signature": "28b67130d2e13bd82eb52e720502cd4ac8c18b6b5524517bc2d84e6db8d9fd97",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Low-resolution fruit edge and overlapping calyx do not support a consistent complete visible-body boundary"
+    },
+    "MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit01": {
+      "status": "reviewed",
+      "input_signature": "87b569ea393e2f15367f5c02d478d2388411722b6a27baa62d247f8191d26bc6",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "629f4559246e549ed75695cd075fe787f5a98ce9d82f61228f224ebc098668c8",
+      "valid_mask_sha256": "47d80af9ffacefc481a0f238a9428fb4c6d1d4ab6a56cbafbfb655855749e0b3",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit01_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit02": {
+      "status": "reviewed",
+      "input_signature": "4c16b4a7f8bdb98dc832e568b26ecb0fece52b89b7329c6973c6a225a608e3fc",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "2836cce8ab71522d7f911e67e9ef88b6e054ed1d9ad47d71bf60b1b6737f5d26",
+      "valid_mask_sha256": "a9d86ad9b79f75fb81976900790b0a4984ab3495b4f9b8ce7f31324d87d55b0b",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit02_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit03": {
+      "status": "reviewed",
+      "input_signature": "af9220300414f4bb0f1ef24aff9eb7eeefc2ae216ba609431ce01af59246a7d9",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "1ae7e92469048d2f798e7cd055e9f8cf7a7e4eb13fb28306b2f88b07b2228005",
+      "valid_mask_sha256": "0130591944177516c9096e2881e9ac589304846f9f220616d9f47ea7c21029d2",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit03_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit04": {
+      "status": "reviewed",
+      "input_signature": "00eed7b8f9d4a6c980bafc65459fb87b2de40123a9916bdf2a0d28a997efc82f",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "86ce471485960690b99b5ea3d2307fe2509e84af0915d2d7721b673d45318485",
+      "valid_mask_sha256": "1bee9b69a4296c58316a685279333790497b0f22022e5d0b8c38fd481051e55b",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit04_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit05": {
+      "status": "reviewed",
+      "input_signature": "bd36b7cfed1a24a54765f4f5b75ad0187c38f6ba90ada64911f2eea8841ceda3",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "4ce546c35c0b944843f46597b6dab891158d92d5522194342a9f4dac01f606a1",
+      "valid_mask_sha256": "331d466f88b77b6c5904c5c46562e671a0d79129feabda4935bdcac68414fbe8",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit05_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit06": {
+      "status": "reviewed",
+      "input_signature": "ebaa5b7ed844d274eeb8ebd24baa5e44d0a46d602393ed959d406ab5574206ad",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "131985580f02420398483f271fef87ff002552024abbaf003a1a03426ce00f88",
+      "valid_mask_sha256": "b80b08a14af1027eecff4436501d9bc1b60d3cf85df9a253e499ae13fd9fd1d9",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-961b2a174fe9_Fig1A_CTRL_d07_fruit06_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit01": {
+      "status": "reviewed",
+      "input_signature": "af7ad0499ebd1d29a529d45de1a8efaf4f2d4c1f8206211d9729f21a6ece1fb2",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "78c6c4de22a1e9f0167134b2bf9c75fb2e5a4f5c0a93935a075f2d1e35287ec4",
+      "valid_mask_sha256": "aaa93b5a46014be9f6292999abd75f2d951b312b39e05c9a02a607acd118d3f0",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit01_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit02": {
+      "status": "reviewed",
+      "input_signature": "c2fe9e6808845ce0951ace53193fbbfd0e7534cdf575d0670a31a8351e6a27ba",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "aff9e0f1873a1663373f7564ff794ae273f80a325f94bf7dbe748f50ea6c5608",
+      "valid_mask_sha256": "f89185f453134a3df39677927baaf942abf38f344420b1a1e3e1bf356b8355c4",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit02_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit03": {
+      "status": "reviewed",
+      "input_signature": "2f5d19c706452b440c2a18ed8468d70d84b3562da9135f701adbb54fd332e3ba",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "ec3183f6d4dd8c66c6546d81bd6395d4084b00ee46a8c048c78c815fdb053ffe",
+      "valid_mask_sha256": "4518c60e4aae1bb7ee61804624da343d8240c7d0ae554d215d5532a15bf1d041",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit03_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit04": {
+      "status": "excluded",
+      "input_signature": "7bb6b12464809c033a005ff7948d34dad57e486c1a3c5da60fb42b4bc872140e",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Foreground refinement selected an interior color patch rather than the complete visible fruit"
+    },
+    "MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit05": {
+      "status": "reviewed",
+      "input_signature": "873a1d8d11b875659f6313c58fe35e3c48857134f6c6a0bfbdb0604e5e2a8b18",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "6135175e12f9592e6fe9a6531b682c9f4146f0f975e8ab5d5277903f48e6d284",
+      "valid_mask_sha256": "9acc8a6b2abb1e8a0c1dfdc5131fa37c9870bd77fdff33b33d7115eaf74c84ed",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit05_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-e886561e72e9_Fig1A_CTRL_d14_fruit06": {
+      "status": "excluded",
+      "input_signature": "67669ccc23b63fe6409972eb29b55e1642c0cd1ae3929708e7c753030aeb2446",
+      "reviewed_at_utc": "2026-10-26T00:14:30.196959+00:00",
+      "decision": "Foreground refinement selected an interior color patch rather than the complete visible fruit"
+    },
+    "MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit01": {
+      "status": "reviewed",
+      "input_signature": "5afd0914401d0d194528f591ea2e0a8ef863c5fd4164095646822ccb4fd1d870",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "774d4f23c27920b566f81d0e3b7db4cc0d6835aead12d8f61acd9b0861aeed90",
+      "valid_mask_sha256": "d0396e455fcee8729f92d250d9127a06b1db164d47aaed6396a9c09639c3806b",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit01_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit02": {
+      "status": "reviewed",
+      "input_signature": "5a2ed9d689f5f7be835505e213622b5760aab0a33b090538e8112e7a1e0a4d65",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "ce70a5f3b8562be0a6446964894c5d0c7a6eac3ad4f9b68ca6f5e8c1f4be28d2",
+      "valid_mask_sha256": "66acf9be4bcfc1227087709417db02e95dfff22aedaa7896bcbbbd92f8970e29",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit02_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit03": {
+      "status": "reviewed",
+      "input_signature": "482d0d0729d6f549d832fa552f518be0f7778c662f8fa0b445f5a2e4ee26ad3a",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "6c9446a50f836092b8b6c71f5e65a93fda3eb8495803bdbf80d135e8b5199a61",
+      "valid_mask_sha256": "d34d9cac8265bad2161c76dc273d919eea0972c1d56615c4fadb4d0139febe6c",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit03_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit04": {
+      "status": "reviewed",
+      "input_signature": "1911d20d5938abf1fedeb764517bbfc500513d5a91eb8e8160bb2c6b7cbc6b27",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "d49a28c286b4b581ac9e686832f22228d6e91c2d523c437e467b46d28f8a2c47",
+      "valid_mask_sha256": "1470aeb5498699c5f50bd1bae8a2415bd911ba9e558bae99de53bdf0cc358f5d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit04_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit05": {
+      "status": "reviewed",
+      "input_signature": "3957bf3c5c11603dae3cc3425ade00858e1c5340979fcdc3902e8dabff9b1790",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "9b066ccda23042991de64a05e21b807d49cc7f5c05615e84892cf65af86f324a",
+      "valid_mask_sha256": "e1e007293ea10ab6b49255cbde76f7e038630ce5adc8044960030faaf52f9d3f",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit05_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit06": {
+      "status": "reviewed",
+      "input_signature": "1d4dd7d1d953802407698bf4e733140c08b39a4f401052cb6cf9bfc8659e29d8",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "48d0417feda288c65ac340992d87df74100a05cfd347f03e284abdbc4809eef5",
+      "valid_mask_sha256": "6035a779735d816330a76c9779f263237792da046d5176aaabbfebf7a9886854",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-0d02902e83b4_Fig1A_CTRL_d21_fruit06_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit01": {
+      "status": "reviewed",
+      "input_signature": "c316616d5dbcf2b7c3667d06510b01e44c5f2223c8d9c7faa74aa7ca534cc898",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "a53fb94f5ace95369258cef4aecc061b8f3a7aa674deb649add4e9fa94e6a435",
+      "valid_mask_sha256": "faf3977e77b5489ed8ba572614016cfbc6462baab79ed0170a8fdf400759450d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit01_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit02": {
+      "status": "excluded",
+      "input_signature": "b1cdd2dda7d8f695ffc49b1f808c44c99b684f33b6d0ef75e857a41c75e52aea",
+      "reviewed_at_utc": "2026-10-26T00:14:30.214125+00:00",
+      "decision": "Foreground refinement selected an interior color patch rather than the complete visible fruit"
+    },
+    "MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit03": {
+      "status": "reviewed",
+      "input_signature": "92a1a8d985619c405843d6532a8179c77fc199ce367e7e7bc70c8630653ff49b",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "f1dc0b3cbbb714de23045818081fdd3a46fb990eede17d43a0198746f4a5fc41",
+      "valid_mask_sha256": "f9011a33f4d30a9d5c44f7bd47a35ffd12705263f494f557c21a923c6fba3f1a",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit03_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit04": {
+      "status": "reviewed",
+      "input_signature": "0ee88431ab3f6ad3b3f3a1ce9c93f3afd3111c5c9db35cb5cda2295f2a5b145e",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "ecbe7c865211b09cf4df81a86299161c07ae8c29519a00d5a623dcdcb415497c",
+      "valid_mask_sha256": "cb039133fe03bae6af1407d155847eb8c3265364d8ea77226684063ecf495ea7",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit04_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit05": {
+      "status": "reviewed",
+      "input_signature": "0fc2b26bc0701bf084ae165116586a9f7193630cdb5be19372f1fa5560c89976",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "69ab82c6074113e09a5afaf5b1b543ac366631307f2b72d9f0c2dee1376d5106",
+      "valid_mask_sha256": "8143ef705a1359e295a800a5e3a88f3486788efeafa504e50275931d442997bd",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit05_inspection.png"
+    },
+    "MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit06": {
+      "status": "reviewed",
+      "input_signature": "0fcd9a168e5dece73cf036ac932dd9f5ef6df1019d76fae5f10199b724b84b95",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "dbc8e21cfb29bf50aca2e730a64ac7a5408493de8956709f8b62c27a21cc4b80",
+      "valid_mask_sha256": "b8edd67a861a7232c18ad5da2d82cf4736d913e42319c946adfb8313fa058718",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/MIT23-PDF-20C-control/MIT23-PDF-20C-control_ECLN-246d51245719_Fig1A_CTRL_d28_fruit06_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-3c28fb1e760d_Fig5control_CTRL_d00_fruit01": {
+      "status": "reviewed",
+      "input_signature": "03de3abba80cbe975eb9357ca4336031c3b7956d45864741414f46937fa26ff4",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "ea0041d64a773636812ded95311da39a4990b5ad092f6ed1941e558059cb42f4",
+      "valid_mask_sha256": "444f61fdd6bee24de2b6f2adbfe12ee0a3b338b3701d83f7a6e811ff4aa6095d",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-3c28fb1e760d_Fig5control_CTRL_d00_fruit01_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-3c28fb1e760d_Fig5control_CTRL_d00_fruit02": {
+      "status": "reviewed",
+      "input_signature": "72a1bb5ebb76ea46f0757874240e877bb23bc8cd738bd05380ef92aa8fe1ae3e",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "e9bae612966e478aabe822df9666d8e4a1309c4e9ffd056a2fab85e3291b60c0",
+      "valid_mask_sha256": "d786755e6482fad0ac2ebaf12356bc330ea43fee62fcef109ef1c38b15932ae1",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-3c28fb1e760d_Fig5control_CTRL_d00_fruit02_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-1a6a498309e0_Fig5control_CTRL_d03_fruit01": {
+      "status": "reviewed",
+      "input_signature": "0688b7e44717647ddc986456d884ace695dd450e71ed7e7e9291a59b3d7d13df",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "3f32eada05539483cb90da2985622408f680bbc6ca0b58f29457795798ce433a",
+      "valid_mask_sha256": "b0e4f00b5cfc7edfa7321ee2cf8c0f545d5141e2da38c644b7ce9107d6c97ce3",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-1a6a498309e0_Fig5control_CTRL_d03_fruit01_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-1a6a498309e0_Fig5control_CTRL_d03_fruit02": {
+      "status": "reviewed",
+      "input_signature": "91bfd83f2340d4ff0c0264bfe20e1ed06f6092bec51b1b2866f4a4dab3b78c23",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "a919a2862f6b92e862f556edf802cf41d0396eaefb3fc28ec62a9aadae365e54",
+      "valid_mask_sha256": "fafa62db7177d78c9acf9fee2c2dc0654cd5f29428f1336dcfb888c799731da2",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-1a6a498309e0_Fig5control_CTRL_d03_fruit02_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-48f2658e6e52_Fig5control_CTRL_d06_fruit01": {
+      "status": "reviewed",
+      "input_signature": "20d7b697a0aaaeb6e3a0add5db3f35c8d284f54237301498083dfa16e11e7704",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "362c2032c3c35727b4794ab1e6244e8255ede6fe6eee834acb34bdf4a4256f45",
+      "valid_mask_sha256": "44dedaea1018a2f94fae5580e2f74961a2d419bafd66e45cad0dcda77207e40e",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-48f2658e6e52_Fig5control_CTRL_d06_fruit01_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-48f2658e6e52_Fig5control_CTRL_d06_fruit02": {
+      "status": "reviewed",
+      "input_signature": "88906873eb80ba6af849d326f8c558a9bf3c32fef1a6e22f5858ab45f92d2b0a",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "fb7ef57142dec511610474aaffac150dd6693ef0690574b25045c650696ed9f6",
+      "valid_mask_sha256": "b7cb8fa9d9ee20f9907aedcd64dd5f22e1ea166200f207ed76e775a33f793d18",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-48f2658e6e52_Fig5control_CTRL_d06_fruit02_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-ef24fc557ab4_Fig5control_CTRL_d09_fruit01": {
+      "status": "reviewed",
+      "input_signature": "26848ba59588a3000db243030b84d7612bd65d60e29b9dcf1a59eb5714e58b72",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "3c9c129b433aeeaa1f936eb3c39ef00c6f334558c3e9b80215afab7a0121c787",
+      "valid_mask_sha256": "d6bcd4c6bef50b3447144c53e5df31486de79f8a64bfcfb03152f50325ba1eba",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-ef24fc557ab4_Fig5control_CTRL_d09_fruit01_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-ef24fc557ab4_Fig5control_CTRL_d09_fruit02": {
+      "status": "excluded",
+      "input_signature": "554000fed0123a79ed227bf4cfaabf4314cdfdffbd536107acbcc9d61198d1fb",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Fruit boundary touches the crop edge; enlarge or review the crop",
+      "body_mask_sha256": "fd1bd4e88101af40da427c57211c552ec431ce4148df357d9f22bcd77c2887c3",
+      "valid_mask_sha256": "39693344b3b49ca912fd3659c2fdea23e73184b5e46fced9f92b678fc11a9ee1",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-ef24fc557ab4_Fig5control_CTRL_d09_fruit02_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-0c4c37dd4036_Fig5control_CTRL_d12_fruit01": {
+      "status": "reviewed",
+      "input_signature": "d38cb5c80b75b48da0b60133c27a7206ef6479f5a32d96d4fed827e19659dcb5",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "6a6f1c7e97ab7d1fe6bdb08522f689f50e48623e9af10599628930da1fd002f4",
+      "valid_mask_sha256": "a68240e687ae75daf39b1c2899c0b8abae9fe438728520c5aebba98f8effffbd",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-0c4c37dd4036_Fig5control_CTRL_d12_fruit01_inspection.png"
+    },
+    "SAL23-PDF-open-control_ECLN-0c4c37dd4036_Fig5control_CTRL_d12_fruit02": {
+      "status": "reviewed",
+      "input_signature": "da1d13aedbf4d9ae0416078acfafa4d05b1c90d89f72e9f3cd99354354181488",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "453d340c5119a2f789e0ad66a5d5d02527210d2d42e44db9538ef1332eadbecd",
+      "valid_mask_sha256": "0704b64464554f3b333127fa430ab53a0555bb1cd274a3238b54a4fb6ec777cc",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/SAL23-PDF-open-control/SAL23-PDF-open-control_ECLN-0c4c37dd4036_Fig5control_CTRL_d12_fruit02_inspection.png"
+    },
+    "CHE17-PDF-I01-control_ECLN-594e8c9e2a8a_Fig2a_CTRL_d00_fruit01": {
+      "status": "reviewed",
+      "input_signature": "0f46c9e465145bb3ada8167e2948eeb2da314197f33dc0975dc4bde34b7f070b",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "478615ec08482ef9dd52068a286a514177977bd18b352f6b7f815ef608e4ccd6",
+      "valid_mask_sha256": "2da49a7b1961592d3b5cf9c600dc15989c8c62b76d8d919c8546cb86d2cc640a",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE17-PDF-I01-control/CHE17-PDF-I01-control_ECLN-594e8c9e2a8a_Fig2a_CTRL_d00_fruit01_inspection.png"
+    },
+    "CHE17-PDF-I01-control_ECLN-869534b10e9d_Fig2a_CTRL_d03_fruit01": {
+      "status": "excluded",
+      "input_signature": "bc9140e4fee4e4dd2058d6334182a31256a52faa994a2b7d90633d05477dab56",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Fruit boundary touches the crop edge; enlarge or review the crop",
+      "body_mask_sha256": "304ed4bf6a62570c8b37a7171a624047bf925f2238150d40087b3746cc629e1f",
+      "valid_mask_sha256": "50ccaa1880b0df412b52296fafb340e4e3d9368dbb48b7c470613fcf02c6a25e",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE17-PDF-I01-control/CHE17-PDF-I01-control_ECLN-869534b10e9d_Fig2a_CTRL_d03_fruit01_inspection.png"
+    },
+    "CHE17-PDF-I01-control_ECLN-ed10b1a88dfc_Fig2a_CTRL_d05_fruit01": {
+      "status": "excluded",
+      "input_signature": "4271f7f2ead47707d750b104198744611c0e269e1122791293b1f067664d7156",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Fruit boundary touches the crop edge; enlarge or review the crop",
+      "body_mask_sha256": "89f3d9a18039998f1233cbbd393ba60faee1caa5b507372645f738c5c52078f0",
+      "valid_mask_sha256": "70db01acb1954b349115d8ea4ac0bbacaeaa07c028df3d3821f72dcd2be69b00",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE17-PDF-I01-control/CHE17-PDF-I01-control_ECLN-ed10b1a88dfc_Fig2a_CTRL_d05_fruit01_inspection.png"
+    },
+    "CHE17-PDF-I01-control_ECLN-2833d700f24c_Fig2a_CTRL_d07_fruit01": {
+      "status": "excluded",
+      "input_signature": "faf7eb211911be6ffbfc08b3f598c831640719f9e7a21fac55558a59e6ba9fb6",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Fruit boundary touches the crop edge; enlarge or review the crop",
+      "body_mask_sha256": "a8370bda6a4a144037f4b4d715b780d1b46fedb78d04ae95e214fcef317001f8",
+      "valid_mask_sha256": "18a3e707a434991b1ca4fa9c242a6c05ead2b2647afe948faa57533e06564548",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE17-PDF-I01-control/CHE17-PDF-I01-control_ECLN-2833d700f24c_Fig2a_CTRL_d07_fruit01_inspection.png"
+    },
+    "CHE17-PDF-I01-control_ECLN-462a729d469f_Fig2a_CTRL_d09_fruit01": {
+      "status": "reviewed",
+      "input_signature": "dd398827dbdf0fdf7a58f3ff45382b2883a739ee239f5ae730b0558d82e2f046",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "33b79cd9f96a1ebaad864c3a0a2b2213671baf81555ed35b3b8ab3bd683cef2d",
+      "valid_mask_sha256": "6b8c4f0fe34daf3079ad96a8916858f72bab7ff6e9b50991bd08552ac0e07036",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/CHE17-PDF-I01-control/CHE17-PDF-I01-control_ECLN-462a729d469f_Fig2a_CTRL_d09_fruit01_inspection.png"
+    },
+    "APR25-PDF-I06-WT_ECLN-761af8b196ad_Fig1B_CTRL_d30_fruit01": {
+      "status": "reviewed",
+      "input_signature": "d4db24e76f995bd9f6ca10e5022723604d54761dea40250b4822299797a3b8f1",
+      "reviewed_at_utc": "2026-10-27",
+      "decision": "Rechecked original and boundary visually on 2026-10-27; body and sampled-pixel hashes unchanged. Photographic skin proxy only; obscured/blurred edges remain approximate.",
+      "body_mask_sha256": "bd85b21666c461cf9dcc731a1d41a50c8fb55dbe6e28f91162521be5de3d5d15",
+      "valid_mask_sha256": "96f83e21292031ebfc73977acc3c7da2cc68dd1d504508778b70ce08eaf414eb",
+      "visual_record": "results/image_detection/wt_research/reviewed_masks/APR25-PDF-I06-WT/APR25-PDF-I06-WT_ECLN-761af8b196ad_Fig1B_CTRL_d30_fruit01_inspection.png"
+    }
+  }
+}

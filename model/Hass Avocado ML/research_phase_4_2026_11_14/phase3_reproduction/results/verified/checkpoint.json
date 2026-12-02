@@ -1,0 +1,20 @@
+{
+  "current_method": "Gaussian 5% x8",
+  "completed_through": [
+    "temperature_holdout",
+    "temperature_20"
+  ],
+  "models_saved": 336,
+  "source_hashes": {
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\run_phase3.py": "afaecc8655aca8a0a36ae084fecc945c9663cb0a8398b5c724c4eefa4a912882",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_common.py": "fda687f1623fd3060ed1179ef7dfe4226fb151c5a4de5a998e991bb95c07415b",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_methods.py": "cf79f50a9a1a42b177c5d471a5ef15c305821c9ef8b167ea7580adebc5cf9ba8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\src\\fit_models.py": "fecd90d71563c51f52f0630c908caf80a2528bf32aa42cb20e4100febb9c5355",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\src\\common.py": "ac217bfb3cd7bf819b23b84611f2aadc15329ebc28af687d61a7e9300b786d79",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\src\\learners.py": "e6fd56c626e89f7ee56c7f719ad89b568356cbf37ad3baddf7f21cb00489b617",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\adapter.py": "b34372bc948a641c5ac62d44a36b3ff4ca5e861184a3f8172ad3f29940966fe6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\gaussian_kernel.py": "14e8a4d6b72e49725b1a1645e19a9d726d541d1d19f254d27a2efd962e5d4765"
+  },
+  "protocol_sha256": "37fc871cd55ad4506ddf2d3244c1ac45362e5d8662b0d94d494320ee94ac9996",
+  "unfinished": true
+}

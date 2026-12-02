@@ -1,0 +1,12 @@
+{
+  "protocol.json": "b40f98998264b40193e65c37cb92533a0bb94a171edf51ec9ee40b93b45c72ea",
+  "data.py": "3e53ef9cea254dbfcd486de8bd323a1ad220ae7fbaf222d9222ea2a478b85e2e",
+  "mech.py": "a3685363d3b452db246e59c4cac5d7b177b1d555170dcfebde9cf4c30da38654",
+  "ml.py": "70dfca9a2ccf5584f2693b104de7632e289f07b13ea9baa6c4a1c189ebe60c12",
+  "run.py": "116aeea67060a6b95f85e6c83368b11505a428f9c21836e1fc5e0a7cfb883865",
+  "results/spain_scores.csv": "16a611281313d7e88fe0d26f4671f9fa1588cd336c32a3b3fa26ea3f740aeee5",
+  "results/spain_mech_params.csv": "c0397fbecc926a8954851a1632fff21e8803ab84bd2df5ba0ce654d0317f0b27",
+  "results/calibration.json": "0e1eefb5eb63c4b69d8f2b610e4538591e39876c3b6c6ca94004453b40343ede",
+  "frozen_utc": "2026-11-30T07:46:21.481587+00:00",
+  "note": "Chile has not been loaded by any model before this freeze."
+}

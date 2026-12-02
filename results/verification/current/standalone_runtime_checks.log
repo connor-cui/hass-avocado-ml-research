@@ -1,0 +1,4 @@
+PASS: gaussian, Python 3.12.14, 10,000 rows; empty working directory
+PASS: tomato, Python 3.12.14, 10,000 rows; empty working directory
+PASS: avocado, Python 3.12.14, 10,000 rows; empty working directory
+PASS: local runtime comparisons saved to D:\Connor's_Drive\Codex_Editing\results\synthetic_data\final_refinement_20261021\runtime_comparison.json

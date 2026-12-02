@@ -1,0 +1,21 @@
+Draft for review
+To: Dr. Sunny George Gwanpua <s.gwanpua@massey.ac.nz> (address printed in the 2018 paper)
+If that address is no longer active, contact co-author Prof. Andrew East at A.R.East@massey.ac.nz via his current Massey University profile.
+Subject: Request for data from your 2018 Hass avocado ethylene study
+
+Dear Dr. Gwanpua,
+
+I am working to reproduce the Hass avocado model in your paper with Zhiqing Qian and Andrew East, “Modelling ethylene regulated changes in ‘Hass’ avocado quality” (doi:10.1016/j.postharvbio.2017.10.002). I am also planning a separate study to test whether measurements taken before storage help predict later ethylene efflux.
+
+My first priority is the original chamber outlet ethylene record for treatment 7 in Figure 2, the 5 °C air treatment with inlet ethylene below 0.05 µL/L. Would you be willing to share the measured outlet concentrations from barrel assignment through storage day 25, with their timestamps, units and any notes on missing or below-limit readings?
+
+If available, I would also appreciate the numerical outlet records for the other barrels in Figures 2 and 8A, and the fruit-level jar-assay records behind Figures 3 and 8B. The barrel and fruit keys, assay timing and temperature, fruit mass, jar headspace, and calibration or uncertainty notes would help me match the published points and reproduce the efflux calculation.
+
+For the starting-maturity study, it would help to know whether any pre-dose ethylene, firmness, skin color, dry matter or mass measurements can be linked to the later fruit or barrel records. Harvest, transport and storage records, or details of comparable runs from other harvests, would also be valuable if they exist.
+
+An existing spreadsheet, instrument export, data dictionary or link to an archive would be welcome. Partial records would still help, especially the treatment 7 outlet log. I will cite the study and follow any terms you specify for reuse or sharing. If another person keeps the records, I would appreciate being pointed in their direction.
+
+Thank you for considering the request.
+
+Best regards,
+[Your name]

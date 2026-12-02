@@ -1,0 +1,12 @@
+{
+  "run": "final",
+  "figures": [
+    "augmentation_control.png",
+    "early_initialization.png",
+    "model_comparison.png",
+    "replay_curves.png",
+    "temperature_transfer.png"
+  ],
+  "data_source": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\results\\final\\predictions.csv",
+  "count": 5
+}

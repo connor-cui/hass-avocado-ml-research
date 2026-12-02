@@ -1,0 +1,8 @@
+{
+  "task": "protocol",
+  "model": "M0",
+  "rows": [
+    {"barrel": "example-query-only", "observation_id": "example-day-3", "storage_day": 3, "temperature_C": 10, "assay_temperature_C": 10, "inlet_numeric_uL_L": 1, "time_origin": "Days in storage"},
+    {"barrel": "example-query-only", "observation_id": "example-day-7", "storage_day": 7, "temperature_C": 10, "assay_temperature_C": 10, "inlet_numeric_uL_L": 1, "time_origin": "Days in storage"}
+  ]
+}

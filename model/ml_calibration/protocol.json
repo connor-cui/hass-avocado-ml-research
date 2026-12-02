@@ -1,0 +1,148 @@
+{
+  "title": "ML-assisted Bayesian calibration of the transferred Gwanpua ripening model across wild-type tomatoes",
+  "written": "2026-11-25, before any held-out score was computed",
+  "question": [
+    "Q1 (process): can a neural emulator of the unchanged ODE make full Bayesian calibration fast and reliable enough to run inside every validation fold, with the exact ODE still producing every reported prediction?",
+    "Q2 (all wild type vs one type): for a tomato series the model has not seen, does information from the other wild-type tomato series (complete or partial pooling) predict its later ethylene readings better than calibrating on that one series alone?"
+  ],
+  "data": {
+    "primary": "scripts/ethylene_dataset.py task_view('wt_tomato'): 27 audited readings, 4 publications, one series each (Ailsa Craig 24 C, cherry control 25 C, Micro-Tom 20 C, Rojito 20 C).",
+    "supplement": "Five Ustun et al. (2022) cultivars from one paper, storage temperature ASSUMED 20 C (WT_synthetic_data_Claude/code/ustun_supplement.py). Secondary analysis only; never mixed into the primary score.",
+    "cherry_note": "The audited cherry curve is [0,1,11,28,8]; the protected notebook keeps the legacy [0,1,11,29,10]. This study uses the audited master values and does not edit the notebook.",
+    "synthetic_rows_as_data": "never; simulator runs train only the emulator, which approximates the ODE, and are never scored or treated as fruit"
+  },
+  "mechanism": {
+    "equations": "model/ethylene_model_core.py fruit_model (Gwanpua Eqs. 1, 2, 8-10) unchanged; Arrhenius Eq. 11 with avocado activation energies (transferred assumption)",
+    "fitted": [
+      "log_Vmax_C2H4",
+      "log_kdiff_ref",
+      "log_kclim_ref",
+      "logit_fclim_0"
+    ],
+    "fixed": "Km values, activation energies, hue terms and kEHue_ref at the existing cherry fit; ethylene only",
+    "initial_condition": "first reading of each series converted to gas release (positive cherry seed when zero); time measured from the first reading"
+  },
+  "parameter_box": {
+    "low": [
+      -5.0,
+      -4.0,
+      -4.0,
+      -8.0
+    ],
+    "high": [
+      2.5,
+      2.5,
+      1.5,
+      6.0
+    ],
+    "temperature_C": [
+      18.0,
+      26.0
+    ],
+    "log10_initial_efflux": [
+      -4.8,
+      -1.0
+    ]
+  },
+  "likelihood": {
+    "form": "Gaussian on log(y + c), one shared noise SD sigma",
+    "log_offset_uL_kg_h": 0.1,
+    "sigma_prior": "HalfNormal(0.5)"
+  },
+  "priors": {
+    "flat_prior_sd": 2.0,
+    "flat_prior": "independent Normal(avocado-start centre, 2.0) on each transformed parameter, truncated to the box",
+    "hierarchical": "q_s ~ Normal(mu, diag(tau^2)); mu ~ flat prior; tau_d ~ HalfNormal(1.0)",
+    "tau_prior_sensitivity": [
+      0.5,
+      2.0
+    ]
+  },
+  "models": {
+    "single": "one series alone, flat prior (the 'one specific type' calibration)",
+    "pooled": "complete pooling: one parameter vector for every series",
+    "hierarchical": "partial pooling across series",
+    "gp": "pure ML baseline: Gaussian-process regression on (days since first reading, temperature, log first reading) in log(y + c), ARD RBF kernel plus noise, hyperparameters by marginal likelihood on training rows",
+    "persistence": "naive baseline: last observed reading carried forward"
+  },
+  "validation": {
+    "unit": "series (= publication in the primary set); leave-one-series-out, all readings of the held-out series hidden except its first k",
+    "k_values": [
+      1,
+      2,
+      3
+    ],
+    "k_meaning": "k = 1 uses only the first reading (initial condition); k = 2 or 3 also conditions on the next readings",
+    "scored_points": "every held-out reading after the first k",
+    "metric_primary": "mean absolute error of log(y + c) over scored points, averaged per series (equal series weight)",
+    "metrics_secondary": [
+      "MAE in uL/kg/h",
+      "80% posterior-predictive interval coverage",
+      "interval score"
+    ],
+    "within_series": "leave-one-reading-out (interpolation) for single vs hierarchical, all series",
+    "confirmatory_comparisons": [
+      "hierarchical vs single at k = 2 and k = 3",
+      "hierarchical vs pooled at k = 2 and k = 3"
+    ],
+    "statistics": "per-series paired differences and sign counts only; with 4 series the smallest one-sided exact sign-flip p is 1/16, so no significance is claimed",
+    "practical_margin_log_units": 0.1
+  },
+  "emulator": {
+    "architecture": "MLP 6 -> 256 -> 256 -> 256 -> grid, tanh, Adam, inputs standardized",
+    "inputs": [
+      "4 transformed parameters",
+      "temperature_C",
+      "log10 initial efflux"
+    ],
+    "output": "log(y + c) on days 0..28 every 0.25 d, capped at log(300 + c)",
+    "grid_step_days": 0.25,
+    "grid_max_days": 28.0,
+    "training_runs": 60000,
+    "validation_runs": 5000,
+    "seed": 20261125,
+    "acceptance": "held-out RMSE < 0.05 log units over curves whose peak is <= 60 uL/kg/h, and importance-sampling efficiency >= 0.10 when emulator posteriors are reweighted by the exact ODE likelihood; otherwise report the failure",
+    "use": "MCMC likelihood only; every reported prediction re-simulates posterior draws with the exact ODE"
+  },
+  "mcmc": {
+    "sampler": "affine-invariant ensemble (stretch move)",
+    "walkers_per_dimension": 4,
+    "min_walkers": 48,
+    "steps": 6000,
+    "burn_in": 3000,
+    "posterior_draws_for_prediction": 400,
+    "convergence_report": "split R-hat over walker halves and acceptance fraction",
+    "gibbs_iterations": 60000,
+    "gibbs_burn_in": 15000,
+    "thin": 10,
+    "chains": 4,
+    "chain_start_jitter": 0.3,
+    "rhat_target": 1.05
+  },
+  "amendments": [
+    {
+      "number": 1,
+      "date": "2026-11-25",
+      "change": "Calibration sampler changed from the affine-invariant ensemble to adaptive Metropolis-within-Gibbs with 4 chains (exact conjugate draws for mu, non-centred interweaving moves for mu and tau), 50,000 iterations after testing showed long ridges in single-series posteriors (fclim_0 against kclim).",
+      "reason": "A pipeline dry run, using a throwaway low-accuracy emulator and 600 steps, gave split R-hat up to 3.8 for the 25-dimensional hierarchical model: stretch moves mix poorly in hierarchical funnels. The dry run produced scores for one fold (cherry, k = 3); they were from an emulator that was then discarded, and no model, prior, metric or fold was changed in response. The ensemble sampler stays in bayes.py and in the parity check. Final sampler settings (per-chain adaptive covariance with Robbins-Monro scaling to 25% acceptance, a learned correlated population move, 60,000 iterations) were chosen only from R-hat on full-data and k = 3 cherry convergence tests, never from held-out scores; 50,000 iterations gave R-hat 1.053, so 60,000 was set."
+    },
+    {
+      "number": 2,
+      "date": "2026-11-25",
+      "change": "Emulator v1 (60,000 uniform runs, 400 epochs) FAILED the preregistered accuracy criterion: RMSE 0.086 log units on curves with peak <= 60 uL/kg/h (threshold 0.05; artifacts/emulator_v1_validation.json). v2 warm-starts from v1 and trains 150 more epochs (float32, batch 512) on 167,552 runs: every run of 300,000 whose peak lies in 0.3-100 uL/kg/h plus a random 15% of the rest. v2 passes on the same 5,000-run validation set: RMSE 0.042, 95th-percentile error 0.057, about 590x faster than the ODE.",
+      "reason": "The physiological range comes from the magnitude of tomato ethylene production in the literature, not from held-out readings. The emulator still only approximates the ODE: every posterior is reweighted by the exact ODE and every prediction is an exact ODE solve, which also covers its rare large errors (maximum 2.5 log units)."
+    },
+    {
+      "number": 3,
+      "date": "2026-11-25",
+      "change": "Convergence rerun rule: any fit with split R-hat > 1.05 or exact-ODE importance efficiency < 0.10 is rerun once with 150,000 iterations (burn-in 30,000, thin 25) and a new seed; the rerun replaces the original rows. Fits still failing after the rerun are kept and flagged in every table.",
+      "reason": "In the first leave-one-series-out run, 20 of 52 fits had R-hat above 1.05 (maximum 1.34) and one had efficiency 0.099. This rule was written after reading only the diagnostics file and before any held-out score was opened. Fits are selected only by their diagnostics."
+    },
+    {
+      "number": 4,
+      "date": "2026-12-01",
+      "change": "Fresh end-to-end evaluation on the final code (AGENTS.md: a fresh evaluation is required when evaluation code changes). The amendment-3 rule (rerun once at 150,000 iterations, seed + 5000; still-failing fits kept and flagged) is applied inside every calibration in every stage (LOSO, LORO, full-data, supplement), not only LOSO/LORO. Added parity of the Gibbs sampler actually used (emulator vs exact ODE, same seed and settings) and a unit test that Gibbs and ensemble samplers agree. Fixed analyze.py reading its own all_diagnostics.csv (double counting). Tables flag non-converged fits and report a converged-only sensitivity analysis. Protocol and code are hashed before the run (results/prerun_hashes.json).",
+      "reason": "Independent adversarial review (2026-12-01) found: the rerun rule was not applied to full-data and supplement fits (undisclosed deviation); LOSO had run on earlier code than later stages (sampler start-point fix and diagnostics fix of 30 Nov); the diagnostics summary double-counted fits (reported 215/37 instead of 112/20); the headline k=2 effect depended on one fit with exact-ODE ESS 4.4/1200; parity had used the ensemble rather than the Gibbs sampler; no pre-score hash of the protocol existed. Previous results are archived unchanged in results_superseded_20261201/ and both are reported. No model, prior, metric, fold or seed rule was changed."
+    }
+  ]
+}

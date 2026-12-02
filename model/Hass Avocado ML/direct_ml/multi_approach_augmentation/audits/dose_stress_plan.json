@@ -1,0 +1,12 @@
+{
+  "role": "Exploratory coverage stress, separate from all primary model selection",
+  "recorded_before_execution": true,
+  "holdouts": ["all nominal inlet 1 uL/L barrels", "all nominal inlet 10 uL/L barrels"],
+  "settings": {"ridge_alpha": 10, "GP_length": 1.6, "GP_noise": 0.2},
+  "shape_amplitude_penalty": 10,
+  "methods": {"protocol": ["Real only", "Gaussian 5% x8", "Timing"], "replay": ["Real only", "Gaussian 5% x8", "Mechanistic"]},
+  "tuning": "None; frozen settings isolate coverage stress with only two or three training groups.",
+  "known_limit": "One training dose cannot identify a dose-response relationship; T08 also has an unseen temperature.",
+  "reported_metric": "Original physical-unit equal-barrel MAE, with per-dose and per-barrel errors retained.",
+  "forbidden": ["change primary settings from these outer errors", "augment any held-out row", "use hidden test scales"]
+}

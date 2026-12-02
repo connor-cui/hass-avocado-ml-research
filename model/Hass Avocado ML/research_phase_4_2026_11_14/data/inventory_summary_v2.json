@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-11-14T06:15:39.277970+00:00",
+  "files": 3284,
+  "rows_by_artifact_role": {
+    "derived/intermediate": 190665,
+    "metadata/configuration": 0,
+    "predictions": 221368,
+    "real-source or derived view": 23035,
+    "synthetic/simulation/copy": 636164,
+    "unverified array export": 397491,
+    "unverified table": 437417
+  },
+  "audited_hass_source_rows": 140,
+  "audited_source_categories": {
+    "Gwanpua Figure 3": 55,
+    "Gwanpua Figure 8B": 10,
+    "Eaks 1983 native source": 69,
+    "Mena-Chacón et al. (2025) — Table 1 harvest/DM×T": 6
+  },
+  "primary_real_rows": 30,
+  "primary_groups": [
+    "T02",
+    "T03",
+    "T05",
+    "T06",
+    "T08"
+  ],
+  "all_figure3_protocol_rows": 55,
+  "all_figure3_groups": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09"
+  ],
+  "qualified_conditional_replay": {
+    "assumption_low": 19,
+    "assumption_high": 19
+  },
+  "original_primary_harvests": [
+    "2017-01-09 NZ shared harvest"
+  ],
+  "synthetic_labeled_file_rows": 636164,
+  "synthetic_labeled_content_unique_file_rows": 309002,
+  "synthetic_labeled_exact_duplicate_file_rows": 327162,
+  "synthetic_explicit_parent_rows": 257228,
+  "hass_directory_synthetic_labeled_file_rows": 149228,
+  "wt_directory_synthetic_labeled_file_rows": 229351,
+  "inventory_errors": [],
+  "verified_inputs": {
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\source_check_results.json": "bf4c3e887cfa02a3d6836c447314cd63ac83605d4f25deef529899786b1959b5",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\live_snapshot.json": "f5a24412d0131ab077229acd11a9e93c4221ab3f47bc5d7662105c4973af41ca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\baseline\\Model_Final.ipynb": "f6d3b8425a59a7c7136ab9463bf850b5982909e1a64fc04451111c69cf4efe73",
+    "D:\\Connor's_Drive\\Codex_Editing\\papers\\ethylene_modeling\\Gwanpua_2018_Hass_Ethylene_Model.pdf": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\Hass_Avocado_Data_Audit_and_Model_Readiness.md": "219cfbd05f139f4bf79a8f6fe28c7326741eb676bd40a0d9ad2e8a0b11bff6df",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\Hass_Avocado_Hybrid_ML_Research_Plan.md": "d8d9a2970d7bdb03af3be3e7ef1971b44b0907188c5b3c01fddbe00cd998233d",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\Hass_Avocado_ML_Codex_Implementation_Brief.md": "4314925c4a382608c7fc54f70c968caa3a6944ba9111107e4583ff32ca36b0a6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\verification.json": "393ec69ef28f8570b6f18ef242f7d31fba2af9b5e91573c04636c1393daa52ca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\verification.json": "20e9ebc7dce1f3b607224d0df3cf294bc3eb65405d811408b1a58a1d9b2c9ae8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\replay.py": "380212aeeb1ec303191213a6929e3fa19968624d909bc684f3d4e8ff3fa97299",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_a.csv": "350eea2b6c7ab0c2c743f6bb5f6afb894c3d4a9188be770329b3452d5185cdbb",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_b.csv": "0c12bd094620bbfbe74d0858f73cc93ce02c628956006afb5928f954b53c94d7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_comparison.csv": "40ac08852482d3e7562651775ae98fbf75640d655142a86d763a1ba243dc325e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\reconciled_points.csv": "f1fa0ea525f9a68cc800bb2098e8453b6383639eed8e6f8850134566f1687a7a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\coverage.csv": "178da08d6a567cc5b36e946be20ccd7ab1358e24589b570d0029139740c0e404",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\histories.csv": "572a2f7ed971f233be544ef8fcf96de9bf9128c2983d160abd1674e38463a81a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\calibration.py": "051656d85fafb02d26c2ebed585d5f7daaf8e7ff5dc561251d80e188c140949e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\check_mechanism.py": "8adb6acc7d12f0fd579ef590fc6adfec292d5cb889487dd2cdb9dca222749f4e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\mechanism.py": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\plot_results.py": "fecd8494de5a65625ff051c9a1a361a7fee69136006029001c973c6942640bc7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\run_step_2.py": "c9b1bbaede1e3482e395f9e740bb25f23c5a99b1903e20fd5f2aec0a8c0a8b2e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\baseline\\Synthetic_Data_Tomato.ipynb": "2026d3da84ef642d45476896d64f77cdf03726d409c0eaa01948a3a5ffeeff27",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\ethylene_model_core.py": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\results\\locked_protocol.json": "a7a0b6658e9cea804d93d54e6e0aa9f9d4cec560e6d22efcaccf7fc3c0c3dacd",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\evaluate_v2.py": "f617104527e07518f6fe39234b6297a889e3f78e622abe2846413c12d2aef584",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\hybrid_v2.py": "8ce0cf613ea162e43d96b33c52f959cb277d78038b32b77fe4ab3ac1c9d8f213",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\prepare_data.py": "8110b0ce749ee59726b3d81ed6388052140bb03982a4c83f76d4d4bd3fe48dbb",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\train_v2.py": "0f2daca65aff1800da68c3f9bbf312b9e342a046c2538e010673773abff91266",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\results\\v2\\comparison\\predictions.csv": "dde629eae1f57c8aaa722766c294429a4e8ca307623d2458fed0b8067b190eda"
+  },
+  "counting_limit": "File-row sums include repeated folds, repeated runs, source copies and intermediate tables. They are not independent biological or deduplicated synthetic observations. Only freshly generated fold-local Hass descendants are eligible for new fitting.",
+  "external_confirmation_rows_accepted": 0
+}

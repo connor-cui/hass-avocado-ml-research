@@ -1,0 +1,57 @@
+# Environments and caches
+.venv/
+.venv_dl/
+tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bundled third-party libraries and trial runs (large, regenerable)
+model/Hass Avocado ML/direct_ml/.deps/
+model/Hass_Avocado_ML_End_to_End_2026_11_15/results/_trials/
+model/Hass_Avocado_ML_End_to_End_2026_11_15/results/_history_pre_final/
+
+# Large regenerable outputs
+results/image_detection/
+results/synthetic_data/
+results/organization/
+data/images/
+data/synthetic/
+WT_synthetic_data_Claude/outputs/
+WT_synthetic_data_Claude/archive/
+model/hass_cranfield_firmness/artifacts/tables/
+
+# Third-party data: keep provenance and small tables, not photos, zips or video
+data/external/**/images/
+data/external/**/*.zip
+data/external/**/*.AVI
+data/external/**/*.avi
+data/external/**/*.JPG
+data/external/**/*.jpg
+
+# Copyrighted papers and downloaded article pages (kept locally only)
+papers/**/*.pdf
+papers/**/*.html
+papers/**/*.xml
+papers/**/*.zip
+papers/**/*.tif
+data/experimental/*.pdf
+
+# Secrets (none expected)
+.env
+*.pem
+credentials*.json
+
+# Regenerable intermediate results of earlier Hass ML phases (reports and code are kept)
+model/Hass Avocado ML/research_phase_*/results/
+model/Hass Avocado ML/direct_ml/**/results/
+model/Hass Avocado ML/step_*/results/
+model/Hass_Avocado_ML_End_to_End_2026_11_15/results/
+model/Hass_Avocado_ML_End_to_End_2026_11_15/reference_code/
+results/model/project_audit_*/
+results/model/*inventory*.csv
+**/*.pkl
+data/experimental/**/*.pdf
+data/experimental/**/*.docx
+data/experimental/**/*.doc
+*.pdf

@@ -1,0 +1,103 @@
+﻿source_record_id,study_id,group_id,leakage_group,cultivar,genotype,treatment,time_origin,temperature_role,partition,source_status,image_match_level,error_kind
+ECLN-d67f084ad72f,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-cc843a52e410,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-bbc16de27ce0,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-a2dc28cf4dc0,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-817923e2ee94,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-961e239f298c,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fd60320ca16d,STUDY-7a547879d7,SER-94645bf49d3d,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-16c5de164750,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-67e887a97925,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-32d118b9d901,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-b8dd72f46c3e,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fc6344b740f8,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-4ed56b5c14f9,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-2c672061219e,STUDY-7a547879d7,SER-f8737d65369c,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-74195ddf7239,STUDY-7a547879d7,SER-8af74bfacf2f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fb3b15b6478c,STUDY-7a547879d7,SER-8af74bfacf2f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-6cc6f2ba1533,STUDY-7a547879d7,SER-8af74bfacf2f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ad35c4e68905,STUDY-7a547879d7,SER-8af74bfacf2f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-32b2f28721c7,STUDY-7a547879d7,SER-8af74bfacf2f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-60a6ce559a15,STUDY-7a547879d7,SER-8af74bfacf2f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 5°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-1b41de703cb8,STUDY-7a547879d7,SER-3800e534ca26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ed8ca528fac4,STUDY-7a547879d7,SER-3800e534ca26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-4e2600e6ac62,STUDY-7a547879d7,SER-3800e534ca26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-d9ee4085a7be,STUDY-7a547879d7,SER-3800e534ca26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-7ae03d7881ed,STUDY-7a547879d7,SER-3800e534ca26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-a523ecb6f0fb,STUDY-7a547879d7,SER-3800e534ca26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ffa001ed8df4,STUDY-7a547879d7,SER-df45a39034d8,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-eaabc8cc6a02,STUDY-7a547879d7,SER-df45a39034d8,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-054d73c340a9,STUDY-7a547879d7,SER-df45a39034d8,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-dd51c9672a91,STUDY-7a547879d7,SER-df45a39034d8,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-363799bd7a39,STUDY-7a547879d7,SER-df45a39034d8,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-a6998f332a06,STUDY-7a547879d7,SER-9a7dbf1e0fcc,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fbd1460fc9ad,STUDY-7a547879d7,SER-9a7dbf1e0fcc,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-d4f539c8d555,STUDY-7a547879d7,SER-9a7dbf1e0fcc,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-646d2e0d0652,STUDY-7a547879d7,SER-9a7dbf1e0fcc,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-31ea115691e4,STUDY-7a547879d7,SER-9a7dbf1e0fcc,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 10°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-bd67d75af38f,STUDY-7a547879d7,SER-01f4b70fbd26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-8337e70e1b35,STUDY-7a547879d7,SER-01f4b70fbd26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-51748685cc42,STUDY-7a547879d7,SER-01f4b70fbd26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-9fd0f707a321,STUDY-7a547879d7,SER-01f4b70fbd26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-e22e933aadcd,STUDY-7a547879d7,SER-01f4b70fbd26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-1eebee9bdd58,STUDY-7a547879d7,SER-01f4b70fbd26,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 1ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ef29a93d3ec4,STUDY-7a547879d7,SER-4f7079a90ca5,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-6f7d26981b21,STUDY-7a547879d7,SER-4f7079a90ca5,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fdaa73e3cd69,STUDY-7a547879d7,SER-4f7079a90ca5,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-b1895baadd62,STUDY-7a547879d7,SER-4f7079a90ca5,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-1c117f3b0ab5,STUDY-7a547879d7,SER-4f7079a90ca5,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-a070ac8d22b7,STUDY-7a547879d7,SER-4f7079a90ca5,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied 10ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-077aa1a37e10,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-4ff7829ba05e,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fc591943c448,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-4aa5fc269c76,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-69f90a28da36,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ac0b1e7550db,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-fe2863c8142f,STUDY-7a547879d7,SER-56bbf4587b9f,STUDY-7a547879d7,hass,WT/non-mutant,Cal; 20°C; supplied Air ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-b81b4fbbbf2c,STUDY-7a547879d7,SER-ab82ed1cd45d,STUDY-7a547879d7,hass,WT/non-mutant,Val; 10°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-f77ea8ec3932,STUDY-7a547879d7,SER-ab82ed1cd45d,STUDY-7a547879d7,hass,WT/non-mutant,Val; 10°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-4ccd1a4db246,STUDY-7a547879d7,SER-ab82ed1cd45d,STUDY-7a547879d7,hass,WT/non-mutant,Val; 10°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-7f906ba5aafb,STUDY-7a547879d7,SER-ab82ed1cd45d,STUDY-7a547879d7,hass,WT/non-mutant,Val; 10°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-800a415f37c1,STUDY-7a547879d7,SER-d74d572f3d28,STUDY-7a547879d7,hass,WT/non-mutant,Val; 20°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-e9a3c40b7b36,STUDY-7a547879d7,SER-d74d572f3d28,STUDY-7a547879d7,hass,WT/non-mutant,Val; 20°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ba162b5ccc8c,STUDY-7a547879d7,SER-d74d572f3d28,STUDY-7a547879d7,hass,WT/non-mutant,Val; 20°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-ac113a950fc8,STUDY-7a547879d7,SER-d74d572f3d28,STUDY-7a547879d7,hass,WT/non-mutant,Val; 20°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-1403b7b423b2,STUDY-7a547879d7,SER-d74d572f3d28,STUDY-7a547879d7,hass,WT/non-mutant,Val; 20°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-075731270c06,STUDY-7a547879d7,SER-d74d572f3d28,STUDY-7a547879d7,hass,WT/non-mutant,Val; 20°C; supplied 0.06ppm ethylene (not rate),unknown,fruit_storage,unassigned,digitized,none,none
+ECLN-7e10d46f97c8,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-45983d3c64b9,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-2f14430f832c,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-a8f35b0fa85c,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-513cf3d9f4db,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-08f9ae8541e1,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-f7cff3320ab5,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-efddaab56937,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-228c508f672c,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-a3bd655890f3,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-921b79868b3d,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-1c7587ee015a,STUDY-db729d7c4b,SER-ee51f676f1e6,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 0°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-b3664956e2e4,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-1bbcbe66f725,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-0264e7018995,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-1f7919571cd3,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-be431d34ee62,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-e407a338822e,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-03c109f258d6,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-fb87fa2e181b,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-e25ee456ec65,STUDY-db729d7c4b,SER-b4e9b067f4b1,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 2 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-38f192d660e5,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-1d8d206bdba4,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-4c45fadd856a,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-98716c044a42,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-5331d11a368d,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-9ec6480c4db4,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-1c7a8b2bad9f,STUDY-db729d7c4b,SER-4d6a62b732af,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 4 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-f90d81941f07,STUDY-db729d7c4b,SER-e3ba0b7cae88,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 6 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-c508f6ef2b25,STUDY-db729d7c4b,SER-e3ba0b7cae88,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 6 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-560e6a93a037,STUDY-db729d7c4b,SER-e3ba0b7cae88,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 6 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-8b018a1c0f21,STUDY-db729d7c4b,SER-e3ba0b7cae88,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 6 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-444466b87975,STUDY-db729d7c4b,SER-e3ba0b7cae88,STUDY-db729d7c4b,hass,WT/non-mutant,"Eaks 1983 | Hass | 6 weeks at 10°C, then 20°C",rewarming,fruit_storage,unassigned,digitized,none,none
+ECLN-68c94f6645dd,STUDY-8449ecddaa,SER-9133989b9ad2,STUDY-8449ecddaa,hass,WT/non-mutant,DM>25.9%; 7d cold storage,unknown,fruit_storage,unassigned,measured,none,none
+ECLN-b64af93b01c8,STUDY-8449ecddaa,SER-166672c6b759,STUDY-8449ecddaa,hass,WT/non-mutant,DM>25.9%; 14d cold storage,unknown,fruit_storage,unassigned,measured,none,none
+ECLN-9dc5f48ce31d,STUDY-8449ecddaa,SER-488fd044cfea,STUDY-8449ecddaa,hass,WT/non-mutant,DM<22.2%; 7d cold storage,unknown,fruit_storage,unassigned,measured,none,none
+ECLN-a329e51b824d,STUDY-8449ecddaa,SER-5080220784a0,STUDY-8449ecddaa,hass,WT/non-mutant,DM<22.2%; 14d cold storage,unknown,fruit_storage,unassigned,measured,none,none

@@ -1,0 +1,66 @@
+[
+  {
+    "path": "model/baseline/Synthetic_Data_Tomato.ipynb",
+    "code_cells": 21,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  },
+  {
+    "path": "model/validation/Chat_Tomato_Validation.ipynb",
+    "code_cells": 16,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": true
+  },
+  {
+    "path": "model/baseline/Model_Final.ipynb",
+    "code_cells": 2,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  },
+  {
+    "path": "synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb",
+    "code_cells": 7,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  },
+  {
+    "path": "synthetic_data/Gwanpua_MechanisticInterpolation_SyntheticData.ipynb",
+    "code_cells": 4,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  },
+  {
+    "path": "synthetic_data/Wendering_ParameterSampling_SyntheticData.ipynb",
+    "code_cells": 6,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  },
+  {
+    "path": "synthetic_data/SyntheticData_Methods_Overview.ipynb",
+    "code_cells": 1,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  },
+  {
+    "path": "image_detection/Image_Detection_Final.ipynb",
+    "code_cells": 1,
+    "all_executed": true,
+    "errors": 0,
+    "execution_method": "nbclient; fresh Jupyter kernel using project interpreter",
+    "cache_reuse": false
+  }
+]

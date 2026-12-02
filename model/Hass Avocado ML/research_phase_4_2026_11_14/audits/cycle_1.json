@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "finished_utc": "2026-11-14T06:20:53.818367+00:00",
+  "real_source_rows": 140,
+  "source_classes": {
+    "A": 30,
+    "B": 35,
+    "C": 69,
+    "D": 6
+  },
+  "matched_primary_means": 30,
+  "primary_barrels": 5,
+  "primary_harvests": 1,
+  "qualified_additional_protocol_means": 25,
+  "source_series_count": 24,
+  "independent_group_limit": "Source series outside the nine Gwanpua barrels include pooled condition curves and endpoints, not verified independent fruit or harvest replicates.",
+  "historical_synthetic_file_rows_by_lineage": {
+    "no_explicit_parent": 378936,
+    "matched_primary_parent": 84620,
+    "other_audited_hass_parent": 10608,
+    "outside_hass_audit_parent": 162000
+  },
+  "lineage_value_unique_rows": 58168,
+  "parent_day_value_unique_rows": 54673,
+  "historical_rows_directly_admitted_to_new_training": 0,
+  "fold_local_regeneration_required": true,
+  "unit_round_trip_passed": true,
+  "unknown_pressure_rejected": true,
+  "source_integrity": {
+    "passed": true,
+    "historical_files_checked": 8842,
+    "accepted_changes": 3,
+    "additional_sources_checked": 1002
+  },
+  "corrections": [
+    "Repaired missing group_names import in inventory summary; reused the completed scan",
+    "Read three source workbooks through standard ZIP/XML after detecting absent openpyxl; no package installation",
+    "Do not interpret pooled Eaks native-unit records as matched canonical Hass data"
+  ]
+}

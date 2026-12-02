@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "source_rows": 69,
+  "eligible_rows": 68,
+  "condition_curves": 7,
+  "prediction_without_outcome_checks": 56,
+  "native_units": "µL/kg/h",
+  "training_unit_conversion_factor": 0.01154755469794457,
+  "synthetic_only_in_training": true,
+  "pooled_with_Gwanpua": false,
+  "new_harvest_validation": false,
+  "unsupported_replay_rejected": true
+}

@@ -1,0 +1,1698 @@
+PAGE 1
+© The Author(s) 2026. Published by Oxford University Press on behalf of Society for Experimental Biology. This is 
+an Open Access article distributed under the terms of the Creative Commons Attribution License 
+(https://creativecommons.org/licenses/by/4.0/), which permits unrestricted reuse, distribution, and reproduction in 
+any medium, provided the original work is properly cited. 
+1 
+Machine learning for mechanistic modeling 1 
+of plant metabolic pathways 2 
+Philipp Wendering1, Zoran Nikoloski1,2 3 
+1Bioinformatics Department, Institute of Biochemistry and Biology, University of Potsdam, 4 
+14476 Potsdam, Germany 5 
+2Systems Biology and Mathematical Modeling, Max Planck Institute of Molecular Plant 6 
+Physiology, 14476 Potsdam, Germany 7 
+E-Mail: philipp.wendering.1@uni-potsdam.de 8 
+ 9 
+Date of submission: 06.08.2026 10 
+Number of tables: 0 11 
+Number of figures: 2 12 
+Number of Boxes: 3 13 
+Word count: 8044 14 
+  15 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 2
+2 
+Highlight 1 
+This systematic review surveys and discusses the use of machine and deep learning 2 
+approaches to aid mechanistic modeling of plant metabolic pathways. 3 
+ 4 
+Abstract 5 
+Advances in computational power and structured representation of biochemical 6 
+knowledge have fostered the development and use of models of plant metabolic pathways 7 
+of increasing complexity. These advances have pointed out knowledge gaps about 8 
+parameters inherent to these models and the need for large-scale data sets to conduct 9 
+effective model calibrations. This bottleneck hampers wider application of plant metabolic 10 
+models in plant biotechnology and crop breeding. Here, we argue that the recent advances 11 
+in artificial intelligence offer the means for efficient model parameterization while 12 
+strategically guiding the use of resources for data generation to increase precision of 13 
+parameter values. We focus on surrogate models that have been applied with both 14 
+stoichiometric and kinetic metabolic models as well as recent approaches for machine 15 
+learning approaches for model parameterization using different data inputs. The review 16 
+does not only showcase applications with plant metabolic pathways, but also points at 17 
+recent examples from non-plant and chemical systems that can be readily adopted in the 18 
+study of plant metabolism. Finally, we point at limitations and future directions that may 19 
+deepen the synergies between machine / deep learning and mechanistic metabolic 20 
+models to enable predictions of and mitigating actions for plant responses adapted to 21 
+future climate scenarios. 22 
+Keywords 23 
+Artificial intelligence, Deep learning, Kinetic metabolic models, Machine learning, Model 24 
+parameterization, Plant metabolic pathways, Surrogate models 25 
+  26 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 3
+3 
+Abbreviations 1 
+ML machine learning 
+CBB cycle Calvin-Benson-Bassham cycle 
+𝐴  Net CO2 assimilation rate 
+Ci intercellular CO2 partial pressure 
+Ca ambient CO2 partial pressure 
+T temperature 
+Q irradiance 
+FBA Flux Balance Analysis 
+pFBA parsimonious FBA 
+dFBA dynamic FBA 
+RGR relative growth rate 
+ecModels enzyme-constrained metabolic models 
+ODE 
+ 
+ordinary differential equation 
+𝑉𝑚𝑎𝑥  maximum reaction velocity 
+𝐾𝑚  Michaelis-Menten constant 
+𝐾𝑎  activatory constant 
+𝐾𝑖  inhibitory constant 
+𝑘𝑐𝑎𝑡  turnover number 
+𝑘𝑐𝑎𝑡 𝐾𝑚⁄   catalytic efficiency 
+𝑘𝑐  𝑘𝑐𝑎𝑡 of RuBisCO for CO2 as substrate 
+𝐾𝑐  𝑘𝑐𝑎𝑡 of RuBisCO for CO2 as substrate 
+𝑆𝑐 𝑜⁄   Specificity of RuBisCO for CO2 over O2 
+RuBisCO Ribulose-1,5-bisphosphate carboxylase/oxygenase 
+AMN Artificial Metabolic Network 
+EMU elementary metabolic unit 
+MI mass isotopomer 
+MID MI distribution 
+NODE Neural ordinary differential equation 
+LSTM Long Short-Term Memory 
+PINN physics-informed neural network 
+CHO Chinese Hamster Ovary 
+  2 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 4
+4 
+Introduction 1 
+Mechanistic metabolic modeling aims to improve our understanding of modeled pathways, 2 
+allowing us to predict the states and outcomes of these pathways under different 3 
+environmental perturbations and genetic interventions. Therefore, metabolic modeling 4 
+represents one of many alternatives to study the genotype-phenotype map and offers a 5 
+tool that can further biotechnological and medical applications. The last decade has 6 
+witnessed tremendous developments of deep learning models, aiding human decision-7 
+making in various scenarios with improving degree of accuracy (Littman et al., 2021). In 8 
+contrast to mechanistic models, that facilitate simulations of future environments and 9 
+theoretically possible genetic interventions without the need of fitting to a specific use 10 
+case, machine and deep learning models require extensive training data to enable 11 
+generalizability to unseen scenarios. Recently, this dichotomy between the mechanism-12 
+driven and data-heavy approaches has been rapidly reconciled due to methodological 13 
+developments, leading to stepchange in metabolic modeling. 14 
+Mechanistic plant metabolic models are principally of two types—stoichiometric 15 
+(Nikoloski et al., 2015) and kinetic models (Rohwer, 2012). These have also been integrated 16 
+as components of crop growth models (Muller and Martre, 2019), facilitating predictions of 17 
+various crop outcomes. Advances in structuring biochemical knowledge (Caspi et al., 18 
+2018; Kanehisa et al., 2025; Moretti et al., 2026) together with automated template-driven 19 
+(Passi et al., 2025), manual bottom-up (Córdoba et al., 2023; Zrimec et al., 2025), and 20 
+semi-automated de novo metabolic network reconstruction (Soleymani et al., 2025), have 21 
+facilitated the generation of large-scale metabolic networks of different photosynthetic 22 
+organisms, including model plants and crops (Tong et al., 2021; Machado et al., 2025). The 23 
+large-scale reconstructions have also advanced due to the machine and deep learning-24 
+enabled prediction of gene functions, facilitating rapid and accurate annotations of plant 25 
+genomes (Yu et al., 2023a; Zeng et al., 2025; Dumontet et al., 2026).  26 
+The resulting metabolic networks provide the basis for building mathematical equations 27 
+that describe the change in the concentrations of internal components (i.e., metabolites 28 
+and/or enzymes) in terms of reaction fluxes. Relying on the knowledge or assumptions 29 
+about reaction mechanisms, fluxes can in turn be described as a function of the 30 
+concentrations of internal components—capturing the reaction kinetics. It is the reaction 31 
+kinetics that enable dynamic simulations of plant metabolic pathways, however, at the 32 
+cost of increasing the complexity of the mathematical description of the studied system. 33 
+The model complexity specifically corresponds to the number of parameters and the non-34 
+linearities of employed reaction kinetics. Such mathematical descriptions naturally lead to 35 
+two computational questions with great implications for biological insights: (1) Can the 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 5
+5 
+parameters of the model be estimated from the measured data? (related to the 1 
+identifiability of parameters and uncertainty of parameter estimates, given specific data 2 
+sets as input) (2) Can the models be easily simulated for any set of parameters and initial 3 
+conditions? (related to the separation of time scales and order of magnitude differences in 4 
+the concentrations of internal components).  5 
+This systematic review surveys and discusses the advances made by application of 6 
+artificial intelligence to the two aforementioned questions, showcasing examples that 7 
+directly relate to plant metabolic systems. In light of these questions, we also detail 8 
+applications of machine learning (ML) models to predict parameters, obtained in various 9 
+ways, from sequence and structural data alone. In addition, we present recent advances 10 
+made in modeling of chemical systems, providing opportunities for applications in the 11 
+study of plant metabolic pathways. In doing so, we compare and contrast these advances 12 
+with classical approaches, both with respect to their data demands as well as practical 13 
+applicability. Finally, we point at prospective directions to be undertaken in future plant 14 
+modeling studies. 15 
+Main text 16 
+Mechanistic models of plant metabolism 17 
+Steady-state photosynthesis models 18 
+Steady-state models of C3 and C4 photosynthesis have been developed based on small-19 
+scale metabolic maps of carbon assimilation of sufficient scope to enable estimation of 20 
+biochemical parameters from gas exchange measurements (Farquhar et al., 1980; Collatz 21 
+et al., 1992; von Caemmerer, 2000). These models consider both electron transport 22 
+processes and CO2 fixation via Calvin-Benson-Bassham (CBB) cycle to predict net CO2 23 
+fixation (𝐴) based on three limitations; namely: the regeneration of the CO2 acceptor 24 
+Ribulose-1,5-bisphosphate, electron transport rate, and the sink capacity for generated 25 
+triose-phosphates (von Caemmerer, 2000). Further extensions also consider stomatal and 26 
+mesophyll conductances for CO2, which present additional limitations of 𝐴. Apart from 27 
+ambient CO2, light and temperature are incorporated as environmental inputs, whose 28 
+integration relies on additional tunable parameters (e.g., activation energies of 29 
+temperature-dependent parameters). To calibrate these models for different genotypes, 30 
+parameters must be fitted to minimize the distance model simulations and steady-state 31 
+gas exchange measurements at different levels of intercellular CO2 concentrations, light 32 
+intensities, and/or temperature. The fitting of the respective A/Ci, A/Q, and A/T curves is 33 
+performed using a variety of published routines (Box 1A) (Sharkey et al., 2007; Gu et al., 34 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 6
+6 
+2010; Feng and Dietze, 2013; Duursma, 2015; Bellasio et al., 2016; De Kauwe et al., 2016; 1 
+Stinziano et al., 2021; Lei et al., 2025). Notably, most of these fitting approaches result in a 2 
+single set of estimated parameters. The uncertainty of the parameter estimates is often not 3 
+further investigated, despite the existence of alternative parameterizations that may result 4 
+in the same fit quality. Parameterization approaches that consider parameter uncertainty 5 
+while fitting these models are based on Bayesian optimization (Feng and Dietze, 2013; 6 
+Pleban et al., 2018; Xiao et al., 2021) or non-linear least squares (Duursma, 2015). 7 
+Moreover, the obtained fits for biochemical parameters are influenced by the choice of 8 
+which parameters are fixed or treated as variable, the order in which parameters are 9 
+estimated from the data, placement of limitations along the measured curves, the specific 10 
+model formulation, and consideration of CO2 conductances (Busch et al., 2024; Xu et al., 11 
+2026). Finally, the statistically sound parameter estimation that considers the degrees of 12 
+freedom, requires a large number of experimental observations; otherwise, the number of 13 
+parameters that can be estimated is limited. 14 
+Stoichiometric models of metabolism 15 
+Given a metabolic network, metabolic exchanges, and a defined biomass composition 16 
+reaction, fluxes, stoichiometric metabolic models are used with flux balance analysis (FBA) 17 
+to predict biomass production and metabolic fluxes on the basis of input fluxes while 18 
+imposing steady-state constraints, without the need to identify kinetic parameters of the 19 
+underlying enzymes (Box 1B, Orth et al., 2010). FBA typically maximizes specific growth 20 
+rate (Orth et al., 2010b), referred to here as relative growth rate (RGR), describing the 21 
+logarithmic increase in biomass between two time points. To incorporate parsimonious use 22 
+of cellular resources (parsimonious FBA (pFBA), Lewis et al., 2010), the optimization of 23 
+RGR is often followed by the minimization of the sum of reaction fluxes at the optimal RGR. 24 
+Omics data can be integrated into these models to constrain the solution space or to 25 
+generate context-specific models (Robaina-Estévez and Nikoloski, 2017; Cho et al., 2019). 26 
+Recent extensions to the constraint-based modeling framework consider: (1) enzyme 27 
+kinetic information that informs upper bounds of the reaction fluxes, leading to enzyme-28 
+constrained models (ecModels) (Beg et al., 2007; Sánchez et al., 2017; Bekiaris and Klamt, 29 
+2020; Mao et al., 2022; Chen et al., 2024), and (2) the capacities of molecular machines 30 
+and intracellular space (Goelzer et al., 2024). Two such frameworks have been developed 31 
+to augment a model of Arabidopsis thaliana’s central metabolism and to integrate a steady-32 
+state photosynthesis as well as effects of temperature on cellular metabolism (Goelzer et 33 
+al., 2024; Wendering et al., 2025).  34 
+Finally, the constraint-based framework can be extended to allow for (discretized) dynamic 35 
+simulations, which has already been applied with plant metabolic models (dynamic FBA 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 7
+7 
+(dFBA), Mahadevan et al., 2002; Grafahrend-Belau et al., 2013; Shaw and Cheung, 2018; 1 
+Schroeder and Saha, 2020). Constraint-based modeling using stoichiometric models 2 
+therefore presents a versatile and lightweight framework to model plant cellular 3 
+metabolism across different levels of organization. By assuming (step-wise) quasi steady 4 
+state, these approaches intrinsically separate the time scales of the system, thereby 5 
+reducing problems related to stiffness of the system. Other approaches exist that 6 
+systematically help with time-scale separation, e.g., Maas and Pope, 1992 or Lam and 7 
+Goussis, 1994.  8 
+Kinetic models of metabolism 9 
+While stoichiometric models offer the advantage of not requiring the estimation of 10 
+parameters, dynamic simulations are not straightforward. In kinetic models, changes of 11 
+metabolite concentrations over time are described by a system of ordinary differential 12 
+equations (ODEs), where the time derivatives of the individual metabolites are described 13 
+by the reactions they participate in (Box 1C, Saa and Nielsen, 2017). The flux through the 14 
+reactions, in turn, is dependent on the metabolite and enzyme concentrations of the 15 
+previous time step and the parameters of the used reaction kinetics. For instance, the 16 
+velocity, 𝑣, of an irreversible two-substrate reaction with the Michaelis-Menten kinetics 17 
+(Bisswanger, 2017): 18 
+ 
+𝑣 = 𝑉𝑚𝑎𝑥[𝐴][𝐵]𝐾𝑚𝐴𝐾𝑚𝐵 + 𝐾𝑚𝐵[𝐴] + 𝐾𝑚𝐴[𝐵] + [𝐴][𝐵], (1) 
+where 𝑉𝑚𝑎𝑥 is the maximum velocity of the reaction, which can be expressed as the 19 
+product of the turnover number, 𝑘𝑐𝑎𝑡, and the concentration of the catalyzing enzyme. 𝐾𝑚 20 
+denotes the Michaelis-Menten constants for the two substrates with respective 21 
+concentrations [𝐴] and [𝐵]. Notably, the parameters, here 𝑉𝑚𝑎𝑥 and 𝐾𝑚, need to be known 22 
+before simulations can be performed. When a model is parameterized, (initial) parameter 23 
+values or ranges can be obtained from in vitro measurements, carried over from other 24 
+models, or based on approximations and assumptions. However, this does not ensure valid 25 
+simulation results that comply with experimental observations. Besides manual 26 
+adjustment and iterative refinement of the parameters, model parameterizations are 27 
+obtained through automated approaches based on sampling, fitting, or prediction (Toumpe 28 
+et al., 2025). Classical and machine-learning-based model parameterization approaches 29 
+are described in Box 2, and Section “Parameter prediction using machine learning 30 
+approaches” , below. 31 
+A variety of kinetic models of plant metabolism have been developed for different scopes 32 
+and applications (Clark et al., 2020). Here, we will focus on large-scale models that 33 
+describe metabolic processes related to photosynthesis and carbon assimilation. Several 34 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 8
+8 
+models have been developed to describe light reactions (Laisk and Walker, 1989; Stirbet et 1 
+al., 1998; Lazár, 1999; Zhu et al., 2005; Nies et al., 2024) or carbon metabolism (Pettersson 2 
+and Ryde‐Pettersson, 1988; Laisk et al., 1989; Woodrow and Mott, 1993; Kirschbaum et al., 3 
+1997; Zhu et al., 2007) separately. In the last two decades, large-scale kinetic models were 4 
+proposed to combine light reactions, CO2 fixation, and sink pathways (Laisk and Edwards, 5 
+2000; Laisk et al., 2006; Zhu et al., 2013; Wang et al., 2014; Lyu and Lazár, 2017; Morales et 6 
+al., 2018a,b; Bellasio, 2019; Kannan et al., 2019; Wang et al., 2021; Zhao et al., 2021). To 7 
+date, no genome-scale kinetic model of plant metabolism has been published, although 8 
+such models are available for several unicellular organisms, such as Escherichia coli 9 
+(Khodayari and Maranas, 2016; Gopalakrishnan et al., 2020), Pseudomonas putida (Tokic et 10 
+al., 2020), and Saccharomyces cerevisiae (Hu et al., 2023).  11 
+One reason for the lack of such models is the complexity of plant metabolism, mentioned 12 
+in section “Stoichiometric models of metabolism” , above. Further, cellular growth rates or 13 
+changes in gas exchange via stomata are much slower than response times of light 14 
+reactions, which leads to stiff models due to big differences in the time scales of the 15 
+processes involved. The separation of time scales poses a challenge for ODE solvers, 16 
+leading to long, unpractical simulation times. It also requires appropriate data on the 17 
+different time scales to match the respective dynamics, leading to challenges in sampling 18 
+of plant tissues. As a result, the available large-scale photosynthesis models have been 19 
+parameterized in a bottom-up fashion, whereby parameters values are obtained from 20 
+different studies and species, fitted, or even guessed. These models comprise different 21 
+formulations of reaction kinetics that connect reaction fluxes to metabolite and/or enzyme 22 
+concentrations and can even contain logical statements. This precludes the use of state of 23 
+the art parameterization approaches, which rely of standard reaction kinetics across all 24 
+reaction in the model (Toumpe et al., 2025). 25 
+Crop growth models 26 
+Besides carbon assimilation through photosynthesis, crop models additionally comprise 27 
+multiple sub-models related to development and phenology, plant and canopy 28 
+architecture, biomass production from carbon assimilates, biomass partitioning across 29 
+organs, as well as effects of weather, microclimate, and soil composition (van Diepen et 30 
+al., 1989; Williams and Jones, 1995; McCown et al., 1996; van Laar et al., 1997; Miguez et 31 
+al., 2009; Basso et al., 2016; Muller and Martre, 2019). A crop growth model can therefore 32 
+comprise many parameters, which are challenging to identify precisely due to the size of 33 
+the required calibration data (Wang et al., 2025). Commonly, a subset of parameters is 34 
+selected by expert knowledge or sensitivity analysis, leading to five to 20 calibrated 35 
+parameters (Miguez et al., 2009; Ahmed et al., 2016; Dono et al., 2016; Adnan et al., 2017; 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 9
+9 
+Mongiano et al., 2019; Winn et al., 2023). The genotype-specific parameters are 1 
+determined from literature, physical relationships, directly from experimental 2 
+measurements, or indirectly by fitting to experimental observations (Miguez et al., 2009; 3 
+Ahmed et al., 2016; Dono et al., 2016; Adnan et al., 2017; Mongiano et al., 2019; 4 
+Akhavizadegan et al., 2021; Matthews et al., 2022; Winn et al., 2023). The data can include 5 
+developmental transition points, biomass proportions, historical yield measurements, 6 
+weather and microclimate data, and soil composition, which feed into the different sub-7 
+models. Notably, most crop growth models employ empirical relationships instead of 8 
+mechanistic models to model photosynthesis and, consequently, biomass accumulation 9 
+(e.g., van Diepen et al., 1989; Williams et al., 1989; Robertson et al., 2002). However, due to 10 
+their modular organization, empirical equations can be replaced with steady-state 11 
+photosynthesis models (Miguez et al., 2009; Wu et al., 2019; Lochocki et al., 2022) or large-12 
+scale kinetic models (He et al., 2024). In the case of large-scale kinetic models (Box 1C), 13 
+the time required to simulate the model across the entire growing season presents a major 14 
+limitation. He et al. (2024) approached this problem by implementing the kinetic model in 15 
+C++, resulting in a 40-fold reduction in computation time, such that simulations could be 16 
+obtained within hours instead of multiple days. Further, biomass accumulation can be 17 
+approximated by constraint-based models of metabolism (Holland et al., 2023) (Box 1B). 18 
+Conversely, the simulated organ growth rates can be integrated into constraint-based 19 
+models to establish the link between crop growth and the metabolic and genetic level 20 
+(Shaw and Cheung, 2021). If additional components of crop models are to be replaced with 21 
+more sophisticated, mechanistic models, a change in the implementation alone might not 22 
+be sufficient to ensure reasonable computation times. Machine learning models, which 23 
+can learn the input-output relationship of a mechanistic model, i.e., surrogate models 24 
+(“Surrogate Models”), have the potential to alleviate the computational burden without 25 
+sacrificing modeling detail. Surrogate models further offer the possibility to consider 26 
+additional datatypes (e.g., omics data, image features, or anatomical features), which 27 
+could further increase the precision of future crop models.   28 
+Surrogate Models 29 
+Classical ML and deep learning models have been applied as surrogates of mechanistic 30 
+models for various purposes related to metabolic modeling. Here, we review the numerous 31 
+ways in which surrogate models have been used and continue to improve and accelerate 32 
+modeling of metabolism. Specifically, we refer to surrogate models as ML models that were 33 
+trained to predict simulation results of a mechanistic model in transient and/or steady 34 
+states. Depending on the approach, a surrogate model can either learn the dynamics (i.e., 35 
+derivatives) of the system or predict steady states directly (Box 3). 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 10
+10 
+Surrogates for flux balance analysis  1 
+Several studies have investigated substitution of FBA with ML approaches. In a first 2 
+attempt, it has been shown that fluxes can be predicted using random forest models 3 
+trained on proteomics or transcriptomics data, compared to pFBA (Gonçalves et al., 2023). 4 
+However, when the ML model was applied to an unseen dataset, the overall predictive 5 
+performance of pFBA could not be exceeded. This shows, in contrast to the mechanistic 6 
+models, that surrogate models developed for the purpose of flux prediction may not 7 
+necessarily generalize to other modeling scenarios. In contrast to a mere replacement of 8 
+FBA, more recent approaches aim to seamlessly integrate FBA as a mechanistic approach 9 
+with neural networks to improve data integration (Faure et al., 2023; Morrissey et al., 2025; 10 
+Tazza et al., 2025). To this end, paired data of model inputs and experimentally measured 11 
+or predicted fluxes are used to train FBA surrogate models. The approach proposed by 12 
+Faure et al. (2023) replaces the simplex solver used to solve the linear FBA optimization 13 
+problem with alternative solvers that allow backpropagation and therefore integration and 14 
+joint training with a neural network. The purpose of the neural network is to integrate 15 
+medium composition (or other scenarios, such as reaction knockouts) to predict initial 16 
+proposals for a steady state flux distribution, which is then fine-tuned by the back-end 17 
+solver. This surrogate model (AMN) was trained on a synthetic dataset generated by 18 
+sampling flux distributions. In turn, an AMN-reservoir model was trained to predict 19 
+exchange fluxes from metabolite concentrations in the medium. Both the AMN and AMN-20 
+reservoir models showed superior performance for growth rate prediction, compared to 21 
+FBA (Faure et al., 2023). In terms of plant metabolic modeling, the application of a similar 22 
+approach can be used to facilitate the integration of environmental factors on metabolism, 23 
+providing that these factors can be readily captured in the sampling procedure. As an 24 
+example, a similar approach has been applied recently to study plastidial metabolism 25 
+under iron deficiency (El Alaoui et al., 2025). 26 
+Building on the AMN approach, Tazza et al. (2025) developed the MINN approach, which 27 
+focuses on the integration of multi-omics data in addition to exchange fluxes (Tazza et al., 28 
+2025). Another recent approach for flux prediction, NEXT-FBA, was developed to predict 29 
+flux bounds for a set of intracellular reactions based on exometabolomic data (Morrissey et 30 
+al., 2025). The approach involved training of individual feed-forward neural networks for 31 
+each reaction flux, which take exchange rates as inputs to predict corresponding flux 32 
+distributions determined from 13C labeling data. 33 
+Surrogate models can also be useful as efficient black-box components. A recent study 34 
+trained a neural network, as a surrogate for FBA, to predict exchange fluxes from 35 
+abundances of enzymes under transcriptional control (Espinel-Ríos and Avalos, 2024). The 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 11
+11 
+neural network is trained on a synthetic dataset generated by constraining an FBA problem 1 
+systematically by combinations of fluxes of reactions catalyzed by the manipulatable 2 
+enzymes. The trained surrogate model is then integrated into an iterative optimization 3 
+scheme for metabolite production in a bioreactor. In another study, Song et al. (2025) used 4 
+an FBA surrogate model to enable the integration of genome-scale metabolic modeling 5 
+with reactive transport modeling. Here, feed-forward neural networks were trained to 6 
+predict growth and metabolite production rates for growth on different carbon sources, 7 
+which proved to match the results of dynamic FBA solutions while reducing the 8 
+computation time by about three orders of magnitude. Surrogate modeling also decreased 9 
+computation time by two orders of magnitude in a study by Merzbacher et al. (2025), who 10 
+studied the dynamics of a selected pathway within the context of a genome-scale model. 11 
+To this end, a feed-forward neural network was trained to predict boundary fluxes of the 12 
+pathway (i.e., fluxes feeding metabolites into the pathway), based on the pathway flux is 13 
+the input. Conversely, the ODE model then computes a time step, where boundary fluxes 14 
+are used to simulate the pathway flux at a given time point. A similar approach could be 15 
+used to improve the simulation of plant-microbe interactions in the future. Instead of 16 
+computing boundary fluxes for a pathway, bilateral metabolite exchanges could be 17 
+predicted by surrogate models of microbial interaction partners. Finally, surrogate models 18 
+for elementary metabolic unit (EMU) mass isotopomer (MI) simulation have been employed 19 
+to infer flux distributions from time-resolved isotope labeling data of A. thaliana (Huß and 20 
+Nikoloski, 2025). Here, neural networks were trained to predict an MI at a given time point 21 
+from a sampled flux distribution in null space representation and sampled 22 
+compartmentalized metabolite concentrations. The training dataset was generated by flux 23 
+and metabolite concentration sampling with subsequent simulations of time-resolved MI 24 
+distributions (MIDs). The trained surrogate models were then used in a non-linear 25 
+regression to find the most likely flux distribution corresponding to measured, time-26 
+resolved MIDs and optionally metabolite concentrations.  27 
+Surrogates of kinetic metabolic models 28 
+Compared to stoichiometric models, fewer studies have used surrogates for kinetic 29 
+metabolic models. While FBA builds on linear optimization, kinetic models often represent 30 
+non-linear systems, which affects the choice of ML model to be used as a surrogate. It has 31 
+been shown that non-linear approaches, especially random forest, XGBoost Linear, and 32 
+Cubist regression models are well-suited to estimate pathway fluxes (Lo-Thong-Viramoutou 33 
+et al., 2022). Besides basic feed-forward neural networks, popular choices for kinetic 34 
+surrogate models include autoencoders (Rumelhart et al., 1986), recurrent neural 35 
+networks (especially long short-term memory (LSTM), Hochreiter and Schmidhuber, 1997), 36 
+and Neural ODEs (NODE, Chen et al., 2018).  37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 12
+12 
+Autoencoders 1 
+Autoencoders are neural networks with two components – an encoder and a decoder (Box 2 
+3). The encoder comprises successively smaller layers of nodes resulting in a final layer, 3 
+which is the embedding layer or latent representation. The decoder is the counterpart of 4 
+the encoder, which aims to reconstruct the original input from the latent representation. In 5 
+the context of surrogate modeling, autoencoders offer the advantage that the dynamics of 6 
+the system can be learned based on a latent state, instead of the complete vector of state 7 
+variables. For example, an autoencoder has been used to describe the dynamics of a large-8 
+scale chemical reaction system (Zhang and Sankaran, 2022). Autoencoder architecture 9 
+can be helpful for high-dimensional data, e.g., for using ‘omics data as inputs. Notably, it 10 
+can be integrated easily with the other architectures presented here, and can be used for 11 
+unsupervised pre-training to better process high-dimensional inputs, such as 12 
+transcriptomics data (Guo et al., 2017). 13 
+Long short-term Memory 14 
+Neural network architectures with LSTM, a type of recurrent neural networks (Box 3), can 15 
+capture sequential data well (Hochreiter and Schmidhuber, 1997). For instance, LSTM 16 
+networks have been applied as surrogates for spatial distribution models for pattern 17 
+formation, where the model takes as input the parameters of the mechanistic model and 18 
+predicts the final spatial distribution (Wang et al., 2019; Burzawa et al., 2020). The 19 
+approach by Wang et al. (2019) further introduces an ensemble approach to improve the 20 
+robustness and overall accuracy. To this end, multiple surrogate models of the same 21 
+architecture were trained on the same data, followed by computation of pairwise distances 22 
+of the predictions of the trained models, and selection of the simulation with the lowest 23 
+average distance as the final output. LSTM works well with data with regularly spaced time-24 
+series data and can serve as a black-box light-weight alternative to NODEs or PINNS. 25 
+However, it requires a larger dataset for training because it does not consider dynamics or 26 
+physics constraints during training.  27 
+Neural ordinary equations 28 
+NODEs along with physics-informed neural networks (PINNs, Box 3, Raissi et al., 2019) 29 
+have been used as surrogate models. NODEs are neural networks designed to predict a 30 
+single time step of an ODE system (or its latent representation) by predicting its derivatives 31 
+(Box 3). For instance, NODEs have been applied in a biological context to learn the 32 
+dynamics of an ion channel (Lei and Mirams, 2021) or CHO cell growth (Chiu and Du, 33 
+2024). Further, it has been shown that the consideration of additional information about 34 
+the mechanistic ODE model can improve the prediction quality. Fedorov et al. (2023) 35 
+developed a kinetic-constrained NODE (KCNODE), where kinetic and thermodynamic 36 
+knowledge is directly integrated into the architecture of the NODE. While the NODE 37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 13
+13 
+predicts reaction rates from partial pressures and temperature in hydrogenation of CO2, the 1 
+parts of the hidden layers and activation functions were designed in a way that the learned 2 
+weights correspond to model parameters. Moreover, additional constraints were applied in 3 
+the model training, such as material balance and thermodynamic equilibrium. A 4 
+comparative study showed that KCNODE outperformed a PINN and a NODE with respect to 5 
+extrapolation ability beyond the limits of the training data (Fedorov and Linke, 2024). 6 
+Similarly, other approaches have integrated the structure of a chemical reaction system 7 
+directly in a NODE, where the learned weights and biases directly correspond to ODE 8 
+model parameters (Puliyanda et al., 2023; Su et al., 2023). The trained model by Puliyanda 9 
+et al. (2023) was integrated into a pipeline to identify and parameterize chemical reaction 10 
+systems from spectroscopic data. The benefit of informing NODEs with the physics of the 11 
+modeled system was further demonstrated by Sholokhov et al. (2023), who developed 12 
+physics-informed NODEs (PINODEs). Here, a NODE was trained to predict the dynamics of 13 
+a reduced, latent representation of the original model states, guided by data-driven and 14 
+physics-informed loss. Another form of integrating domain knowledge was proposed by 15 
+Zou et al., which allows specification of variables or external factors that can influence the 16 
+individual time derivatives of the system (Zou et al., 2024a). Augmentations and 17 
+improvements of NODEs have been discussed in recent review papers (Finlay et al., 2020; 18 
+Massaroli et al., 2021; Oh et al., 2025). An application of NODE or derived approaches in 19 
+plant modeling could be to use it as a surrogate for a crop growth model, given its strength 20 
+in integrating irregular and sparse measurements, while simulating a reliable trajectory of 21 
+the state variables. In case of long integration times of such a NODE, one could also train a 22 
+PINN to amortize simulation time. 23 
+In summary, surrogate models of ODE systems can be used to learn either the full 24 
+dynamics of the model, dynamics of a latent model representation, or unknown dynamics 25 
+of parts of the system. Full or latent model dynamics can be learned either completely 26 
+data-driven (experimental or simulated), dynamics-driven (physics-informed), or 27 
+combinations thereof. Therefore, they can be helpful in accelerating ODE integration in 28 
+cases where the model must be integrated thousands of times, e.g., when an ODE is 29 
+integrated as part of a crop model (He et al., 2024) or stoichiometric models (Shameer et 30 
+al., 2022). They can further be used to accelerate the parameter estimation for large-scale 31 
+kinetic models as described below, in Section “Parameter prediction using machine 32 
+learning approaches” (Borisyak et al., 2024; Wendering et al., 2026). Notably, the learned 33 
+dynamics can help reconstruct and curate mechanistic ODE models by interpolation of 34 
+time trajectories or substituting unknown or stiff components of the model with surrogates 35 
+within Universal Differential Equations (UDEs) to enable reconstruction and fine-tuning (Lei 36 
+and Mirams, 2021; Bangi et al., 2022). For this purpose, frameworks have been 37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 14
+14 
+implemented in Julia and Python programming languages (Rackauckas et al., 2021; van 1 
+Lent et al., 2025). 2 
+Prediction of in vitro kinetic parameters 3 
+When creating a kinetic model based on known stoichiometries in a bottom-up fashion, 4 
+researchers will most likely face the case of missing measurements for kinetic parameters, 5 
+e.g., turnover numbers (kcat), Michaelis-Menten constants (Km), activatory (Ka) or inhibitory 6 
+constants (Ki), which are specific for reaction, enzyme, genotype, and environmental 7 
+condition. While biochemical data have been collected in databases, such as BRENDA 8 
+(Chang et al., 2021) or SABIO-RK (Wittig et al., 2018), the coverage for plant species is still 9 
+small, making up only 8.4% and 11.9% of all kcat and Km values in BRENDA, respectively 10 
+(search term “Viridiplantae” , accessed 05.02.2026). However, in vitro parameter 11 
+measurements can provide valuable initial parameter distributions or realistic estimation 12 
+bounds for a kinetic model. To address this shortcoming, a plethora of ML approaches have 13 
+recently been developed (Fig. 1A, Malli et al., 2026). Most of these approaches employ 14 
+deep leaning or decision-tree-based approaches to predict in vitro kcat, Ki, Km, or kcat/Km 15 
+(catalytic efficiency) values based on features of the catalyzed reaction (structures of 16 
+substrates and/or products) and catalyzing enzymes (sequence and/or structure). By 17 
+incorporating this information, these approaches achieve good reaction-, enzyme-, and 18 
+genotype-specific predictions with R2 values in the range from 0.3 to 0.7 for kcat values and 19 
+0.3 to 0.6 for Km values (Malli et al., 2026). One recently published approach, CatPred, 20 
+predicts both means and variances of enzyme kinetic parameters (kcat, Km, Ki) at high 21 
+accuracy, making it a suitable method for generating initial parameter distributions (Boorla 22 
+and Maranas, 2025). However, this approach does not account for effects of temperature 23 
+or pH values, which has been addressed in other recent studies (Yu et al., 2023b; Qiu et al., 24 
+2024; Wang et al., 2024). Notably, the datasets that were used to train these models only 25 
+contain a limited number of plant-specific measurements (e.g., CatPred training data: 26 
+13.0% for kcat and 14.4% for Km values, search term “Viridiplantae”). Therefore, there is a 27 
+need to investigate their applicability in plant-specific models.  28 
+An alternative is to develop plant-specific ML approaches to predict key enzyme 29 
+parameters. To this end, Iqbal et al. (2023) have applied Gaussian process regression to 30 
+predict in vitro Rubisco kinetic parameters (i.e., kc, Kc, Sc/o) using encoded amino acid 31 
+sequences of large subunits as input features. The approach showed high performance for 32 
+the prediction of the parameters (R2={0.8, 0.86, 0.79}). However, the authors resorted to 33 
+leave-one-out cross validation without independent validation due to limited data 34 
+availability, which may limit the generalizability for genotypes outside the scope of the 35 
+training data. The use of predicted in vitro kinetic parameters for kinetic model initialization 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 15
+15 
+has been demonstrated by Maeda et al. (2022), who integrated predicted Km values into 1 
+carbon and nitrogen metabolism models via constraint global optimization. The authors 2 
+showed that the direct use of predicted in vitro Km values resulted in poor model simulation 3 
+results, despite good agreement of predicted and known model parameters. Therefore, 4 
+global optimization was performed to estimate functionally relevant model parameters. 5 
+The program constrained the disagreement between simulated and experimental data 6 
+below a threshold and minimized the difference between the predicted and estimated 7 
+parameters. This strategy resulted in faster convergence compared to global optimization, 8 
+but showed decrease in fit quality. In constraint-based modeling, predicted kcat values have 9 
+been shown to yield improved predictions of proteome allocation when integrated into 10 
+ecModels, which was further improved using additional adjustment by Bayesian 11 
+optimization (Li et al., 2022; Kroll et al., 2023; Moura Ferreira et al., 2023). Predicted in vitro 12 
+kinetic parameters can also be used to inform metabolic engineering approaches by 13 
+expanding the knowledge about potential substitutions of native by more efficient enzymes 14 
+from other organisms (Razaghi-Moghadam et al., 2024). With respect to plant engineering 15 
+or breeding, this could provide valuable insights into targets or molecular markers 16 
+associated with improved metabolic phenotypes. Taking together, accurate predictions of 17 
+in vitro kinetic parameters can be obtained from readily available information such as 18 
+amino acid sequences, protein structure (predictions), and metabolite structures (Malli et 19 
+al., 2026). These predictions can be used to define initial parameter values or bounds for 20 
+kinetic model parameterization to obtain biologically relevant parameters in shorter time. 21 
+Machine learning approaches for functional kinetic model 22 
+parameterization 23 
+Large-scale kinetic models of plant metabolism have mostly been parameterized based on 24 
+literature values, or derivation of individual parameters (Laisk and Edwards, 2000; Zhu et 25 
+al., 2005, 2007, 2013; Wang et al., 2014, 2021). Instead of global parameter optimization, 26 
+individual or defined groups of parameters were fitted or manually adjusted such that the 27 
+model shows the expected behavior in the tested scenarios. We distinguish between three 28 
+fundamental parameterization strategies, which we discuss in the context of the potential 29 
+application to current plant kinetic models, viz. approaches based on: (1) sampling, (2) 30 
+fitting, and (3) prediction. Classical sampling- and fitting-based approaches are described 31 
+in Box 2. For an in-depth review of current parameterization approaches, the reader is 32 
+referred to (Toumpe et al., 2025).  33 
+Parameter prediction using machine learning approaches 34 
+Recently, multiple approaches for parameter prediction using deep learning have been 35 
+developed. These approaches can offer significant advantages for the parameterization of 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 16
+16 
+large-scale models because (1) neural networks can learn non-linear dependencies 1 
+between parameters and model states very well, potentially leading to more appropriate 2 
+parameter proposals, (2) sparse, noisy, and disparate data may be integrated more easily, 3 
+(3) model integrations can be reduced, leading to shorter computation time, the latter 4 
+being especially relevant for stiff models. 5 
+Physics-informed neural networks 6 
+Physics-informed neural networks (PINNs) directly integrate the dynamic behavior of the 7 
+ODE model into the loss function, which is used to train the neural network (Fig. 1B, Raissi 8 
+et al., 2019, 2020; Yazdani et al., 2020; Cuomo et al., 2022). Recently, PINNs were shown to 9 
+work well on sparse and noisy data, which are often encountered in plant systems biology 10 
+and have shown great potential for simulation and parameter estimation in multiple 11 
+biological models (Yazdani et al., 2020). Apart from a biological context, PINNs have been 12 
+successfully applied to estimate parameters in chromatography models (Tang et al., 2023; 13 
+Zou et al., 2024b), fixed-based reactor model (Ngo and Lim, 2021), and stiff chemical 14 
+reaction networks (Peng et al., 2025). Tang et al. (2023) have tested multiple designs for a 15 
+PINN, which takes as input model parameters, time, and length, and predicts breakthrough 16 
+curves. The model was first trained using only data driven loss, which was augmented in a 17 
+second phase by physics-informed loss terms. To estimate the parameters of a fixed-bed 18 
+reaction model, Ngo and Lim, (2021) trained a PINN to predict partial pressures from given 19 
+time and reactor length and variable inputs in an unknown parameter. Once trained, an 20 
+optimization problem was solved to estimate the unknown parameter such that predicted 21 
+dynamics comply with experimental data. Like large-scale kinetic models of plant 22 
+metabolism, stiffness is also encountered in chemical reaction systems. To facilitate 23 
+parameter identification in stiff chemical systems, Peng et al. (2025) developed a three-24 
+step procedure, called SPIN-ODE for Stiff Physics-Informed Neural ODE framework. First, a 25 
+NODE is trained to predict time derivatives of the chemical species, which is then used to 26 
+interpolate intermediate points to augment the experimental data. Second, the augmented 27 
+data are used to train a PINN, which incorporates the structure of the chemical equations, 28 
+to predict the derivatives. Third, the PINN is fine-tuned by simulation and parameter 29 
+optimization using a stiff ODE solver. For a comprehensive review on PINNs, the reader is 30 
+referred to a recent review paper (Cuomo et al., 2022). In plant pathway modeling, a PINN 31 
+could be used as a surrogate with simultaneous parameter identification for models of 32 
+different processes (e.g., photosynthesis, stomatal opening) or for functional-structural 33 
+models of plant development. These are well-described processes with physics 34 
+constraints, where the mechanistic model alone may not be able to explain the 35 
+observations completely (Fig. 2). Moreover, in these examples, measurements can be 36 
+irregular which can be accommodated for by the PINN. 37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 17
+17 
+Generator models 1 
+Building on sampling-based parameterization approaches, feed-forward neural networks 2 
+have been applied as generators for kinetic model parameterizations (Choudhury et al., 3 
+2022, 2024). In REKINDLE, generative adversarial networks were trained to obtain a reliable 4 
+generator that takes Gaussian noise as inputs and predicts relevant kinetic model 5 
+parameters (Km values) for a kinetic model of E. coli (Choudhury et al., 2022). The training 6 
+dataset was generated using the ORACLE framework (Miskovic and Hatzimanikatis, 2010; 7 
+Weilandt et al., 2023), which integrates experimental data, omics measurements, and 8 
+thermodynamic constraints together with Monte-Carlo sampling of enzyme saturations. 9 
+The relevance of the sampled parameter sets was determined by assessing local stability 10 
+and whether the characteristic response time of the models is in line with observed 11 
+doubling times. While the model must be retrained for each combination of environment 12 
+and internal (e.g., knockout) perturbations, the authors showed that the training effort can 13 
+be substantially reduced by using transfer learning, i.e., starting the training process for a 14 
+new physiology from a generator model that was trained to generate relevant parameter 15 
+sets for different genotype-environment combination. While the training with REKINDLE 16 
+requires thousands of parameter samples for a given genotype-environment combination, 17 
+the RENAISSANCE framework only requires a single steady state profile for training a 18 
+generator for relevant model parameterizations (Fig. 1C, Choudhury et al., 2024). A steady 19 
+state comprises metabolite concentrations, fluxes, and thermodynamic parameters, which 20 
+are predicted using Thermodynamics-based Flux Analysis (TFA) (Henry et al., 2007; Salvy et 21 
+al., 2019). Using approaches for integration of transcriptomics or proteomics data into 22 
+stoichiometric models, additional data may be considered for the generation of steady 23 
+state profiles (Pandey et al., 2019a,b; Salvy and Hatzimanikatis, 2020; Yang et al., 2021; 24 
+Carrasco Muriel et al., 2023; Preciat et al., 2025). The parameter generator model takes 25 
+Gaussian noise as input and predicts a parameter set for the kinetic model. The 26 
+assessment of parameter relevance was similar to REKINDLE. The training was performed 27 
+using natural evolution strategies (Salimans et al., 2017), where a population of generators 28 
+is created each iteration, and their weights are updated based on their fitness scores with 29 
+respect to their relevance. After training, a generator model can predict millions of model 30 
+parameterizations in seconds, making it very efficient in characterizing the model’s 31 
+kinetics, even for large-scale models. Notably, the framework also allows for the integration 32 
+of known kinetic constants to narrow down the relevant parameter space. In the future, 33 
+generator models could aid the construction and parameterization of large-scale kinetic 34 
+models of plant metabolism. With genome-scale stoichiometric models available for 35 
+multiple plant species, paired with sparse measurements for kinetic constants, 36 
+populations of feasible kinetic models can be generated. These will not only model the 37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 18
+18 
+biological processes, but also provide confidence intervals for the parameters in a short 1 
+time.  2 
+Surrogate-model-based approaches 3 
+The two approaches described above tremendously accelerate the generation of accurate 4 
+large-scale kinetic models. However, they rely on a stoichiometric model as the base for 5 
+data integration and model formulation. While the use of standardized models is the 6 
+preferred practice for systematic evaluation and reproducibility, none of the large-scale 7 
+plant kinetic models is currently available in such a form. In principle, parameters of such 8 
+“black-box” ODE models can be predicted with PINNs. As an alternative to training a PINN, 9 
+a neural network can be trained to capture the relation between model parameters and 10 
+simulated steady states. In the following, we will exemplify the use of surrogate models 11 
+(see also “Surrogate Models”) for the parameterization of kinetic models.  12 
+For instance, NODEs have been used to approximate the dynamics of different biological 13 
+and chemical systems, which were then used to optimize model parameters in a non-linear 14 
+optimization problem (Bradley and Boukouvala, 2021). The authors demonstrated that this 15 
+approach could reduce the computation time by more than three-fold or enable 16 
+convergence where it could not be achieved by direct fitting. Further, the approach showed 17 
+excellent interpolation performance and robustness to noise. In a different study, a two-18 
+step approach for surrogate-model-based parameter prediction has been proposed 19 
+involving exclusively neural networks (Fig. 1D, Borisyak et al., 2024). Here, surrogate 20 
+models for Michaelis-Menten kinetics and an E. coli growth model were trained on a 21 
+synthetic dataset to predict model simulation results for a given time point, given a set of 22 
+kinetic parameters. Subsequently, a second neural network with Deep Set architecture 23 
+(Zaheer et al., 2018) and triplet encoding (Yalavarthi et al., 2022) was trained to predict 24 
+parameter sets based on model simulation results. The predicted parameters were used to 25 
+predict simulation results (i.e., model inputs) using the trained surrogate model. The 26 
+deviation between the predicted and known model inputs guided the training of the 27 
+parameter prediction model. 28 
+A similar approach was applied recently to predict full parameterizations for a large-scale 29 
+kinetic model of C4 photosynthesis (Wendering et al., 2026). With the aim of predicting 30 
+parameters based on photosynthesis response data, a synthetic dataset was constructed 31 
+by parameter sampling followed by simulation of A/Ca (Ca: ambient CO 2 level) and A/Q 32 
+curves using a large-scale photosynthesis model (Wang et al., 2021). First, a surrogate 33 
+model, including an LSTM module and attention mechanism, was trained to predict the 34 
+photosynthesis response curves based on parameter sets and experimental conditions to 35 
+avoid long simulation times using the mechanistic ODE model. Second, the parameter 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 19
+19 
+prediction model was trained to predict relevant parameter sets given photosynthesis 1 
+response curves and experimental conditions as inputs (Fig. 1D). Compared to the 2 
+approach proposed by Borisyak et al. (2024), additional domain knowledge was integrated 3 
+into the surrogate model (allowed range of simulated Anet values), the parameter prediction 4 
+network (covariance structure of the parameters), and the loss function of the surrogate 5 
+model (number of changes in monotonicity). Further, the loss function guiding the training 6 
+of the parameter prediction model comprised both the difference between input and 7 
+surrogate-predicted curves and the divergence between the predicted and known 8 
+parameter values. The second term was necessary because the surrogate model could not 9 
+distinguish between infeasible and feasible parameter sets, which is a common problem in 10 
+kinetic model parameterization (Andreozzi et al., 2016; Choudhury et al., 2022). While the 11 
+approach enabled efficient parameter prediction for the kinetic model for experimentally 12 
+measured photosynthesis response curves in maize, it predicts a single parameter set and 13 
+currently does not consider parameter uncertainty in its predictions. In a broader context, 14 
+this approach can be described as an example of inverse problem learning (Tarantola, 15 
+2005), where a ML model is used to approximate the mapping from experimental 16 
+observations to model parameters, instead of solving a new optimization problem for each 17 
+dataset (Cranmer et al., 2020). 18 
+Prospects, limitations, and pitfalls 19 
+Here, we discuss how and to which extent ML can be used to improve and accelerate 20 
+progress in kinetic modeling of plant metabolism. Despite the advantages of ML in offering 21 
+mechanistic, time-resolved simulations considering regulatory effects and environmental 22 
+cues, large-scale kinetic models are still limited in their applications. We note that 23 
+limitations related to parameterization, simulation, and data integration go hand in hand. 24 
+One fundamental challenge is that large-scale models contain different formulations of 25 
+reaction kinetics. Conversion of old models to a standardized format or de novo 26 
+reconstruction from stoichiometric models as templates, would largely improve 27 
+traceability and automated evaluation within existing machine-learning-based 28 
+parameterization frameworks, such as RENAISSANCE (Choudhury et al., 2024). Multiple 29 
+frameworks have been published for automated model generation and simulation 30 
+(Gopalakrishnan et al., 2020; van Aalst et al., 2021; Weilandt et al., 2023; Hu et al., 2024), 31 
+which have found application in plant metabolic modeling (van Aalst et al., 2021; Nies et 32 
+al., 2024). Nevertheless, given the high complexity of plant metabolism, including different 33 
+time scales, the standardized generation of kinetic models can prove challenging. In this 34 
+case, deep learning can be employed to aid the parameterization of such stiff systems by 35 
+interpolation of experimental data with NODE-guided model parameterization (Peng et al., 36 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 20
+20 
+2025). Further, parts of the dynamic system can be substituted by neural networks to 1 
+facilitate the integration of the system, followed by reconstruction of the underlying 2 
+mechanisms (Rackauckas et al., 2021; van Lent et al., 2025). Another strategy may involve 3 
+a hybrid modeling approach involving constraint-based modeling techniques, potentially 4 
+involving neural-network-augmented stoichiometric surrogates for enhanced data 5 
+integration (Faure et al., 2023; Morrissey et al., 2025; Tazza et al., 2025).  6 
+Besides generation of new or improvement of existing kinetic models, the existing 7 
+machine-learning-based parameterization approaches can be readily applied to currently 8 
+available models. Both conventional and ML approaches rely on thousands up to millions 9 
+of model simulations during optimization or generation of synthetic training data. This can 10 
+present a roadblock for employing such approaches with existing large-scale plant kinetic 11 
+models due to long simulation times. One way to accelerate parameterizations is to select 12 
+an appropriate prior distribution for the parameters. Here, prediction approaches for in 13 
+vitro kinetic parameters offer a viable high-throughput solution, which can aid finding the 14 
+global optimum (Malli et al., 2026). Moreover, to avoid intractable simulation times, ML 15 
+surrogates can be trained to reproduce model simulations. For instance, an LSTM-based 16 
+architecture has been shown to be effective for the prediction of A/Ca and A/Q curves from 17 
+model parameters and environmental inputs (Wendering et al., 2026). Other model 18 
+architectures, including simple fully-connected neural networks, autoencoders, NODEs, or 19 
+PINNs have also shown great potential for future application with plant metabolic models 20 
+(Lagergren et al., 2020; Yazdani et al., 2020; Zhang and Sankaran, 2022; Sholokhov et al., 21 
+2023). Especially PINNs offer the advantage of implicit parameter prediction, which 22 
+remains to be tested on large-scale metabolic models. Once trained, the surrogate model 23 
+can be used to substitute the ODE model within classical parameterization approaches or 24 
+for the training of ML models (Borisyak et al., 2024). Aside from model parameterization, 25 
+the significant reduction in computation time can be exploited for the integration of kinetic 26 
+models within canopy-scale models or crop growth models, which require many model 27 
+integrations or integration over long time intervals.  28 
+Another related aspect is the availability of appropriate data, which is often noisy, sparse, 29 
+and can originate from different sources and timescales. By combining data-driven and 30 
+physics-informed approaches, PINNs offer excellent handling of sparse and noisy data as 31 
+well as interpolation performance, which can further be combined with the efficiency of 32 
+NODEs (Sholokhov et al., 2023). As proposed in a recent paper, ML can further serve as a 33 
+tool to extract relevant information from additional datatypes, such as imaging data (Sears 34 
+et al., 2024), which could potentially increase the statistical power of the parameterization 35 
+and improve the practical identifiability of model parameters. Here, also hybrid approaches 36 
+with constraint-based modeling could expand the scope of integrated data due to their 37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 21
+21 
+ability to handle multi-omics data. Identifiability of model parameters can be divided into 1 
+structural and practical identifiability, which have distinct implications for the modeler. 2 
+Parameters that are not structurally identifiable given the model structure and observation 3 
+function (assuming noise-free data) cannot be uniquely identified because different 4 
+combinations of parameter values produce identical model outputs, e.g., through 5 
+compensatory effects (Wieland et al., 2021). Therefore, their confidence intervals are 6 
+infinite, which may not become obvious in the fitting process if a single parameter set is 7 
+determined. However, it can become problematic when the estimated parameters are 8 
+used as input to downstream analyses or when perturbations are introduced to the model. 9 
+In this situation the simulation may yield unreliable predictions because multiple different 10 
+parameterizations fit the calibration data equally well. This aspect needs to be considered 11 
+whenever an ML approach is used to predict a set of parameters. Structural 12 
+unidentifiability can be determined using well-established methods (Wieland et al., 2021) 13 
+and remedied by re-parameterization of the ODE model. In contrast, when a parameter is 14 
+practically not identifiable, its confidence interval only becomes finite when more 15 
+measurements are added to the analysis. While good model fits can be obtained in this 16 
+scenario, insufficient supply of data can lead to overfitting of model parameters, such that 17 
+the resulting model fails in interpolation tasks. This problem extends to ML approaches, 18 
+because here, too, practically unidentifiable parameters can absorb measurement noise 19 
+and hamper interpolation performance of the parameterized model (e.g., in NODEs). 20 
+Practical identifiability can be improved by additional measurements (e.g., of a given trait 21 
+under different, meaningful conditions). For a practical guidance on model identifiability, 22 
+we direct the reader to Wieland et al. (2021). 23 
+While ML offers many advantages, several aspects should be considered for an appropriate 24 
+application. For instance, surrogate model performance is largely dependent on the quality 25 
+and coverage of the training data. Therefore, one must consider that it will likely not 26 
+generalize well beyond the training data, e.g., considering different environmental 27 
+conditions or physiologies. This can partly be remedied by incorporating known biological 28 
+constraints and physics of the system. Further, one can ensure sufficient coverage of both 29 
+the parameter space as well as the simulation space when creating a synthetic dataset. 30 
+Moreover, ML approaches for parameter prediction tend to predict a single 31 
+parameterization, which can be misleading due to uncertainty as well as parameter 32 
+identifiability. Additional quantification of parameter sensitivities as well as structural and 33 
+practical identifiability can improve the interpretation of the results (Renardy et al., 2019; 34 
+Wieland et al., 2021). Further a generator-based approach, such as RENAISSANCE 35 
+(Choudhury et al., 2024) can help understand these factors. More general considerations 36 
+involve the choice of ML algorithm. Neural networks can learn non-linear relationships 37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 22
+22 
+encountered in kinetic models well, however, they often involve a large number of 1 
+parameters and lack interpretability, compared to other approaches, such as tree 2 
+ensemble approaches. Further, the availability (size, quality, and structure) of the available 3 
+data dictates the choice of ML approach. Generally, the performance of simpler models 4 
+should be explored first before using more complex models, in favor of improved 5 
+explainability and reduced risk of overfitting. As an example for kinetic model surrogates, 6 
+the advantage of non-linear over linear ML models has been shown to decrease with 7 
+linearities present in the kinetic model (Lo-Thong-Viramoutou et al., 2022). Finally, it should 8 
+be considered that the knowledge underlying the kinetic model or even the stoichiometric 9 
+backbone can be incomplete or incorrect. Therefore, machine-learning approaches should 10 
+also be used to inform the improvement of mechanistic models to deepen our 11 
+understanding of plant metabolism or to establish connections between models of 12 
+different processes. 13 
+Acknowledgements 14 
+P .W. would like to thank the Research Focus Group “Evolutionary Systems Biology” of the 15 
+University of Potsdam for support.  16 
+Author contributions 17 
+P .W.: Conceptualization, Writing - Original Draft, Writing - Review & Editing, Investigation, 18 
+Data Curation, Visualization Z.N.: Conceptualization, Writing - Original Draft, Writing - 19 
+Review & Editing, Funding acquisition20 
+Conflict of interest 21 
+No conflict of interest declared 22 
+Funding 23 
+Z.N. would like to thank funding from the Collaborative Research Center 1644, funded by 24 
+the German Research Foundation. 25 
+References 26 
+van Aalst M, Ebenhöh O, Matuszyńska A. 2021. Constructing and analysing dynamic 27 
+models with modelbase v1.2.3: a software update. BMC Bioinformatics 22, 203. 28 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 23
+23 
+Adnan AA, Jibrin JM, Kamara AY, Abdulrahman BL, Shaibu AS, Garba II. 2017. CERES–1 
+Maize Model for Determining the Optimum Planting Dates of Early Maturing Maize Varieties 2 
+in Northern Nigeria. Frontiers in Plant Science 8, 235462. 3 
+Ahmed M, Akram MN, Asim M, Aslam M, Hassan F ul, Higgins S, Stöckle CO, 4 
+Hoogenboom G. 2016. Calibration and validation of APSIM-Wheat and CERES-Wheat for 5 
+spring wheat under rainfed conditions: Models evaluation and application. Computers and 6 
+Electronics in Agriculture 123, 384–401. 7 
+Akhavizadegan F, Ansarifar J, Wang L, Huber I, Archontoulis S V. 2021. A time-dependent 8 
+parameter estimation framework for crop modeling. Scientific Reports 11, 11437. 9 
+El Alaoui S, Henry CS, Paape T, Xie M, Seaver SM. 2025. Simulating Iron Deficiency in 10 
+Plant Plastids With a Flexible Physics-Informed Neural Network Approach. bioRxiv 11 
+[Preprint] doi: 10.1101/2025.06.10.658179. 12 
+Andreozzi S, Miskovic L, Hatzimanikatis V. 2016. ISCHRUNK - In Silico Approach to 13 
+Characterization and Reduction of Uncertainty in the Kinetic Models of Genome-scale 14 
+Metabolic Networks. Metabolic Engineering 33, 158–168. 15 
+Bangi MSF, Kao K, Kwon JS-I. 2022. Physics-informed neural networks for hybrid modeling 16 
+of lab-scale batch fermentation for β-carotene production using Saccharomyces 17 
+cerevisiae. Chemical Engineering Research and Design 179, 415–423. 18 
+Basso B, Liu L, Ritchie JT. 2016. A Comprehensive Review of the CERES-Wheat, -Maize and 19 
+-Rice Models’ Performances. Advances in Agronomy. Academic Press, 27–132. 20 
+Beg QK, Vazquez A, Ernst J, de Menezes MA, Bar-Joseph Z, Barabási A-L, Oltvai ZN. 21 
+2007. Intracellular crowding defines the mode and sequence of substrate uptake by 22 
+Escherichia coli and constrains its metabolic activity. Proceedings of the National Academy 23 
+of Sciences 104, 12663–12668. 24 
+Bekiaris PS, Klamt S. 2020. Automatic construction of metabolic models with enzyme 25 
+constraints. BMC bioinformatics 21, 19. 26 
+Bellasio C. 2019. A generalised dynamic model of leaf-level C3 photosynthesis combining 27 
+light and dark reactions with stomatal behaviour. Photosynthesis Research 141, 99–118. 28 
+Bellasio C, Beerling DJ, Griffiths H. 2016. An Excel tool for deriving key photosynthetic 29 
+parameters from combined gas exchange and chlorophyll fluorescence: Theory and 30 
+practice. Plant Cell and Environment 39, 1180–1197. 31 
+Bisswanger H. 2017. Enzyme Kinetics: Principles and Methods. Weinheim: Wiley. 32 
+Boorla VS, Maranas CD. 2025. CatPred: a comprehensive framework for deep learning in 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 24
+24 
+vitro enzyme kinetic parameters. Nature Communications 16, 2072. 1 
+Borisyak M, Born S, Neubauer P , Cruz-Bournazou MN. 2024. Deep Learning for Fast 2 
+Inference of Mechanistic Models’ Parameters. Computer Aided Chemical Engineering. 3 
+Florence: Elsevier, 3043–3048. 4 
+Bradley W, Boukouvala F. 2021. Two-Stage Approach to Parameter Estimation of 5 
+Differential Equations Using Neural ODEs. Industrial & Engineering Chemistry Research 60, 6 
+16330–16344. 7 
+Burzawa L, Li L, Wang X, Buganza-Tepole A, Umulis DM. 2020. Acceleration of PDE-Based 8 
+Biological Simulation Through the Development of Neural Network Metamodels. Current 9 
+Pathobiology Reports 8, 121–131. 10 
+Busch FA, Ainsworth EA, Amtmann A, et al. 2024. A guide to photosynthetic gas exchange 11 
+measurements: Fundamental principles, best practice and potential pitfalls. Plant Cell and 12 
+Environment 47, 3344–3364. 13 
+von Caemmerer S. 2000. Biochemical Models of Leaf Photosynthesis. CSIRO Publishing. 14 
+Carrasco Muriel J, Long C, Sonnenschein N. 2023. Simultaneous application of enzyme 15 
+and thermodynamic constraints to metabolic models using an updated Python 16 
+implementation of GECKO. Microbiology Spectrum 11. 17 
+Caspi R, Billington R, Fulcher CA, et al. 2018. The MetaCyc database of metabolic 18 
+pathways and enzymes. Nucleic Acids Res. 46, D633–D639. 19 
+Chang A, Jeske L, Ulbrich S, Hofmann J, Koblitz J, Schomburg I, Neumann-Schaal M, 20 
+Jahn D, Schomburg D. 2021. BRENDA, the ELIXIR core data resource in 2021: new 21 
+developments and updates. Nucleic Acids Research 49, D498–D508. 22 
+Chen Y, Gustafsson J, Tafur Rangel A, Anton M, Domenzain I, Kittikunapong C, Li F, Yuan 23 
+L, Nielsen J, Kerkhoven EJ. 2024. Reconstruction, simulation and analysis of enzyme-24 
+constrained metabolic models using GECKO Toolbox 3.0. Nature Protocols 19, 629–667. 25 
+Chen RTQ, Rubanova Y, Bettencourt J, Duvenaud D. 2018. Neural Ordinary Differential 26 
+Equations. NIPs 109, 31–60. 27 
+Chiu K-C, Du D. 2024. A neural ordinary differential equation model for predicting the 28 
+growth of Chinese Hamster Ovary cell in a bioreactor system. Biotechnology and 29 
+Bioprocess Engineering 2024 30:1 30, 100–115. 30 
+Cho JS, Gu C, Han TH, Ryu JY, Lee SY. 2019. Reconstruction of context-specific genome-31 
+scale metabolic models using multiomics data to study metabolic rewiring. Current 32 
+Opinion in Systems Biology 15, 1–11. 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 25
+25 
+Choudhury S, Moret MM, Salvy P , Weilandt D, Hatzimanikatis V, Mišković L, Miskovic L. 1 
+2022. Reconstructing Kinetic Models for Dynamical Studies of Metabolism using Generative 2 
+Adversarial Networks. Nature Machine Intelligence 4, 710–719. 3 
+Choudhury S, Narayanan B, Moret MM, Hatzimanikatis V, Miskovic L, Mišković L. 2024. 4 
+Generative machine learning produces kinetic models that accurately characterize 5 
+intracellular metabolic states. Nature Catalysis 7, 1086–1098. 6 
+Clark TJ, Guo L, Morgan JA, Schwender J. 2020. Modeling Plant Metabolism: From 7 
+Network Reconstruction to Mechanistic Models. Annual Review of Plant Biology 71, 303–8 
+326. 9 
+Collatz G, Ribas-Carbo M, Berry J. 1992. Coupled Photosynthesis-Stomatal Conductance 10 
+Model for Leaves of C4 Plants. Functional Plant Biology 19, 519. 11 
+Córdoba SC, Tong H, Burgos A, Zhu F, Alseekh S, Fernie AR, Nikoloski Z. 2023. 12 
+Identification of gene function based on models capturing natural variability of Arabidopsis 13 
+thaliana lipid metabolism. Nature Communications 14, 4897. 14 
+Cranmer K, Brehmer J, Louppe G. 2020. The frontier of simulation-based inference. 15 
+Proceedings of the National Academy of Sciences 117, 30055–30062. 16 
+Cuomo S, Di Cola VS, Giampaolo F, Rozza G, Raissi M, Piccialli F. 2022. Scientific 17 
+Machine Learning Through Physics–Informed Neural Networks: Where we are and What’s 18 
+Next. Journal of Scientific Computing 92, 88. 19 
+van Diepen CA, Wolf J, van Keulen H, Rappoldt C. 1989. WOFOST: a simulation model of 20 
+crop production. Soil Use and Management 5, 16–24. 21 
+Dono G, Cortignani R, Dell’Unto D, et al. 2016. Winners and losers from climate change in 22 
+agriculture: Insights from a case study in the Mediterranean basin. Agricultural Systems 23 
+147, 65–75. 24 
+Dumontet L, Han S-R, Lee JH, Oh T-J, Kang M. 2026. Trustworthy prediction of enzyme 25 
+commission numbers using a hierarchical interpretable transformer. Nature 26 
+Communications 17, 1146. 27 
+Duursma RA. 2015. Plantecophys - An R Package for Analysing and Modelling Leaf Gas 28 
+Exchange Data. PLOS ONE 10, e0143346. 29 
+Espinel-Ríos S, Avalos JL. 2024. Hybrid Physics-Informed Metabolic Cybergenetics: 30 
+Process Rates Augmented with Machine-Learning Surrogates Informed by Flux Balance 31 
+Analysis. Industrial & Engineering Chemistry Research 63, 6685–6700. 32 
+Farquhar GD, von Caemmerer S, Berry JA. 1980. A biochemical model of photosynthetic 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 26
+26 
+CO2 assimilation in leaves of C3 species. Planta 149, 78–90. 1 
+Faure L, Mollet B, Liebermeister W, Faulon J-L. 2023. A neural-mechanistic hybrid 2 
+approach improving the predictive power of genome-scale metabolic models. Nature 3 
+Communications 14, 4669. 4 
+Fedorov A, Linke D. 2024. Extrapolation Problems in Kinetic Modelling of Catalytic 5 
+Reactions with Neural Networks. CEUR Workshop Proceedings. 24–30. 6 
+Fedorov A, Perechodjuk A, Linke D. 2023. Kinetics-constrained neural ordinary differential 7 
+equations: Artificial neural network models tailored for small data to boost kinetic model 8 
+development. Chemical Engineering Journal 477, 146869. 9 
+Feng X, Dietze M. 2013. Scale dependence in the effects of leaf ecophysiological traits on 10 
+photosynthesis: Bayesian parameterization of photosynthesis models. New Phytologist 11 
+200, 1132–1144. 12 
+Finlay C, Jacobsen JH, Nurbekyan L, Oberman AM. 2020. How to train your neural ODE: 13 
+The world of Jacobian and kinetic regularization. 37th International Conference on Machine 14 
+Learning, ICML 2020. PMLR, 3135–3145. 15 
+Goelzer A, Rajjou L, Chardon F, Loudet O, Fromion V. 2024. Resource allocation modeling 16 
+for autonomous prediction of plant cell phenotypes. Metabolic Engineering 83, 86–101. 17 
+Gonçalves DM, Henriques R, Costa RS. 2023. Predicting metabolic fluxes from omics 18 
+data via machine learning: Moving from knowledge-driven towards data-driven approaches. 19 
+Computational and Structural Biotechnology Journal 21, 4960–4973. 20 
+Gopalakrishnan S, Dash S, Maranas C. 2020. K-FIT: An accelerated kinetic 21 
+parameterization algorithm using steady-state fluxomic data. Metabolic Engineering 61, 22 
+197–205. 23 
+Grafahrend-Belau E, Junker A, Eschenröder A, Müller J, Schreiber F, Junker BH. 2013. 24 
+Multiscale metabolic modeling: Dynamic flux balance analysis on a whole-plant scale. 25 
+Plant Physiology 163, 637–647. 26 
+Gu L, Pallardy SG, Tu K, Law BE, Wullschleger SD. 2010. Reliable estimation of 27 
+biochemical parameters from C3 leaf photosynthesis–intercellular carbon dioxide response 28 
+curves. Plant, Cell & Environment 33, 1852–1874. 29 
+Guo W, Xu Y, Feng X. 2017. DeepMetabolism: A Deep Learning System to Predict 30 
+Phenotype from Genome Sequencing. arXiv [preprint] doi: 10.48550/arXiv.1705.03094. 31 
+He Y, Wang Y, Friedel D, Lang M, Matthews ML. 2024. Connecting detailed photosynthetic 32 
+kinetics to crop growth and yield: a coupled modelling framework. in silico Plants 6, 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 27
+27 
+diae009. 1 
+Henry CS, Broadbelt LJ, Hatzimanikatis V. 2007. Thermodynamics-Based Metabolic Flux 2 
+Analysis. Biophysical Journal 92, 1792–1805. 3 
+Hochreiter S, Schmidhuber J. 1997. Long Short-T erm Memory. Neural Computation 9, 4 
+1735–1780. 5 
+Holland BL, Matthews ML, Bota P , Sweetlove LJ, Long SP , DiCenzo GC. 2023. A genome-6 
+scale metabolic reconstruction of soybean and Bradyrhizobium diazoefficiens reveals the 7 
+cost–benefit of nitrogen fixation. New Phytologist 240, 744–756. 8 
+Hu M, Dinh H V., Shen Y, et al. 2023. Comparative study of two Saccharomyces cerevisiae 9 
+strains with kinetic models at genome-scale. Metabolic Engineering 76, 1–17. 10 
+Hu M, Suthers PF, Maranas CD. 2024. KETCHUP: Parameterizing of large-scale kinetic 11 
+models using multiple datasets with different reference states. Metabolic Engineering 82, 12 
+123–133. 13 
+Huß S, Nikoloski Z. 2025. NeuralFlux: Estimation of Reaction Fluxes at a Genome‐Scale 14 
+Level From Time‐Resolved Isotope Labelling Patterns Using Deep Learning. Plant 15 
+Biotechnology Journal 24, 2076–2078. 16 
+Iqbal WA, Lisitsa A, Kapralov M V. 2023. Predicting plant Rubisco kinetics from RbcL 17 
+sequence data using machine learning. Journal of Experimental Botany 74, 638–650. 18 
+Kanehisa M, Furumichi M, Sato Y, Matsuura Y, Ishiguro-Watanabe M. 2025. KEGG: 19 
+biological systems database as a model of the real world. Nucleic Acids Research 53, 20 
+D672–D677. 21 
+Kannan K, Wang Y, Lang M, Challa GS, Long SP , Marshall-Colon A. 2019. Combining gene 22 
+network, metabolic and leaf-level models shows means to future-proof soybean 23 
+photosynthesis under rising CO2. in silico Plants 1, diz008. 24 
+De Kauwe MG, Lin Y, Wright IJ, et al. 2016. A test of the ‘one‐point method’ for estimating 25 
+maximum carboxylation capacity from field‐measured, light‐saturated photosynthesis. 26 
+New Phytologist 210, 1130–1144. 27 
+Khodayari A, Maranas CD. 2016. A genome-scale Escherichia coli kinetic metabolic model 28 
+k-ecoli457 satisfying flux data for multiple mutant strains. Nature Communications 7, 29 
+13806. 30 
+Kirschbaum MUF, Küppers M, Schneider H, Giersch C, Noe S. 1997. Modelling 31 
+photosynthesis in fluctuating light with inclusion of stomatal conductance, biochemical 32 
+activation and pools of key photosynthetic intermediates. Planta 204, 16–26. 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 28
+28 
+Kroll A, Rousset Y, Hu X-P , Liebrand NA, Lercher MJ. 2023. Turnover number predictions 1 
+for kinetically uncharacterized enzymes using machine and deep learning. Nature 2 
+Communications 14, 4139. 3 
+van Laar HH, Goudriaan J, Van Keulen H. 1997. SUCROS97: Simulation of crop growth for 4 
+potential and water-limited production situations. (HH van Laar, J Goudriaan, and H van 5 
+Keulen, Eds.). Netherlands: AB-DLO. 6 
+Lagergren JH, Nardini JT, Baker RE, Simpson MJ, Flores KB. 2020. Biologically-informed 7 
+neural networks guide mechanistic modeling from sparse experimental data. PLOS 8 
+Computational Biology 16, e1008462. 9 
+Laisk A, Edwards GE. 2000. A mathematical model of C4 photosynthesis: The mechanism 10 
+of concentrating CO2 in NADP-malic enzyme type species. Photosynthesis Research 66, 11 
+199–224. 12 
+Laisk A, Eichelmann H, Oja V. 2006. C 3 photosynthesis in silico. Photosynthesis Research 13 
+90, 45–66. 14 
+Laisk A, Eichelmann H, Oja V, Eatherall A, Walker DA. 1989. A mathematical model of the 15 
+carbon metabolism in photosynthesis. Difficulties in explaining oscillations by fructose 2,6-16 
+bisphosphate regulation. Proceedings of the Royal Society of London. B. Biological 17 
+Sciences 237, 389–415. 18 
+Laisk A, Walker DA. 1989. A mathematical model of electron transport. Thermodynamic 19 
+necessity for photosystem II regulation: 'light stomata’ . Proceedings of the Royal Society of 20 
+London. B. Biological Sciences 237, 417–444. 21 
+Lam SH, Goussis DA. 1994. The CSP method for simplifying kinetics. International Journal 22 
+of Chemical Kinetics 26, 461–486. 23 
+Lazár D. 1999. Chlorophyll a fluorescence induction. Biochimica et Biophysica Acta 1412, 24 
+1–28. 25 
+Lei CL, Mirams GR. 2021. Neural Network Differential Equations For Ion Channel 26 
+Modelling. Frontiers in Physiology 12, 708944. 27 
+Lei T, Rizzo KT, Bailey BN. 2025. PhoTorch: a robust and generalized biochemical 28 
+photosynthesis model fitting package based on PyTorch. Photosynthesis Research 163, 21. 29 
+van Lent P , Bunkova O, Magyar B, Planken L, Schmitz J, Abeel T. 2025. Jaxkineticmodel: 30 
+Neural ordinary differential equations inspired parameterization of kinetic models. PLOS 31 
+Computational Biology 21, e1012733. 32 
+Lewis NE, Hixson KK, Conrad TM, et al. 2010. Omic data from evolved E. coli are 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 29
+29 
+consistent with computed optimal growth from genome-scale models. Molecular Systems 1 
+Biology 6, 390. 2 
+Li F, Yuan L, Lu H, Li G, Chen Y, Engqvist MKM, Kerkhoven EJ, Nielsen J. 2022. Deep 3 
+learning-based kcat prediction enables improved enzyme-constrained model 4 
+reconstruction. Nature Catalysis 5, 662–672. 5 
+Littman ML, Ajunwa I, Berger G, et al. 2021. Gathering Strength, Gathering Storms: The 6 
+One Hundred Year Study on Artificial Intelligence (AI100) 2021 Study Panel Report. 7 
+Stanford, CA. 8 
+Lo-Thong-Viramoutou O, Charton P , Cadet XF, Grondin-Perez B, Saavedra E, Damour C, 9 
+Cadet F. 2022. Non-linearity of Metabolic Pathways Critically Influences the Choice of 10 
+Machine Learning Model. Frontiers in Artificial Intelligence 5, 744755. 11 
+Lochocki EB, Rohde S, Jaiswal D, Matthews ML, Miguez F, Long SP , McGrath JM. 2022. 12 
+BioCro II: a software package for modular crop growth simulations. in silico Plants 4, 13 
+diac003. 14 
+Lyu H, Lazár D. 2017. Modeling the light-induced electric potential difference (ΔΨ), the pH 15 
+difference (ΔpH) and the proton motive force across the thylakoid membrane in C3 leaves. 16 
+Journal of Theoretical Biology 413, 11–23. 17 
+Maas U, Pope SB. 1992. Simplifying chemical kinetics: Intrinsic low-dimensional manifolds 18 
+in composition space. Combustion and Flame 88, 239–264. 19 
+Machado TM, Töpfer N, Soltani F. 2025. Metabolic modelling: Insights into the machine 20 
+room of plant metabolism. Journal of Plant Physiology 314, 154584. 21 
+Maeda K, Hatae A, Sakai Y, Boogerd FC, Kurata H. 2022. MLAGO: machine learning-aided 22 
+global optimization for Michaelis constant estimation of kinetic modeling. BMC 23 
+Bioinformatics 23, 455. 24 
+Mahadevan R, Edwards JS, Doyle FJ. 2002. Dynamic Flux Balance Analysis of Diauxic 25 
+Growth in Escherichia coli. Biophysical Journal 83, 1331–1340. 26 
+Malli A, Vasyutyn D, Kim JR. 2026. Advances in Machine Learning Models for Predicting 27 
+Enzyme Kinetic Parameters. Journal of Chemical Information and Modeling 66, 42–60. 28 
+Mao Z, Zhao X, Yang X, Zhang P , Du J, Yuan Q, Ma H. 2022. ECMpy, a Simplified Workflow 29 
+for Constructing Enzymatic Constrained Metabolic Network Model. Biomolecules 12, 65. 30 
+Massaroli S, Poli M, Park J, Yamashita A, Asama H. 2021. Dissecting Neural ODEs. 31 
+Advances in Neural Information Processing Systems 2020-Decem. 32 
+Matthews ML, Marshall-Colón A, McGrath JM, Lochocki EB, Long SP. 2022. Soybean-33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 30
+30 
+BioCro: a semi-mechanistic model of soybean growth. in silico Plants 4, diab032. 1 
+McCown RL, Hammer GL, Hargreaves JNG, Holzworth DP , Freebairn DM. 1996. APSIM: a 2 
+novel software system for model development, model testing and simulation in agricultural 3 
+systems research. Agricultural Systems 50, 255–271. 4 
+Merzbacher C, Mac Aodha O, Oyarzún DA. 2025. Modeling host–pathway dynamics at the 5 
+genome scale with machine learning. Metabolic Engineering 91, 480–491. 6 
+Miguez FE, Zhu X, Humphries S, Bollero GA, Long SP. 2009. A semimechanistic model 7 
+predicting the growth and production of the bioenergy crop Miscanthus × giganteus: 8 
+description, parameterization and validation. GCB Bioenergy 1, 282–296. 9 
+Miskovic L, Hatzimanikatis V. 2010. Production of biofuels and biochemicals: in need of 10 
+an ORACLE. Trends in Biotechnology 28, 391–397. 11 
+Mongiano G, Titone P , Tamborini L, Pilu R, Bregaglio S. 2019. Advancing crop modelling 12 
+capabilities through cultivar-specific parameters sets for the Italian rice germplasm. Field 13 
+Crops Research 240, 44–54. 14 
+Morales A, Kaiser E, Yin X, Harbinson J, Molenaar J, Driever SM, Struik PC. 2018a. 15 
+Dynamic modelling of limitations on improving leaf CO2 assimilation under fluctuating 16 
+irradiance. Plant Cell and Environment 41, 589–604. 17 
+Morales A, Yin X, Harbinson J, Driever SM, Molenaar J, Kramer DM, Struik PC. 2018b. In 18 
+Silico Analysis of the Regulation of the Photosynthetic Electron Transport Chain in C3 19 
+Plants. Plant Physiology 176, 1247–1261. 20 
+Moretti S, Niknejad A, Pagni M, Mehl F. 2026. MetaNetX: a bridge between metabolic 21 
+resources for enhanced curation and multi-omics data harmonization. Nucleic Acids 22 
+Research 54, D617–D622. 23 
+Morrissey J, Barberi G, Strain B, Facco P , Kontoravdi C. 2025. NEXT-FBA: A hybrid 24 
+stoichiometric/data-driven approach to improve intracellular flux predictions. Metabolic 25 
+Engineering 91, 130–144. 26 
+Moura Ferreira MA de, Wendering P , Arend M, Batista da Silveira W, Nikoloski Z. 2023. 27 
+Accurate prediction of in vivo protein abundances by coupling constraint-based modelling 28 
+and machine learning. Metabolic Engineering 80, 184–192. 29 
+Muller B, Martre P. 2019. Plant and crop simulation models: powerful tools to link 30 
+physiology, genetics, and phenomics. Journal of Experimental Botany 70, 2339–2344. 31 
+Ngo SI, Lim Y-I. 2021. Solution and Parameter Identification of a Fixed-Bed Reactor Model 32 
+for Catalytic CO2 Methanation Using Physics-Informed Neural Networks. Catalysts 11, 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 31
+31 
+1304. 1 
+Nies T, Matsubara S, Ebenhöh O. 2024. A mathematical model of photoinhibition: 2 
+exploring the impact of quenching processes. in silico Plants 6, diae001. 3 
+Nikoloski Z, Perez-Storey R, Sweetlove LJ. 2015. Inference and prediction of metabolic 4 
+network fluxes. Plant Physiology 169, 1443–1455. 5 
+Oh Y, Kam S, Lee J, Lim D-Y, Kim S, Bui AAT. 2025. Comprehensive Review of Neural 6 
+Differential Equations for Time Series Analysis. Proceedings of the Thirty-Fourth 7 
+International Joint Conference on Artificial Intelligence. California: International Joint 8 
+Conferences on Artificial Intelligence Organization, 10621–10631. 9 
+Orth JD, Thiele I, Palsson BOØ. 2010. What is flux balance analysis? Nature Biotechnology 10 
+28, 245–248. 11 
+Pandey V, Gardiol DH, Chiappino-Pepe A, Hatzimanikatis V. 2019a. TEX-FBA: A 12 
+constraint-based method for integrating gene expression, thermodynamics, and 13 
+metabolomics data into genome-scale metabolic models. bioRxiv [Preprint], 536235. 14 
+Pandey V, Hadadi N, Hatzimanikatis V. 2019b. Enhanced flux prediction by integrating 15 
+relative expression and relative metabolite abundance into thermodynamically consistent 16 
+metabolic models. PLOS Computational Biology 15, e1007036. 17 
+Passi A, Tec-Campos D, Kumar M, Tibocha-Bonilla JD, Zuñiga C, Peacock B, Hale A, 18 
+Santibáñez-Palominos R, Borneman J, Zengler K. 2025. Unveiling organ-specific 19 
+metabolism of Citrus clementina. Proceedings of the National Academy of Sciences 122, 20 
+e2503406122. 21 
+Peng W, Liu Z-S, Boy M. 2025. SPIN-ODE: Stiff Physics-Informed Neural ODE for Chemical 22 
+Reaction Rate Estimation. Frontiers in Artificial Intelligence and Applications. 2033–2040. 23 
+Pettersson G, Ryde‐Pettersson U. 1988. A mathematical model of the Calvin 24 
+photosynthesis cycle. European Journal of Biochemistry 175, 661–672. 25 
+Pleban JR, Mackay DS, Aston TL, Ewers BE, Weinig C. 2018. Phenotypic Trait 26 
+Identification Using a Multimodel Bayesian Method: A Case Study Using Photosynthesis in 27 
+Brassica rapa Genotypes. Frontiers in Plant Science 9. 28 
+Preciat G, Wegrzyn AB, Luo X, Thiele I, Hankemeier T, Fleming RMT. 2025. 29 
+XomicsToModel: omics data integration and generation of thermodynamically consistent 30 
+metabolic models. Nature Protocols, 2021.11.08.467803. 31 
+Puliyanda A, Srinivasan K, Li Z, Prasad V. 2023. Benchmarking chemical neural ordinary 32 
+differential equations to obtain reaction network-constrained kinetic models from 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 32
+32 
+spectroscopic data. Engineering Applications of Artificial Intelligence 125, 106690. 1 
+Qiu S, Zhao S, Yang A. 2024. DLTKcat: deep learning-based prediction of temperature-2 
+dependent enzyme turnover rates. Briefings in Bioinformatics 25, bbad506. 3 
+Rackauckas C, Ma Y, Martensen J, Warner C, Zubov K, Supekar R, Skinner D, Ramadhan 4 
+A, Edelman A. 2021. Universal Differential Equations for Scientific Machine Learning. arXiv 5 
+[preprint] in press. 6 
+Raissi M, Perdikaris P , Karniadakis GE. 2019. Physics-informed neural networks: A deep 7 
+learning framework for solving forward and inverse problems involving nonlinear partial 8 
+differential equations. Journal of Computational Physics 378, 686–707. 9 
+Raissi M, Yazdani A, Karniadakis GE. 2020. Hidden fluid mechanics: Learning velocity and 10 
+pressure fields from flow visualizations. Science 367, 1026–1030. 11 
+Razaghi-Moghadam Z, Soleymani Babadi F, Nikoloski Z. 2024. Harnessing the 12 
+optimization of enzyme catalytic rates in engineering of metabolic phenotypes. PLOS 13 
+Computational Biology 20, e1012576. 14 
+Renardy M, Hult C, Evans S, Linderman JJ, Kirschner DE. 2019. Global sensitivity analysis 15 
+of biological multiscale models. Current Opinion in Biomedical Engineering 11, 109–116. 16 
+Robaina-Estévez S, Nikoloski Z. 2017. On the effects of alternative optima in context-17 
+specific metabolic model predictions. PLOS Computational Biology 13, e1005568. 18 
+Robertson MJ, Carberry PS, Huth NI, Turpin JE, Probert ME, Poulton PL, Bell M, Wright 19 
+GC, Yeates SJ, Brinsmead RB. 2002. Simulation of growth and development of diverse 20 
+legume species in APSIM. Australian Journal of Agricultural Research 53, 429–446. 21 
+Rohwer JM. 2012. Kinetic modelling of plant metabolic pathways. Journal of Experimental 22 
+Botany 63, 2275–2292. 23 
+Rumelhart DE, Hinton GE, Williams RJ. 1986. Learning internal representations by error 24 
+propagation. Parallel Distributed Processing: Explorations in the Microstructure of 25 
+Cognition, Vol. 1: Foundations. Cambridge, MA, USA: MIT Press, 318–362. 26 
+Saa PA, Nielsen LK. 2017. Formulation, construction and analysis of kinetic models of 27 
+metabolism: A review of modelling frameworks. Biotechnology Advances 35, 981–1003. 28 
+Salimans T, Ho J, Chen X, Sidor S, Sutskever I. 2017. Evolution Strategies as a Scalable 29 
+Alternative to Reinforcement Learning. arXiv [preprint] in press. 30 
+Salvy P , Fengos G, Ataman M, Pathier T, Soh KC, Hatzimanikatis V. 2019. pyTFA and 31 
+matTFA: a Python package and a Matlab toolbox for Thermodynamics-based Flux Analysis. 32 
+Bioinformatics 35, 167–169. 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 33
+33 
+Salvy P , Hatzimanikatis V. 2020. The ETFL formulation allows multi-omics integration in 1 
+thermodynamics-compliant metabolism and expression models. Nature Communications 2 
+11, 30. 3 
+Sánchez BJ, Zhang C, Nilsson A, Lahtvee P , Kerkhoven EJ, Nielsen J. 2017. Improving the 4 
+phenotype predictions of a yeast genome‐scale metabolic model by incorporating 5 
+enzymatic constraints. Molecular Systems Biology 13, 935. 6 
+Schroeder WL, Saha R. 2020. Introducing an Optimization- and explicit Runge-Kutta- 7 
+based Approach to Perform Dynamic Flux Balance Analysis. Scientific Reports 10, 9241. 8 
+Sears RG, Lenaghan SC, Stewart CN. 2024. AI to enable plant cell metabolic engineering. 9 
+Trends in Plant Science 29, 126–129. 10 
+Shameer S, Wang Y, Bota P , Ratcliffe RG, Long SP , Sweetlove LJ. 2022. A hybrid kinetic 11 
+and constraint‐based model of leaf metabolism allows predictions of metabolic fluxes in 12 
+different environments. The Plant Journal 109, 295–313. 13 
+Sharkey TD, Bernacchi CJ, Farquhar GD, Singsaas EL. 2007. Fitting photosynthetic carbon 14 
+dioxide response curves for C3 leaves. Plant, Cell and Environment 30, 1035–1040. 15 
+Shaw R, Cheung CYM. 2018. A Dynamic Multi-Tissue Flux Balance Model Captures Carbon 16 
+and Nitrogen Metabolism and Optimal Resource Partitioning During Arabidopsis Growth. 17 
+Frontiers in Plant Science 9, 884. 18 
+Shaw R, Cheung CYM. 2021. Integration of crop growth model and constraint-based 19 
+metabolic model predicts metabolic changes over rice plant development under water-20 
+limited stress. in silico Plants 3, diab020. 21 
+Sholokhov A, Liu Y, Mansour H, Nabi S. 2023. Physics-informed neural ODE (PINODE): 22 
+embedding physics into models using collocation points. Scientific Reports 13, 10166. 23 
+Soleymani F, Correa SM, Arend M, Forghanisardaghi N, Treves H, Razaghi‐Moghadam Z, 24 
+Nikoloski Z. 2025. Constraint‐based metabolic modeling reveals metabolic properties 25 
+underpinning the unprecedented growth of Chlorella ohadii. New Phytologist 248, 1572–26 
+1583. 27 
+Song H-S, Ahamed F, Lee J-Y, Henry CS, Edirisinghe JN, Nelson WC, Chen X, Moulton 28 
+JD, Scheibe TD. 2025. Coupling flux balance analysis with reactive transport modeling 29 
+through machine learning for rapid and stable simulation of microbial metabolic switching. 30 
+Scientific Reports 15, 6042. 31 
+Stinziano JR, Roback C, Sargent D, Murphy BK, Hudson PJ, Muir CD. 2021. Principles of 32 
+resilient coding for plant ecophysiologists. AoB PLANTS 13, plab059. 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 34
+34 
+Stirbet A, Govindjee, Strasser BJ, Strasser RJ. 1998. Chlorophyll a fluorescence induction 1 
+in higher plants: Modelling and numerical simulation. Journal of Theoretical Biology 193, 2 
+131–151. 3 
+Su X, Ji W, An J, Ren Z, Deng S, Law CK. 2023. Kinetics parameter optimization of 4 
+hydrocarbon fuels via neural ordinary differential equations. Combustion and Flame 251, 5 
+112732. 6 
+Tang S-Y, Yuan Y-H, Chen Y-C, Yao S-J, Wang Y, Lin D-Q. 2023. Physics-informed neural 7 
+networks to solve lumped kinetic model for chromatography process. Journal of 8 
+Chromatography A 1708, 464346. 9 
+Tarantola A. 2005. Inverse Problem Theory and Methods for Model Parameter Estimation. 10 
+Society for Industrial and Applied Mathematics. 11 
+Tazza G, Moro F, Ruggeri D, Teusink B, Vidács L. 2025. MINN: A metabolic-informed neural 12 
+network for integrating omics data into genome-scale metabolic modeling. Computational 13 
+and Structural Biotechnology Journal 27, 3609–3617. 14 
+Tokic M, Hatzimanikatis V, Miskovic L. 2020. Large-scale kinetic metabolic models of 15 
+Pseudomonas putida KT2440 for consistent design of metabolic engineering strategies. 16 
+Biotechnology for Biofuels 13, 33. 17 
+Tong H, Küken A, Razaghi-Moghadam Z, Nikoloski Z. 2021. Characterization of effects of 18 
+genetic variants via genome-scale metabolic modelling. Cellular and Molecular Life 19 
+Sciences 78, 5123–5138. 20 
+Toumpe I, Choudhury S, Hatzimanikatis V, Miskovic L. 2025. The Dawn of High-21 
+Throughput and Genome-Scale Kinetic Modeling: Recent Advances and Future Directions. 22 
+ACS Synthetic Biology 14, 2906–2919. 23 
+Wang Y, Chan KX, Long SP. 2021. Towards a dynamic photosynthesis model to guide yield 24 
+improvement in C4 crops. The Plant Journal 107, 343–359. 25 
+Wang S, Fan K, Luo N, Cao Y, Wu F, Zhang C, Heller KA, You L. 2019. Massive 26 
+computational acceleration by using neural networks to emulate mechanism-based 27 
+biological models. Nature Communications 10, 4354. 28 
+Wang C, Harrison MT, Brown H, Qiao Y, Yin X, Yang R, Zhang Y, Zhou M, Liu K. 2025. 29 
+Global sensitivity analyses prior to parameter calibration significantly improves prediction 30 
+quality. Computers and Electronics in Agriculture 238, 110750. 31 
+Wang Y, Long SP , Zhu X-G. 2014. Elements Required for an Efficient NADP-Malic Enzyme 32 
+Type C4 Photosynthesis. Plant Physiology 164, 2231–2246. 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 35
+35 
+Wang J, Yang Z, Chen C, Yao G, Wan X, Bao S, Ding J, Wang L, Jiang H. 2024. MPEK: a 1 
+multitask deep learning framework based on pretrained language models for enzymatic 2 
+reaction kinetic parameters prediction. Briefings in Bioinformatics 25, bbae387. 3 
+Weilandt DR, Salvy P , Masid M, Fengos G, Denhardt-Erikson R, Hosseini Z, 4 
+Hatzimanikatis V. 2023. Symbolic kinetic models in python (SKiMpy): intuitive modeling of 5 
+large-scale biological kinetic models. Bioinformatics 39, btac787. 6 
+Wendering P , Andreou GM, Laitinen RAE, Nikoloski Z. 2025. Metabolic modeling 7 
+identifies determinants of thermal growth responses in Arabidopsis thaliana. New 8 
+Phytologist 247, 178–190. 9 
+Wendering P , Ferguson J, Xu R, Kromdijk J, Nikoloski Z. 2026. Kinetic parameter 10 
+prediction using neural networks identifies limitations to C4 photosynthesis. New 11 
+Phytologist 251, 1578–1594. 12 
+Wieland F-G, Hauber AL, Rosenblatt M, Tönsing C, Timmer J. 2021. On structural and 13 
+practical identifiability. Current Opinion in Systems Biology 25, 60–69. 14 
+Williams J, Jones C. 1995. The EPIC model and its application. ICRISAT-IBSNAT-SYSS 15 
+Symp. on Minimum Data Sets for Agrotechnology. 909–1000. 16 
+Williams JR, Jones CA, Kiniry JR, Spanel DA. 1989. EPIC crop growth model. Transactions 17 
+of the American Society of Agricultural Engineers 32, 497–511. 18 
+Winn CA, Archontoulis S, Edwards J. 2023. Calibration of a crop growth model in APSIM 19 
+for 15 publicly available corn hybrids in North America. Crop Science 63, 511–534. 20 
+Wittig U, Rey M, Weidemann A, Kania R, Müller W. 2018. SABIO-RK: an updated resource 21 
+for manually curated biochemical reaction kinetics. Nucleic Acids Research 46, D656–22 
+D660. 23 
+Woodrow I, Mott K. 1993. Modelling C3 photosynthesis: A sensitivity analysis of the 24 
+photosynthetic carbon-reduction cycle. Planta 191, 421–432. 25 
+Wu A, Hammer GL, Doherty A, von Caemmerer S, Farquhar GD. 2019. Quantifying 26 
+impacts of enhancing photosynthesis on crop yield. Nature Plants 5, 380–388. 27 
+Xiao Y, Sloan J, Hepworth C, Osborne CP , Fleming AJ, Chen X, Zhu X. 2021. Estimating 28 
+uncertainty: A Bayesian approach to modelling photosynthesis in C3 leaves. Plant, Cell & 29 
+Environment 44, 1436–1450. 30 
+Xu R, Ferguson J, Tariq S, Iliya PB, Küken A, Kromdijk J, Nikoloski Z. 2026. 31 
+Parameterization of steady-state models for C3 photosynthesis using photosynthesis 32 
+response curves: Which models to use and which parameter estimates to trust? Journal of 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 36
+36 
+Experimental Botany, erag340. 1 
+Yalavarthi VK, Burchert J, Schmidt-Thieme L. 2022. DCSF: Deep Convolutional Set 2 
+Functions for Classification of Asynchronous Time Series. Proceedings - 2022 IEEE 9th 3 
+International Conference on Data Science and Advanced Analytics, DSAA 2022 1. 4 
+Yang X, Mao Z, Zhao X, Wang R, Zhang P , Cai J, Xue C, Ma H. 2021. Integrating 5 
+thermodynamic and enzymatic constraints into genome-scale metabolic models. 6 
+Metabolic Engineering 67, 133–144. 7 
+Yazdani A, Lu L, Raissi M, Karniadakis GE. 2020. Systems biology informed deep learning 8 
+for inferring parameters and hidden dynamics. PLoS Computational Biology 16, e1007575. 9 
+Yu T, Cui H, Li JC, Luo Y, Jiang G, Zhao H. 2023a. Enzyme function prediction using 10 
+contrastive learning. Science 379, 1358–1363. 11 
+Yu H, Deng H, He J, Keasling JD, Luo X. 2023b. UniKP: a unified framework for the 12 
+prediction of enzyme kinetic parameters. Nature Communications 14, 8211. 13 
+Zaheer M, Kottur S, Ravanbakhsh S, Poczos B, Salakhutdinov R, Smola A. 2018. Deep 14 
+Sets. Advances in Neural Information Processing Systems 2017-Decem, 3392–3402. 15 
+Zeng Z, Guo J, Jin J, Luo X. 2025. CLAIRE: a contrastive learning-based predictor for EC 16 
+number of chemical reactions. Journal of Cheminformatics 17, 2. 17 
+Zhang P , Sankaran R. 2022. Autoencoder Neural Network for Chemically Reacting 18 
+Systems. Journal of Machine Learning for Modeling and Computing 3, 1–28. 19 
+Zhao H-L, Chang T-G, Xiao Y, Zhu X-G. 2021. Potential metabolic mechanisms for inhibited 20 
+chloroplast nitrogen assimilation under high CO2. Plant Physiology 187, 1812–1833. 21 
+Zhu X-G, Govindjee, Baker NR, DeSturler E, Ort DR, Long SP. 2005. Chlorophyll a 22 
+fluorescence induction kinetics in leaves predicted from a model describing each discrete 23 
+step of excitation energy and electron transfer associated with Photosystem II. Planta 223, 24 
+114–133. 25 
+Zhu X-G, Sturler E de, Long SP , de Sturler E, Long SP. 2007. Optimizing the Distribution of 26 
+Resources between Enzymes of Carbon Metabolism Can Dramatically Increase 27 
+Photosynthetic Rate: A Numerical Simulation Using an Evolutionary Algorithm. Plant 28 
+Physiology 145, 513–526. 29 
+Zhu X-G, Wang Y, Ort DR, Long SP. 2013. e-photosynthesis: a comprehensive dynamic 30 
+mechanistic model of C3 photosynthesis: from light capture to sucrose synthesis. Plant, 31 
+Cell and Environment 36, 1711–1727. 32 
+Zou BJ, Levine ME, Zaharieva DP , Johari R, Fox EB. 2024a. Hybrid2 Neural ODE Causal 33 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 37
+37 
+Modeling and an Application to Glycemic Response. Proceedings of Machine Learning 1 
+Research. 62934–62963. 2 
+Zou T, Yajima T, Kawajiri Y. 2024b. A parameter estimation method for chromatographic 3 
+separation process based on physics-informed neural network. Journal of Chromatography 4 
+A 1730, 465077. 5 
+Zrimec J, Correa S, Zagorščak M, Petek M, Bleker C, Stare K, Schuy C, Sonnewald S, 6 
+Gruden K, Nikoloski Z. 2025. Evaluating plant growth–defense trade-offs by modeling the 7 
+interaction between primary and secondary metabolism. Proceedings of the National 8 
+Academy of Sciences 122, e2502160122. 9 
+Figure legends 10 
+Figure 1. Machine learning approaches for the parameterization of kinetic metabolic 11 
+models. A. Depiction of the common workflow of recent approaches for the prediction of in 12 
+vitro kinetic parameters (Malli et al., 2026). Amino acid sequences and 3D structures of the 13 
+catalyzing enzymes, as well as structures of substrates, and sometimes products, of the 14 
+reactions are embedded using pre-trained deep neural networks. Missing 3D structures are 15 
+imputed by available folding prediction tools. The generated embeddings are used as 16 
+features for downstream machine learning applications to predict enzyme kinetic 17 
+parameters, namely turnover numbers (kcat), Michaelis-Menten constants (Km), inhibitory 18 
+constants (Ki), and catalytic efficiency (kcat/Km). Some approaches consider additional 19 
+features, such as the species or assay conditions including temperature and pH value. B-D. 20 
+Examples of recently proposed parameter prediction approaches include the use of 21 
+physics-informed neural networks (B), parameter generator models (C), and use of neural 22 
+network surrogates for the mechanistic kinetic model (ODE model) in combination with a 23 
+parameter prediction model (D). 𝑡: time, 𝐲𝐨𝐛𝐬 experimental data, 𝐲̂(t) transient or steady 24 
+state model predictions, 𝐲𝐬𝐭.𝐬𝐭.: model steady-state,  𝜏: randomly chosen timepoint within 25 
+𝑡0 < 𝜏 ≤ 𝑡𝑒𝑛𝑑, 𝛌: environmental conditions or additional constraints, 𝐩̂: predicted model 26 
+parameters, 𝐩𝑠𝑎𝑚𝑝𝑙𝑒𝑑: sampled model parameters from a synthetic dataset, ℒ: loss 27 
+function. ‘Relevance score’ in (C) refers to the stability of the steady state given the current 28 
+parameters and the dominant time constant (Choudhury et al., 2024). The score is used to 29 
+update the population of parameter generator models, which take as input multivariate 30 
+Gaussian noise. The experimental data, 𝐲𝐨𝐛𝐬, are integrated using constraint-based 31 
+modeling to obtain steady-state flux distributions, 𝐲𝐬𝐭.𝐬𝐭.. The lower neural network model in 32 
+(D) is a pre-trained surrogate model, which predicts experimental observations from model 33 
+parameters and environmental conditions. The consideration of parameter-specific loss ℒ 𝑃 34 
+is optional for some applications and is therefore in parentheses. 35 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 38
+38 
+Alt text: Schematic representation depicting inputs, outputs, and training schemes of 1 
+current approaches for prediction of kinetic parameters. Panel A shows that protein amino 2 
+acids sequences and structures, as well as the molecular structures of the reactants can 3 
+be used to predict different kinetic parameters in vitro. These include kcat, Km, Ki or 4 
+catalytic efficiency. Panels B through D show three training schemes for in vivo 5 
+parameterization for kinetic metabolic models. These involve physics-informed neural 6 
+networks, or PINNs, generator models, and approaches based on surrogate models.  7 
+ 8 
+Figure 2. Proposed decision-making process for the selection of a neural network 9 
+surrogate model. Based on the level of mechanistic knowledge of the biological system 10 
+and the properties of the developed system of ordinary differential equations, the flow chart 11 
+guides the general decision-making for a machine learning surrogate model considering the 12 
+neural network-based approaches discussed in this review. For each main class of model 13 
+(grey boxes), the required input data are characterized, and major advantages and 14 
+disadvantages of the respective approaches are listed. RNN: recurrent neural network, 15 
+LSTM: long short-term memory, NODE: neural ODE, UDE: universal differential equation, 16 
+PINN: physics-informed neural network, ODE: ordinary differential equation. 17 
+Alt text: Flow chart outlining the decision-making process of choosing a surrogate model for 18 
+a biological system, depending on the availability and technical aspects of the system of 19 
+ordinary differential equations, and the available.  20 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 39
+39 
+ 1 
+Boxes 2 
+Box 1: Mechanistic models of plant growth and metabolism 3 
+Models of varying scope and assumptions have been developed to describe photosynthesis, plant 4 
+metabolism, and growth. 5 
+A. Steady-state photosynthesis models are based on a small-scale reaction network, which 6 
+captures the fixation of CO2 (von Caemmerer, 2000). These models comprise a number of kinetic 7 
+and derived parameters that are calibrated using measurements of the net CO2 assimilation rate (𝐴) 8 
+in response to different levels of intercellular CO2 (𝐶𝑖), irradiance (𝑄), and temperature (𝑇). In 9 
+essence 𝐴 is determined by the difference between fixed and respired CO2 where the calculation of 10 
+CO2 fixation is dependent on the particular limiting factor. Commonly, three limiting factors are 11 
+considered, namely: carboxylation, electron transport, and triose phosphate utilization, resulting in 12 
+three values 𝐴𝑐, 𝐴𝑗, and 𝐴𝑝, form which the minimum constitutes the reported 𝐴. 13 
+B. Stoichiometric metabolic models have been reconstructed on the genome scale for most model 14 
+plants (Tong et al., 2021; Machado et al., 2025). They comprise the stoichiometries of the known 15 
+metabolic reactions as well as associations between the reactions, their catalyzing enzymes, the 16 
+underlying genes. Using Flux Balance Analysis (FBA, Orth et al., 2010), the specific growth rate can 17 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 40
+40 
+be predicted such that metabolic steady state is assured (𝐒𝐯 = 𝟎) and boundaries of reaction fluxes 1 
+are respected (𝐯𝐦𝐢𝐧,  𝐯𝐦𝐚𝐱). The specific growth rate, also relative growth rate (RGR) describes the 2 
+logarithmic difference in biomass between two time points. 3 
+C. Kinetic metabolic models describe the changes of metabolite concentrations over time by a 4 
+system of ordinary differential equations (ODEs). These concentration changes are determined by 5 
+fluxes through reactions, 𝐯. Depending on the respective kinetic formulation (e.g., Michaelis-6 
+Menten or mass action kinetics), different kinetic parameters determine the reaction fluxes, 7 
+including maximum reaction velocities (𝑉𝑚𝑎𝑥) and affinity constants (𝐾𝑚). In many cases, the 8 
+precise parameters (𝑝) are unknown and must be estimated prior to simulations. 9 
+D. Crop growth models integrate various environmental and species-/genotype-dependent 10 
+parameters to model plant growth and yield over whole growing seasons. To this end, details about 11 
+environmental inputs (e.g., irradiance, soil water content, nitrogen availability) are integrated via 12 
+sub-models covering phenology and canopy/plant architecture, which informs biomass production 13 
+and partitioning into different organs. Moreover, feedback between different model components is 14 
+considered as well as impacts of management strategies.  15 
+E. The different model types vary with respect to the described processes and underlying 16 
+assumptions, which influences the type of data that can be integrated. Steady-state 17 
+photosynthesis models (pink) describe a series of steady-state measurements of 𝐴, which range 18 
+from the scale of seconds to hours. Stoichiometric models (blue) assume metabolic steady state, 19 
+which can be assumed for a period of minutes to hours (i.e., exponential growth). In plants, growth 20 
+is slower, but still follows an exponential increase, extending the time scale in this special case 21 
+(dashed line). In kinetic models (green), the time scale can vary, depending on the processes that 22 
+are described. In plants, simulation of light reactions takes place on the sub-second to second 23 
+scale, whereas metabolite concentrations change on the scale of seconds to minutes, and changes 24 
+in stomata opening are placed on the minutes to hours scale. Considering kinetic crop growth 25 
+models, the time scale can extend to days and months as indicated by the dashed line. Finally, 26 
+most crop models (yellow) integrate data over multiple days up to whole growing seasons.  27 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 41
+41 
+ 1 
+ 2 
+Box 2. Classical parameterization approaches or large-scale kinetic models 3 
+Sampling-based parameterization approaches rely on achieving sufficient coverage of the 4 
+feasible parameter space. By evaluating the model with many different, sampled 5 
+parameterizations, a multi-dimensional fitness landscape is obtained. The search space 6 
+can be narrowed down by considering thermodynamic principles, i.e., allowed 7 
+reversibilities of the reactions in the model (Tran et al., 2008; Saa and Nielsen, 2015; Saa 8 
+and Nielsen, 2016; Matos et al., 2022; Weilandt et al., 2023). Posterior distributions of 9 
+model parameters can be obtained by approaches based on Bayesian inference, which, 10 
+however does not scale well for genome-scale models (Groves et al., 2024). Additionally, 11 
+other omics data can be integrated via constraint-based approaches to narrow down the 12 
+search (Haiman et al., 2021; Weilandt et al., 2023). This is possible because the 13 
+frameworks build upon stoichiometric metabolic models, for which a multitude of 14 
+approaches for omics data integration and contextualization exist (Robaina-Estévez and 15 
+Nikoloski, 2017; Cho et al., 2019). Starting from a stoichiometric model, kinetic 16 
+mechanisms are assigned to individual reactions, providing a standardized, traceable 17 
+model formulation. With genome-scale stoichiometric models available for many model 18 
+plants and crops, such skeletons of genome-scale kinetic models can readily be generated. 19 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 42
+42 
+Once the kinetic model is reconstructed, the parameter space is sampled directly or 1 
+indirectly by sampling enzyme states using Monte-Carlo sampling approaches. The 2 
+parameter space of existing, non-standard kinetic models can also be sampled using 3 
+Monte-Carlo sampling approaches (Stapor et al., 2018; Schälte et al., 2023). However, the 4 
+choice of tunable parameters and acceptable simulation results is not as straightforward 5 
+because they have to be manually defined and automated consistency checks for 6 
+simulation results are not possible. Nevertheless, Monte-Carlo sampling has successfully 7 
+been applied to estimate parameters of a large-scale model of C4 photosynthesis for 68 8 
+maize genotypes (Xu et al., 2025), used in downstream analysis based on genetic markers. 9 
+A second class of parameter estimation approaches are based on global 10 
+optimization/fitting. Here, several recently published approaches enable estimation of 11 
+parameters on (near) genome scale (Toumpe et al., 2025). Like most sampling-based 12 
+approaches, these also rely on a stoichiometric model as the basis for assigning reaction-13 
+specific kinetic mechanisms (Gopalakrishnan et al., 2020; Hu et al., 2024). In contrast to 14 
+sampling-based approaches, the focus lies on identifying an optimal parameter set instead 15 
+of an ensemble of adequate parameterizations. For instance in the recent KETCHUP 16 
+approach, an optimization problem is solved, which is constrained by thermodynamic 17 
+principles, mass balances, concentration and parameter bounds, and experimental 18 
+observations (Hu et al., 2024). Moreover, the eigenvalues of the Jacobian matrix at the 19 
+simulated steady state are inspected to assess local stability of the system. However, the 20 
+approach requires matched dataset for fluxomics, metabolomics, and proteomics across 21 
+multiple perturbation states (e.g., mutants), which are limited in plant research. A different 22 
+approach, termed ‘model balancing’ was proposed by Liebermeister and Noor (2021), 23 
+which involves the estimation of consistent kinetic constants, metabolite, and enzyme 24 
+concentrations from ‘omics data and given flux distributions. By penalizing low enzyme 25 
+concentrations, the authors formulated a convex optimization problem with a single 26 
+optimum, where dependencies between kinetic and thermodynamic parameters, 27 
+concentrations, and fluxes are considered. For models that are not in a standardized 28 
+format, classical optimization algorithms, such as generic algorithms can be applied. Zhao 29 
+et al. (2021) have estimated 111 Vmax in a large-scale photosynthesis model using a genetic 30 
+algorithm, which minimized the 𝜒2 distance between measured and predicted A/Ci curves 31 
+under different nitrogen and constant, saturating light conditions. Here, literature and 32 
+assumed Vmax values served as initial values, and were allowed to vary five-fold in the 33 
+optimization. Notably, all other kinetic constants were obtained from the literature or a 34 
+previous version of the model (Zhu et al., 2007).  35 
+ 36 
+  37 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 43
+43 
+Box 3: Neural network surrogates of mechanistic ODE models 1 
+A. A mechanistic kinetic model, consisting of ordinary differential equations (ODEs) 2 
+computes the derivatives of the model states, 𝐲, as a function 𝑓 of time (𝑡), parameters (𝐩), 3 
+and environmental inputs or boundary conditions (𝛌). The derivatives are denoted by 𝑑𝐲 𝑑𝑡⁄ . 4 
+The model is solved using an ODE solver over a time interval from 𝑡0 ≤ 𝑡𝑖 < 𝑡𝑒𝑛𝑑.  5 
+B. Neural network surrogate models can be based on feed-forward networks, which 6 
+consider 𝐩, 𝛌, and potentially initial conditions of the ODE model, 𝐲(𝑡0). Recurrent neural 7 
+networks (RNN) could be used as well using the same inputs, processing sequential inputs 8 
+one step at a time, while keeping a hidden state, introducing dependences between the 9 
+(time) steps. An instance of a RNN is the LSTM architecture (Hochreiter and Schmidhuber, 10 
+1997). Specifically, LSTM models were designed to learn long-term dependencies by 11 
+modifications that control which information is stored, updated, and forgotten. Physics-12 
+informed neural networks (PINNs) are trained to predict the model state at a given time (or 13 
+space) inputs and can accommodate for additional conditions of constraints, here 14 
+depicted as 𝛌. More specifically, the model takes as inputs values of the relevant time and 15 
+space parameters and predicts the state variables of the system at the given time and 16 
+space coordinates. When applied to a metabolic model, the input would be a specific time 17 
+point 𝑡 and the output could be metabolite concentrations measured at 𝑡. The loss function 18 
+then considers (1) the deviation of the predicted from measured concentrations 19 
+(“supervised”) and (2) the deviation of the change in metabolite concentration at randomly 20 
+chosen time points 𝑡0 ≤ 𝜏 ≤ 𝑡 between the expected value from the ODE system and the 21 
+neural network (“unsupervised”) (Yazdani et al., 2020). The second loss term informs the 22 
+neural network of the physics of the ODE model and enables simultaneous estimation of 23 
+the ODE model parameters. To calculate the unsupervised loss, the predicted metabolite 24 
+concentrations, along with the current parameter predictions, are plugged into the ODE 25 
+model to calculate the expected time derivative at 𝜏. Further, the derivative of the neural 26 
+network with respect to its input, 𝜏, is determined using automatic differentiation (Baydin et 27 
+al., 2018). Using this approach, the neural network learns the dynamics of the ODE system, 28 
+while simultaneously optimizing the model’s parameters. Neural ODEs can predict the 29 
+derivatives of model states, enabling simulations using an ODE solver, similar to the 30 
+mechanistic ODE model. Importantly, the gradients of the loss with respect to the models’ 31 
+weights are not determined by standard backpropagation, but by the adjoint sensitivity 32 
+method (Pontryagin et al., 1962). Here, the encoded ODE system is solved backwards by 33 
+using an ODE solver and thereby determining the derivatives of the loss with respect to the 34 
+initial state (or latent representation) and the parameters of the neural network, which are 35 
+integrated over the entire time interval. The autoencoder architecture reduces the size of 36 
+the original model states by learning to generate/encode a latent representation, or 37 
+embedding, which can be decoded, yielding the original model states. This property can be 38 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026
+
+
+PAGE 44
+44 
+used to learn the dynamics of the embedding, instead of the original model states. The 1 
+depictions display trained models and do not consider loss calculation.  2 
+ 3 
+Alt text for figures in Boxes 4 
+Box 1: 5 
+Schematic depiction of mechanistic models of plant growth and metabolism. Panel A 6 
+shows central equations and data requirements for steady-state photosynthesis models. 7 
+Panel B depicts the analysis of stoichiometric metabolic models using constraints used in 8 
+flux balance analysis. Panel C shows a representation of time-course measurements of 9 
+metabolite concentration and example equations of a system of ordinary differential 10 
+equations using Michaelis-Menten kinetics. Panel D shows typical components of a crop 11 
+growth model, which are used to simulate growth of plants or plant organs over time. Panel 12 
+E shows a time arrow from sub-second scale to months indicating the time scales that 13 
+each model type covers.  14 
+Box 3: 15 
+Schematic representation of the inputs and outputs of different surrogate models for 16 
+ordinary differential equations. Panels A and B depict a system of ordinary differential 17 
+equations, a feed-forward neural network, a recurrent neural network, a physics-informed 18 
+neural network, an autoencoder, and a neural ordinary equation model.  19 
+ 20 
+ACCEPTED MANUSCRIPT
+Downloaded from academic.oup.com/jxb/advance-article/doi/10.1093/jxb/erag400/8762412 by Georgia Institute of Technology user on 07 September 2026

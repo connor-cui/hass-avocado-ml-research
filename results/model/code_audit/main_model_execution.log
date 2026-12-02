@@ -1,0 +1,27 @@
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 3/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 5/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 7/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 9/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 11/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 13/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 15/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 17/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 19/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 21/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 23/44
+Near-best parameters are stable in this search; this does not establish biological uniqueness.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 25/44
+Highest sampled observed ethylene: 29 µL/kg/h on day 7.
+Model peak: 29.52 µL/kg/h near day 6.75 (numerical estimate).
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 27/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 29/44
+Local ±10% parameter-perturbation scenarios: 300 accepted; 0 rejected.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 31/44
+LSODA/BDF output agreement passed. Sensitivity is a local diagnostic, not parameter certainty.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 33/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 35/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 37/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 39/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 41/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 43/44
+PASS: model/baseline/Synthetic_Data_Tomato.ipynb executed and saved (368,937 bytes).

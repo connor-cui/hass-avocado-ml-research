@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-11-11T07:51:29+00:00",
+  "last_verified_utc": "2026-11-11T09:27:48.581958+00:00",
+  "elapsed_work_window_minutes": 96.3,
+  "requested_minimum_hours": 3,
+  "requested_target_hours": 6,
+  "three_hour_minimum_elapsed": false,
+  "waiting_to_extend_duration": false,
+  "canonical_primary_run": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\results\\verified",
+  "primary_models_saved_and_reopened": 1745,
+  "separate_Eaks_models_saved_and_reopened": 455,
+  "seed_and_temperature_fits": 294,
+  "copy_equivalence_fit_comparisons": 1450,
+  "protected_files_byte_identical": 1582,
+  "package_versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3",
+    "scikit-learn": "1.7.2",
+    "xgboost": "3.1.1",
+    "joblib": "1.5.2"
+  },
+  "all_three_current_audit_cycles_passed": true,
+  "six_current_figures_visually_reviewed": true,
+  "errors_remaining": [],
+  "main_figures_byte_identical_to_inspected_first_run": {
+    "amplitude_recovery.png": true,
+    "approach_comparison.png": true,
+    "heldout_protocol.png": true,
+    "heldout_replay.png": true
+  }
+}

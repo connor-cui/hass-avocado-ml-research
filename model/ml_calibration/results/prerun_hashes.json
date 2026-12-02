@@ -1,0 +1,13 @@
+{
+  "protocol.json": "58aa7724ccabb858ef7c992cc8d4898d3d7259a9d7a5d621801fa46f3f04bab7",
+  "common.py": "896e657a43aa89cc10f246e9ddeadd92a5f646fc8015edf85a73365e957e6345",
+  "emulator.py": "864a2c68c8efcb536fdd5f612ea4096f9022290069def3dd6f677c71019b7fb2",
+  "bayes.py": "8e6bc82ed242de087b70903fbc21e720bb0207f7507098a8aa666c43711a00a8",
+  "baselines.py": "acd0838e068947024506ba86c6a43776e81e0384dd8c9f418c0ee13f634013a1",
+  "run_study.py": "5cfd18228d1e93d73ef5f62dbcc0a645780e853478eebc2da99f5b9c64c942ea",
+  "analyze.py": "c80853726ff6d31062031a8f4ded9cc0bd3755725301e38d541d312ae726754f",
+  "test_ml_calibration.py": "04e6c641bf6ec9e3db35d9c77110d17fb579b580c8f63ce63e92781120c64bad",
+  "artifacts/emulator.npz": "b928cdad64f75833602ec4cd40baebf43370ed508d3c3142e6392d9016e5d1c5",
+  "stamped_utc": "2026-12-01T19:35:26.256589+00:00",
+  "note": "Written before the amendment-4 fresh evaluation started; no result of that run existed."
+}

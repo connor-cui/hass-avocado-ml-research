@@ -1,0 +1,27 @@
+[
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data\\Gaussian_Noise_WT.ipynb",
+    "sha256": "3495a3db56bce8ab53ed2949d43b8afbb9ed836a0f520c345e80d1271d8baa75",
+    "last_write": "2026-11-12T00:42:52.0954050-05:00"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\synthetic_data\\Gaussian_Observation_Noise.ipynb",
+    "sha256": "7da98b31b64afb429c9e618bbaa91723c4a60705e7ee38e5948de86f8e2cb1f6",
+    "last_write": "2026-11-08T12:41:47.1733915-05:00"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\synthetic_data\\AugGuide_GaussianNoise_SyntheticData.ipynb",
+    "sha256": "a481b3944785bdb8cd6bb00d3f8dfc6ea1d7f4990fdc3fd7e495f52baad4a17e",
+    "last_write": "2026-11-08T12:41:47.1570777-05:00"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\synthetic_data\\Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+    "sha256": "1201bfa947ab8dc45742fe4685a643cba2a364388cf01c1d998074ca27cecf72",
+    "last_write": "2026-11-08T12:41:47.1759860-05:00"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data\\Mechanistic_Monte_Carlo_WT.ipynb",
+    "sha256": "f641f1006ac7163d3ef912e07d332b0d67b58f71cd6d8a67e159f6b9f819cbbf",
+    "last_write": "2026-11-12T00:43:08.2335157-05:00"
+  }
+]

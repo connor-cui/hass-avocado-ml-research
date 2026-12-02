@@ -1,0 +1,32 @@
+field,unit,role,definition
+observation_id,text,audit,Original Figure 3 observation identifier
+series_id,text,audit,Original series identifier
+barrel,text,group,Physical barrel used for grouping and never a predictor
+barrel_id,text,audit,Barrel identifier in the chamber inventory
+source,URL,audit,Publication DOI
+figure,text,audit,Published response panel
+harvest,text,audit,Shared harvest identity
+source_day,day,audit,Original published storage day
+time_origin,text,audit,Original time anchor at barrel assignment
+storage_day,day,predictor,Elapsed storage days after barrel assignment
+temperature_C,deg C,predictor,Storage temperature
+assay_temperature_C,deg C,audit,Jar assay temperature
+inlet_label_uL_L,µL/L,audit,Nominal dose label retaining below-limit notation
+inlet_numeric_uL_L,µL/L,predictor,Nominal dose or reported upper bound when a below-limit flag is set
+inlet_is_upper_bound,boolean,predictor,Air inlet is reported as below 0.05 µL/L and flagged only in expanded models
+gas_scenario,text,audit,Checked outlet history or a labeled low or high case
+gas_last_source_day,day,audit,Last outlet marker day at or before the assay day
+outlet_last_uL_L,µL/L,predictor,Latest available digitized outlet marker at or before the assay day
+outlet_integral_uL_L_day,µL/L × day,predictor,Cumulative exposure from day zero using a left hold stopped at the assay day
+outlet_log1p,dimensionless,predictor,Log of one plus the last outlet value divided by 1 µL/L
+thermal_day_20C,20 °C equivalent day,predictor,Exploratory Arrhenius-scaled day from the published climacteric activation energy
+v0_causal_nmol_kg_s,nmol/kg/s,predictor,Published mechanistic efflux simulated on the assay-day outlet prefix
+target_nmol_kg_s,nmol/kg/s,target,Observed fruit jar efflux from the frozen Figure 3 ledger
+unit,text,audit,Native observed target unit
+response_quality,text,audit,Observation verification status from the frozen ledger
+response_uncertainty,text,audit,Published assay uncertainty note
+trace_tolerance_nmol_kg_s,nmol/kg/s,audit,Graph reading tolerance distinct from biological standard error
+forcing_readiness,text,audit,Step 1B coverage classification
+forcing_note,text,audit,Step 1B reason for the coverage classification
+storage_day_squared,dimensionless,derived predictor,Square of storage day divided by ten before fitting the scaler
+thermal_day_20C_squared,dimensionless,derived predictor,Square of thermal day divided by ten before fitting the scaler

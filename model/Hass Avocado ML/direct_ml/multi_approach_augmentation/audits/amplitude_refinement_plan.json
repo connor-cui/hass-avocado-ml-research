@@ -1,0 +1,41 @@
+{
+  "recorded_utc": "2026-11-11T09:34:47.891833+00:00",
+  "reason": "The first normalized comparison fixes the amplitude Ridge penalty at 10. Test whether that constraint, rather than normalization, explains poor scale recovery. Select every setting inside outer-training groups.",
+  "primary_outputs_preserved": true,
+  "models": [
+    "observed-max shape quadratic Ridge",
+    "mean-window shape quadratic Ridge",
+    "thermal shape quadratic Ridge"
+  ],
+  "amplitude_features": [
+    "temperature only",
+    "temperature plus log inlet dose"
+  ],
+  "amplitude_penalties": [
+    100,
+    10,
+    1,
+    0.1,
+    0.01
+  ],
+  "shape_penalties": [
+    10,
+    1,
+    0.1
+  ],
+  "methods": {
+    "protocol": [
+      "Real only",
+      "Gaussian 5% x8",
+      "Timing"
+    ],
+    "replay": [
+      "Real only",
+      "Gaussian 5% x8",
+      "Mechanistic"
+    ]
+  },
+  "evaluation": "identical 30 original real outcomes; five outer barrel groups; four inner barrel groups",
+  "status": "exploratory prespecified refinement after inspecting first-run errors; not external validation",
+  "efficiency": "cache each shape fit within an inner split/shape penalty; reuse it when comparing amplitude settings"
+}

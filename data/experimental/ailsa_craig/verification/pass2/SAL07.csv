@@ -1,0 +1,24 @@
+Series,Time (days),Ethylene (uL/kg/h),Error half-length,Notes
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",0.2,1.12,,first separable AC pixel (column 31); DFD at 133 px just below
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",0.5,,,"interpolated from column trace; AC and DFD lines overlap at days ~0.5-1.2 (columns 34-38), AC not separable"
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",1.0,,,"interpolated from column trace; AC and DFD lines overlap at days ~0.5-1.2 (columns 34-38), AC not separable"
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",1.5,2.02,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",2.0,4.02,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",2.5,6.21,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",3.0,7.63,,interpolated from column trace; AC merged with DFD line here; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",3.5,9.27,,interpolated from column trace; AC merged with DFD line here; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",4.0,10.46,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",4.5,11.13,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",5.0,11.73,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",5.5,12.09,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",5.89,12.21,,trace maximum (column 70-71)
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",6.0,12.21,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",6.5,11.81,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",7.0,10.92,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",7.5,9.27,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",8.0,7.82,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",8.5,6.36,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",9.0,4.61,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",9.5,2.75,,interpolated from column trace; tol +/-0.20
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",9.53,2.71,,end of dashed line
+"SAL07 Fig2A AC (WT) dashed line, continuous trace",,,,Y-axis bottom label '0' at frame bottom conflicts with tick spacing; if the frame bottom were truly 0 all values would be ~ (153-py)/8.3 i.e. ~+1.8 to +2 higher at the low end. No error bars; no markers (smoothed line).

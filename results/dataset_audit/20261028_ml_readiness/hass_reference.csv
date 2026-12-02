@@ -1,0 +1,13 @@
+﻿time_days,temperature_C,cultivar,clock_anchor,harvest_stage,ethylene_uL_kg_h
+1,20,hass,after_harvest,mature_midseason,0
+2,20,hass,after_harvest,mature_midseason,0
+3,20,hass,after_harvest,mature_midseason,0
+4,20,hass,after_harvest,mature_midseason,2
+5,20,hass,after_harvest,mature_midseason,7
+6,20,hass,after_harvest,mature_midseason,32
+7,20,hass,after_harvest,mature_midseason,209
+8,20,hass,after_harvest,mature_midseason,270
+9,20,hass,after_harvest,mature_midseason,233
+10,20,hass,after_harvest,mature_midseason,123
+11,20,hass,after_harvest,mature_midseason,61
+12,20,hass,after_harvest,mature_midseason,49

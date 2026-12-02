@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-11-11T07:51:29+00:00",
+  "latest_utc": "2026-11-11T09:27:48.581958+00:00",
+  "phase": "Resumed: final report, artifact checks and handoff",
+  "current_run": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\results\\verified",
+  "completed": [
+    "A absolute prediction",
+    "B global/shape/amplitude/thermal alternatives",
+    "C mechanistic-assisted comparison",
+    "three formal audit cycles",
+    "1745 saved primary models independently reopened",
+    "455 Eaks models independently reopened",
+    "294 stability/stress fits",
+    "six figures reviewed",
+    "report and reproduction commands"
+  ],
+  "next_step": "Reconcile final report with the 55-observation secondary benchmark; verify all artifact links and record actual active segments.",
+  "commands_file": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\README.md",
+  "verification_file": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\results\\verified\\verification.json",
+  "last_observed_first_session_utc": "2026-11-11T10:34:53+00:00",
+  "resumed_utc": "2026-11-11T18:42:29+00:00",
+  "unobserved_gap_excluded_from_work_duration": true
+}

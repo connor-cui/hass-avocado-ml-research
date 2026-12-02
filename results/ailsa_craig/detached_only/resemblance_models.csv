@@ -1,0 +1,5 @@
+﻿Model,Pooled R2 (peak-normalised),Free parameters
+One shared curve,0.338,5
+Shared curve + per-study time shift,0.812,21
+Shared curve + per-study shift and scale,0.874,37
+Every study fitted separately,0.972,85

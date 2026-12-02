@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Hass: full pipeline (debug)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_pipeline.py",
+     "args": ["run", "--profile", "grouped-development"], "cwd": "${workspaceFolder}", "console": "integratedTerminal",
+     "python": "${workspaceFolder}/../../.venv/Scripts/python.exe", "env": {"PYTHONDONTWRITEBYTECODE": "1"}, "justMyCode": false},
+    {"name": "Hass: smoke pipeline (debug)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_pipeline.py",
+     "args": ["run", "--profile", "smoke"], "cwd": "${workspaceFolder}", "console": "integratedTerminal",
+     "python": "${workspaceFolder}/../../.venv/Scripts/python.exe", "env": {"PYTHONDONTWRITEBYTECODE": "1"}},
+    {"name": "Hass: status", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_pipeline.py",
+     "args": ["status"], "cwd": "${workspaceFolder}", "console": "integratedTerminal",
+     "python": "${workspaceFolder}/../../.venv/Scripts/python.exe", "env": {"PYTHONDONTWRITEBYTECODE": "1"}},
+    {"name": "Hass: tests", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run_pipeline.py",
+     "args": ["test"], "cwd": "${workspaceFolder}", "console": "integratedTerminal",
+     "python": "${workspaceFolder}/../../.venv/Scripts/python.exe", "env": {"PYTHONDONTWRITEBYTECODE": "1"}}
+  ]
+}

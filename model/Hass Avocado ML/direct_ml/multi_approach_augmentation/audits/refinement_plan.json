@@ -1,0 +1,31 @@
+{
+  "recorded_local": "2026-11-11T03:09:36.406529-05:00",
+  "before_initial_B_outer_score_inspection": true,
+  "refinements": [
+    {
+      "name": "Mean-window scale",
+      "reason": "Most cool curves lack a biological peak. Compare a positive observed-window mean with the observed-window maximum; neither is a true peak."
+    },
+    {
+      "name": "Median amplitude baseline",
+      "reason": "An equal-group median is a useful scale baseline for a primary absolute-error objective. It uses only training groups."
+    },
+    {
+      "name": "Causal V0 feature",
+      "reason": "Reuse the already implemented published-mechanism feature as a controlled simulation-assisted alternative."
+    },
+    {
+      "name": "10% copy share",
+      "reason": "Keep the prior conservative weighting comparison; do not estimate biological replicate frequencies."
+    }
+  ],
+  "no_new_biology": true,
+  "no_outer_score_based_range_tuning": true,
+  "additional_source_role": {
+    "study": "Eaks1983",
+    "role": "separate within-study condition comparison; development",
+    "no_pooling": true,
+    "external_new_harvest_validation": false,
+    "why": "Reuses existing verified Hass records to test whether normalization conclusions depend on assay/cold-history design."
+  }
+}

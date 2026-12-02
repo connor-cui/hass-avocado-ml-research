@@ -1,0 +1,17 @@
+{
+  "spreadsheet_id": "1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA/edit#gid=20361111",
+  "tab": "Hass Phase 3 Sources 2026-11-11",
+  "sheet_id": 20361111,
+  "range": "A1:R11",
+  "table_id": "1170707695",
+  "readback_values_verified": true,
+  "status_dropdown_verified": true,
+  "table_covers_used_rectangle": true,
+  "previous_five_sheet_properties_unchanged": true,
+  "visual_review": "Authenticated browser screenshot inspected: readable gray header, wrapped text, frozen source columns. API verifies all eighteen columns.",
+  "work_integration": "No separate Work session was contacted or assumed to see the local drive.",
+  "local_inventory": "data/source_inventory_v1.csv",
+  "new_accepted_external_numerical_rows": 0,
+  "handoff_rule": "Inventory rows are source metadata, not accepted numerical observations. Return numerical records under the accepted-data schema with provenance and role approval before ingestion."
+}

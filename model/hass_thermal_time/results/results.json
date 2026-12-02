@@ -1,0 +1,155 @@
+{
+  "confirmatory_C1_C2": [
+    {
+      "split": "S1",
+      "event": "T3",
+      "comparison": "ml_thermal_published_firmness - ml_blind",
+      "n": 173,
+      "mean": 0.5700885700773097,
+      "ci95": [
+        0.1664948247267013,
+        0.9741063365443177
+      ],
+      "a_better": 32,
+      "b_better": 141
+    },
+    {
+      "split": "S1",
+      "event": "T5",
+      "comparison": "ml_thermal_published_firmness - ml_blind",
+      "n": 155,
+      "mean": -8.902016968290381,
+      "ci95": [
+        -9.650201793688845,
+        -8.095376990743372
+      ],
+      "a_better": 144,
+      "b_better": 11
+    },
+    {
+      "split": "S2",
+      "event": "T3",
+      "comparison": "ml_thermal_published_firmness - ml_blind",
+      "n": 97,
+      "mean": -0.5853697609074938,
+      "ci95": [
+        -0.8166540264256789,
+        -0.3415734942126248
+      ],
+      "a_better": 87,
+      "b_better": 10
+    },
+    {
+      "split": "S2",
+      "event": "T5",
+      "comparison": "ml_thermal_published_firmness - ml_blind",
+      "n": 127,
+      "mean": 0.979715721254059,
+      "ci95": [
+        0.23677383518992856,
+        1.6656427511176715
+      ],
+      "a_better": 23,
+      "b_better": 104
+    },
+    {
+      "split": "S3",
+      "event": "T5",
+      "comparison": "ml_thermal_learned - ml_temperature_covariate",
+      "n": 128,
+      "mean": 0.4884851127716099,
+      "ci95": [
+        0.451485167346621,
+        0.5232843684940077
+      ],
+      "a_better": 5,
+      "b_better": 123
+    },
+    {
+      "split": "S3",
+      "event": "T5",
+      "comparison": "ml_thermal_learned - ml_blind",
+      "n": 128,
+      "mean": 0.25993448877975867,
+      "ci95": [
+        -0.12936210175685886,
+        0.5622821103139866
+      ],
+      "a_better": 30,
+      "b_better": 98
+    }
+  ],
+  "C3": {
+    "km_median_T3": {
+      "T10": 10.0,
+      "T20": 4.0,
+      "Tamb": 4.0
+    },
+    "ratio_T10_T20": 2.5,
+    "frozen_interval": [
+      2.1264905593407355,
+      4.599981427546324
+    ],
+    "H2_inside": true,
+    "ratio_Tamb_T20": 1.0,
+    "H3_Tamb_slower": false
+  },
+  "conformal_T5": [
+    {
+      "split": "S1",
+      "model": "ml_blind",
+      "coverage80": 0.0,
+      "mean_width_days": 1.1310474353596436
+    },
+    {
+      "split": "S1",
+      "model": "ml_thermal_published_firmness",
+      "coverage80": 0.43870967741935485,
+      "mean_width_days": 2.974654754995864
+    },
+    {
+      "split": "S2",
+      "model": "ml_blind",
+      "coverage80": 0.0,
+      "mean_width_days": 5.018640780217787
+    },
+    {
+      "split": "S2",
+      "model": "ml_thermal_published_firmness",
+      "coverage80": 0.1732283464566929,
+      "mean_width_days": 1.9082284335428854
+    },
+    {
+      "split": "S3",
+      "model": "ml_blind",
+      "coverage80": 0.8046875,
+      "mean_width_days": 2.88173808239661
+    },
+    {
+      "split": "S3",
+      "model": "ml_thermal_published_firmness",
+      "coverage80": 0.3671875,
+      "mean_width_days": 2.856020862538016
+    },
+    {
+      "split": "S3",
+      "model": "ml_thermal_learned",
+      "coverage80": 0.3671875,
+      "mean_width_days": 2.924351800091382
+    },
+    {
+      "split": "S3",
+      "model": "ml_temperature_covariate",
+      "coverage80": 0.5546875,
+      "mean_width_days": 2.7122054681206746
+    }
+  ],
+  "Ea_published_J_mol": {
+    "firmness": 66732.24010781363,
+    "hue": 83431.20973232243
+  },
+  "frozen_ratios_used": {
+    "T10_T20": 2.793532338308458,
+    "Tamb_T20": 1.099502487562189
+  }
+}

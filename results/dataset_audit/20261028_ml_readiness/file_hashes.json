@@ -1,0 +1,14 @@
+{
+  "hass_conditional_reference.corrected.metadata.csv": "5f9477267378d6d0329cc52309a2cf3839fb99b680acfb847ccd07299f5d260a",
+  "hass_reference.csv": "d444725e60106f3f28506bd61a732c261832920683893c2fbcdd79c088329485",
+  "hass_reference.provenance.csv": "ea8f812b405f1dbaab0223e0137f42494e3af378e07b1820afeb642b4deea663",
+  "ml_data_gate.py": "42ce1bdd74560aba5c24e37554b8fb1b9159b7460f1133e6feb4c1132be4a352",
+  "ML_Readiness_Triple_Audit.md": "72e87e2457da20a7c1e11df75d0d1f9e754597069ffcb2d11f0c4c88ad28ea4c",
+  "optional_photographic_hue.csv": "94c6e4559a8d721850fac12a987d00808ad16863c999dee94548d241ce1a39a6",
+  "provenance_corrections.json": "2e8210e7c57383b81e2be57773f5065f19b3dc001743d15340b61bf1c0a0e66e",
+  "publication_folds.json": "d18c3dba9715abd0aa12ea250787f5a8734600ce1aa5f4848cea1d465116760f",
+  "test_ml_data_gate.py": "e811d6b6f928fb6ae159fbbefc57fa3debf1f59a69d0940bec0d2fdd2fbf5f61",
+  "triple_audit_results.json": "de273a068c8c94044d6720395e29b64375b6870794a55e0f03baff6451c0b83b",
+  "wt_tomato.csv": "b3260d25be0308c4eed318ab09b3773cb1e323e7c0b0a9927a726f61737283f7",
+  "wt_tomato.provenance.csv": "51da39c9b5304463a2325a33139da945f22d321121781c8acd873fcdee7bec58"
+}

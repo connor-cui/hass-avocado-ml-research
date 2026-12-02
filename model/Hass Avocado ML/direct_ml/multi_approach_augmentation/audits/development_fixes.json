@@ -1,0 +1,29 @@
+{
+  "fixes": [
+    {
+      "phase": "First A execution",
+      "problem": "Replay support comparisons yielded NumPy booleans that the old JSON writer could not export.",
+      "correction": "Convert NumPy scalars to plain JSON values in the new writer and add a scalar round-trip test. The incomplete checkpoint remains in initial_A_failed_json."
+    },
+    {
+      "phase": "A saved-result review",
+      "problem": "The reused evaluator counts false support flags using identity checks. NumPy booleans could undercount unsupported replay inputs.",
+      "correction": "Convert prediction metadata to built-in scalars before scoring. Run absolute_A afresh and independently recompute support counts. The earlier initial_A remains preserved."
+    },
+    {
+      "phase": "Normalization review",
+      "problem": "Global response scaling can be mistaken for a new curve-shape learner.",
+      "correction": "Retain B1 as an algebraic control; implement separate curve normalization and a protocol-only amplitude estimator for B2."
+    },
+    {
+      "phase": "Gate review",
+      "problem": "Carrying an old audit-stage pass into a new code hash could mark stale checks current.",
+      "correction": "Require ordered cycles on identical code/input hashes; restart at cycle 1 after changes."
+    },
+    {
+      "phase": "Approach comparison review",
+      "problem": "Including algebraically equivalent B1 global scaling in the B selection pool could make a selected B result look like shape learning when it was only absolute regression in scaled units.",
+      "correction": "Keep B1 in fixed-arm tables and equivalence checks, but exclude it from final shape/all selection pools. Preserve preliminary selection results with their earlier definition and state the change."
+    }
+  ]
+}

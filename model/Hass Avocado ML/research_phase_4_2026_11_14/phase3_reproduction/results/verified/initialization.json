@@ -1,0 +1,7436 @@
+[
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9330046268483325,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2691603130344258,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0138282816237272,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2691603130344258,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0138282816237272,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4201091168111133,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4002928615724872,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.1448306089650049,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.22130820337956,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.1448306089650049,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2213082033795601,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9053859480797982,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7445392650095938,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5073401413821423,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5073401413821423,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5157969028274471,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9242125148458371,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9242125148458373,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.3020841191880241,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573826,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573826,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.6420775223702975,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573826,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573826,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.6420775223702975,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8009165711209965,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7445392650095938,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5069801366627308,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0539736009686702,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5069801366627308,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.05397360096867,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5125431200600319,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9826468604869766,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0097570390368318,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4511034517509822,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9823825367700322,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4204457574883804,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9845621751362702,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.8748462582291041,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4518646313575587,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.6321502177885987,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.632150217788599,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.8732136828385666,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Real only",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9330046268483325,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2691603130344256,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0138282816237272,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2691603130344258,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0138282816237272,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4201091168111133,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4002928615724872,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.1448306089650049,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.22130820337956,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.1448306089650049,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.22130820337956,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9053859480797982,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7445392650095938,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5073401413821423,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5073401413821423,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5157969028274471,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9242125148458369,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.924212514845837,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.3020841191880241,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573828,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573825,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.6420775223702975,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573828,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7100878279573825,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.6420775223702975,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8009165711209965,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7445392650095938,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5069801366627308,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.05397360096867,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5069801366627308,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0539736009686695,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5125431200600319,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9826468604869766,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0097570390368318,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4511034517509822,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9823825367700322,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4204457574883804,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9845621751362701,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.8748462582291041,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4518646313575583,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.6321502177885987,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.6321502177885987,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.8732136828385666,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Repeat x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9330046268483325,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2682359045266942,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0131269085689667,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.268235904526694,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0131269085689665,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T02",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4201091168111133,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4002928615724872,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.1456995524253584,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2220787992264759,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.1456995524253584,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.222078799226476,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T03",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9053859480797982,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7445392650095938,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5073796143538988,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5073796143538988,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5158161003303597,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T05",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9227174507402371,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9227174507402374,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2999634347678244,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T06",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7137325836167873,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.713732583616787,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.6435276112933919,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "barrel_holdout",
+    "fold": "T08",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7137325836167873,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.713732583616787,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.6435276112933919,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-d67f084ad72f"
+    ],
+    "suffix_ids": [
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_5",
+    "barrel": "T08",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8009165711209965,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8056740812619922,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.7445392650095938,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.506991308778707,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.050336994480658,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5069913087787071,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0503369944806582,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.5124964882009413,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-1b41de703cb8"
+    ],
+    "suffix_ids": [
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T05",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": false,
+    "reason": "No measured outcome within the declared initialization window",
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9800656768978011,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ffa001ed8df4"
+    ],
+    "suffix_ids": [
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_10",
+    "barrel": "T06",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.8611573232920096,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.7225583589621019,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.2665897253951057,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.0097570390368318,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4511034517509822,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9823825367700322,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.4204457574883804,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 0.9829213915402792,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.8758954490167568,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.449645930979194,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "M3",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.6334345380108508,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N0",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.6334345380108508,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N1",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f"
+    ],
+    "suffix_ids": [
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 1.8799308078131391,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42"
+    ],
+    "suffix_ids": [
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T02",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4"
+    ],
+    "suffix_ids": [
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 2.0
+  },
+  {
+    "eligible": true,
+    "gain": 2.0,
+    "status": "regularized one-scale initialization",
+    "prefix_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69"
+    ],
+    "suffix_ids": [
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "scope": "temperature_holdout",
+    "fold": "temperature_20",
+    "barrel": "T03",
+    "model": "N2",
+    "synthetic_method": "Gaussian 5% x8",
+    "window_days": 4.0
+  }
+]

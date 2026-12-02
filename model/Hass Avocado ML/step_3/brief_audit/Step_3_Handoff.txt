@@ -1,0 +1,17 @@
+The exploratory Hass avocado V2 Ridge experiment and audit are complete.
+
+Equal-barrel mean absolute error on the five held-out barrels, in nmol/kg/s:
+
+V0, published mechanistic model — 0.165689
+V1, one-rate refit — 0.171208
+V2 zero correction — 0.171208
+V2 intercept-only correction — 0.170484
+V2 Ridge — 0.172769
+
+V2 improved T05 and T06 versus V1, worsened T02 and T03, and tied on T08. T03 MAE rose from 0.281501 to 0.285903. Ridge fell back to V1 on days 2–4, where the largest misses occurred, and raised already-high predictions on days 6–8. None of the nonzero correction caps tested beat V1 on the primary score.
+
+The conditional checks stayed separate from the primary score. V2 fell back to V1 on T01 and T04. On T09, it lowered MAE by about 0.0015 under either chamber scenario, though that temperature-and-inlet pair was absent from training. T07 still lacks a complete outlet history. On T10 and T11, V2 fell back to V1 under all four same-harvest scenarios.
+
+The audit reproduced 465 predictions and both saved plots. Changing held-out responses in memory left the fitted pipelines and predictions identical in all five barrel folds and both temperature stress tests. The results cover measured-outlet replay from one harvest. Prospective forecasting and transfer to a new harvest still need a test.
+
+Keep V0 as the reference. Please draft the next Codex prompt around recovering the raw chamber and jar-assay logs and designing a controlled starting-maturity experiment. Start with replicate 20 °C barrels at inlet doses of 1 and 10 µL/L across independent harvests. Record day-zero efflux and maturity, sample before and after the peak, and reserve a blind harvest. Set the criteria for a V3 trial before opening the test outcomes. Defer a Gaussian process until the residual pattern repeats across independent barrels.

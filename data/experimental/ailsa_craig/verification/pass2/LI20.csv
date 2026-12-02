@@ -1,0 +1,7 @@
+Series,Time (days),Ethylene (uL/kg/h),Error half-length,Notes
+"LI20 Fig2b WT (air, red bars)",0.0,1.612,0.795,"0 h after start of air/propylene treatment; bar x 79-91, top row 566.0; upper whisker 0.06, lower whisker 1.53"
+"LI20 Fig2b WT (air, red bars)",0.5,1.669,0.851,"12 h after start of air/propylene treatment; bar x 186-196, top row 565.0; upper whisker 0.11, lower whisker 1.59"
+"LI20 Fig2b WT (air, red bars)",1.0,1.555,0.88,"24 h after start of air/propylene treatment; bar x 293-303, top row 567.0; upper whisker 0.28, lower whisker 1.48"
+"LI20 Fig2b WT (air, red bars)",1.5,3.541,1.986,"36 h after start of air/propylene treatment; bar x 399-409, top row 532.0; upper whisker 0.51, lower whisker 3.46"
+"LI20 Fig2b WT (air, red bars)",2.0,4.96,2.923,"48 h after start of air/propylene treatment; bar x 506-516, top row 507.0; upper whisker 0.96, lower whisker 4.88"
+"LI20 Fig2b WT (air, red bars)",3.0,4.97,2.781,"72 h after start of air/propylene treatment; bar x 612-623, top row 506.8; upper whisker 0.67, lower whisker 4.89"

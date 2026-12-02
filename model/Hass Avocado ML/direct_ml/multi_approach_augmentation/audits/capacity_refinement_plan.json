@@ -1,0 +1,14 @@
+{
+  "role": "Exploratory matched mechanistic refinement, declared before execution",
+  "reason": "Separate the fixed published teacher from a capacity estimated only on current training outcomes.",
+  "parameter": "Vmax_C2H4 only; use the earlier restricted-capacity scope, without replacing its saved fits",
+  "bounds": "0.5 to 2 times the published capacity, fixed before this experiment",
+  "objective": "Equal-barrel MAE in physical units; nine log-spaced checks followed by local bounded scalar minimization",
+  "nesting": "Recalibrate separately on each inner training set. Never give inner validation or outer test outcomes to capacity estimation.",
+  "gas": "Use only measured chamber markers at or before each observation for both calibration and prediction.",
+  "methods": ["Real only", "Gaussian 5% x8", "Mechanistic"],
+  "teacher_cases": "The same one-at-a-time +/-10 percent capacity or climacteric scenarios, centered on the current training-only capacity when applicable",
+  "controls": ["Published-capacity C fits must reproduce the frozen canonical C arms", "Compare the unmodified mechanism under the same causal input prefix"],
+  "limits": "The fixed rate constants and bounds remain source-informed. Published parameters were estimated on this study, so no arm establishes independent external validation.",
+  "forbidden": ["fit capacity using synthetic labels", "reuse outer-calibrated capacity in inner validation", "fit using held-out emission", "change original equations or files"]
+}

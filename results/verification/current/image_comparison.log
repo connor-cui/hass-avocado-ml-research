@@ -1,0 +1,109 @@
+real_day_0 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_0_gain_0.7 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_0_gain_1.15 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_3 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_3_gain_0.7 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_3_gain_1.15 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_5 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_5_gain_0.7 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_5_gain_1.15 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_7 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_7_gain_0.7 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_7_gain_1.15 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_9 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_9_gain_0.7 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+real_day_9_gain_1.15 [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_light [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_dark [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_blue [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_green [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_red [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_texture [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+green_glare_shadow_clutter [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_light [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_dark [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_blue [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_green [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_red [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_texture [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+yellow_glare_shadow_clutter [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_light [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_dark [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_blue [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_green [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_red [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_texture [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_glare_shadow_clutter [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+red_light [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+red_dark [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+red_blue [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+red_green [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+red_red [('original', 'ok'), ('traditional', 'rejected'), ('ai', 'ok')]
+red_texture [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+red_glare_shadow_clutter [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+orange_right_of_center [('original', 'ok'), ('traditional', 'ok'), ('ai', 'ok')]
+[
+  {
+    "method": "ai",
+    "kind": "analytic_fixture",
+    "attempted": 29,
+    "accepted": 29,
+    "mean_seconds": 0.7417523068978535
+  },
+  {
+    "method": "ai",
+    "kind": "exposure_stress",
+    "attempted": 10,
+    "accepted": 10,
+    "mean_seconds": 0.7326314800018736
+  },
+  {
+    "method": "ai",
+    "kind": "real_source",
+    "attempted": 5,
+    "accepted": 5,
+    "mean_seconds": 0.7672848799978965
+  },
+  {
+    "method": "original",
+    "kind": "analytic_fixture",
+    "attempted": 29,
+    "accepted": 29,
+    "mean_seconds": 0.0029237931042283387
+  },
+  {
+    "method": "original",
+    "kind": "exposure_stress",
+    "attempted": 10,
+    "accepted": 10,
+    "mean_seconds": 0.0014317999994091224
+  },
+  {
+    "method": "original",
+    "kind": "real_source",
+    "attempted": 5,
+    "accepted": 5,
+    "mean_seconds": 0.0048603599992929954
+  },
+  {
+    "method": "traditional",
+    "kind": "analytic_fixture",
+    "attempted": 29,
+    "accepted": 28,
+    "mean_seconds": 0.20780233448222762
+  },
+  {
+    "method": "traditional",
+    "kind": "exposure_stress",
+    "attempted": 10,
+    "accepted": 10,
+    "mean_seconds": 0.15530697999929544
+  },
+  {
+    "method": "traditional",
+    "kind": "real_source",
+    "attempted": 5,
+    "accepted": 5,
+    "mean_seconds": 0.18297764000017197
+  }
+]

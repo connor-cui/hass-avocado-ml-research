@@ -1,0 +1,69 @@
+{
+  "images": {
+    "0": {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_0.png",
+      "sha256": "f4d6b25d39af58aa6f547bfa7503d43924f5fe48ef83ba5535b83bbebbd75c12"
+    },
+    "3": {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_3.png",
+      "sha256": "1cfc5709881454c271585a28e07fafa49ccd59a2368efaa3bbb223c4c3925ce5"
+    },
+    "5": {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_5.png",
+      "sha256": "461db1ad569bc6b0df7a52383b4b654f78bb5d8a0aa27f6ff725c5f77ac1f1ab"
+    },
+    "7": {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_7.png",
+      "sha256": "309d2b668d9a22a6b583a1bdd03713458a19bcac2953765cd0789a622e57a310"
+    },
+    "9": {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_9.png",
+      "sha256": "4019c8b92040a8c63b2094244cb6ff6bc6e048a02adcb6a879297387ba27b2e7"
+    }
+  },
+  "references": [
+    {
+      "external_original": "D:\\Transfer_Stuff_To_Connor_Computer\\ethylene model.pdf",
+      "project_copy": "papers/ethylene_modeling/Gwanpua_2018_Hass_Ethylene_Model.pdf",
+      "sha256": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3"
+    },
+    {
+      "external_original": "C:\\Users\\cslha\\Downloads\\Synthetic Data Paper.pdf",
+      "project_copy": "papers/synthetic_data_methods/Wendering_Nikoloski_2026_Mechanistic_ML.pdf",
+      "sha256": "79703460c7b7c3f0218c2cc68693ebc7c566e92569a7f7420bfdaba8cb1ea84e"
+    },
+    {
+      "external_original": "C:\\Users\\cslha\\Downloads\\The Complete Guide to Data Augmentation for Machine Learning - Ethylene.pdf",
+      "project_copy": "papers/synthetic_data_methods/Mehreen_2026_Data_Augmentation_Guide.pdf",
+      "sha256": "5d120a6436581b6ee9ae3f4f992e6dc017503f945273f27200510875d3d06501"
+    },
+    {
+      "external_original": "C:\\Users\\cslha\\Downloads\\Modeling Enzyme Kinetics_Current challenges and future prespectives.pdf",
+      "project_copy": "papers/other_references/Pleiss_2024_Enzyme_Kinetics.pdf",
+      "sha256": "364e71b9a3535db6d18ddab6002418670346cdad7c2d3f12a34dc26d10adb5fe"
+    },
+    {
+      "external_original": "C:\\Users\\cslha\\Downloads\\Deep_Learning Approach to Ethylene Kinetics.pdf",
+      "project_copy": "papers/other_references/Li_Wang_2025_Michaelis_Constants.pdf",
+      "sha256": "ceddbbd6d26fa6438725b30df4fac1b05d7cb62f99e3f07d1db32537aa37264a"
+    },
+    {
+      "external_original": "C:\\Users\\cslha\\Downloads\\Ethylene Data - Image Data (3).pdf",
+      "project_copy": "data/experimental/Ethylene_Data_Image_Data_Compilation.pdf",
+      "sha256": "95c5aaea7b386e32703c46e3c5db48484042e265673ae6e526a8296413be012a"
+    }
+  ],
+  "image_association": "Original five project photographs remain external; no stronger biological matching is inferred.",
+  "experimental_spreadsheet": "Final spreadsheet pending; embedded measured arrays remain in model/baseline/Synthetic_Data_Tomato.ipynb.",
+  "cherry_tomato_source_audit": {
+    "linked_primary_source": "https://www.nature.com/articles/s41598-017-16851-y",
+    "title": "Regulation of ethylene-responsive SlWRKYs involved in color change during tomato fruit ripening",
+    "authors": "Wang et al. (2017)",
+    "doi": "10.1038/s41598-017-16851-y",
+    "evidence": "The compilation PDF cherry-tomato hyperlink leads to this article Figure 2. Figure 2 and Materials and Methods were inspected during Task 3.",
+    "uncertainty_warning": "Compilation column says Std Dev; the primary Figure 2 caption defines error bars as SE of three repeats. Do not treat compiled error-bar readings as SD without checking their provenance; SE-to-SD needs justified n=3 conversion. Rounded zeros are not established zero measurement error.",
+    "time_conditions": "Article days are after a 24-hour treatment; control is air. Ripening and gas measurement are at 25 C. This source context is documented without silently changing current measurement arrays or assigning stronger image/biological matches.",
+    "image_limit": "Displayed fruit pictures are not replicated instrumental hue measurements or verified same-fruit gas/hue pairs.",
+    "status": "Source context traced; final spreadsheet, digitization precision and individual sample associations still require confirmation."
+  }
+}

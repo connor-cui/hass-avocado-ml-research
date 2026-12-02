@@ -1,0 +1,60 @@
+simulated 65000 ODE runs in 83 s; failed/nonphysical 0.000% train, 0.000% validation
+epoch 10: validation RMSE 0.2549
+epoch 20: validation RMSE 0.2152
+epoch 30: validation RMSE 0.1677
+epoch 40: validation RMSE 0.1965
+epoch 50: validation RMSE 0.1766
+epoch 60: validation RMSE 0.1635
+epoch 70: validation RMSE 0.1772
+epoch 80: validation RMSE 0.1794
+epoch 90: validation RMSE 0.1756
+epoch 100: validation RMSE 0.1791
+epoch 110: validation RMSE 0.1602
+epoch 120: validation RMSE 0.1797
+epoch 130: validation RMSE 0.1451
+epoch 140: validation RMSE 0.1503
+epoch 150: validation RMSE 0.1400
+epoch 160: validation RMSE 0.1473
+epoch 170: validation RMSE 0.1472
+epoch 180: validation RMSE 0.1331
+epoch 190: validation RMSE 0.1422
+epoch 200: validation RMSE 0.1281
+epoch 210: validation RMSE 0.1250
+epoch 220: validation RMSE 0.1244
+epoch 230: validation RMSE 0.1203
+epoch 240: validation RMSE 0.1232
+epoch 250: validation RMSE 0.1175
+epoch 260: validation RMSE 0.1162
+epoch 270: validation RMSE 0.1149
+epoch 280: validation RMSE 0.1142
+epoch 290: validation RMSE 0.1124
+epoch 300: validation RMSE 0.1114
+epoch 310: validation RMSE 0.1112
+epoch 320: validation RMSE 0.1113
+epoch 330: validation RMSE 0.1095
+epoch 340: validation RMSE 0.1089
+epoch 350: validation RMSE 0.1095
+epoch 360: validation RMSE 0.1087
+epoch 370: validation RMSE 0.1083
+epoch 380: validation RMSE 0.1083
+epoch 390: validation RMSE 0.1082
+epoch 400: validation RMSE 0.1082
+{
+  "rmse_all": 0.10818511005271032,
+  "rmse_relevant_peak_le_60": 0.08618354969518358,
+  "p95_abs_error_relevant": 0.09426639137539913,
+  "max_abs_error_relevant": 5.285632508264152,
+  "relevant_fraction": 0.824,
+  "ode_ms_per_curve": 20.744317770004272,
+  "emulator_us_per_curve_batched": 39.98756408691406,
+  "speedup": 518.7692284760315,
+  "acceptance_rmse_threshold": 0.05,
+  "passes_rmse": false,
+  "training_runs": 60000,
+  "validation_runs": 5000,
+  "failed_fraction_train": 0.0,
+  "simulation_seconds": 83.36888408660889,
+  "training_seconds": 2431.918794631958,
+  "epochs": 400,
+  "model_core_sha256": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee"
+}

@@ -1,0 +1,988 @@
+[
+  {
+    "recorded_source_url": "https://bmcplantbiol.biomedcentral.com/articles/10.1186/s12870-019-1904-x",
+    "primary_publication_url": "https://bmcplantbiol.biomedcentral.com/articles/10.1186/s12870-019-1904-x",
+    "observations": 7,
+    "observation_ids": [
+      "ECLN-376cf4af3c7d",
+      "ECLN-100d26921465",
+      "ECLN-736d446a2cdb",
+      "ECLN-1f374a048f12",
+      "ECLN-1a3bdf63b09d",
+      "ECLN-badc0d5149da",
+      "ECLN-0f2257ad8260"
+    ],
+    "source_figures": [
+      "Fig1e"
+    ],
+    "verification": {
+      "Accepted numerical observation": 7
+    },
+    "eligibility": {
+      "Limited-use": 7
+    },
+    "min_emission": 0.5,
+    "max_emission": 4,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "primary_publication_url": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "observations": 65,
+    "observation_ids": [
+      "ECLN-d67f084ad72f",
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d",
+      "ECLN-16c5de164750",
+      "ECLN-67e887a97925",
+      "ECLN-32d118b9d901",
+      "ECLN-b8dd72f46c3e",
+      "ECLN-fc6344b740f8",
+      "ECLN-4ed56b5c14f9",
+      "ECLN-2c672061219e",
+      "ECLN-74195ddf7239",
+      "ECLN-fb3b15b6478c",
+      "ECLN-6cc6f2ba1533",
+      "ECLN-ad35c4e68905",
+      "ECLN-32b2f28721c7",
+      "ECLN-60a6ce559a15",
+      "ECLN-1b41de703cb8",
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb",
+      "ECLN-ffa001ed8df4",
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39",
+      "ECLN-a6998f332a06",
+      "ECLN-fbd1460fc9ad",
+      "ECLN-d4f539c8d555",
+      "ECLN-646d2e0d0652",
+      "ECLN-31ea115691e4",
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58",
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7",
+      "ECLN-077aa1a37e10",
+      "ECLN-4ff7829ba05e",
+      "ECLN-fc591943c448",
+      "ECLN-4aa5fc269c76",
+      "ECLN-69f90a28da36",
+      "ECLN-ac0b1e7550db",
+      "ECLN-fe2863c8142f",
+      "ECLN-b81b4fbbbf2c",
+      "ECLN-f77ea8ec3932",
+      "ECLN-4ccd1a4db246",
+      "ECLN-7f906ba5aafb",
+      "ECLN-800a415f37c1",
+      "ECLN-e9a3c40b7b36",
+      "ECLN-ba162b5ccc8c",
+      "ECLN-ac113a950fc8",
+      "ECLN-1403b7b423b2",
+      "ECLN-075731270c06"
+    ],
+    "source_figures": [
+      "Fig3",
+      "Fig8B"
+    ],
+    "verification": {
+      "Accepted numerical observation": 65
+    },
+    "eligibility": {
+      "Conditional": 65
+    },
+    "min_emission": 0.41,
+    "max_emission": 162.55,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://doi.org/10.1093/jxb/erp185",
+    "primary_publication_url": "https://doi.org/10.1093/jxb/erp185",
+    "observations": 12,
+    "observation_ids": [
+      "ECLN-1cffb3f05732",
+      "ECLN-c6bfa7b820db",
+      "ECLN-f9b045a69d29",
+      "ECLN-5aa11461eb64",
+      "ECLN-74083db74fa3",
+      "ECLN-47deb34abc81",
+      "ECLN-4555f92a47ae",
+      "ECLN-5d2040b25143",
+      "ECLN-94879f7100ea",
+      "ECLN-bdc98eefbd58",
+      "ECLN-429e8c940312",
+      "ECLN-c7be403f5166"
+    ],
+    "source_figures": [
+      "Fig5 open WT-minus circles"
+    ],
+    "verification": {
+      "Accepted numerical observation": 12
+    },
+    "eligibility": {
+      "Primary": 12
+    },
+    "min_emission": 0.2,
+    "max_emission": 6.6,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://doi.org/10.1093/plphys/kiaf291",
+    "primary_publication_url": "https://doi.org/10.1093/plphys/kiaf291",
+    "observations": 25,
+    "observation_ids": [
+      "ECLN-761af8b196ad",
+      "ECLN-0c9c24b4a0f5",
+      "ECLN-7158c1c24ba8",
+      "ECLN-c404754a8404",
+      "ECLN-919b348884ec",
+      "ECLN-9b56a78c0549",
+      "ECLN-976de500e411",
+      "ECLN-25e7c8ad978c",
+      "ECLN-f0f62e539476",
+      "ECLN-adcf341a78e2",
+      "ECLN-68afc6f6a9a1",
+      "ECLN-bcde6cee619c",
+      "ECLN-0e743571ff47",
+      "ECLN-372617b95a1f",
+      "ECLN-ef33fd16cf7d",
+      "ECLN-bb2815e135f9",
+      "ECLN-c7302042e30c",
+      "ECLN-1b466b176ee0",
+      "ECLN-57965de1f639",
+      "ECLN-bad1b96bfce2",
+      "ECLN-2080f2a73f8c",
+      "ECLN-3ab013c9baaf",
+      "ECLN-0730cba972b6",
+      "ECLN-3f9de7fe0e82",
+      "ECLN-9cc9017459d8"
+    ],
+    "source_figures": [
+      "Aprilyanto2025 Fig2A boxplot medians"
+    ],
+    "verification": {
+      "Accepted numerical observation": 20,
+      "Accepted stage-only observation": 5
+    },
+    "eligibility": {
+      "Limited-use": 25
+    },
+    "min_emission": 0.07,
+    "max_emission": 7.5,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://doi.org/10.1104/pp.52.1.38",
+    "primary_publication_url": "https://doi.org/10.1104/pp.52.1.38",
+    "observations": 63,
+    "observation_ids": [
+      "ECLN-08be61c47325",
+      "ECLN-fc63355781ba",
+      "ECLN-6086d5c317c6",
+      "ECLN-18636aa067f1",
+      "ECLN-1ff46883355d",
+      "ECLN-788037c32f13",
+      "ECLN-2e42fa6a0eb4",
+      "ECLN-f205f680eed4",
+      "ECLN-46a0e0ee8603",
+      "ECLN-0d90633985aa",
+      "ECLN-1e69d5027119",
+      "ECLN-410126b4466c",
+      "ECLN-d0d674f3e0ba",
+      "ECLN-2d16cd54fe28",
+      "ECLN-660000a174e7",
+      "ECLN-e9fa88f2c886",
+      "ECLN-dd0d9e88888f",
+      "ECLN-9175c60efdd0",
+      "ECLN-a749a619103e",
+      "ECLN-8b33807aca00",
+      "ECLN-28c5a95171a8",
+      "ECLN-6ba135d69273",
+      "ECLN-655b27022631",
+      "ECLN-cd801f24a085",
+      "ECLN-6815daa1eb49",
+      "ECLN-6c139be8a440",
+      "ECLN-828595720a67",
+      "ECLN-f8694ad48f18",
+      "ECLN-a999dd3a1a8f",
+      "ECLN-63423cfa1ce8",
+      "ECLN-5b5181394298",
+      "ECLN-09c327585c26",
+      "ECLN-9c88145a35e7",
+      "ECLN-b306fcf972fe",
+      "ECLN-f33f498962f3",
+      "ECLN-eca5a34393fb",
+      "ECLN-b9dcc1e4781d",
+      "ECLN-e45ea16a9b36",
+      "ECLN-53431e993d7e",
+      "ECLN-47e5d7dab03a",
+      "ECLN-89ff433d347e",
+      "ECLN-3f865b1ed70e",
+      "ECLN-be05a25a53ac",
+      "ECLN-4dbced125dfa",
+      "ECLN-3a1584a66476",
+      "ECLN-7c619245b379",
+      "ECLN-ba1151171e84",
+      "ECLN-29844c9cc7e9",
+      "ECLN-defacb83a64c",
+      "ECLN-2422987c7d16",
+      "ECLN-708e6e66f317",
+      "ECLN-f832dfa526db",
+      "ECLN-4713609bdcbc",
+      "ECLN-c9d7c32189de",
+      "ECLN-447dfa032803",
+      "ECLN-f3d1b521354f",
+      "ECLN-f22968b6f56e",
+      "ECLN-842901bd4615",
+      "ECLN-330436ee85cb",
+      "ECLN-e79778a08ef9",
+      "ECLN-d8d779850c44",
+      "ECLN-8a0b06a1588c",
+      "ECLN-905f3c8a2cf5"
+    ],
+    "source_figures": [
+      "Fig2, not fully reverified"
+    ],
+    "verification": {
+      "Accepted numerical observation": 44,
+      "Not verified; excluded from calibration": 19
+    },
+    "eligibility": {
+      "Limited-use": 44,
+      "Excluded": 19
+    },
+    "min_emission": 0,
+    "max_emission": 21,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://doi.org/10.17113/ftb.58.02.20.6207",
+    "primary_publication_url": "https://doi.org/10.17113/ftb.58.02.20.6207",
+    "observations": 7,
+    "observation_ids": [
+      "ECLN-fa9c8d36acf2",
+      "ECLN-ee5c458ad252",
+      "ECLN-8bf0571705a0",
+      "ECLN-4be8b4e496d8",
+      "ECLN-82eb5530d4d6",
+      "ECLN-31d03d4a627d",
+      "ECLN-283730d623ba"
+    ],
+    "source_figures": [
+      "Fig3a WT"
+    ],
+    "verification": {
+      "Accepted numerical observation": 7
+    },
+    "eligibility": {
+      "Limited-use": 7
+    },
+    "min_emission": 1.08,
+    "max_emission": 18.07,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://doi.org/10.3390/foods12061197",
+    "primary_publication_url": "https://doi.org/10.3390/foods12061197",
+    "observations": 5,
+    "observation_ids": [
+      "ECLN-3c28fb1e760d",
+      "ECLN-1a6a498309e0",
+      "ECLN-48f2658e6e52",
+      "ECLN-ef24fc557ab4",
+      "ECLN-0c4c37dd4036"
+    ],
+    "source_figures": [
+      "Fig2 open-box control"
+    ],
+    "verification": {
+      "Accepted numerical observation": 5
+    },
+    "eligibility": {
+      "Primary": 5
+    },
+    "min_emission": 0.91,
+    "max_emission": 4.66,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154072",
+    "primary_publication_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154072",
+    "observations": 21,
+    "observation_ids": [
+      "ECLN-67920954d3c6",
+      "ECLN-747e0847f4b3",
+      "ECLN-23dac284874e",
+      "ECLN-aab500e4856e",
+      "ECLN-bd54925019a0",
+      "ECLN-d68c6642ff70",
+      "ECLN-d319b74f3fda",
+      "ECLN-34ca4099bea2",
+      "ECLN-5bed920da033",
+      "ECLN-d4e36e588fff",
+      "ECLN-76c074f35f6e",
+      "ECLN-af9ec64a43ef",
+      "ECLN-357944427cdc",
+      "ECLN-e82c8bd9cda4",
+      "ECLN-a5dbf0ae8ef7",
+      "ECLN-8d34fda0c0c8",
+      "ECLN-4a505b12231c",
+      "ECLN-01983076019f",
+      "ECLN-5dcd79a3c2a7",
+      "ECLN-f768ad20a77d",
+      "ECLN-424f648aa1af"
+    ],
+    "source_figures": [
+      "Fig1C"
+    ],
+    "verification": {
+      "Accepted numerical observation": 21
+    },
+    "eligibility": {
+      "Conditional": 7,
+      "Limited-use": 14
+    },
+    "min_emission": 0.29,
+    "max_emission": 6.91,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "primary_publication_url": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "observations": 33,
+    "observation_ids": [
+      "ECLN-be1d435aea2f",
+      "ECLN-35673c0adffa",
+      "ECLN-bfb58d97c52d",
+      "ECLN-cfb8b07c7d57",
+      "ECLN-3a069a3cc4b2",
+      "ECLN-e39a9790355e",
+      "ECLN-05b740a49524",
+      "ECLN-3edbed2c8cbd",
+      "ECLN-058a98d1ed38",
+      "ECLN-05ef439afd0c",
+      "ECLN-16f02b791218",
+      "ECLN-1098e77f20bb",
+      "ECLN-bc5062a49cee",
+      "ECLN-ce53c6e43734",
+      "ECLN-4e88251af9cf",
+      "ECLN-0b94a1a1a6d3",
+      "ECLN-0adb871d4914",
+      "ECLN-299e5cddd93e",
+      "ECLN-690e52541a5c",
+      "ECLN-a7047085ff0d",
+      "ECLN-719b0de1c1a2",
+      "ECLN-3cc7b179cb01",
+      "ECLN-43792e70becf",
+      "ECLN-4feb69d197d6",
+      "ECLN-cf8de85be09f",
+      "ECLN-d46429f9ddd3",
+      "ECLN-baeabc41ae18",
+      "ECLN-48c649faaa4b",
+      "ECLN-f22273074ed3",
+      "ECLN-6e8da18104d2",
+      "ECLN-e254d92cd2d6",
+      "ECLN-b28f828efa22",
+      "ECLN-d127fc2ed14e"
+    ],
+    "source_figures": [
+      "Fig3 lower panel"
+    ],
+    "verification": {
+      "Accepted numerical observation": 33
+    },
+    "eligibility": {
+      "Limited-use": 33
+    },
+    "min_emission": 0.007,
+    "max_emission": 0.15,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10416649/",
+    "primary_publication_url": "https://doi.org/10.3389/fpls.2023.1227349",
+    "observations": 5,
+    "observation_ids": [
+      "ECLN-79c2afe4a0c0",
+      "ECLN-961b2a174fe9",
+      "ECLN-e886561e72e9",
+      "ECLN-0d02902e83b4",
+      "ECLN-246d51245719"
+    ],
+    "source_figures": [
+      "Fig1D left non-treated20°C"
+    ],
+    "verification": {
+      "Accepted numerical observation": 5
+    },
+    "eligibility": {
+      "Primary": 5
+    },
+    "min_emission": 0.63,
+    "max_emission": 8.15,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC549760/?page=5",
+    "primary_publication_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC549760/?page=5",
+    "observations": 17,
+    "observation_ids": [
+      "ECLN-ad9ad4b94b18",
+      "ECLN-605b8d1880d2",
+      "ECLN-cd3ea4bdb625",
+      "ECLN-a1a4a248de28",
+      "ECLN-9c4133cc157f",
+      "ECLN-b3b99510ede1",
+      "ECLN-3fbceeb39b12",
+      "ECLN-cdb9e0da40d2",
+      "ECLN-046a71f3be84",
+      "ECLN-5fade711525e",
+      "ECLN-e88864bf9fc4",
+      "ECLN-2cedefab6946",
+      "ECLN-2f1fd7a98f67",
+      "ECLN-abc593d66f2d",
+      "ECLN-f417f161f62e",
+      "ECLN-83a303f947a7",
+      "ECLN-635e005c3719"
+    ],
+    "source_figures": [
+      "Original scan, source tab mapping unresolved"
+    ],
+    "verification": {
+      "Accepted numerical observation": 17
+    },
+    "eligibility": {
+      "Limited-use": 17
+    },
+    "min_emission": 0.02,
+    "max_emission": 0.82,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "primary_publication_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "observations": 16,
+    "observation_ids": [
+      "ECLN-8fa026657d0b",
+      "ECLN-eff156587dca",
+      "ECLN-7279a477928e",
+      "ECLN-388ad23edbbe",
+      "ECLN-3388bcee098a",
+      "ECLN-450b4cdda4b4",
+      "ECLN-e719e3da76fe",
+      "ECLN-945aa33dadbd",
+      "ECLN-d93e7183e7ce",
+      "ECLN-3bd83df89c13",
+      "ECLN-79bd5bd99f17",
+      "ECLN-3d9b6488edb5",
+      "ECLN-a526154985c9",
+      "ECLN-6a7fad6097ba",
+      "ECLN-cb19ab67692f",
+      "ECLN-2aa592ace386"
+    ],
+    "source_figures": [
+      "RIN2020 Fig2a"
+    ],
+    "verification": {
+      "Accepted stage-only observation": 4,
+      "Accepted numerical observation": 12
+    },
+    "eligibility": {
+      "Limited-use": 16
+    },
+    "min_emission": 0.1,
+    "max_emission": 9,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421474/",
+    "primary_publication_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421474/",
+    "observations": 18,
+    "observation_ids": [
+      "ECLN-da3fd3b79f72",
+      "ECLN-4422c704b3fe",
+      "ECLN-e4e3faf90dac",
+      "ECLN-f198a243f2a3",
+      "ECLN-c28eba3e219e",
+      "ECLN-c1412bad0efd",
+      "ECLN-2df3ae1ac64e",
+      "ECLN-3ae63b528220",
+      "ECLN-8e1a1754bb47",
+      "ECLN-4c24821f6dfe",
+      "ECLN-5bf5251d5ce2",
+      "ECLN-eeaa2ec60728",
+      "ECLN-e99f8a64d20a",
+      "ECLN-9fe640dcacf7",
+      "ECLN-6f5ddf96b20b",
+      "ECLN-5f10d8420913",
+      "ECLN-e0c2444385ce",
+      "ECLN-1a26bd87fe17"
+    ],
+    "source_figures": [
+      "Huang2022 Fig3B"
+    ],
+    "verification": {
+      "Accepted numerical observation": 18
+    },
+    "eligibility": {
+      "Limited-use": 18
+    },
+    "min_emission": 0,
+    "max_emission": 16,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "primary_publication_url": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "observations": 69,
+    "observation_ids": [
+      "ECLN-7e10d46f97c8",
+      "ECLN-45983d3c64b9",
+      "ECLN-2f14430f832c",
+      "ECLN-a8f35b0fa85c",
+      "ECLN-513cf3d9f4db",
+      "ECLN-08f9ae8541e1",
+      "ECLN-f7cff3320ab5",
+      "ECLN-efddaab56937",
+      "ECLN-228c508f672c",
+      "ECLN-a3bd655890f3",
+      "ECLN-921b79868b3d",
+      "ECLN-1c7587ee015a",
+      "ECLN-66e60cc5f0c2",
+      "ECLN-c5bfff0a4da5",
+      "ECLN-097cc1d51b84",
+      "ECLN-88dc3bdc79e3",
+      "ECLN-7eef274d3dd4",
+      "ECLN-5f1baa294241",
+      "ECLN-becc0ec8e045",
+      "ECLN-50ec4e47afcd",
+      "ECLN-9c550c3eea39",
+      "ECLN-6f5fc94bc81f",
+      "ECLN-c284fdc0282c",
+      "ECLN-20c75ca7ef13",
+      "ECLN-0470bfae2d70",
+      "ECLN-fbb990b984ec",
+      "ECLN-22eafdd34cf9",
+      "ECLN-eb1328c395cb",
+      "ECLN-3b0f2a2d7e09",
+      "ECLN-c6ae94deb76f",
+      "ECLN-4234a6497b77",
+      "ECLN-2498da13789c",
+      "ECLN-93b0c1bf68bc",
+      "ECLN-07cddd02c013",
+      "ECLN-a5948113db0c",
+      "ECLN-a57b59ced058",
+      "ECLN-b3664956e2e4",
+      "ECLN-1bbcbe66f725",
+      "ECLN-0264e7018995",
+      "ECLN-1f7919571cd3",
+      "ECLN-be431d34ee62",
+      "ECLN-e407a338822e",
+      "ECLN-03c109f258d6",
+      "ECLN-fb87fa2e181b",
+      "ECLN-e25ee456ec65",
+      "ECLN-38f192d660e5",
+      "ECLN-1d8d206bdba4",
+      "ECLN-4c45fadd856a",
+      "ECLN-98716c044a42",
+      "ECLN-5331d11a368d",
+      "ECLN-9ec6480c4db4",
+      "ECLN-1c7a8b2bad9f",
+      "ECLN-f90d81941f07",
+      "ECLN-c508f6ef2b25",
+      "ECLN-560e6a93a037",
+      "ECLN-8b018a1c0f21",
+      "ECLN-444466b87975",
+      "ECLN-3a6eadf2e698",
+      "ECLN-043e31ddbd58",
+      "ECLN-a7f54a858ee9",
+      "ECLN-e1c155091f50",
+      "ECLN-51517089392a",
+      "ECLN-8ea76762a993",
+      "ECLN-d380f08fd856",
+      "ECLN-c00f6b830d76",
+      "ECLN-13e907bb4bdf",
+      "ECLN-f74b9ed3e83c",
+      "ECLN-0bce937e8365",
+      "ECLN-e8e1f25ca48a"
+    ],
+    "source_figures": [
+      "Fig4",
+      "Fig6"
+    ],
+    "verification": {
+      "Accepted numerical observation": 69
+    },
+    "eligibility": {
+      "Conditional": 33,
+      "Limited-use": 24,
+      "Primary": 12
+    },
+    "min_emission": 0,
+    "max_emission": 270,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.765897/full",
+    "primary_publication_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.765897/full",
+    "observations": 11,
+    "observation_ids": [
+      "ECLN-ae717827b2ae",
+      "ECLN-803201f4270b",
+      "ECLN-70930a8da665",
+      "ECLN-d314ad52a542",
+      "ECLN-3ccf4575de91",
+      "ECLN-0dfbde2def9f",
+      "ECLN-f3b3c3708e0d",
+      "ECLN-640116a2f976",
+      "ECLN-6ef4dea40c8c",
+      "ECLN-ab08083d28e9",
+      "ECLN-700fec6c17fe"
+    ],
+    "source_figures": [
+      "Fig1C",
+      "Fig1F"
+    ],
+    "verification": {
+      "Accepted numerical observation": 11
+    },
+    "eligibility": {
+      "Conditional": 11
+    },
+    "min_emission": 0,
+    "max_emission": 0.078,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "primary_publication_url": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "observations": 42,
+    "observation_ids": [
+      "ECLN-68442fc59b22",
+      "ECLN-229201467b93",
+      "ECLN-609daf2d0c8b",
+      "ECLN-e58cd298c70f",
+      "ECLN-df9b3245f29a",
+      "ECLN-7d6735929ac8",
+      "ECLN-c42a90191f9e",
+      "ECLN-37d91995a8e0",
+      "ECLN-a4d2db4c78da",
+      "ECLN-706f57a71133",
+      "ECLN-336bb9cd0071",
+      "ECLN-86a1c774b71d",
+      "ECLN-bdba3e825fdb",
+      "ECLN-35dbf09a58e7",
+      "ECLN-87b5990acdb7",
+      "ECLN-30d975927cb7",
+      "ECLN-0d68b9ddf20c",
+      "ECLN-a09f0714a0f0",
+      "ECLN-18fab9bc4ae2",
+      "ECLN-4fc2245c6814",
+      "ECLN-7222d946fdda",
+      "ECLN-7f6c65526851",
+      "ECLN-ef30d646a41e",
+      "ECLN-bbd509f55377",
+      "ECLN-115277774828",
+      "ECLN-8811add6cf67",
+      "ECLN-ac529a6cd71f",
+      "ECLN-0ddb767eab7a",
+      "ECLN-a5d2c5c03fa1",
+      "ECLN-cc0f9e15e0c8",
+      "ECLN-0a5f2f81fe16",
+      "ECLN-2e0ef020461b",
+      "ECLN-305a073f3e1a",
+      "ECLN-44899cb84f50",
+      "ECLN-4e1c74ed238d",
+      "ECLN-5ec9476ec2b5",
+      "ECLN-5c7569ac5d3b",
+      "ECLN-efc3115e7712",
+      "ECLN-f4532ca093fa",
+      "ECLN-ab777b147954",
+      "ECLN-1cf56fef1ba4",
+      "ECLN-563e95db658a"
+    ],
+    "source_figures": [
+      "Fig1B / Results2.1"
+    ],
+    "verification": {
+      "Accepted numerical observation": 42
+    },
+    "eligibility": {
+      "Limited-use": 42
+    },
+    "min_emission": 0,
+    "max_emission": 10,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "primary_publication_url": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "observations": 12,
+    "observation_ids": [
+      "ECLN-0c09d8563f4a",
+      "ECLN-a5ed72441a80",
+      "ECLN-c69613344850",
+      "ECLN-81c909db7458",
+      "ECLN-1b7ca30de596",
+      "ECLN-17d853f10b8a",
+      "ECLN-f3ecb593d7da",
+      "ECLN-a826ac353f75",
+      "ECLN-f07047cfee48",
+      "ECLN-89ccaecd5a9f",
+      "ECLN-e79dcaef1269",
+      "ECLN-89ce2aa2c318"
+    ],
+    "source_figures": [
+      "Table1"
+    ],
+    "verification": {
+      "Accepted numerical observation": 12
+    },
+    "eligibility": {
+      "Limited-use": 12
+    },
+    "min_emission": 0.13,
+    "max_emission": 0.52,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "primary_publication_url": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "observations": 55,
+    "observation_ids": [
+      "ECLN-785555b25166",
+      "ECLN-3978bbdae23a",
+      "ECLN-49d9c0e626f8",
+      "ECLN-573f0b154002",
+      "ECLN-ed55b7c4c2e8",
+      "ECLN-df6985503df8",
+      "ECLN-ca5e7de4c284",
+      "ECLN-1daef0047919",
+      "ECLN-5909e30a0774",
+      "ECLN-1012b6bc3888",
+      "ECLN-eec6d1f71638",
+      "ECLN-7c86a57b8d07",
+      "ECLN-d171cb14cb14",
+      "ECLN-850710299388",
+      "ECLN-0735cb1122a0",
+      "ECLN-a0baed3843cd",
+      "ECLN-9a6d48d53180",
+      "ECLN-72bca648c597",
+      "ECLN-8fd5806b2cb3",
+      "ECLN-5e3aaf336bff",
+      "ECLN-bff4297db4f2",
+      "ECLN-51e3ed110e87",
+      "ECLN-2595c6e0e543",
+      "ECLN-39af07846b00",
+      "ECLN-2804958e8270",
+      "ECLN-a204d3c80367",
+      "ECLN-a9b33d50f9c1",
+      "ECLN-231add703d70",
+      "ECLN-cb7f477a4a1e",
+      "ECLN-7f33d272b1ef",
+      "ECLN-acda56f9a845",
+      "ECLN-88c7ca643933",
+      "ECLN-773c921a99cc",
+      "ECLN-8e32f95844bd",
+      "ECLN-a8dfc70197a7",
+      "ECLN-5b2b611f2f89",
+      "ECLN-acc92d9a1461",
+      "ECLN-d16d7505c766",
+      "ECLN-abc1c1e33a35",
+      "ECLN-8e1e788985ee",
+      "ECLN-fbb3fa7eb560",
+      "ECLN-59e6b663a8c3",
+      "ECLN-1f3ba337153d",
+      "ECLN-e6de9e8f6120",
+      "ECLN-4f9a87ff6b9d",
+      "ECLN-6c14935d86db",
+      "ECLN-51699d05a42c",
+      "ECLN-a8f19abbc75b",
+      "ECLN-9e4c547276ad",
+      "ECLN-4d5efe4ec2ce",
+      "ECLN-f2f6a15b419f",
+      "ECLN-4fa1c814b995",
+      "ECLN-15e6720ca15c",
+      "ECLN-83d3e7f02895",
+      "ECLN-b3493eb9d8bf"
+    ],
+    "source_figures": [
+      "Fig7, not fully reverified"
+    ],
+    "verification": {
+      "Not verified; excluded from calibration": 55
+    },
+    "eligibility": {
+      "Excluded": 55
+    },
+    "min_emission": 0.5,
+    "max_emission": 4,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.researchgate.net/figure/Time-course-of-ethylene-evolution-by-young-stage-I-and-mature-stage-III-Valencia_fig1_5423397",
+    "primary_publication_url": "https://www.researchgate.net/figure/Time-course-of-ethylene-evolution-by-young-stage-I-and-mature-stage-III-Valencia_fig1_5423397",
+    "observations": 7,
+    "observation_ids": [
+      "ECLN-22e915f94ec1",
+      "ECLN-a3bd2ecfeda6",
+      "ECLN-a7018bae5067",
+      "ECLN-9a38309586e6",
+      "ECLN-c0e7bf7e4cca",
+      "ECLN-104d70d98dab",
+      "ECLN-6e988f499a18"
+    ],
+    "source_figures": [
+      "Katz2004 Fig3"
+    ],
+    "verification": {
+      "Accepted numerical observation": 7
+    },
+    "eligibility": {
+      "Limited-use": 7
+    },
+    "min_emission": 0,
+    "max_emission": 65,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.researchgate.net/figure/Time-course-of-tomato-fruit-ripening-manipulated-by-ethylene-or-1-MCP-Green-mature_fig9_321395470",
+    "primary_publication_url": "https://doi.org/10.1038/s41598-017-16851-y",
+    "observations": 5,
+    "observation_ids": [
+      "ECLN-594e8c9e2a8a",
+      "ECLN-869534b10e9d",
+      "ECLN-ed10b1a88dfc",
+      "ECLN-2833d700f24c",
+      "ECLN-462a729d469f"
+    ],
+    "source_figures": [
+      "WRKY2017 Fig2c filled black control"
+    ],
+    "verification": {
+      "Accepted numerical observation": 5
+    },
+    "eligibility": {
+      "Primary": 5
+    },
+    "min_emission": 0,
+    "max_emission": 28,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.researchgate.net/profile/Islam-El-Sharkawy/publication/263745137_TIR1-like_auxin-receptors_are_involved_in_the_regulation_of_plum_fruit_development/links/0f31753c77aaf423bf000000/TIR1-like-auxin-receptors-are-involved-in-the-regulation-of-plum-fruit-development.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19",
+    "primary_publication_url": "https://www.researchgate.net/profile/Islam-El-Sharkawy/publication/263745137_TIR1-like_auxin-receptors_are_involved_in_the_regulation_of_plum_fruit_development/links/0f31753c77aaf423bf000000/TIR1-like-auxin-receptors-are-involved-in-the-regulation-of-plum-fruit-development.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19",
+    "observations": 35,
+    "observation_ids": [
+      "ECLN-bbd03db51ca9",
+      "ECLN-42b8ec06dd18",
+      "ECLN-38219b4ac6d9",
+      "ECLN-24b60b5689a8",
+      "ECLN-8a423bfd96a7",
+      "ECLN-adc47f40c897",
+      "ECLN-938f842c1cae",
+      "ECLN-f04aab5941e4",
+      "ECLN-922f909cd756",
+      "ECLN-ace7757ea9ba",
+      "ECLN-5e353575df83",
+      "ECLN-7bdb069e68df",
+      "ECLN-44354817d539",
+      "ECLN-e729a1493266",
+      "ECLN-324f741074d4",
+      "ECLN-d1aa2a8c8b23",
+      "ECLN-7fa1726aff6d",
+      "ECLN-f4b82d409794",
+      "ECLN-b11b7b8dc422",
+      "ECLN-a7aad789773d",
+      "ECLN-526d69cc08c4",
+      "ECLN-8abb31e4d5fb",
+      "ECLN-7791e8a748f5",
+      "ECLN-638a248abdff",
+      "ECLN-b05129a0afbc",
+      "ECLN-d14e1f4032ac",
+      "ECLN-b14168b3b647",
+      "ECLN-e06ed7d4455b",
+      "ECLN-ef7fb1f2c590",
+      "ECLN-d894fb5c73e9",
+      "ECLN-38f06febcc67",
+      "ECLN-43a7f137b3ac",
+      "ECLN-b3a97cde119a",
+      "ECLN-d08f6b011558",
+      "ECLN-f24a7cd3d5a6"
+    ],
+    "source_figures": [
+      "Fig2C/D and supplementary FigS1 inspected; mapping unresolved"
+    ],
+    "verification": {
+      "Not verified; excluded from calibration": 35
+    },
+    "eligibility": {
+      "Excluded": 35
+    },
+    "min_emission": 0,
+    "max_emission": 52,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  {
+    "recorded_source_url": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "primary_publication_url": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "observations": 6,
+    "observation_ids": [
+      "ECLN-5ba3be4d5538",
+      "ECLN-68c94f6645dd",
+      "ECLN-b64af93b01c8",
+      "ECLN-3a378b0c0a2b",
+      "ECLN-9dc5f48ce31d",
+      "ECLN-a329e51b824d"
+    ],
+    "source_figures": [
+      "Table1"
+    ],
+    "verification": {
+      "Accepted numerical observation": 6
+    },
+    "eligibility": {
+      "Conditional": 6
+    },
+    "min_emission": 0.42,
+    "max_emission": 3.81,
+    "evidence_reuse": "Retained18–28 October original-source ledger; current numerical/condition reconciliation29 October",
+    "original_ledger_sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "timestamp_local": "2026-11-11T23:06:47.297112-05:00",
+  "source_run": "preliminary",
+  "predictions_sha256": "0625b39124609b81561a512d8b644729cd57ab013938590a570633dd6bcc6993",
+  "diagnostic_code_sha256": "cc2d1e0f980ca641540b677fd1095f51ee64213bdbbc3cdbbaa58c3cfc903dc5",
+  "supported": [
+    "Capacity recalibration trades average error against individual warm-barrel error",
+    "Inner safety checks do not guarantee held-temperature safety",
+    "Two-day initialization covers only two warm barrels"
+  ],
+  "unresolved": [
+    "Whether actual initial maturity differs by group",
+    "Whether kinetics or measurement/fruit variation explains each residual",
+    "Whether a temperature-response regime is missing within 5\u201320 C"
+  ],
+  "correction": "Add an explicitly exploratory training-temperature-support fallback; preserve the original protocol and all preliminary failures.",
+  "protected_files_unchanged": 8842
+}

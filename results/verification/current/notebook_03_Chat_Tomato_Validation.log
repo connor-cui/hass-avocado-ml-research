@@ -1,0 +1,30 @@
+model/validation/Chat_Tomato_Validation.ipynb: cell 3/34
+Shared-definition hash and output parity passed; no calibration was rerun while loading.
+model/validation/Chat_Tomato_Validation.ipynb: cell 5/34
+Highest sampled ethylene: 29 on day 7; model peak 29.52 near day 6.75.
+model/validation/Chat_Tomato_Validation.ipynb: cell 7/34
+Resuming 5 training fits and 60 recovery runs from an identical configuration.
+model/validation/Chat_Tomato_Validation.ipynb: cell 9/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 11/34
+The day-7 forward fit is weakly identified with the available observations; day zero is initialization, not two free constraints.
+model/validation/Chat_Tomato_Validation.ipynb: cell 13/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 15/34
+Near-best real-data fits are stable in this search; no profile expansion is triggered. This does not prove uniqueness.
+model/validation/Chat_Tomato_Validation.ipynb: cell 17/34
+ASSUMED OBSERVATION-NOISE STRESS TESTS: 20 runs per noise condition, 4 selected starts per run.
+model/validation/Chat_Tomato_Validation.ipynb: cell 19/34
+Completed noise condition 0%: 20 runs.
+Completed noise condition 2%: 20 runs.
+Completed noise condition 5%: 20 runs.
+39/60 completed runs recovered outputs within 5% normalized RMSE but had >20% error in at least one parameter.
+The model trajectory can be recoverable while individual parameters are not uniquely determined by this experimental design.
+model/validation/Chat_Tomato_Validation.ipynb: cell 21/34
+Independent real-data validation is still required.
+model/validation/Chat_Tomato_Validation.ipynb: cell 23/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 25/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 27/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 29/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 31/34
+Saved one consolidated evaluation table; real and synthetic sections remain separate.
+model/validation/Chat_Tomato_Validation.ipynb: cell 33/34
+PASS: model/validation/Chat_Tomato_Validation.ipynb executed in memory; source notebook preserved.

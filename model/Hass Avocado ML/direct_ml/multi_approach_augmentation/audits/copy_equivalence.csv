@@ -1,0 +1,1451 @@
+task,fold,model,method,max_prediction_difference
+protocol,T02,A absolute / Linear,Real only,2.220446049250313e-16
+protocol,T02,A absolute / Ridge,Real only,1.1102230246251565e-16
+protocol,T02,A absolute / Ridge,Real only,2.220446049250313e-16
+protocol,T02,A absolute / Ridge,Real only,3.3306690738754696e-16
+protocol,T02,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T02,A absolute / Ridge quadratic,Real only,5.551115123125783e-16
+protocol,T02,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T02,B1 global / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T02,B1 global / Ridge quadratic,Real only,4.440892098500626e-16
+protocol,T02,B1 global / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T02,B2 shape mean / Ridge quadratic,Real only,1.6653345369377348e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Real only,2.3592239273284576e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Real only,1.3877787807814457e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Real only,1.5265566588595902e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Real only,2.914335439641036e-16
+protocol,T02,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Real only,1.3877787807814457e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Real only,1.1796119636642288e-16
+protocol,T02,A absolute / Linear,Repeat x8,2.220446049250313e-16
+protocol,T02,A absolute / Ridge,Repeat x8,3.885780586188048e-16
+protocol,T02,A absolute / Ridge,Repeat x8,8.881784197001252e-16
+protocol,T02,A absolute / Ridge,Repeat x8,8.881784197001252e-16
+protocol,T02,A absolute / Ridge quadratic,Repeat x8,3.885780586188048e-16
+protocol,T02,A absolute / Ridge quadratic,Repeat x8,8.881784197001252e-16
+protocol,T02,A absolute / Ridge quadratic,Repeat x8,1.7208456881689926e-15
+protocol,T02,B1 global / Ridge quadratic,Repeat x8,5.551115123125783e-16
+protocol,T02,B1 global / Ridge quadratic,Repeat x8,1.4988010832439613e-15
+protocol,T02,B1 global / Ridge quadratic,Repeat x8,2.886579864025407e-15
+protocol,T02,B2 shape mean / Ridge quadratic,Repeat x8,8.326672684688674e-17
+protocol,T02,B2 shape mean / Ridge quadratic,Repeat x8,3.0531133177191805e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Repeat x8,3.191891195797325e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Repeat x8,5.551115123125783e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Repeat x8,1.8041124150158794e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Repeat x8,1.942890293094024e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Repeat x8,5.551115123125783e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Repeat x8,7.494005416219807e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Repeat x8,3.774758283725532e-15
+protocol,T02,B2 mean scale / Ridge quadratic,Repeat x8,2.7755575615628914e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Repeat x8,1.3877787807814457e-16
+protocol,T02,B2 mean scale / Ridge quadratic,Repeat x8,3.885780586188048e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Repeat x8,4.163336342344337e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Repeat x8,1.3877787807814457e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Repeat x8,1.5265566588595902e-16
+protocol,T02,A absolute / Linear,Gaussian 5% x8,2.220446049250313e-16
+protocol,T02,A absolute / Ridge,Gaussian 5% x8,3.3306690738754696e-16
+protocol,T02,A absolute / Ridge,Gaussian 5% x8,7.771561172376096e-16
+protocol,T02,A absolute / Ridge,Gaussian 5% x8,6.661338147750939e-16
+protocol,T02,A absolute / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T02,A absolute / Ridge quadratic,Gaussian 5% x8,1.3322676295501878e-15
+protocol,T02,A absolute / Ridge quadratic,Gaussian 5% x8,3.219646771412954e-15
+protocol,T02,B1 global / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-16
+protocol,T02,B1 global / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-16
+protocol,T02,B1 global / Ridge quadratic,Gaussian 5% x8,1.9984014443252818e-15
+protocol,T02,B2 shape mean / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T02,B2 shape mean / Ridge quadratic,Gaussian 5% x8,3.885780586188048e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Gaussian 5% x8,3.608224830031759e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,4.163336342344337e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.3592239273284576e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,7.355227538141662e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,3.670674875166924e-15
+protocol,T02,B2 mean scale / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Gaussian 5% x8,3.0531133177191805e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.942890293094024e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.8041124150158794e-16
+protocol,T02,A absolute / Linear,Amplitude,1.6653345369377348e-16
+protocol,T02,A absolute / Ridge,Amplitude,1.6653345369377348e-16
+protocol,T02,A absolute / Ridge,Amplitude,6.106226635438361e-16
+protocol,T02,A absolute / Ridge,Amplitude,8.881784197001252e-16
+protocol,T02,A absolute / Ridge quadratic,Amplitude,2.220446049250313e-16
+protocol,T02,A absolute / Ridge quadratic,Amplitude,5.551115123125783e-16
+protocol,T02,A absolute / Ridge quadratic,Amplitude,7.771561172376096e-16
+protocol,T02,B1 global / Ridge quadratic,Amplitude,2.7755575615628914e-16
+protocol,T02,B1 global / Ridge quadratic,Amplitude,6.661338147750939e-16
+protocol,T02,B1 global / Ridge quadratic,Amplitude,7.216449660063518e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Amplitude,1.3877787807814457e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Amplitude,4.718447854656915e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Amplitude,7.216449660063518e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Amplitude,6.938893903907228e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Amplitude,3.0531133177191805e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Amplitude,4.440892098500626e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Amplitude,2.983724378680108e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Amplitude,1.0755285551056204e-15
+protocol,T02,B2 mean scale / Ridge quadratic,Amplitude,2.7755575615628914e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Amplitude,6.938893903907228e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Amplitude,2.3592239273284576e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Amplitude,3.5388358909926865e-16
+protocol,T02,A absolute / Linear,Timing,2.220446049250313e-16
+protocol,T02,A absolute / Ridge,Timing,5.551115123125783e-17
+protocol,T02,A absolute / Ridge,Timing,2.220446049250313e-16
+protocol,T02,A absolute / Ridge,Timing,5.551115123125783e-16
+protocol,T02,A absolute / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T02,A absolute / Ridge quadratic,Timing,2.7755575615628914e-16
+protocol,T02,A absolute / Ridge quadratic,Timing,5.551115123125783e-16
+protocol,T02,B1 global / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T02,B1 global / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T02,B1 global / Ridge quadratic,Timing,5.551115123125783e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Timing,1.6653345369377348e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Timing,6.938893903907228e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Timing,6.938893903907228e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Timing,9.71445146547012e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Timing,1.249000902703301e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Timing,9.71445146547012e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Timing,2.7755575615628914e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T02,B2 median amplitude / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Timing,8.326672684688674e-17
+protocol,T02,A absolute / Linear,Combined,1.1102230246251565e-16
+protocol,T02,A absolute / Ridge,Combined,5.551115123125783e-17
+protocol,T02,A absolute / Ridge,Combined,4.440892098500626e-16
+protocol,T02,A absolute / Ridge,Combined,7.216449660063518e-16
+protocol,T02,A absolute / Ridge quadratic,Combined,3.3306690738754696e-16
+protocol,T02,A absolute / Ridge quadratic,Combined,1.2212453270876722e-15
+protocol,T02,A absolute / Ridge quadratic,Combined,1.887379141862766e-15
+protocol,T02,B1 global / Ridge quadratic,Combined,3.3306690738754696e-16
+protocol,T02,B1 global / Ridge quadratic,Combined,9.43689570931383e-16
+protocol,T02,B1 global / Ridge quadratic,Combined,1.7763568394002505e-15
+protocol,T02,B2 shape mean / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T02,B2 shape mean / Ridge quadratic,Combined,1.942890293094024e-16
+protocol,T02,B2 shape mean / Ridge quadratic,Combined,3.0531133177191805e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Combined,4.163336342344337e-17
+protocol,T02,B2 shape ridge / Ridge quadratic,Combined,1.249000902703301e-16
+protocol,T02,B2 shape ridge / Ridge quadratic,Combined,1.8041124150158794e-16
+protocol,T02,B3 thermal shape / Ridge quadratic,Combined,2.7755575615628914e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Combined,8.326672684688674e-17
+protocol,T02,B3 thermal shape / Ridge quadratic,Combined,2.42861286636753e-16
+protocol,T02,B2 mean scale / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T02,B2 mean scale / Ridge quadratic,Combined,8.326672684688674e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Combined,2.7755575615628914e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Combined,9.71445146547012e-17
+protocol,T02,B2 median amplitude / Ridge quadratic,Combined,1.5265566588595902e-16
+replay,T02,A absolute / Linear,Real only,6.661338147750939e-16
+replay,T02,A absolute / Ridge,Real only,2.220446049250313e-16
+replay,T02,A absolute / Ridge,Real only,5.551115123125783e-16
+replay,T02,A absolute / Ridge,Real only,4.440892098500626e-16
+replay,T02,A absolute / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T02,A absolute / Ridge quadratic,Real only,6.661338147750939e-16
+replay,T02,A absolute / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T02,B1 global / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T02,B1 global / Ridge quadratic,Real only,2.7755575615628914e-16
+replay,T02,B1 global / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T02,B2 shape mean / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T02,B2 shape mean / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T02,B2 shape mean / Ridge quadratic,Real only,3.608224830031759e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T02,B2 shape ridge / Ridge quadratic,Real only,2.0816681711721685e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Real only,4.163336342344337e-17
+replay,T02,B3 thermal shape / Ridge quadratic,Real only,3.191891195797325e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Real only,2.8449465006019636e-16
+replay,T02,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T02,B2 mean scale / Ridge quadratic,Real only,8.326672684688674e-17
+replay,T02,B2 mean scale / Ridge quadratic,Real only,2.0816681711721685e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T02,B2 median amplitude / Ridge quadratic,Real only,1.6653345369377348e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Real only,1.8041124150158794e-16
+replay,T02,C mechanistic feature / Ridge,Real only,2.220446049250313e-16
+replay,T02,C mechanistic feature / Ridge,Real only,6.661338147750939e-16
+replay,T02,C mechanistic feature / Ridge,Real only,1.7763568394002505e-15
+replay,T02,A absolute / Linear,Repeat x8,6.661338147750939e-16
+replay,T02,A absolute / Ridge,Repeat x8,7.771561172376096e-16
+replay,T02,A absolute / Ridge,Repeat x8,3.0808688933348094e-15
+replay,T02,A absolute / Ridge,Repeat x8,3.83026943495679e-15
+replay,T02,A absolute / Ridge quadratic,Repeat x8,8.326672684688674e-16
+replay,T02,A absolute / Ridge quadratic,Repeat x8,3.497202527569243e-15
+replay,T02,A absolute / Ridge quadratic,Repeat x8,5.6066262743570405e-15
+replay,T02,B1 global / Ridge quadratic,Repeat x8,1.2212453270876722e-15
+replay,T02,B1 global / Ridge quadratic,Repeat x8,3.0531133177191805e-15
+replay,T02,B1 global / Ridge quadratic,Repeat x8,5.384581669432009e-15
+replay,T02,B2 shape mean / Ridge quadratic,Repeat x8,1.942890293094024e-16
+replay,T02,B2 shape mean / Ridge quadratic,Repeat x8,9.298117831235686e-16
+replay,T02,B2 shape mean / Ridge quadratic,Repeat x8,1.6237011735142914e-15
+replay,T02,B2 shape ridge / Ridge quadratic,Repeat x8,1.3877787807814457e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Repeat x8,5.759281940243e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Repeat x8,1.0061396160665481e-15
+replay,T02,B3 thermal shape / Ridge quadratic,Repeat x8,1.3877787807814457e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Repeat x8,4.440892098500626e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Repeat x8,1.2073675392798577e-15
+replay,T02,B2 mean scale / Ridge quadratic,Repeat x8,9.71445146547012e-17
+replay,T02,B2 mean scale / Ridge quadratic,Repeat x8,6.522560269672795e-16
+replay,T02,B2 mean scale / Ridge quadratic,Repeat x8,1.096345236817342e-15
+replay,T02,B2 median amplitude / Ridge quadratic,Repeat x8,9.71445146547012e-17
+replay,T02,B2 median amplitude / Ridge quadratic,Repeat x8,4.649058915617843e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Repeat x8,8.014422459012849e-16
+replay,T02,C mechanistic feature / Ridge,Repeat x8,2.220446049250313e-15
+replay,T02,C mechanistic feature / Ridge,Repeat x8,4.773959005888173e-15
+replay,T02,C mechanistic feature / Ridge,Repeat x8,4.440892098500626e-15
+replay,T02,A absolute / Linear,Gaussian 5% x8,8.881784197001252e-16
+replay,T02,A absolute / Ridge,Gaussian 5% x8,1.27675647831893e-15
+replay,T02,A absolute / Ridge,Gaussian 5% x8,4.163336342344337e-15
+replay,T02,A absolute / Ridge,Gaussian 5% x8,5.384581669432009e-15
+replay,T02,A absolute / Ridge quadratic,Gaussian 5% x8,1.27675647831893e-15
+replay,T02,A absolute / Ridge quadratic,Gaussian 5% x8,5.10702591327572e-15
+replay,T02,A absolute / Ridge quadratic,Gaussian 5% x8,8.215650382226158e-15
+replay,T02,B1 global / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-15
+replay,T02,B1 global / Ridge quadratic,Gaussian 5% x8,4.385380947269368e-15
+replay,T02,B1 global / Ridge quadratic,Gaussian 5% x8,7.105427357601002e-15
+replay,T02,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.942890293094024e-16
+replay,T02,B2 shape mean / Ridge quadratic,Gaussian 5% x8,9.71445146547012e-16
+replay,T02,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.6445178552260131e-15
+replay,T02,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,5.898059818321144e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.0269562977782698e-15
+replay,T02,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.3877787807814457e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,4.996003610813204e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.2490009027033011e-15
+replay,T02,B2 mean scale / Ridge quadratic,Gaussian 5% x8,6.938893903907228e-17
+replay,T02,B2 mean scale / Ridge quadratic,Gaussian 5% x8,6.522560269672795e-16
+replay,T02,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.0685896612017132e-15
+replay,T02,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,9.71445146547012e-17
+replay,T02,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,4.718447854656915e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,8.153200337090993e-16
+replay,T02,C mechanistic feature / Ridge,Gaussian 5% x8,1.3322676295501878e-15
+replay,T02,C mechanistic feature / Ridge,Gaussian 5% x8,5.10702591327572e-15
+replay,T02,C mechanistic feature / Ridge,Gaussian 5% x8,1.199040866595169e-14
+replay,T02,A absolute / Linear,Amplitude,3.3306690738754696e-16
+replay,T02,A absolute / Ridge,Amplitude,1.1102230246251565e-16
+replay,T02,A absolute / Ridge,Amplitude,2.7755575615628914e-16
+replay,T02,A absolute / Ridge,Amplitude,3.885780586188048e-16
+replay,T02,A absolute / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T02,A absolute / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T02,A absolute / Ridge quadratic,Amplitude,3.3306690738754696e-16
+replay,T02,B1 global / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T02,B1 global / Ridge quadratic,Amplitude,4.440892098500626e-16
+replay,T02,B1 global / Ridge quadratic,Amplitude,6.106226635438361e-16
+replay,T02,B2 shape mean / Ridge quadratic,Amplitude,1.3877787807814457e-16
+replay,T02,B2 shape mean / Ridge quadratic,Amplitude,6.38378239159465e-16
+replay,T02,B2 shape mean / Ridge quadratic,Amplitude,9.575673587391975e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Amplitude,9.71445146547012e-17
+replay,T02,B2 shape ridge / Ridge quadratic,Amplitude,4.0245584642661925e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Amplitude,5.967448757360216e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Amplitude,3.0531133177191805e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Amplitude,5.828670879282072e-16
+replay,T02,B2 mean scale / Ridge quadratic,Amplitude,2.7755575615628914e-17
+replay,T02,B2 mean scale / Ridge quadratic,Amplitude,1.249000902703301e-16
+replay,T02,B2 mean scale / Ridge quadratic,Amplitude,2.914335439641036e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Amplitude,6.938893903907228e-17
+replay,T02,B2 median amplitude / Ridge quadratic,Amplitude,3.191891195797325e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Amplitude,4.718447854656915e-16
+replay,T02,C mechanistic feature / Ridge,Amplitude,2.220446049250313e-16
+replay,T02,C mechanistic feature / Ridge,Amplitude,6.661338147750939e-16
+replay,T02,C mechanistic feature / Ridge,Amplitude,1.7763568394002505e-15
+replay,T02,A absolute / Linear,Mechanistic,5.551115123125783e-16
+replay,T02,A absolute / Ridge,Mechanistic,4.163336342344337e-16
+replay,T02,A absolute / Ridge,Mechanistic,1.3322676295501878e-15
+replay,T02,A absolute / Ridge,Mechanistic,1.4155343563970746e-15
+replay,T02,A absolute / Ridge quadratic,Mechanistic,3.885780586188048e-16
+replay,T02,A absolute / Ridge quadratic,Mechanistic,1.0824674490095276e-15
+replay,T02,A absolute / Ridge quadratic,Mechanistic,6.106226635438361e-16
+replay,T02,B1 global / Ridge quadratic,Mechanistic,1.6653345369377348e-16
+replay,T02,B1 global / Ridge quadratic,Mechanistic,5.273559366969494e-16
+replay,T02,B1 global / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T02,B2 shape mean / Ridge quadratic,Mechanistic,1.942890293094024e-16
+replay,T02,B2 shape mean / Ridge quadratic,Mechanistic,7.91033905045424e-16
+replay,T02,B2 shape mean / Ridge quadratic,Mechanistic,9.159339953157541e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Mechanistic,1.249000902703301e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Mechanistic,4.926614671774132e-16
+replay,T02,B2 shape ridge / Ridge quadratic,Mechanistic,5.620504062164855e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T02,B3 thermal shape / Ridge quadratic,Mechanistic,1.0269562977782698e-15
+replay,T02,B3 thermal shape / Ridge quadratic,Mechanistic,1.7763568394002505e-15
+replay,T02,B2 mean scale / Ridge quadratic,Mechanistic,2.7755575615628914e-17
+replay,T02,B2 mean scale / Ridge quadratic,Mechanistic,1.6653345369377348e-16
+replay,T02,B2 mean scale / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Mechanistic,9.71445146547012e-17
+replay,T02,B2 median amplitude / Ridge quadratic,Mechanistic,3.885780586188048e-16
+replay,T02,B2 median amplitude / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T02,C mechanistic feature / Ridge,Mechanistic,2.220446049250313e-16
+replay,T02,C mechanistic feature / Ridge,Mechanistic,8.881784197001252e-16
+replay,T02,C mechanistic feature / Ridge,Mechanistic,3.885780586188048e-15
+protocol,T03,A absolute / Linear,Real only,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Real only,1.1102230246251565e-16
+protocol,T03,A absolute / Ridge,Real only,1.1102230246251565e-16
+protocol,T03,A absolute / Ridge,Real only,1.1102230246251565e-16
+protocol,T03,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,A absolute / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T03,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B1 global / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T03,B1 global / Ridge quadratic,Real only,3.3306690738754696e-16
+protocol,T03,B1 global / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Real only,1.6653345369377348e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T03,B3 thermal shape / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T03,B3 thermal shape / Ridge quadratic,Real only,3.885780586188048e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T03,B2 mean scale / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T03,B2 mean scale / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Real only,4.163336342344337e-17
+protocol,T03,A absolute / Linear,Repeat x8,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Repeat x8,3.3306690738754696e-16
+protocol,T03,A absolute / Ridge,Repeat x8,5.551115123125783e-16
+protocol,T03,A absolute / Ridge,Repeat x8,5.551115123125783e-16
+protocol,T03,A absolute / Ridge quadratic,Repeat x8,3.3306690738754696e-16
+protocol,T03,A absolute / Ridge quadratic,Repeat x8,7.771561172376096e-16
+protocol,T03,A absolute / Ridge quadratic,Repeat x8,2.220446049250313e-16
+protocol,T03,B1 global / Ridge quadratic,Repeat x8,5.551115123125783e-16
+protocol,T03,B1 global / Ridge quadratic,Repeat x8,1.1102230246251565e-15
+protocol,T03,B1 global / Ridge quadratic,Repeat x8,8.881784197001252e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Repeat x8,3.885780586188048e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Repeat x8,8.326672684688674e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Repeat x8,1.7208456881689926e-15
+protocol,T03,B2 shape ridge / Ridge quadratic,Repeat x8,3.3306690738754696e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Repeat x8,6.661338147750939e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Repeat x8,1.3877787807814457e-15
+protocol,T03,B3 thermal shape / Ridge quadratic,Repeat x8,2.7755575615628914e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Repeat x8,1.609823385706477e-15
+protocol,T03,B3 thermal shape / Ridge quadratic,Repeat x8,5.995204332975845e-15
+protocol,T03,B2 mean scale / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Repeat x8,4.718447854656915e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Repeat x8,1.2490009027033011e-15
+protocol,T03,B2 median amplitude / Ridge quadratic,Repeat x8,1.3877787807814457e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Repeat x8,3.0531133177191805e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Repeat x8,6.38378239159465e-16
+protocol,T03,A absolute / Linear,Gaussian 5% x8,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Gaussian 5% x8,5.551115123125783e-16
+protocol,T03,A absolute / Ridge,Gaussian 5% x8,8.881784197001252e-16
+protocol,T03,A absolute / Ridge,Gaussian 5% x8,8.881784197001252e-16
+protocol,T03,A absolute / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-16
+protocol,T03,A absolute / Ridge quadratic,Gaussian 5% x8,9.992007221626409e-16
+protocol,T03,A absolute / Ridge quadratic,Gaussian 5% x8,7.771561172376096e-16
+protocol,T03,B1 global / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-16
+protocol,T03,B1 global / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-15
+protocol,T03,B1 global / Ridge quadratic,Gaussian 5% x8,8.881784197001252e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.887379141862766e-15
+protocol,T03,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,7.216449660063518e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.4988010832439613e-15
+protocol,T03,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.4988010832439613e-15
+protocol,T03,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,5.773159728050814e-15
+protocol,T03,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Gaussian 5% x8,4.163336342344337e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.2490009027033011e-15
+protocol,T03,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,3.0531133177191805e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,6.800116025829084e-16
+protocol,T03,A absolute / Linear,Amplitude,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Amplitude,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Amplitude,4.440892098500626e-16
+protocol,T03,A absolute / Ridge,Amplitude,4.440892098500626e-16
+protocol,T03,A absolute / Ridge quadratic,Amplitude,2.220446049250313e-16
+protocol,T03,A absolute / Ridge quadratic,Amplitude,3.3306690738754696e-16
+protocol,T03,A absolute / Ridge quadratic,Amplitude,5.551115123125783e-16
+protocol,T03,B1 global / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T03,B1 global / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T03,B1 global / Ridge quadratic,Amplitude,6.661338147750939e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Amplitude,2.220446049250313e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Amplitude,2.220446049250313e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Amplitude,1.6653345369377348e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Amplitude,1.6653345369377348e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T03,B3 thermal shape / Ridge quadratic,Amplitude,3.3306690738754696e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-15
+protocol,T03,B2 mean scale / Ridge quadratic,Amplitude,2.7755575615628914e-17
+protocol,T03,B2 mean scale / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T03,B2 mean scale / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Amplitude,2.7755575615628914e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T03,A absolute / Linear,Timing,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Timing,0.0
+protocol,T03,A absolute / Ridge,Timing,1.1102230246251565e-16
+protocol,T03,A absolute / Ridge,Timing,0.0
+protocol,T03,A absolute / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T03,A absolute / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T03,A absolute / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T03,B1 global / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T03,B1 global / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T03,B1 global / Ridge quadratic,Timing,5.551115123125783e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T03,B2 shape mean / Ridge quadratic,Timing,1.6653345369377348e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Timing,3.885780586188048e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T03,B2 shape ridge / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Timing,2.7755575615628914e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T03,B3 thermal shape / Ridge quadratic,Timing,1.6653345369377348e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T03,B2 mean scale / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Timing,3.0531133177191805e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Timing,2.7755575615628914e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Timing,1.5265566588595902e-16
+protocol,T03,A absolute / Linear,Combined,2.220446049250313e-16
+protocol,T03,A absolute / Ridge,Combined,4.440892098500626e-16
+protocol,T03,A absolute / Ridge,Combined,7.771561172376096e-16
+protocol,T03,A absolute / Ridge,Combined,8.881784197001252e-16
+protocol,T03,A absolute / Ridge quadratic,Combined,4.440892098500626e-16
+protocol,T03,A absolute / Ridge quadratic,Combined,8.881784197001252e-16
+protocol,T03,A absolute / Ridge quadratic,Combined,1.2212453270876722e-15
+protocol,T03,B1 global / Ridge quadratic,Combined,4.440892098500626e-16
+protocol,T03,B1 global / Ridge quadratic,Combined,9.992007221626409e-16
+protocol,T03,B1 global / Ridge quadratic,Combined,1.3322676295501878e-15
+protocol,T03,B2 shape mean / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T03,B2 shape mean / Ridge quadratic,Combined,2.7755575615628914e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T03,B2 shape ridge / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T03,B2 shape ridge / Ridge quadratic,Combined,2.220446049250313e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T03,B3 thermal shape / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T03,B3 thermal shape / Ridge quadratic,Combined,7.771561172376096e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T03,B2 mean scale / Ridge quadratic,Combined,1.6653345369377348e-16
+protocol,T03,B2 mean scale / Ridge quadratic,Combined,4.163336342344337e-16
+protocol,T03,B2 median amplitude / Ridge quadratic,Combined,2.7755575615628914e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T03,B2 median amplitude / Ridge quadratic,Combined,9.71445146547012e-17
+replay,T03,A absolute / Linear,Real only,4.440892098500626e-16
+replay,T03,A absolute / Ridge,Real only,2.220446049250313e-16
+replay,T03,A absolute / Ridge,Real only,2.220446049250313e-16
+replay,T03,A absolute / Ridge,Real only,2.7755575615628914e-16
+replay,T03,A absolute / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T03,A absolute / Ridge quadratic,Real only,6.661338147750939e-16
+replay,T03,A absolute / Ridge quadratic,Real only,1.1102230246251565e-15
+replay,T03,B1 global / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T03,B1 global / Ridge quadratic,Real only,8.881784197001252e-16
+replay,T03,B1 global / Ridge quadratic,Real only,1.5543122344752192e-15
+replay,T03,B2 shape mean / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T03,B2 shape mean / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T03,B2 shape mean / Ridge quadratic,Real only,7.771561172376096e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Real only,6.661338147750939e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-16
+replay,T03,B2 mean scale / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T03,B2 mean scale / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T03,B2 mean scale / Ridge quadratic,Real only,4.440892098500626e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T03,B2 median amplitude / Ridge quadratic,Real only,1.3877787807814457e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Real only,2.7755575615628914e-16
+replay,T03,C mechanistic feature / Ridge,Real only,2.220446049250313e-16
+replay,T03,C mechanistic feature / Ridge,Real only,6.661338147750939e-16
+replay,T03,C mechanistic feature / Ridge,Real only,1.1102230246251565e-15
+replay,T03,A absolute / Linear,Repeat x8,8.881784197001252e-16
+replay,T03,A absolute / Ridge,Repeat x8,4.440892098500626e-16
+replay,T03,A absolute / Ridge,Repeat x8,8.881784197001252e-16
+replay,T03,A absolute / Ridge,Repeat x8,8.881784197001252e-16
+replay,T03,A absolute / Ridge quadratic,Repeat x8,4.440892098500626e-16
+replay,T03,A absolute / Ridge quadratic,Repeat x8,1.1657341758564144e-15
+replay,T03,A absolute / Ridge quadratic,Repeat x8,5.10702591327572e-15
+replay,T03,B1 global / Ridge quadratic,Repeat x8,6.661338147750939e-16
+replay,T03,B1 global / Ridge quadratic,Repeat x8,1.6653345369377348e-15
+replay,T03,B1 global / Ridge quadratic,Repeat x8,4.440892098500626e-15
+replay,T03,B2 shape mean / Ridge quadratic,Repeat x8,4.440892098500626e-16
+replay,T03,B2 shape mean / Ridge quadratic,Repeat x8,6.661338147750939e-16
+replay,T03,B2 shape mean / Ridge quadratic,Repeat x8,6.661338147750939e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Repeat x8,3.885780586188048e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Repeat x8,5.273559366969494e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Repeat x8,5.551115123125783e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Repeat x8,5.551115123125783e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Repeat x8,2.0539125955565396e-15
+replay,T03,B3 thermal shape / Ridge quadratic,Repeat x8,9.381384558082573e-15
+replay,T03,B2 mean scale / Ridge quadratic,Repeat x8,2.220446049250313e-16
+replay,T03,B2 mean scale / Ridge quadratic,Repeat x8,1.1102230246251565e-16
+replay,T03,B2 mean scale / Ridge quadratic,Repeat x8,9.992007221626409e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Repeat x8,2.498001805406602e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Repeat x8,2.3592239273284576e-16
+replay,T03,C mechanistic feature / Ridge,Repeat x8,8.881784197001252e-16
+replay,T03,C mechanistic feature / Ridge,Repeat x8,1.1102230246251565e-15
+replay,T03,C mechanistic feature / Ridge,Repeat x8,3.774758283725532e-15
+replay,T03,A absolute / Linear,Gaussian 5% x8,1.5543122344752192e-15
+replay,T03,A absolute / Ridge,Gaussian 5% x8,1.3322676295501878e-15
+replay,T03,A absolute / Ridge,Gaussian 5% x8,1.3322676295501878e-15
+replay,T03,A absolute / Ridge,Gaussian 5% x8,1.3322676295501878e-15
+replay,T03,A absolute / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-15
+replay,T03,A absolute / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-15
+replay,T03,A absolute / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-15
+replay,T03,B1 global / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-16
+replay,T03,B1 global / Ridge quadratic,Gaussian 5% x8,2.55351295663786e-15
+replay,T03,B1 global / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-15
+replay,T03,B2 shape mean / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-16
+replay,T03,B2 shape mean / Ridge quadratic,Gaussian 5% x8,7.771561172376096e-16
+replay,T03,B2 shape mean / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,3.885780586188048e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-15
+replay,T03,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,9.603429163007604e-15
+replay,T03,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+replay,T03,B2 mean scale / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+replay,T03,B2 mean scale / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.3877787807814457e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,3.0531133177191805e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,2.498001805406602e-16
+replay,T03,C mechanistic feature / Ridge,Gaussian 5% x8,1.1102230246251565e-15
+replay,T03,C mechanistic feature / Ridge,Gaussian 5% x8,3.552713678800501e-15
+replay,T03,C mechanistic feature / Ridge,Gaussian 5% x8,7.105427357601002e-15
+replay,T03,A absolute / Linear,Amplitude,6.661338147750939e-16
+replay,T03,A absolute / Ridge,Amplitude,2.220446049250313e-16
+replay,T03,A absolute / Ridge,Amplitude,2.220446049250313e-16
+replay,T03,A absolute / Ridge,Amplitude,2.220446049250313e-16
+replay,T03,A absolute / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T03,A absolute / Ridge quadratic,Amplitude,4.440892098500626e-16
+replay,T03,A absolute / Ridge quadratic,Amplitude,1.1102230246251565e-15
+replay,T03,B1 global / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T03,B1 global / Ridge quadratic,Amplitude,1.1102230246251565e-15
+replay,T03,B1 global / Ridge quadratic,Amplitude,1.9984014443252818e-15
+replay,T03,B2 shape mean / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T03,B2 shape mean / Ridge quadratic,Amplitude,3.3306690738754696e-16
+replay,T03,B2 shape mean / Ridge quadratic,Amplitude,6.661338147750939e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Amplitude,5.551115123125783e-17
+replay,T03,B2 shape ridge / Ridge quadratic,Amplitude,2.7755575615628914e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Amplitude,5.551115123125783e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Amplitude,1.8318679906315083e-15
+replay,T03,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T03,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T03,B2 mean scale / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Amplitude,2.7755575615628914e-17
+replay,T03,B2 median amplitude / Ridge quadratic,Amplitude,1.3877787807814457e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Amplitude,2.498001805406602e-16
+replay,T03,C mechanistic feature / Ridge,Amplitude,4.440892098500626e-16
+replay,T03,C mechanistic feature / Ridge,Amplitude,6.661338147750939e-16
+replay,T03,C mechanistic feature / Ridge,Amplitude,1.2212453270876722e-15
+replay,T03,A absolute / Linear,Mechanistic,6.661338147750939e-16
+replay,T03,A absolute / Ridge,Mechanistic,2.220446049250313e-16
+replay,T03,A absolute / Ridge,Mechanistic,4.440892098500626e-16
+replay,T03,A absolute / Ridge,Mechanistic,4.440892098500626e-16
+replay,T03,A absolute / Ridge quadratic,Mechanistic,3.3306690738754696e-16
+replay,T03,A absolute / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T03,A absolute / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T03,B1 global / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T03,B1 global / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T03,B1 global / Ridge quadratic,Mechanistic,6.661338147750939e-16
+replay,T03,B2 shape mean / Ridge quadratic,Mechanistic,1.6653345369377348e-16
+replay,T03,B2 shape mean / Ridge quadratic,Mechanistic,3.3306690738754696e-16
+replay,T03,B2 shape mean / Ridge quadratic,Mechanistic,5.551115123125783e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Mechanistic,1.3877787807814457e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Mechanistic,2.7755575615628914e-16
+replay,T03,B2 shape ridge / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Mechanistic,2.7755575615628914e-16
+replay,T03,B3 thermal shape / Ridge quadratic,Mechanistic,1.3322676295501878e-15
+replay,T03,B3 thermal shape / Ridge quadratic,Mechanistic,2.609024107869118e-15
+replay,T03,B2 mean scale / Ridge quadratic,Mechanistic,2.7755575615628914e-16
+replay,T03,B2 mean scale / Ridge quadratic,Mechanistic,5.412337245047638e-16
+replay,T03,B2 mean scale / Ridge quadratic,Mechanistic,4.85722573273506e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Mechanistic,5.551115123125783e-17
+replay,T03,B2 median amplitude / Ridge quadratic,Mechanistic,1.1102230246251565e-16
+replay,T03,B2 median amplitude / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T03,C mechanistic feature / Ridge,Mechanistic,3.3306690738754696e-16
+replay,T03,C mechanistic feature / Ridge,Mechanistic,1.3322676295501878e-15
+replay,T03,C mechanistic feature / Ridge,Mechanistic,2.3314683517128287e-15
+protocol,T05,A absolute / Linear,Real only,1.6653345369377348e-16
+protocol,T05,A absolute / Ridge,Real only,1.1102230246251565e-16
+protocol,T05,A absolute / Ridge,Real only,5.551115123125783e-17
+protocol,T05,A absolute / Ridge,Real only,5.551115123125783e-17
+protocol,T05,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T05,A absolute / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T05,A absolute / Ridge quadratic,Real only,1.6653345369377348e-16
+protocol,T05,B1 global / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T05,B1 global / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T05,B1 global / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Real only,0.0
+protocol,T05,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Real only,3.3306690738754696e-16
+protocol,T05,B2 shape ridge / Ridge quadratic,Real only,0.0
+protocol,T05,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T05,B2 shape ridge / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T05,B3 thermal shape / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Real only,0.0
+protocol,T05,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T05,B2 median amplitude / Ridge quadratic,Real only,0.0
+protocol,T05,B2 median amplitude / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Real only,3.3306690738754696e-16
+protocol,T05,A absolute / Linear,Repeat x8,2.220446049250313e-16
+protocol,T05,A absolute / Ridge,Repeat x8,3.885780586188048e-16
+protocol,T05,A absolute / Ridge,Repeat x8,2.220446049250313e-15
+protocol,T05,A absolute / Ridge,Repeat x8,2.831068712794149e-15
+protocol,T05,A absolute / Ridge quadratic,Repeat x8,6.661338147750939e-16
+protocol,T05,A absolute / Ridge quadratic,Repeat x8,1.9984014443252818e-15
+protocol,T05,A absolute / Ridge quadratic,Repeat x8,1.6653345369377348e-15
+protocol,T05,B1 global / Ridge quadratic,Repeat x8,5.551115123125783e-16
+protocol,T05,B1 global / Ridge quadratic,Repeat x8,1.5543122344752192e-15
+protocol,T05,B1 global / Ridge quadratic,Repeat x8,1.3322676295501878e-15
+protocol,T05,B2 shape mean / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Repeat x8,2.7755575615628914e-15
+protocol,T05,B2 shape mean / Ridge quadratic,Repeat x8,8.881784197001252e-15
+protocol,T05,B2 shape ridge / Ridge quadratic,Repeat x8,5.551115123125783e-17
+protocol,T05,B2 shape ridge / Ridge quadratic,Repeat x8,9.159339953157541e-16
+protocol,T05,B2 shape ridge / Ridge quadratic,Repeat x8,2.942091015256665e-15
+protocol,T05,B3 thermal shape / Ridge quadratic,Repeat x8,5.551115123125783e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Repeat x8,1.1102230246251565e-16
+protocol,T05,B3 thermal shape / Ridge quadratic,Repeat x8,3.608224830031759e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Repeat x8,2.7755575615628914e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Repeat x8,8.326672684688674e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Repeat x8,2.7755575615628914e-15
+protocol,T05,B2 median amplitude / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Repeat x8,2.4980018054066022e-15
+protocol,T05,B2 median amplitude / Ridge quadratic,Repeat x8,7.882583474838611e-15
+protocol,T05,A absolute / Linear,Gaussian 5% x8,1.1102230246251565e-16
+protocol,T05,A absolute / Ridge,Gaussian 5% x8,5.551115123125783e-16
+protocol,T05,A absolute / Ridge,Gaussian 5% x8,2.4980018054066022e-15
+protocol,T05,A absolute / Ridge,Gaussian 5% x8,3.164135620181696e-15
+protocol,T05,A absolute / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-16
+protocol,T05,A absolute / Ridge quadratic,Gaussian 5% x8,2.1649348980190553e-15
+protocol,T05,A absolute / Ridge quadratic,Gaussian 5% x8,1.942890293094024e-15
+protocol,T05,B1 global / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-15
+protocol,T05,B1 global / Ridge quadratic,Gaussian 5% x8,2.7200464103316335e-15
+protocol,T05,B1 global / Ridge quadratic,Gaussian 5% x8,2.609024107869118e-15
+protocol,T05,B2 shape mean / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-15
+protocol,T05,B2 shape mean / Ridge quadratic,Gaussian 5% x8,8.770761894538737e-15
+protocol,T05,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T05,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,9.43689570931383e-16
+protocol,T05,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.886579864025407e-15
+protocol,T05,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.6653345369377348e-16
+protocol,T05,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,4.163336342344337e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Gaussian 5% x8,8.604228440844963e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Gaussian 5% x8,2.8033131371785203e-15
+protocol,T05,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,2.4980018054066022e-15
+protocol,T05,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,7.771561172376096e-15
+protocol,T05,A absolute / Linear,Amplitude,2.220446049250313e-16
+protocol,T05,A absolute / Ridge,Amplitude,1.1102230246251565e-16
+protocol,T05,A absolute / Ridge,Amplitude,2.7755575615628914e-16
+protocol,T05,A absolute / Ridge,Amplitude,3.885780586188048e-16
+protocol,T05,A absolute / Ridge quadratic,Amplitude,1.6653345369377348e-16
+protocol,T05,A absolute / Ridge quadratic,Amplitude,3.3306690738754696e-16
+protocol,T05,A absolute / Ridge quadratic,Amplitude,7.771561172376096e-16
+protocol,T05,B1 global / Ridge quadratic,Amplitude,2.7755575615628914e-16
+protocol,T05,B1 global / Ridge quadratic,Amplitude,6.106226635438361e-16
+protocol,T05,B1 global / Ridge quadratic,Amplitude,1.1102230246251565e-15
+protocol,T05,B2 shape mean / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Amplitude,4.440892098500626e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Amplitude,9.992007221626409e-16
+protocol,T05,B2 shape ridge / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T05,B2 shape ridge / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T05,B2 shape ridge / Ridge quadratic,Amplitude,3.3306690738754696e-16
+protocol,T05,B3 thermal shape / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Amplitude,2.498001805406602e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Amplitude,2.498001805406602e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T05,B2 median amplitude / Ridge quadratic,Amplitude,3.885780586188048e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Amplitude,8.881784197001252e-16
+protocol,T05,A absolute / Linear,Timing,1.1102230246251565e-16
+protocol,T05,A absolute / Ridge,Timing,4.440892098500626e-16
+protocol,T05,A absolute / Ridge,Timing,6.661338147750939e-16
+protocol,T05,A absolute / Ridge,Timing,1.27675647831893e-15
+protocol,T05,A absolute / Ridge quadratic,Timing,4.996003610813204e-16
+protocol,T05,A absolute / Ridge quadratic,Timing,1.1102230246251565e-15
+protocol,T05,A absolute / Ridge quadratic,Timing,1.887379141862766e-15
+protocol,T05,B1 global / Ridge quadratic,Timing,3.3306690738754696e-16
+protocol,T05,B1 global / Ridge quadratic,Timing,8.881784197001252e-16
+protocol,T05,B1 global / Ridge quadratic,Timing,1.27675647831893e-15
+protocol,T05,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Timing,3.3306690738754696e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-15
+protocol,T05,B2 shape ridge / Ridge quadratic,Timing,2.7755575615628914e-17
+protocol,T05,B2 shape ridge / Ridge quadratic,Timing,1.3877787807814457e-16
+protocol,T05,B2 shape ridge / Ridge quadratic,Timing,3.885780586188048e-16
+protocol,T05,B3 thermal shape / Ridge quadratic,Timing,0.0
+protocol,T05,B3 thermal shape / Ridge quadratic,Timing,2.7755575615628914e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Timing,3.0531133177191805e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Timing,8.326672684688674e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Timing,3.3306690738754696e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Timing,9.992007221626409e-16
+protocol,T05,A absolute / Linear,Combined,3.3306690738754696e-16
+protocol,T05,A absolute / Ridge,Combined,2.220446049250313e-16
+protocol,T05,A absolute / Ridge,Combined,1.1102230246251565e-16
+protocol,T05,A absolute / Ridge,Combined,1.6653345369377348e-16
+protocol,T05,A absolute / Ridge quadratic,Combined,3.3306690738754696e-16
+protocol,T05,A absolute / Ridge quadratic,Combined,5.551115123125783e-16
+protocol,T05,A absolute / Ridge quadratic,Combined,9.992007221626409e-16
+protocol,T05,B1 global / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T05,B1 global / Ridge quadratic,Combined,3.3306690738754696e-16
+protocol,T05,B1 global / Ridge quadratic,Combined,8.326672684688674e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Combined,0.0
+protocol,T05,B2 shape mean / Ridge quadratic,Combined,2.220446049250313e-16
+protocol,T05,B2 shape mean / Ridge quadratic,Combined,1.6653345369377348e-15
+protocol,T05,B2 shape ridge / Ridge quadratic,Combined,0.0
+protocol,T05,B2 shape ridge / Ridge quadratic,Combined,8.326672684688674e-17
+protocol,T05,B2 shape ridge / Ridge quadratic,Combined,5.551115123125783e-16
+protocol,T05,B3 thermal shape / Ridge quadratic,Combined,2.7755575615628914e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T05,B3 thermal shape / Ridge quadratic,Combined,3.608224830031759e-16
+protocol,T05,B2 mean scale / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T05,B2 mean scale / Ridge quadratic,Combined,4.718447854656915e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Combined,0.0
+protocol,T05,B2 median amplitude / Ridge quadratic,Combined,1.6653345369377348e-16
+protocol,T05,B2 median amplitude / Ridge quadratic,Combined,1.4432899320127035e-15
+replay,T05,A absolute / Linear,Real only,4.440892098500626e-16
+replay,T05,A absolute / Ridge,Real only,5.551115123125783e-17
+replay,T05,A absolute / Ridge,Real only,1.1102230246251565e-16
+replay,T05,A absolute / Ridge,Real only,1.6653345369377348e-16
+replay,T05,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T05,A absolute / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T05,A absolute / Ridge quadratic,Real only,1.6653345369377348e-16
+replay,T05,B1 global / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T05,B1 global / Ridge quadratic,Real only,2.7755575615628914e-16
+replay,T05,B1 global / Ridge quadratic,Real only,2.7755575615628914e-16
+replay,T05,B2 shape mean / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T05,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T05,B2 shape mean / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T05,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T05,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T05,B2 shape ridge / Ridge quadratic,Real only,1.3877787807814457e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T05,B3 thermal shape / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T05,B3 thermal shape / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T05,B2 mean scale / Ridge quadratic,Real only,0.0
+replay,T05,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T05,B2 mean scale / Ridge quadratic,Real only,1.3877787807814457e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T05,B2 median amplitude / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Real only,3.3306690738754696e-16
+replay,T05,C mechanistic feature / Ridge,Real only,5.551115123125783e-17
+replay,T05,C mechanistic feature / Ridge,Real only,1.3877787807814457e-16
+replay,T05,C mechanistic feature / Ridge,Real only,1.6653345369377348e-16
+replay,T05,A absolute / Linear,Repeat x8,4.440892098500626e-16
+replay,T05,A absolute / Ridge,Repeat x8,3.885780586188048e-16
+replay,T05,A absolute / Ridge,Repeat x8,8.881784197001252e-16
+replay,T05,A absolute / Ridge,Repeat x8,7.216449660063518e-16
+replay,T05,A absolute / Ridge quadratic,Repeat x8,6.661338147750939e-16
+replay,T05,A absolute / Ridge quadratic,Repeat x8,2.7478019859472624e-15
+replay,T05,A absolute / Ridge quadratic,Repeat x8,1.0547118733938987e-14
+replay,T05,B1 global / Ridge quadratic,Repeat x8,6.106226635438361e-16
+replay,T05,B1 global / Ridge quadratic,Repeat x8,2.609024107869118e-15
+replay,T05,B1 global / Ridge quadratic,Repeat x8,1.0574874309554616e-14
+replay,T05,B2 shape mean / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+replay,T05,B2 shape mean / Ridge quadratic,Repeat x8,3.9968028886505635e-15
+replay,T05,B2 shape mean / Ridge quadratic,Repeat x8,1.4099832412739488e-14
+replay,T05,B2 shape ridge / Ridge quadratic,Repeat x8,5.551115123125783e-17
+replay,T05,B2 shape ridge / Ridge quadratic,Repeat x8,1.3322676295501878e-15
+replay,T05,B2 shape ridge / Ridge quadratic,Repeat x8,4.746203430272544e-15
+replay,T05,B3 thermal shape / Ridge quadratic,Repeat x8,5.551115123125783e-17
+replay,T05,B3 thermal shape / Ridge quadratic,Repeat x8,5.273559366969494e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Repeat x8,3.4416913763379853e-15
+replay,T05,B2 mean scale / Ridge quadratic,Repeat x8,2.7755575615628914e-17
+replay,T05,B2 mean scale / Ridge quadratic,Repeat x8,1.3877787807814457e-15
+replay,T05,B2 mean scale / Ridge quadratic,Repeat x8,4.829470157119431e-15
+replay,T05,B2 median amplitude / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Repeat x8,3.552713678800501e-15
+replay,T05,B2 median amplitude / Ridge quadratic,Repeat x8,1.2545520178264269e-14
+replay,T05,C mechanistic feature / Ridge,Repeat x8,3.608224830031759e-16
+replay,T05,C mechanistic feature / Ridge,Repeat x8,7.216449660063518e-16
+replay,T05,C mechanistic feature / Ridge,Repeat x8,8.881784197001252e-16
+replay,T05,A absolute / Linear,Gaussian 5% x8,3.885780586188048e-16
+replay,T05,A absolute / Ridge,Gaussian 5% x8,6.661338147750939e-16
+replay,T05,A absolute / Ridge,Gaussian 5% x8,1.2212453270876722e-15
+replay,T05,A absolute / Ridge,Gaussian 5% x8,1.1657341758564144e-15
+replay,T05,A absolute / Ridge quadratic,Gaussian 5% x8,7.771561172376096e-16
+replay,T05,A absolute / Ridge quadratic,Gaussian 5% x8,1.7763568394002505e-15
+replay,T05,A absolute / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-15
+replay,T05,B1 global / Ridge quadratic,Gaussian 5% x8,9.43689570931383e-16
+replay,T05,B1 global / Ridge quadratic,Gaussian 5% x8,1.3877787807814457e-15
+replay,T05,B1 global / Ridge quadratic,Gaussian 5% x8,8.243405957841787e-15
+replay,T05,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.6653345369377348e-16
+replay,T05,B2 shape mean / Ridge quadratic,Gaussian 5% x8,4.107825191113079e-15
+replay,T05,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.3988810110276972e-14
+replay,T05,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+replay,T05,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.3322676295501878e-15
+replay,T05,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,4.6629367034256575e-15
+replay,T05,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+replay,T05,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,6.106226635438361e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,3.7192471324942744e-15
+replay,T05,B2 mean scale / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+replay,T05,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.3600232051658168e-15
+replay,T05,B2 mean scale / Ridge quadratic,Gaussian 5% x8,4.829470157119431e-15
+replay,T05,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.6653345369377348e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,3.552713678800501e-15
+replay,T05,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.2434497875801753e-14
+replay,T05,C mechanistic feature / Ridge,Gaussian 5% x8,3.3306690738754696e-16
+replay,T05,C mechanistic feature / Ridge,Gaussian 5% x8,1.4988010832439613e-15
+replay,T05,C mechanistic feature / Ridge,Gaussian 5% x8,2.220446049250313e-15
+replay,T05,A absolute / Linear,Amplitude,3.3306690738754696e-16
+replay,T05,A absolute / Ridge,Amplitude,1.1102230246251565e-16
+replay,T05,A absolute / Ridge,Amplitude,3.3306690738754696e-16
+replay,T05,A absolute / Ridge,Amplitude,3.3306690738754696e-16
+replay,T05,A absolute / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T05,A absolute / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T05,A absolute / Ridge quadratic,Amplitude,9.159339953157541e-16
+replay,T05,B1 global / Ridge quadratic,Amplitude,2.7755575615628914e-16
+replay,T05,B1 global / Ridge quadratic,Amplitude,4.440892098500626e-16
+replay,T05,B1 global / Ridge quadratic,Amplitude,1.2212453270876722e-15
+replay,T05,B2 shape mean / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T05,B2 shape mean / Ridge quadratic,Amplitude,3.3306690738754696e-16
+replay,T05,B2 shape mean / Ridge quadratic,Amplitude,1.1102230246251565e-15
+replay,T05,B2 shape ridge / Ridge quadratic,Amplitude,8.326672684688674e-17
+replay,T05,B2 shape ridge / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T05,B2 shape ridge / Ridge quadratic,Amplitude,3.608224830031759e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Amplitude,2.7755575615628914e-17
+replay,T05,B3 thermal shape / Ridge quadratic,Amplitude,1.249000902703301e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Amplitude,1.1657341758564144e-15
+replay,T05,B2 mean scale / Ridge quadratic,Amplitude,5.551115123125783e-17
+replay,T05,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T05,B2 mean scale / Ridge quadratic,Amplitude,3.3306690738754696e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Amplitude,8.881784197001252e-16
+replay,T05,C mechanistic feature / Ridge,Amplitude,1.6653345369377348e-16
+replay,T05,C mechanistic feature / Ridge,Amplitude,4.440892098500626e-16
+replay,T05,C mechanistic feature / Ridge,Amplitude,9.43689570931383e-16
+replay,T05,A absolute / Linear,Mechanistic,2.498001805406602e-16
+replay,T05,A absolute / Ridge,Mechanistic,1.942890293094024e-16
+replay,T05,A absolute / Ridge,Mechanistic,3.0531133177191805e-16
+replay,T05,A absolute / Ridge,Mechanistic,2.220446049250313e-16
+replay,T05,A absolute / Ridge quadratic,Mechanistic,1.3877787807814457e-16
+replay,T05,A absolute / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T05,A absolute / Ridge quadratic,Mechanistic,6.661338147750939e-16
+replay,T05,B1 global / Ridge quadratic,Mechanistic,8.326672684688674e-17
+replay,T05,B1 global / Ridge quadratic,Mechanistic,3.3306690738754696e-16
+replay,T05,B1 global / Ridge quadratic,Mechanistic,4.163336342344337e-16
+replay,T05,B2 shape mean / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T05,B2 shape mean / Ridge quadratic,Mechanistic,1.1657341758564144e-15
+replay,T05,B2 shape mean / Ridge quadratic,Mechanistic,1.8318679906315083e-15
+replay,T05,B2 shape ridge / Ridge quadratic,Mechanistic,6.938893903907228e-17
+replay,T05,B2 shape ridge / Ridge quadratic,Mechanistic,3.885780586188048e-16
+replay,T05,B2 shape ridge / Ridge quadratic,Mechanistic,6.245004513516506e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Mechanistic,8.326672684688674e-17
+replay,T05,B3 thermal shape / Ridge quadratic,Mechanistic,1.6653345369377348e-16
+replay,T05,B3 thermal shape / Ridge quadratic,Mechanistic,7.355227538141662e-16
+replay,T05,B2 mean scale / Ridge quadratic,Mechanistic,5.551115123125783e-17
+replay,T05,B2 mean scale / Ridge quadratic,Mechanistic,3.608224830031759e-16
+replay,T05,B2 mean scale / Ridge quadratic,Mechanistic,5.828670879282072e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Mechanistic,9.992007221626409e-16
+replay,T05,B2 median amplitude / Ridge quadratic,Mechanistic,1.6653345369377348e-15
+replay,T05,C mechanistic feature / Ridge,Mechanistic,8.326672684688674e-17
+replay,T05,C mechanistic feature / Ridge,Mechanistic,4.996003610813204e-16
+replay,T05,C mechanistic feature / Ridge,Mechanistic,6.938893903907228e-16
+protocol,T06,A absolute / Linear,Real only,1.6653345369377348e-16
+protocol,T06,A absolute / Ridge,Real only,1.6653345369377348e-16
+protocol,T06,A absolute / Ridge,Real only,3.0531133177191805e-16
+protocol,T06,A absolute / Ridge,Real only,3.3306690738754696e-16
+protocol,T06,A absolute / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T06,A absolute / Ridge quadratic,Real only,3.0531133177191805e-16
+protocol,T06,A absolute / Ridge quadratic,Real only,3.885780586188048e-16
+protocol,T06,B1 global / Ridge quadratic,Real only,1.6653345369377348e-16
+protocol,T06,B1 global / Ridge quadratic,Real only,1.3877787807814457e-16
+protocol,T06,B1 global / Ridge quadratic,Real only,6.938893903907228e-17
+protocol,T06,B2 shape mean / Ridge quadratic,Real only,0.0
+protocol,T06,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Real only,0.0
+protocol,T06,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Real only,3.608224830031759e-16
+protocol,T06,B2 mean scale / Ridge quadratic,Real only,0.0
+protocol,T06,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+protocol,T06,B2 median amplitude / Ridge quadratic,Real only,0.0
+protocol,T06,B2 median amplitude / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T06,A absolute / Linear,Repeat x8,1.0547118733938987e-15
+protocol,T06,A absolute / Ridge,Repeat x8,2.220446049250313e-16
+protocol,T06,A absolute / Ridge,Repeat x8,1.2212453270876722e-15
+protocol,T06,A absolute / Ridge,Repeat x8,1.3322676295501878e-15
+protocol,T06,A absolute / Ridge quadratic,Repeat x8,8.881784197001252e-16
+protocol,T06,A absolute / Ridge quadratic,Repeat x8,2.914335439641036e-15
+protocol,T06,A absolute / Ridge quadratic,Repeat x8,3.552713678800501e-15
+protocol,T06,B1 global / Ridge quadratic,Repeat x8,3.608224830031759e-16
+protocol,T06,B1 global / Ridge quadratic,Repeat x8,9.71445146547012e-16
+protocol,T06,B1 global / Ridge quadratic,Repeat x8,9.159339953157541e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Repeat x8,2.220446049250313e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Repeat x8,2.220446049250313e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Repeat x8,2.7755575615628914e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Repeat x8,8.326672684688674e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Repeat x8,8.326672684688674e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Repeat x8,1.1102230246251565e-16
+protocol,T06,B3 thermal shape / Ridge quadratic,Repeat x8,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Repeat x8,1.8318679906315083e-15
+protocol,T06,B3 thermal shape / Ridge quadratic,Repeat x8,1.1268763699945339e-14
+protocol,T06,B2 mean scale / Ridge quadratic,Repeat x8,8.326672684688674e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Repeat x8,8.326672684688674e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Repeat x8,1.1102230246251565e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Repeat x8,2.220446049250313e-16
+protocol,T06,A absolute / Linear,Gaussian 5% x8,6.661338147750939e-16
+protocol,T06,A absolute / Ridge,Gaussian 5% x8,3.3306690738754696e-16
+protocol,T06,A absolute / Ridge,Gaussian 5% x8,1.0824674490095276e-15
+protocol,T06,A absolute / Ridge,Gaussian 5% x8,1.27675647831893e-15
+protocol,T06,A absolute / Ridge quadratic,Gaussian 5% x8,3.608224830031759e-16
+protocol,T06,A absolute / Ridge quadratic,Gaussian 5% x8,1.5265566588595902e-15
+protocol,T06,A absolute / Ridge quadratic,Gaussian 5% x8,2.3314683517128287e-15
+protocol,T06,B1 global / Ridge quadratic,Gaussian 5% x8,4.996003610813204e-16
+protocol,T06,B1 global / Ridge quadratic,Gaussian 5% x8,1.8041124150158794e-15
+protocol,T06,B1 global / Ridge quadratic,Gaussian 5% x8,2.2620794126737565e-15
+protocol,T06,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.6653345369377348e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.3877787807814457e-16
+protocol,T06,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.8318679906315083e-15
+protocol,T06,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.0935696792557792e-14
+protocol,T06,B2 mean scale / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.3877787807814457e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-17
+protocol,T06,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-16
+protocol,T06,A absolute / Linear,Amplitude,1.1102230246251565e-16
+protocol,T06,A absolute / Ridge,Amplitude,1.1102230246251565e-16
+protocol,T06,A absolute / Ridge,Amplitude,4.718447854656915e-16
+protocol,T06,A absolute / Ridge,Amplitude,7.771561172376096e-16
+protocol,T06,A absolute / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T06,A absolute / Ridge quadratic,Amplitude,6.938893903907228e-16
+protocol,T06,A absolute / Ridge quadratic,Amplitude,1.609823385706477e-15
+protocol,T06,B1 global / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T06,B1 global / Ridge quadratic,Amplitude,9.43689570931383e-16
+protocol,T06,B1 global / Ridge quadratic,Amplitude,1.5543122344752192e-15
+protocol,T06,B2 shape mean / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Amplitude,2.7755575615628914e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Amplitude,3.885780586188048e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Amplitude,2.7755575615628914e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Amplitude,1.3877787807814457e-16
+protocol,T06,B3 thermal shape / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T06,B3 thermal shape / Ridge quadratic,Amplitude,9.159339953157541e-16
+protocol,T06,B2 mean scale / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Amplitude,1.3877787807814457e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Amplitude,5.551115123125783e-17
+protocol,T06,B2 median amplitude / Ridge quadratic,Amplitude,2.7755575615628914e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Amplitude,3.3306690738754696e-16
+protocol,T06,A absolute / Linear,Timing,2.220446049250313e-16
+protocol,T06,A absolute / Ridge,Timing,5.551115123125783e-17
+protocol,T06,A absolute / Ridge,Timing,1.1102230246251565e-16
+protocol,T06,A absolute / Ridge,Timing,1.6653345369377348e-16
+protocol,T06,A absolute / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,A absolute / Ridge quadratic,Timing,6.661338147750939e-16
+protocol,T06,A absolute / Ridge quadratic,Timing,7.216449660063518e-16
+protocol,T06,B1 global / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,B1 global / Ridge quadratic,Timing,5.551115123125783e-16
+protocol,T06,B1 global / Ridge quadratic,Timing,6.800116025829084e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Timing,2.7755575615628914e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Timing,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Timing,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,B2 mean scale / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Timing,8.326672684688674e-17
+protocol,T06,B2 median amplitude / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T06,B2 median amplitude / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T06,A absolute / Linear,Combined,2.220446049250313e-16
+protocol,T06,A absolute / Ridge,Combined,4.440892098500626e-16
+protocol,T06,A absolute / Ridge,Combined,2.3037127760972e-15
+protocol,T06,A absolute / Ridge,Combined,2.7755575615628914e-15
+protocol,T06,A absolute / Ridge quadratic,Combined,6.106226635438361e-16
+protocol,T06,A absolute / Ridge quadratic,Combined,2.7478019859472624e-15
+protocol,T06,A absolute / Ridge quadratic,Combined,4.3298697960381105e-15
+protocol,T06,B1 global / Ridge quadratic,Combined,7.216449660063518e-16
+protocol,T06,B1 global / Ridge quadratic,Combined,2.9698465908722937e-15
+protocol,T06,B1 global / Ridge quadratic,Combined,4.454769886308441e-15
+protocol,T06,B2 shape mean / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Combined,1.6653345369377348e-16
+protocol,T06,B2 shape mean / Ridge quadratic,Combined,3.885780586188048e-16
+protocol,T06,B2 shape ridge / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Combined,8.326672684688674e-17
+protocol,T06,B2 shape ridge / Ridge quadratic,Combined,1.6653345369377348e-16
+protocol,T06,B3 thermal shape / Ridge quadratic,Combined,8.326672684688674e-17
+protocol,T06,B3 thermal shape / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T06,B3 thermal shape / Ridge quadratic,Combined,4.440892098500626e-16
+protocol,T06,B2 mean scale / Ridge quadratic,Combined,2.7755575615628914e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T06,B2 mean scale / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Combined,1.1102230246251565e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Combined,1.6653345369377348e-16
+protocol,T06,B2 median amplitude / Ridge quadratic,Combined,3.3306690738754696e-16
+replay,T06,A absolute / Linear,Real only,5.551115123125783e-17
+replay,T06,A absolute / Ridge,Real only,1.942890293094024e-16
+replay,T06,A absolute / Ridge,Real only,2.220446049250313e-16
+replay,T06,A absolute / Ridge,Real only,3.3306690738754696e-16
+replay,T06,A absolute / Ridge quadratic,Real only,1.3877787807814457e-16
+replay,T06,A absolute / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T06,A absolute / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T06,B1 global / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T06,B1 global / Ridge quadratic,Real only,6.938893903907228e-17
+replay,T06,B1 global / Ridge quadratic,Real only,1.3487475025719675e-16
+replay,T06,B2 shape mean / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T06,B2 shape mean / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T06,B2 shape mean / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T06,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T06,B2 shape ridge / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T06,B2 shape ridge / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T06,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-17
+replay,T06,B3 thermal shape / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T06,B3 thermal shape / Ridge quadratic,Real only,1.6653345369377348e-16
+replay,T06,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T06,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T06,B2 mean scale / Ridge quadratic,Real only,2.7755575615628914e-17
+replay,T06,B2 median amplitude / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T06,B2 median amplitude / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T06,C mechanistic feature / Ridge,Real only,1.942890293094024e-16
+replay,T06,C mechanistic feature / Ridge,Real only,4.996003610813204e-16
+replay,T06,C mechanistic feature / Ridge,Real only,6.106226635438361e-16
+replay,T06,A absolute / Linear,Repeat x8,4.440892098500626e-16
+replay,T06,A absolute / Ridge,Repeat x8,5.828670879282072e-16
+replay,T06,A absolute / Ridge,Repeat x8,1.7208456881689926e-15
+replay,T06,A absolute / Ridge,Repeat x8,1.9984014443252818e-15
+replay,T06,A absolute / Ridge quadratic,Repeat x8,5.828670879282072e-16
+replay,T06,A absolute / Ridge quadratic,Repeat x8,2.609024107869118e-15
+replay,T06,A absolute / Ridge quadratic,Repeat x8,3.4416913763379853e-15
+replay,T06,B1 global / Ridge quadratic,Repeat x8,1.1934897514720433e-15
+replay,T06,B1 global / Ridge quadratic,Repeat x8,3.4139358007223564e-15
+replay,T06,B1 global / Ridge quadratic,Repeat x8,5.004243547324094e-15
+replay,T06,B2 shape mean / Ridge quadratic,Repeat x8,4.996003610813204e-16
+replay,T06,B2 shape mean / Ridge quadratic,Repeat x8,1.5543122344752192e-15
+replay,T06,B2 shape mean / Ridge quadratic,Repeat x8,2.831068712794149e-15
+replay,T06,B2 shape ridge / Ridge quadratic,Repeat x8,1.942890293094024e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Repeat x8,6.661338147750939e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Repeat x8,1.1657341758564144e-15
+replay,T06,B3 thermal shape / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Repeat x8,7.494005416219807e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Repeat x8,2.1649348980190553e-15
+replay,T06,B2 mean scale / Ridge quadratic,Repeat x8,2.220446049250313e-16
+replay,T06,B2 mean scale / Ridge quadratic,Repeat x8,8.049116928532385e-16
+replay,T06,B2 mean scale / Ridge quadratic,Repeat x8,1.3877787807814457e-15
+replay,T06,B2 median amplitude / Ridge quadratic,Repeat x8,3.885780586188048e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Repeat x8,1.27675647831893e-15
+replay,T06,B2 median amplitude / Ridge quadratic,Repeat x8,2.3314683517128287e-15
+replay,T06,C mechanistic feature / Ridge,Repeat x8,4.163336342344337e-16
+replay,T06,C mechanistic feature / Ridge,Repeat x8,1.942890293094024e-15
+replay,T06,C mechanistic feature / Ridge,Repeat x8,2.831068712794149e-15
+replay,T06,A absolute / Linear,Gaussian 5% x8,2.220446049250313e-16
+replay,T06,A absolute / Ridge,Gaussian 5% x8,1.0547118733938987e-15
+replay,T06,A absolute / Ridge,Gaussian 5% x8,2.3314683517128287e-15
+replay,T06,A absolute / Ridge,Gaussian 5% x8,2.831068712794149e-15
+replay,T06,A absolute / Ridge quadratic,Gaussian 5% x8,1.1379786002407855e-15
+replay,T06,A absolute / Ridge quadratic,Gaussian 5% x8,3.774758283725532e-15
+replay,T06,A absolute / Ridge quadratic,Gaussian 5% x8,5.662137425588298e-15
+replay,T06,B1 global / Ridge quadratic,Gaussian 5% x8,9.43689570931383e-16
+replay,T06,B1 global / Ridge quadratic,Gaussian 5% x8,3.1225022567582528e-15
+replay,T06,B1 global / Ridge quadratic,Gaussian 5% x8,4.53109771925142e-15
+replay,T06,B2 shape mean / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-16
+replay,T06,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.4988010832439613e-15
+replay,T06,B2 shape mean / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-15
+replay,T06,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.3877787807814457e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,6.38378239159465e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.1657341758564144e-15
+replay,T06,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.915134717478395e-15
+replay,T06,B2 mean scale / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+replay,T06,B2 mean scale / Ridge quadratic,Gaussian 5% x8,7.771561172376096e-16
+replay,T06,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.3600232051658168e-15
+replay,T06,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.27675647831893e-15
+replay,T06,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,2.3314683517128287e-15
+replay,T06,C mechanistic feature / Ridge,Gaussian 5% x8,8.881784197001252e-16
+replay,T06,C mechanistic feature / Ridge,Gaussian 5% x8,2.0261570199409107e-15
+replay,T06,C mechanistic feature / Ridge,Gaussian 5% x8,2.7200464103316335e-15
+replay,T06,A absolute / Linear,Amplitude,2.220446049250313e-16
+replay,T06,A absolute / Ridge,Amplitude,4.163336342344337e-16
+replay,T06,A absolute / Ridge,Amplitude,5.551115123125783e-16
+replay,T06,A absolute / Ridge,Amplitude,8.326672684688674e-16
+replay,T06,A absolute / Ridge quadratic,Amplitude,4.163336342344337e-16
+replay,T06,A absolute / Ridge quadratic,Amplitude,2.7755575615628914e-16
+replay,T06,A absolute / Ridge quadratic,Amplitude,1.4432899320127035e-15
+replay,T06,B1 global / Ridge quadratic,Amplitude,4.718447854656915e-16
+replay,T06,B1 global / Ridge quadratic,Amplitude,8.049116928532385e-16
+replay,T06,B1 global / Ridge quadratic,Amplitude,5.412337245047638e-16
+replay,T06,B2 shape mean / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T06,B2 shape mean / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T06,B2 shape mean / Ridge quadratic,Amplitude,2.220446049250313e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Amplitude,5.551115123125783e-17
+replay,T06,B2 shape ridge / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Amplitude,8.326672684688674e-17
+replay,T06,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Amplitude,1.942890293094024e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Amplitude,3.3306690738754696e-16
+replay,T06,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T06,B2 mean scale / Ridge quadratic,Amplitude,1.8041124150158794e-16
+replay,T06,B2 mean scale / Ridge quadratic,Amplitude,2.914335439641036e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T06,C mechanistic feature / Ridge,Amplitude,2.220446049250313e-16
+replay,T06,C mechanistic feature / Ridge,Amplitude,7.216449660063518e-16
+replay,T06,C mechanistic feature / Ridge,Amplitude,1.1102230246251565e-15
+replay,T06,A absolute / Linear,Mechanistic,1.942890293094024e-16
+replay,T06,A absolute / Ridge,Mechanistic,4.440892098500626e-16
+replay,T06,A absolute / Ridge,Mechanistic,5.551115123125783e-16
+replay,T06,A absolute / Ridge,Mechanistic,3.885780586188048e-16
+replay,T06,A absolute / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T06,A absolute / Ridge quadratic,Mechanistic,7.216449660063518e-16
+replay,T06,A absolute / Ridge quadratic,Mechanistic,1.4988010832439613e-15
+replay,T06,B1 global / Ridge quadratic,Mechanistic,3.0531133177191805e-16
+replay,T06,B1 global / Ridge quadratic,Mechanistic,6.938893903907228e-16
+replay,T06,B1 global / Ridge quadratic,Mechanistic,1.4502288259166107e-15
+replay,T06,B2 shape mean / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T06,B2 shape mean / Ridge quadratic,Mechanistic,8.881784197001252e-16
+replay,T06,B2 shape mean / Ridge quadratic,Mechanistic,1.4988010832439613e-15
+replay,T06,B2 shape ridge / Ridge quadratic,Mechanistic,8.326672684688674e-17
+replay,T06,B2 shape ridge / Ridge quadratic,Mechanistic,3.7470027081099033e-16
+replay,T06,B2 shape ridge / Ridge quadratic,Mechanistic,6.245004513516506e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Mechanistic,1.3877787807814457e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Mechanistic,7.494005416219807e-16
+replay,T06,B3 thermal shape / Ridge quadratic,Mechanistic,4.052314039881821e-15
+replay,T06,B2 mean scale / Ridge quadratic,Mechanistic,1.1102230246251565e-16
+replay,T06,B2 mean scale / Ridge quadratic,Mechanistic,3.7470027081099033e-16
+replay,T06,B2 mean scale / Ridge quadratic,Mechanistic,4.85722573273506e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Mechanistic,1.6653345369377348e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Mechanistic,7.771561172376096e-16
+replay,T06,B2 median amplitude / Ridge quadratic,Mechanistic,1.27675647831893e-15
+replay,T06,C mechanistic feature / Ridge,Mechanistic,3.885780586188048e-16
+replay,T06,C mechanistic feature / Ridge,Mechanistic,6.938893903907228e-16
+replay,T06,C mechanistic feature / Ridge,Mechanistic,7.494005416219807e-16
+protocol,T08,A absolute / Linear,Real only,0.0
+protocol,T08,A absolute / Ridge,Real only,0.0
+protocol,T08,A absolute / Ridge,Real only,0.0
+protocol,T08,A absolute / Ridge,Real only,0.0
+protocol,T08,A absolute / Ridge quadratic,Real only,0.0
+protocol,T08,A absolute / Ridge quadratic,Real only,3.3306690738754696e-16
+protocol,T08,A absolute / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T08,B1 global / Ridge quadratic,Real only,6.938893903907228e-17
+protocol,T08,B1 global / Ridge quadratic,Real only,3.434752482434078e-16
+protocol,T08,B1 global / Ridge quadratic,Real only,2.7755575615628914e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Real only,5.551115123125783e-17
+protocol,T08,B2 shape mean / Ridge quadratic,Real only,8.881784197001252e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Real only,1.7763568394002505e-15
+protocol,T08,B2 shape ridge / Ridge quadratic,Real only,0.0
+protocol,T08,B2 shape ridge / Ridge quadratic,Real only,2.220446049250313e-16
+protocol,T08,B2 shape ridge / Ridge quadratic,Real only,5.551115123125783e-16
+protocol,T08,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Real only,1.6653345369377348e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Real only,1.1102230246251565e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Real only,1.6653345369377348e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Real only,0.0
+protocol,T08,B2 median amplitude / Ridge quadratic,Real only,6.661338147750939e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Real only,1.3322676295501878e-15
+protocol,T08,A absolute / Linear,Repeat x8,0.0
+protocol,T08,A absolute / Ridge,Repeat x8,1.5543122344752192e-15
+protocol,T08,A absolute / Ridge,Repeat x8,0.0
+protocol,T08,A absolute / Ridge,Repeat x8,0.0
+protocol,T08,A absolute / Ridge quadratic,Repeat x8,1.2212453270876722e-15
+protocol,T08,A absolute / Ridge quadratic,Repeat x8,7.494005416219807e-15
+protocol,T08,A absolute / Ridge quadratic,Repeat x8,1.5709655798445965e-14
+protocol,T08,B1 global / Ridge quadratic,Repeat x8,1.2351231148954867e-15
+protocol,T08,B1 global / Ridge quadratic,Repeat x8,4.735795089416683e-15
+protocol,T08,B1 global / Ridge quadratic,Repeat x8,8.715250743307479e-15
+protocol,T08,B2 shape mean / Ridge quadratic,Repeat x8,4.440892098500626e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Repeat x8,7.549516567451064e-15
+protocol,T08,B2 shape mean / Ridge quadratic,Repeat x8,2.4424906541753444e-14
+protocol,T08,B2 shape ridge / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T08,B2 shape ridge / Ridge quadratic,Repeat x8,2.55351295663786e-15
+protocol,T08,B2 shape ridge / Ridge quadratic,Repeat x8,8.43769498715119e-15
+protocol,T08,B3 thermal shape / Ridge quadratic,Repeat x8,5.551115123125783e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Repeat x8,2.220446049250313e-16
+protocol,T08,B3 thermal shape / Ridge quadratic,Repeat x8,1.0408340855860843e-15
+protocol,T08,B2 mean scale / Ridge quadratic,Repeat x8,1.6653345369377348e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Repeat x8,8.881784197001252e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Repeat x8,3.9968028886505635e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Repeat x8,3.3306690738754696e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Repeat x8,6.439293542825908e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Repeat x8,2.1316282072803006e-14
+protocol,T08,A absolute / Linear,Gaussian 5% x8,0.0
+protocol,T08,A absolute / Ridge,Gaussian 5% x8,8.881784197001252e-16
+protocol,T08,A absolute / Ridge,Gaussian 5% x8,0.0
+protocol,T08,A absolute / Ridge,Gaussian 5% x8,0.0
+protocol,T08,A absolute / Ridge quadratic,Gaussian 5% x8,1.0547118733938987e-15
+protocol,T08,A absolute / Ridge quadratic,Gaussian 5% x8,5.2735593669694936e-15
+protocol,T08,A absolute / Ridge quadratic,Gaussian 5% x8,1.021405182655144e-14
+protocol,T08,B1 global / Ridge quadratic,Gaussian 5% x8,1.5126788710517758e-15
+protocol,T08,B1 global / Ridge quadratic,Gaussian 5% x8,8.232997616985926e-15
+protocol,T08,B1 global / Ridge quadratic,Gaussian 5% x8,1.459943277382081e-14
+protocol,T08,B2 shape mean / Ridge quadratic,Gaussian 5% x8,4.440892098500626e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Gaussian 5% x8,6.8833827526759706e-15
+protocol,T08,B2 shape mean / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-14
+protocol,T08,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T08,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.3314683517128287e-15
+protocol,T08,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,7.771561172376096e-15
+protocol,T08,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,2.7755575615628914e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+protocol,T08,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,1.1796119636642288e-15
+protocol,T08,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.1102230246251565e-15
+protocol,T08,B2 mean scale / Ridge quadratic,Gaussian 5% x8,4.107825191113079e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,4.440892098500626e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,5.773159728050814e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,1.9539925233402755e-14
+protocol,T08,A absolute / Linear,Amplitude,0.0
+protocol,T08,A absolute / Ridge,Amplitude,1.6653345369377348e-16
+protocol,T08,A absolute / Ridge,Amplitude,0.0
+protocol,T08,A absolute / Ridge,Amplitude,0.0
+protocol,T08,A absolute / Ridge quadratic,Amplitude,1.6653345369377348e-16
+protocol,T08,A absolute / Ridge quadratic,Amplitude,2.7755575615628914e-16
+protocol,T08,A absolute / Ridge quadratic,Amplitude,4.773959005888173e-15
+protocol,T08,B1 global / Ridge quadratic,Amplitude,3.469446951953614e-16
+protocol,T08,B1 global / Ridge quadratic,Amplitude,3.566591466608315e-15
+protocol,T08,B1 global / Ridge quadratic,Amplitude,2.7755575615628914e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Amplitude,4.440892098500626e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Amplitude,3.774758283725532e-15
+protocol,T08,B2 shape mean / Ridge quadratic,Amplitude,3.064215547965432e-14
+protocol,T08,B2 shape ridge / Ridge quadratic,Amplitude,1.6653345369377348e-16
+protocol,T08,B2 shape ridge / Ridge quadratic,Amplitude,1.3322676295501878e-15
+protocol,T08,B2 shape ridge / Ridge quadratic,Amplitude,1.0547118733938987e-14
+protocol,T08,B3 thermal shape / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Amplitude,8.326672684688674e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Amplitude,8.465450562766819e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Amplitude,2.220446049250313e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Amplitude,6.106226635438361e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Amplitude,3.3306690738754696e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Amplitude,3.3306690738754696e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Amplitude,2.6645352591003757e-14
+protocol,T08,A absolute / Linear,Timing,0.0
+protocol,T08,A absolute / Ridge,Timing,7.216449660063518e-16
+protocol,T08,A absolute / Ridge,Timing,0.0
+protocol,T08,A absolute / Ridge,Timing,0.0
+protocol,T08,A absolute / Ridge quadratic,Timing,3.885780586188048e-16
+protocol,T08,A absolute / Ridge quadratic,Timing,3.164135620181696e-15
+protocol,T08,A absolute / Ridge quadratic,Timing,1.6653345369377348e-15
+protocol,T08,B1 global / Ridge quadratic,Timing,4.163336342344337e-16
+protocol,T08,B1 global / Ridge quadratic,Timing,3.497202527569243e-15
+protocol,T08,B1 global / Ridge quadratic,Timing,4.274358644806853e-15
+protocol,T08,B2 shape mean / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Timing,3.1086244689504383e-15
+protocol,T08,B2 shape mean / Ridge quadratic,Timing,2.4868995751603507e-14
+protocol,T08,B2 shape ridge / Ridge quadratic,Timing,5.551115123125783e-17
+protocol,T08,B2 shape ridge / Ridge quadratic,Timing,9.992007221626409e-16
+protocol,T08,B2 shape ridge / Ridge quadratic,Timing,8.548717289613705e-15
+protocol,T08,B3 thermal shape / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T08,B3 thermal shape / Ridge quadratic,Timing,2.220446049250313e-16
+protocol,T08,B3 thermal shape / Ridge quadratic,Timing,7.216449660063518e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Timing,6.661338147750939e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Timing,6.439293542825908e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Timing,1.1102230246251565e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Timing,2.886579864025407e-15
+protocol,T08,B2 median amplitude / Ridge quadratic,Timing,2.1316282072803006e-14
+protocol,T08,A absolute / Linear,Combined,0.0
+protocol,T08,A absolute / Ridge,Combined,0.0
+protocol,T08,A absolute / Ridge,Combined,0.0
+protocol,T08,A absolute / Ridge,Combined,0.0
+protocol,T08,A absolute / Ridge quadratic,Combined,3.3306690738754696e-16
+protocol,T08,A absolute / Ridge quadratic,Combined,7.716050021144838e-15
+protocol,T08,A absolute / Ridge quadratic,Combined,3.064215547965432e-14
+protocol,T08,B1 global / Ridge quadratic,Combined,2.0816681711721685e-16
+protocol,T08,B1 global / Ridge quadratic,Combined,7.549516567451064e-15
+protocol,T08,B1 global / Ridge quadratic,Combined,2.936539900133539e-14
+protocol,T08,B2 shape mean / Ridge quadratic,Combined,4.440892098500626e-16
+protocol,T08,B2 shape mean / Ridge quadratic,Combined,1.8207657603852567e-14
+protocol,T08,B2 shape mean / Ridge quadratic,Combined,9.50350909079134e-14
+protocol,T08,B2 shape ridge / Ridge quadratic,Combined,1.6653345369377348e-16
+protocol,T08,B2 shape ridge / Ridge quadratic,Combined,6.217248937900877e-15
+protocol,T08,B2 shape ridge / Ridge quadratic,Combined,3.241851231905457e-14
+protocol,T08,B3 thermal shape / Ridge quadratic,Combined,5.551115123125783e-17
+protocol,T08,B3 thermal shape / Ridge quadratic,Combined,1.3877787807814457e-16
+protocol,T08,B3 thermal shape / Ridge quadratic,Combined,5.967448757360216e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Combined,3.885780586188048e-16
+protocol,T08,B2 mean scale / Ridge quadratic,Combined,6.439293542825908e-15
+protocol,T08,B2 mean scale / Ridge quadratic,Combined,2.9753977059954195e-14
+protocol,T08,B2 median amplitude / Ridge quadratic,Combined,4.440892098500626e-16
+protocol,T08,B2 median amplitude / Ridge quadratic,Combined,1.554312234475219e-14
+protocol,T08,B2 median amplitude / Ridge quadratic,Combined,8.171241461241152e-14
+replay,T08,A absolute / Linear,Real only,6.106226635438361e-16
+replay,T08,A absolute / Ridge,Real only,5.551115123125783e-17
+replay,T08,A absolute / Ridge,Real only,1.6653345369377348e-16
+replay,T08,A absolute / Ridge,Real only,2.7755575615628914e-16
+replay,T08,A absolute / Ridge quadratic,Real only,0.0
+replay,T08,A absolute / Ridge quadratic,Real only,3.0531133177191805e-16
+replay,T08,A absolute / Ridge quadratic,Real only,2.7755575615628914e-16
+replay,T08,B1 global / Ridge quadratic,Real only,6.938893903907228e-17
+replay,T08,B1 global / Ridge quadratic,Real only,4.85722573273506e-16
+replay,T08,B1 global / Ridge quadratic,Real only,1.3322676295501878e-15
+replay,T08,B2 shape mean / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T08,B2 shape mean / Ridge quadratic,Real only,4.440892098500626e-16
+replay,T08,B2 shape mean / Ridge quadratic,Real only,1.7763568394002505e-15
+replay,T08,B2 shape ridge / Ridge quadratic,Real only,5.551115123125783e-17
+replay,T08,B2 shape ridge / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T08,B2 shape ridge / Ridge quadratic,Real only,4.440892098500626e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Real only,8.326672684688674e-17
+replay,T08,B3 thermal shape / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T08,B2 mean scale / Ridge quadratic,Real only,1.1102230246251565e-16
+replay,T08,B2 mean scale / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T08,B2 mean scale / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T08,B2 median amplitude / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T08,B2 median amplitude / Ridge quadratic,Real only,2.220446049250313e-16
+replay,T08,B2 median amplitude / Ridge quadratic,Real only,1.3322676295501878e-15
+replay,T08,C mechanistic feature / Ridge,Real only,5.551115123125783e-17
+replay,T08,C mechanistic feature / Ridge,Real only,2.220446049250313e-16
+replay,T08,C mechanistic feature / Ridge,Real only,1.1102230246251565e-16
+replay,T08,A absolute / Linear,Repeat x8,3.3306690738754696e-16
+replay,T08,A absolute / Ridge,Repeat x8,8.881784197001252e-16
+replay,T08,A absolute / Ridge,Repeat x8,1.887379141862766e-15
+replay,T08,A absolute / Ridge,Repeat x8,1.7208456881689926e-15
+replay,T08,A absolute / Ridge quadratic,Repeat x8,9.992007221626409e-16
+replay,T08,A absolute / Ridge quadratic,Repeat x8,5.218048215738236e-15
+replay,T08,A absolute / Ridge quadratic,Repeat x8,2.6201263381153694e-14
+replay,T08,B1 global / Ridge quadratic,Repeat x8,8.187894806610529e-16
+replay,T08,B1 global / Ridge quadratic,Repeat x8,1.3211653993039363e-14
+replay,T08,B1 global / Ridge quadratic,Repeat x8,4.3076653355456074e-14
+replay,T08,B2 shape mean / Ridge quadratic,Repeat x8,1.9984014443252818e-15
+replay,T08,B2 shape mean / Ridge quadratic,Repeat x8,1.9095836023552692e-14
+replay,T08,B2 shape mean / Ridge quadratic,Repeat x8,6.128431095930864e-14
+replay,T08,B2 shape ridge / Ridge quadratic,Repeat x8,6.661338147750939e-16
+replay,T08,B2 shape ridge / Ridge quadratic,Repeat x8,6.439293542825908e-15
+replay,T08,B2 shape ridge / Ridge quadratic,Repeat x8,2.1094237467877974e-14
+replay,T08,B3 thermal shape / Ridge quadratic,Repeat x8,5.551115123125783e-17
+replay,T08,B3 thermal shape / Ridge quadratic,Repeat x8,4.440892098500626e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Repeat x8,4.718447854656915e-16
+replay,T08,B2 mean scale / Ridge quadratic,Repeat x8,1.3877787807814457e-16
+replay,T08,B2 mean scale / Ridge quadratic,Repeat x8,1.6653345369377348e-15
+replay,T08,B2 mean scale / Ridge quadratic,Repeat x8,8.881784197001252e-15
+replay,T08,B2 median amplitude / Ridge quadratic,Repeat x8,1.6653345369377348e-15
+replay,T08,B2 median amplitude / Ridge quadratic,Repeat x8,1.6431300764452317e-14
+replay,T08,B2 median amplitude / Ridge quadratic,Repeat x8,5.3290705182007514e-14
+replay,T08,C mechanistic feature / Ridge,Repeat x8,6.106226635438361e-16
+replay,T08,C mechanistic feature / Ridge,Repeat x8,8.326672684688674e-16
+replay,T08,C mechanistic feature / Ridge,Repeat x8,7.216449660063518e-16
+replay,T08,A absolute / Linear,Gaussian 5% x8,2.7755575615628914e-16
+replay,T08,A absolute / Ridge,Gaussian 5% x8,7.771561172376096e-16
+replay,T08,A absolute / Ridge,Gaussian 5% x8,1.3877787807814457e-15
+replay,T08,A absolute / Ridge,Gaussian 5% x8,1.5543122344752192e-15
+replay,T08,A absolute / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-16
+replay,T08,A absolute / Ridge quadratic,Gaussian 5% x8,5.440092820663267e-15
+replay,T08,A absolute / Ridge quadratic,Gaussian 5% x8,2.3314683517128287e-14
+replay,T08,B1 global / Ridge quadratic,Gaussian 5% x8,1.3739009929736312e-15
+replay,T08,B1 global / Ridge quadratic,Gaussian 5% x8,6.38378239159465e-15
+replay,T08,B1 global / Ridge quadratic,Gaussian 5% x8,3.042011087472929e-14
+replay,T08,B2 shape mean / Ridge quadratic,Gaussian 5% x8,6.661338147750939e-16
+replay,T08,B2 shape mean / Ridge quadratic,Gaussian 5% x8,1.1324274851176597e-14
+replay,T08,B2 shape mean / Ridge quadratic,Gaussian 5% x8,4.4853010194856324e-14
+replay,T08,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,2.220446049250313e-16
+replay,T08,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,3.9968028886505635e-15
+replay,T08,B2 shape ridge / Ridge quadratic,Gaussian 5% x8,1.532107773982716e-14
+replay,T08,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+replay,T08,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-16
+replay,T08,B2 mean scale / Ridge quadratic,Gaussian 5% x8,8.326672684688674e-17
+replay,T08,B2 mean scale / Ridge quadratic,Gaussian 5% x8,3.3306690738754696e-15
+replay,T08,B2 mean scale / Ridge quadratic,Gaussian 5% x8,1.2434497875801753e-14
+replay,T08,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,5.551115123125783e-16
+replay,T08,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,9.992007221626409e-15
+replay,T08,B2 median amplitude / Ridge quadratic,Gaussian 5% x8,3.863576125695545e-14
+replay,T08,C mechanistic feature / Ridge,Gaussian 5% x8,4.440892098500626e-16
+replay,T08,C mechanistic feature / Ridge,Gaussian 5% x8,3.3306690738754696e-16
+replay,T08,C mechanistic feature / Ridge,Gaussian 5% x8,3.3306690738754696e-16
+replay,T08,A absolute / Linear,Amplitude,5.551115123125783e-17
+replay,T08,A absolute / Ridge,Amplitude,2.220446049250313e-16
+replay,T08,A absolute / Ridge,Amplitude,1.1102230246251565e-16
+replay,T08,A absolute / Ridge,Amplitude,5.551115123125783e-17
+replay,T08,A absolute / Ridge quadratic,Amplitude,2.7755575615628914e-16
+replay,T08,A absolute / Ridge quadratic,Amplitude,1.304512053934559e-15
+replay,T08,A absolute / Ridge quadratic,Amplitude,2.6423307986078726e-14
+replay,T08,B1 global / Ridge quadratic,Amplitude,4.718447854656915e-16
+replay,T08,B1 global / Ridge quadratic,Amplitude,9.992007221626409e-16
+replay,T08,B1 global / Ridge quadratic,Amplitude,2.19824158875781e-14
+replay,T08,B2 shape mean / Ridge quadratic,Amplitude,6.661338147750939e-16
+replay,T08,B2 shape mean / Ridge quadratic,Amplitude,5.995204332975845e-15
+replay,T08,B2 shape mean / Ridge quadratic,Amplitude,4.973799150320701e-14
+replay,T08,B2 shape ridge / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T08,B2 shape ridge / Ridge quadratic,Amplitude,1.9984014443252818e-15
+replay,T08,B2 shape ridge / Ridge quadratic,Amplitude,1.687538997430238e-14
+replay,T08,B3 thermal shape / Ridge quadratic,Amplitude,8.326672684688674e-17
+replay,T08,B3 thermal shape / Ridge quadratic,Amplitude,1.1102230246251565e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Amplitude,3.608224830031759e-16
+replay,T08,B2 mean scale / Ridge quadratic,Amplitude,1.6653345369377348e-16
+replay,T08,B2 mean scale / Ridge quadratic,Amplitude,1.1102230246251565e-15
+replay,T08,B2 mean scale / Ridge quadratic,Amplitude,1.3322676295501878e-14
+replay,T08,B2 median amplitude / Ridge quadratic,Amplitude,5.551115123125783e-16
+replay,T08,B2 median amplitude / Ridge quadratic,Amplitude,5.10702591327572e-15
+replay,T08,B2 median amplitude / Ridge quadratic,Amplitude,4.263256414560601e-14
+replay,T08,C mechanistic feature / Ridge,Amplitude,3.3306690738754696e-16
+replay,T08,C mechanistic feature / Ridge,Amplitude,2.220446049250313e-16
+replay,T08,C mechanistic feature / Ridge,Amplitude,2.7755575615628914e-16
+replay,T08,A absolute / Linear,Mechanistic,4.996003610813204e-16
+replay,T08,A absolute / Ridge,Mechanistic,2.220446049250313e-16
+replay,T08,A absolute / Ridge,Mechanistic,9.992007221626409e-16
+replay,T08,A absolute / Ridge,Mechanistic,1.27675647831893e-15
+replay,T08,A absolute / Ridge quadratic,Mechanistic,2.220446049250313e-16
+replay,T08,A absolute / Ridge quadratic,Mechanistic,7.66053886991358e-15
+replay,T08,A absolute / Ridge quadratic,Mechanistic,3.7969627442180354e-14
+replay,T08,B1 global / Ridge quadratic,Mechanistic,2.636779683484747e-16
+replay,T08,B1 global / Ridge quadratic,Mechanistic,6.5503158452884236e-15
+replay,T08,B1 global / Ridge quadratic,Mechanistic,3.3084646133829665e-14
+replay,T08,B2 shape mean / Ridge quadratic,Mechanistic,1.7763568394002505e-15
+replay,T08,B2 shape mean / Ridge quadratic,Mechanistic,8.326672684688674e-16
+replay,T08,B2 shape mean / Ridge quadratic,Mechanistic,2.9753977059954195e-14
+replay,T08,B2 shape ridge / Ridge quadratic,Mechanistic,5.551115123125783e-16
+replay,T08,B2 shape ridge / Ridge quadratic,Mechanistic,2.7755575615628914e-16
+replay,T08,B2 shape ridge / Ridge quadratic,Mechanistic,1.0436096431476471e-14
+replay,T08,B3 thermal shape / Ridge quadratic,Mechanistic,1.6653345369377348e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Mechanistic,3.3306690738754696e-16
+replay,T08,B3 thermal shape / Ridge quadratic,Mechanistic,7.771561172376096e-16
+replay,T08,B2 mean scale / Ridge quadratic,Mechanistic,4.440892098500626e-16
+replay,T08,B2 mean scale / Ridge quadratic,Mechanistic,7.771561172376096e-16
+replay,T08,B2 mean scale / Ridge quadratic,Mechanistic,1.0436096431476471e-14
+replay,T08,B2 median amplitude / Ridge quadratic,Mechanistic,1.5543122344752192e-15
+replay,T08,B2 median amplitude / Ridge quadratic,Mechanistic,6.661338147750939e-16
+replay,T08,B2 median amplitude / Ridge quadratic,Mechanistic,2.5757174171303632e-14
+replay,T08,C mechanistic feature / Ridge,Mechanistic,1.1102230246251565e-16
+replay,T08,C mechanistic feature / Ridge,Mechanistic,4.440892098500626e-16
+replay,T08,C mechanistic feature / Ridge,Mechanistic,4.440892098500626e-16

@@ -1,0 +1,97 @@
+{
+  "authoritative_model": "model/baseline/Synthetic_Data_Tomato.ipynb",
+  "definition_hash": "a7a1cfdc6716771ac95177f472c98dc96aebe97672966f08f67540db15a7bb15",
+  "seed": 2026,
+  "parameter_order": [
+    "Vmax_C2H4",
+    "kdiff_ref",
+    "kclim_ref",
+    "kEHue_ref",
+    "fclim_0"
+  ],
+  "fitted_parameters": [
+    0.17244130091368196,
+    0.986480123350099,
+    0.4559654873803424,
+    0.029369647942660185,
+    0.2544463696574489
+  ],
+  "calibration": [
+    {
+      "scope": "all five days",
+      "output": "ethylene",
+      "RMSE": 0.23226000845743686,
+      "MAE": 0.11128584918785352
+    },
+    {
+      "scope": "all five days",
+      "output": "hue",
+      "RMSE": 0.5459381958115138,
+      "MAE": 0.3985780395672215
+    },
+    {
+      "scope": "after day zero",
+      "output": "ethylene",
+      "RMSE": 0.2596727765548722,
+      "MAE": 0.13862292344455043
+    },
+    {
+      "scope": "after day zero",
+      "output": "hue",
+      "RMSE": 0.6103774586740679,
+      "MAE": 0.49822254945902333
+    }
+  ],
+  "peak_day": 6.750261831662748,
+  "peak_value": 29.520251815817424,
+  "sampling": {
+    "candidates": 32,
+    "optimizer_starts": 8,
+    "accepted": 300,
+    "low": [
+      0.15519717082231377,
+      0.8878321110150892,
+      0.41036893864230817,
+      0.026432683148394167,
+      0.22900173269170399
+    ],
+    "high": [
+      0.18968543100505017,
+      1.085128135685109,
+      0.5015620361183767,
+      0.032306612736926206,
+      0.27989100662319377
+    ],
+    "rejected": 0
+  },
+  "fixed": {
+    "R": 8.314,
+    "P_atm": 101325.0,
+    "Tref": 283.0,
+    "T": 298.15,
+    "rho": 1194.1,
+    "Eadiff": 19000.0,
+    "Eaclim": 59000.0,
+    "EaEHue": 275000.0,
+    "Km_clim": 0.016,
+    "Km_EHue": 0.00047,
+    "kHue_ref": 0.0021,
+    "kEHue_deg": 0.0,
+    "EHue_0": 1.4,
+    "EHue_pre_0": 98.6,
+    "phi_eff_0": 2.2e-05,
+    "Hue_0": 65.38,
+    "Huefix": 0.0,
+    "C2H4out": 0.0
+  },
+  "solver": {
+    "method": "LSODA",
+    "rtol": 1e-08,
+    "atol": 1e-10
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3"
+  }
+}

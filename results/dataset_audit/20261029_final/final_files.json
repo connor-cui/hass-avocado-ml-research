@@ -1,0 +1,42 @@
+[
+  {
+    "path": "results\\dataset_audit\\20261029_final\\REPORT.md",
+    "sha256": "7f1123458b24942bafbff7a29453c94b439f38987bb985ad950fb76f01054564"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\audit_results.json",
+    "sha256": "25cdcb1c366abfe1a612d6452fbed1f955686097d32928f46cd9d120d081376e"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\verified_master_snapshot.json",
+    "sha256": "2ee78fa52cfad93a65208296c54cac5a29e91506a3c3556e4e7490c1fb344bb2"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\row_metadata.json",
+    "sha256": "e4a692456e16cec8cfbf23912797060906f9a22c1c7a9609d1d606573f163ab9"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\source_verification.json",
+    "sha256": "b4caa90e7f9023b01c3dc91d7274e828c97a3ca17c8a69ddf7aef16a00ecfda4"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\wt_tomato_ml.csv",
+    "sha256": "ec51193eab67b557520f7df70444eac779271af79ee24a8be4804c0a4a846ee2"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\hass_reference_ml.csv",
+    "sha256": "209292f1c9461ac0c1ed63f24075b4570084339557d926424be8065846f6ca0b"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\synthetic_execution.json",
+    "sha256": "acaf2c6af054935279b36cfc672ea200eda680bb5904200689288827d013501f"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\mechanistic_handoff.json",
+    "sha256": "52bed5921c87a78c4035569c415f5ee3399cc743e9ee3a6afae6b52bc1a1a9cc"
+  },
+  {
+    "path": "results\\dataset_audit\\20261029_final\\integrity.json",
+    "sha256": "f086caff69334d1b812c4e83ca026d7aca62bc6062b8e05b2ba920782b7aa5ad"
+  }
+]

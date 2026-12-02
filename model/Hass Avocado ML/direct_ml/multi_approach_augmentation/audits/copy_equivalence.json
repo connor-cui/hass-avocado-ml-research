@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "fit_comparisons": 1450,
+  "max_prediction_difference": 9.50350909079134e-14,
+  "mechanistic_parent_targets_checked": 120,
+  "effective_fractional_gaussian_sd_at_5pct_8copies_50pct_share": 0.008838834764831844
+}

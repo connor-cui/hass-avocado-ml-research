@@ -1,0 +1,18 @@
+# Reference environment (verified 2026-11-15). Do NOT pip-install into the shared .venv casually:
+# the frozen joblib models were produced with exactly these versions.
+#
+# Interpreter: D:\Connor's_Drive\Codex_Editing\.venv\Scripts\python.exe  (Python 3.12.14)
+#
+# Provided by the shared .venv:
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.3
+#
+# NOT installed in .venv. Loaded at runtime from the historical folder
+#   model\Hass Avocado ML\direct_ml\.deps
+# which the Phase 4 code places on sys.path (required for frozen-model compatibility):
+#   scikit-learn==1.7.2
+#   joblib==1.5.2
+#   threadpoolctl==3.6.0
+#
+# Standard library only otherwise (unittest is used for tests; pytest is not required).

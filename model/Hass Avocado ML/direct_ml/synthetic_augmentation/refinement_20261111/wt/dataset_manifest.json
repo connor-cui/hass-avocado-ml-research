@@ -1,0 +1,207 @@
+{
+  "method": "independent relative Gaussian observation noise",
+  "formula": "y* = y * (1 + Normal(0, s²))",
+  "units": "µL/kg/h",
+  "noise_fraction": 0.05,
+  "noise_basis": "assumed sensitivity setting; not measured SD",
+  "sigma_rule": "s * abs(observed emission)",
+  "zero_policy": "zero observations remain zero",
+  "negative_policy": "stop before exporting any dataset; no clipping or resampling",
+  "replicates": 2000,
+  "base_seed": 2026,
+  "series_seed_rule": "base seed + existing dataset number",
+  "partition": "unassigned",
+  "target": "ethylene_uL_kg_h",
+  "predictors": [
+    "time_days",
+    "temperature_C",
+    "clock_anchor",
+    "harvest_stage"
+  ],
+  "diagnostic_only": [
+    "observed_ethylene_uL_kg_h",
+    "noise_sd_uL_kg_h",
+    "replicate_id"
+  ],
+  "split_rule": "Split real publications first; use descendants only of training publications. Never split descendants independently.",
+  "row_identity": [
+    "dataset_id",
+    "replicate_id",
+    "parent_observation_id"
+  ],
+  "authoritative_url": "https://docs.google.com/spreadsheets/d/1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA/edit#gid=19060001",
+  "verified_inputs": {
+    "authoritative_url": "https://docs.google.com/spreadsheets/d/1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA/edit#gid=19060001",
+    "observations": 536,
+    "cache_role": "Pinned export of Integrated Data; not an independent master",
+    "snapshot": {
+      "path": "results/dataset_audit/20261029_final/verified_master_snapshot.json",
+      "sha256": "2ee78fa52cfad93a65208296c54cac5a29e91506a3c3556e4e7490c1fb344bb2"
+    },
+    "row_metadata": {
+      "path": "results/dataset_audit/20261029_final/row_metadata.json",
+      "sha256": "e4a692456e16cec8cfbf23912797060906f9a22c1c7a9609d1d606573f163ab9"
+    },
+    "series_registry": {
+      "path": "results/dataset_audit/20261028/series_registry.json",
+      "sha256": "0529c3f690a8e25210e4afd39b91cc8f7d3da67dc5ce030e5a5019e2027b0265"
+    },
+    "source_ledger": {
+      "path": "results/dataset_audit/20261028/row_provenance.json",
+      "sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+    },
+    "predictors": [
+      "time_days",
+      "temperature_C",
+      "clock_anchor",
+      "harvest_stage"
+    ],
+    "target": "ethylene_uL_kg_h",
+    "cultivar_policy": "Optional provenance; unreported cultivar remains missing and is not a required predictor",
+    "optional_hue_policy": "HSV photographic hue is not instrumental hue and is not required for ethylene prediction"
+  },
+  "source_manifest_sha256": "69e189be524343c5c8893a8681dc2d3b50092ed0799df49919d389f0a6717b39",
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.3"
+  },
+  "summary_file": "source_observations.csv",
+  "selection_file": "series_review.csv",
+  "diagnostic_notebook": "Gaussian_Noise_WT.ipynb",
+  "datasets": [
+    {
+      "file": "synthetic_data_18.csv",
+      "dataset_id": "synthetic_data_#18",
+      "series_id": "SER-3ef6277e433a",
+      "study_id": "STUDY-7963ba3f64",
+      "cultivar": "rojito",
+      "fruit": "Tomato Rojito WT",
+      "group": "Rojito 2023 | untreated unpackaged open-box control | 20±2°C | Fig2",
+      "clock_anchor": "start_of_postharvest_storage",
+      "original_time_origin": "Days from start of storage after turning-stage harvest",
+      "harvest_stage": "turning",
+      "temperature_C": 20.0,
+      "source": "https://doi.org/10.3390/foods12061197",
+      "source_figure": "Fig2 open-box control",
+      "reported_uncertainty": "SE",
+      "reported_SD_available": false,
+      "measurement_uncertainty_generation_supported": false,
+      "generation_use": "assumed-noise sensitivity",
+      "seed": 2044,
+      "source_observations": 5,
+      "rows": 10000,
+      "parent_observation_ids": [
+        "ECLN-3c28fb1e760d",
+        "ECLN-1a6a498309e0",
+        "ECLN-48f2658e6e52",
+        "ECLN-ef24fc557ab4",
+        "ECLN-0c4c37dd4036"
+      ],
+      "sha256": "236ee447b18eeeab814d89d26b83f8ae5693a007fa922ec769d679a6530645ee"
+    },
+    {
+      "file": "synthetic_data_42.csv",
+      "dataset_id": "synthetic_data_#42",
+      "series_id": "SER-8d9c3b707daa",
+      "study_id": "STUDY-eccba15a82",
+      "cultivar": "micro-tom",
+      "fruit": "Tomato Micro-Tom WT",
+      "group": "Mitalo 2023 | Micro-Tom WT | 20°C non-treated | Fig1D",
+      "clock_anchor": "start_of_postharvest_storage",
+      "original_time_origin": "Days in 20°C storage following mature-green harvest",
+      "harvest_stage": "mature_green",
+      "temperature_C": 20.0,
+      "source": "https://doi.org/10.3389/fpls.2023.1227349",
+      "source_figure": "Fig1D left non-treated20°C",
+      "reported_uncertainty": "SE",
+      "reported_SD_available": false,
+      "measurement_uncertainty_generation_supported": false,
+      "generation_use": "assumed-noise sensitivity",
+      "seed": 2068,
+      "source_observations": 5,
+      "rows": 10000,
+      "parent_observation_ids": [
+        "ECLN-79c2afe4a0c0",
+        "ECLN-961b2a174fe9",
+        "ECLN-e886561e72e9",
+        "ECLN-0d02902e83b4",
+        "ECLN-246d51245719"
+      ],
+      "sha256": "7c9ec335da7eb13beedd8bbd394900ea2bcb8539f744a970561e6dd18da0440b"
+    },
+    {
+      "file": "synthetic_data_53.csv",
+      "dataset_id": "synthetic_data_#53",
+      "series_id": "SER-a2dbfe17003d",
+      "study_id": "STUDY-c26517d08c",
+      "cultivar": "ailsa craig",
+      "fruit": "Tomato Ailsa Craig WT",
+      "group": "Yokotani 2009 | Ailsa Craig WT | no 1-MCP | 24°C | Fig5",
+      "clock_anchor": "after_harvest",
+      "original_time_origin": "Days after harvest at 35 days after anthesis",
+      "harvest_stage": "mature_green",
+      "temperature_C": 24.0,
+      "source": "https://doi.org/10.1093/jxb/erp185",
+      "source_figure": "Fig5 open WT-minus circles",
+      "reported_uncertainty": "SE",
+      "reported_SD_available": false,
+      "measurement_uncertainty_generation_supported": false,
+      "generation_use": "assumed-noise sensitivity",
+      "seed": 2079,
+      "source_observations": 12,
+      "rows": 24000,
+      "parent_observation_ids": [
+        "ECLN-1cffb3f05732",
+        "ECLN-c6bfa7b820db",
+        "ECLN-f9b045a69d29",
+        "ECLN-5aa11461eb64",
+        "ECLN-74083db74fa3",
+        "ECLN-47deb34abc81",
+        "ECLN-4555f92a47ae",
+        "ECLN-5d2040b25143",
+        "ECLN-94879f7100ea",
+        "ECLN-bdc98eefbd58",
+        "ECLN-429e8c940312",
+        "ECLN-c7be403f5166"
+      ],
+      "sha256": "8aca768e530a57cf3891e6078c53e47113b563bf719ab7e24ebf079b26b89aca"
+    },
+    {
+      "file": "synthetic_data_54.csv",
+      "dataset_id": "synthetic_data_#54",
+      "series_id": "SER-a957bf3227c8",
+      "study_id": "STUDY-3119e3e2a2",
+      "cultivar": null,
+      "fruit": "Cherry Tomato",
+      "group": "Cherry Tomato; I01",
+      "clock_anchor": "after_air_control_period",
+      "original_time_origin": "Days after treatment (Fig2)",
+      "harvest_stage": "mature_green",
+      "temperature_C": 25.0,
+      "source": "https://doi.org/10.1038/s41598-017-16851-y",
+      "source_figure": "WRKY2017 Fig2c filled black control",
+      "reported_uncertainty": "SE",
+      "reported_SD_available": false,
+      "measurement_uncertainty_generation_supported": false,
+      "generation_use": "assumed-noise sensitivity",
+      "seed": 2080,
+      "source_observations": 5,
+      "rows": 10000,
+      "parent_observation_ids": [
+        "ECLN-594e8c9e2a8a",
+        "ECLN-869534b10e9d",
+        "ECLN-ed10b1a88dfc",
+        "ECLN-2833d700f24c",
+        "ECLN-462a729d469f"
+      ],
+      "sha256": "6f4f28a7c5ca95cbdee52201558179b751e4963194779b2c98f6a0d3713eb9fb"
+    }
+  ],
+  "support_files": {
+    "source_observations.csv": "7617c50d10a618c8e5d21e8a515c09838407404622349a027c83f63d214e0dc6",
+    "series_review.csv": "793ba754506a6b9339913db6496b5a15df92f711bdedc51f1d96a3345c64b559"
+  },
+  "generator_code_sha256": "6fa28deda211a8f08384f1686ba14bc4c97ad86d80bde6de3cac5e4683fec226"
+}

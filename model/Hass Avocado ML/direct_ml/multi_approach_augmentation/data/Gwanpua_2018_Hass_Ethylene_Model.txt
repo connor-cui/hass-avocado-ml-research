@@ -1,0 +1,1060 @@
+PAGE 1
+Contents lists available at ScienceDirect
+Postharvest Biology and Technology
+journal homepage: www.elsevier.com/locate/postharvbio
+Modelling ethylene regulated changes in ‘Hass’ avocado quality
+Sunny George Gwanpua
+⁎
+, Zhiqing Qian, Andrew R. East
+Centre for Postharvest and Refrigeration Research, Massey University, Palmerston North, New Zealand
+ARTICLE INFO
+Keywords:
+Persea americana
+Firmness
+Colour
+Ripening
+Temperature
+ABSTRACT
+Temperature and exogenous ethylene are two important factors that determine the rate of quality change in
+‘Hass’ avocado. The aim of this study was to quantify this eﬀ ect and to build a mathematical model that will
+assist in predicting the eﬀ ect of temperature, exogenous ethylene, and time on quality outcomes of ‘Hass’
+avocado. A mathematical model was developed to describe autocatalytic ethylene production, and coupled to
+models describing softening and colour changes via ethylene. The eﬀ ect of exogenous ethylene was incorporated
+by addition of a di ﬀusion term, while temperature eﬀ ect was modelled by expressing rate constants as a function
+of temperature using the Arrhenius equation. The model was calibrated using data on ethylene eﬄ ux rate,
+ﬁrmness and skin hue collected on ‘Hass’ avocado fruit stored at 5, 10, or 20 °C, in atmospheres
+containing < 0.05 μLL −1 (air), 1 μLL −1 or 10 μLL −1 ethylene in air. E ﬀect of ethylene on softening was greater
+than on colour change, with clear ﬁrmness separation of the di ﬀerent ethylene treated fruit evident even during
+ripening at 20 °C. The high dependency of softening on ethylene was revealed in the Michaelis-Menten constant
+for the regulation of the softening enzyme by ethylene, which was about 15 times larger than that for the colour
+degrading enzymes. The model was successfully validated on a sub-dataset.
+1. Introduction
+Ethylene has been shown to accelerate postharvest ripening in
+avocado fruit ( Gazit and Blumenfeld, 1970; Wills and Gibbons, 1998;
+Yahia and Woolf, 2011 ). High ethylene concentration (> 4.5 μLL −1)i n
+the supply chain are not unusual, particularly in environments where
+high ethylene producing fruit, such as apples, are stored ( Blanke, 2014).
+Ripening and senescing fruit are high sources of ethylene within the
+supply chain ( Abeles et al., 1992; Saltveit, 1999 ). Avocado fruit could
+be exposed to high ethylene within the supply chain, potentially lim-
+iting shelf life ( Wills et al., 2001). In addition to accelerating ripening,
+exposure to high ethylene causes physiological disorders, such as
+browning in the fruit pulp, mesocarp discoloration and development of
+stem end rots ( Pesis et al., 2002 ). A potent inhibitor of ethylene action,
+1-methylcyclopropene (1-MCP), has been shown to be e ﬀective in de-
+laying postharvest ripening in avocado ( Feng et al., 2000; Jeong et al.,
+2002; Pesis et al., 2002; Woolf et al., 2005; Ochoa-Ascencio et al.,
+2009). However, 1-MCP treatment increases uneven ripening, particu-
+larly in late harvested avocado, in that ﬂesh tissue adhere to the seed
+when fruit is cut in half or there are hard areas in otherwise soft tissue
+(Woolf et al., 2005). Additionally, Meyer and Terry (2010) found that 1-
+MCP impaired ripening in early season avocado fruit, by altering the
+fatty acid and sugar pro ﬁles during storage at 5 °C. An alternative to
+ethylene control by 1-MCP application is to reduce ethylene exposure
+along the supply chain through the use of ethylene scrubbing systems
+(Keller et al., 2013 ) or by ventilation ( Warton et al., 2000; Wills et al.,
+2014).
+Harvested avocado fruit may need to be maintained unripe for up to
+2–4 weeks under regular air to facilitate long distance export or holding
+at distribution centres. Holding is often done by keeping the fruit at
+between 4 °C to 6 °C, as ripening is slowed down at these temperatures
+without inducing the adverse e ﬀect of external chilling injury observed
+when avocados are stored at lower temperatures ( Hopkirk et al., 1994).
+While rots and chilling injury symptoms such as discoloration of the
+skin or ﬂesh are the main quality defect associated with avocado
+(Arpaia et al., 2015; Hofman et al., 2003 ), ﬂesh ﬁrmness and skin
+colour are two important quality indicators often used in assessing
+avocado ripening ( Hertog et al., 2003; Jeong et al., 2003; Cox et al.,
+2004; Rivera et al., 2017 ). It should be noted that changes in skin colour
+depend on the growing area and maturity at harvest ( Donetti and Terry,
+2012).
+Despite eﬀorts to control temperature and ethylene during handling,
+avocado fruit are often exposed to varying temperatures and ethylene
+along the supply chain ( Wills and Gibbons, 1998; Warton et al., 2000).
+Mathematical models are useful tools for quantifying and predicting
+impact of storage environment on the rate of quality deterioration
+(Tijskens et al., 1999; Hertog et al., 1999, 2016 , Johnston et al., 2002;
+Schouten et al., 2004; Gwanpua et al., 2012, 2014b ). Hertog et al.
+http://dx.doi.org/10.1016/j.postharvbio.2017.10.002
+Received 20 June 2017; Received in revised form 3 October 2017; Accepted 3 October 2017
+⁎ Corresponding author.
+E-mail address: s.gwanpua@massey.ac.nz (S.G. Gwanpua).
+Postharvest Biology and Technology 136 (2018) 12–22
+Available online 09 October 2017
+0925-5214/ © 2017 Elsevier B.V. All rights reserved.
+T
+
+PAGE 2
+(2003) developed a mathematical model to describe the impact of
+modiﬁed atmosphere on the rate of quality changes in ‘Hass’ avocado,
+by assuming that the rate of softening and colour changes are propor-
+tional to the rate of gas exchange. While respiration rate is a measure of
+the fruit metabolism, and consequently an indication of the rate of
+quality deterioration, ethylene regulates climacteric fruit ripening.
+Without actually measuring or modelling ethylene production, a simple
+logistic model assuming autocatalytic production of an enzyme system
+that catalyses softening was developed to describe ﬁrmness changes in
+‘Hass’ avocados ( Ochoa-Ascencio et al., 2009). Perez et al. (2004) de-
+veloped a simple model based on temperature quotient (Q 10) to predict
+avocado shelf life at di ﬀerent temperatures. Despite the key role of
+ethylene in regulating avocado ripening, many of the current quality
+models do not incorporate the e ﬀect of ethylene on rate of quality
+changes. An exception is Wills and Gibbons (1998) who developed
+simple regression models to estimate time to ripen at 10 or 20 °C as a
+function of ethylene concentration. The objective of this research was to
+develop a mechanistic model that describes autocatalytic production of
+ethylene, and how ethylene regulates changes in ﬁrmness and skin
+colour during avocado ripening. Moreover, the impact of exogenous
+ethylene and storage temperature on ripening of ‘Hass’ avocado will be
+modelled. Such a mathematical model could be useful in assessing the
+impact of these two environmental variables on avocado ripening, and
+for designing ripening protocols.
+2. Material and methods
+2.1. Fruit material and storage treatments
+Twenty (20) trays of count size 30 (140 –180 g) avocado ( Persea
+americana, Mill., cv. ‘Hass’) harvested during the mid season on 9th
+January 2017 from an orchard in Bay of Plenty, New Zealand, were
+packed and couriered the following day to Massey University,
+Palmerston North, without cooling. Upon arrival, all fruit were rando-
+mised and transferred to treatments of di ﬀerent temperatures, and
+ethylene concentration atmospheres on the same day. This single batch
+of fruit was used for generating data for both model calibration and
+validation.
+2.1.1. Calibration dataset
+Avocado fruit were stored at 5, 10, and 20 °C in 13 L barrels con-
+nected to a ﬂow through system supplied with humidi ﬁed gas (85%
+relative humidity) containing di ﬀerent ethylene concentrations
+(< 0.05 μLL −1 (air), 1 μLL −1 or 10 μLL −1)a ta ﬂow rate of
+100 mL min −1. The di ﬀerent ethylene concentrations were obtained by
+mixing the correct proportions of air and 100 μLL −1 ethylene standard
+gas. Relative humidity was established by bubbling the gas supply
+through appropriate concentrations of glycerol-water solutions. Twenty
+(20) fruit were stored in each barrel, with each barrel representing a
+diﬀerent treatment. A full matrix of ethylene × temperature treatment
+was done ( Table 1). As the fruit themselves produced considerable
+ethylene, the actual atmospheric concentration of ethylene to which the
+fruit were exposed was di ﬀerent to that supplied. The concentration
+that the fruit were exposed to could be determined by measuring the
+ethylene concentration of the gas exiting the storage barrels. The
+ﬁrmness and skin colour of all 20 fruit were measured non-destructively
+at intervals during storage. Considering a gas supply rate of
+100 mL min −1 and a free volume of 10 L, it took about 2 h to replace
+the atmosphere around the fruit each time a barrel was closed following
+sampling. Ethylene production was also measured during storage on a
+ﬁve fruit sample. The duration of the experiment was dependent on the
+storage temperature, as shown in Table 1 .
+2.1.2. Validation dataset
+Some fruit were set aside for generating data for model validation.
+These fruit were stored in three barrels connected to a ﬂow through
+system supplied with humidi ﬁed standard gas (85% relative humidity)
+containing 0.06 μLL −1 ethylene in air, at a ﬂow rate of
+30–40 mL min −1. The much lower ﬂow rate was aimed at potentially
+promoting accumulation of endogenously produced ethylene within the
+storage environment. Each barrel, containing 20 avocado, were stored
+at 5, 10 or 20 °C. The ﬁrmness and skin colour of all 20 fruit were
+measured non-destructively at intervals during storage, while also
+measuring ethylene production on a ﬁve fruit sample. Again, the
+duration of the experiment was dependent on the storage temperature
+(Table 1).
+2.2. Quality assessment
+Firmness was measured on whole fruit with peel on using a TA.XT
+Plus Texture Analyser (Stable Micro Systems, Surrey, UK) attached to a
+50 kg load cell and ﬁtted with a 9 mm ﬂat surface probe travelling at
+8m ms −1. The ﬁrmness was taken as the maximum compression force
+at 2 mm deformation. For each fruit, the ﬁrmness was considered as the
+average of two measurements taken at two points, 180° apart, on the
+equator. Skin colour was measured near the stem end of the fruit using
+a handheld Konica Minolta spectrophotometer (model CM-2600d,
+Konica Minolta Sensing Inc., Osaka, Japan). Each fruit was numbered
+with the aid of a paper sticker placed at the stem end of each fruit.
+During each assessment, repetitive measurements of colour was done at
+approximately the same point, using the sticker as a reference. As re-
+peated measurements were done on the same fruit throughout the ex-
+periment, it was undesirable to allow the fruit to equilibrate to room
+temperature before measurements, as this would have an impact on
+ripening. Consequently, quality assessments were done immediately
+after removing the fruit from storage.
+2.3. Ethylene eﬄ ux
+Ethylene e ﬄux was measured with a standard static ethylene pro-
+duction method, but is referred to as e ﬄux, given that the ethylene
+measured may be a result of the concentration of exogenous ethylene
+applied to the fruit. Single avocado fruit were removed from the
+treatments barrels and place in 0.5 L airtight glass jars and kept at the
+storage temperature for 1 to 2 h. A 1 mL gas sample was withdrawn
+from each jar and analysed by injecting into a CompactGC (Shimadzu
+GC-2014, Shimadzu, Auckland, New Zealand) gas chromatograph using
+a HayeSep® D packed column (80/100 mesh, 6’ × 2 mm I.D., 1/8 ” O.D.,
+stainless steel). Calibration was done using 100 μLL −1 ethylene stan-
+dard, and ethylene e ﬄux was reported in nmol kg −1 s−1, taking into
+account the mass of the fruit, the free volume of the jar, and the average
+fruit density (956 kg m −3).
+3. Model development
+3.1. Model equations
+3.1.1. Autocatalytic ethylene production
+Ripening in many climacteric fruit, such as avocado, is characterised
+by transition from a low basal ethylene (System-1) to an autocatalytic
+increase in ethylene biosynthesis (System-2) ( McMurchie et al., 1972).
+This transition was modelled as a switch from a climacteric minimum
+(fclim ≈ 0) to a climacteric maximum ( fclim ≈ 1) using a simple logistic
+function (Eq. (1)), similar to the approach used by Gwanpua et al.
+(2017). The eﬀect of ethylene on the rate of transition in the climacteric
+state was incorporated into the logistic function by a Michaelis-Menten
+type kinetics (Eq. (1)).
+= + −
+==
+df
+dt k CH CH ff
+ft f
+[]
+K[ ] (1 )
+with ( 0)
+clim
+clim
+24
+m,clim 2 4
+clim clim
+clim clim,0 (1)
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+13
+
+PAGE 3
+where fclim is the climacteric state, with initial value fclim,0, kclim (d−1)i s
+the rate constant for the transition in the climacteric state,
+CH[ ]24 (mol m−3) is the endogenous ethylene concentration, and
+Km,clim(mol m−3) is the Michaelis-Menten constant for regulation of the
+climacteric state by ethylene. Theoretically, Eq. (1) implies in the ab-
+sence of ethylene the fruit can never initiate its ripening. In reality, the
+fruit will always have some residual endogenous ethylene, even for pre-
+climacteric avocado.
+The change in climacteric was assumed to drive autocatalytic
+ethylene production. The rate of accumulation of endogenous ethylene
+was therefore modelled according to Eq. (2), which is a mass balance
+between ethylene production and the rate of exchange between the fruit
+tissue and the surrounding.
+=+ −
+==
+Vk
+t
+( ) ( [ CH] [ CH] )
+with[C H ]( 0) [C H ]
+d
+dt
+df
+dt diff
+[C H ]
+max,C H 2 4 out 2 4
+24 24 0
+c24
+24
+lim
+(2)
+where Vmax,C H24 (mol m−3d−1) determines the ethylene production at
+the climacteric maximum, kdiﬀ(d−1) is the rate constant of ethylene
+diﬀusion between the tissue and the surrounding, [CH]24 o u t(mol m−3)i s
+ethylene concentration of the surrounding, and [CH]24 0(mol m−3) is the
+initial endogenous ethylene concentration.
+The relationship between the measured ethylene e ﬀusion rate,
+φeﬀ(nmol kg−1 s−1), and the endogenous ethylene concentration was
+modelled according to Eq. (3).
+=− ×∞ϕ k CH CH ρ([ ] [ ] ) 1086400eff diff 24 24 9 (3)
+where 10 9 is the conversion factor from mol to nmol, 86400 is a con-
+version factor from d to s, ρ (kg m−3) is the average avocado density,
+and ∞CH[ ]24 (mol m−3) is the ethylene concentration in the glass jar. It
+was assumed that within the time frame of measurement
+>> ∞CH CH[ ][ ]24 24 , such that Eq. (3) was approximated as follows:
+= ×ϕk C H ρ[] 1086400eff diff 24 9 (4)
+Eq. (4) is a simpli ﬁcation that assumes endogenous ethylene con-
+centration is expressed per unit volume of fruit, avoiding the need to
+diﬀerentiate between free ethylene in the intercellular spaces, ethylene
+dissolved in cells, and ethylene bound to endoplasmic reticulum
+(O’Malley et al., 2005 ). As a consequence, the di ﬀusion constant kdiﬀ is
+a lumped parameter that incorporates di ﬀusion across the skin, di ﬀu-
+sion through intercellular spaces, and permeation across cells ( Ho et al.,
+2008, 2006).
+3.1.2. Firmness
+Softening is driven by cell wall modi ﬁcations, often involving a suite
+of enzymes ( Brummell, 2006; Gwanpua et al., 2014a; Jeong and Huber,
+2004; Sakurai and Nevins, 1997). As we did not characterize pectin or
+quantify any cell wall degrading enzymes in this study, a simple mod-
+elling approach was adopted which assumes ﬁrmness,F (N), loss was
+driven by an active softening enzyme system, E soft, according to Eq. (5).
+=− − = =dFdt kF F F t F[E ]( ), with ( 0)Fs o f t f i x 0 (5)
+where kF (d−1) is the rate constant for softening, Fﬁx (N) is a ﬁxed
+component of ﬁrmness not a ﬀected by cell wall breakdown, and F0 is
+the initial ﬁrmness.
+The rate of accumulation of the active softening enzyme system was
+modelled as the balance of ethylene regulated synthesis from an in-
+active enzyme precursor, E soft,pre, and protein turnover (Eq. (6)).
+=−
+==
++kk
+t
+[E ] [E ]
+with[E ]( 0) [E ]
+d
+dt soft soft
+soft soft
+[E ]
+E, p r e
+[C H ]
+K[ C H ] E, d e g
+0
+soft
+soft soft soft
+24
+m,E 2 4
+(6)
+=−
+==
++k
+t
+[E ]
+with[E ]( 0) [E ]
+d
+dt soft
+soft soft
+[E ]
+E, p r e
+[C H ]
+K[ C H ]
+,pre ,pre 0
+soft
+soft soft
+,pre 24
+m,E 2 4
+(7)
+where kEsoft (d−1) and kE, d egsoft (d−1) are the rate constants of the bio-
+synthesis and degradation of the softening enzyme system, respectively;
+[E]soft 0 and [E]soft,pre 0 are the initial concentration of the softening en-
+zyme system and its precursor, respectively; Km,Esoft (mol m−3) is the
+Michaelis-Menten constant for regulation of the biosynthesis of the
+softening enzyme system by ethylene.
+3.1.3. Colour
+Colour change was modelled as decrease in hue angle, possibly re-
+sulting from the degradation of chlorophyll and the synthesis of antho-
+cyanin (Cox et al., 2004 ). The decrease in hue angle was assumed to be
+driven by an active pigment modifying enzyme system, E Hue (Eq. (8)).
+Table 1
+Summary of ethylene × temperature treatments for both calibration and validation dataset.
+Calibration dataset
+Storage treatment Temperature (°C) *Ethylene Duration (d)
+1 20 air at 100 mL min −1 8
+22 0 1 μLL −1 at 100 mL min −1 8
+32 0 1 0 μLL −1 at 100 mL min −1 8
+4 10 air at 100 mL min −1 14
+51 0 1 μLL −1 at 100 mL min −1 14
+61 0 1 0 μLL −1 at 100 mL min −1 14
+7 5 air at 100 mL min −1 25
+85 1 μLL −1 at 100 mL min −1 25
+95 1 0 μLL −1 at 100 mL min -1 25
+Validation dataset
+Storage treatment Temperature (°C) *Ethylene Duration (d)
+10 20 0.06 μLL −1 at 30 –40 mL min −1 8
+11 10 0.06 μLL −1 at 30 –40 mL min −1 14
+12 5 0.06 μLL −1 at 30 –40 mL min −1 25
+*This is the concentration of ethylene in the gas supply to the di ﬀerent storage treatments. The actual atmospheric concentration of
+ethylene to which the fruit were exposed to was obtained by measuring the ethylene concentration of the gas exiting the storage barrels.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+14
+
+PAGE 4
+=− −
+==
+dHue
+dt kH u e H u e
+Hue t Hue
+[E ]( )
+with ( 0)
+Hue Hue fix
+0 (8)
+where kHue (d−1) is the rate constant for the change in hue angle, Hueﬁx is
+a component of the peel hue angle not in ﬂuenced by pigment modi ﬁca-
+tions, and Hue0 is initial peel hue angle.
+The rate of accumulation of the active pigment modifying enzyme
+system was modelled as the net of ethylene regulated synthesis from an
+inactive enzyme precursor, E Hue,pre, and protein turnover (Eq. (9)).
+=−
+==
++kk
+t
+[E ] [E ]
+with[E ]( 0) [E ]
+d
+dt Hue Hue
+Hue Hue
+[E ]
+E, p r e
+[C H ]
+K[ C H ] E, d e g
+0
+Hue
+Hue Hue Hue
+24
+m,E 2 4
+(9)
+=−
+==
++k
+t
+[E ]
+with[E ]( 0) [E ]
+d
+dt Hue
+Hue Hue
+[E ]
+E, p r e
+[C H ]
+K[ C H ]
+,pre ,pre 0
+Hue
+Hue Hue
+,pre 24
+m,E 2 4
+(10)
+where kEHue (d−1) and kE, d egHue (d−1) are the rate constants of the bio-
+synthesis and degradation of the pigment degrading enzyme system,
+respectively; [E]Hue 0 and[E]Hue,pre 0 are the initial amount of the active
+peel pigment modifying enzyme system and its precursor, respectively;
+Km,EHue is the Michaelis-Menten constant for regulation of the bio-
+synthesis of the pigment degrading enzyme complex by ethylene.
+3.1.4. Incorporating temperature eﬀ ect
+Eﬀect of temperature was incorporated into the model by expression
+the rate constants as a function of temperature using the Arrhenius
+equation (Eq. (11)).
+⎜⎟= ⎛
+⎝
+⎜− ⎛⎝ − ⎞⎠⎞⎠⎟kk Ea TTexp R 11i ref,i i ref (11)
+where ki and Eai (J mol−1) are the rate constants and energy of acti-
+vation, respectively, for reaction i; kref,i is the rate constant of the re-
+action at a reference temperature, Tref (283 K); R (8.314 J mol −1 K) is
+the universal gas constant, and T (K) is the temperature.
+The model summary, specifying model inputs and outputs, and re-
+lationship between model variables is shown in Fig. 1.
+3.2. Model calibration
+The model parameters were estimated by ﬁtting the model to time-
+series calibration data of ﬁrmness, hue, and ethylene e ﬀusion rates,
+using the storage temperature and the linear interpolated exogenous
+ethylene concentrations of the storage atmosphere as model inputs.
+[CH]24 0was calculated from the initial ethylene e ﬄux rate, φeﬀ,0 (Fig. 1).
+[E]F,pre 0 and[E]Hue,pre 0 were both ﬁxed at 100%, representing the total
+capacity of the softening enzyme system and peel pigment modifying
+enzyme system, respectively. As the rate constants for the degradation
+of the enzyme system are correlated to the respective rate constants for
+synthesis of the enzyme system, it is not possible to reliable estimate
+both together. To circumvent this, the rate constants for the degrada-
+tion of the enzyme systems were ﬁxed at 0, and their energy of acti-
+vation were also ﬁxed at 0. The activation energies for the ﬁrmness
+degradation and pigment modi ﬁcation reactions were kept ﬁxed at 0,
+allowing the temperature dependency of softening and skin colour
+change to be incorporated through the synthesis of their respective
+enzyme systems (Eqs. (6) and (9)). Similarly, the activation energy for
+the ethylene biosynthesis reaction was kept ﬁxed at 0, allowing the
+temperature dependency of ethylene production to be incorporated
+through the rate constant of the change in the climacteric (Eq. (2)).
+These model reductions were aimed at avoiding model over-
+parameterization. The remainder of the model parameters were esti-
+mated from the calibration dataset.
+The model ordinary di ﬀerential equations (ode) were numerically
+solved in MATLAB 2015b (The Mathworks Inc., Natick, USA), using the
+ode15 s solver. Model parameters were estimated from the normalised
+data based on the weighted least squares criterion. Model im-
+plementation and calibration was done using OptiPa, a MATLAB in-
+terface for calibrating ode-based models ( Hertog et al., 2007).
+3.3. Model validation
+The model was validated by comparing the trend of the validation data
+with the simulated evolution of ethylene eﬄux rate, ﬁrmness, and skin hue
+using the measured exogenous ethylene concentration, storage temperature,
+and starting quality values as inputs. Quantiﬁcation of error in model pre-
+diction was done by calculating the mean absolute percentage error (MAPE)
+between the predicted and measured data (Eq.(12)).
+Fig. 1. Model summary showing model inputs and outputs, and links
+between model variables. The input temperature in ﬂuence quality
+through the rate constants, while the exogenous ethylene concentra-
+tion (resulting from externally supplied ethylene and/or accumulation
+of ethylene produced by ripe fruit) a ﬀect the amount of ethylene in
+the fruit via di ﬀusion. The initial ﬁrmness and hue determine the
+starting quality.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+15
+
+PAGE 5
+∑=−
+=n yyMAPE 1 ˆi
+n
+ii
+1 (12)
+where n is the number of observations,i represents each observation point,
+yi is the observed value, andyˆi is the predicted value.
+3.4. Sensitivity analysis
+To investigate the impact of model uncertainty on the model output,
+a one-parameter-at-a-time sensitivity analysis, which allows quantiﬁ -
+cation of the e ﬀect of a small change in a single parameter on a parti-
+cular predicted model output (in this case, ﬁrmness and skin colour)
+was conducted. The relative sensitivity was calculated as the normal-
+ised partial derivative of the ﬁrmness, or skin colour, with respect to the
+partial derivatives of the model parameters ( Lammertyn et al., 2003 ).
+= ∂∂ ≅ +−−I QQPP QP Δ P QP Δ PΔP PQ() () 2QP iijj ij j ij j j ji,ij (13)
+where IQPi jis the relative sensitivity index of quality Qi with respect to
+the model parameter Pj. ΔPj is a small perturbation, taken as 10% of the
+nominal value of Pj.
+The simulations for the sensitivity analysis was performed con-
+sidering 14 d storage at 20 °C, in an atmosphere containing 1 μLL −1
+ethylene. This condition was selected to cover the complete softening
+and colour degradation curve.
+4. Results and discussion
+4.1. Model predictions of ethylene production
+The monitored ethylene concentration of the fruit storage atmo-
+sphere for the di ﬀerent treatments is shown in Fig. 2. At 20 °C, the rate
+of ethylene production by the fruit was much higher than the rate at
+which ethylene was being supplied by the ﬂow through gas supply,
+such that there was accumulation ethylene in atmosphere surrounding
+the fruit. For the fruit supplied with 10 μLL −1 ethylene and stored at
+20 °C, accumulation of ethylene occurred within 1 day, while it took
+over 3 days for fruit stored at 20 °C and supplied with air or 1 μLL −1.
+As ethylene production by the fruit was low at 5 °C ( Fig. 3), the ethylene
+concentration in the storage atmosphere remained close to the ethylene
+concentration of the gas supply of the ﬂow through system ( Fig. 2).
+The modelled and measured ethylene evolution of the fruit ripened
+under the di ﬀerent conditions is shown in Fig. 3, while the simulated
+endogenous ethylene concentration is shown in Fig. 4. The physiolo-
+gical response following exposure to exogenous ethylene was mainly
+responsible for the increase in endogenous ethylene, rather than the
+physical process of ethylene di ﬀusing into the fruit, except at 5 °C were
+the endogenous ethylene concentrations ( Fig. 4 ) were comparable to
+the exogenous ethylene concentrations ( Fig. 2).
+To verify that the accumulation of ethylene in the storage barrels
+were a result of ethylene emission by the fruit, an ethylene mass bal-
+ance (assuming perfect mixing) around the barrel (Eq. 14) was used to
+simulate the evolution of ethylene concentration within each barrel.
+=+
+−
+−
+dCH
+dt V FR C H
+nV k C H C H
+V
+VFR C H
+[] 1 [] ([ ] [ ] )
+1 []
+out diff out
+out
+24
+2 4 supply
+fruit 2 4 2 4
+24 (14)
+where V (0.0095 m3) is the void volume in the barrel; FR (0.14 m3 d−1)
+is the ﬂow rate of the ethylene gas supply, CH[ ]2 4 supply ; n (20) is the
+number of avocados in each barrel, and Vfruit (1.7 × 10 −4 m3) is the
+average fruit volume. Using Eq. (14) and the modelled evolution of
+endogenous ethylene (Eq. 2), the evolution of ethylene in the storage
+atmosphere within each barrel was simulated ( Fig. 5). A close match
+was obtained between the simulated and the measured ethylene con-
+centration of the gas exiting the barrel. By knowing the ethylene pro-
+duction of the fruit, Eq. (14) could be used for determining ventilation
+requirement during storage of avocado, to minimise ethylene accu-
+mulation ( Fig. 5).
+Autocatalytic production of ethylene was ﬁrst initiated in fruit
+supplied with 10 μLL −1 ethylene and stored at 20 °C ( Fig. 3). This is
+similar to an early study in which autocatalytic ethylene production
+was initiated within 2 days during storage at 20 °C in both seeded and
+seedless ‘Arad’ avocado fruit that were treated with ethylene
+(10 μLL −1, for 18 h at 20 °C) 24 h after harvest ( Hershkovitz et al.,
+2010). The authors also reported that for the non-ethylene treated fruit
+stored at 20 °C, the climacteric ethylene peak was reached after 8 d in
+the seedless ‘Arad’ avocado, and after 11 d in the seeded ‘Arad’ avo-
+cado. Ethylene production in ‘Hass’ avocado fruit was reported to in-
+crease after 6 d storage at 20 °C ( Choi et al., 2008), and reached a
+climacteric peak after 8 d storage during at 22 °C ( Feng et al., 2000 ). In
+this study, climacteric peak in the ‘Hass’ avocado fruit stored at 20 °C
+without ethylene treatment was reached after about 6 d ( Fig. 3),
+quicker than reported by Feng et al. (2000) . Eaks, (1978) also observed
+a climacteric peak after 4 d in ‘Hass’ avocado stored at 20 °C in
+chambers. In both the study by Eaks, (1978) and the current study, the
+air ﬂow rate was not su ﬃcient to completely ride the atmosphere of
+ethylene produced by the fruit. Consequently, ethylene accumulated in
+the storage chamber at 20 °C ( Fig. 2), resulting to a much faster ri-
+pening response than those reported by Feng et al. (2000) . The di ﬀer-
+ences could also be attributed to di ﬀerences in maturity of the fruit used
+in the di ﬀerent studies.
+For fruit stored at 10 °C, the climacteric peak was not reached after
+14 days of storage, although a rise in ethylene was observed for all
+ethylene treatment at this temperature ( Fig. 3). Similarly, the climac-
+teric peak was not reached after 25 days of storage at 5 °C, although the
+was a rise in ethylene, but much lower than at 10 °C. Most of the pre-
+vious studies reporting ethylene production in avocado were conducted
+during ripening at 20 °C. However, Perez et al. (2004) reported a cli-
+macteric peak in ethylene production after 6 d storage at 10 °C.
+Ethylene emission at the climacteric maximum was very dependent
+on the storage treatment ( Fig. 3). Similar observations were made in
+other studies. For example, ethylene treatment has been shown to result
+to a higher climacteric peak in ethylene production ( Feng et al., 2000;
+Hershkovitz et al., 2010 ), while 1-MCP treatment resulted in a lower
+climacteric peak in ethylene production ( Feng et al., 2000; Pereira
+et al., 2015). The ethylene climacteric peak is particularly inﬂ uenced by
+storage temperature. Perez et al. (2004) reported that maximum ethy-
+lene production in ‘Hass’ avocado during storage at 10 °C was 8.5 times
+lower that during storage at 20 °C.
+The
+model was able to somewhat describe autocatalytic ethylene
+evolution as in ﬂuenced by both temperature and exogenous ethylene.
+Fig. 2. Ethylene concentration, ( μLL −1 was converted to mol m −3 using the ideal gas
+equation) in the atmosphere for the di ﬀerent storage treatment. This data (in mol m −3)
+was used as input for model calibration, rather than the ethylene concentration of the gas
+supply to the di ﬀerent barrels.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+16
+
+PAGE 6
+4.2. Model predictions of quality evolution
+The predicted and the measured evolution of ﬁrmness and hue angle
+is shown in Figs. 6 and 7, respectively. It was initially assumed that the
+ﬁrmness and hue measurements of 30 randomly selected fruit before
+storage would provide a good estimate of the starting quality for all
+treatments. However, the large biological variance in the quality data
+(initial ﬁrmness ranged from about 50 to 80 N, and hue from 95 to 115;
+Fig. 6 and 7) suggest the starting quality for the 20 fruit in each
+treatment was not always similar to those measured on the 30 fruit
+before storage. Large biological variance was also observed by Ochoa-
+Ascencio et al. (2009) in which they obtained a range of ﬁrmness be-
+tween 20 and 50 N when a 40 fruit sample was measured for a batch of
+avocado that had been stored for 3 weeks at 5 °C. An additional artefact
+in the ﬁrmness may have been introduced by the di ﬀerent fruit tem-
+peratures during assessment, as it is well known that most commodities
+show decreasing ﬁrmness with increasing temperatures ( Bourne, 1982;
+Jeﬀery and Banks, 1994 ). Consequently, di ﬀerent initial ﬁrmness and
+hue angle was allowed to be estimated for each treatment during model
+ﬁtting. The model parameter estimates, together with the standard
+deviations, are shown in Table 2. The very small standard deviations
+(about 5% of the mean), of the estimates of the initial ﬁrmness and hue
+for each storage treatment suggest these values are close representation
+of the actual initial quality for the 20 fruit in each barrel.
+The model was able to described the evolution of ﬁrmness and skin
+colour during storage of avocado exposed to di ﬀerent ethylene con-
+centration and kept at di ﬀerent temperatures. There was clear separa-
+tion in softening of fruit supplied with di ﬀerent concentration of
+ethylene at all temperatures, except between the control and 1 μLL −1
+at 10 °C, and between 1 μLL −1 and 10 μLL −1 at 5 °C ( Fig. 6).
+Hershkovitz et al. (2010) reported that seeded and seedless ‘Arad’
+avocado fruit treated with 10 μLL −1 ethylene for 18 h soften faster
+than the non-treated fruit during storage at 5 °C. However, the di ﬀer-
+ences in ﬁrmness between the 10 μLL −1 ethylene treatments and the
+controls observed by Hershkovitz et al. (2010) was smaller than those
+observed in this study. This is most likely because continuous ethylene
+exposure was used in this study, while exposure was limited to 18 h in
+Hershkovitz et al. (2010) . This suggests that continuous exposure to
+ethylene causes a more sustained e ﬀect on softening. Zauberman and
+Fuchs (1973) investigated the e ﬀect of brief (24 h) and continuous
+exposure of ‘Hass’ avocado to 100 μLL −1 ethylene during 12 d storage
+at 6 °C, and found that the continuous exposure resulted in a much
+faster decline in ﬁrmness during subsequent ripening at 20 °C. Adato
+and Gazit (1974) also reported that longer durations of exposure to
+ethylene shortens the time to reach the climacteric peak in ethylene.
+The e ﬀect of exposure to 10 μLL −1 ethylene on ethylene emission
+and softening was greater than the e ﬀect of exposure to 1 μLL −1
+ethylene ( Figs. 3 and 6 ), indicating that the ethylene e ﬀect was not
+saturated in fruit exposed to 1 μLL −1 ethylene.
+As expected, the changes in skin colour during ripening were re-
+ﬂected by a decrease in the hue angle, as the fruit skin colour changed
+from green, through purple to black ( Fig. 7). Ethylene e ﬀects on the
+evolution of hue angle was not evident at 20 °C. Feng et al. (2000)
+reported a faster change in colour index (based on visual assessment) in
+ethylene treated ‘Hass’ avocado, compared to the non-treated fruit,
+during ripening at 22 °C. However, in that study the fruit were exposure
+to a much higher ethylene concentration of 300 μLL −1 for 24 h, 24 h
+after harvest. The hue angle of the control fruit at 5 °C decreased from
+Fig. 3. Evolution of ethylene production of ‘Hass’ Avocado during
+storage at 20,10 or 5 °C, with di ﬀerent atmospheric concentration of
+ethylene. The points are averages of 5 measurements, with error bars
+representing the standard error. Note di ﬀerences in scale of the ver-
+tical axes.
+Fig. 4. Simulated evolution of endogenous ethylene of ‘Hass’ Avocado
+during storage at 20,10 or 5 °C, with di ﬀerent atmospheric con-
+centration of ethylene. Note di ﬀerences in scale of the vertical axes.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+17
+
+PAGE 7
+about 110 to 85 in 25 days, comparable to results reported by Hertog
+et al. (2003) during storage of ‘Hass’ avocado at 7 °C in air. For the fruit
+stored at 20 °C, the hue angle declined from about 110 to 45 after 8 d
+storage, comparable to changes reported in previous studies ( Choi et al.,
+2008; Cox et al., 2004 ). The slow decline in hue for fruit stored at low
+temperatures in air was related to the low levels of endogenous ethy-
+lene production ( Fig. 3), as ethylene appears to be signi ﬁcantly sup-
+pressed at low temperatures.
+The ﬁrmness and hue were consistently di ﬀerent between the fruit
+supplied with 10 μLL −1 ethylene and the control. However, the e ﬀect
+of ethylene on softening was more than for skin colour. Generally, the
+regulation of softening and skin colour changes in avocado were not
+well synchronised across the temperature and ethylene ranges studied.
+Johnston et al. (2009) showed that di ﬀerent quality aspects of apple
+fruit ripening have di ﬀerent sensitivity and dependency on ethylene.
+They concluded that ﬂesh softening in apples has a higher dependency
+and a lower sensitivity to ethylene than colour change. The results here
+suggest avocado softening is also more dependent on ethylene than skin
+colour change. This is re ﬂected in the estimated values of Km,Epectand
+Km,Echl, which is a measure of how dependent the synthesis of the re-
+spective enzymes are on ethylene ( Table 1). The estimated Km,Epectvalue
+was about 15 times larger than Km,Echl, suggesting regulation of colour
+change saturates at a much lower ethylene concentration than regula-
+tion of softening. The large estimate of the energy of activation for the
+synthesis of the peel pigment modifying enzyme system suggests that
+skin colour changes was rather more dependent on temperature.
+4.3. Model validation
+The model was validated on the validation dataset by predicting the
+evolution of the ethylene e ﬀusion rate, φeﬀ, ﬁrmness, F, and skin hue,
+Hue, using the temperature, T, the measured exogenous ethylene,
+CH[ ]24 o ut, as inputs ( Fig. 1), while ﬁtting only the initial ﬁrmness, F0,
+and hue angle, Hue0 (to account for batch-speci ﬁc starting quality). The
+predicted and measured ethylene e ﬄux rate, ﬁrmness, and skin colour,
+together with the calculated mean absolute, is shown in Fig. 8 . The
+large percent error in the predicted ethylene evolution at 5 °C was due
+to the very low ethylene concentrations at this temperature. However,
+this did not translate into poor predictions of ﬁrmness and skin colour,
+as the absolute errors in the predicted ethylene were not signi ﬁcant.
+Generally, the MAPE error between the actual and the predicted quality
+were relatively small, except for the prediction of ﬁrmness at 20 °C.
+Nevertheless, the model predicted well the trend in the evolution of
+ethylene e ﬀusion rate, ﬁrmness, and skin colour for the validation da-
+taset (Fig. 8). Consequently, if the starting ﬁrmness and skin colour are
+known, the time evolution of the quality of ‘Hass’ avocado exposed to
+diﬀerent concentration of exogenous ethylene and temperature can be
+predicted using the model.
+Fig. 5. Simulation of the evolution of ethylene in the storage atmo-
+sphere of avocado supplied with di ﬀerent concentration of ethylene
+gas at a ﬂow rate of 100 mL min −1. Each storage barrel (13 L) con-
+tained 20 avocados.
+Fig. 6. Evolution of ‘Hass’ Avocado ﬁrmness during storage at 20,10
+or 5 °C, with di ﬀerent atmospheric concentration of ethylene. The
+points are averages of 20 measurements (or 30 for initial data), with
+error bars representing the range for the initial data and the standard
+error for all other data.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+18
+
+PAGE 8
+Fig. 7. Evolution of hue angle of ‘Hass’ Avocado during storage at
+diﬀerent temperature, with di ﬀerent atmospheric concentration of
+ethylene. The points are averages of 20 measurements (or 30 for in-
+itial data), with error bars representing the range for the initial data
+and the standard error for all other data.
+Table 2
+Model parameter estimates, together with standard deviations (S.D.) of the estimates.
+Parameter #Estimate
+Mean S.D. Units
+V ,r e fmax,C2H4 0.49 0.08 mol m−3 d−1
+kdiff,ref 1.36 0.33 d−1
+kclim,ref 0.35 0.05 d−1
+k softE, r e f 0.09 0.03 d−1
+k softE, d eg 0 n.a. –
+k HueE, r e f 0.10 0.01 d−1
+k HueE, d e g 0 n.a. –
+kF,ref 0.0045 0.0013 d−1
+kHue,ref 0.0021 0.0003 d−1
+Km,clim 0.016 0.007 mol −3
+K softm,E 0.0019 0.0011 mol −3
+K Huem,E 0.00047 0.00023 mol −3
+EaC2H2 0 n.a. –
+Eadiff 19000 10000 J mol −1
+Eaclim 59000 7800 J mol −1
+Ea softE 136000 11000 J mol −1
+Ea HueE 275000 16900 J mol −1
+EaF 0 n.a. –
+EaHue 0 n.a. –
+Ffix 5.0 3.4 N
+Huefix 29.5 6.1 hue
+F* 0 64.3 5.8 N
+Hue* 0 109.4 4.3 hue
+ϕeff,0 0.000022 0.000022 nmol kg−1 s−1
+fclim,0 0.24 0.08 –
+EHue,0 1.4 1.2 %
+EHue pre,, 0 98.6 n.a. %
+Esoft,0 0.50 0.77 %
+Esoft pre,, 0 99.5 n.a. %
+Ρ 956 n.a. kg m −3
+# The rate constants for the degradation of the softening enzyme system ( k softE, d eg) and the degradation of the pigment modifying enzyme system ( k HueE, d e g) were kept ﬁxed at 0, since
+they are correlated to the rate constants for the synthesis of the enzymes ( k softE, r e f and k HueE, r e f) and could not be estimated together. Similarly, the activation energies for ﬁrmness
+degradation (Ea F) and pigment modi ﬁcations (Ea Hue) were kept at zero, allowing the temperature dependency to be on the synthesis of their respective enzyme systems ( Ea softE and
+Ea HueE ). The activation energy for ethylene biosynthesis ( EaC2H4) was kept ﬁxed at 0, allowing temperature e ﬀect to be via the change in the climacteric (Ea clim). Parameters that were
+kept ﬁxed had no standard deviations
+*Average of the estimated starting quality for the 20 fruit sample for each of the 9 storage treatments.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+19
+
+PAGE 9
+4.4. Uncertainty analysis of model parameters
+Managing ripening heterogeneity is an important logistics challenge
+in ‘Hass’ avocado supply chain ( Donetti and Terry, 2014; Pedreschi
+et al., 2014; Rivera et al., 2017). Batches of ‘Hass’ avocados from dif-
+ferent regions and harvested at di ﬀerent maturity show di ﬀerences in
+ripening rate ( Donetti and Terry, 2014; Hernández et al., 2016 ). Both
+metabolomics ( Donetti and Terry, 2014; Pedreschi et al., 2014 ) and
+proteomic ( Fuentealba et al., 2017 ) approaches have been used to
+identify molecular markers for fast or slow ripening ‘Hass’ avocado.
+Rivera et al. (2017) showed that the ﬁrmness and the dry matter con-
+tent at harvest were correlated to ripening in ‘Hass’ avocados. These
+batch-speciﬁc ripening attributes could pontentially be correlated to
+one or more of the model parameters, allowing the model to be used for
+predicting batch-speci ﬁc ripening.
+Whether a parameter is to be treated as generic, batch-speci ﬁc, or
+fruit-speciﬁc, an important consideration is how much variation in the
+model outputs (ethylene e ﬄux rate, ﬁrmness, and skin colour) can be
+attributed to variations of the model parameter. While it is possible to
+have large batch to batch variation in some model parameters for which
+the model output is less sensitive to, their relative contribution in ex-
+plaining the overall variance in the output of interest is likely to be
+insigniﬁcant and therefore a common value should su ﬃce for the dif-
+ferent batches. To this end, the impact of variation in the values of the
+model parameters on the simulated ﬁrmness and skin hue angle was
+investigated by performing a one-parameter-at-a-time sensitivity ana-
+lysis ( Fig. 9 ). A parameter with a relative sensitivity greater than zero
+implies the model output is positively correlated to the model
+Fig. 8. Prediction of ‘Hass’ avocado for the validation experiment. The
+measured exogenous ethylene in the storage atmosphere is shown in
+A, while predicted and measured ethylene e ﬄux rate, ﬁrmness, and
+skin colour are shown in B– D, respectively. The points are averages of
+20 measurements for ﬁrmness and skin hue angle, 5 measurements for
+the ethylene e ﬄux rate, and a single measurement for ethylene in
+atmosphere, while the error bars representing the standard error.
+MAPE is the mean absolute error (%) between the predicted and
+measured.
+Fig. 9. Sensitivity analysis of the model parameter estimates on the simulated value of ﬁrmness (A–C) and skin hue angle (D –F). The relative sensitivity was calculated as the ratio of the
+diﬀerence in the simulated output using the upper and lower limits of the model parameter estimates, to the simulated output using the mean parameter estimate.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+20
+
+PAGE 10
+parameter estimate, and vice versa. For example, the relative sensitivity
+of K m,clim is greater than zero ( Fig. 9A and D) since higher values of
+Km,clim means higher concentration of ethylene is needed to inﬂ uence
+ripening, and hence the ﬁrmness or skin hue remain higher. Contrary,
+fclim,0 has a negative relative sensitivity ( Fig. 9C and F) as higher value
+of fclim,0 implies higher maturity and faster rate of ﬁrmness and hue
+decline. As expected, the output ﬁrmness is more sensitive than colour
+to small changes in the model parameters ( Fig. 9).
+Conceptually, some of the sensitive model parameters like all the
+activation energies, Fﬁx, and Hueﬁx could be assumed to be common for
+all avocado fruit. Others, such as fclim,0, F0, and Hue0, are likely going to
+vary from batch to batch (or fruit to fruit), and will constitute the key
+stochastic variables. The initial rate of ethylene emission, φeﬀ,0, may
+vary for di ﬀerent batches of avocado, but has negligible e ﬀect on the
+output ﬁrmness and skin colour ( Fig. 9E and F). This is, however, un-
+likely going to be the case if the starting point is when autocatalytic
+ethylene production has been initiated. The model outputs were shown
+to be relatively more sensitive to Km,clim, kclim,ref, and Vmax,C H ,ref24 , but
+these parameters may not vary from one fruit batch to another. The
+next progression for the model is identifying the ﬁxable parameters,
+and this will involve using data from avocado sourced from di ﬀerent
+geographical regions, and harvested over a wide range of maturity.
+5. Conclusion
+Ethylene plays a key role in ripening of avocados, with softening
+being far more dependent on ethylene than skin colour changes. A
+model was developed that describes autocatalytic ethylene production
+by avocado, and how it is in ﬂuenced by both temperature and exo-
+genous ethylene. The autocatalytic ethylene production model was
+coupled to quality models describing softening and changes in skin
+colour using a Michaelis-Menten type kinetics. The model was validated
+on a sub-dataset, and could be used in quantifying the e ﬀect of time,
+storage temperature and exogenous ethylene on ﬁrmness and skin
+colour changes. Following extension to account for batch-speci ﬁc ri-
+pening behaviour, the developed model could potentially be used for
+designing ethylene ripening protocol to deliver ready-to-eat avocado
+fruit.
+Acknowledgments
+The authors would like to acknowledge New Zealand Avocado (New
+Zealand Avocado Growers' Association & Avocado Industry Council Ltd)
+and Just Avocados Ltd. for supplying the fruit free of charge.
+References
+Abeles, F.B., Morgan, P.W., Saltveit Jr., M.E., 1992. Ethylene in Plant Biology (Google
+eBook). Academic Press .
+Adato, I., Gazit, S., 1974. Postharvest response of avocado fruits of di ﬀerent maturity to
+delayed ethylene treatments. Plant Physiol. 53 .
+Arpaia, M.L., Collin, S., Sievert, J., Obenland, D., 2015. In ﬂuence of cold storage prior to
+and after ripening on quality factors and sensory attributes of Hass avocados.
+Postharvest Biol. Technol. 110, 149 –157. http://dx.doi.org/10.1016/j.postharvbio.
+2015.07.016.
+Blanke, M.M., 2014. Reducing ethylene levels along the food supply chain: a key to re-
+ducing food waste? J. Sci. Food Agric. 94, 2357 –2361. http://dx.doi.org/10.1002/
+jsfa.6660.
+Bourne, M.C., 1982. E ﬀect of temperature on ﬁrmness of raw fruits and vegetables. J.
+Food Sci. 47, 440 –444. http://dx.doi.org/10.1111/j.1365-2621.1982.tb10099.x.
+Brummell, D.A., 2006. Cell wall disassembly in ripening fruit. Funct. Plant Biol. http://dx.
+doi.org/10.1071/FP05234.
+Choi, S.T., Tsouvaltzis, P., Lim, C. Il, Huber, D.J., 2008. Suppression of ripening and
+induction of asynchronous ripening in tomato and avocado fruits subjected to com-
+plete or partial exposure to aqueous solutions of 1-methylcyclopropene. Postharvest
+Biol. Technol. 48, 206 –214. http://dx.doi.org/10.1016/j.postharvbio.2007.10.008.
+Cox, K.A., McGhie, T.K., White, A., Woolf, A.B., 2004. Skin colour and pigment changes
+during ripening of Hass avocado fruit. Postharvest Biol. Technol. 31, 287 –294.
+http://dx.doi.org/10.1016/j.postharvbio.2003.09.008.
+Donetti, M., Terry, L.A., 2012. Investigation of skin colour changes as non-destructive
+parameter of fruit ripeness of imported hass avocado fruit. Acta Hortic. 945,
+189–196.
+Donetti, M., Terry, L.A., 2014. Biochemical markers de ﬁning growing area and ripening
+stage of imported avocado fruit cv. Hass. J. Food Compos. Anal. 34, 90 –98. http://dx.
+doi.org/10.1016/j.jfca.2013.11.011.
+Eaks, I.L., 1978. Ripening respiration, and ethylene production of “Hass” avocado fruits at
+20° to 40 °C. J. Am. Soc. Hortic. Sci. 103, 576 –578.
+Feng, X., Apelbaum, A., Sisler, E.C., Goren, R., 2000. Control of ethylene responses in
+avocado fruit with 1-methylcyclopropene. Postharvest Biol. Technol. 20, 143 –150.
+http://dx.doi.org/10.1016/S0925-5214(00)00126-5.
+Fuentealba, C., Hernández, I., Olaeta, J.A., De ﬁlippi, B., Meneses, C., Campos, R., Lurie,
+S., Carpentier, S., Pedreschi, R., 2017. New insights into the heterogeneous ripening
+in Hass avocado via LC?MS/MS proteomics. Postharvest Biol. Technol. 132, 51 –61.
+http://dx.doi.org/10.1016/j.postharvbio.2017.06.001.
+Gazit, S., Blumenfeld, A., 1970. Response of Mature Avocado Fruits to Ethylene
+Treatments Before and After Harvest. J. Am. Soc. Hortic. Sci. 95, 229 –231.
+Gwanpua, S.G.S.G., Verlinden, B.E., Hertog, M.L.A.T.M., Bulens, I., Van de Poel, B., Van
+Impe, J., Nicolaï, B.M., Geeraerd, A.H., 2012. Kinetic modeling of ﬁrmness break-
+down in Braeburn apples stored under di ﬀerent controlled atmosphere conditions.
+Postharvest Biol. Technol. 67, 68 –74. http://dx.doi.org/10.1016/j.postharvbio.2011.
+12.010.
+Gwanpua, S.G., Van Buggenhout, S., Verlinden, B.E., Christiaens, S., Shpigelman, A.,
+Vicent, V., Kermani, Z.J., Nicolai, B.M., Hendrickx, M., Geeraerd, A., 2014a. Pectin
+modiﬁcations and the role of pectin-degrading enzymes during postharvest softening
+of Jonagold apples. Food Chem. 158, 283 –291. http://dx.doi.org/10.1016/j.
+foodchem.2014.02.138.
+Gwanpua, S.G., Vicent, V., Verlinden, B., Hertog, M.L.A.T., Nicolai, B.M., Geeraerd, A.H.,
+2014b. Managing biological variation in skin background colour along the post-
+harvest chain of Jonagold apples. Postharvest Biol. Technol. 93, 61 –71. http://dx.doi.
+org/10.1016/j.postharvbio.2014.02.008.
+Gwanpua, S.G., Verlinden, B.E., Hertog, M.L., Nicolai, B.M., Geeraerd, A.H., 2017. A
+mechanistic modelling approach to understand 1-MCP inhibition of ethylene action
+and quality changes during ripening of apples. J. Sci. Food Agric. http://dx.doi.org/
+10.1002/jsfa.8244.
+Hernández, I., Fuentealba, C., Olaeta, J.A., Lurie, S., De ﬁlippi, B.G., Campos-Vargas, R.,
+Pedreschi, R., 2016. Factors associated with postharvest ripening heterogeneity of
+Hass avocados ( Persea americana Mill). Fruits 71, 259 –268. http://dx.doi.org/10.
+1051/fruits/2016016.
+Hershkovitz, V., Friedman, H., Goldschmidt, E.E., Pesis, E., 2010. Ethylene regulation of
+avocado ripening di ﬀers between seeded and seedless fruit. Postharvest Biol.
+Technol. 56, 138 –146. http://dx.doi.org/10.1016/j.postharvbio.2009.12.012.
+Hertog, M.L.A.T.M., Boerrigter, H.A.M., van den Boogaard, G.J.P.M., Tijskens, L.M.M.,
+van Schaik, A.C.R., 1999. Predicting keeping quality of strawberries (cv. ‘Elsanta’)
+packed under modiﬁed atmospheres: an integrated model approach. Postharvest Biol.
+Technol. 15, 1 –12. http://dx.doi.org/10.1016/S0925-5214(98)00061-1.
+Hertog, M.L.A.T.M., Nicholson, S.E., Whitmore, K., 2003. The e ﬀect of modi ﬁed atmo-
+spheres on the rate of quality change in Hass avocado. Postharvest Biol. Technol. 29,
+41–53. http://dx.doi.org/10.1016/S0925-5214(02)00211-9.
+Hertog, M.L.A.T.M., Verlinden, B.E., Lammertyn, J., Nicolaï, B.M., 2007. OptiPa, an es-
+sential primer to develop models in the postharvest area. Comput. Electron. Agric. 57,
+99–106. http://dx.doi.org/10.1016/j.compag.2007.02.001.
+Hertog, M.L.A.T.M., Je ﬀery, P.B., Gwanpua, S.G., Lallu, N., East, A., 2016. A mechanistic
+model to describe the e ﬀects of time, temperature and exogenous ethylene levels on
+softening of kiwifruit. Postharvest Biol. Technol. 121, 143 –150. http://dx.doi.org/10.
+1016/j.postharvbio.2016.08.002.
+Ho, Q.T., Verlinden, B.E., Verboven, P., Vandewalle, S., Nicolai, B.M., 2006. A permea-
+tion-diﬀusion-reaction model of gas transport in cellular tissue of plant materials. J.
+Exp.
+Bot. 57, 4215 –4224. http://dx.doi.org/10.1093/jxb/erl198.
+Ho, Q.T., Verboven, P., Verlinden, B.E., Lammertyn, J., Vandewalle, S., Nicolaï, B.M.,
+2008. A continuum model for metabolic gas exchange in pear fruit. PLoS Comput.
+Biol. 4, e1000023. http://dx.doi.org/10.1371/journal.pcbi.1000023.
+Hofman, P.J., Stubbings, B.A., Adkins, M.F., Corcoran, R.J., White, A., Woolf, A.B., 2003.
+Low temperature conditioning before cold disinfestation improves Hass avocado fruit
+quality. Postharvest Biol. Technol. 28, 123 –133. http://dx.doi.org/10.1016/S0925-
+5214(02)00175-8.
+Hopkirk, G., White, A., Beever, D.J., Forbes, S.K., 1994. In ﬂuence of postharvest tem-
+peratures and the rate of fruit ripening on internal postharvest rots and disorders of
+New Zealand Hass avocado fruit. N. Z. J. Crop Hortic. Sci. 22, 305 –311. http://dx.
+doi.org/10.1080/01140671.1994.9513839.
+Jeﬀery, P.B., Banks, N.H., 1994. Firmness-temperature coe ﬃcient of kiwifruit. N. Z. J.
+Crop Hortic. Sci. 22, 97 –101. http://dx.doi.org/10.1080/01140671.1994.9513811.
+Jeong, J., Huber, D.J., 2004. Suppression of avocado (Persea americana Mill.) fruit
+softening and changes in cell wall matrix polysaccharides and enzyme activities:
+diﬀerential responses to 1-MCP and delayed ethylene application. J. Am. Soc. Hortic.
+Sci. 129, 752 –759. http://dx.doi.org/10.1104/pp.010671.
+Jeong, J., Huber, D.J., Sargent, S.A., 2002. In ﬂuence of 1-methylcyclopropene (1-MCP)
+on ripening and cell-wall matrix polysaccharides of avocado (Persea Americana)
+fruit. Postharvest Biol. Technol. 25, 241 –256. http://dx.doi.org/10.1016/S0925-
+5214(01)00184-3.
+Jeong, J., Huber, D.J., Sargent, S.A., 2003. Delay of avocado (Persea Americana) fruit
+ripening by 1-methylcyclopropene and wax treatments. Postharvest Biol. Technol.
+28, 247 –257. http://dx.doi.org/10.1016/S0925-5214(02)00176-X.
+Johnston, J.W., Hewett, E.W., Hertog, M.L.A.T.M., Harker, F.R., 2002. Temperature and
+ethylene aﬀect induction of rapid softening in Granny Smith and Paci ﬁc Rose™ apple
+cultivars. Postharvest Biol. Technol. 25, 257 –264.
+Johnston, J.W., Gunaseelan, K., Pidakala, P., Wang, M., Scha ﬀer, R.J., 2009. Co-ordina-
+tion of early and late ripening events in apples is regulated through di ﬀerential
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+21
+
+PAGE 11
+sensitivities to ethylene. J. Exp. Bot. 60, 2689 –2699. http://dx.doi.org/10.1093/jxb/
+erp122.
+Keller, N., Ducamp, M.-N., Robert, D., Keller, V., 2013. Ethylene removal and fresh
+product storage: a challenge at the frontiers of chemistry. toward an approach by
+photocatalytic oxidation. Chem. Rev. 113, 5029 –5070. http://dx.doi.org/10.1021/
+cr900398v.
+Lammertyn, J., Scheerlinck, N., Jancsók, P., Verlinden, B., Nicola ı ̈, B., 2003. A respir-
+ation?diﬀusion model for óConference ı pears: II. Simulations and relation to core
+breakdown. Postharvest Biol. Technol. 30, 43 –55. http://dx.doi.org/10.1016/S0925-
+5214(03)00062-0.
+McMurchie, E.J., McGlasson, W.B., Eaks, I.L., 1972. Treatment of fruit with propylene
+gives information about the biogenesis of ethylene. Nature 237, 235 –236.
+Meyer, M.D., Terry, L.A., 2010. Fatty acid and sugar composition of avocado, cv. Hass, in
+response to treatment with an ethylene scavenger or 1-methylcyclopropene to extend
+storage life. Food Chem. 121, 1203 –1210. http://dx.doi.org/10.1016/j.foodchem.
+2010.02.005.
+O’Malley, R.C., Rodriguez, F.I., Esch, J.J., Binder, B.M., O ’Donnell, P., Klee, H.J.,
+Bleecker, A.B., 2005. Ethylene-binding activity, gene expression levels, and receptor
+system output for ethylene receptor family members from Arabidopsis and tomato.
+Plant J. 41, 651 –659. http://dx.doi.org/10.1111/j.1365-313X.2004.02331.x.
+Ochoa-Ascencio, S., Hertog, M.L.A.T.M., Nicolaï, B.M., 2009. Modelling the transient
+eﬀect of 1-MCP on Hass avocado softening: a Mexican comparative study. Postharvest
+Biol. Technol. 51, 62 –72. http://dx.doi.org/10.1016/j.postharvbio.2008.06.002.
+Pedreschi, R., Muñoz, P., Robledo, P., Becerra, C., De ﬁlippi, B.G., van Eekelen, H.,
+Mumm, R., Westra, E., de Vos, R.C.H., 2014. Metabolomics analysis of postharvest
+ripening heterogeneity of Hass avocadoes. Postharvest Biol. Technol. 92, 172 –179.
+http://dx.doi.org/10.1016/j.postharvbio.2014.01.024.
+Pereira, M.E.C., Sargent, S.A., Huber, D.J., 2015. Delayed and prolonged ethylene
+treatment alleviates ﬁrmness asynchrony enhanced by 1-methylcyclopropene ex-
+posure in Guatemalan-West Indian avocado. Postharvest Biol. Technol. 108, 54 –60.
+http://dx.doi.org/10.1016/j.postharvbio.2015.05.009.
+Perez, K., Mercado, J., Soto-Valdez, H., 2004. Note. e ﬀect of storage temperature on the
+shelf life of hass avocado (Persea Americana). Food Sci. Technol. Int. 10, 73 –77.
+http://dx.doi.org/10.1177/1082013204043763.
+Pesis, E., Ackerman, M., Ben-Arie, R., Feygenberg, O., Feng, X., Apelbaum, A., Goren, R.,
+Prusky, D., 2002. Ethylene involvement in chilling injury symptoms of avocado
+during cold storage. Postharvest Biol. Technol. 24, 171 –181. http://dx.doi.org/10.
+1016/S0925-5214(01)00134-X.
+Rivera, S.A., Ferreyra, R., Robledo, P., Selles, G., Arpaia, M.L., Saavedra, J., De ﬁlippi,
+B.G., 2017. Identi ﬁcation of preharvest factors determining postharvest ripening
+behaviors
+in Hass avocado under long term storage. Sci. Hortic. (Amsterdam) 216,
+29–37. http://dx.doi.org/10.1016/j.scienta.2016.12.024.
+Sakurai, N., Nevins, D.J., 1997. Relationship between fruit softening and wall poly-
+saccharides in avocado (Persea Americana mill) mesocarp tissues. Plant Cell Physiol.
+38, 603 –610. http://dx.doi.org/10.1093/oxfordjournals.pcp.a029210.
+Saltveit, M.E., 1999. E ﬀect of ethylene on quality of fresh fruits and vegetables.
+Postharvest Biol. Technol. 15, 279 –292. http://dx.doi.org/10.1016/S0925-5214(98)
+00091-X.
+Schouten, R.E., Jongbloed, G., Tijskens, L.M.M., van Kooten, O., 2004. Batch variability
+and cultivar keeping quality of cucumber. Postharvest Biol. Technol. 32, 299 –310.
+http://dx.doi.org/10.1016/j.postharvbio.2003.12.005.
+Tijskens, L.M.M., Van Schaik, A.C.R., Hertog, M.L.A.T.M., de Jager, A., 1999. Modelling
+the ﬁrmness of Elstar apples during storage and transport. Acta Hortic. 485, 363 –371.
+Warton, M.A., Ku, V.V.V., Wills, R.B.H., 2000. Ethylene levels associated with fruit and
+vegetables during marketing. Aust. J. Exp. Agric. 40, 465 –470. http://dx.doi.org/10.
+1071/EA99125.
+Wills, R.B.H., Gibbons, S.L., 1998. Use of very low ethylene levels to extend the post-
+harvest life of Hass avocado fruit. Int. J. Food Prop. 1, 71 –76. http://dx.doi.org/10.
+1080/10942919809524566.
+Wills, R.B.H., Warton, M.A., Mussa, D.M.D.N., Chew, L.P., 2001. Ripening of climacteric
+fruits initiated at low ethylene levels. Anim. Prod. Sci. 41, 89 –92. http://dx.doi.org/
+10.1071/EA00206.
+Wills, R.B.H., Harris, D.R., Spohr, L.J., Golding, J.B., 2014. Reduction of energy usage
+during storage and transport of bananas by management of exogenous ethylene le-
+vels. Postharvest Biol. Technol. 89, 7 –10. http://dx.doi.org/10.1016/j.postharvbio.
+2013.11.002.
+Woolf, A.B., Requejo-Tapia, C., Cox, K.A., Jackman, R.C., Gunson, A., Arpaia, M.L., White,
+A., 2005. 1-MCP reduces physiological storage disorders of Hass avocados.
+Postharvest Biol. Technol. 35, 43 –60. http://dx.doi.org/10.1016/j.postharvbio.2004.
+07.009.
+Yahia, E.M., Woolf, A.B., 2011. 8-Avocado (Persea Americana Mill.), in Postharvest
+Biology and Technology of Tropical and Subtropical Fruits. pp. 125e –186e. http://dx.
+doi.org/10.1533/9780857092762.125.
+Zauberman, G., Fuchs, Y., 1973. Ripening processes in avocados stored in ethylene at-
+mosphere in cold storage. J. Amer. Soc. Hort. Sci 98, 477 –480.
+S.G. Gwanpua et al. Postharvest Biology and Technology 136 (2018) 12–22
+22

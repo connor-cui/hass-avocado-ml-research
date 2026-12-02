@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "timestamp_local": "2026-11-11T23:43:29.179403-05:00",
+  "frozen_interfaces_checked": 18,
+  "initialized_interfaces_checked": 18,
+  "invalid_prediction_inputs_rejected": 8,
+  "external_contract": {
+    "passed": true,
+    "rejection_boundaries": 8,
+    "unit_round_trip": true,
+    "fixture_only": true
+  },
+  "candidate_inventory_rejected_as_numerical_data": true,
+  "model_manifest_sha256": "8a2439b4ab3e8f100486dea10f2109d94d13af2718fbc9b43514e739853b0e8b",
+  "protected_files_unchanged": 8842,
+  "limit": "These are software/reproduction checks on development inputs, not independent biological validation."
+}

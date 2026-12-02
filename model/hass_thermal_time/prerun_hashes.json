@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "4a23e44c5a584c1e83f5efa89c20580a212b0078864585bbc18e24fa0f4a51ed",
+  "stamped_utc": "2026-12-02T04:48:41.183989+00:00",
+  "data_downloaded": false,
+  "check_Ea_kJ": {
+    "firmness_ratio_2_63": 66.7,
+    "hue_ratio_3_35": 83.4
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "rows": 536,
+  "range": "K1:R537",
+  "fields_added": [
+    "Observation ID",
+    "Series ID",
+    "Synthetic dataset ID",
+    "Eligibility",
+    "Verification status",
+    "Hue Angle",
+    "Hue Angle scale",
+    "Instrument hue (deg)"
+  ],
+  "all_appended_values_exact": true,
+  "existing_numeric_columns_written": false,
+  "native_validation_or_chips_in_new_fields": false,
+  "grid": {
+    "rowCount": 568,
+    "columnCount": 18,
+    "frozenRowCount": 1,
+    "frozenColumnCount": 1
+  },
+  "returned_url": "https://docs.google.com/spreadsheets/d/1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA/edit"
+}

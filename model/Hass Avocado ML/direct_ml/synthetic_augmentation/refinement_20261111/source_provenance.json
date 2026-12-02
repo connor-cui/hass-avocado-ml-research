@@ -1,0 +1,32 @@
+{
+  "original_WT_notebook": {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data\\Gaussian_Noise_WT.ipynb",
+    "sha256": "4da96e7953a769839c04623345fe738170a462e0a7e16af05f6c71572c2aec45"
+  },
+  "unchanged_source_copy": {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\source_copy\\Gaussian_Noise_WT.ipynb",
+    "sha256": "4da96e7953a769839c04623345fe738170a462e0a7e16af05f6c71572c2aec45"
+  },
+  "refined_working_notebook": {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\wt\\Gaussian_Noise_WT.ipynb",
+    "sha256": "af4e84d6daf3a0a481d7d5b96761b8284834470b4b8fa3a4c9e90b70e260936f"
+  },
+  "shared_numerical_function": {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\gaussian_kernel.py",
+    "sha256": "14e8a4d6b72e49725b1a1645e19a9d726d541d1d19f254d27a2efd962e5d4765",
+    "AST_matches_function_embedded_in_refined_notebook": true
+  },
+  "verified_eight_state_functions_reused": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\mechanism.py",
+  "research_sources": [
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Mehreen_2026_Data_Augmentation_Guide.pdf",
+      "sha256": "5d120a6436581b6ee9ae3f4f992e6dc017503f945273f27200510875d3d06501",
+      "sections_reviewed": "2, 4\u20135"
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Wendering_Nikoloski_2026_Mechanistic_ML.pdf",
+      "sha256": "79703460c7b7c3f0218c2cc68693ebc7c566e92569a7f7420bfdaba8cb1ea84e",
+      "sections_reviewed": "1\u201322; 37\u201344, including Boxes 2\u20133 and figure descriptions"
+    }
+  ]
+}

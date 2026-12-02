@@ -1,0 +1,81 @@
+{
+  "temperature_K": 298.15,
+  "pressure_Pa": 101325.0,
+  "time_domain_days": [
+    0,
+    9
+  ],
+  "fitted": {
+    "V_eth": 0.1724409609362277,
+    "k_diff_25C": 1.4869224471203053,
+    "k_clim_25C": 1.6304391351203553,
+    "k_enzyme_25C": 11.147396635798078,
+    "f0": 0.2544453138295819
+  },
+  "fixed": {
+    "rho": 1194.1,
+    "Km_clim": 0.016,
+    "Km_hue": 0.00047,
+    "k_hue": 0.21,
+    "e0": 0.014,
+    "hue_floor": 0.0,
+    "phi0_nmol": 2.2e-05
+  },
+  "hue_scale": "opencv_0_179",
+  "calibration_group": "cherry_control_25C_single_source",
+  "observed": {
+    "day": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      9.0
+    ],
+    "ethylene_ul_kg_h": [
+      0.0,
+      1.0,
+      11.0,
+      29.0,
+      10.0
+    ],
+    "hue": [
+      65.38,
+      51.56,
+      33.72,
+      23.38,
+      14.12
+    ]
+  },
+  "normalized_SSE": 0.000669349611853639,
+  "calibration_rmse": [
+    0.2322600326217529,
+    0.5459381730228924
+  ],
+  "post_initial_rmse": [
+    0.2596728035715869,
+    0.6103774331956145
+  ],
+  "held_out_rmse": [
+    21.01388984858813,
+    0.7273598914069064
+  ],
+  "held_out_successful_folds": 4,
+  "jacobian_condition": 21276.447044014345,
+  "ethylene_held_out_fragility_flag": true,
+  "peak_day_grid": 6.75,
+  "peak_ethylene_ul_kg_h": 29.520248586594935,
+  "optimizer_message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+  "near_bounds": [],
+  "scenario_seed": 2027,
+  "scenario_count": 300,
+  "scenario_variation": 0.1,
+  "rejected_scenarios": [],
+  "scenario_interpretation": "Conditional stress scenarios; not confidence intervals or independent fruit",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.3",
+    "pandas": "3.0.1",
+    "scipy": "1.18.1"
+  },
+  "validation": "Paired held-out times from one trajectory, conditional on day-0 hue; no independent validation"
+}

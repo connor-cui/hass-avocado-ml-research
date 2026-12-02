@@ -1,0 +1,138 @@
+[
+  {
+    "held_out_publication": "STUDY-3119e3e2a2",
+    "train_ids": [
+      "ECLN-1cffb3f05732",
+      "ECLN-c6bfa7b820db",
+      "ECLN-f9b045a69d29",
+      "ECLN-5aa11461eb64",
+      "ECLN-74083db74fa3",
+      "ECLN-47deb34abc81",
+      "ECLN-4555f92a47ae",
+      "ECLN-5d2040b25143",
+      "ECLN-94879f7100ea",
+      "ECLN-bdc98eefbd58",
+      "ECLN-429e8c940312",
+      "ECLN-c7be403f5166",
+      "ECLN-79c2afe4a0c0",
+      "ECLN-961b2a174fe9",
+      "ECLN-e886561e72e9",
+      "ECLN-0d02902e83b4",
+      "ECLN-246d51245719",
+      "ECLN-3c28fb1e760d",
+      "ECLN-1a6a498309e0",
+      "ECLN-48f2658e6e52",
+      "ECLN-ef24fc557ab4",
+      "ECLN-0c4c37dd4036"
+    ],
+    "test_ids": [
+      "ECLN-594e8c9e2a8a",
+      "ECLN-869534b10e9d",
+      "ECLN-ed10b1a88dfc",
+      "ECLN-2833d700f24c",
+      "ECLN-462a729d469f"
+    ]
+  },
+  {
+    "held_out_publication": "STUDY-7963ba3f64",
+    "train_ids": [
+      "ECLN-1cffb3f05732",
+      "ECLN-c6bfa7b820db",
+      "ECLN-f9b045a69d29",
+      "ECLN-5aa11461eb64",
+      "ECLN-74083db74fa3",
+      "ECLN-47deb34abc81",
+      "ECLN-4555f92a47ae",
+      "ECLN-5d2040b25143",
+      "ECLN-94879f7100ea",
+      "ECLN-bdc98eefbd58",
+      "ECLN-429e8c940312",
+      "ECLN-c7be403f5166",
+      "ECLN-594e8c9e2a8a",
+      "ECLN-869534b10e9d",
+      "ECLN-ed10b1a88dfc",
+      "ECLN-2833d700f24c",
+      "ECLN-462a729d469f",
+      "ECLN-79c2afe4a0c0",
+      "ECLN-961b2a174fe9",
+      "ECLN-e886561e72e9",
+      "ECLN-0d02902e83b4",
+      "ECLN-246d51245719"
+    ],
+    "test_ids": [
+      "ECLN-3c28fb1e760d",
+      "ECLN-1a6a498309e0",
+      "ECLN-48f2658e6e52",
+      "ECLN-ef24fc557ab4",
+      "ECLN-0c4c37dd4036"
+    ]
+  },
+  {
+    "held_out_publication": "STUDY-c26517d08c",
+    "train_ids": [
+      "ECLN-594e8c9e2a8a",
+      "ECLN-869534b10e9d",
+      "ECLN-ed10b1a88dfc",
+      "ECLN-2833d700f24c",
+      "ECLN-462a729d469f",
+      "ECLN-79c2afe4a0c0",
+      "ECLN-961b2a174fe9",
+      "ECLN-e886561e72e9",
+      "ECLN-0d02902e83b4",
+      "ECLN-246d51245719",
+      "ECLN-3c28fb1e760d",
+      "ECLN-1a6a498309e0",
+      "ECLN-48f2658e6e52",
+      "ECLN-ef24fc557ab4",
+      "ECLN-0c4c37dd4036"
+    ],
+    "test_ids": [
+      "ECLN-1cffb3f05732",
+      "ECLN-c6bfa7b820db",
+      "ECLN-f9b045a69d29",
+      "ECLN-5aa11461eb64",
+      "ECLN-74083db74fa3",
+      "ECLN-47deb34abc81",
+      "ECLN-4555f92a47ae",
+      "ECLN-5d2040b25143",
+      "ECLN-94879f7100ea",
+      "ECLN-bdc98eefbd58",
+      "ECLN-429e8c940312",
+      "ECLN-c7be403f5166"
+    ]
+  },
+  {
+    "held_out_publication": "STUDY-eccba15a82",
+    "train_ids": [
+      "ECLN-1cffb3f05732",
+      "ECLN-c6bfa7b820db",
+      "ECLN-f9b045a69d29",
+      "ECLN-5aa11461eb64",
+      "ECLN-74083db74fa3",
+      "ECLN-47deb34abc81",
+      "ECLN-4555f92a47ae",
+      "ECLN-5d2040b25143",
+      "ECLN-94879f7100ea",
+      "ECLN-bdc98eefbd58",
+      "ECLN-429e8c940312",
+      "ECLN-c7be403f5166",
+      "ECLN-594e8c9e2a8a",
+      "ECLN-869534b10e9d",
+      "ECLN-ed10b1a88dfc",
+      "ECLN-2833d700f24c",
+      "ECLN-462a729d469f",
+      "ECLN-3c28fb1e760d",
+      "ECLN-1a6a498309e0",
+      "ECLN-48f2658e6e52",
+      "ECLN-ef24fc557ab4",
+      "ECLN-0c4c37dd4036"
+    ],
+    "test_ids": [
+      "ECLN-79c2afe4a0c0",
+      "ECLN-961b2a174fe9",
+      "ECLN-e886561e72e9",
+      "ECLN-0d02902e83b4",
+      "ECLN-246d51245719"
+    ]
+  }
+]

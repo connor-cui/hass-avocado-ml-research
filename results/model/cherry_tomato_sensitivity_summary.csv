@@ -1,0 +1,11 @@
+parameter,output,median_absolute_relative_sensitivity
+Vmax_C2H4,ethylene,5.7018223369030885
+Vmax_C2H4,hue,0.5238575958233083
+kdiff_ref,ethylene,2.826087759223509
+kdiff_ref,hue,0.33318508536077773
+kclim_ref,ethylene,6.94721546384447
+kclim_ref,hue,0.5240725766906853
+kEHue_ref,ethylene,8.690822694882585e-07
+kEHue_ref,hue,0.11525152451159788
+fclim_0,ethylene,4.650777872598484
+fclim_0,hue,0.3427931379094211

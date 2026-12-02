@@ -1,0 +1,39 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.executeInFileDir": true,
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}"
+  ],
+  "jupyter.notebookFileRoot": "${workspaceFolder}",
+  "terminal.integrated.env.windows": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "MPLCONFIGDIR": "${workspaceFolder}/tmp/matplotlib",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "python.terminal.activateEnvironment": false,
+  "python-envs.terminal.autoActivationType": "off",
+  "terminal.integrated.profiles.windows": {
+    "Project Python (no PowerShell startup)": {
+      "path": "${env:windir}\\System32\\cmd.exe",
+      "args": [
+        "/d"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Project Python (no PowerShell startup)",
+  "files.exclude": {
+    ".venv": true,
+    "tmp": true,
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  },
+  "search.exclude": {
+    ".venv": true,
+    "tmp": true,
+    "archive": true,
+    "data/images/augmented": true,
+    "data/synthetic/review/standalone_exports": true
+  }
+}

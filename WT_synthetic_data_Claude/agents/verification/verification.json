@@ -1,0 +1,79 @@
+{
+  "noise/synthetic_data_18.csv identical bytes": true,
+  "noise/synthetic_data_42.csv identical bytes": true,
+  "noise/synthetic_data_53.csv identical bytes": true,
+  "noise/synthetic_data_54.csv identical bytes": true,
+  "noise/source_observations.csv identical bytes": true,
+  "noise/series_review.csv identical bytes": true,
+  "noise/manifest differing keys": [
+    "generator_code_sha256"
+  ],
+  "noise/manifest same key order": true,
+  "mechanistic/attempts.csv identical bytes": true,
+  "mechanistic/trajectories.csv identical bytes": true,
+  "mechanistic/source_observations.csv identical bytes": true,
+  "mechanistic/series_scope.csv identical bytes": true,
+  "mechanistic/run_info.json identical bytes": true,
+  "gp/source_observations.csv identical bytes": true,
+  "gp/series_review.csv identical bytes": true,
+  "gp/trajectories.csv identical bytes": false,
+  "gp/trajectories.csv same shape and non-value columns": true,
+  "gp/trajectories.csv max abs difference (uL/kg/h)": 0.029330897200563477,
+  "gp/trajectories.csv max relative difference": 0.006509326727730322,
+  "gp/posterior_mean.csv identical bytes": false,
+  "gp/posterior_mean.csv same shape and non-value columns": true,
+  "gp/posterior_mean.csv max abs difference (uL/kg/h)": 1.0658141036401503e-14,
+  "gp/posterior_mean.csv max relative difference": 1.8058039906499624e-14,
+  "gp/run_info differing keys": [
+    "source_series",
+    "diagnostics",
+    "files"
+  ],
+  "gp/diagnostics max numeric difference": 6.211888642360108e-13,
+  "gp/source_series max numeric difference": 7.868705687030797e-15,
+  "Gaussian_Noise_WT figures identical": "2/2 (new has 2)",
+  "Gaussian_Noise_WT printed outputs identical": [
+    [
+      "Saved all synthetic tables, source summaries and the manifest.\nSaved in: C:\\Users\\cslha\\AppData\\Local\\Temp\\claude\\689210968ad53787\\fabf342c-ab13-47f4-b705-643dc262f0dd\\scratchpad\\baseline\n",
+      "Saved all synthetic tables, source summaries and the manifest.\nSaved in: D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data_simplified\n"
+    ]
+  ],
+  "Gaussian_Process_WT figures identical": "0/1 (new has 1)",
+  "Gaussian_Process_WT printed outputs identical": [
+    [
+      "Saved: C:\\Users\\cslha\\AppData\\Local\\Temp\\claude\\689210968ad53787\\fabf342c-ab13-47f4-b705-643dc262f0dd\\scratchpad\\baseline\\exports\\gaussian_process\\trajectories.csv\n",
+      "Saved: D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data_simplified\\exports\\gaussian_process\\trajectories.csv\n"
+    ]
+  ],
+  "Mechanistic_Monte_Carlo_WT figures identical": "2/2 (new has 2)",
+  "Mechanistic_Monte_Carlo_WT printed outputs identical": [
+    [
+      "Saved: C:\\Users\\cslha\\AppData\\Local\\Temp\\claude\\689210968ad53787\\fabf342c-ab13-47f4-b705-643dc262f0dd\\scratchpad\\baseline\\exports\\mechanistic\\trajectories.csv\n",
+      "Saved: D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data_simplified\\exports\\mechanistic\\trajectories.csv\n"
+    ]
+  ],
+  "gp/pointwise 5-50-95 percentile changes": {
+    "synthetic_data_#18": {
+      "max_band_change": 3.1093350116861984e-11,
+      "peak": 6.483007300437275,
+      "share_of_peak": 4.7961306652801016e-12
+    },
+    "synthetic_data_#42": {
+      "max_band_change": 2.6147972675971687e-10,
+      "peak": 14.186947622343578,
+      "share_of_peak": 1.8431006705621598e-11
+    },
+    "synthetic_data_#53": {
+      "max_band_change": 0.0038704064830819007,
+      "peak": 10.692954683396138,
+      "share_of_peak": 0.000361958560349256
+    },
+    "synthetic_data_#54": {
+      "max_band_change": 0.008119804110524598,
+      "peak": 57.933499978922534,
+      "share_of_peak": 0.00014015732026338403
+    }
+  },
+  "gp/note": "Draws use the same random numbers and identical sampler; differences come from np.linalg.solve vs Cholesky rounding on near-singular covariances.",
+  "gp/exact mode (MATCH_ORIGINAL_EXACTLY=True)": "all 5 export files and the figure byte-identical to the original"
+}

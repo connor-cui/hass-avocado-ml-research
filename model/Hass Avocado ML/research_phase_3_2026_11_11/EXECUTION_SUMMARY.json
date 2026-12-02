@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "started_local": "2026-11-11T22:39:07.509123-05:00",
+  "finished_local": "2026-11-11T23:55:51.152594-05:00",
+  "elapsed_wall_clock_minutes": 76.73200616666666,
+  "six_hour_target_met": false,
+  "time_statement": "Actual Phase 3 session elapsed time; no waiting to fill a budget, and no claim that six hours were executed.",
+  "final_configurations": 336,
+  "frozen_interfaces": 18,
+  "protected_files_unchanged": 8842,
+  "all_three_gates_passed": true,
+  "final_rerun_and_reopened_models_passed": true,
+  "new_external_numerical_rows": 0,
+  "independent_confirmation_complete": false,
+  "conclusion": "Capacity refitting improves average MAE but worsens warm transfer. No tested correction establishes reliable improvement; retain M0 as the research reference.",
+  "ready_for": "Reproducible exploratory predictions and a future independently reviewed data handoff",
+  "missing": "Untouched independent harvests, compatible numerical source/assay/clock metadata and sufficiently sampled early measurements"
+}

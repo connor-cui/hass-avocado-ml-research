@@ -1,0 +1,23 @@
+[
+  {
+    "sheet": "Numerical Data",
+    "cached_rows_compared": 150,
+    "current_rows_read": 310,
+    "differences": [],
+    "native_sha256": "388b51eb9fcdbc628595d0eb594b2282ec5a7c21fec6be2b6a7fe48bb16a3170"
+  },
+  {
+    "sheet": "Image Data",
+    "cached_rows_compared": 150,
+    "current_rows_read": 150,
+    "differences": [],
+    "native_sha256": "7a1345ccb19ba126ed54539b0d328e9f87f8256d177edb1e2b53bb52522290a8"
+  },
+  {
+    "sheet": "Data Overview",
+    "cached_rows_compared": 150,
+    "current_rows_read": 150,
+    "differences": [],
+    "native_sha256": "d19c96a281ac980919467673153b0bd1e358b08c4fb46597d1fccecb834162c5"
+  }
+]

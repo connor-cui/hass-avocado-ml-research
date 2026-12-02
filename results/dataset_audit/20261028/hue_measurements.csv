@@ -1,0 +1,67 @@
+﻿observation_id,series_id,time_days,time_origin,Hue_Angle,hue_scale,instrument_hue_degrees,hue_clock_match,image_match_level,ethylene_uL_kg_h,eligibility
+ECLN-b81b4fbbbf2c,SER-ab82ed1cd45d,7,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,99.2,True,Unmatched,7.36,Conditional
+ECLN-f77ea8ec3932,SER-ab82ed1cd45d,10,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,91.9,True,Unmatched,12.46,Conditional
+ECLN-4ccd1a4db246,SER-ab82ed1cd45d,12,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,83.1,True,Unmatched,12.21,Conditional
+ECLN-7f906ba5aafb,SER-ab82ed1cd45d,14,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,73.3,True,Unmatched,26.52,Conditional
+ECLN-e9a3c40b7b36,SER-d74d572f3d28,3,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,75.2,True,Unmatched,46.76,Conditional
+ECLN-ac113a950fc8,SER-d74d572f3d28,6,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,45.0,True,Unmatched,19.05,Conditional
+ECLN-1403b7b423b2,SER-d74d572f3d28,7,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,44.2,True,Unmatched,10.82,Conditional
+ECLN-075731270c06,SER-d74d572f3d28,8,Days in storage,,HSV degrees from photographic OpenCV H; not CIELAB,44.2,True,Unmatched,13.77,Conditional
+ECLN-68442fc59b22,SER-88363673357d,20,Days after pollination (DAP),64.61121986280561,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.2,Limited-use
+ECLN-229201467b93,SER-88363673357d,30,Days after pollination (DAP),65.11026822806019,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.5,Limited-use
+ECLN-609daf2d0c8b,SER-88363673357d,40,Days after pollination (DAP),58.83918072617135,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.5,Limited-use
+ECLN-e58cd298c70f,SER-88363673357d,45,Days after pollination (DAP),35.457397497659386,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.1,Limited-use
+ECLN-df9b3245f29a,SER-88363673357d,50,Days after pollination (DAP),10.158789527063586,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,6.2,Limited-use
+ECLN-7d6735929ac8,SER-88363673357d,55,Days after pollination (DAP),12.4034274926466,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.8,Limited-use
+ECLN-594e8c9e2a8a,SER-a957bf3227c8,0,Days after treatment (Fig2),65.50096582014237,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0,Primary
+ECLN-462a729d469f,SER-a957bf3227c8,9,Days after treatment (Fig2),12.831427955144251,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,8,Primary
+ECLN-c42a90191f9e,SER-ac207ef71724,20,Days after pollination (DAP),57.17083135428996,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.2,Limited-use
+ECLN-37d91995a8e0,SER-ac207ef71724,30,Days after pollination (DAP),63.73791553918799,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.5,Limited-use
+ECLN-a4d2db4c78da,SER-ac207ef71724,40,Days after pollination (DAP),57.249670182055645,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.5,Limited-use
+ECLN-706f57a71133,SER-ac207ef71724,45,Days after pollination (DAP),35.596742577114874,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,4,Limited-use
+ECLN-336bb9cd0071,SER-ac207ef71724,50,Days after pollination (DAP),32.34947882507226,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,4.5,Limited-use
+ECLN-86a1c774b71d,SER-ac207ef71724,55,Days after pollination (DAP),20.358725457120027,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.6,Limited-use
+ECLN-961b2a174fe9,SER-8d9c3b707daa,7,Days in 20°C storage following mature-green harvest,45.695282781512,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,5.91,Primary
+ECLN-e886561e72e9,SER-8d9c3b707daa,14,Days in 20°C storage following mature-green harvest,29.073648324016567,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,8.15,Primary
+ECLN-0d02902e83b4,SER-8d9c3b707daa,21,Days in 20°C storage following mature-green harvest,16.840060018050725,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,1.7,Primary
+ECLN-246d51245719,SER-8d9c3b707daa,28,Days in 20°C storage following mature-green harvest,22.637923303908792,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.63,Primary
+ECLN-ae717827b2ae,SER-a01030642039,0,Days after harvest (DAH),76.40752567776957,HSV degrees from photographic OpenCV H; not CIELAB,106.5,True,Same group and day,0.005,Conditional
+ECLN-803201f4270b,SER-a01030642039,1,Days after harvest (DAH),70.5746323108796,HSV degrees from photographic OpenCV H; not CIELAB,101.8,True,Same group and day,0.002,Conditional
+ECLN-70930a8da665,SER-a01030642039,2,Days after harvest (DAH),67.6803706212834,HSV degrees from photographic OpenCV H; not CIELAB,104.5,True,Same group and day,0.004,Conditional
+ECLN-d314ad52a542,SER-a01030642039,4,Days after harvest (DAH),58.30145988129886,HSV degrees from photographic OpenCV H; not CIELAB,72.0,True,Same group and day,0.012,Conditional
+ECLN-3ccf4575de91,SER-a01030642039,10,Days after harvest (DAH),37.08911006487909,HSV degrees from photographic OpenCV H; not CIELAB,48.7,True,Same group and day,0.045,Conditional
+ECLN-0dfbde2def9f,SER-a01030642039,14,Days after harvest (DAH),11.43333917866977,HSV degrees from photographic OpenCV H; not CIELAB,47.7,True,Same group and day,0.028,Conditional
+ECLN-761af8b196ad,SER-2a7945416886,30,dpa / ripening stages (image),66.89836558988729,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.1,Limited-use
+ECLN-bdba3e825fdb,SER-b715854a4a75,20,Days after pollination (DAP),67.88738711194198,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.2,Limited-use
+ECLN-35dbf09a58e7,SER-b715854a4a75,30,Days after pollination (DAP),64.09637225018727,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.2,Limited-use
+ECLN-87b5990acdb7,SER-b715854a4a75,40,Days after pollination (DAP),62.974364104528455,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.2,Limited-use
+ECLN-30d975927cb7,SER-b715854a4a75,45,Days after pollination (DAP),56.466289184292386,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.1,Limited-use
+ECLN-0d68b9ddf20c,SER-b715854a4a75,50,Days after pollination (DAP),25.622747644424024,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,4.6,Limited-use
+ECLN-a09f0714a0f0,SER-b715854a4a75,55,Days after pollination (DAP),10.368258820137473,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,3.5,Limited-use
+ECLN-3c28fb1e760d,SER-3ef6277e433a,0,Days from start of storage after turning-stage harvest,37.879828782975174,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.34,Primary
+ECLN-1a6a498309e0,SER-3ef6277e433a,3,Days from start of storage after turning-stage harvest,18.39242556441455,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,4.66,Primary
+ECLN-48f2658e6e52,SER-3ef6277e433a,6,Days from start of storage after turning-stage harvest,12.289401341904556,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.97,Primary
+ECLN-ef24fc557ab4,SER-3ef6277e433a,9,Days from start of storage after turning-stage harvest,20.03289741042856,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,2.52,Primary
+ECLN-0c4c37dd4036,SER-3ef6277e433a,12,Days from start of storage after turning-stage harvest,11.099513484153457,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.91,Primary
+ECLN-4fc2245c6814,SER-8d44ebb88259,30,Days after pollination (DAP),58.07989071535593,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.7,Limited-use
+ECLN-7222d946fdda,SER-710366072172,40,Days after pollination (DAP),44.55205111121392,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,6,Limited-use
+ECLN-7f6c65526851,SER-8d44ebb88259,45,Days after pollination (DAP),15.601456819319928,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.5,Limited-use
+ECLN-ef30d646a41e,SER-8d44ebb88259,50,Days after pollination (DAP),13.437796407357778,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.2,Limited-use
+ECLN-bbd509f55377,SER-8d44ebb88259,55,Days after pollination (DAP),9.432556616347451,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0,Limited-use
+ECLN-efc3115e7712,SER-3dcfe306915a,30,Days after pollination (DAP),64.3205339459664,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,1.2,Limited-use
+ECLN-f4532ca093fa,SER-3dcfe306915a,40,Days after pollination (DAP),43.84692978268209,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,6.3,Limited-use
+ECLN-ab777b147954,SER-cfadffe24c34,45,Days after pollination (DAP),27.532627501756807,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,10,Limited-use
+ECLN-1cf56fef1ba4,SER-3dcfe306915a,50,Days after pollination (DAP),8.030560332856851,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,1.9,Limited-use
+ECLN-563e95db658a,SER-3dcfe306915a,55,Days after pollination (DAP),8.704573789902518,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,3.5,Limited-use
+ECLN-f3b3c3708e0d,SER-74137f1167d3,0,Days after harvest (DAH),69.75515535802869,HSV degrees from photographic OpenCV H; not CIELAB,120.0,True,Same group and day,0,Conditional
+ECLN-640116a2f976,SER-74137f1167d3,2,Days after harvest (DAH),74.31148756759191,HSV degrees from photographic OpenCV H; not CIELAB,102.4,True,Same group and day,0.014,Conditional
+ECLN-6ef4dea40c8c,SER-74137f1167d3,4,Days after harvest (DAH),,HSV degrees from photographic OpenCV H; not CIELAB,85.2,True,Unmatched,0.027,Conditional
+ECLN-ab08083d28e9,SER-74137f1167d3,6,Days after harvest (DAH),17.967744410526084,HSV degrees from photographic OpenCV H; not CIELAB,32.2,True,Same group and day,0.078,Conditional
+ECLN-700fec6c17fe,SER-74137f1167d3,8,Days after harvest (DAH),11.228141398660423,HSV degrees from photographic OpenCV H; not CIELAB,24.1,True,Same group and day,0.032,Conditional
+ECLN-67920954d3c6,SER-a0e3c42e3423,0,Days after injection/treatment,82.43322166051142,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,1.24,Conditional
+ECLN-747e0847f4b3,SER-a0e3c42e3423,3,Days after injection/treatment,82.73609213956969,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,0.47,Conditional
+ECLN-23dac284874e,SER-a0e3c42e3423,6,Days after injection/treatment,73.84472999914144,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,3.36,Conditional
+ECLN-aab500e4856e,SER-a0e3c42e3423,9,Days after injection/treatment,60.74735954192704,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,4.55,Conditional
+ECLN-bd54925019a0,SER-a0e3c42e3423,12,Days after injection/treatment,39.938583033971376,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,6.29,Conditional
+ECLN-d68c6642ff70,SER-a0e3c42e3423,15,Days after injection/treatment,28.522085341893803,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,5.73,Conditional
+ECLN-d319b74f3fda,SER-a0e3c42e3423,18,Days after injection/treatment,24.63002249155712,HSV degrees from photographic OpenCV H; not CIELAB,,True,Same group and day,5.33,Conditional

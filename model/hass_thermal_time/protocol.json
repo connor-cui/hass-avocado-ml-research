@@ -1,0 +1,66 @@
+{
+  "title": "Does physics-based thermal time let per-fruit Hass ripening forecasts generalise across storage temperature?",
+  "written": "2026-12-02, BEFORE the per-fruit data were downloaded or opened. Known beforehand: only the dataset paper's summary (Xavier, Rodrigues & Silva 2024, Foods 13:1150): 478 fruit, groups T10 = 192 (10 C, 85% RH), T20 = 143 (20 C, 85% RH), Tamb = 143 (room, 15.8-21.7 C, mean 18.7 C); 5-stage ripening index labelled daily on two sides; days-per-stage slopes 4.390 (T10), 2.116 (T20), 1.929 (Tamb). Frozen Gwanpua predictions for this dataset: model/hass_independent_harvest/frozen_predictions.json (sha256 e201e0f8...).",
+  "data": {
+    "source": "Hugging Face mirror huggingface.co/datasets/c2p-cmd/hass_avocado, file 'Avocado Ripening Dataset.xlsx' (633,351 bytes), mirroring doi 10.17632/3xd9n945v8.1 (CC BY 4.0).",
+    "integrity_acceptance": "The mirror is accepted only if: (a) 478 distinct fruit with group sizes 192/143/143; (b) re-fitting the paper's Equation 2 (Days Left = alpha * (stage - 5), 5-stage, per group, through the origin) reproduces alpha = -4.390, -2.116, -1.929 within 0.10 each. Otherwise the analysis stops and the discrepancy is reported.",
+    "unit": "fruit. A fruit-day stage score = mean of the two side labels (1-5). Rows with a missing side use the other side.",
+    "events": {
+      "T3": "first storage day on which the fruit-day stage score >= 3 ('ripe, first phase'); right-censored if never reached",
+      "T5": "first storage day on which the score >= 5 ('overripe', end of shelf life); right-censored if never reached"
+    },
+    "early_window": "each fruit's stage scores on its first 4 photo days (days 0-3 of storage) are known; forecasts target T3 and T5 of fruit not yet at the event by day 3"
+  },
+  "splits": {
+    "S1": "train T20 -> test T10 (cross-temperature, colder)",
+    "S2": "train T10 -> test T20 (cross-temperature, warmer)",
+    "S3": "train T10 + T20 -> test Tamb (new, fluctuating condition)",
+    "within_temperature_cv": "5-fold cross-validation grouped by fruit inside the training data only, for learner and hyperparameter selection; test fruit are never used for fitting or selection"
+  },
+  "time_warp": {
+    "definition": "thermal time tau = t * w(T), w(T) = exp(-(Ea/R) (1/T - 1/Tref)), Tref = 293.15 K; models learn event times in tau and convert back with the test temperature",
+    "published_firmness": "Ea chosen so w(10 C)/w(20 C) equals the frozen Gwanpua firmness ratio: 1/2.63 (firmness_below_15N, chamber 0) -> Ea = 66.8 kJ/mol",
+    "published_hue": "Ea from the frozen hue half-time ratio 3.35 -> Ea = 83.6 kJ/mol",
+    "learned": "S3 only: Ea estimated from the two training temperatures by grouped cross-validation over a grid 0-150 kJ/mol",
+    "ambient": "Tamb uses its reported mean 18.7 C (no temperature log is available)"
+  },
+  "models": {
+    "population": "training-group median event time, no temperature adjustment (naive transfer)",
+    "ml_blind": "temperature-blind ML: ridge on log event time, GP, 5-MLP ensemble; features = the 4 early stage scores, their slope, side difference on day 3, and fruit weight if the file has it; learner chosen by within-training grouped CV",
+    "ml_temperature_covariate": "S3 only: same learners with temperature as an input (interpolation between 10 and 20 C)",
+    "ml_thermal_published_firmness": "same learners trained on log thermal time with the published-firmness warp",
+    "ml_thermal_published_hue": "same, published-hue warp",
+    "ml_thermal_learned": "S3 only, learned warp",
+    "mechanism_frozen": "the frozen Gwanpua prediction for the event-time ratio applied to the training-group median (scale-only transfer)"
+  },
+  "metrics": {
+    "primary": "mean absolute error (days) of predicted T3 and T5 over test fruit with observed events, equal fruit weight",
+    "secondary": [
+      "share of test fruit censored (reported, not scored)",
+      "bias (predicted - observed, days)",
+      "80% split-conformal interval coverage for T5, calibrated on a fruit-grouped hold-out of the training data, evaluated at the test temperature",
+      "Harrell's C-index for T5 including censored fruit"
+    ]
+  },
+  "confirmatory_comparisons": [
+    "C1: S1 and S2, ml_thermal_published_firmness vs ml_blind (T3 and T5)",
+    "C2: S3, ml_thermal_learned vs ml_temperature_covariate and vs ml_blind (T5)",
+    "C3: frozen Gwanpua hypotheses H2 (10/20 ratio of median T3 inside the frozen 90% interval 2.13-4.60) and H3 (Tamb slower than T20); H1 (hue) requires the images and is not tested here"
+  ],
+  "statistics": "fruit-level bootstrap (2000) 95% intervals for paired MAE differences; practical margin 0.5 day; fruit are the independent units (they share a harvest and storage room, so results generalise to this harvest only)",
+  "honesty": "This file is hashed before the data are downloaded (prerun_hashes.json). Any change after the data are opened is reported as a dated deviation with both results.",
+  "deviations": [
+    {
+      "number": 1,
+      "date": "2026-12-02",
+      "change": "Learners fall back to the training mean when no input feature varies in the training rows; the ambient group is labelled Tam in the file and mapped to Tamb.",
+      "reason": "First run crashed (MLP with zero input columns) before any score was written: at 10 C nearly every fruit is at stage 1 on days 0-3, so in some folds all early-window features are constant. No model, feature, split or metric changed."
+    },
+    {
+      "number": 2,
+      "date": "2026-12-02",
+      "change": "Harrell C-index computed after review, on fruit with observed events only (exploratory_scale.py -> results/c_index.csv); exploratory scale-factor analysis added; README claims revised after independent review.",
+      "reason": "The preregistered C-index had not been computed; review found S1/S2 thermal ML equals blind ML times a constant, a calendar-day eligibility confound, and overclaims."
+    }
+  ]
+}

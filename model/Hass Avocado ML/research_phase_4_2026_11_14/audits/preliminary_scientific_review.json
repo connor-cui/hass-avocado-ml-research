@@ -1,0 +1,125 @@
+{
+  "results": [
+    {
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "macro_mae": 0.1726616287356429,
+      "warm_mae": 0.3555640143259706
+    },
+    {
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "macro_mae": 0.16661258896547748,
+      "warm_mae": 0.37229215518953385
+    },
+    {
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S0",
+      "macro_mae": 0.24042097912594912,
+      "warm_mae": 0.5310180489049163
+    },
+    {
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "macro_mae": 0.24045905133950649,
+      "warm_mae": 0.5310207194562673
+    },
+    {
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S0",
+      "macro_mae": 0.24042097912594915,
+      "warm_mae": 0.5310180489049163
+    },
+    {
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "macro_mae": 0.24045905133950662,
+      "warm_mae": 0.5310207194562672
+    },
+    {
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S0",
+      "macro_mae": 0.2941698697865538,
+      "warm_mae": 0.5468219103382331
+    },
+    {
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "macro_mae": 0.29413114011798186,
+      "warm_mae": 0.5468487284853525
+    },
+    {
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "macro_mae": 0.1656885869266258,
+      "warm_mae": 0.3271046948745101
+    },
+    {
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "macro_mae": 0.1579523276796541,
+      "warm_mae": 0.34686610481418556
+    },
+    {
+      "task": "replay",
+      "model": "M2",
+      "arm": "S0",
+      "macro_mae": 0.22141169664909902,
+      "warm_mae": 0.5038515389660951
+    },
+    {
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "macro_mae": 0.2211103792590093,
+      "warm_mae": 0.5038037205922007
+    },
+    {
+      "task": "replay",
+      "model": "M3",
+      "arm": "S0",
+      "macro_mae": 0.22141169664909902,
+      "warm_mae": 0.5038515389660951
+    },
+    {
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "macro_mae": 0.2211103792590093,
+      "warm_mae": 0.5038037205922007
+    },
+    {
+      "task": "replay",
+      "model": "M4",
+      "arm": "S0",
+      "macro_mae": 0.2853741459164827,
+      "warm_mae": 0.5286578012848914
+    },
+    {
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "macro_mae": 0.2853203428783909,
+      "warm_mae": 0.5286322054355134
+    }
+  ],
+  "findings": [
+    "Capacity improves mean MAE while warm transfer deteriorates",
+    "Global scaling is redundant",
+    "Gaussian effects remain small and inconsistent",
+    "S3 fixed 80% influence improves absolute Ridge relative to its own real-only control but remains behind V0; do not choose a new default from outer scores",
+    "No independent harvest acquired"
+  ],
+  "no_outer_hyperparameter_expansion": true,
+  "correction_needed": "Initialized predicted_scale metadata should include the allowed scale gain, while leaving all actual predictions unchanged"
+}

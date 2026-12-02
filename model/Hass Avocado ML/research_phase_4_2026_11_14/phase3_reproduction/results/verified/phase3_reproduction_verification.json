@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "exact_scientific_file_matches": {
+    "predictions.csv": true,
+    "macro.csv": true,
+    "per_barrel.csv": true,
+    "synthetic_training_rows.csv": true,
+    "calibration_cache.json": true,
+    "generation_manifests.json": true,
+    "initialization.json": true
+  },
+  "source_function_ast_unchanged_except_three_output_paths": true,
+  "source_integrity": {
+    "passed": true,
+    "historical_files_checked": 8842,
+    "accepted_changes": 3,
+    "additional_sources_checked": 1002
+  }
+}

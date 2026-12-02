@@ -1,0 +1,2 @@
+fold 0 wd 0.0001 MAE 83.51
+fold 1 wd 0.01 MAE 85.95

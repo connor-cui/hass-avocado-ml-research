@@ -1,0 +1,1685 @@
+--- before/image_detection/Image_Detection_Final.ipynb
++++ after/image_detection/Image_Detection_Final.ipynb
+@@ -96,8 +96,18 @@
+ # 2. THE ORIGINAL MASK-AND-COLOUR DETECTOR AS A REUSABLE FUNCTION
+ # ============================================================
+ def circular_hue_mean(hues):
+-    angles = np.deg2rad(np.asarray(hues, dtype=float) * 2)
+-    return (np.rad2deg(np.arctan2(np.sin(angles).mean(), np.cos(angles).mean())) % 360) / 2
++    # OpenCV uint8 H uses 0–179, representing physical angles 0–358 degrees.
++    hues = np.asarray(hues, dtype=float)
++    if (hues.size == 0 or not np.isfinite(hues).all()
++            or np.any(hues < 0) or np.any(hues >= 180)):
++        raise ValueError("Provide finite, nonempty OpenCV hue values in [0, 180).")
++    angles = np.deg2rad(hues * 2)
++    sine, cosine = np.sin(angles).mean(), np.cos(angles).mean()
++    if np.hypot(sine, cosine) < 1e-8:
++        raise ValueError("Circular mean is undefined: the hue directions cancel.")
++    mean = (np.rad2deg(np.arctan2(sine, cosine)) % 360) / 2
++    # Modulo can round a tiny negative angle to exactly 360 degrees.
++    return 0.0 if mean >= 180 else float(mean)
+ 
+ 
+ def hue_error(predicted, reference):
+@@ -105,9 +115,14 @@
+     return (np.asarray(predicted) - reference + 180) % 360 - 180
+ 
+ 
+-def measure_hue(image, square_divisor=3.5, down_shift=0.10, glare_pct=96):
+-    if image is None or image.ndim != 3 or image.shape[2] != 3:
+-        raise ValueError("Expected a BGR colour image.")
++def measure_hue(image, square_divisor=3.5, down_shift=0.10, glare_pct=96, *, return_masks=False):
++    if (not isinstance(image, np.ndarray) or image.ndim != 3 or image.shape[2] != 3
++            or image.dtype != np.uint8 or min(image.shape[:2]) == 0):
++        raise ValueError("Expected a nonempty uint8 BGR colour image.")
++    if (not np.isfinite(square_divisor) or square_divisor <= 0
++            or not np.isfinite(down_shift) or not np.isfinite(glare_pct)
++            or not 0 <= glare_pct <= 100):
++        raise ValueError("Use a positive square divisor, finite shift and glare percentile in [0, 100].")
+     height, width = image.shape[:2]
+     blurred = cv2.GaussianBlur(image, (7, 7), 0)
+     hsv_blurred = cv2.cvtColor(blurred, cv2.COLOR_BGR2HSV)
+@@ -143,9 +158,12 @@
+     if valid.sum() < 30:
+         raise ValueError("Too few valid pixels for a colour measurement.")
+     hue_opencv = circular_hue_mean(hue[valid])
+-    return dict(hue=2*hue_opencv, hue_opencv=hue_opencv, valid_pixels=int(valid.sum()),
+-                saturation=float(saturation[valid].mean()), value=float(value[valid].mean()),
+-                roi=(x1, y1, x2, y2))
++    measurement = dict(hue=2*hue_opencv, hue_opencv=hue_opencv, valid_pixels=int(valid.sum()),
++                       saturation=float(saturation[valid].mean()), value=float(value[valid].mean()),
++                       roi=(x1, y1, x2, y2))
++    if return_masks:
++        measurement.update(fruit_mask=mask.astype(bool), valid_mask=valid.copy())
++    return measurement
+ 
+ # ============================================================
+ # 3. MAKE SMALL, REPRODUCIBLE CHANGES TO TRAINING IMAGES ONLY
+--- before/model/ethylene_model_core.py
++++ after/model/ethylene_model_core.py
+@@ -89,8 +89,9 @@
+     else:
+         sol = solve_ivp(fruit_model, (0, times[-1]), y0, t_eval=times,
+                         args=(Vmax, kdiff, kclim, kEHue), method=method, rtol=rtol, atol=atol)
+-        if not sol.success:
+-            raise RuntimeError(sol.message)
++        if (not sol.success or not np.array_equal(sol.t, times)
++                or np.shape(sol.y) != (5, len(times))):
++            raise RuntimeError(f"Solver failed or returned incomplete/misaligned states: {sol.message}")
+         states = sol.y
+     if (not np.all(np.isfinite(states)) or np.min(states) < -1e-7
+             or np.max(states[1]) > 1 + 1e-7 or np.any(np.diff(states[4]) > 1e-5)
+@@ -99,6 +100,6 @@
+         raise RuntimeError("Nonphysical or nonfinite model trajectory.")
+     return states, nmol_to_ul(ethylene_efflux(states[0], kdiff))
+ 
+-CANONICAL_DEFINITION_SHA256 = '2410953c024a766bb9a968287976aa52f570e20d0cc4f7bc8c9343b011ff1e19'
++CANONICAL_DEFINITION_SHA256 = '5d5e8b00194cc56dc7329d8ded3799b39c5b53c977df1329aec2ae4048fceb88'
+ FITTED_PARAMETERS = np.array([0.17244130091368196, 0.986480123350099, 0.4559654873803424, 0.029369647942660185, 0.2544463696574489])
+ FIT_PROVENANCE = "Existing real-data fit; 25 C; days 0,3,5,7,9; 32 candidates screened, 8 starts optimized."
+--- before/scripts/setup.ps1
++++ after/scripts/setup.ps1
+@@ -1,14 +1,19 @@
+-param([string]$Python = 'python')
++param([string]$Python = 'python', [switch]$CheckOnly)
+ $ErrorActionPreference = 'Stop'
+ Set-StrictMode -Version Latest
+ $projectRoot = Split-Path -Parent $PSScriptRoot
+ $venvPython = Join-Path $projectRoot '.venv/Scripts/python.exe'
+ $savedPythonPath = $env:PYTHONPATH
++$savedBytecode = $env:PYTHONDONTWRITEBYTECODE
++$savedMatplotlib = $env:MPLCONFIGDIR
+ Push-Location $projectRoot
+ try {
+     # Prevent an inherited scratch-library path from contaminating this environment.
+     $env:PYTHONPATH = $null
++    $env:PYTHONDONTWRITEBYTECODE = '1'
++    $env:MPLCONFIGDIR = Join-Path $projectRoot 'tmp/matplotlib'
+     if (-not (Test-Path -LiteralPath $venvPython)) {
++        if ($CheckOnly) { throw 'No project .venv exists; CheckOnly never creates an environment.' }
+         & $Python --version
+         if ($LASTEXITCODE -ne 0) { throw 'Python unavailable. Pass -Python with a Python 3.11/3.12 executable.' }
+         & $Python -m venv .venv
+@@ -16,8 +21,10 @@
+     }
+     & $venvPython --version
+     if ($LASTEXITCODE -ne 0) { throw 'Virtual environment is not usable.' }
+-    & $venvPython -m pip install --disable-pip-version-check -r requirements.txt
+-    if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
++    if (-not $CheckOnly) {
++        & $venvPython -m pip install --disable-pip-version-check -r requirements.txt
++        if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
++    }
+     & $venvPython -m pip check
+     if ($LASTEXITCODE -ne 0) { throw 'Dependency compatibility check failed.' }
+     foreach ($relative in @('results/model/current', 'data/synthetic')) {
+@@ -25,8 +32,11 @@
+     }
+     & $venvPython -c 'import numpy, pandas, scipy, matplotlib, nbformat, cv2; print("All project imports passed.")'
+     if ($LASTEXITCODE -ne 0) { throw 'Import verification failed.' }
+-    Write-Host 'Setup complete. Run: .\.venv\Scripts\python.exe tests/check_model.py'
++    if ($CheckOnly) { Write-Host 'CheckOnly passed: existing dependencies usable; nothing installed.' }
++    else { Write-Host 'Setup complete. Run: .\.venv\Scripts\python.exe tests/check_model.py' }
+ } finally {
+     $env:PYTHONPATH = $savedPythonPath
++    $env:PYTHONDONTWRITEBYTECODE = $savedBytecode
++    $env:MPLCONFIGDIR = $savedMatplotlib
+     Pop-Location
+ }
+--- before/synthetic_data/gwanpua2018_ode_parameter_sampling.py
++++ after/synthetic_data/gwanpua2018_ode_parameter_sampling.py
+@@ -23,9 +23,10 @@
+ from synthetic_data.synthetic_data_io import (ROOT, COLUMNS, EMISSION, GenerationResult,
+                                convert_emission, positive_integer, TIME_ORIGINS, runtime_provenance)
+ 
+-REFERENCE_HASH = "dbdc1a070a82bd6b68c0706c70227c5737c01d7dbde2469d19c64bbf78e4219e"
+-TOMATO_HASH = "90378f7d8150020c82739eaa8c4eaa6e6ffa2b08f1cba04d942fc49859216553"
+-TOMATO_NOTEBOOK_HASH = "7c94919d72ef93d977a5e0d41cda90f42a295baffec1e9e4ddd7355c4d30d550"
++_PROVENANCE = json.loads((ROOT / "model/source_provenance.json").read_text(encoding="utf-8"))
++REFERENCE_DEFINITION_HASH = _PROVENANCE["avocado_scientific_ast_sha256"]
++TOMATO_HASH = _PROVENANCE["tomato_core_sha256"]
++TOMATO_DEFINITION_HASH = _PROVENANCE["tomato_definition_sha256"]
+ PARAMETERS_8 = ("Vmax_C2H4", "kdiff_ref", "kclim_ref", "kEsoft_ref", "kEHue_ref")
+ STATES_8 = ("C2H4", "fclim", "Esoft", "Esoft_pre", "F", "EHue", "EHue_pre", "Hue")
+ STATES_5 = ("C2H4", "fclim", "EHue", "EHue_pre", "Hue")
+@@ -41,10 +42,11 @@
+ def _reference_definitions():
+     """Select existing functions/constants only; never execute notebook fitting.
+ 
+-    File hash pins the reviewed reference. AST selection is for isolation, not
+-    a sandbox for untrusted notebooks. No equations are reconstructed here.
++    A reviewed AST fingerprint pins scientific constants/functions. Ordinary
++    notebook outputs or execution counters are not scientific model changes.
++    AST selection is for isolation, not an untrusted-code sandbox.
+     """
+-    document = json.loads(_verify_file("model/baseline/Model_Final.ipynb", REFERENCE_HASH))
++    document = json.loads((ROOT / "model/baseline/Model_Final.ipynb").read_bytes())
+     source = "\n".join(textwrap.dedent("".join(cell["source"]))
+                        for cell in document["cells"] if cell["cell_type"] == "code")
+     tree = ast.parse(source)
+@@ -59,8 +61,12 @@
+             selected.append(node)
+         elif isinstance(node, ast.FunctionDef) and node.name in functions:
+             selected.append(node)
++    definitions = ast.Module(body=selected, type_ignores=[])
++    fingerprint = hashlib.sha256(ast.dump(definitions, include_attributes=False).encode()).hexdigest()
++    if fingerprint != REFERENCE_DEFINITION_HASH:
++        raise RuntimeError("Avocado scientific definitions changed: review source fidelity and adapter parity.")
+     namespace = {"np": np}
+-    exec(compile(ast.Module(body=selected, type_ignores=[]), "Model_Final.ipynb:definitions", "exec"), namespace)
++    exec(compile(definitions, "Model_Final.ipynb:definitions", "exec"), namespace)
+     if not functions.issubset(namespace):
+         raise RuntimeError("Reference scientific definitions are incomplete.")
+     return namespace
+@@ -111,7 +117,13 @@
+             raise ValueError("Unsupported solve_ivp method.")
+         if config.model == "tomato_five_state":
+             _verify_file("model/ethylene_model_core.py", TOMATO_HASH)
+-            _verify_file("model/baseline/Synthetic_Data_Tomato.ipynb", TOMATO_NOTEBOOK_HASH)
++            document = json.loads((ROOT / "model/baseline/Synthetic_Data_Tomato.ipynb").read_bytes())
++            definitions = "\n".join("".join(cell["source"]) for cell in document["cells"]
++                                    if cell["cell_type"] == "code"
++                                    and "model-definition" in cell.get("metadata", {}).get("tags", []))
++            if (hashlib.sha256(definitions.encode()).hexdigest() != TOMATO_DEFINITION_HASH
++                    or TOMATO_DEFINITION_HASH != tomato.CANONICAL_DEFINITION_SHA256):
++                raise RuntimeError("Tomato scientific definitions changed: refresh the reviewed helper and verify parity.")
+             if config.storage_temperature_k != tomato.T or config.external_ethylene_mol_m3 != tomato.C2H4out:
+                 raise ValueError("The frozen tomato model supports only 298.15 K and external ethylene zero.")
+             if config.initial_state is not None:
+@@ -122,12 +134,17 @@
+         elif config.model == "avocado_eight_state":
+             self.reference = _reference_definitions()
+             self.parameter_names, self.state_names = PARAMETERS_8, STATES_8
+-            self.source_hash = REFERENCE_HASH
++            self.source_hash = REFERENCE_DEFINITION_HASH
+             y0 = np.asarray(config.initial_state, dtype=float)
+             if y0.shape != (8,) or not np.isfinite(y0).all() or np.any(y0 < 0) or not 0 < y0[1] < 1:
+                 raise ValueError("Supply eight finite nonnegative initial states with 0 < fclim < 1.")
+             if y0[4] < self.reference["Ffix"] or y0[7] < self.reference["Huefix"]:
+                 raise ValueError("Initial firmness/hue cannot be below the fixed avocado endpoints.")
++            # Table 2 expresses both enzyme pools as percentages. Accepting
++            # fractions with the unchanged percent-based quality coefficients
++            # would silently reduce the quality-change rate by a factor of 100.
++            if not np.allclose([y0[2] + y0[3], y0[5] + y0[6]], 100., atol=1e-8, rtol=0):
++                raise ValueError("Avocado active+precursor enzyme pools must each total 100 percent; do not pass fractions.")
+             if not config.initial_state_source.strip():
+                 raise ValueError("Document the source of the eight-state initial conditions.")
+         else:
+@@ -293,7 +310,19 @@
+                                 generation_method="bounded_ode_parameter_sampling"))
+     settings = dict(method="bounded_ode_parameter_sampling", run_id=config.run_id,
+                     model=config.model, source_sha256=adapter.source_hash, requested_times=times.tolist(),
++                    source_fingerprint_kind="avocado scientific AST" if adapter.reference else "tomato helper file",
++                    tomato_definition_sha256=TOMATO_DEFINITION_HASH if not adapter.reference else None,
+                     parameter_names=adapter.parameter_names, state_names=adapter.state_names,
++                    parameter_units=dict(zip(adapter.parameter_names,
++                        ("mol/m³", "1/day", "1/day", "1/day", "fraction") if not adapter.reference
++                        else ("mol/m³", "1/day", "1/day", "1/day", "1/day"))),
++                    state_units=dict(zip(adapter.state_names,
++                        ("mol/m³ of fruit", "fraction", "percent capacity", "percent capacity", "HSV degrees")
++                        if not adapter.reference else
++                        ("mol/m³ of fruit", "fraction", "percent capacity", "percent capacity", "N",
++                         "percent capacity", "percent capacity", "instrument hue degrees"))),
++                    time_unit="day", emission_unit="µL/kg/h", parameter_reference_temperature_k=tomato.Tref,
++                    source_unit_caveat="Eq.2 requires Vmax to scale concentration; the paper's Table 2 adds a per-day label. Equations are retained and the source-unit ambiguity is not silently resolved by changing them.",
+                     parameter_source=config.parameter_source, lower=lower, upper=upper, distributions=distributions,
+                     initial_state_source=config.initial_state_source if adapter.reference else "Protected tomato model: positive gas seed, sampled fclim_0, fixed hue/enzyme initials",
+                     storage_temperature_k=config.storage_temperature_k, external_ethylene_mol_m3=config.external_ethylene_mol_m3,
+--- before/synthetic_data/SyntheticData_Methods_Overview.ipynb
++++ after/synthetic_data/SyntheticData_Methods_Overview.ipynb
+@@ -49,7 +49,7 @@
+ [markdown]
+ ## What was excluded, and why?
+ 
+-`Image_Detection_Final.ipynb` uses HSV masks, pixel selection, a circular hue mean and the OpenCV H-to-degrees conversion. It searches measurement settings, not learned model weights. It remains unchanged. Altering photographic colors could change the target hue itself; no synthetic photographs are created here.
++`Image_Detection_Final.ipynb` uses HSV masks, pixel selection, a circular hue mean and the OpenCV H-to-degrees conversion. It searches measurement settings, not learned model weights. Its segmentation thresholds and tuning grid remain fixed; Task 3 corrects input checks and circular-hue edge cases. Altering photographic colors could change the target hue itself; no synthetic photographs are created here.
+ 
+ LSTM/attention and PINN training are deferred: no neural framework is installed in this project environment, the final experimental dataset is pending, and the existing low-dimensional ODE has no demonstrated need for a surrogate. A simulated train/test benchmark would measure solver approximation, not biological generalization.
+ 
+--- before/synthetic_data/synthetic_data_io.py
++++ after/synthetic_data/synthetic_data_io.py
+@@ -54,6 +54,11 @@
+         raise ValueError("Write destination must be a file/directory inside CODEX_EDITING.")
+     if any(part.lower() in {".venv", ".git", ".codex", ".agents"} for part in resolved.relative_to(ROOT).parts):
+         raise ValueError("Generated outputs cannot modify environments or project configuration.")
++    if resolved.is_relative_to(ROOT / "tmp/tomato_runtime"):
++        raise ValueError("Generated outputs cannot modify the preserved dependency runtime.")
++    if any((ancestor / "pyvenv.cfg").is_file()
++           for ancestor in (resolved, *resolved.parents) if ancestor.is_relative_to(ROOT)):
++        raise ValueError("Generated outputs cannot be written inside a Python environment.")
+     return resolved
+ 
+ 
+@@ -88,12 +93,14 @@
+     path = Path(path)
+     if path.suffix.lower() == ".csv":
+         # Preserve identifiers such as the string 'NA'; only empty cells are missing.
+-        table = pd.read_csv(path, keep_default_na=False, na_values=[""])
++        table = pd.read_csv(path, keep_default_na=False, na_values=[""],
++                            dtype={"Fruit": "string", "Reference": "string", "Image": "string"})
+     elif path.suffix.lower() == ".xlsx":
+         if importlib.util.find_spec("openpyxl") is None:
+             raise RuntimeError("XLSX requires openpyxl in the selected environment; use CSV instead.")
+         table = pd.read_excel(path, sheet_name=sheet_name, engine="openpyxl",
+-                              keep_default_na=False, na_values=[""])
++                              keep_default_na=False, na_values=[""],
++                              dtype={"Fruit": "string", "Reference": "string", "Image": "string"})
+     else:
+         raise ValueError("Input must be CSV or XLSX.")
+     return validate_data(table)
+@@ -107,6 +114,8 @@
+     not automatically greenhouse, storage or frozen-tissue temperatures.
+     """
+     unit = unit.replace("μ", "µ").replace("uL", "µL").strip()
++    if np.iscomplexobj(values):
++        raise ValueError("Emission rates must be real; complex parts must not be discarded.")
+     rates = np.asarray(values, dtype=float)
+     if np.isinf(rates).any() or np.any(rates[np.isfinite(rates)] < 0):
+         raise ValueError("Emission must be nonnegative or missing.")
+@@ -148,7 +157,10 @@
+         n = float(sample_size)
+         if not math.isfinite(n) or n < 2 or n != int(n):
+             raise ValueError("SE sample size must be an integer >= 2.")
+-        return value * math.sqrt(n)
++        converted = value * math.sqrt(n)
++        if not math.isfinite(converted):
++            raise ValueError("SE-to-SD conversion overflowed; check the uncertainty units and sample size.")
++        return converted
+     if kind == "none":
+         raise ValueError("An uncertainty value is present but metadata says none.")
+     raise ValueError("Unclassified reported error must not silently become SD.")
+--- before/tests/test_project_layout.py
++++ after/tests/test_project_layout.py
+@@ -19,6 +19,7 @@
+ import numpy as np
+ import pandas as pd
+ from model import ethylene_model_core as core
++from synthetic_data import gwanpua2018_ode_parameter_sampling as sampling
+ 
+ 
+ def digest(path):
+@@ -42,10 +43,10 @@
+                                    if c["cell_type"] == "code" and "model-definition" in c.get("metadata", {}).get("tags", []))
+ 
+     def test_tagged_model_definitions_identical(self):
+-        self.assertEqual(hashlib.sha256(self.definitions.encode()).hexdigest(), self.audit["definition_sha256"])
+-        self.assertEqual(core.CANONICAL_DEFINITION_SHA256, self.audit["definition_sha256"])
+-
+-    def test_scientific_functions_unchanged(self):
++        self.assertEqual(hashlib.sha256(self.definitions.encode()).hexdigest(), sampling.TOMATO_DEFINITION_HASH)
++        self.assertEqual(core.CANONICAL_DEFINITION_SHA256, sampling.TOMATO_DEFINITION_HASH)
++
++    def test_functions_outside_documented_task3_repairs_unchanged(self):
+         # Normalize only approved source locations in the adapter's literal paths.
+         inverse = {new: old for old, new in self.moves.items()}
+         class RestoreLocations(ast.NodeTransformer):
+@@ -58,6 +59,17 @@
+                     return ast.copy_location(ast.Name(id="ROOT", ctx=node.ctx), node)
+                 return node
+ 
++        # These Task 3 repairs are tested independently against equations,
++        # controlled image fixtures and malformed inputs. Preserve every other
++        # pre-repair function exactly; do not rewrite the historical audit.
++        corrected = {
++            "Synthetic_Data_Tomato.ipynb": {"simulate", "_aligned_observations", "residuals", "fit_data", "error_metrics"},
++            "Chat_Tomato_Validation.ipynb": {"fit_training", "evaluate_fold"},
++            "ethylene_model_core.py": {"simulate"},
++            "Image_Detection_Final.ipynb": {"circular_hue_mean", "measure_hue"},
++            "gwanpua2018_ode_parameter_sampling.py": {"_reference_definitions", "__init__", "generate"},
++            "synthetic_data_io.py": {"inside_project", "read_table", "convert_emission", "uncertainty_sd"},
++        }
+         for old in ["Synthetic_Data_Tomato.ipynb", "Chat_Tomato_Validation.ipynb", "Image_Detection_Final.ipynb",
+                     "ethylene_model_core.py", "gaussian_observation_noise.py", "gwanpua2018_ode_parameter_sampling.py",
+                     "synthetic_data_io.py"]:
+@@ -66,13 +78,16 @@
+             tree = RestoreLocations().visit(ast.parse(source))
+             functions = {n.name: ast.dump(n, include_attributes=False) for n in ast.walk(tree) if isinstance(n, ast.FunctionDef)}
+             with self.subTest(file=old):
+-                self.assertEqual(functions, self.audit["function_ast"][old])
+-
+-    def test_frozen_core_and_avocado_reference_byte_identical(self):
+-        for old in ["ethylene_model_core.py", "Model_Final.ipynb"]:
+-            self.assertEqual(digest(ROOT / self.moves[old]), self.audit["before_sha256"][old])
+-
+-    def test_model_detector_and_generator_numeric_constants_unchanged(self):
++                excluded = corrected.get(old, set())
++                self.assertEqual({k:v for k,v in functions.items() if k not in excluded},
++                                 {k:v for k,v in self.audit["function_ast"][old].items() if k not in excluded})
++
++    def test_reviewed_model_source_fingerprints(self):
++        # Updated source registry pins reviewed science instead of notebook PNGs.
++        self.assertEqual(digest(ROOT / 'model/ethylene_model_core.py'), sampling.TOMATO_HASH)
++        sampling._reference_definitions()
++
++    def test_configured_parameters_and_thresholds_unchanged(self):
+         for old in ["Synthetic_Data_Tomato.ipynb", "Chat_Tomato_Validation.ipynb", "Image_Detection_Final.ipynb",
+                     "gaussian_observation_noise.py", "gwanpua2018_ode_parameter_sampling.py", "synthetic_data_io.py"]:
+             before = self.audit["source_snapshots"][old]
+@@ -88,7 +103,13 @@
+                 del lines[start:end+1]
+             after = "\n".join(lines)
+             def constants(source):
+-                return Counter(repr(n.value) for n in ast.walk(ast.parse(source))
++                tree = ast.parse(source)
++                # Runtime/function repairs have independent Task 3 regressions;
++                # here retain the original configured parameters and thresholds.
++                class ModuleConfiguration(ast.NodeTransformer):
++                    def visit_FunctionDef(self, node): return None
++                tree = ModuleConfiguration().visit(tree)
++                return Counter(repr(n.value) for n in ast.walk(tree)
+                                if isinstance(n, ast.Constant) and isinstance(n.value, (int, float, complex))
+                                and not isinstance(n.value, bool))
+             with self.subTest(file=old):
+@@ -203,12 +224,21 @@
+             self.assertEqual(images, 0 if path.name == "SyntheticData_Methods_Overview.ipynb" else 2)
+             self.assertGreaterEqual(tables, 1)
+ 
+-    def test_existing_data_images_figures_not_regenerated(self):
++    def test_artifacts_outside_authorized_task3_refresh_preserved(self):
++        # Task 3 executes the detector and a fresh validation study. The latter
++        # adds failure-reason fields; neither output is a measured input.
++        # Numerical parity/metric recalculation are independently checked.
++        refreshed = {'results/image_detection/augmentation_drift_summary.csv',
++                     'results/image_detection/original_image_results.csv',
++                     'results/image_detection/tuning_scores.csv',
++                     'results/image_detection/augmentation_examples.png',
++                     'results/model/validation/model_evaluation_results.csv'}
+         with (ROOT / "results/model/restructure_moves.csv").open(encoding="utf-8", newline="") as f:
+             moves = list(csv.DictReader(f))
+         for row in moves:
+             target = ROOT / row["destination"]
+-            if target.suffix.lower() in {".csv", ".png"} and not target.name == "image_manifest.csv":
++            if (target.suffix.lower() in {".csv", ".png"} and target.name != "image_manifest.csv"
++                    and row['destination'] not in refreshed):
+                 with self.subTest(path=row["destination"]):
+                     self.assertEqual(digest(target), row["sha256_before"])
+ 
+@@ -224,8 +254,13 @@
+         with (ROOT / "results/model/validation/tomato_evaluation_checkpoint.pkl").open("rb") as f:
+             cache = pickle.load(f)
+         self.assertEqual(cache["key"], key)
++        # Preserve the historical relocation evidence separately. Task 3 changed
++        # failure handling and source identity, so current results must come from
++        # a fresh evaluation rather than relabeling the earlier checkpoint.
++        with (ROOT / "results/model/code_audit/pre_task3_evaluation_checkpoint.pkl").open("rb") as f:
++            historical = pickle.load(f)
+         for name, expected in info["unchanged_scientific_payload_sha256"].items():
+-            self.assertEqual(hashlib.sha256(pickle.dumps(cache[name])).hexdigest(), expected)
++            self.assertEqual(hashlib.sha256(pickle.dumps(historical[name])).hexdigest(), expected)
+         self.assertEqual(len(cache["fits"]), 5)
+         self.assertEqual(len(cache["recovery"]), 60)
+ 
+--- before/tests/test_synthetic_data.py
++++ after/tests/test_synthetic_data.py
+@@ -533,18 +533,14 @@
+                 read_table(self.directory / "absent.xlsx")
+ 
+     def test_protected_hashes(self):
+-        protected = {"model/baseline/Synthetic_Data_Tomato.ipynb": mechanistic.TOMATO_NOTEBOOK_HASH,
+-                     "model/baseline/Model_Final.ipynb": mechanistic.REFERENCE_HASH,
+-                     "model/ethylene_model_core.py": mechanistic.TOMATO_HASH,
+-                     "image_detection/Image_Detection_Final.ipynb": "73ea945311233d02c686f9b2922e70584e8598f96010d88d91034d75450f786e"}
+-        # Also audit historical files while this run's record exists; reusable
+-        # contract tests do not depend on retaining a temporary timing record.
+-        record_path = ROOT / "results/model/restructure_audit.json"
+-        if record_path.exists():
+-            protected.update(json.loads(record_path.read_text())["protected_after_sha256"])
+-        for name, expected in protected.items():
+-            with self.subTest(name=name):
+-                self.assertEqual(hashlib.sha256((ROOT / name).read_bytes()).hexdigest(), expected)
++        # Scientific-source checks survive ordinary notebook output refreshes.
++        # Task 2's byte hashes remain immutable historical evidence, not a ban
++        # on the later, explicitly authorized Task 3 corrections.
++        self.assertEqual(hashlib.sha256((ROOT / 'model/ethylene_model_core.py').read_bytes()).hexdigest(),
++                         mechanistic.TOMATO_HASH)
++        mechanistic.ModelAdapter(tomato_config())
++        mechanistic.ModelAdapter(avocado_config())
++        self.assertEqual(core.CANONICAL_DEFINITION_SHA256, mechanistic.TOMATO_DEFINITION_HASH)
+ 
+ 
+ if __name__ == "__main__":
+--- before/model/baseline/Model_Final.ipynb
++++ after/model/baseline/Model_Final.ipynb
+@@ -1,192 +1,149 @@
++[markdown]
++# Hass avocado reference: published equations, supplied example inputs
++
++Eight states implement Gwanpua, Qian & East (2018), Eqs. 1–11 and Table 2. This supplied single-condition example is **not a reproduction of the full published multi-treatment calibration**. Its three input arrays lack original replicate/uncertainty and digitization provenance; they remain unchanged. Constant 1 µL/L exposure approximates an input, whereas the paper used measured time-varying storage atmosphere.
++
++Task 3 corrects cell indentation and a subplot argument only. Mathematical equations and parameter constants remain unchanged. The initial positive ethylene seed, enzyme pools and 283 K reference follow the supplied implementation. The paper labels Vmax as mol/m³/day, although Eq. 2 multiplies it by dfclim/dt; dimensional consistency of the implemented equation requires an integrated concentration scale. This source ambiguity is documented rather than silently changing the equation.
++
++
+ [code]
+-    import numpy as np
+-    from scipy.integrate import solve_ivp
+-    from scipy.optimize import least_squares
+-    import matplotlib.pyplot as plt
+-
+-    # ============================================================
+-    # 1. CONSTANTS
+-    # ============================================================
+-
+-    R = 8.314
+-    Tref = 283.0
+-    rho = 956.0
+-    P_atm = 101325.0
+-
+-    # Activation energies from paper Table 2
+-    Eadiff  = 19000
+-    Eaclim  = 59000
+-    EaEsoft = 136000
+-    EaEHue  = 275000
+-
+-    # Michaelis constants from paper Table 2
+-    Km_clim  = 0.016
+-    Km_Esoft = 0.0019
+-    Km_EHue  = 0.00047
+-
+-    # Physical change constants from paper Table 2
+-    kF_ref   = 0.0045
+-    kHue_ref = 0.0021
+-
+-    # Fixed components from paper Table 2
+-    Ffix   = 5.0
+-    Huefix = 29.5
+-
+-    # Degradation constants fixed at 0 in the paper
+-    kEsoft_deg = 0.0
+-    kEHue_deg  = 0.0
+-
+-    # ============================================================
+-    # 2. INITIAL CONDITIONS (from paper)
+-    # ============================================================
+-
+-    phi_eff_0 = 2.2e-5  # nmol kg^-1 s^-1
+-
+-    fclim_0 = 0.24
+-
+-    Esoft_0 = 0.5
+-    Esoft_pre_0 = 99.5
+-
+-    F_0 = 64.3
+-
+-    EHue_0 = 1.4
+-    EHue_pre_0 = 98.6
+-
+-    Hue_0 = 109.4
+-
+-    # ============================================================
+-    # 3. ARRHENIUS TEMPERATURE SCALING AND ETHYLENE CONVERSIONS
+-    # ============================================================
+-
+-    def arrhenius_rate(kref_i, Eai, T):
+-        return kref_i * np.exp(-(Eai / R) * (1/T - 1/Tref))  # Eq. 11, adjusts each rate for temperature
+-
+-
+-    def ethylene_microliter_per_L_to_molm3(C2H4_microliter_per_L, T):
+-        return C2H4_microliter_per_L * 1e-6 * P_atm / (R * T)  # ideal gas conversion described in paper, not numbered
+-
+-
+-    def ethylene_efflux(C2H4, kdiff):
+-        return kdiff * C2H4 * 1e9 / (86400 * rho)  # Eq. 4, converts internal ethylene to measured emission
+-
+-
+-    def initial_C2H4_from_efflux(phi_eff_0, kdiff):
+-        return phi_eff_0 * 86400 * rho / (kdiff * 1e9)  # Eq. 4 rearranged, gets starting internal ethylene
+-
+-
+-    # ============================================================
+-    # 4. MODEL EQUATIONS
+-    # ============================================================
+-
+-    def fruit_model(t, y, T, C2H4out,
+-                    Vmax_C2H4, kdiff_ref, kclim_ref, kEsoft_ref, kEHue_ref):
+-
+-        C2H4, fclim, Esoft, Esoft_pre, F, EHue, EHue_pre, Hue = y
+-
+-        # Temperature-adjusted rate constants
+-        kdiff  = arrhenius_rate(kdiff_ref,  Eadiff,  T)   # Eq. 11, diffusion rate at this temperature
+-        kclim  = arrhenius_rate(kclim_ref,  Eaclim,  T)   # Eq. 11, climacteric rate at this temperature
+-        kEsoft = arrhenius_rate(kEsoft_ref, EaEsoft, T)   # Eq. 11, softening enzyme rate at this temperature
+-        kEHue  = arrhenius_rate(kEHue_ref,  EaEHue,  T)   # Eq. 11, hue enzyme rate at this temperature
+-
+-        dfclim_dt = kclim * (C2H4/(Km_clim + C2H4)) * fclim * (1 - fclim)  # Eq. 1, ethylene-driven climacteric switch
+-
+-        dC2H4_dt = Vmax_C2H4 * dfclim_dt - kdiff * (C2H4 - C2H4out)  # Eq. 2, internal ethylene balance
+-
+-        dEsoft_dt = kEsoft * Esoft_pre * (C2H4/(Km_Esoft + C2H4)) - kEsoft_deg * Esoft  # Eq. 6, active softening enzyme change
+-
+-        dEsoft_pre_dt = -kEsoft * Esoft_pre * (C2H4/(Km_Esoft + C2H4))  # Eq. 7, softening precursor gets used up
+-
+-        dF_dt = -kF_ref * Esoft * (F - Ffix)  # Eq. 5, firmness loss from softening enzyme
+-
+-        dEHue_dt = kEHue * EHue_pre * (C2H4/(Km_EHue + C2H4)) - kEHue_deg * EHue  # Eq. 9, active hue enzyme change
+-
+-        dEHue_pre_dt = -kEHue * EHue_pre * (C2H4/(Km_EHue + C2H4))  # Eq. 10, hue precursor gets used up
+-
+-        dHue_dt = -kHue_ref * EHue * (Hue - Huefix)  # Eq. 8, hue angle decreases from hue enzyme
+-
+-        return [
+-            dC2H4_dt,
+-            dfclim_dt,
+-            dEsoft_dt,
+-            dEsoft_pre_dt,
+-            dF_dt,
+-            dEHue_dt,
+-            dEHue_pre_dt,
+-            dHue_dt
+-        ]
+-
+-    # ============================================================
+-    # 5. EXPERIMENTAL DATA
+-    # ============================================================
+-
+-    t_eth = np.array([0,2,4,5,6,7,8])
+-    eth_data = np.array([0,0.03,0.45,0.50,0.52,0.42,0.10])
+-
+-    t_F = np.array([0,2,3,4,5,6,7])
+-    F_data = np.array([65,64,56,42,32,22,17])
+-
+-    t_H = np.array([0,2,3,4,5,6,7])
+-    H_data = np.array([104,93,73,70,60,57,50])
+-
+-    # ============================================================
+-    # 6. RESIDUAL FUNCTION FOR PARAMETER FITTING
+-    # ============================================================
+-
+-    def residuals(p):
+-
+-        Vmax_C2H4, kdiff_ref, kclim_ref, kEsoft_ref, kEHue_ref = p
+-
+-        T = 293.0
+-        C2H4out = ethylene_microliter_per_L_to_molm3(1.0, T)
+-
+-        kdiff = arrhenius_rate(kdiff_ref, Eadiff, T)  # Eq. 11, diffusion rate at this temperature
+-        C2H4_0 = initial_C2H4_from_efflux(phi_eff_0, kdiff)  # Eq. 4 rearranged, starting internal ethylene
+-
+-        y0 = [
+-            C2H4_0,
+-            fclim_0,
+-            Esoft_0,
+-            Esoft_pre_0,
+-            F_0,
+-            EHue_0,
+-            EHue_pre_0,
+-            Hue_0
+-        ]
+-
+-        solve = solve_ivp(
+-            fruit_model,
+-            (0,8),
+-            y0,
+-            t_eval=np.linspace(0,8,400),
+-            args=(T, C2H4out, Vmax_C2H4,kdiff_ref,kclim_ref,kEsoft_ref,kEHue_ref)
+-        )
+-
+-        phi_eff_sim = ethylene_efflux(solve.y[0], kdiff)  # Eq. 4, model ethylene emission
+-
+-        eth_sim = np.interp(t_eth, solve.t, phi_eff_sim)
+-        F_sim   = np.interp(t_F,   solve.t, solve.y[4])
+-        Hue_sim = np.interp(t_H,   solve.t, solve.y[7])
+-
+-        r_eth = (eth_sim - eth_data)/np.max(eth_data)
+-        r_F   = (F_sim   - F_data)/np.max(F_data)
+-        r_H   = (Hue_sim - H_data)/np.max(H_data)
+-
+-        return np.concatenate([r_eth,r_F,r_H])
+-
+-    # ============================================================
+-    # 7. PARAMETER OPTIMIZATION
+-    # ============================================================
+-
+-    p0 = [0.49,1.36,0.35,0.09,0.10]
+-
+-    result = least_squares(residuals,p0)
+-
+-    Vmax_C2H4,kdiff_ref,kclim_ref,kEsoft_ref,kEHue_ref = result.x
+-
+-    # ============================================================
+-    # 8. FINAL SIMULATION
+-    # ============================================================
++import numpy as np
++from scipy.integrate import solve_ivp
++from scipy.optimize import least_squares
++import matplotlib.pyplot as plt
++
++# ============================================================
++# 1. CONSTANTS
++# ============================================================
++
++R = 8.314
++Tref = 283.0
++rho = 956.0
++P_atm = 101325.0
++
++# Activation energies from paper Table 2
++Eadiff  = 19000
++Eaclim  = 59000
++EaEsoft = 136000
++EaEHue  = 275000
++
++# Michaelis constants from paper Table 2
++Km_clim  = 0.016
++Km_Esoft = 0.0019
++Km_EHue  = 0.00047
++
++# Physical change constants from paper Table 2
++kF_ref   = 0.0045
++kHue_ref = 0.0021
++
++# Fixed components from paper Table 2
++Ffix   = 5.0
++Huefix = 29.5
++
++# Degradation constants fixed at 0 in the paper
++kEsoft_deg = 0.0
++kEHue_deg  = 0.0
++
++# ============================================================
++# 2. INITIAL CONDITIONS (from paper)
++# ============================================================
++
++phi_eff_0 = 2.2e-5  # nmol kg^-1 s^-1
++
++fclim_0 = 0.24
++
++Esoft_0 = 0.5
++Esoft_pre_0 = 99.5
++
++F_0 = 64.3
++
++EHue_0 = 1.4
++EHue_pre_0 = 98.6
++
++Hue_0 = 109.4
++
++# ============================================================
++# 3. ARRHENIUS TEMPERATURE SCALING AND ETHYLENE CONVERSIONS
++# ============================================================
++
++def arrhenius_rate(kref_i, Eai, T):
++    return kref_i * np.exp(-(Eai / R) * (1/T - 1/Tref))  # Eq. 11, adjusts each rate for temperature
++
++
++def ethylene_microliter_per_L_to_molm3(C2H4_microliter_per_L, T):
++    return C2H4_microliter_per_L * 1e-6 * P_atm / (R * T)  # ideal gas conversion described in paper, not numbered
++
++
++def ethylene_efflux(C2H4, kdiff):
++    return kdiff * C2H4 * 1e9 / (86400 * rho)  # Eq. 4, converts internal ethylene to measured emission
++
++
++def initial_C2H4_from_efflux(phi_eff_0, kdiff):
++    return phi_eff_0 * 86400 * rho / (kdiff * 1e9)  # Eq. 4 rearranged, gets starting internal ethylene
++
++
++# ============================================================
++# 4. MODEL EQUATIONS
++# ============================================================
++
++def fruit_model(t, y, T, C2H4out,
++                Vmax_C2H4, kdiff_ref, kclim_ref, kEsoft_ref, kEHue_ref):
++
++    C2H4, fclim, Esoft, Esoft_pre, F, EHue, EHue_pre, Hue = y
++
++    # Temperature-adjusted rate constants
++    kdiff  = arrhenius_rate(kdiff_ref,  Eadiff,  T)   # Eq. 11, diffusion rate at this temperature
++    kclim  = arrhenius_rate(kclim_ref,  Eaclim,  T)   # Eq. 11, climacteric rate at this temperature
++    kEsoft = arrhenius_rate(kEsoft_ref, EaEsoft, T)   # Eq. 11, softening enzyme rate at this temperature
++    kEHue  = arrhenius_rate(kEHue_ref,  EaEHue,  T)   # Eq. 11, hue enzyme rate at this temperature
++
++    dfclim_dt = kclim * (C2H4/(Km_clim + C2H4)) * fclim * (1 - fclim)  # Eq. 1, ethylene-driven climacteric switch
++
++    dC2H4_dt = Vmax_C2H4 * dfclim_dt - kdiff * (C2H4 - C2H4out)  # Eq. 2, internal ethylene balance
++
++    dEsoft_dt = kEsoft * Esoft_pre * (C2H4/(Km_Esoft + C2H4)) - kEsoft_deg * Esoft  # Eq. 6, active softening enzyme change
++
++    dEsoft_pre_dt = -kEsoft * Esoft_pre * (C2H4/(Km_Esoft + C2H4))  # Eq. 7, softening precursor gets used up
++
++    dF_dt = -kF_ref * Esoft * (F - Ffix)  # Eq. 5, firmness loss from softening enzyme
++
++    dEHue_dt = kEHue * EHue_pre * (C2H4/(Km_EHue + C2H4)) - kEHue_deg * EHue  # Eq. 9, active hue enzyme change
++
++    dEHue_pre_dt = -kEHue * EHue_pre * (C2H4/(Km_EHue + C2H4))  # Eq. 10, hue precursor gets used up
++
++    dHue_dt = -kHue_ref * EHue * (Hue - Huefix)  # Eq. 8, hue angle decreases from hue enzyme
++
++    return [
++        dC2H4_dt,
++        dfclim_dt,
++        dEsoft_dt,
++        dEsoft_pre_dt,
++        dF_dt,
++        dEHue_dt,
++        dEHue_pre_dt,
++        dHue_dt
++    ]
++
++# ============================================================
++# 5. EXPERIMENTAL DATA
++# ============================================================
++
++t_eth = np.array([0,2,4,5,6,7,8])
++eth_data = np.array([0,0.03,0.45,0.50,0.52,0.42,0.10])
++
++t_F = np.array([0,2,3,4,5,6,7])
++F_data = np.array([65,64,56,42,32,22,17])
++
++t_H = np.array([0,2,3,4,5,6,7])
++H_data = np.array([104,93,73,70,60,57,50])
++
++# ============================================================
++# 6. RESIDUAL FUNCTION FOR PARAMETER FITTING
++# ============================================================
++
++def residuals(p):
++
++    Vmax_C2H4, kdiff_ref, kclim_ref, kEsoft_ref, kEHue_ref = p
+ 
+     T = 293.0
+     C2H4out = ethylene_microliter_per_L_to_molm3(1.0, T)
+@@ -210,35 +167,99 @@
+         (0,8),
+         y0,
+         t_eval=np.linspace(0,8,400),
+-        args=(T, C2H4out,
+-            Vmax_C2H4,kdiff_ref,kclim_ref,kEsoft_ref,kEHue_ref)
++        args=(T, C2H4out, Vmax_C2H4,kdiff_ref,kclim_ref,kEsoft_ref,kEHue_ref)
+     )
+ 
+     phi_eff_sim = ethylene_efflux(solve.y[0], kdiff)  # Eq. 4, model ethylene emission
+ 
+-    # ============================================================
+-    # 9. PLOTS
+-    # ============================================================
+-
+-    label_size = 13
+-
+-    plt.figure(figsize=(12,9))
+-
+-    plt.subplot(3,1,1)
+-    plt.plot(solve.t,phi_eff_sim)
+-    plt.scatter(t_eth,eth_data)
+-    plt.ylabel("Ethylene emission (nmol/kg/s)", fontsize=label_size)
+-
+-    plt.subplot(3,2)
+-    plt.plot(solve.t,solve.y[4])
+-    plt.scatter(t_F,F_data)
+-    plt.ylabel("Firmness (N)", fontsize=label_size)
+-
+-    plt.subplot(3,1,3)
+-    plt.plot(solve.t,solve.y[7])
+-    plt.scatter(t_H,H_data)
+-    plt.ylabel("Hue angle (degrees)", fontsize=label_size)
+-    plt.xlabel("Time (days)", fontsize=label_size)
+-
+-    plt.tight_layout()
+-    plt.show()+    eth_sim = np.interp(t_eth, solve.t, phi_eff_sim)
++    F_sim   = np.interp(t_F,   solve.t, solve.y[4])
++    Hue_sim = np.interp(t_H,   solve.t, solve.y[7])
++
++    r_eth = (eth_sim - eth_data)/np.max(eth_data)
++    r_F   = (F_sim   - F_data)/np.max(F_data)
++    r_H   = (Hue_sim - H_data)/np.max(H_data)
++
++    return np.concatenate([r_eth,r_F,r_H])
++
++# ============================================================
++# 7. PARAMETER OPTIMIZATION
++# ============================================================
++
++p0 = [0.49,1.36,0.35,0.09,0.10]
++
++result = least_squares(residuals,p0)
++
++Vmax_C2H4,kdiff_ref,kclim_ref,kEsoft_ref,kEHue_ref = result.x
++
++# ============================================================
++# 8. FINAL SIMULATION
++# ============================================================
++
++T = 293.0
++C2H4out = ethylene_microliter_per_L_to_molm3(1.0, T)
++
++kdiff = arrhenius_rate(kdiff_ref, Eadiff, T)  # Eq. 11, diffusion rate at this temperature
++C2H4_0 = initial_C2H4_from_efflux(phi_eff_0, kdiff)  # Eq. 4 rearranged, starting internal ethylene
++
++y0 = [
++    C2H4_0,
++    fclim_0,
++    Esoft_0,
++    Esoft_pre_0,
++    F_0,
++    EHue_0,
++    EHue_pre_0,
++    Hue_0
++]
++
++solve = solve_ivp(
++    fruit_model,
++    (0,8),
++    y0,
++    t_eval=np.linspace(0,8,400),
++    args=(T, C2H4out,
++        Vmax_C2H4,kdiff_ref,kclim_ref,kEsoft_ref,kEHue_ref)
++)
++
++phi_eff_sim = ethylene_efflux(solve.y[0], kdiff)  # Eq. 4, model ethylene emission
++
++# ============================================================
++# 9. PLOTS
++# ============================================================
++
++label_size = 13
++
++plt.figure(figsize=(12,9))
++
++plt.subplot(3,1,1)
++plt.plot(solve.t,phi_eff_sim)
++plt.scatter(t_eth,eth_data)
++plt.ylabel("Ethylene emission (nmol/kg/s)", fontsize=label_size)
++
++plt.subplot(3,1,2)
++plt.plot(solve.t,solve.y[4])
++plt.scatter(t_F,F_data)
++plt.ylabel("Firmness (N)", fontsize=label_size)
++
++plt.subplot(3,1,3)
++plt.plot(solve.t,solve.y[7])
++plt.scatter(t_H,H_data)
++plt.ylabel("Hue angle (degrees)", fontsize=label_size)
++plt.xlabel("Time (days)", fontsize=label_size)
++
++plt.tight_layout()
++plt.show()
++
++[code]
++# Report this supplied example transparently; it is not the full paper calibration.
++parameter_names = ["Vmax_C2H4", "kdiff_ref", "kclim_ref", "kEsoft_ref", "kEHue_ref"]
++print("Supplied-example optimizer success:", result.success, result.message)
++print("Supplied-example fitted parameters:", dict(zip(parameter_names, result.x.tolist())))
++print("Simulated temperature (K):", T, "; reference temperature (K):", Tref)
++print("Observable is Eq. 4 ethylene efflux (nmol/kg/s), not internal concentration.")
++print("Input arrays are retained supplied examples; full multi-treatment published-fit reproduction is not established.")
++if not result.success or not np.isfinite(result.x).all() or np.any(result.x <= 0):
++    raise RuntimeError("The supplied example did not yield a converged positive-rate fit.")
++if not solve.success or not np.isfinite(solve.y).all():
++    raise RuntimeError("The supplied example simulation failed.")
+--- before/model/baseline/Synthetic_Data_Tomato.ipynb
++++ after/model/baseline/Synthetic_Data_Tomato.ipynb
+@@ -1,7 +1,7 @@
+ [markdown]
+ # Mechanistic Modeling of Ethylene-Driven Cherry-Tomato Ripening
+ 
+-This notebook transfers the five-state Gwanpua Hass-avocado mechanism to cherry tomato. It predicts gas release (ethylene) and image colour (hue) from only five measured days. Some avocado parameters remain fixed assumptions. **Calibration** means fitting parameters to the observations; a close calibration fit is not proof of prediction on new fruit.
++This notebook adapts the ethylene–hue branch of Gwanpua’s eight-state Hass-avocado model to cherry tomato. It keeps five states and omits the separate firmness branch, for which no tomato measurements were supplied. It predicts gas release (ethylene) and image colour (hue) from only five measured days. Some avocado parameters remain fixed assumptions. **Calibration** means fitting parameters to the observations; a close calibration fit is not proof of prediction on new fruit.
+ 
+ ```text
+ Real tomato measurements + avocado mechanistic skeleton
+@@ -70,7 +70,7 @@
+ [markdown]
+ ## 3. Constants and assumptions
+ 
+-Physical constants handle units. Table 2 supplies the fixed avocado terms listed below; they are **transferred assumptions**, not established tomato constants. Density is a cultivar proxy, zero external gas is a control-air approximation, and zero terminal hue is an HSV endpoint assumption. The positive gas seed starts autocatalysis; the sources do not establish a tomato detection limit. Enzyme values describe assumed active/inactive capacity, not measured enzymes.
++Physical constants handle units. Table 2 supplies the fixed avocado terms listed below; they are **transferred assumptions**, not established tomato constants. Density is a cultivar proxy, zero external gas is a control-air approximation, and zero terminal hue is an HSV endpoint assumption. Gas-volume reporting assumes 25°C and 101325 Pa; the legacy equations retain R = 8.314. The positive gas seed starts autocatalysis; the sources do not establish a tomato detection limit. Enzyme values describe assumed active/inactive capacity, not measured enzymes.
+ 
+ [code]
+ # Physical constants.
+@@ -144,7 +144,7 @@
+ [markdown]
+ ## 6. One simulation function
+ 
+-A parameter vector and requested times produce all five states and emitted ethylene. The initial hue and enzyme capacity stay fixed. LSODA checks solver success, finite values, nonnegative states, conservation and a decreasing hue that stays within its intended range. The supported experiment is 25°C control fruit over days 0–9.
++A parameter vector and requested times produce all five states and emitted ethylene. The initial hue and enzyme capacity stay fixed. LSODA integrates the equations. Our wrapper checks solver success, returned time/array alignment, finite states, physical bounds within numerical tolerance, enzyme conservation and decreasing hue. The supported experiment is 25°C control fruit over days 0–9.
+ 
+ [code]
+ def simulate(p, times, rtol=RTOL, atol=ATOL, method="LSODA"):
+@@ -166,8 +166,9 @@
+     else:
+         sol = solve_ivp(fruit_model, (0, times[-1]), y0, t_eval=times,
+                         args=(Vmax, kdiff, kclim, kEHue), method=method, rtol=rtol, atol=atol)
+-        if not sol.success:
+-            raise RuntimeError(sol.message)
++        if (not sol.success or not np.array_equal(sol.t, times)
++                or np.shape(sol.y) != (5, len(times))):
++            raise RuntimeError(f"Solver failed or returned incomplete/misaligned states: {sol.message}")
+         states = sol.y
+     if (not np.all(np.isfinite(states)) or np.min(states) < -1e-7
+             or np.max(states[1]) > 1 + 1e-7 or np.any(np.diff(states[4]) > 1e-5)
+@@ -182,7 +183,22 @@
+ The normalized joint least-squares objective balances ethylene and hue using maxima from the training data only; it is inspired by Gwanpua calibration, not a reconstruction of OptiPa weights. Screening tries 32 cheap candidates before optimizing 8. Every candidate is scored at the supplied training times. **Identifiability** asks whether different parameter values can produce almost the same observations; near-best ranges are only a lightweight diagnostic.
+ 
+ [code]
++def _aligned_observations(times, eth, hue):
++    """Reject mismatched data instead of letting NumPy silently broadcast it."""
++    if any(np.iscomplexobj(value) for value in (times, eth, hue)):
++        raise ValueError("Observation times and responses must be real numbers.")
++    times, eth, hue = (np.asarray(value, dtype=float) for value in (times, eth, hue))
++    if (times.ndim != 1 or len(times) == 0 or eth.shape != times.shape or hue.shape != times.shape
++            or not np.isfinite(np.r_[times, eth, hue]).all()):
++        raise ValueError("Times, ethylene and hue must be nonempty aligned finite 1-D arrays.")
++    if (times[0] < 0 or times[-1] > t_obs[-1] or np.any(np.diff(times) <= 0)
++            or np.any(eth < 0) or np.any(hue < 0) or np.any(hue >= 360)):
++        raise ValueError("Use increasing days within 0–9, nonnegative emission and HSV hue in [0, 360).")
++    return times, eth, hue
++
++
+ def residuals(q, times, eth, hue):
++    times, eth, hue = _aligned_observations(times, eth, hue)
+     scales = np.array([max(np.max(np.abs(eth)),1e-12),max(np.max(np.abs(hue)),1e-12)])
+     try:
+         states,emission = simulate(unpack_parameters(q),times)
+@@ -209,6 +225,7 @@
+ 
+ def fit_data(times, eth, hue, n_starts=N_OPTIMIZER_STARTS, seed=RANDOM_SEED, candidates=None):
+     # All screening, normalization and selection use this dataset only.
++    times, eth, hue = _aligned_observations(times, eth, hue)
+     candidates = parameter_candidates(seed) if candidates is None else candidates
+     selected,screen_costs = screen_candidates(times,eth,hue,candidates,n_starts)
+     records,successful = [],[]
+@@ -243,7 +260,13 @@
+ 
+ 
+ def error_metrics(observed,predicted):
+-    residual = np.asarray(observed)-np.asarray(predicted)
++    if np.iscomplexobj(observed) or np.iscomplexobj(predicted):
++        raise ValueError("Metrics require real observations and predictions.")
++    observed, predicted = np.asarray(observed, dtype=float), np.asarray(predicted, dtype=float)
++    if (observed.ndim != 1 or observed.size == 0 or observed.shape != predicted.shape
++            or not np.isfinite(observed).all() or not np.isfinite(predicted).all()):
++        raise ValueError("Metrics require aligned nonempty finite 1-D arrays.")
++    residual = observed-predicted
+     return dict(RMSE=float(np.sqrt(np.mean(residual**2))),MAE=float(np.mean(np.abs(residual))))
+ 
+ [markdown]
+@@ -371,7 +394,7 @@
+ [markdown]
+ ## 14. Save current outputs and provenance
+ 
+-Existing CSVs are updated in their current locations. Each synthetic trajectory retains its parameter vector and common calibration group. The evaluation notebook verifies a hash of the shared definitions before using saved fitted parameters, and checks parity against the saved fitted trajectory.
++Current model tables are saved in `data/synthetic/`, figures and sensitivity in `results/model/`, and run metadata in `results/model/current/`. These are model/diagnostic tables; the reusable production generators separately enforce the eight-column experimental-table contract. Each synthetic trajectory retains its parameter vector and common calibration group. The evaluation notebook verifies a hash of the shared definitions before using saved fitted parameters, and checks parity against the saved fitted trajectory.
+ 
+ [code]
+ # Resolve project paths when launched from the project or a notebook subfolder.
+--- before/model/validation/Chat_Tomato_Validation.ipynb
++++ after/model/validation/Chat_Tomato_Validation.ipynb
+@@ -72,7 +72,7 @@
+ 
+ Each training subset generates the same literature-centered candidate design, screens it using training values only, then selects the smallest training objective. Repeated identical training subsets are cached. The baseline joins neighboring training values with straight lines, or extends the last two points for future days; negative ethylene is clipped to zero.
+ 
+-A local checkpoint in `tmp/` preserves completed deterministic fits after interruptions. It is reused only when the model definitions, evaluation code, saved run settings and library versions match; it never changes the training data or fit-selection rule.
++A local checkpoint at `results/model/validation/tomato_evaluation_checkpoint.pkl` preserves completed deterministic fits after interruptions. It is reused only when the model definitions, evaluation code, saved run settings and library versions match; it never changes the training data or fit-selection rule.
+ 
+ [code]
+ # Resume only results with identical model, evaluation code and library versions.
+@@ -99,7 +99,12 @@
+ def fit_training(indices):
+     key=tuple(indices)
+     if key not in fit_cache:
+-        fit_cache[key]=fit_data(t_obs[list(key)],ethylene_obs[list(key)],hue_obs[list(key)],seed=RANDOM_SEED)
++        try:
++            fit_cache[key]=fit_data(t_obs[list(key)],ethylene_obs[list(key)],hue_obs[list(key)],seed=RANDOM_SEED)
++        except (RuntimeError, FloatingPointError, OverflowError) as error:
++            # Retain numerical failures; invalid input/programming errors still propagate.
++            diagnostics=pd.DataFrame([dict(converged=False,cost=np.inf,message=str(error))])
++            fit_cache[key]=(None,diagnostics,pd.DataFrame())
+         save_checkpoint()
+     return fit_cache[key]
+ 
+@@ -110,15 +115,23 @@
+ def evaluate_fold(indices,test_index,kind):
+     fit,diagnostics,_=fit_training(indices)
+     record=dict(section=kind,day=float(t_obs[test_index]),training_days=",".join(str(int(t_obs[i])) for i in indices),
+-        status="failed",predicted_ethylene=np.nan,predicted_hue=np.nan,training_objective=np.nan)
++        status="failed",predicted_ethylene=np.nan,predicted_hue=np.nan,training_objective=np.nan,
++        weak_identifiability=np.nan,at_bound=np.nan,failure_reason="")
+     if fit is not None:
+-        parameters=model["unpack_parameters"](fit.x)
+-        state,emission=simulate(parameters,np.array([t_obs[test_index]]))
+-        ranges,weak=parameter_stability(diagnostics)
+-        record.update(status="ok",predicted_ethylene=float(emission[0]),predicted_hue=float(state[4,0]),
+-            training_objective=float(fit.cost),weak_identifiability=weak,
+-            at_bound=bool(np.any(np.minimum(fit.x-model["lower"],model["upper"]-fit.x)<1e-3)),
+-            **dict(zip(PARAMETER_NAMES,parameters)))
++        record["training_objective"]=float(fit.cost)
++        try:
++            parameters=model["unpack_parameters"](fit.x)
++            state,emission=simulate(parameters,np.array([t_obs[test_index]]))
++            ranges,weak=parameter_stability(diagnostics)
++            record.update(status="ok",predicted_ethylene=float(emission[0]),predicted_hue=float(state[4,0]),
++                weak_identifiability=weak,
++                at_bound=bool(np.any(np.minimum(fit.x-model["lower"],model["upper"]-fit.x)<1e-3)),
++                **dict(zip(PARAMETER_NAMES,parameters)))
++        except (RuntimeError, FloatingPointError, OverflowError) as error:
++            record["failure_reason"]="Prediction failed: "+str(error)
++    else:
++        messages=diagnostics.get("message",pd.Series(dtype=str))
++        record["failure_reason"]=str(messages.iloc[-1]) if len(messages) else "No converged training fit."
+     # Reveal targets only after all fitting/selection has finished.
+     record.update(observed_ethylene=float(ethylene_obs[test_index]),observed_hue=float(hue_obs[test_index]),
+         baseline_ethylene=baseline_predict(t_obs[indices],ethylene_obs[indices],t_obs[test_index]))
+@@ -126,6 +139,7 @@
+     record["hue_residual"]=record["observed_hue"]-record["predicted_hue"]
+     record["absolute_error"]=abs(record["ethylene_residual"])
+     return record
++
+ 
+ [markdown]
+ ## 4. Anchored leave-one-time-point-out reconstruction
+@@ -229,21 +243,31 @@
+         clipped=int((noisy<0).sum()); noisy=np.maximum(noisy,0)
+         candidate_set=model["parameter_candidates"](seed)
+         assert not any(np.allclose(model["unpack_parameters"](q),p_fit,rtol=1e-8,atol=1e-10) for q in candidate_set)
+-        recovered,diagnostics,_=fit_data(t_obs,noisy[0],noisy[1],n_starts=4,seed=seed,candidates=candidate_set)
++        failure_reason=""
++        try:
++            recovered,diagnostics,_=fit_data(t_obs,noisy[0],noisy[1],n_starts=4,seed=seed,candidates=candidate_set)
++        except (RuntimeError, FloatingPointError, OverflowError) as error:
++            recovered=None
++            diagnostics=pd.DataFrame({"converged":[False]})
++            failure_reason="Fitting failed: "+str(error)
+         record=dict(section="synthetic_recovery",noise_level=noise_level,replicate=replicate,seed=seed,
+-            status="failed",clipped_observations=clipped,successful_starts=int(diagnostics.converged.sum()))
++            status="failed",objective=np.nan,failure_reason=failure_reason,
++            clipped_observations=clipped,successful_starts=int(diagnostics.converged.sum()))
+         record.update({name: np.nan for name in PARAMETER_NAMES + [p + '_relative_error' for p in PARAMETER_NAMES] + ['normalized_output_rmse','ethylene_output_rmse','hue_output_rmse']})
+         if recovered is not None:
+-            parameters=model["unpack_parameters"](recovered.x)
+-            state,emission=simulate(parameters,t_dense)
+-            outputs=np.vstack([emission,state[4]])
+-            record.update(status="ok",objective=float(recovered.cost),
+-                ethylene_output_rmse=float(np.sqrt(np.mean((outputs[0]-truth_dense[0])**2))),
+-                hue_output_rmse=float(np.sqrt(np.mean((outputs[1]-truth_dense[1])**2))),
+-                normalized_output_rmse=float(np.sqrt(np.mean(((outputs-truth_dense)/truth_dense.max(axis=1)[:,None])**2))))
+-            for name,value,true in zip(PARAMETER_NAMES,parameters,p_fit):
+-                record[name]=float(value)
+-                record[name+"_relative_error"]=float((value-true)/true)
++            try:
++                parameters=model["unpack_parameters"](recovered.x)
++                state,emission=simulate(parameters,t_dense)
++                outputs=np.vstack([emission,state[4]])
++                record.update(status="ok",objective=float(recovered.cost),
++                    ethylene_output_rmse=float(np.sqrt(np.mean((outputs[0]-truth_dense[0])**2))),
++                    hue_output_rmse=float(np.sqrt(np.mean((outputs[1]-truth_dense[1])**2))),
++                    normalized_output_rmse=float(np.sqrt(np.mean(((outputs-truth_dense)/truth_dense.max(axis=1)[:,None])**2))))
++                for name,value,true in zip(PARAMETER_NAMES,parameters,p_fit):
++                    record[name]=float(value)
++                    record[name+"_relative_error"]=float((value-true)/true)
++            except (RuntimeError, FloatingPointError, OverflowError) as error:
++                record.update(status="failed",failure_reason="Prediction failed: "+str(error))
+         recovery_records.append(record)
+         checkpoint["recovery"][seed]=record
+         save_checkpoint()
+--- before/model/validation/review/original_supplied_code.py
++++ after/model/validation/review/original_supplied_code.py
+@@ -1,3 +1,11 @@
++# Task 3: retain this historical source for provenance, not current execution.
++# The original body below is unchanged. It contains old output paths/assumptions.
++if __name__ == "__main__":
++    print("Archived historical source. Run model/baseline/Synthetic_Data_Tomato.ipynb with scripts/run_notebooks.py. No historical outputs were generated.")
++    raise SystemExit(0)
++else:
++    raise ImportError("Historical review source is not a library. Import model.ethylene_model_core for the current model.")
++
+ import numpy as np
+ import pandas as pd
+ from scipy.integrate import solve_ivp
+--- before/model/validation/review/synthetic_tomato.py
++++ after/model/validation/review/synthetic_tomato.py
+@@ -3,6 +3,15 @@
+ Run this file or the self-contained Synthetic_Data_Tomato.ipynb.
+ Outputs: output/tomato/. See Tomato_Model_Review.md for assumptions and sources.
+ """
++
++# Task 3: retain this historical source for provenance, not current execution.
++# The original body below is unchanged. It contains old output paths/assumptions.
++if __name__ == "__main__":
++    print("Archived historical source. Run model/baseline/Synthetic_Data_Tomato.ipynb with scripts/run_notebooks.py. No historical outputs were generated.")
++    raise SystemExit(0)
++else:
++    raise ImportError("Historical review source is not a library. Import model.ethylene_model_core for the current model.")
++
+ # %% Imports and configuration
+ from pathlib import Path
+ import json
+--- /dev/null
++++ tests/test_scientific_audit.py
+@@ -0,0 +1,527 @@
++"""Independent scientific checks and regressions for Task 3 repairs.
++
++Fixtures are mathematical/color examples, never new tomato measurements.
++"""
++import ast
++from dataclasses import replace
++import json
++import math
++from pathlib import Path
++import sys
++from types import SimpleNamespace
++import unittest
++from unittest.mock import patch
++import subprocess
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT))
++import cv2
++import numpy as np
++import pandas as pd
++from scipy.integrate import solve_ivp, quad
++from model import ethylene_model_core as core
++from synthetic_data import gaussian_observation_noise as noise
++from synthetic_data import gwanpua2018_ode_parameter_sampling as sampling
++from synthetic_data import synthetic_data_io as io
++
++
++def detector_functions():
++    doc = json.loads((ROOT / 'image_detection/Image_Detection_Final.ipynb').read_text(encoding='utf-8'))
++    source = '\n'.join(''.join(c['source']) for c in doc['cells'] if c['cell_type'] == 'code')
++    tree = ast.parse(source)
++    scope = {'np': np, 'cv2': cv2}
++    exec(compile(ast.Module(body=[n for n in tree.body if isinstance(n, ast.FunctionDef)], type_ignores=[]),
++                 'detector scientific tests', 'exec'), scope)
++    return scope
++
++
++def noise_fixture(value=10., sigma=2.):
++    data = pd.DataFrame([['001', 0., np.nan, value, 25., sigma, '001', None]], columns=io.COLUMNS)
++    meta = pd.DataFrame([dict(source_record_id='fixture', study_id='unit-test', group_id='fixture',
++        leakage_group='fixture', cultivar='unknown', genotype='unknown', treatment='fixture',
++        time_origin='unknown', temperature_role='fruit_storage', partition='train',
++        source_status='measured', image_match_level='none', error_kind='SD')])
++    return data, meta
++
++
++def authoritative_definitions():
++    doc=json.loads((ROOT/'model/baseline/Synthetic_Data_Tomato.ipynb').read_text(encoding='utf-8'))
++    source='\n'.join(''.join(c['source']) for c in doc['cells'] if c['cell_type']=='code'
++                     and 'model-definition' in c.get('metadata',{}).get('tags',[]))
++    scope={};exec(compile(source,'authoritative public-interface tests','exec'),scope)
++    return scope
++
++
++def historical_equation_fixture(name):
++    """Load definitions/initial constants only, never legacy fits or exports."""
++    path=ROOT/'model/validation/review'/name;tree=ast.parse(path.read_text(encoding='utf-8'))
++    selected=[]
++    for node in tree.body:
++        if isinstance(node,ast.Assign) and any(isinstance(n,ast.Name) and n.id=='fit'
++                                               for target in node.targets for n in ast.walk(target)):
++            break
++        if isinstance(node,(ast.Import,ast.ImportFrom,ast.FunctionDef,ast.Assign)):
++            selected.append(node)
++    scope={'__name__':'historical_unit_fixture'}
++    exec(compile(ast.Module(body=selected,type_ignores=[]),'historical definitions only','exec'),scope)
++    return scope
++
++
++class IndependentEquationTests(unittest.TestCase):
++    def test_integrated_ethylene_balance_and_climacteric_logit_identity(self):
++        # Independent integral constraints from Eqs. 1-2 over an entire fitted
++        # trajectory catch sign/scaling errors that isolated derivatives miss.
++        from scipy.integrate import simpson
++        times=np.linspace(0,9,4001)
++        states,_=core.simulate(core.FITTED_PARAMETERS,times,rtol=1e-10,atol=1e-12)
++        c,f=states[:2];kd,kc,_=core.effective_rates(core.FITTED_PARAMETERS)
++        balance=c[-1]-c[0]-core.FITTED_PARAMETERS[0]*(f[-1]-f[0])+kd*simpson(c-core.C2H4out,x=times)
++        self.assertLess(abs(balance),1e-8)
++        change=math.log(f[-1]/(1-f[-1]))-math.log(f[0]/(1-f[0]))
++        self.assertAlmostEqual(change,kc*simpson(c/(core.Km_clim+c),x=times),places=7)
++
++    def test_archived_four_state_reduction_matches_five_state_equations(self):
++        historical=historical_equation_fixture('synthetic_tomato.py')
++        p=core.FITTED_PARAMETERS.copy();effective=core.effective_rates(p)
++        reduced=np.r_[p[0],effective,p[-1]]
++        times=np.array([0.,1.,3.,5.,7.,9.])
++        states,outputs=historical['simulate'](historical['pack'](reduced),times,rtol=1e-10,atol=1e-12)
++        canonical,emission=core.simulate(p,times,rtol=1e-10,atol=1e-12)
++        np.testing.assert_allclose(states[[0,1,3]],canonical[[0,1,4]],rtol=5e-7,atol=5e-7)
++        np.testing.assert_allclose(100*states[2],canonical[2],rtol=5e-7,atol=5e-7)
++        np.testing.assert_allclose(outputs[:,0],emission,rtol=5e-7,atol=5e-7)
++
++    def test_original_supplied_five_state_derivative_matches_current_equations(self):
++        historical=historical_equation_fixture('original_supplied_code.py')
++        y=np.array([.003,.24,12.,88.,45.]);p=core.FITTED_PARAMETERS
++        expected=core.fruit_model(0.,y,p[0],*core.effective_rates(p))
++        actual=historical['fruit_model'](0.,y,core.T,0.,*p[:4])
++        np.testing.assert_allclose(actual,expected,rtol=2e-15,atol=1e-15)
++    def test_metrics_reject_broadcasting_empty_and_missing_arrays(self):
++        scope=authoritative_definitions()
++        for observed,predicted in [([1.,2.],[[1.],[2.]]),([],[]),([1.,np.nan],[1.,2.]),([1.],[1.,2.])]:
++            with self.subTest(observed=observed),self.assertRaises(ValueError):
++                scope['error_metrics'](observed,predicted)
++        self.assertEqual(scope['error_metrics']([1.,3.],[2.,2.]),dict(RMSE=1.,MAE=1.))
++
++    def test_fit_and_residuals_reject_misaligned_observations_before_optimization(self):
++        scope=authoritative_definitions();q=scope['pack_parameters'](scope['AVOCADO_START'])
++        for times,eth,hue in [([0.,3.],[1.],[65.38]),([0.,np.nan],[0.,1.],[65.38,50.]),
++                              ([3.,0.],[1.,0.],[50.,65.38]),([0.,3.],[0.,-1.],[65.38,50.])]:
++            with self.subTest(times=times),self.assertRaises(ValueError):
++                scope['residuals'](q,times,eth,hue)
++            with self.assertRaises(ValueError):scope['fit_data'](times,eth,hue)
++
++    def test_closed_form_eight_state_constant_ethylene_limit(self):
++        # Independent analytic solution, with production set to zero ONLY in
++        # this mathematical fixture. This does not change production bounds.
++        ref=sampling._reference_definitions(); times=np.linspace(0,4,25)
++        C,f0,Es0,Ps0,F0,Eh0,Ph0,H0=.003,.24,.5,99.5,64.3,1.4,98.6,109.4
++        initial=[C,f0,Es0,Ps0,F0,Eh0,Ph0,H0]
++        for T in [278.15,293.15]:
++            rates=[k*math.exp(-ea/8.314*(1/T-1/283.)) for k,ea in
++                   zip([1.36,.35,.09,.1],[19000.,59000.,136000.,275000.])]
++            _,kc,ks,kh=rates
++            growth=kc*C/(.016+C); a_s=ks*C/(.0019+C); a_h=kh*C/(.00047+C)
++            Ps=Ps0*np.exp(-a_s*times); Ph=Ph0*np.exp(-a_h*times)
++            integral_s=(Es0+Ps0)*times+Ps0*np.expm1(-a_s*times)/a_s
++            integral_h=(Eh0+Ph0)*times+Ph0*np.expm1(-a_h*times)/a_h
++            expected=np.array([np.full_like(times,C),1/(1+(1-f0)/f0*np.exp(-growth*times)),
++                Es0+Ps0-Ps,Ps,5+(F0-5)*np.exp(-.0045*integral_s),
++                Eh0+Ph0-Ph,Ph,29.5+(H0-29.5)*np.exp(-.0021*integral_h)])
++            actual=solve_ivp(ref['fruit_model'],(0,4),initial,t_eval=times,
++                args=(T,C,0.,1.36,.35,.09,.1),method='DOP853',rtol=1e-11,atol=1e-13)
++            self.assertTrue(actual.success)
++            np.testing.assert_allclose(actual.y,expected,rtol=2e-9,atol=2e-9)
++
++    def test_closed_form_five_state_no_production_limit(self):
++        times=np.linspace(0,4,17);C0,f0,E0,P0,H0=.003,.24,1.4,98.6,65.38
++        kd,kc,ke=2.,.35,.1
++        C=C0*np.exp(-kd*times)
++        f=1/(1+(1-f0)/f0*np.exp(-kc/kd*np.log((.016+C0)/(.016+C))))
++        def precursor(t):
++            return P0*math.exp(-ke/kd*math.log((.00047+C0)/(.00047+C0*math.exp(-kd*t))))
++        precursor_values=np.array([precursor(t) for t in times])
++        H=np.array([H0*math.exp(-.0021*quad(lambda s:E0+P0-precursor(s),0,t,
++                                          epsabs=1e-11,epsrel=1e-11)[0]) for t in times])
++        expected=np.vstack([C,f,E0+P0-precursor_values,precursor_values,H])
++        actual=solve_ivp(core.fruit_model,(0,4),[C0,f0,E0,P0,H0],t_eval=times,
++                         args=(0.,kd,kc,ke),method='DOP853',rtol=1e-11,atol=1e-13)
++        self.assertTrue(actual.success)
++        np.testing.assert_allclose(actual.y,expected,rtol=3e-9,atol=3e-9)
++
++    def test_degradation_terms_and_fixed_quality_endpoints(self):
++        ref=sampling._reference_definitions()
++        ref['kEsoft_deg']=.02;ref['kEHue_deg']=.03  # controlled equation test only
++        y=[.003,.24,10.,90.,5.,12.,88.,29.5]
++        derivative=ref['fruit_model'](0,y,293.15,0.,.49,1.36,.35,.09,.1)
++        self.assertAlmostEqual(derivative[2]+derivative[3],-.02*10.)
++        self.assertAlmostEqual(derivative[5]+derivative[6],-.03*12.)
++        self.assertEqual(derivative[4],0.);self.assertEqual(derivative[7],0.)
++
++    def test_five_state_derivative_from_paper_equations(self):
++        # Eqs. 1,2,8,9,10,11; scalar math, not another call to the implementation.
++        y = [.003, .32, 12., 88., 41.]
++        p = [.4, 1.2, .3, .07, .32]
++        kd, kc, ke = [p[j] * math.exp(-ea/8.314*(1/298.15-1/283.))
++                      for j, ea in zip([1, 2, 3], [19000., 59000., 275000.])]
++        C, f, E, precursor, hue = y
++        df = kc*C/(.016+C)*f*(1-f)
++        activation = ke*precursor*C/(.00047+C)
++        expected = [.4*df-kd*C, df, activation, -activation, -.0021*E*hue]
++        np.testing.assert_allclose(core.fruit_model(0., y, p[0], kd, kc, ke), expected, rtol=2e-15)
++
++    def test_eight_state_derivative_and_temperature_from_paper(self):
++        ref = sampling._reference_definitions()
++        y = [.003, .32, 10., 90., 45., 12., 88., 70.]
++        p = [.49, 1.36, .35, .09, .10]
++        for T in [278.15, 283., 293.15, 298.15]:
++            rates = [p[j]*math.exp(-ea/8.314*(1/T-1/283.))
++                     for j, ea in zip([1, 2, 3, 4], [19000., 59000., 136000., 275000.])]
++            kd, kc, ks, kh = rates; C, f, Es, Ps, F, Eh, Ph, H = y
++            df = kc*C/(.016+C)*f*(1-f)
++            a_s = ks*Ps*C/(.0019+C); a_h = kh*Ph*C/(.00047+C)
++            expected = [.49*df+kd*(.001-C), df, a_s, -a_s, -.0045*Es*(F-5.),
++                        a_h, -a_h, -.0021*Eh*(H-29.5)]
++            with self.subTest(temperature=T):
++                np.testing.assert_allclose(ref['fruit_model'](0., y, T, .001, *p), expected, rtol=3e-15)
++
++    def test_efflux_is_not_internal_concentration_or_net_storage_exchange(self):
++        ref = sampling._reference_definitions(); C, kd = .003, 2.
++        expected = 2.*.003*1e9/(86400.*956.)
++        self.assertAlmostEqual(ref['ethylene_efflux'](C, kd), expected, places=14)
++        self.assertNotAlmostEqual(expected, C)
++        self.assertAlmostEqual(ref['initial_C2H4_from_efflux'](expected, kd), C, places=15)
++        # Storage external ethylene belongs in Eq.2; Eq.4 uses a near-empty measurement jar.
++        y = [C, .32, .5, 99.5, 64.3, 1.4, 98.6, 109.4]
++        a = np.asarray(ref['fruit_model'](0., y, 293.15, 0., .49, 1.36, .35, .09, .1))
++        b = np.asarray(ref['fruit_model'](0., y, 293.15, .001, .49, 1.36, .35, .09, .1))
++        self.assertGreater(b[0], a[0]); np.testing.assert_array_equal(a[1:], b[1:])
++
++    def test_ideal_gas_conversion_independent_of_storage_temperature(self):
++        for T, P in [(273.15, 101325.), (298.15, 90000.)]:
++            # 1 nmol -> 1e-9 mol; m3 -> 1e9 microliters; seconds -> hours.
++            expected = 1e-9*8.314462618*T/P*1e9*3600
++            self.assertAlmostEqual(float(io.convert_emission(1., 'nmol/kg/s',
++                gas_temperature_k=T, gas_pressure_pa=P)), expected, places=12)
++
++    def test_incomplete_successful_solver_is_rejected(self):
++        fake = SimpleNamespace(success=True, message='truncated test fixture', t=np.array([0.]),
++            y=np.array([[1e-6], [.2], [1.4], [98.6], [65.38]]))
++        with patch.object(core, 'solve_ivp', return_value=fake), self.assertRaises(RuntimeError):
++            core.simulate(core.FITTED_PARAMETERS, [0., 3.])
++
++
++class ImageMathematicsTests(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls): cls.functions = detector_functions()
++
++    def test_red_wrap_and_unequal_pixel_weight(self):
++        mean = self.functions['circular_hue_mean']
++        self.assertLess(abs(float(self.functions['hue_error'](2*mean([179, 1]), 0.))), 1e-10)
++        # A tiny negative angle can round to exactly 360 after modulo.
++        self.assertTrue(0 <= mean([5,175]) < 180)
++        self.assertLess(abs(float(self.functions['hue_error'](2*mean([5,175]), 0.))), 1e-10)
++        expected = np.angle(2*np.exp(1j*np.deg2rad(20))+np.exp(1j*np.deg2rad(80)), deg=True)%360
++        self.assertAlmostEqual(2*mean([10, 10, 40]), expected, places=12)
++
++    def test_empty_nonfinite_and_undefined_hue_rejected(self):
++        for hues in [[], [np.nan], [np.inf], [-1], [180], [0, 90], [0, 45, 90, 135]]:
++            with self.subTest(hues=hues), self.assertRaises(ValueError):
++                self.functions['circular_hue_mean'](hues)
++
++    def test_known_fruit_mask_background_and_glare(self):
++        # Controlled color fixture, NOT an experimental fruit photograph.
++        image = np.full((160, 120, 3), 128, dtype=np.uint8)
++        cv2.ellipse(image, (60, 80), (38, 64), 0, 0, 360, (0, 0, 220), -1)
++        image[75:85, 55:65] = 255
++        measured = self.functions['measure_hue'](image, return_masks=True)
++        self.assertLess(abs(float(self.functions['hue_error'](measured['hue'], 0.))), 1e-10)
++        self.assertFalse(measured['valid_mask'][80, 60])  # white glare
++        self.assertFalse(measured['fruit_mask'][0, 0])  # gray background
++        self.assertTrue(measured['valid_mask'][90, 70])
++        self.assertEqual(measured['valid_pixels'], int(measured['valid_mask'].sum()))
++
++    def test_bad_image_dtype_and_settings_have_clear_errors(self):
++        measure = self.functions['measure_hue']
++        for image in [None, np.zeros((0, 2, 3), np.uint8), np.ones((20, 20, 3), np.float32), np.zeros((20, 20), np.uint8)]:
++            with self.subTest(image_type=type(image)), self.assertRaises(ValueError): measure(image)
++        image = np.full((100, 100, 3), (20, 80, 140), np.uint8)
++        for kw in [dict(square_divisor=0), dict(square_divisor=np.nan), dict(glare_pct=101), dict(down_shift=np.inf)]:
++            with self.subTest(settings=kw), self.assertRaises(ValueError): measure(image, **kw)
++
++    def test_refreshed_detector_outputs_match_original_algorithm_on_real_inputs(self):
++        from itertools import product
++        audit=json.loads((ROOT/'results/model/code_audit/audit_state.json').read_text(encoding='utf-8'))
++        before=json.loads(next(r['source_before'] for r in audit['inventory']
++                               if r['path']=='image_detection/Image_Detection_Final.ipynb'))
++        source='\n'.join(''.join(c['source']) for c in before['cells'] if c['cell_type']=='code')
++        tree=ast.parse(source);old={'np':np,'cv2':cv2}
++        exec(compile(ast.Module(body=[n for n in tree.body if isinstance(n,ast.FunctionDef)],type_ignores=[]),
++                     'pre-audit detector equations','exec'),old)
++        settings=json.loads((ROOT/'results/image_detection/detector_parameters.json').read_text())
++        manifest=pd.read_csv(ROOT/'results/image_detection/image_manifest.csv')
++        references={0:65.38,3:51.56,5:33.72,7:23.38,9:14.12}
++        origins=json.loads((ROOT/'data/metadata/external_sources.json').read_text())['images']
++        originals={int(day):cv2.imread(info['path']) for day,info in origins.items()}
++        copies=[(int(row.source_day),cv2.imread(row.path)) for row in manifest.itertuples()]
++        for day,image in originals.items():
++            actual=self.functions['measure_hue'](image,**settings['parameters'])
++            expected=old['measure_hue'](image,**settings['parameters'])
++            self.assertEqual(actual,expected)
++        scores=[]
++        for divisor,shift,glare in product([3.5,5.],[.05,.1],[94,96]):
++            kw=dict(square_divisor=divisor,down_shift=shift,glare_pct=glare)
++            clean=[old['hue_error'](old['measure_hue'](originals[d],**kw)['hue'],references[d])
++                   for d in settings['train_days']]
++            noisy=[old['hue_error'](old['measure_hue'](image,**kw)['hue'],references[d]) for d,image in copies]
++            scores.append(math.sqrt(.5*np.mean(np.square(clean))+.5*np.mean(np.square(noisy))))
++        saved=pd.read_csv(ROOT/'results/image_detection/tuning_scores.csv')
++        np.testing.assert_allclose(scores,saved.training_score,rtol=1e-14,atol=1e-14)
++        best=int(np.argmin(scores));self.assertEqual(best,3)
++        table=pd.read_csv(ROOT/'results/image_detection/original_image_results.csv')
++        expected_hues=[old['measure_hue'](originals[int(d)],**settings['parameters'])['hue'] for d in table.day]
++        np.testing.assert_allclose(expected_hues,table.tuned_hue,rtol=1e-14,atol=1e-14)
++        drift=[]
++        for day,image in copies:
++            value=old['measure_hue'](image,**settings['parameters'])['hue']
++            original=old['measure_hue'](originals[day],**settings['parameters'])['hue']
++            drift.append(float(old['hue_error'](value,original)))
++        np.testing.assert_allclose(drift,manifest.hue_drift_from_original,rtol=1e-12,atol=1e-12)
++
++
++class StatisticalAndIOTests(unittest.TestCase):
++    def test_validation_retains_failed_training_and_prediction_with_complete_columns(self):
++        doc=json.loads((ROOT/'model/validation/Chat_Tomato_Validation.ipynb').read_text(encoding='utf-8'))
++        source=next(''.join(c['source']) for c in doc['cells'] if c['cell_type']=='code' and 'def evaluate_fold' in ''.join(c['source']))
++        nodes=[n for n in ast.parse(source).body if isinstance(n,ast.FunctionDef)]
++        scope={'np':np,'pd':pd,'t_obs':core.t_obs,'ethylene_obs':core.ethylene_obs,
++               'hue_obs':core.hue_obs,'RANDOM_SEED':2026,'fit_cache':{},'PARAMETER_NAMES':core.PARAMETER_NAMES,
++               'model':{'unpack_parameters':core.unpack_parameters,'lower':core.lower,'upper':core.upper},
++               'fit_data':lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate failed fit'))}
++        exec(compile(ast.Module(body=nodes,type_ignores=[]),'validation failure tests','exec'),scope)
++        scope['save_checkpoint']=lambda:None
++        record=scope['evaluate_fold']([0,1,2],3,'forward')
++        self.assertEqual(record['status'],'failed');self.assertIn('deliberate failed fit',record['failure_reason'])
++        self.assertIn('weak_identifiability',record);self.assertIn('at_bound',record)
++        fit=SimpleNamespace(x=core.pack_parameters(core.FITTED_PARAMETERS),cost=.1)
++        scope['fit_cache']={};scope['fit_data']=lambda *args,**kw:(fit,pd.DataFrame(),pd.DataFrame())
++        scope['simulate']=lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate prediction failure'))
++        record=scope['evaluate_fold']([0,1,2],3,'forward')
++        self.assertEqual(record['status'],'failed');self.assertIn('prediction failure',record['failure_reason'])
++
++    def test_recovery_retains_all_failed_attempts_without_aborting_summary(self):
++        doc=json.loads((ROOT/'model/validation/Chat_Tomato_Validation.ipynb').read_text(encoding='utf-8'))
++        source=next(''.join(c['source']) for c in doc['cells'] if c['cell_type']=='code' and 'for noise_index,noise_level' in ''.join(c['source']))
++        states,emission=core.simulate(core.FITTED_PARAMETERS,core.t_obs)
++        q_start=core.pack_parameters(core.AVOCADO_START)
++        scope={'np':np,'pd':pd,'NOISE_LEVELS':[.05],'N_RECOVERY_REPLICATES':1,'RANDOM_SEED':2026,
++            'checkpoint':{'recovery':{}},'recovery_records':[],'evaluation_records':[],
++            'truth_observables':np.vstack([emission,states[4]]),'p_fit':core.FITTED_PARAMETERS,
++            'model':{'parameter_candidates':lambda seed:np.array([q_start]),'unpack_parameters':core.unpack_parameters},
++            'fit_data':lambda *args,**kw:(_ for _ in ()).throw(RuntimeError('deliberate recovery failure')),
++            'save_checkpoint':lambda:None,'t_obs':core.t_obs,'PARAMETER_NAMES':core.PARAMETER_NAMES,
++            'display':lambda *args:None}
++        exec(compile(source,'recovery failure test','exec'),scope)
++        self.assertEqual(len(scope['recovery_records']),1)
++        record=scope['recovery_records'][0]
++        self.assertEqual(record['status'],'failed');self.assertIn('recovery failure',record['failure_reason'])
++        self.assertEqual(len(scope['checkpoint']['recovery']),1)
++
++    def test_numpy_normal_receives_sd_not_variance(self):
++        data, meta = noise_fixture(); config = noise.NoiseConfig(replicates=20, seed=123)
++        result = noise.generate(data, config, metadata=meta)
++        expected = 10.+np.random.default_rng(123).normal(0., 2., 20)
++        np.testing.assert_array_equal(result.records.raw_draw, expected)
++        self.assertTrue(result.records.sigma.eq(2.).all())
++
++    def test_zero_boundary_bias_matches_explicit_policy(self):
++        data, meta = noise_fixture(0., 1.)
++        config = noise.NoiseConfig(replicates=3000, seed=321, negative_policy='clip')
++        clipped = noise.generate(data, config, metadata=meta)
++        rejected = noise.generate(data, replace(config, negative_policy='reject'), metadata=meta)
++        self.assertAlmostEqual(float(clipped.data[io.EMISSION].mean()), 1/math.sqrt(2*math.pi), delta=.035)
++        self.assertAlmostEqual(float(rejected.data[io.EMISSION].mean()), math.sqrt(2/math.pi), delta=.055)
++        self.assertAlmostEqual(float(clipped.data[io.EMISSION].eq(0).mean()), .5, delta=.035)
++
++    def test_environment_output_path_rejected(self):
++        with self.assertRaises(ValueError): io.inside_project(ROOT/'tmp/tomato_runtime/forbidden.csv')
++
++    def test_complex_rate_is_not_silently_projected_to_real_and_uncertainty_cannot_overflow(self):
++        with self.assertRaisesRegex(ValueError,'real'):
++            io.convert_emission(np.array([1.+2.j]),'µL/kg/h')
++        with self.assertRaisesRegex(ValueError,'overflow'):
++            io.uncertainty_sd(1e308,'SE',sample_size=100,se_conversion_justified=True)
++
++    def test_avocado_enzyme_percentage_units_cannot_be_silently_replaced_by_fractions(self):
++        from test_synthetic_data import avocado_config
++        config=avocado_config(); initial=np.array(config.initial_state)
++        initial[[2,3,5,6]] /= 100
++        with self.assertRaisesRegex(ValueError,'100 percent'):
++            sampling.ModelAdapter(replace(config,initial_state=tuple(initial)))
++
++    def test_synthetic_state_and_parameter_units_are_explicit(self):
++        from test_synthetic_data import tomato_config,context
++        result=sampling.generate([0,1],tomato_config(trajectories=1),context=context())
++        self.assertEqual(result.settings['parameter_units']['fclim_0'],'fraction')
++        self.assertEqual(result.settings['state_units']['EHue'],'percent capacity')
++        self.assertEqual(result.settings['state_units']['C2H4'],'mol/m³ of fruit')
++        self.assertEqual(result.settings['emission_unit'],'µL/kg/h')
++        self.assertEqual(result.settings['time_unit'],'day')
++
++    def test_csv_preserves_numeric_looking_identifiers(self):
++        import tempfile
++        parent=ROOT/'tmp/code_audit_runtime'; parent.mkdir(parents=True, exist_ok=True)
++        with tempfile.TemporaryDirectory(dir=parent) as d:
++            data, _ = noise_fixture(); path=Path(d)/'fixture.csv'; data.to_csv(path, index=False)
++            loaded=io.read_table(path)
++            self.assertEqual(loaded.Fruit.iloc[0], '001'); self.assertEqual(loaded.Reference.iloc[0], '001')
++
++    def test_reference_notebook_output_changes_do_not_change_equations(self):
++        path=ROOT/'model/baseline/Model_Final.ipynb'; document=json.loads(path.read_text(encoding='utf-8'))
++        document['metadata']['unit_test_output_only']='fictional metadata'
++        replacement=json.dumps(document).encode(); original=Path.read_bytes
++        def read(p): return replacement if p==path else original(p)
++        with patch.object(Path, 'read_bytes', read): self.assertIn('fruit_model', sampling._reference_definitions())
++
++    def test_reference_equation_tampering_is_detected(self):
++        path=ROOT/'model/baseline/Model_Final.ipynb';doc=json.loads(path.read_text(encoding='utf-8'))
++        for cell in doc['cells']:
++            if cell['cell_type']=='code':
++                cell['source']=''.join(cell['source']).replace('Km_clim + C2H4','Km_clim + 2*C2H4')
++        changed=json.dumps(doc).encode();original=Path.read_bytes
++        def read(p):return changed if p==path else original(p)
++        with patch.object(Path,'read_bytes',read),self.assertRaisesRegex(RuntimeError,'scientific definitions'):
++            sampling._reference_definitions()
++
++    def test_tomato_output_refresh_allowed_but_equation_edit_rejected(self):
++        path=ROOT/'model/baseline/Synthetic_Data_Tomato.ipynb';original=Path.read_bytes
++        doc=json.loads(path.read_text(encoding='utf-8'));doc['metadata']['unit_test_only']='output change'
++        from test_synthetic_data import tomato_config
++        changed=json.dumps(doc).encode()
++        with patch.object(Path,'read_bytes',lambda p:changed if p==path else original(p)):
++            sampling.ModelAdapter(tomato_config())
++        for cell in doc['cells']:
++            if cell['cell_type']=='code':
++                cell['source']=''.join(cell['source']).replace('dC2H4 = Vmax_C2H4 * dfclim','dC2H4 = 2 * Vmax_C2H4 * dfclim')
++        changed=json.dumps(doc).encode()
++        with patch.object(Path,'read_bytes',lambda p:changed if p==path else original(p)),self.assertRaisesRegex(RuntimeError,'scientific definitions'):
++            sampling.ModelAdapter(tomato_config())
++
++    def test_archive_entrypoints_are_safe_and_explain_current_path(self):
++        import os
++        env=os.environ.copy();env['PYTHONDONTWRITEBYTECODE']='1'
++        for name in ['synthetic_tomato.py','original_supplied_code.py']:
++            path=ROOT/'model/validation/review'/name
++            for cwd in [ROOT,path.parent]:
++                result=subprocess.run([sys.executable,str(path)],cwd=cwd,env=env,capture_output=True,text=True,timeout=15)
++                self.assertEqual(result.returncode,0,result.stderr)
++                self.assertIn('Archived historical source',result.stdout)
++                self.assertIn('model/baseline/Synthetic_Data_Tomato.ipynb',result.stdout)
++
++
++class EvaluationPresentationFailureTests(unittest.TestCase):
++    def test_all_failed_validation_can_finish_plots_and_summary_without_writes(self):
++        import contextlib
++        from io import StringIO
++        import matplotlib
++        matplotlib.use('Agg')
++        import matplotlib.pyplot as plt
++        from matplotlib.figure import Figure
++        from unittest.mock import Mock
++        doc=json.loads((ROOT/'model/validation/Chat_Tomato_Validation.ipynb').read_text(encoding='utf-8'))
++        namespace={'__name__':'all_failure_presentation_fixture'}
++        def run(index):
++            exec(compile(''.join(doc['cells'][index]['source']),f'failure fixture cell {index}','exec'),namespace)
++        with contextlib.redirect_stdout(StringIO()),patch.object(Figure,'savefig'),patch.object(plt,'show'):
++            run(2);namespace['display']=lambda *args:None
++            run(4);run(6)
++            namespace['checkpoint']={'fits':{},'recovery':{}}
++            namespace['fit_cache']={}
++            namespace['save_checkpoint']=lambda:None
++            namespace['fit_data']=Mock(side_effect=RuntimeError('deliberate numerical fixture failure'))
++            for index in [8,10,12,14,16,18,20,22,24,26,28,32]:run(index)
++        self.assertTrue(namespace['anchored'].status.eq('failed').all())
++        self.assertTrue(namespace['forward'].status.eq('failed').all())
++        self.assertEqual(len(namespace['recovery']),60)
++        self.assertTrue(namespace['recovery'].status.eq('failed').all())
++        self.assertIn('0/60',namespace['summary_text'])
++        self.assertEqual(plt.get_fignums(),[])
++
++
++class SavedEvaluationNumericsTests(unittest.TestCase):
++    """Recalculate saved diagnostics without fitting or treating them as data."""
++    def test_current_checkpoint_objectives_and_recovery_metrics(self):
++        import pickle
++        model=authoritative_definitions()
++        cache=pickle.loads((ROOT/'results/model/validation/tomato_evaluation_checkpoint.pkl').read_bytes())
++        self.assertEqual(len(cache['fits']),5)
++        self.assertEqual(len(cache['recovery']),60)
++        for indices,(fit,diagnostics,screening) in cache['fits'].items():
++            if fit is None:
++                self.assertFalse(diagnostics.converged.any());continue
++            idx=list(indices)
++            residual=model['residuals'](fit.x,core.t_obs[idx],core.ethylene_obs[idx],core.hue_obs[idx])
++            np.testing.assert_allclose(residual,fit.fun,rtol=1e-10,atol=1e-10)
++            self.assertAlmostEqual(.5*float(residual@residual),fit.cost,places=10)
++        truth=core.FITTED_PARAMETERS
++        dense=pd.read_csv(ROOT/'data/synthetic/cherry_tomato_synthetic.csv').query('scenario_id == 0').day.to_numpy()
++        ys,em=model['simulate'](truth,core.t_obs);observed=np.vstack([em,ys[4]])
++        ys,em=model['simulate'](truth,dense);expected=np.vstack([em,ys[4]])
++        for seed,row in cache['recovery'].items():
++            self.assertEqual(seed,row['seed'])
++            rng=np.random.default_rng(seed)
++            noisy=observed*(1+rng.normal(0,row['noise_level'],observed.shape))
++            noisy[:,0]=observed[:,0]
++            self.assertEqual(int((noisy<0).sum()),row['clipped_observations'])
++            noisy=np.maximum(noisy,0)
++            if row['status']!='ok':
++                self.assertTrue(row['failure_reason']);continue
++            p=np.array([row[name] for name in core.PARAMETER_NAMES])
++            r=model['residuals'](model['pack_parameters'](p),core.t_obs,noisy[0],noisy[1])
++            self.assertAlmostEqual(.5*float(r@r),row['objective'],places=8)
++            ys,em=model['simulate'](p,dense);actual=np.vstack([em,ys[4]])
++            self.assertAlmostEqual(float(np.sqrt(np.mean(((actual-expected)/expected.max(axis=1)[:,None])**2))),
++                                   row['normalized_output_rmse'],places=9)
++            for k,name in enumerate(core.PARAMETER_NAMES):
++                self.assertAlmostEqual((p[k]-truth[k])/truth[k],row[name+'_relative_error'],places=12)
++
++
++def write_image_diagnostic():
++    """Show actual selected pixels; never generate or alter source photographs."""
++    import matplotlib
++    matplotlib.use('Agg')
++    import matplotlib.pyplot as plt
++    from matplotlib.patches import Rectangle
++    settings=json.loads((ROOT/'results/image_detection/detector_parameters.json').read_text())['parameters']
++    origins=json.loads((ROOT/'data/metadata/external_sources.json').read_text())['images']
++    functions=detector_functions(); fig,axes=plt.subplots(3,5,figsize=(12,9))
++    rows=[]
++    for column,(day,info) in enumerate(sorted(origins.items(), key=lambda pair:int(pair[0]))):
++        image=cv2.imread(info['path'])
++        measured=functions['measure_hue'](image, **settings, return_masks=True)
++        rgb=cv2.cvtColor(image,cv2.COLOR_BGR2RGB)
++        selected=np.full_like(rgb,190); selected[measured['valid_mask']]=rgb[measured['valid_mask']]
++        axes[0,column].imshow(rgb); axes[0,column].set_title(f'Day {day}: original')
++        axes[1,column].imshow(measured['fruit_mask'],cmap='gray',vmin=0,vmax=1)
++        x1,y1,x2,y2=measured['roi']
++        axes[1,column].add_patch(Rectangle((x1,y1),x2-x1,y2-y1,fill=False,edgecolor='cyan',linewidth=1.3))
++        axes[2,column].imshow(selected)
++        axes[2,column].set_title(f"Used {measured['valid_pixels']} pixels\nHue {measured['hue']:.2f}°",fontsize=10)
++        for ax in axes[:,column]: ax.axis('off')
++        rows.append(dict(day=int(day),hue_degrees=measured['hue'],valid_pixels=measured['valid_pixels'],
++                         fruit_mask_pixels=int(measured['fruit_mask'].sum()),roi=str(measured['roi'])))
++    fig.text(.5,.025,'Top: unchanged original photos. Middle: white is the detected fruit; cyan is the sampling square.\n'
++             'Bottom: only the colored pixels are averaged; gray pixels are excluded. Bright glare and low-color pixels are filtered.\n'
++             'These masks were visually checked on five supplied pictures; this does not prove accuracy on new fruit.',
++             ha='center',fontsize=10)
++    fig.tight_layout(rect=(0,.12,1,1))
++    out=ROOT/'results/image_detection'; out.mkdir(parents=True,exist_ok=True)
++    fig.savefig(out/'audit_masks.png',dpi=150);plt.close(fig)
++    pd.DataFrame(rows).to_csv(out/'audit_mask_summary.csv',index=False)
++    print('Wrote actual mask diagnostic and summary inside results/image_detection/.')
++
++
++if __name__ == '__main__':
++    if sys.argv[1:] == ['--write-image-diagnostic']: write_image_diagnostic()
++    else: unittest.main(verbosity=2)
+--- /dev/null
++++ model/source_provenance.json
+@@ -0,0 +1,8 @@
++{
++  "version": 1,
++  "tomato_definition_sha256": "5d5e8b00194cc56dc7329d8ded3799b39c5b53c977df1329aec2ae4048fceb88",
++  "tomato_core_sha256": "00442a30f8dab734e687935b4daa8330f6f4fbfc883171706ac274523cbf8a46",
++  "avocado_scientific_ast_sha256": "b19b33abab97a55db6ba5312957edd9de02708993ec015cb97f3637dee9dc7f0",
++  "definition": "Tomato: exact tagged code; avocado: AST of literal constants and five scientific functions before experimental example data. Outputs, execution counts and notebook metadata do not define a model.",
++  "review": "Task 3 independent derivative/unit/solver and image-mathematics checks; no biological validation implied."
++}

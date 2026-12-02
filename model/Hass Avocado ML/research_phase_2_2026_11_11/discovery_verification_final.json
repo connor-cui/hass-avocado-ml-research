@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "named_models_reopened": 40,
+  "max_saved_prediction_difference": 0.0,
+  "hidden_target_and_deleted_target_invariance": true,
+  "external_contract_rejection_cases": 7,
+  "original_files_checked": 10020,
+  "original_files_changed": [],
+  "normalization_comparison": [
+    {
+      "task": "protocol",
+      "model": "A absolute / Linear | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.2312302552589954,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "protocol",
+      "model": "A absolute / Ridge | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.24047109171231007,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "protocol",
+      "model": "B1 global / Ridge quadratic | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.24042097912594912,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "protocol",
+      "model": "B2 shape ridge / Ridge quadratic | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.2941698697865538,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "replay",
+      "model": "A absolute / Linear | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.23356930201160103,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "replay",
+      "model": "A absolute / Ridge | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.22019954085460608,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "replay",
+      "model": "B1 global / Ridge quadratic | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.22141169664909896,
+      "real_points": 30,
+      "barrels": 5
+    },
+    {
+      "task": "replay",
+      "model": "B2 shape ridge / Ridge quadratic | Real only | share=0.5",
+      "macro_mae_nmol_kg_s": 0.2853741459164827,
+      "real_points": 30,
+      "barrels": 5
+    }
+  ],
+  "new_external_validation_completed": false
+}

@@ -1,0 +1,76 @@
+{
+  "paper_sha256": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3",
+  "figure_sha256": {
+    "figure_2.png": "4106dc1d68973548b1c523531ee46b5d5422099146fe243dadda6199f575e22f",
+    "figure_8a.png": "bd3dbb70af6b414b32b820b8dbf9ac4d38030764ef0447f43bd237ae722f987c"
+  },
+  "step_1_inventory_sha256": "393ec69ef28f8570b6f18ef242f7d31fba2af9b5e91573c04636c1393daa52ca",
+  "coordinates_sha256": "a6c19afe2559bb7f10a80df623bae48dcfa058a62aa4ad1c27bd01dbb188d4e1",
+  "axis_calibration_b": {
+    "cal20": [
+      [
+        0.0430106863827242,
+        -3.7455062311539207
+      ],
+      [
+        -0.12669667693534914,
+        60.99543703596934
+      ]
+    ],
+    "cal10": [
+      [
+        0.05841089608865352,
+        -20.595641018642347
+      ],
+      [
+        -0.12669667693534914,
+        60.99543703596934
+      ]
+    ],
+    "cal05": [
+      [
+        0.10101010101010104,
+        -62.72727272727276
+      ],
+      [
+        -0.12669667693534914,
+        60.99543703596934
+      ]
+    ],
+    "val": [
+      [
+        0.050215173579758306,
+        -5.569093293116368
+      ],
+      [
+        -0.1376460535464936,
+        51.23878606222394
+      ]
+    ]
+  },
+  "trace_counts": {
+    "a": 122,
+    "b": 120,
+    "compared": 122,
+    "paired": 120
+  },
+  "maximum_pair_difference_uL_L": 0.33827,
+  "maximum_pair_difference_days": 0.14653,
+  "readiness": {
+    "assumptions_required": 6,
+    "ready": 5,
+    "not_ready": 1
+  },
+  "interpolation": "linear within support only",
+  "history_rows": 182,
+  "pressure_Pa": 101325,
+  "reference_temperature_offset_K": 273.15,
+  "files": {
+    "trace_a.csv": "350eea2b6c7ab0c2c743f6bb5f6afb894c3d4a9188be770329b3452d5185cdbb",
+    "trace_b.csv": "0c12bd094620bbfbe74d0858f73cc93ce02c628956006afb5928f954b53c94d7",
+    "trace_comparison.csv": "40ac08852482d3e7562651775ae98fbf75640d655142a86d763a1ba243dc325e",
+    "reconciled_points.csv": "f1fa0ea525f9a68cc800bb2098e8453b6383639eed8e6f8850134566f1687a7a",
+    "coverage.csv": "178da08d6a567cc5b36e946be20ccd7ab1358e24589b570d0029139740c0e404",
+    "histories.csv": "572a2f7ed971f233be544ef8fcf96de9bf9128c2983d160abd1674e38463a81a"
+  }
+}

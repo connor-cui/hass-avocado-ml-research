@@ -1,0 +1,176 @@
+{
+  "frozen_local": "2026-11-11T22:45:53.890573-05:00",
+  "frozen_utc": "2026-11-12T03:45:53.890573+00:00",
+  "research_question": "Can a small anchored correction improve temperature transfer without a material group deterioration?",
+  "data": {
+    "observation_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58",
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7",
+      "ECLN-1b41de703cb8",
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb",
+      "ECLN-ffa001ed8df4",
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39",
+      "ECLN-d67f084ad72f",
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "barrels": [
+      "T02",
+      "T03",
+      "T05",
+      "T06",
+      "T08"
+    ],
+    "harvests": [
+      "2017-01-09 NZ shared harvest"
+    ],
+    "unit": "nmol/kg/s",
+    "targets": "original unaugmented means"
+  },
+  "tasks": {
+    "protocol": "Known constant storage temperature, nominal inlet and day. The mechanism treats nominal inlet as a declared exposure proxy; measured outlet history is ignored.",
+    "replay": "Full verified measured chamber forcing, linearly interpolated as in the original study. This is retrospective replay, not forecasting. Compact ML uses the last available measured-outlet scalar from the same permitted history.",
+    "initialized": "Task-A training fits; estimate one positive multiplicative gain using only the held barrel's allowed prefix. Score only its later original observations. No future gas is used."
+  },
+  "prefix": {
+    "windows_days": [
+      2.0,
+      4.0
+    ],
+    "primary_window_days": 2.0,
+    "minimum_observations": 1,
+    "reason": "Only a single regularized scale is estimated, not multiple internal states. A two-day window covers two warm barrels; four days covers all five by sampling schedule.",
+    "gain_bounds": [
+      0.5,
+      2.0
+    ],
+    "gain_shrinkage": 1.0,
+    "zero_baseline_fallback": "gain=1 with explicit unidentifiable-initialization flag",
+    "comparison": "Protocol baselines are restricted to the identical post-window rows."
+  },
+  "models": {
+    "N0": "Absolute quadratic Ridge",
+    "N1": "Same Ridge with one reversible training-only global scale",
+    "N2": "Training-window-max shape Ridge with protocol-predicted positive log-Ridge amplitude, penalty 10",
+    "M0": "Published eight-state mechanism",
+    "M1": "One training-fitted capacity multiplier",
+    "M2": "Shrink capacity toward M0; an inner group-safety rule can retain identity",
+    "M3": "Ridge residual from M0 using baseline, log-time, temperature and log-dose; constrain correction to +/-25 percent of M0"
+  },
+  "tuning": {
+    "ridge_alphas": [
+      10.0,
+      1.0,
+      0.1
+    ],
+    "capacity_bounds": [
+      0.5,
+      2.0
+    ],
+    "capacity_penalties": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "residual_alphas": [
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "identity_candidate": true,
+    "mechanism_loss": "Equal-barrel MAE / training-only mean emission + penalty * log(multiplier)^2",
+    "guard": "Accept a correction only if no inner held barrel worsens by more than its mean audited trace tolerance, and macro MAE improves by more than the equal-barrel mean trace tolerance. Otherwise use M0.",
+    "trace_tolerance_role": "A predeclared practical reading-resolution guard, not laboratory variance or a significance test."
+  },
+  "splits": {
+    "primary": "Leave one of five whole barrels out",
+    "stress": "Hold out all barrels at each of 5, 10 and 20 degrees Celsius",
+    "inner": "Leave one real training barrel out; redo calibration, scaling and augmentation inside each inner split"
+  },
+  "synthetic": {
+    "order": [
+      "Real only",
+      "Repeat x8",
+      "Gaussian 5% x8"
+    ],
+    "share": 0.5,
+    "method": "Existing Hass adapter reusing the WT multiplicative Gaussian arithmetic",
+    "seed": "2026 + barrel number",
+    "mechanistic_calibration": "Real outcomes only; synthetic copies do not recalibrate M1/M2",
+    "S3": "Deferred: no new simulation design is justified by the earlier teacher-blending result. No neural model."
+  },
+  "reporting": {
+    "primary": "equal-barrel MAE",
+    "secondary": [
+      "RMSE",
+      "bias",
+      "worst group",
+      "temperature",
+      "rise",
+      "supported sampled peaks"
+    ],
+    "missing": "Retain missing/failed predictions in the denominator and report them; never silently select a model-specific subset",
+    "independence": "All Gwanpua outcomes and candidate Eaks curves were previously viewed. No untouched confirmation set is available."
+  },
+  "external": {
+    "Eaks1978": "Source audit and exploratory compatibility only until numerical/assay eligibility is verified",
+    "freeze_before_blind_targets": "No genuinely unopened targets have been acquired. Save an exact model/interface freeze for future confirmation."
+  },
+  "input_hashes": {
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\source_check_results.json": "bf4c3e887cfa02a3d6836c447314cd63ac83605d4f25deef529899786b1959b5",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\live_snapshot.json": "f5a24412d0131ab077229acd11a9e93c4221ab3f47bc5d7662105c4973af41ca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\baseline\\Model_Final.ipynb": "f6d3b8425a59a7c7136ab9463bf850b5982909e1a64fc04451111c69cf4efe73",
+    "D:\\Connor's_Drive\\Codex_Editing\\papers\\ethylene_modeling\\Gwanpua_2018_Hass_Ethylene_Model.pdf": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\Hass_Avocado_Data_Audit_and_Model_Readiness.md": "219cfbd05f139f4bf79a8f6fe28c7326741eb676bd40a0d9ad2e8a0b11bff6df",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\Hass_Avocado_Hybrid_ML_Research_Plan.md": "d8d9a2970d7bdb03af3be3e7ef1971b44b0907188c5b3c01fddbe00cd998233d",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\Hass_Avocado_ML_Codex_Implementation_Brief.md": "4314925c4a382608c7fc54f70c968caa3a6944ba9111107e4583ff32ca36b0a6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\verification.json": "393ec69ef28f8570b6f18ef242f7d31fba2af9b5e91573c04636c1393daa52ca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\verification.json": "20e9ebc7dce1f3b607224d0df3cf294bc3eb65405d811408b1a58a1d9b2c9ae8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\replay.py": "380212aeeb1ec303191213a6929e3fa19968624d909bc684f3d4e8ff3fa97299",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_a.csv": "350eea2b6c7ab0c2c743f6bb5f6afb894c3d4a9188be770329b3452d5185cdbb",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_b.csv": "0c12bd094620bbfbe74d0858f73cc93ce02c628956006afb5928f954b53c94d7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_comparison.csv": "40ac08852482d3e7562651775ae98fbf75640d655142a86d763a1ba243dc325e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\reconciled_points.csv": "f1fa0ea525f9a68cc800bb2098e8453b6383639eed8e6f8850134566f1687a7a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\coverage.csv": "178da08d6a567cc5b36e946be20ccd7ab1358e24589b570d0029139740c0e404",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\histories.csv": "572a2f7ed971f233be544ef8fcf96de9bf9128c2983d160abd1674e38463a81a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\calibration.py": "051656d85fafb02d26c2ebed585d5f7daaf8e7ff5dc561251d80e188c140949e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\check_mechanism.py": "8adb6acc7d12f0fd579ef590fc6adfec292d5cb889487dd2cdb9dca222749f4e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\mechanism.py": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\plot_results.py": "fecd8494de5a65625ff051c9a1a361a7fee69136006029001c973c6942640bc7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\run_step_2.py": "c9b1bbaede1e3482e395f9e740bb25f23c5a99b1903e20fd5f2aec0a8c0a8b2e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\baseline\\Synthetic_Data_Tomato.ipynb": "2026d3da84ef642d45476896d64f77cdf03726d409c0eaa01948a3a5ffeeff27",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\ethylene_model_core.py": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\results\\locked_protocol.json": "a7a0b6658e9cea804d93d54e6e0aa9f9d4cec560e6d22efcaccf7fc3c0c3dacd",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\evaluate_v2.py": "f617104527e07518f6fe39234b6297a889e3f78e622abe2846413c12d2aef584",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\hybrid_v2.py": "8ce0cf613ea162e43d96b33c52f959cb277d78038b32b77fe4ab3ac1c9d8f213",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\prepare_data.py": "8110b0ce749ee59726b3d81ed6388052140bb03982a4c83f76d4d4bd3fe48dbb",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\train_v2.py": "0f2daca65aff1800da68c3f9bbf312b9e342a046c2538e010673773abff91266",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\results\\v2\\comparison\\predictions.csv": "dde629eae1f57c8aaa722766c294429a4e8ca307623d2458fed0b8067b190eda"
+  },
+  "source_hashes_at_gate1": {
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\freeze_protocol.py": "57172ba42c78ce0a9781a44c9decea563a0510b288f936e78784a4199efc99f7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_common.py": "fda687f1623fd3060ed1179ef7dfe4226fb151c5a4de5a998e991bb95c07415b",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\reproduce_baselines.py": "33f8d06f0d4c4c3f1b62f32da52b740bec5d8274f5e5b87641032f9b00b31f8c"
+  }
+}

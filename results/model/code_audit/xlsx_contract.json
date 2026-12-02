@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "runtime": "C:\\Users\\cslha\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "python": "3.12.14",
+  "rows": 6,
+  "columns": [
+    "Fruit",
+    "Time (days)",
+    "Ethylene (ppm)",
+    "Ethylene (\u00b5L/kg/h)",
+    "Temp (\u00b0C)",
+    "Std Dev",
+    "Reference",
+    "Image"
+  ],
+  "missing_emissions": 3,
+  "leading_zero_identifiers_preserved": true,
+  "literal_NA_reference_preserved": true,
+  "fixture": "Fictional unit-test table, not research measurements",
+  "project_environment_limit": "openpyxl optional and absent from .venv; its missing-dependency error path is tested there."
+}

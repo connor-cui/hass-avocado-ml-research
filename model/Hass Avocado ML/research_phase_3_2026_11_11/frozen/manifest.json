@@ -1,0 +1,2278 @@
+{
+  "created_local": "2026-11-11T23:38:35.084895-05:00",
+  "created_utc": "2026-11-12T04:38:35.086547+00:00",
+  "command": [
+    "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+    "model/Hass Avocado ML/research_phase_3_2026_11_11/src/freeze_models.py"
+  ],
+  "models": {
+    "protocol_M0": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_M0.joblib",
+      "sha256": "63b013d42fc6aa164c2b35702d3a0d9a429d6adb59207174510c5f727ac9c038",
+      "fit": {
+        "selected": "published"
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_M1": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_M1.joblib",
+      "sha256": "da48876c9d3caca221f43e550ecc373b3a4f206ae4a438e67ca0d6a1c458df50",
+      "fit": {
+        "selected": 0.9216171184191148,
+        "calibration": {
+          "multiplier": 0.9216171184191148,
+          "penalty": 0.0,
+          "training_barrels": [
+            "T02",
+            "T03",
+            "T05",
+            "T06",
+            "T08"
+          ],
+          "training_ids": [
+            "ECLN-bd67d75af38f",
+            "ECLN-8337e70e1b35",
+            "ECLN-51748685cc42",
+            "ECLN-9fd0f707a321",
+            "ECLN-e22e933aadcd",
+            "ECLN-1eebee9bdd58",
+            "ECLN-ef29a93d3ec4",
+            "ECLN-6f7d26981b21",
+            "ECLN-fdaa73e3cd69",
+            "ECLN-b1895baadd62",
+            "ECLN-1c117f3b0ab5",
+            "ECLN-a070ac8d22b7",
+            "ECLN-1b41de703cb8",
+            "ECLN-ed8ca528fac4",
+            "ECLN-4e2600e6ac62",
+            "ECLN-d9ee4085a7be",
+            "ECLN-7ae03d7881ed",
+            "ECLN-a523ecb6f0fb",
+            "ECLN-ffa001ed8df4",
+            "ECLN-eaabc8cc6a02",
+            "ECLN-054d73c340a9",
+            "ECLN-dd51c9672a91",
+            "ECLN-363799bd7a39",
+            "ECLN-d67f084ad72f",
+            "ECLN-cc843a52e410",
+            "ECLN-bbc16de27ce0",
+            "ECLN-a2dc28cf4dc0",
+            "ECLN-817923e2ee94",
+            "ECLN-961e239f298c",
+            "ECLN-fd60320ca16d"
+          ],
+          "training_scale": 0.3374380952380952,
+          "best": {
+            "multiplier": 0.9216171184191148,
+            "macro_mae": 0.16326745256517336,
+            "penalized_loss": 0.4838441624380685,
+            "barrel_mae": {
+              "T02": 0.4079276084075974,
+              "T03": 0.31694716500841275,
+              "T05": 0.011237460870528774,
+              "T06": 0.07047773505956051,
+              "T08": 0.009747293479767412
+            }
+          },
+          "trials": [
+            {
+              "multiplier": 0.5,
+              "macro_mae": 0.301313951256843,
+              "penalized_loss": 0.8929458632826768,
+              "barrel_mae": {
+                "T02": 0.7124994223380159,
+                "T03": 0.5316297533724946,
+                "T05": 0.07082362300090565,
+                "T06": 0.1740882847811392,
+                "T08": 0.01752867279165961
+              }
+            },
+            {
+              "multiplier": 0.5946035575013605,
+              "macro_mae": 0.27127186040279094,
+              "penalized_loss": 0.8039159307468898,
+              "barrel_mae": {
+                "T02": 0.610721009473675,
+                "T03": 0.49885917419329323,
+                "T05": 0.06933093812109536,
+                "T06": 0.16027220757636335,
+                "T08": 0.017175972649527572
+              }
+            },
+            {
+              "multiplier": 0.7071067811865476,
+              "macro_mae": 0.2278723930022934,
+              "penalized_loss": 0.6753013255409334,
+              "barrel_mae": {
+                "T02": 0.4993335783270938,
+                "T03": 0.43191837163062896,
+                "T05": 0.06366383533952585,
+                "T06": 0.1280314955621963,
+                "T08": 0.01641468415202205
+              }
+            },
+            {
+              "multiplier": 0.8408964152537145,
+              "macro_mae": 0.18413933040111657,
+              "penalized_loss": 0.5456981087781108,
+              "barrel_mae": {
+                "T02": 0.4290215046923582,
+                "T03": 0.3631320212429631,
+                "T05": 0.03484075167995124,
+                "T06": 0.0797678423795409,
+                "T08": 0.013934532010769381
+              }
+            },
+            {
+              "multiplier": 1.0,
+              "macro_mae": 0.1726616287356429,
+              "penalized_loss": 0.5116838648991704,
+              "barrel_mae": {
+                "T02": 0.44104769852505493,
+                "T03": 0.27008033012688626,
+                "T05": 0.043914588118460274,
+                "T06": 0.09336741875475996,
+                "T08": 0.014898108153053004
+              }
+            },
+            {
+              "multiplier": 1.189207115002721,
+              "macro_mae": 0.21427437301065022,
+              "penalized_loss": 0.635003504448598,
+              "barrel_mae": {
+                "T02": 0.5185795722714472,
+                "T03": 0.18211791338138042,
+                "T05": 0.13810417254753837,
+                "T06": 0.1551713753971126,
+                "T08": 0.07739883145577257
+              }
+            },
+            {
+              "multiplier": 1.414213562373095,
+              "macro_mae": 0.27284695342167675,
+              "penalized_loss": 0.8085837291997421,
+              "barrel_mae": {
+                "T02": 0.5895205682703457,
+                "T03": 0.1669348707322904,
+                "T05": 0.23929159237989242,
+                "T06": 0.20766604124217167,
+                "T08": 0.16082169448368355
+              }
+            },
+            {
+              "multiplier": 1.681792830507429,
+              "macro_mae": 0.37493106988801495,
+              "penalized_loss": 1.1111106753476214,
+              "barrel_mae": {
+                "T02": 0.7310322259410342,
+                "T03": 0.31584910466271837,
+                "T05": 0.345923975104283,
+                "T06": 0.2512634969945523,
+                "T08": 0.23058654673748702
+              }
+            },
+            {
+              "multiplier": 2.0,
+              "macro_mae": 0.5055511513828481,
+              "penalized_loss": 1.4982041403064847,
+              "barrel_mae": {
+                "T02": 0.9237130863756681,
+                "T03": 0.5034726565126476,
+                "T05": 0.46472457897170844,
+                "T06": 0.3410751663799856,
+                "T08": 0.2947702686742312
+              }
+            },
+            {
+              "multiplier": 0.959917953519827,
+              "macro_mae": 0.16649157676091436,
+              "penalized_loss": 0.4933988755580144,
+              "barrel_mae": {
+                "T02": 0.42380624307569853,
+                "T03": 0.29419466847102427,
+                "T05": 0.02472270122584593,
+                "T06": 0.07997574426248175,
+                "T08": 0.009758526769521322
+              }
+            },
+            {
+              "multiplier": 1.0417557004046023,
+              "macro_mae": 0.18004498602440677,
+              "penalized_loss": 0.5335644924659962,
+              "barrel_mae": {
+                "T02": 0.45910092184656975,
+                "T03": 0.24478469325413718,
+                "T05": 0.06356173144213732,
+                "T06": 0.10865203388659447,
+                "T08": 0.024125549692595144
+              }
+            },
+            {
+              "multiplier": 0.9125869881151867,
+              "macro_mae": 0.1640890485839962,
+              "penalized_loss": 0.48627896760801564,
+              "barrel_mae": {
+                "T02": 0.40973413403151177,
+                "T03": 0.32225235542450764,
+                "T05": 0.009935017469887831,
+                "T06": 0.06829481528821187,
+                "T08": 0.010228920705861861
+              }
+            },
+            {
+              "multiplier": 0.9113675169487168,
+              "macro_mae": 0.16420577599813002,
+              "penalized_loss": 0.4866248900624779,
+              "barrel_mae": {
+                "T02": 0.41000176101117974,
+                "T03": 0.32296672456841985,
+                "T05": 0.009754836263001708,
+                "T06": 0.06800207894229197,
+                "T08": 0.0103034792057569
+              }
+            },
+            {
+              "multiplier": 0.9274316184137875,
+              "macro_mae": 0.16345111497674952,
+              "penalized_loss": 0.48438844719479274,
+              "barrel_mae": {
+                "T02": 0.4102760684916442,
+                "T03": 0.3135176986955822,
+                "T05": 0.012043617445304166,
+                "T06": 0.07189656031876365,
+                "T08": 0.009521629932453294
+              }
+            },
+            {
+              "multiplier": 0.9397084593955508,
+              "macro_mae": 0.16415750228526022,
+              "penalized_loss": 0.48648183059897615,
+              "barrel_mae": {
+                "T02": 0.41531663718081785,
+                "T03": 0.306245401679256,
+                "T05": 0.015320852992032598,
+                "T06": 0.07492232652939419,
+                "T08": 0.008982293044800404
+              }
+            },
+            {
+              "multiplier": 0.9257086045370246,
+              "macro_mae": 0.16339707886071547,
+              "penalized_loss": 0.48422831081186324,
+              "barrel_mae": {
+                "T02": 0.4095773363145496,
+                "T03": 0.31453500116895067,
+                "T05": 0.011807562868569425,
+                "T06": 0.07147510020364871,
+                "T08": 0.009590393747858875
+              }
+            },
+            {
+              "multiplier": 0.923772100164482,
+              "macro_mae": 0.16333594082454383,
+              "penalized_loss": 0.4840471278422033,
+              "barrel_mae": {
+                "T02": 0.40879482117034555,
+                "T03": 0.31567730867344185,
+                "T05": 0.011539382341959808,
+                "T06": 0.07100243289594128,
+                "T08": 0.009665759041030664
+              }
+            },
+            {
+              "multiplier": 0.9194836769252395,
+              "macro_mae": 0.16343508801128628,
+              "penalized_loss": 0.484340951177925,
+              "barrel_mae": {
+                "T02": 0.4082521425115067,
+                "T03": 0.3182029286352581,
+                "T05": 0.010935052594683409,
+                "T06": 0.06995966534874067,
+                "T08": 0.009825650966242504
+              }
+            },
+            {
+              "multiplier": 0.9229381321145645,
+              "macro_mae": 0.16330948982408516,
+              "penalized_loss": 0.48396874012951774,
+              "barrel_mae": {
+                "T02": 0.408458759572353,
+                "T03": 0.3161689056276719,
+                "T05": 0.011422969800252702,
+                "T06": 0.07079921323625842,
+                "T08": 0.009697600883889799
+              }
+            },
+            {
+              "multiplier": 0.9216171184191148,
+              "macro_mae": 0.16326745256517336,
+              "penalized_loss": 0.4838441624380685,
+              "barrel_mae": {
+                "T02": 0.4079276084075974,
+                "T03": 0.31694716500841275,
+                "T05": 0.011237460870528774,
+                "T06": 0.07047773505956051,
+                "T08": 0.009747293479767412
+              }
+            },
+            {
+              "multiplier": 0.9208016326203814,
+              "macro_mae": 0.16331631180451783,
+              "penalized_loss": 0.48398895711310363,
+              "barrel_mae": {
+                "T02": 0.4079748818586781,
+                "T03": 0.317427340654686,
+                "T05": 0.011122273931343012,
+                "T06": 0.07027954362776302,
+                "T08": 0.00977751895011909
+              }
+            },
+            {
+              "multiplier": 0.9219243764480692,
+              "macro_mae": 0.16327724463048818,
+              "penalized_loss": 0.4838731812876086,
+              "barrel_mae": {
+                "T02": 0.40805101998543664,
+                "T03": 0.31676619603962414,
+                "T05": 0.011280729093503158,
+                "T06": 0.07055246174862498,
+                "T08": 0.009735816285251964
+              }
+            },
+            {
+              "multiplier": 0.9213055453501404,
+              "macro_mae": 0.163270877504035,
+              "penalized_loss": 0.4838543122667629,
+              "barrel_mae": {
+                "T02": 0.407869360017342,
+                "T03": 0.31713064618425196,
+                "T05": 0.011193511138677168,
+                "T06": 0.0704019880947128,
+                "T08": 0.009758882085190993
+              }
+            }
+          ]
+        }
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_M2": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_M2.joblib",
+      "sha256": "63b013d42fc6aa164c2b35702d3a0d9a429d6adb59207174510c5f727ac9c038",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.44104769852505493,
+              "T03": 0.27008033012688626,
+              "T05": 0.043914588118460274,
+              "T06": 0.09336741875475996,
+              "T08": 0.014898108153053004
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1726616287356429
+          },
+          {
+            "setting": 0.1,
+            "errors": {
+              "T02": 0.41607035443766566,
+              "T03": 0.322946742290428,
+              "T05": 0.01569853937158036,
+              "T06": 0.07314930887209965,
+              "T08": 0.009756310216845098
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16752425103772378
+          },
+          {
+            "setting": 1.0,
+            "errors": {
+              "T02": 0.416555570365192,
+              "T03": 0.3172308522610929,
+              "T05": 0.021003319223983834,
+              "T06": 0.07539721148687913,
+              "T08": 0.009311394439343234
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16789966955529823
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.4321196199894448,
+              "T03": 0.300248809576612,
+              "T05": 0.038834111078754965,
+              "T06": 0.08786167892865954,
+              "T08": 0.012021664523788568
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.174217176819452
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_M2_supported": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_M2_supported.joblib",
+      "sha256": "86734443e6945f431e7c81764afcb0dff1010c70558f917496aec1640897656c",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.44104769852505493,
+              "T03": 0.27008033012688626,
+              "T05": 0.043914588118460274,
+              "T06": 0.09336741875475996,
+              "T08": 0.014898108153053004
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1726616287356429
+          },
+          {
+            "setting": 0.1,
+            "errors": {
+              "T02": 0.41607035443766566,
+              "T03": 0.322946742290428,
+              "T05": 0.01569853937158036,
+              "T06": 0.07314930887209965,
+              "T08": 0.009756310216845098
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16752425103772378
+          },
+          {
+            "setting": 1.0,
+            "errors": {
+              "T02": 0.416555570365192,
+              "T03": 0.3172308522610929,
+              "T05": 0.021003319223983834,
+              "T06": 0.07539721148687913,
+              "T08": 0.009311394439343234
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16789966955529823
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.4321196199894448,
+              "T03": 0.300248809576612,
+              "T05": 0.038834111078754965,
+              "T06": 0.08786167892865954,
+              "T08": 0.012021664523788568
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.174217176819452
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_M3": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_M3.joblib",
+      "sha256": "63b013d42fc6aa164c2b35702d3a0d9a429d6adb59207174510c5f727ac9c038",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.44104769852505493,
+              "T03": 0.27008033012688626,
+              "T05": 0.043914588118460274,
+              "T06": 0.09336741875475996,
+              "T08": 0.014898108153053004
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1726616287356429
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.4455129672374801,
+              "T03": 0.2476420793252745,
+              "T05": 0.070184901814742,
+              "T06": 0.0839583738634144,
+              "T08": 0.011498160250887549
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1717592964983597
+          },
+          {
+            "setting": 100.0,
+            "errors": {
+              "T02": 0.4358815588406624,
+              "T03": 0.25656807263606973,
+              "T05": 0.070184901814742,
+              "T06": 0.1344425912463828,
+              "T08": 0.012113611948706653
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1818381472973127
+          },
+          {
+            "setting": 1000.0,
+            "errors": {
+              "T02": 0.4354262244246608,
+              "T03": 0.2680605481825474,
+              "T05": 0.070184901814742,
+              "T06": 0.13800927344345,
+              "T08": 0.0189444122578303
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1861250720246461
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_M3_supported": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_M3_supported.joblib",
+      "sha256": "86734443e6945f431e7c81764afcb0dff1010c70558f917496aec1640897656c",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.44104769852505493,
+              "T03": 0.27008033012688626,
+              "T05": 0.043914588118460274,
+              "T06": 0.09336741875475996,
+              "T08": 0.014898108153053004
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1726616287356429
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.4455129672374801,
+              "T03": 0.2476420793252745,
+              "T05": 0.070184901814742,
+              "T06": 0.0839583738634144,
+              "T08": 0.011498160250887549
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1717592964983597
+          },
+          {
+            "setting": 100.0,
+            "errors": {
+              "T02": 0.4358815588406624,
+              "T03": 0.25656807263606973,
+              "T05": 0.070184901814742,
+              "T06": 0.1344425912463828,
+              "T08": 0.012113611948706653
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1818381472973127
+          },
+          {
+            "setting": 1000.0,
+            "errors": {
+              "T02": 0.4354262244246608,
+              "T03": 0.2680605481825474,
+              "T05": 0.070184901814742,
+              "T06": 0.13800927344345,
+              "T08": 0.0189444122578303
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1861250720246461
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_N0": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_N0.joblib",
+      "sha256": "f4b87ba502f4202c2ffe145f021571f71e5cbbcdccd3a5ab823e75cf6778fb6c",
+      "fit": {
+        "selected": 1.0,
+        "inner_trials": [
+          {
+            "alpha": 10.0,
+            "errors": {
+              "T02": 0.4906124580712385,
+              "T03": 0.3588577989315842,
+              "T05": 0.26578925228200656,
+              "T06": 0.08735373903411241,
+              "T08": 0.019595106632280448
+            },
+            "macro_mae": 0.24444167099024444
+          },
+          {
+            "alpha": 1.0,
+            "errors": {
+              "T02": 0.4361236751576609,
+              "T03": 0.38440614130949174,
+              "T05": 0.22013745058262243,
+              "T06": 0.09173667942523692,
+              "T08": 0.01611058891527186
+            },
+            "macro_mae": 0.2297029070780568
+          },
+          {
+            "alpha": 0.1,
+            "errors": {
+              "T02": 0.43215339032640926,
+              "T03": 0.39966087241064124,
+              "T05": 0.20754065237619557,
+              "T06": 0.11482297067590297,
+              "T08": 0.07455529230529113
+            },
+            "macro_mae": 0.24574663561888804
+          }
+        ]
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_N1": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_N1.joblib",
+      "sha256": "4882a29415d56860466c21423f05a12f2c5cd01bc7a67a10c6459f3297eccd92",
+      "fit": {
+        "selected": 1.0,
+        "inner_trials": [
+          {
+            "alpha": 10.0,
+            "errors": {
+              "T02": 0.4906124580712385,
+              "T03": 0.3588577989315842,
+              "T05": 0.2657892522820066,
+              "T06": 0.08735373903411232,
+              "T08": 0.01959510663228045
+            },
+            "macro_mae": 0.24444167099024444
+          },
+          {
+            "alpha": 1.0,
+            "errors": {
+              "T02": 0.4361236751576609,
+              "T03": 0.38440614130949186,
+              "T05": 0.22013745058262238,
+              "T06": 0.09173667942523714,
+              "T08": 0.01611058891527189
+            },
+            "macro_mae": 0.22970290707805688
+          },
+          {
+            "alpha": 0.1,
+            "errors": {
+              "T02": 0.43215339032640926,
+              "T03": 0.39966087241064124,
+              "T05": 0.2075406523761956,
+              "T06": 0.11482297067590304,
+              "T08": 0.07455529230529143
+            },
+            "macro_mae": 0.24574663561888813
+          }
+        ]
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "protocol_N2": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\protocol_N2.joblib",
+      "sha256": "32285a502ed7d2de695e79a4b094b755d571d1f955eba95d179ed4d967356a0a",
+      "fit": {
+        "selected": 10.0,
+        "inner_trials": [
+          {
+            "alpha": 10.0,
+            "errors": {
+              "T02": 0.6644016003802781,
+              "T03": 0.4349913978691356,
+              "T05": 0.07607320701961671,
+              "T06": 0.061099209047562365,
+              "T08": 0.23428393461617622
+            },
+            "macro_mae": 0.2941698697865538
+          },
+          {
+            "alpha": 1.0,
+            "errors": {
+              "T02": 0.6854929293572222,
+              "T03": 0.43560432281388656,
+              "T05": 0.08141055135970383,
+              "T06": 0.05883233919458721,
+              "T08": 0.3072828742842807
+            },
+            "macro_mae": 0.3137246034019361
+          },
+          {
+            "alpha": 0.1,
+            "errors": {
+              "T02": 0.6915745080931188,
+              "T03": 0.4418085935257788,
+              "T05": 0.08423378756847033,
+              "T06": 0.05845177710213956,
+              "T08": 0.40943114924632645
+            },
+            "macro_mae": 0.3370999631071668
+          }
+        ]
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "protocol"
+    },
+    "replay_M0": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_M0.joblib",
+      "sha256": "4a194b853acc43b844c5352170c23690902302f3695d87aea45a35dc540e8dfb",
+      "fit": {
+        "selected": "published"
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_M1": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_M1.joblib",
+      "sha256": "68e70e31ea49ff70bfffa37ad7152f00ce882793dafabbc1257a259f7b4f1cd6",
+      "fit": {
+        "selected": 0.9020719826440022,
+        "calibration": {
+          "multiplier": 0.9020719826440022,
+          "penalty": 0.0,
+          "training_barrels": [
+            "T02",
+            "T03",
+            "T05",
+            "T06",
+            "T08"
+          ],
+          "training_ids": [
+            "ECLN-bd67d75af38f",
+            "ECLN-8337e70e1b35",
+            "ECLN-51748685cc42",
+            "ECLN-9fd0f707a321",
+            "ECLN-e22e933aadcd",
+            "ECLN-1eebee9bdd58",
+            "ECLN-ef29a93d3ec4",
+            "ECLN-6f7d26981b21",
+            "ECLN-fdaa73e3cd69",
+            "ECLN-b1895baadd62",
+            "ECLN-1c117f3b0ab5",
+            "ECLN-a070ac8d22b7",
+            "ECLN-1b41de703cb8",
+            "ECLN-ed8ca528fac4",
+            "ECLN-4e2600e6ac62",
+            "ECLN-d9ee4085a7be",
+            "ECLN-7ae03d7881ed",
+            "ECLN-a523ecb6f0fb",
+            "ECLN-ffa001ed8df4",
+            "ECLN-eaabc8cc6a02",
+            "ECLN-054d73c340a9",
+            "ECLN-dd51c9672a91",
+            "ECLN-363799bd7a39",
+            "ECLN-d67f084ad72f",
+            "ECLN-cc843a52e410",
+            "ECLN-bbc16de27ce0",
+            "ECLN-a2dc28cf4dc0",
+            "ECLN-817923e2ee94",
+            "ECLN-961e239f298c",
+            "ECLN-fd60320ca16d"
+          ],
+          "training_scale": 0.3374380952380952,
+          "best": {
+            "multiplier": 0.9020719826440022,
+            "macro_mae": 0.15419947329700515,
+            "penalized_loss": 0.45697114662825045,
+            "barrel_mae": {
+              "T02": 0.39663569506250956,
+              "T03": 0.27307674795512665,
+              "T05": 0.020961946910067513,
+              "T06": 0.0691815573082966,
+              "T08": 0.011141419249025454
+            }
+          },
+          "trials": [
+            {
+              "multiplier": 0.5,
+              "macro_mae": 0.26668531720677147,
+              "penalized_loss": 0.7903236800178095,
+              "barrel_mae": {
+                "T02": 0.6188082248785769,
+                "T03": 0.46814266902284274,
+                "T05": 0.06153230019322884,
+                "T06": 0.1674259551460146,
+                "T08": 0.017517436793194372
+              }
+            },
+            {
+              "multiplier": 0.5946035575013605,
+              "macro_mae": 0.23934138188782567,
+              "penalized_loss": 0.7092897490395895,
+              "barrel_mae": {
+                "T02": 0.5432069582013253,
+                "T03": 0.4279525331645207,
+                "T05": 0.05617739596721453,
+                "T06": 0.15220552700196566,
+                "T08": 0.017164495104102413
+              }
+            },
+            {
+              "multiplier": 0.7071067811865476,
+              "macro_mae": 0.203496496354805,
+              "penalized_loss": 0.6030631965582266,
+              "barrel_mae": {
+                "T02": 0.4707131504331321,
+                "T03": 0.3671702001864161,
+                "T05": 0.0428074010128268,
+                "T06": 0.12038225264355537,
+                "T08": 0.0164094774980945
+              }
+            },
+            {
+              "multiplier": 0.8408964152537145,
+              "macro_mae": 0.16302855639375427,
+              "penalized_loss": 0.48313619207316194,
+              "barrel_mae": {
+                "T02": 0.41266831615837063,
+                "T03": 0.30373640537361163,
+                "T05": 0.008132335364636532,
+                "T06": 0.07659660737309162,
+                "T08": 0.014009117699060991
+              }
+            },
+            {
+              "multiplier": 1.0,
+              "macro_mae": 0.1656885869266258,
+              "penalized_loss": 0.4910192099375042,
+              "barrel_mae": {
+                "T02": 0.4328595532484933,
+                "T03": 0.22134983650052695,
+                "T05": 0.06071886987789399,
+                "T06": 0.0991842103297699,
+                "T08": 0.014330464676444955
+              }
+            },
+            {
+              "multiplier": 1.189207115002721,
+              "macro_mae": 0.21135224962353144,
+              "penalized_loss": 0.6263437726982248,
+              "barrel_mae": {
+                "T02": 0.5040593339962255,
+                "T03": 0.16922386962686375,
+                "T05": 0.14906202946022157,
+                "T06": 0.16073406627819514,
+                "T08": 0.07368194875615124
+              }
+            },
+            {
+              "multiplier": 1.414213562373095,
+              "macro_mae": 0.27351101811989964,
+              "penalized_loss": 0.810551689271809,
+              "barrel_mae": {
+                "T02": 0.5723963630726719,
+                "T03": 0.17840142954290875,
+                "T05": 0.2455131902785707,
+                "T06": 0.2127347764108884,
+                "T08": 0.15850933129445846
+              }
+            },
+            {
+              "multiplier": 1.681792830507429,
+              "macro_mae": 0.37690672998865093,
+              "penalized_loss": 1.116965556964476,
+              "barrel_mae": {
+                "T02": 0.7085229700185197,
+                "T03": 0.3390678481558027,
+                "T05": 0.35002339134211846,
+                "T06": 0.2554882716516084,
+                "T08": 0.23143116877520523
+              }
+            },
+            {
+              "multiplier": 2.0,
+              "macro_mae": 0.5064149127146057,
+              "penalized_loss": 1.5007639026568147,
+              "barrel_mae": {
+                "T02": 0.9004077145766712,
+                "T03": 0.5253854794163082,
+                "T05": 0.46785675518142916,
+                "T06": 0.34360802591559364,
+                "T08": 0.29481658848302583
+              }
+            },
+            {
+              "multiplier": 0.8071915660525043,
+              "macro_mae": 0.1728723476484952,
+              "penalized_loss": 0.512308331774209,
+              "barrel_mae": {
+                "T02": 0.4238728685919971,
+                "T03": 0.3197999534461872,
+                "T05": 0.019203962656591494,
+                "T06": 0.08656150832146361,
+                "T08": 0.014923445226236632
+              }
+            },
+            {
+              "multiplier": 0.8760086340403528,
+              "macro_mae": 0.15591417407972386,
+              "penalized_loss": 0.46205267360139446,
+              "barrel_mae": {
+                "T02": 0.4029441709524752,
+                "T03": 0.28634250319840676,
+                "T05": 0.011157831304353591,
+                "T06": 0.06650930333837642,
+                "T08": 0.012617061605007312
+              }
+            },
+            {
+              "multiplier": 0.9214424774896929,
+              "macro_mae": 0.15569696300441976,
+              "penalized_loss": 0.46140896716051133,
+              "barrel_mae": {
+                "T02": 0.4032753859061618,
+                "T03": 0.26305472745963515,
+                "T05": 0.0285420296722932,
+                "T06": 0.07372892778851141,
+                "T08": 0.009883744195497302
+              }
+            },
+            {
+              "multiplier": 0.8996978180720963,
+              "macro_mae": 0.15429133294354933,
+              "penalized_loss": 0.4572433732909791,
+              "barrel_mae": {
+                "T02": 0.397182047290155,
+                "T03": 0.27429603182970014,
+                "T05": 0.020048326158890805,
+                "T06": 0.06863440185834556,
+                "T08": 0.011295857580655063
+              }
+            },
+            {
+              "multiplier": 0.8992540897921224,
+              "macro_mae": 0.15430862677629448,
+              "penalized_loss": 0.45729462367731427,
+              "barrel_mae": {
+                "T02": 0.39728475750892384,
+                "T03": 0.274523743083674,
+                "T05": 0.01987798485173878,
+                "T06": 0.06853241658628093,
+                "T08": 0.011324231850854858
+              }
+            },
+            {
+              "multiplier": 0.9035771812343005,
+              "macro_mae": 0.15428870238242445,
+              "penalized_loss": 0.45723557760589795,
+              "barrel_mae": {
+                "T02": 0.3970269445961065,
+                "T03": 0.27230263474370936,
+                "T05": 0.021543085144128133,
+                "T06": 0.06952967754000977,
+                "T08": 0.01104116988816842
+              }
+            },
+            {
+              "multiplier": 0.9103598632003274,
+              "macro_mae": 0.15480546384229715,
+              "penalized_loss": 0.4587670035686603,
+              "barrel_mae": {
+                "T02": 0.3993681837727172,
+                "T03": 0.26880435527901153,
+                "T05": 0.024179139204304603,
+                "T06": 0.07110970438895528,
+                "T08": 0.01056593656649717
+              }
+            },
+            {
+              "multiplier": 0.9016737907741205,
+              "macro_mae": 0.15421481630057104,
+              "penalized_loss": 0.45701661571956653,
+              "barrel_mae": {
+                "T02": 0.3967269670392117,
+                "T03": 0.27328139696362136,
+                "T05": 0.020808461805751934,
+                "T06": 0.06908962602162508,
+                "T08": 0.011167629672645283
+              }
+            },
+            {
+              "multiplier": 0.9013732815475063,
+              "macro_mae": 0.15422640689787429,
+              "penalized_loss": 0.4570509645304056,
+              "barrel_mae": {
+                "T02": 0.3967959214280734,
+                "T03": 0.2734358038224785,
+                "T05": 0.020692688976032086,
+                "T06": 0.06902028842506402,
+                "T08": 0.011187331837723457
+              }
+            },
+            {
+              "multiplier": 0.9020719826440022,
+              "macro_mae": 0.15419947329700515,
+              "penalized_loss": 0.45697114662825045,
+              "barrel_mae": {
+                "T02": 0.39663569506250956,
+                "T03": 0.27307674795512665,
+                "T05": 0.020961946910067513,
+                "T06": 0.0691815573082966,
+                "T08": 0.011141419249025454
+              }
+            },
+            {
+              "multiplier": 0.9026466211607858,
+              "macro_mae": 0.15421831843095565,
+              "penalized_loss": 0.4570269943058436,
+              "barrel_mae": {
+                "T02": 0.39670893000494356,
+                "T03": 0.2727813112968296,
+                "T05": 0.02118364325671417,
+                "T06": 0.06931434842391039,
+                "T08": 0.011103359172380645
+              }
+            }
+          ]
+        }
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_M2": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_M2.joblib",
+      "sha256": "4a194b853acc43b844c5352170c23690902302f3695d87aea45a35dc540e8dfb",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.4328595532484933,
+              "T03": 0.22134983650052695,
+              "T05": 0.06071886987789399,
+              "T06": 0.0991842103297699,
+              "T08": 0.014330464676444955
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1656885869266258
+          },
+          {
+            "setting": 0.1,
+            "errors": {
+              "T02": 0.40091124363518826,
+              "T03": 0.28385887942272964,
+              "T05": 0.029161939001702445,
+              "T06": 0.06933319818025878,
+              "T08": 0.01112198164283484
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1588774483765428
+          },
+          {
+            "setting": 1.0,
+            "errors": {
+              "T02": 0.41232168111883055,
+              "T03": 0.2821900534752604,
+              "T05": 0.04111397568845895,
+              "T06": 0.07777034638792747,
+              "T08": 0.011127001227348747
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16490461157956524
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.42515449531421917,
+              "T03": 0.24684321258631317,
+              "T05": 0.05604370472969494,
+              "T06": 0.09434551931332405,
+              "T08": 0.011822908588823329
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16684196810647492
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_M2_supported": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_M2_supported.joblib",
+      "sha256": "d6645b061753335e834abda2b6ecb51095c38079da588def74406fd1e8b524a3",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.4328595532484933,
+              "T03": 0.22134983650052695,
+              "T05": 0.06071886987789399,
+              "T06": 0.0991842103297699,
+              "T08": 0.014330464676444955
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1656885869266258
+          },
+          {
+            "setting": 0.1,
+            "errors": {
+              "T02": 0.40091124363518826,
+              "T03": 0.28385887942272964,
+              "T05": 0.029161939001702445,
+              "T06": 0.06933319818025878,
+              "T08": 0.01112198164283484
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1588774483765428
+          },
+          {
+            "setting": 1.0,
+            "errors": {
+              "T02": 0.41232168111883055,
+              "T03": 0.2821900534752604,
+              "T05": 0.04111397568845895,
+              "T06": 0.07777034638792747,
+              "T08": 0.011127001227348747
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16490461157956524
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.42515449531421917,
+              "T03": 0.24684321258631317,
+              "T05": 0.05604370472969494,
+              "T06": 0.09434551931332405,
+              "T08": 0.011822908588823329
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16684196810647492
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_M3": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_M3.joblib",
+      "sha256": "4a194b853acc43b844c5352170c23690902302f3695d87aea45a35dc540e8dfb",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.4328595532484933,
+              "T03": 0.22134983650052695,
+              "T05": 0.06071886987789399,
+              "T06": 0.0991842103297699,
+              "T08": 0.014330464676444955
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1656885869266258
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.4412718219844332,
+              "T03": 0.21656867996634158,
+              "T05": 0.09352095299670922,
+              "T06": 0.08115348967075911,
+              "T08": 0.011125678677643651
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16872812465917736
+          },
+          {
+            "setting": 100.0,
+            "errors": {
+              "T02": 0.42967213081629985,
+              "T03": 0.21026148379395226,
+              "T05": 0.09417765822314701,
+              "T06": 0.13018195573812857,
+              "T08": 0.01083759964363711
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.17502616564303294
+          },
+          {
+            "setting": 1000.0,
+            "errors": {
+              "T02": 0.4317044111904736,
+              "T03": 0.21897701209483797,
+              "T05": 0.09419025401403415,
+              "T06": 0.1440961810299926,
+              "T08": 0.01793205749931525
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.18137998316573073
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_M3_supported": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_M3_supported.joblib",
+      "sha256": "d6645b061753335e834abda2b6ecb51095c38079da588def74406fd1e8b524a3",
+      "fit": {
+        "selected": "identity",
+        "inner_trials": [
+          {
+            "setting": "identity",
+            "errors": {
+              "T02": 0.4328595532484933,
+              "T03": 0.22134983650052695,
+              "T05": 0.06071886987789399,
+              "T06": 0.0991842103297699,
+              "T08": 0.014330464676444955
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.1656885869266258
+          },
+          {
+            "setting": 10.0,
+            "errors": {
+              "T02": 0.4412718219844332,
+              "T03": 0.21656867996634158,
+              "T05": 0.09352095299670922,
+              "T06": 0.08115348967075911,
+              "T08": 0.011125678677643651
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.16872812465917736
+          },
+          {
+            "setting": 100.0,
+            "errors": {
+              "T02": 0.42967213081629985,
+              "T03": 0.21026148379395226,
+              "T05": 0.09417765822314701,
+              "T06": 0.13018195573812857,
+              "T08": 0.01083759964363711
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.17502616564303294
+          },
+          {
+            "setting": 1000.0,
+            "errors": {
+              "T02": 0.4317044111904736,
+              "T03": 0.21897701209483797,
+              "T05": 0.09419025401403415,
+              "T06": 0.1440961810299926,
+              "T08": 0.01793205749931525
+            },
+            "tolerances": {
+              "T02": 0.011999999999999999,
+              "T03": 0.011999999999999999,
+              "T05": 0.0025,
+              "T06": 0.0025,
+              "T08": 0.0012
+            },
+            "macro_mae": 0.18137998316573073
+          }
+        ],
+        "identity_selected": true
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_N0": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_N0.joblib",
+      "sha256": "86ac684280c7606ba84e957a884524307c7a4c6ee362ee861b3a527bce8be80c",
+      "fit": {
+        "selected": 10.0,
+        "inner_trials": [
+          {
+            "alpha": 10.0,
+            "errors": {
+              "T02": 0.43711583241268137,
+              "T03": 0.3605714795588097,
+              "T05": 0.20814618073440985,
+              "T06": 0.08214362895314652,
+              "T08": 0.01908136158644756
+            },
+            "macro_mae": 0.22141169664909902
+          },
+          {
+            "alpha": 1.0,
+            "errors": {
+              "T02": 0.3888884397385368,
+              "T03": 0.399859575995251,
+              "T05": 0.193029858063178,
+              "T06": 0.15709188365348217,
+              "T08": 0.0415058949153083
+            },
+            "macro_mae": 0.23607513047315126
+          },
+          {
+            "alpha": 0.1,
+            "errors": {
+              "T02": 0.390716195182329,
+              "T03": 0.4175671668154742,
+              "T05": 0.18058820703659248,
+              "T06": 0.19272835813186878,
+              "T08": 0.3385977716938507
+            },
+            "macro_mae": 0.304039539772023
+          }
+        ]
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_N1": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_N1.joblib",
+      "sha256": "341ee2ddea38cb09c923507d934c006375c51e0a2024a39dc832b2f854f44fe8",
+      "fit": {
+        "selected": 10.0,
+        "inner_trials": [
+          {
+            "alpha": 10.0,
+            "errors": {
+              "T02": 0.43711583241268137,
+              "T03": 0.3605714795588096,
+              "T05": 0.20814618073440982,
+              "T06": 0.08214362895314652,
+              "T08": 0.019081361586447552
+            },
+            "macro_mae": 0.22141169664909896
+          },
+          {
+            "alpha": 1.0,
+            "errors": {
+              "T02": 0.38888843973853676,
+              "T03": 0.399859575995251,
+              "T05": 0.19302985806317796,
+              "T06": 0.15709188365348234,
+              "T08": 0.0415058949153086
+            },
+            "macro_mae": 0.23607513047315135
+          },
+          {
+            "alpha": 0.1,
+            "errors": {
+              "T02": 0.39071619518232886,
+              "T03": 0.4175671668154742,
+              "T05": 0.18058820703659248,
+              "T06": 0.1927283581318688,
+              "T08": 0.33859777169385186
+            },
+            "macro_mae": 0.3040395397720232
+          }
+        ]
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    },
+    "replay_N2": {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\frozen\\replay_N2.joblib",
+      "sha256": "9af4a29d31ef665ff5e7595b2030cfc5407b1da69f5ed6b3814996f2ed7bde23",
+      "fit": {
+        "selected": 10.0,
+        "inner_trials": [
+          {
+            "alpha": 10.0,
+            "errors": {
+              "T02": 0.658451481157795,
+              "T03": 0.4020085305983678,
+              "T05": 0.06920258611915679,
+              "T06": 0.06976212361787333,
+              "T08": 0.22744600808922064
+            },
+            "macro_mae": 0.2853741459164827
+          },
+          {
+            "alpha": 1.0,
+            "errors": {
+              "T02": 0.6769576242988942,
+              "T03": 0.37862757433207433,
+              "T05": 0.07679640569427264,
+              "T06": 0.07056562258581067,
+              "T08": 0.32273465261247997
+            },
+            "macro_mae": 0.3051363759047064
+          },
+          {
+            "alpha": 0.1,
+            "errors": {
+              "T02": 0.6883504184880801,
+              "T03": 0.369503994893156,
+              "T05": 0.0850111533550706,
+              "T06": 0.07129226128927177,
+              "T08": 0.47158069834035093
+            },
+            "macro_mae": 0.3371477052731859
+          }
+        ]
+      },
+      "training_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58",
+        "ECLN-ef29a93d3ec4",
+        "ECLN-6f7d26981b21",
+        "ECLN-fdaa73e3cd69",
+        "ECLN-b1895baadd62",
+        "ECLN-1c117f3b0ab5",
+        "ECLN-a070ac8d22b7",
+        "ECLN-1b41de703cb8",
+        "ECLN-ed8ca528fac4",
+        "ECLN-4e2600e6ac62",
+        "ECLN-d9ee4085a7be",
+        "ECLN-7ae03d7881ed",
+        "ECLN-a523ecb6f0fb",
+        "ECLN-ffa001ed8df4",
+        "ECLN-eaabc8cc6a02",
+        "ECLN-054d73c340a9",
+        "ECLN-dd51c9672a91",
+        "ECLN-363799bd7a39",
+        "ECLN-d67f084ad72f",
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ],
+      "task": "replay"
+    }
+  },
+  "source_hashes": {
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\run_phase3.py": "afaecc8655aca8a0a36ae084fecc945c9663cb0a8398b5c724c4eefa4a912882",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_common.py": "fda687f1623fd3060ed1179ef7dfe4226fb151c5a4de5a998e991bb95c07415b",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_methods.py": "cf79f50a9a1a42b177c5d471a5ef15c305821c9ef8b167ea7580adebc5cf9ba8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\src\\fit_models.py": "fecd90d71563c51f52f0630c908caf80a2528bf32aa42cb20e4100febb9c5355",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\src\\common.py": "ac217bfb3cd7bf819b23b84611f2aadc15329ebc28af687d61a7e9300b786d79",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\src\\learners.py": "e6fd56c626e89f7ee56c7f719ad89b568356cbf37ad3baddf7f21cb00489b617",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\adapter.py": "b34372bc948a641c5ac62d44a36b3ff4ca5e861184a3f8172ad3f29940966fe6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\gaussian_kernel.py": "14e8a4d6b72e49725b1a1645e19a9d726d541d1d19f254d27a2efd962e5d4765",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\diagnose_failures.py": "cc2d1e0f980ca641540b677fd1095f51ee64213bdbbc3cdbbaa58c3cfc903dc5",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\external_contract_v3.py": "d1c6469326f1d8a6f78039259b6f005fb050d1ca64f49f624f2dd5e2f3de9195",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\freeze_models.py": "61c3d90011b4ec44640b07d551bb417bd1a72a411681fb7f24ecffb6ccc77fca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\freeze_protocol.py": "57172ba42c78ce0a9781a44c9decea563a0510b288f936e78784a4199efc99f7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\make_figures.py": "5e062073d9e3b6c227d0865fb7109922a476712865b543e4a31f7dde45303ab0",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\predict_frozen.py": "b1ff09865d0dbba96944e73472ba7d642e6da957fc51098d2525c520ee1bb631",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\reproduce_baselines.py": "33f8d06f0d4c4c3f1b62f32da52b740bec5d8274f5e5b87641032f9b00b31f8c",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\support_policy.py": "8ebaabda9813abe30cc0ff72065a09066d4bb2acaef67682e23840137f2800c7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\validate_methods.py": "10f57f2442749a8fede609a0b01df13e8a5dd9793150b3361684c1b8c824e58a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\verify_frozen.py": "0a75f5fb7e8e93e03fbdd3b6929940e2f564c4134c8aef93855cf6fd3a1ff882",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\verify_results.py": "559e11963b3d274bca1ff8d61341212df6423fa066af8b6013f1c364260924bd"
+  },
+  "input_hashes": {
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\source_check_results.json": "bf4c3e887cfa02a3d6836c447314cd63ac83605d4f25deef529899786b1959b5",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\live_snapshot.json": "f5a24412d0131ab077229acd11a9e93c4221ab3f47bc5d7662105c4973af41ca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\baseline\\Model_Final.ipynb": "f6d3b8425a59a7c7136ab9463bf850b5982909e1a64fc04451111c69cf4efe73",
+    "D:\\Connor's_Drive\\Codex_Editing\\papers\\ethylene_modeling\\Gwanpua_2018_Hass_Ethylene_Model.pdf": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\hass_audit_2026-11-08\\Hass_Avocado_Data_Audit_and_Model_Readiness.md": "219cfbd05f139f4bf79a8f6fe28c7326741eb676bd40a0d9ad2e8a0b11bff6df",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\Hass_Avocado_Hybrid_ML_Research_Plan.md": "d8d9a2970d7bdb03af3be3e7ef1971b44b0907188c5b3c01fddbe00cd998233d",
+    "C:\\Users\\cslha\\.codex\\.chatgpt-projects\\g-p-69ca83933b508191876a75033a876a49\\Hass_Avocado_ML_Codex_Implementation_Brief.md": "4314925c4a382608c7fc54f70c968caa3a6944ba9111107e4583ff32ca36b0a6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\verification.json": "393ec69ef28f8570b6f18ef242f7d31fba2af9b5e91573c04636c1393daa52ca",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\verification.json": "20e9ebc7dce1f3b607224d0df3cf294bc3eb65405d811408b1a58a1d9b2c9ae8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\replay.py": "380212aeeb1ec303191213a6929e3fa19968624d909bc684f3d4e8ff3fa97299",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_a.csv": "350eea2b6c7ab0c2c743f6bb5f6afb894c3d4a9188be770329b3452d5185cdbb",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_b.csv": "0c12bd094620bbfbe74d0858f73cc93ce02c628956006afb5928f954b53c94d7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\trace_comparison.csv": "40ac08852482d3e7562651775ae98fbf75640d655142a86d763a1ba243dc325e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\reconciled_points.csv": "f1fa0ea525f9a68cc800bb2098e8453b6383639eed8e6f8850134566f1687a7a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\coverage.csv": "178da08d6a567cc5b36e946be20ccd7ab1358e24589b570d0029139740c0e404",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\chamber_ethylene\\histories.csv": "572a2f7ed971f233be544ef8fcf96de9bf9128c2983d160abd1674e38463a81a",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\calibration.py": "051656d85fafb02d26c2ebed585d5f7daaf8e7ff5dc561251d80e188c140949e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\check_mechanism.py": "8adb6acc7d12f0fd579ef590fc6adfec292d5cb889487dd2cdb9dca222749f4e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\mechanism.py": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\plot_results.py": "fecd8494de5a65625ff051c9a1a361a7fee69136006029001c973c6942640bc7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\run_step_2.py": "c9b1bbaede1e3482e395f9e740bb25f23c5a99b1903e20fd5f2aec0a8c0a8b2e",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\baseline\\Synthetic_Data_Tomato.ipynb": "2026d3da84ef642d45476896d64f77cdf03726d409c0eaa01948a3a5ffeeff27",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\ethylene_model_core.py": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_2\\results\\locked_protocol.json": "a7a0b6658e9cea804d93d54e6e0aa9f9d4cec560e6d22efcaccf7fc3c0c3dacd",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\evaluate_v2.py": "f617104527e07518f6fe39234b6297a889e3f78e622abe2846413c12d2aef584",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\hybrid_v2.py": "8ce0cf613ea162e43d96b33c52f959cb277d78038b32b77fe4ab3ac1c9d8f213",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\prepare_data.py": "8110b0ce749ee59726b3d81ed6388052140bb03982a4c83f76d4d4bd3fe48dbb",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\train_v2.py": "0f2daca65aff1800da68c3f9bbf312b9e342a046c2538e010673773abff91266",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\step_3\\results\\v2\\comparison\\predictions.csv": "dde629eae1f57c8aaa722766c294429a4e8ca307623d2458fed0b8067b190eda"
+  },
+  "protocol_sha256": "37fc871cd55ad4506ddf2d3244c1ac45362e5d8662b0d94d494320ee94ac9996",
+  "amendment_sha256": "575fdb014fab116b50e6b02abd76ef3f63cc25fa8384d685e12875f2baa03d52",
+  "training_ids": [
+    "ECLN-bd67d75af38f",
+    "ECLN-8337e70e1b35",
+    "ECLN-51748685cc42",
+    "ECLN-9fd0f707a321",
+    "ECLN-e22e933aadcd",
+    "ECLN-1eebee9bdd58",
+    "ECLN-ef29a93d3ec4",
+    "ECLN-6f7d26981b21",
+    "ECLN-fdaa73e3cd69",
+    "ECLN-b1895baadd62",
+    "ECLN-1c117f3b0ab5",
+    "ECLN-a070ac8d22b7",
+    "ECLN-1b41de703cb8",
+    "ECLN-ed8ca528fac4",
+    "ECLN-4e2600e6ac62",
+    "ECLN-d9ee4085a7be",
+    "ECLN-7ae03d7881ed",
+    "ECLN-a523ecb6f0fb",
+    "ECLN-ffa001ed8df4",
+    "ECLN-eaabc8cc6a02",
+    "ECLN-054d73c340a9",
+    "ECLN-dd51c9672a91",
+    "ECLN-363799bd7a39",
+    "ECLN-d67f084ad72f",
+    "ECLN-cc843a52e410",
+    "ECLN-bbc16de27ce0",
+    "ECLN-a2dc28cf4dc0",
+    "ECLN-817923e2ee94",
+    "ECLN-961e239f298c",
+    "ECLN-fd60320ca16d"
+  ],
+  "training_harvests": [
+    "2017-01-09 NZ shared harvest"
+  ],
+  "temperature_domain_C": [
+    5,
+    20
+  ],
+  "training_synthetic_method": "Real only",
+  "default_research_reference": "M0",
+  "new_external_targets_acquired": 0,
+  "independent_confirmation_complete": false,
+  "initialization": "One bounded regularized scale from the declared prefix; not a reconstruction of multiple biological states",
+  "forcing_convention": "Protocol uses known nominal inlet as an exposure proxy. Full measured replay requires its verified history. Inherited chamber conversion uses 101325 Pa.",
+  "package_versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2"
+  },
+  "protected_files_unchanged": 8842
+}

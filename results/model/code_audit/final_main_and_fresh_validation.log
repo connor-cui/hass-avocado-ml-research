@@ -1,0 +1,116 @@
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 3/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 5/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 7/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 9/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 11/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 13/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 15/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 17/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 19/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 21/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 23/44
+Near-best parameters are stable in this search; this does not establish biological uniqueness.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 25/44
+Highest sampled observed ethylene: 29 µL/kg/h on day 7.
+Model peak: 29.52 µL/kg/h near day 6.75 (numerical estimate).
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 27/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 29/44
+Local ±10% parameter-perturbation scenarios: 300 accepted; 0 rejected.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 31/44
+LSODA/BDF output agreement passed. Sensitivity is a local diagnostic, not parameter certainty.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 33/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 35/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 37/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 39/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 41/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 43/44
+PASS: model/baseline/Synthetic_Data_Tomato.ipynb executed and saved (371,174 bytes).
+model/validation/Chat_Tomato_Validation.ipynb: cell 3/34
+Shared-definition hash and output parity passed; no calibration was rerun while loading.
+model/validation/Chat_Tomato_Validation.ipynb: cell 5/34
+Highest sampled ethylene: 29 on day 7; model peak 29.52 near day 6.75.
+model/validation/Chat_Tomato_Validation.ipynb: cell 7/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 9/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 11/34
+The day-7 forward fit is weakly identified with the available observations; day zero is initialization, not two free constraints.
+model/validation/Chat_Tomato_Validation.ipynb: cell 13/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 15/34
+Near-best real-data fits are stable in this search; no profile expansion is triggered. This does not prove uniqueness.
+model/validation/Chat_Tomato_Validation.ipynb: cell 17/34
+ASSUMED OBSERVATION-NOISE STRESS TESTS: 20 runs per noise condition, 4 selected starts per run.
+model/validation/Chat_Tomato_Validation.ipynb: cell 19/34
+Recovery 0%: 1/20 completed.
+Recovery 0%: 2/20 completed.
+Recovery 0%: 3/20 completed.
+Recovery 0%: 4/20 completed.
+Recovery 0%: 5/20 completed.
+Recovery 0%: 6/20 completed.
+Recovery 0%: 7/20 completed.
+Recovery 0%: 8/20 completed.
+Recovery 0%: 9/20 completed.
+Recovery 0%: 10/20 completed.
+Recovery 0%: 11/20 completed.
+Recovery 0%: 12/20 completed.
+Recovery 0%: 13/20 completed.
+Recovery 0%: 14/20 completed.
+Recovery 0%: 15/20 completed.
+Recovery 0%: 16/20 completed.
+Recovery 0%: 17/20 completed.
+Recovery 0%: 18/20 completed.
+Recovery 0%: 19/20 completed.
+Recovery 0%: 20/20 completed.
+Completed noise condition 0%: 20 runs.
+Recovery 2%: 1/20 completed.
+Recovery 2%: 2/20 completed.
+Recovery 2%: 3/20 completed.
+Recovery 2%: 4/20 completed.
+Recovery 2%: 5/20 completed.
+Recovery 2%: 6/20 completed.
+Recovery 2%: 7/20 completed.
+Recovery 2%: 8/20 completed.
+Recovery 2%: 9/20 completed.
+Recovery 2%: 10/20 completed.
+Recovery 2%: 11/20 completed.
+Recovery 2%: 12/20 completed.
+Recovery 2%: 13/20 completed.
+Recovery 2%: 14/20 completed.
+Recovery 2%: 15/20 completed.
+Recovery 2%: 16/20 completed.
+Recovery 2%: 17/20 completed.
+Recovery 2%: 18/20 completed.
+Recovery 2%: 19/20 completed.
+Recovery 2%: 20/20 completed.
+Completed noise condition 2%: 20 runs.
+Recovery 5%: 1/20 completed.
+Recovery 5%: 2/20 completed.
+Recovery 5%: 3/20 completed.
+Recovery 5%: 4/20 completed.
+Recovery 5%: 5/20 completed.
+Recovery 5%: 6/20 completed.
+Recovery 5%: 7/20 completed.
+Recovery 5%: 8/20 completed.
+Recovery 5%: 9/20 completed.
+Recovery 5%: 10/20 completed.
+Recovery 5%: 11/20 completed.
+Recovery 5%: 12/20 completed.
+Recovery 5%: 13/20 completed.
+Recovery 5%: 14/20 completed.
+Recovery 5%: 15/20 completed.
+Recovery 5%: 16/20 completed.
+Recovery 5%: 17/20 completed.
+Recovery 5%: 18/20 completed.
+Recovery 5%: 19/20 completed.
+Recovery 5%: 20/20 completed.
+Completed noise condition 5%: 20 runs.
+39/60 completed runs recovered outputs within 5% normalized RMSE but had >20% error in at least one parameter.
+The model trajectory can be recoverable while individual parameters are not uniquely determined by this experimental design.
+model/validation/Chat_Tomato_Validation.ipynb: cell 21/34
+Independent real-data validation is still required.
+model/validation/Chat_Tomato_Validation.ipynb: cell 23/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 25/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 27/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 29/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 31/34
+Saved one consolidated evaluation table; real and synthetic sections remain separate.
+model/validation/Chat_Tomato_Validation.ipynb: cell 33/34
+PASS: model/validation/Chat_Tomato_Validation.ipynb executed and saved (294,744 bytes).

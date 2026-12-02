@@ -1,0 +1,111 @@
+{
+  "observations": 536,
+  "publications": 22,
+  "stable_series": 86,
+  "eligibility": {
+    "Limited-use": 266,
+    "Conditional": 122,
+    "Excluded": 109,
+    "Primary": 39
+  },
+  "verification": {
+    "Accepted numerical observation": 418,
+    "Not verified; excluded from calibration": 109,
+    "Accepted stage-only observation": 9
+  },
+  "gas_conversions_recomputed": 65,
+  "unexplained_numeric_changes": 0,
+  "duplicate_scientific_identity_groups": [],
+  "photo_hue_rows": 57,
+  "instrument_hue_rows": 19,
+  "tasks": {
+    "wt_tomato": {
+      "rows": 27,
+      "series": 4,
+      "publications": 4,
+      "required_predictors": [
+        "time_days",
+        "temperature_C",
+        "clock_anchor",
+        "harvest_stage"
+      ],
+      "target": "ethylene_uL_kg_h",
+      "original_contract_shape": [
+        27,
+        8
+      ],
+      "task_csv": "results/dataset_audit/20261029_final/wt_tomato_ml.csv",
+      "reopened": true,
+      "optional_HSV_rows": 11,
+      "optional_cultivar_missing": 5
+    },
+    "hass_reference": {
+      "rows": 12,
+      "series": 1,
+      "publications": 1,
+      "required_predictors": [
+        "time_days",
+        "temperature_C",
+        "clock_anchor",
+        "harvest_stage"
+      ],
+      "target": "ethylene_uL_kg_h",
+      "original_contract_shape": [
+        12,
+        8
+      ],
+      "task_csv": "results/dataset_audit/20261029_final/hass_reference_ml.csv",
+      "reopened": true,
+      "optional_HSV_rows": 0,
+      "optional_cultivar_missing": 0
+    }
+  },
+  "three_cycles": [
+    {
+      "cycle": 1,
+      "scope": "Scientific",
+      "result": "All536 live rows reconciled to retained source evidence;65 conversions independently recomputed; primary methods reopened;109 unresolved rows remain excluded from calibration."
+    },
+    {
+      "cycle": 2,
+      "scope": "Modeling and handoff",
+      "result": "Optional unreported cultivar removed from required features;4 source-grouped WT folds; existing input contracts pass; current-parent noise handoffs execute; legacy mechanistic mismatch remains explicit."
+    },
+    {
+      "cycle": 3,
+      "scope": "Execution and integrity",
+      "result": "Live native K:R values read back exactly; all536 original A:J cells preserved; task CSVs reopened;10000-row current-parent noise run verified; research/audit sources unchanged; authority guide updated."
+    }
+  ],
+  "python": "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "completed_at_utc": "2026-10-29T13:06:16.849618+00:00",
+  "test_results": [
+    {
+      "log": "final_dataset_tests.log",
+      "tests": 14,
+      "status": "passed"
+    },
+    {
+      "log": "existing_contract_tests.log",
+      "tests": 9,
+      "status": "passed"
+    },
+    {
+      "log": "existing_time_tests.log",
+      "tests": 2,
+      "status": "passed"
+    },
+    {
+      "log": "wt_integration_tests.log",
+      "tests": 19,
+      "status": "passed"
+    }
+  ],
+  "tests_passed": 44,
+  "full_master_entirely_ml_ready": false,
+  "real_WT_task_ready": true,
+  "current_parent_noise_handoff_ready": true,
+  "legacy_mechanistic_recalibration_approved": false
+}

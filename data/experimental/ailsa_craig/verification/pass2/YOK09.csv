@@ -1,0 +1,13 @@
+Series,Time (days),Ethylene (uL/kg/h),Error half-length,Notes
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",,,,Day ~1 WT circle not identifiable: day-1 cluster shows open square plus a grey-filled arc (RiEIL); WT circle hidden or absent. Not recorded.
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",2.01,0.165,,ring fit r=7.0px; no visible bar (smaller than marker)
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",3.0,0.198,,ring fit r=7.5px; lower half hidden behind open square; centre from upper arc
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",3.92,1.761,0.57,"ring fit r=7.0px; upper 0.55, lower 0.59"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",4.91,2.917,1.042,"ring fit r=6.5px; upper 1.03, lower 1.06"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",6.91,4.578,0.261,"ring fit r=6.5px; bar barely longer than marker; upper 0.21, lower 0.31"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",8.89,6.63,1.059,"ring fit r=6.5px; upper 1.06, lower 1.06"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",10.89,5.116,0.57,"ring fit r=7.0px; upper 0.55, lower 0.59"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",12.9,3.438,0.301,"ring fit r=6.5px; upper 0.26, lower 0.34"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",14.92,2.013,,"ring fit r=7.0px; overlaps grey square/RiEIL bars; bar ownership ambiguous, not read"
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",17.98,2.209,,ring fit r=7.0px; overlaps RiEIL and WT+1-MCP markers; no bar read
+"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",19.97,0.996,,ring fit r=6.5px; no visible bar

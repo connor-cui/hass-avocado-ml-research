@@ -1,0 +1,67 @@
+Actual local interpreter: D:\Connor's_Drive\Codex_Editing\.venv\Scripts\python.exe
+Started UTC: 2026-10-22T03:07:19.012575+00:00
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 2/5
+synthetic_data: 10,000 rows × 3 columns; 2,000 copies per recorded day.
+Selected noise SD: 5%. Boundary corrections: {'negative_emissions_clipped': 0, 'hues_wrapped': 0}
+synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb: cell 4/5
+PASS: synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb executed and saved (142,215 bytes).
+synthetic_data/Gwanpua2018_HassEthylene_MonteCarlo.ipynb: cell 2/3
+SUCCESS: synthetic_data contains 10,000 rows × 3 columns.
+PASS: synthetic_data/Gwanpua2018_HassEthylene_MonteCarlo.ipynb executed and saved (117,279 bytes).
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 3/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 5/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 7/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 9/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 11/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 13/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 15/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 17/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 19/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 21/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 23/44
+Near-best parameters are stable in this search; this does not establish biological uniqueness.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 25/44
+Highest sampled observed ethylene: 29 µL/kg/h on day 7.
+Model peak: 29.52 µL/kg/h near day 6.75 (numerical estimate).
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 27/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 29/44
+Local ±10% parameter-perturbation scenarios: 300 accepted; 0 rejected.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 31/44
+LSODA/BDF output agreement passed. Sensitivity is a local diagnostic, not parameter certainty.
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 33/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 35/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 37/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 39/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 41/44
+model/baseline/Synthetic_Data_Tomato.ipynb: cell 43/44
+PASS: model/baseline/Synthetic_Data_Tomato.ipynb executed and saved (371,861 bytes).
+model/validation/Chat_Tomato_Validation.ipynb: cell 3/34
+Shared-definition hash and output parity passed; no calibration was rerun while loading.
+model/validation/Chat_Tomato_Validation.ipynb: cell 5/34
+Highest sampled ethylene: 29 on day 7; model peak 29.52 near day 6.75.
+model/validation/Chat_Tomato_Validation.ipynb: cell 7/34
+Resuming 5 training fits and 60 recovery runs from an identical configuration.
+model/validation/Chat_Tomato_Validation.ipynb: cell 9/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 11/34
+The day-7 forward fit is weakly identified with the available observations; day zero is initialization, not two free constraints.
+model/validation/Chat_Tomato_Validation.ipynb: cell 13/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 15/34
+Near-best real-data fits are stable in this search; no profile expansion is triggered. This does not prove uniqueness.
+model/validation/Chat_Tomato_Validation.ipynb: cell 17/34
+ASSUMED OBSERVATION-NOISE STRESS TESTS: 20 runs per noise condition, 4 selected starts per run.
+model/validation/Chat_Tomato_Validation.ipynb: cell 19/34
+Completed noise condition 0%: 20 runs.
+Completed noise condition 2%: 20 runs.
+Completed noise condition 5%: 20 runs.
+39/60 completed runs recovered outputs within 5% normalized RMSE but had >20% error in at least one parameter.
+The model trajectory can be recoverable while individual parameters are not uniquely determined by this experimental design.
+model/validation/Chat_Tomato_Validation.ipynb: cell 21/34
+Independent real-data validation is still required.
+model/validation/Chat_Tomato_Validation.ipynb: cell 23/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 25/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 27/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 29/34
+model/validation/Chat_Tomato_Validation.ipynb: cell 31/34
+Saved one consolidated evaluation table; real and synthetic sections remain separate.
+model/validation/Chat_Tomato_Validation.ipynb: cell 33/34
+PASS: model/validation/Chat_Tomato_Validation.ipynb executed and saved (287,196 bytes).

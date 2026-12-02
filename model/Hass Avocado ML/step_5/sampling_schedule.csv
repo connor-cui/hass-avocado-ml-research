@@ -1,0 +1,18 @@
+planned_day,planned_hours_from_assignment,jar_efflux_fruit_per_barrel,role,phase_to_capture
+0,0,5,pre-dose baseline complete before treatment,starting low efflux
+0.5,12,5,follow-up,early response
+1,24,5,follow-up,early response
+2,48,5,follow-up,rising efflux
+2.5,60,5,follow-up,rising efflux
+3,72,5,follow-up,rapid rise or early peak
+3.5,84,5,follow-up,rapid rise or early peak
+4,96,5,follow-up,early peak window
+4.5,108,5,follow-up,early peak or decline
+5,120,5,follow-up,later rise or decline
+5.5,132,5,follow-up,later peak window
+6,144,5,follow-up,later peak window
+6.5,156,5,follow-up,later peak or decline
+7,168,5,follow-up,decline
+8,192,5,follow-up,decline
+9,216,5,follow-up,post-peak
+10,240,5,follow-up,post-peak

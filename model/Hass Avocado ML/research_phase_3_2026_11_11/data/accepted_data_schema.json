@@ -1,0 +1,23 @@
+{
+  "schema_version": "phase3-1",
+  "purpose": "Versioned numerical CSV plus separate provenance JSON, reviewed before adapter use. Inventory leads are not numerical data.",
+  "required_csv_fields": ["observation_id", "study_id", "harvest_id", "group_id", "cultivar", "source_url", "source_kind", "time_origin", "day", "storage_temperature_C", "assay_temperature_C", "assay_method", "target", "unit"],
+  "cultivar": "Hass",
+  "source_kind": ["measured_raw", "double_traced_measured"],
+  "native_units": ["nmol/kg/s", "uL/kg/h", "µL/kg/h"],
+  "volume_unit_requirements": ["volume_reference_temperature_C", "volume_reference_pressure_Pa"],
+  "conversion": "nmol/kg/s = (uL/kg/h) * pressure_Pa / (8.314462618 * (reference_temperature_C + 273.15) * 3600)",
+  "conversion_limit": "Reference pressure and temperature describe the reported gas volume, not an invented laboratory atmosphere. Concentration ppm and respiration units are not flux units.",
+  "required_manifest_attestations": ["numerical_source_verified", "assay_compatibility_reviewed", "clock_mapping_reviewed", "no_target_based_exclusions"],
+  "roles": ["training", "exploratory_external", "untouched_confirmation"],
+  "allowed_normalization": ["none", "training_only"],
+  "evaluation_manifest_fields": ["training_observation_ids", "training_group_ids", "training_harvest_ids", "training_study_ids", "generator_observation_ids", "frozen_model_sha256", "frozen_training_sha256"],
+  "confirmation_manifest_fields": ["outcomes_previously_viewed", "independent_harvest_verified", "first_target_access_utc", "model_freeze_utc"],
+  "confirmation_rules": "Independent harvest; no training or generator lineage overlap; verified freeze before first outcome access; previously inspected studies cannot become untouched targets.",
+  "known_viewed_studies": ["Gwanpua2018", "Eaks1978", "Eaks1983", "MenaChacon2025"],
+  "executable_contract": "src/external_contract_v3.py",
+  "contract_limit": "A structural pass checks supplied attestations, not their truth, and does not authorize automatic training or numerical ingestion.",
+  "current_adapter_requirements": "Constant storage temperature equals assay temperature; reviewed mapping to barrel-assignment days; declared inlet or explicit replay history. Changing temperature requires a separately verified state-continuous adapter.",
+  "additional_provenance_to_supply": ["extraction version", "source figure/table and page", "two independent trace files if digitized", "native value and rounding", "extraction discrepancies", "fruit count and summary definition", "assay flow and gas convention", "harvest/maturity documentation", "treatment history", "time-zero mapping", "reviewer decision and unresolved metadata"],
+  "new_accepted_external_numerical_rows": 0
+}

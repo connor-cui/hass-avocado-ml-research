@@ -1,0 +1,15 @@
+{
+  "role": "Exploratory controlled time-basis ablation, declared before execution",
+  "question": "Do time representation limits explain part of the error without normalizing emission?",
+  "bases": {
+    "ordinary quadratic": "Matched existing absolute quadratic Ridge control",
+    "thermal quadratic": "Use the same published 59 kJ/mol climacteric clock already tested in B3, but keep absolute target units",
+    "time interactions": "Add day-by-temperature, day-by-log-dose and their squared-time counterparts"
+  },
+  "regularization": [10, 1, 0.1],
+  "selection": "Inner held-barrel physical MAE only; separate fixed-arm and selected-basis tables",
+  "data": "Same five primary barrels and thirty original observations; no new measurements",
+  "augmentation": "Same training-only 5-percent Gaussian and eligible timing or simulation arms",
+  "interpretation": "The thermal clock is a transferred modeling assumption. Flexible interactions may overfit four training groups.",
+  "forbidden": ["outer-error tuning", "test peak normalization", "changes to original model or completed experiments"]
+}

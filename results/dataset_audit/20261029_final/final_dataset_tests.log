@@ -1,0 +1,19 @@
+test_all_65_digitizations_are_labeled_correctly (test_verified_ethylene_dataset.VerifiedDatasetTests.test_all_65_digitizations_are_labeled_correctly) ... ok
+test_all_observations_and_stable_series_survive (test_verified_ethylene_dataset.VerifiedDatasetTests.test_all_observations_and_stable_series_survive) ... ok
+test_changed_target_or_metadata_invalidates_lineage (test_verified_ethylene_dataset.VerifiedDatasetTests.test_changed_target_or_metadata_invalidates_lineage) ... ok
+test_corrupt_synthetic_values_schema_or_ids_cannot_pass (test_verified_ethylene_dataset.VerifiedDatasetTests.test_corrupt_synthetic_values_schema_or_ids_cannot_pass) ... ok
+test_edited_or_misaligned_real_rows_are_not_reviewed_inputs (test_verified_ethylene_dataset.VerifiedDatasetTests.test_edited_or_misaligned_real_rows_are_not_reviewed_inputs) ... ok
+test_existing_synthetic_input_contract_accepts_real_views (test_verified_ethylene_dataset.VerifiedDatasetTests.test_existing_synthetic_input_contract_accepts_real_views) ... ok
+test_heldout_and_same_publication_leakage_are_rejected (test_verified_ethylene_dataset.VerifiedDatasetTests.test_heldout_and_same_publication_leakage_are_rejected) ... ok
+test_hue_representations_remain_distinct (test_verified_ethylene_dataset.VerifiedDatasetTests.test_hue_representations_remain_distinct) ... ok
+test_master_ids_can_be_reordered_but_not_replaced (test_verified_ethylene_dataset.VerifiedDatasetTests.test_master_ids_can_be_reordered_but_not_replaced) ... ok
+test_noise_is_reproducible_under_master_reordering (test_verified_ethylene_dataset.VerifiedDatasetTests.test_noise_is_reproducible_under_master_reordering) ... ok
+test_noise_runs_from_current_values_and_keeps_time_conditions (test_verified_ethylene_dataset.VerifiedDatasetTests.test_noise_runs_from_current_values_and_keeps_time_conditions) ... ok
+test_source_ledger_hash_is_enforced (test_verified_ethylene_dataset.VerifiedDatasetTests.test_source_ledger_hash_is_enforced) ... ok
+test_task_features_are_complete_without_invented_cultivar (test_verified_ethylene_dataset.VerifiedDatasetTests.test_task_features_are_complete_without_invented_cultivar) ... ok
+test_typed_values_and_species_order (test_verified_ethylene_dataset.VerifiedDatasetTests.test_typed_values_and_species_order) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.159s
+
+OK

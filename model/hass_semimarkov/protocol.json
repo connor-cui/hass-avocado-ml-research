@@ -1,0 +1,44 @@
+{
+  "title": "Regular-timing (semi-Markov) Arrhenius model of Hass ripening stages vs strong baselines",
+  "written": "2026-12-02, before any model in this folder was fitted.",
+  "extends": {
+    "Xavier et al. 2024 (Foods 13:1150)": "same data; probabilistic per-fruit shelf-life forecasts compared with their linear days-left rule and CNN results",
+    "model/hass_multistate (this project)": "independent review showed the memoryless Markov model is over-dispersed (stage-sojourn CV 0.26-0.50, T5 CV 0.06-0.13 vs 1 for exponential) and is beaten by trivial baselines; this study tests the indicated semi-Markov structure against those baselines"
+  },
+  "status": "EXPLORATORY (labels previously analysed). The success criterion is fixed here: the model is useful only if it beats the strongest baseline on the primary metric in a split.",
+  "data": "Xavier 2024 labels (one per fruit-day), 478 fruit, T10 / T20 / Tamb (18.7 C constant), via model/hass_thermal_time/data.py.",
+  "model": {
+    "structure": "hidden semi-Markov: stage k = 1..4 lasts D_k days, D_k ~ discretised gamma with shape kappa_k and mean m_k(T, i) = u_i * exp(b_k + (Ea/R)(1/T - 1/293.15)); stage 5 absorbing; observed label = true stage (labels are monotone, no error layer)",
+    "frailty": "u_i lognormal(0, s_u^2) on the time scale (accelerated failure time), Gauss-Hermite 15 nodes",
+    "activation_energy": "one shared Ea (per-stage Ea was untestable in the previous study); prior N(66.7, 30^2) kJ/mol",
+    "likelihood": "exact forward algorithm on the expanded state (stage, days in stage), daily panel data, right censoring automatic",
+    "priors": "b_k ~ N(log 3, 1.5^2); log kappa_k ~ N(log 4, 1); log s_u ~ N(log 0.15, 1)",
+    "inference": "MAP by L-BFGS (multi-start); forecasts at MAP"
+  },
+  "validation": {
+    "V1": "train T10 + T20 -> test Tamb",
+    "V2a": "train T20 -> test T10 (Ea from prior only)",
+    "V2b": "train T10 -> test T20 (Ea from prior only)",
+    "V3": "5-fold CV grouped by fruit, all temperatures (same fold assignment as model/hass_multistate)",
+    "forecast_task": "given labels on days 0..3, predict T5 (first day label = 5) and later labels"
+  },
+  "baselines_required": {
+    "B1_median": "training median T5 of the test temperature (V3); for V1 the T20 median; for V2 the training median scaled by the frozen ratio 2.79 (and also unscaled), all rounded to whole days",
+    "B2_lookup": "days-left lookup: median remaining days among training fruit at the same temperature, day and stage (V3 only, as in the review)"
+  },
+  "metrics": {
+    "primary": "T5 MAE in days on test fruit with T5 > 3 observed",
+    "secondary": [
+      "80% predictive interval coverage and width for T5 (horizon 120 days, unbounded upper limits counted as covering)",
+      "log score per later observation",
+      "days-left MAE (V3) vs B2_lookup and Xavier Table 6"
+    ],
+    "statistics": "fruit bootstrap 95% interval of paired MAE differences vs the best baseline; margin 0.25 day"
+  },
+  "reporting": "All splits, both baselines, posterior/MAP parameters with Gwanpua values for context, and the CV of observed T5 and stage durations.",
+  "clarifications_before_fitting": [
+    "On day 0 each fruit is taken to have just entered its observed stage (duration 1); all fruit are at stage 1 on day 0.",
+    "Gamma durations are discretised by rounding up to whole days (mean about +0.5 day).",
+    "The cross-validation fold assignment reproduces model/hass_multistate (same seed and order)."
+  ]
+}

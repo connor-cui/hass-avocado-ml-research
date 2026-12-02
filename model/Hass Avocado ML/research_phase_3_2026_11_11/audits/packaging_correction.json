@@ -1,0 +1,8 @@
+{
+  "stage": "Handoff packaging",
+  "initial_issue": "The existing audited observations use source URL and barrel_id fields rather than study_id.",
+  "correction": "Mapped explicit study/source and barrel identifier aliases in the prospective lineage specification; reran the package check successfully.",
+  "scientific_models_changed": false,
+  "incomplete_generated_snapshot_removed": true,
+  "final_snapshot": "audits/source_snapshot/verified"
+}

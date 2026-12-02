@@ -1,0 +1,38 @@
+{
+  "prior_execution_evidence": [
+    {
+      "notebook": "AugGuide_GaussianNoise_SyntheticData.ipynb",
+      "current_sha256": "863c2ca5923d4fefed57c5004f29b916246f227d8644b2d9d74f4a56885b763f",
+      "matches_previous_executed_source": true,
+      "prior_shape": [
+        10,
+        3
+      ]
+    },
+    {
+      "notebook": "Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+      "current_sha256": "949c11991e6e364fa36af2db475c9df572a803245a78dea073166cd9b2e08679",
+      "matches_previous_executed_source": true,
+      "prior_shape": [
+        30,
+        3
+      ]
+    }
+  ],
+  "protected_legacy_emissions": [
+    0,
+    1,
+    11,
+    29,
+    10
+  ],
+  "current_corrected_cherry_emissions": [
+    0.0,
+    1.0,
+    11.0,
+    28.0,
+    8.0
+  ],
+  "mechanistic_recalibration_approved": false,
+  "reason": "Protected mechanistic center remains tied to its legacy values and25C/air/0–9d domain. New Gaussian adapter does not refit or authorize that mechanism."
+}

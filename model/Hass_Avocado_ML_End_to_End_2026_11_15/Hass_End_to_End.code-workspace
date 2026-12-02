@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {"name": "1. Hass End-to-End (NEW - work here)", "path": "."},
+    {"name": "2. Phase 4 reference (read-only)", "path": "../Hass Avocado ML/research_phase_4_2026_11_14"},
+    {"name": "3. Historical Hass ML project (read-only)", "path": "../Hass Avocado ML"},
+    {"name": "4. Original baseline notebooks (read-only)", "path": "../baseline"}
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:1. Hass End-to-End (NEW - work here)}/../../.venv/Scripts/python.exe",
+    "terminal.integrated.cwd": "${workspaceFolder:1. Hass End-to-End (NEW - work here)}",
+    "terminal.integrated.env.windows": {"PYTHONDONTWRITEBYTECODE": "1"},
+    "files.exclude": {"**/__pycache__": true, "**/.deps": true},
+    "files.readonlyInclude": {"**/Hass Avocado ML/**": true, "**/baseline/**": true, "**/reference_code/**": true}
+  }
+}

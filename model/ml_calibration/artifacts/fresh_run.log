@@ -1,0 +1,299 @@
+### loso Tue Dec  1 14:35:31 EST 2026
+== loso
+== loso done in 29590 s
+### loro Tue Dec  1 22:48:46 EST 2026
+== loro
+== loro done in 4029 s
+### full Tue Dec  1 23:56:00 EST 2026
+== full
+== full done in 1151 s
+### supplement Wed Dec  2 00:15:13 EST 2026
+== supplement
+== supplement done in 2020 s
+### parity_gibbs Wed Dec  2 00:48:56 EST 2026
+== parity_gibbs
+{
+  "emulator": {
+    "seconds": 13.933659553527832,
+    "iterations": 20000,
+    "burn": 5000,
+    "chains": 4,
+    "acceptance": 0.3657875,
+    "rhat": [
+      1.0861246623161782,
+      1.038405513276045,
+      1.0889833895834788,
+      1.1215765218149076,
+      1.030086834120041
+    ],
+    "median": [
+      -1.2930896082775138,
+      -0.6289085105365775,
+      -1.3606192048006107,
+      -0.5053257158460851,
+      -0.7109353575973182
+    ],
+    "q05": [
+      -2.0224096852238502,
+      -2.367629154220481,
+      -3.264087762288614,
+      -2.0457200287207886,
+      -1.4679719698294142
+    ],
+    "q95": [
+      1.170918631614173,
+      1.5031816275936314,
+      -0.48534029792064703,
+      1.2338572396215195,
+      -0.0379455806101874
+    ]
+  },
+  "exact_ode": {
+    "seconds": 1749.4474649429321,
+    "iterations": 20000,
+    "burn": 5000,
+    "chains": 4,
+    "acceptance": 0.2753,
+    "rhat": [
+      1.0075389802758399,
+      1.0215651543976743,
+      1.0157311001858953,
+      1.0270661173154902,
+      1.0077170049697834
+    ],
+    "median": [
+      -1.087286379917927,
+      -0.6150372566169142,
+      -1.543455122498858,
+      -0.3456026388382495,
+      -0.6791622463764324
+    ],
+    "q05": [
+      -1.9686857835869704,
+      -2.679640221001406,
+      -3.3713244035262173,
+      -2.0965318329863893,
+      -1.41431280971302
+    ],
+    "q95": [
+      0.921391000287197,
+      1.0326306987636453,
+      -0.5631752300830059,
+      1.587521993950659,
+      -0.006051121384679425
+    ]
+  },
+  "names": [
+    "log_Vmax_C2H4",
+    "log_kdiff_ref",
+    "log_kclim_ref",
+    "logit_fclim_0",
+    "log_sigma"
+  ]
+}
+== parity_gibbs done in 1763 s
+
+### Sensitivity: comparisons using converged fits only
+
+- hierarchical - single, k=2: mean -0.300 over 3 series {'Ailsa Craig': -0.9255, 'Micro-Tom': -0.5613, 'Rojito': 0.587}
+- hierarchical - single, k=3: mean -0.411 over 2 series {'Micro-Tom': -1.2297, 'Rojito': 0.4086}
+- hierarchical - pooled, k=2: mean -0.080 over 4 series {'Ailsa Craig': 0.6387, 'Cherry': -1.2122, 'Micro-Tom': 0.3021, 'Rojito': -0.0467}
+- hierarchical - pooled, k=3: mean +0.384 over 3 series {'Ailsa Craig': 1.4419, 'Micro-Tom': 0.1134, 'Rojito': -0.4027}
+
+### Non-converged leave-one-series-out fits (kept and flagged, protocol amendment 3)
+
+| fold | model | tau_scale | rhat_max | ode_importance_efficiency |
+|---|---|---|---|---|
+| hold Micro-Tom k=1 | hierarchical | 1.000 | 1.099 | 0.823 |
+| hold Ailsa Craig k=1 | pooled | 1.000 | 1.180 | 0.884 |
+| hold Ailsa Craig k=3 | single | 1.000 | 1.017 | 0.041 |
+| hold Cherry k=2 | single | 1.000 | 1.080 | 0.703 |
+| hold Cherry k=3 | single | 1.000 | 1.120 | 0.543 |
+| hold Cherry k=3 | hierarchical | 1.000 | 1.050 | 0.722 |
+
+## Leave-one-series-out forecasting (primary, tau prior 1.0)
+
+| k | model | series | points | log_mae | mae | coverage80 | interval_score |
+|---|---|---|---|---|---|---|---|
+| 1 | One series only (Bayes) | 4 | 23 | 2.469 | 4.889 | 1.000 | 6.336 |
+| 1 | All WT, complete pooling | 4 | 23 | 1.240 | 4.824 | 0.557 | 7.715 |
+| 1 | All WT, partial pooling | 4 | 23 | 1.280 | 4.415 | 0.875 | 4.591 |
+| 1 | Gaussian process (pure ML) | 4 | 23 | 1.057 | 4.928 | 0.506 | 5.289 |
+| 1 | Persistence (naive) | 4 | 23 | 1.974 | 4.764 | — | — |
+| 2 | One series only (Bayes) | 4 | 19 | 1.450 | 4.867 | 0.875 | 5.617 |
+| 2 | All WT, complete pooling | 4 | 19 | 1.087 | 5.577 | 0.592 | 5.486 |
+| 2 | All WT, partial pooling | 4 | 19 | 1.008 | 4.304 | 0.725 | 3.475 |
+| 2 | Gaussian process (pure ML) | 4 | 19 | 1.077 | 5.592 | 0.492 | 5.515 |
+| 2 | Persistence (naive) | 4 | 19 | 1.660 | 5.966 | — | — |
+| 2 | One series, existing least squares | 4 | 19 | 1.738 | 8.434 | — | — |
+| 3 | One series only (Bayes) | 4 | 15 | 1.134 | 4.319 | 0.778 | 5.745 |
+| 3 | All WT, complete pooling | 4 | 15 | 0.744 | 4.848 | 0.750 | 4.052 |
+| 3 | All WT, partial pooling | 4 | 15 | 0.842 | 3.408 | 0.611 | 3.652 |
+| 3 | Gaussian process (pure ML) | 4 | 15 | 0.919 | 4.529 | 0.667 | 5.108 |
+| 3 | Persistence (naive) | 4 | 15 | 1.378 | 5.327 | — | — |
+| 3 | One series, existing least squares | 4 | 15 | 1.179 | 3.942 | — | — |
+
+
+### Per series log-MAE
+
+| k | model | Ailsa Craig | Cherry | Micro-Tom | Rojito |
+|---|---|---|---|---|---|
+| 1 | Gaussian process (pure ML) | 0.837 | 1.598 | 0.902 | 0.892 |
+| 1 | All WT, partial pooling | 0.614 | 2.641 | 1.151 | 0.714 |
+| 1 | Persistence (naive) | 1.866 | 4.285 | 1.283 | 0.463 |
+| 1 | All WT, complete pooling | 0.854 | 2.773 | 0.518 | 0.816 |
+| 1 | One series only (Bayes) | 2.060 | 4.176 | 2.958 | 0.680 |
+| 2 | Gaussian process (pure ML) | 0.822 | 1.291 | 1.056 | 1.139 |
+| 2 | All WT, partial pooling | 1.424 | 0.739 | 0.895 | 0.974 |
+| 2 | Persistence (naive) | 2.053 | 2.516 | 1.210 | 0.862 |
+| 2 | All WT, complete pooling | 0.785 | 1.951 | 0.593 | 1.020 |
+| 2 | One series only (Bayes) | 2.349 | 1.608 | 1.456 | 0.387 |
+| 2 | One series, existing least squares | 2.088 | 0.974 | 3.050 | 0.838 |
+| 3 | Gaussian process (pure ML) | 1.014 | 0.805 | 0.648 | 1.207 |
+| 3 | All WT, partial pooling | 1.921 | 0.507 | 0.222 | 0.719 |
+| 3 | Persistence (naive) | 2.281 | 0.622 | 1.974 | 0.635 |
+| 3 | All WT, complete pooling | 0.479 | 1.265 | 0.108 | 1.121 |
+| 3 | One series only (Bayes) | 2.149 | 0.624 | 1.451 | 0.310 |
+| 3 | One series, existing least squares | 2.298 | 0.576 | 1.195 | 0.647 |
+
+
+## Within-series leave-one-reading-out (interpolation)
+
+| series | hierarchical | single |
+|---|---|---|
+| Ailsa Craig | 0.365 | 0.406 |
+| Cherry | 0.733 | 0.906 |
+| Micro-Tom | 0.424 | 0.635 |
+| Rojito | 0.406 | 0.397 |
+
+
+## Posterior SD ratio, partial pooling / single series (all readings)
+
+| series | log_Vmax_C2H4_sd | log_kdiff_ref_sd | log_kclim_ref_sd | logit_fclim_0_sd |
+|---|---|---|---|---|
+| Rojito | 1.088 | 1.079 | 0.872 | 0.940 |
+| Micro-Tom | 1.037 | 0.813 | 0.864 | 1.059 |
+| Ailsa Craig | 1.592 | 1.061 | 0.949 | 1.078 |
+| Cherry | 0.819 | 0.709 | 0.928 | 1.172 |
+
+
+## Posterior correlations (identifiability)
+
+| model | series | corr_logkclim_logitfclim0 | corr_logVmax_logkdiff | sigma_median |
+|---|---|---|---|---|
+| single | Rojito | -0.265 | 0.472 | 0.322 |
+| single | Micro-Tom | -0.527 | 0.466 | 0.468 |
+| single | Ailsa Craig | -0.965 | 0.653 | 0.470 |
+| single | Cherry | -0.526 | 0.236 | 0.489 |
+| hierarchical | Rojito | -0.715 | 0.707 | 0.450 |
+| hierarchical | Micro-Tom | -0.794 | 0.609 | 0.450 |
+| hierarchical | Ailsa Craig | -0.962 | 0.688 | 0.450 |
+| hierarchical | Cherry | -0.906 | 0.407 | 0.450 |
+
+
+## Secondary: Ustun cultivars (assumed 20 °C)
+
+| k | model | series | points | log_mae | mae | coverage80 |
+|---|---|---|---|---|---|---|
+| 1 | Gaussian process (pure ML) | 5 | 50 | 0.443 | 1.213 | 0.840 |
+| 2 | Gaussian process (pure ML) | 5 | 45 | 0.477 | 1.334 | 0.756 |
+| 3 | Gaussian process (pure ML) | 5 | 40 | 0.528 | 1.492 | 0.725 |
+| 1 | All WT, partial pooling | 5 | 50 | 0.586 | 1.734 | 1.000 |
+| 2 | All WT, partial pooling | 5 | 45 | 0.597 | 1.819 | 0.911 |
+| 3 | All WT, partial pooling | 5 | 40 | 0.551 | 1.626 | 0.875 |
+| 1 | Partial pooling + 5 Ustun cultivars | 1 | 4 | 2.414 | 11.147 | 0.250 |
+| 2 | Partial pooling + 5 Ustun cultivars | 1 | 3 | 1.167 | 11.471 | 0.000 |
+| 3 | Partial pooling + 5 Ustun cultivars | 1 | 2 | 0.482 | 8.683 | 0.500 |
+| 1 | Persistence (naive) | 5 | 50 | 0.630 | 1.013 | — |
+| 2 | Persistence (naive) | 5 | 45 | 0.409 | 0.781 | — |
+| 3 | Persistence (naive) | 5 | 40 | 0.277 | 0.547 | — |
+| 1 | All WT, complete pooling | 5 | 50 | 0.693 | 2.121 | 0.860 |
+| 2 | All WT, complete pooling | 5 | 45 | 0.764 | 2.393 | 0.778 |
+| 3 | All WT, complete pooling | 5 | 40 | 0.745 | 2.282 | 0.800 |
+| 1 | One series only (Bayes) | 5 | 50 | 1.000 | 1.122 | 1.000 |
+| 2 | One series only (Bayes) | 5 | 45 | 0.465 | 1.483 | 1.000 |
+| 3 | One series only (Bayes) | 5 | 40 | 0.464 | 1.421 | 1.000 |
+
+{
+ "confirmatory": [
+  {
+   "comparison": "hierarchical - single",
+   "k": 2,
+   "n_series": 4,
+   "mean_difference": -0.44227450014831726,
+   "per_series": {
+    "Ailsa Craig": -0.9255,
+    "Cherry": -0.8693,
+    "Micro-Tom": -0.5613,
+    "Rojito": 0.587
+   },
+   "better_count": 3,
+   "worse_count": 1,
+   "better_by_margin": 3,
+   "worse_by_margin": 1,
+   "min_one_sided_sign_p": 0.0625
+  },
+  {
+   "comparison": "hierarchical - single",
+   "k": 3,
+   "n_series": 4,
+   "mean_difference": -0.2914604516097612,
+   "per_series": {
+    "Ailsa Craig": -0.2279,
+    "Cherry": -0.1168,
+    "Micro-Tom": -1.2297,
+    "Rojito": 0.4086
+   },
+   "better_count": 3,
+   "worse_count": 1,
+   "better_by_margin": 3,
+   "worse_by_margin": 1,
+   "min_one_sided_sign_p": 0.0625
+  },
+  {
+   "comparison": "hierarchical - pooled",
+   "k": 2,
+   "n_series": 4,
+   "mean_difference": -0.07951359516201062,
+   "per_series": {
+    "Ailsa Craig": 0.6387,
+    "Cherry": -1.2122,
+    "Micro-Tom": 0.3021,
+    "Rojito": -0.0467
+   },
+   "better_count": 2,
+   "worse_count": 2,
+   "better_by_margin": 1,
+   "worse_by_margin": 2,
+   "min_one_sided_sign_p": 0.0625
+  },
+  {
+   "comparison": "hierarchical - pooled",
+   "k": 3,
+   "n_series": 4,
+   "mean_difference": 0.09861941611781122,
+   "per_series": {
+    "Ailsa Craig": 1.4419,
+    "Cherry": -0.758,
+    "Micro-Tom": 0.1134,
+    "Rojito": -0.4027
+   },
+   "better_count": 2,
+   "worse_count": 2,
+   "better_by_margin": 2,
+   "worse_by_margin": 2,
+   "min_one_sided_sign_p": 0.0625
+  }
+ ],
+ "mcmc": {
+  "fits": 112,
+  "not_converged": 18,
+  "rhat_max": 1.6331207585658525,
+  "rhat_over_1_05": 14,
+  "rhat_over_1_1": 7,
+  "ode_efficiency_min": 0.0412136293955697,
+  "ode_efficiency_median": 0.8184808417177004,
+  "ode_efficiency_below_0_10": 4,
+  "median_mcmc_seconds": 462.53433215618134
+ }
+}

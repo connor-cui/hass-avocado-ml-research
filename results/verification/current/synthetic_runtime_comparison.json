@@ -1,0 +1,58 @@
+{
+  "runs": [
+    {
+      "python": "3.12.14",
+      "executable": "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+      "packages": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.3",
+        "ipykernel": "6.29.5"
+      },
+      "mode": "gaussian",
+      "shape": [
+        10000,
+        3
+      ],
+      "payload": "tmp\\verification\\synthetic_runtime_comparison\\runtime_0_gaussian.npz"
+    },
+    {
+      "python": "3.12.14",
+      "executable": "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+      "packages": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.3",
+        "ipykernel": "6.29.5"
+      },
+      "mode": "tomato",
+      "shape": [
+        10000,
+        3
+      ],
+      "payload": "tmp\\verification\\synthetic_runtime_comparison\\runtime_0_tomato.npz"
+    },
+    {
+      "python": "3.12.14",
+      "executable": "D:\\Connor's_Drive\\Codex_Editing\\.venv\\Scripts\\python.exe",
+      "packages": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "matplotlib": "3.10.3",
+        "ipykernel": "6.29.5"
+      },
+      "mode": "avocado",
+      "shape": [
+        10000,
+        3
+      ],
+      "payload": "tmp\\verification\\synthetic_runtime_comparison\\runtime_0_avocado.npz"
+    }
+  ],
+  "comparisons": [],
+  "tolerance": {
+    "rtol": 2e-06,
+    "atol": 2e-07
+  },
+  "working_directory": "D:\\Connor's_Drive\\Codex_Editing\\tmp\\verification\\synthetic_runtime_comparison\\empty_cwd"
+}

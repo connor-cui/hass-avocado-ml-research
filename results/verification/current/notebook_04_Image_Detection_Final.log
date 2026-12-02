@@ -1,0 +1,21 @@
+image_detection/Image_Detection_Final.ipynb: cell 2/2
+Saved 300 synthetic training images to D:\Connor's_Drive\Codex_Editing\data\images\augmented
+Tuned detector settings: {'square_divisor': 3.5, 'down_shift': 0.1, 'glare_pct': 96}
+ day             split  reference_hue  baseline_hue  tuned_hue  baseline_error  tuned_error
+   0          training          65.38        65.374     65.374          -0.006       -0.006
+   3 held_out_original          51.56        51.536     51.536          -0.024       -0.024
+   5          training          33.72        33.761     33.761           0.041        0.041
+   7 held_out_original          23.38        23.352     23.352          -0.028       -0.028
+   9          training          14.12        14.288     14.288           0.168        0.168
+Held-out reference RMSE: original settings 0.026; tuned settings 0.026 degrees.
+These copies test small camera changes, not new tomatoes or new ripening days.
+The kinetic notebook keeps its supplied hue/ethylene measurements; it is not refitted to these copies.
+Signed drift compares a copy with its ORIGINAL; reference error compares with the supplied label.
+            copies  failures  mean_signed_drift  max_absolute_drift  mean_reference_error
+source_day                                                                               
+0              100         0            -0.0380              0.0792               -0.0436
+5              100         0            -0.0376              0.0922                0.0034
+9              100         0             0.0127              0.1130                0.1809
+Shared-channel noise tests a narrow perturbation; it does not reproduce all camera noise.
+Figure asks: which pixels are measured, and does a small image change alter their hue?
+PASS: image_detection/Image_Detection_Final.ipynb executed in memory; source notebook preserved.

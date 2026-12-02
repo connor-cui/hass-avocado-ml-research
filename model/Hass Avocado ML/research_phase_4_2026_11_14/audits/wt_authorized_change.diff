@@ -1,0 +1,69 @@
+--- historical
++++ authorized main notebook
+@@ -1,5 +1,5 @@
+ from pathlib import Path
+-from uuid import uuid4
++from tempfile import TemporaryDirectory
+ from scipy.stats import norm
+ import hashlib
+ import json
+@@ -116,23 +116,23 @@
+ 
+     dataset_number = int(dataset_id.rsplit("#", 1)[1])
+     dataset_name = f"synthetic_data_{dataset_number}"
+-    rng = np.random.default_rng(int(SEED) + dataset_number)
+-
+-    # Each replicate contains the same measured days, in order.
+-    row_indices = np.tile(np.arange(len(observations)), N_REPLICATES)
+-    table = observations[source_columns].iloc[row_indices].reset_index(drop=True)
++    random_generator = np.random.default_rng(int(SEED) + dataset_number)
++
++    # Copy the measured rows in the same day order for every replicate.
++    table = pd.concat([observations[source_columns]] * N_REPLICATES, ignore_index=True)
+     table = table.rename(columns={"synthetic_dataset_id": "dataset_id",
+                                   "observation_id": "parent_observation_id"})
+-    measured = table.pop("ethylene_uL_kg_h").to_numpy(float)
+-    relative_noise = rng.normal(0, NOISE_FRACTION, size=len(measured))
+-    generated = measured * (1 + relative_noise)
+-    if not np.isfinite(generated).all() or (generated < 0).any():
++    original_values = table.pop("ethylene_uL_kg_h").to_numpy(float)
++    # Each copy gets its own random percentage change around zero.
++    relative_changes = random_generator.normal(0, NOISE_FRACTION, size=len(original_values))
++    synthetic_values = original_values * (1 + relative_changes)
++    if not np.isfinite(synthetic_values).all() or (synthetic_values < 0).any():
+         raise ValueError(f"{dataset_name}: negative or nonfinite draw. Review NOISE_FRACTION before exporting.")
+ 
+     table["replicate_id"] = np.repeat(np.arange(1, N_REPLICATES + 1), len(observations))
+-    table["observed_ethylene_uL_kg_h"] = measured
+-    table["noise_sd_uL_kg_h"] = NOISE_FRACTION * np.abs(measured)
+-    table["ethylene_uL_kg_h"] = generated
++    table["observed_ethylene_uL_kg_h"] = original_values
++    table["noise_sd_uL_kg_h"] = NOISE_FRACTION * np.abs(original_values)
++    table["ethylene_uL_kg_h"] = synthetic_values
+     tables[dataset_name] = table
+ 
+ synthetic_data = tables
+@@ -233,9 +233,9 @@
+ 
+ # Write and check the copies in a temporary folder first. The last good tables stay in place if a write fails.
+ # Give staged files the same inherited access as the rest of the export folder.
+-staging = OUT / f".export-{uuid4().hex}"
+-staging.mkdir()
+-try:
++# The temporary folder cleans itself up if writing or checking a file fails.
++with TemporaryDirectory(dir=OUT, prefix=".export-") as temporary_folder:
++    staging = Path(temporary_folder)
+     for dataset_info in datasets:
+         dataset_name = Path(dataset_info["file"]).stem
+         export_path = staging / dataset_info["file"]
+@@ -247,10 +247,6 @@
+         dataset_info["sha256"] = hashlib.sha256(export_path.read_bytes()).hexdigest()
+     for dataset_info in datasets:
+         (staging / dataset_info["file"]).replace(OUT / dataset_info["file"])
+-finally:
+-    for staged_file in staging.iterdir():
+-        staged_file.unlink()
+-    staging.rmdir()
+ 
+ # Save the per-reading checks and the study selection record beside the generated tables.
+ source_summary.to_csv(OUT / "source_observations.csv", index=False)

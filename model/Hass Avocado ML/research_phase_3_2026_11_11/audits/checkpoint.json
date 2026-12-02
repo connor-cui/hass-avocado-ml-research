@@ -1,0 +1,19 @@
+{
+  "phase": "Completed local Phase 3 investigation and handoff",
+  "started_local": "2026-11-11T22:39:07.509123-05:00",
+  "started_utc": "2026-11-12T03:39:07.509123+00:00",
+  "protected_files": 8842,
+  "next_step": "Independent harvest acquisition and predeclared confirmation; no additional model fitting authorized by this handoff alone",
+  "passed_gates": [
+    1,
+    2,
+    3
+  ],
+  "preliminary_saved_configurations": 336,
+  "preliminary_saved_result_check_passed": true,
+  "policy_wrappers_verified": 96,
+  "new_external_numerical_rows": 0,
+  "frozen_interface_checks_passed": true,
+  "final_package_passed": true,
+  "finished_local": "2026-11-11T23:55:51.152594-05:00"
+}

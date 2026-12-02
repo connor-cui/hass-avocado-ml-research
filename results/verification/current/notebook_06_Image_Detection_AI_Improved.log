@@ -1,0 +1,10 @@
+image_detection/Image_Detection_AI_Improved.ipynb: cell 2/5
+image_detection/Image_Detection_AI_Improved.ipynb: cell 4/5
+Mean Hue (OpenCV 0–179): 32.68
+Mean Saturation (0–255): 161.24
+Mean Value (0–255): 174.48
+Detected fruit contour area: 39434.5 pixels²
+Analysis-square size: 106 × 106 pixels
+Valid analyzed pixels: 9714
+Hue (degrees; existing model interface): 65.36
+PASS: image_detection/Image_Detection_AI_Improved.ipynb executed in memory; source notebook preserved.

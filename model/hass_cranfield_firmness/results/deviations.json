@@ -1,0 +1,10 @@
+[
+  {
+    "number": 1,
+    "date": "2026-11-30",
+    "file": "run.py",
+    "change": "At each k, fruit with a missing reading among their first k readings are excluded from scoring for every model (common scoring set).",
+    "reason": "The first Chile run crashed in the GP before any result was written (one Chile fruit has a failed-impact reading early on); no Chile score existed when this was changed. Spain has no missing readings, so Spain results are unaffected.",
+    "run_py_sha256_after": "a16f4bd4f48a99a29391f2fa1ec41e59bfa99f76cb9f412fffecef3ac49b4649"
+  }
+]

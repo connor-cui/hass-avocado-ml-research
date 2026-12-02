@@ -1,0 +1,104 @@
+D:\Connor's_Drive\Codex_Editing
+├── .codex/
+│   └── config.toml
+├── .venv/ [existing environment; contents omitted, byte hashes verified]
+├── data/
+│   ├── experimental/
+│   │   └── Ethylene_Data_Image_Data_Compilation.pdf
+│   ├── images/
+│   │   └── augmented/ [300 existing PNG files; exact paths in move manifest]
+│   ├── metadata/
+│   │   ├── artifact_catalog.json
+│   │   └── external_sources.json
+│   └── synthetic/
+│       ├── review/
+│       │   ├── cherry_tomato_daily_synthetic.csv
+│       │   └── cherry_tomato_synthetic_scenario_envelope.csv
+│       └── cherry_tomato_synthetic.csv
+├── image_detection/
+│   └── Image_Detection_Final.ipynb
+├── model/
+│   ├── baseline/
+│   │   ├── Model_Final.ipynb
+│   │   └── Synthetic_Data_Tomato.ipynb
+│   ├── validation/
+│   │   ├── review/
+│   │   │   ├── original_supplied_code.py
+│   │   │   ├── synthetic_tomato.py
+│   │   │   └── Tomato_Model_Review.md
+│   │   └── Chat_Tomato_Validation.ipynb
+│   ├── __init__.py
+│   └── ethylene_model_core.py
+├── papers/
+│   ├── ethylene_modeling/
+│   │   └── Gwanpua_2018_Hass_Ethylene_Model.pdf
+│   ├── other_references/
+│   │   ├── Li_Wang_2025_Michaelis_Constants.pdf
+│   │   └── Pleiss_2024_Enzyme_Kinetics.pdf
+│   └── synthetic_data_methods/
+│       ├── Mehreen_2026_Data_Augmentation_Guide.pdf
+│       └── Wendering_Nikoloski_2026_Mechanistic_ML.pdf
+├── results/
+│   ├── image_detection/
+│   │   ├── augmentation_drift_summary.csv
+│   │   ├── augmentation_examples.png
+│   │   ├── detector_parameters.json
+│   │   ├── image_manifest.csv
+│   │   ├── original_image_results.csv
+│   │   └── tuning_scores.csv
+│   ├── model/
+│   │   ├── current/
+│   │   │   ├── fit_diagnostics.csv
+│   │   │   └── run_metadata.json
+│   │   ├── review/
+│   │   │   ├── cherry_tomato_sensitivity_summary.csv
+│   │   │   ├── fixed_assumption_sensitivity.csv
+│   │   │   ├── model.json
+│   │   │   └── scenario_summary.csv
+│   │   ├── validation/
+│   │   │   ├── evaluation_01_held_out.png
+│   │   │   ├── evaluation_02_errors.png
+│   │   │   ├── evaluation_03_comparison.png
+│   │   │   ├── evaluation_04_recovery.png
+│   │   │   ├── model_evaluation_results.csv
+│   │   │   └── tomato_evaluation_checkpoint.pkl
+│   │   ├── 01_ethylene_ripening.png
+│   │   ├── 02_colour_ripening.png
+│   │   ├── 03_local_parameter_scenarios.png
+│   │   ├── 04_parameter_sensitivity.png
+│   │   ├── restructure_audit.json
+│   │   ├── restructure_deletions.csv
+│   │   ├── restructure_inventory.csv
+│   │   ├── restructure_moves.csv
+│   │   ├── restructure_pre_deletion_tests.log
+│   │   ├── restructure_report.md
+│   │   ├── restructure_source_changes.diff
+│   │   ├── restructure_tests.log
+│   │   └── restructure_tree.txt
+│   └── synthetic_data/
+│       ├── task1_tests.json
+│       ├── task1_tests.log
+│       └── task1_validation.json
+├── scripts/
+│   ├── run_notebooks.py
+│   └── setup.ps1
+├── synthetic_data/
+│   ├── __init__.py
+│   ├── AugGuide_GaussianNoise_SyntheticData.ipynb
+│   ├── gaussian_observation_noise.py
+│   ├── gwanpua2018_ode_parameter_sampling.py
+│   ├── Gwanpua_MechanisticInterpolation_SyntheticData.ipynb
+│   ├── synthetic_data_io.py
+│   ├── Synthetic_Data_Methods.md
+│   ├── SyntheticData_Methods_Overview.ipynb
+│   └── Wendering_ParameterSampling_SyntheticData.ipynb
+├── tests/
+│   ├── check_model.py
+│   ├── test_project_layout.py
+│   └── test_synthetic_data.py
+├── tmp/
+│   └── tomato_runtime/ [existing environment; contents omitted, byte hashes verified]
+├── .gitignore
+├── AGENTS.md
+├── README.md
+└── requirements.txt

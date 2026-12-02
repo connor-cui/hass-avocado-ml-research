@@ -1,0 +1,110 @@
+{
+  "figures": [
+    {
+      "path": "data/images/wt_research/source_figures/CHE17_fig2.jpg",
+      "sha256": "b03baf34149bcfb6fa8168e6ef73507b4da6c0705bc80d798b673e5c3ece146b",
+      "width": 1650,
+      "height": 1069,
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-16851-y/MediaObjects/41598_2017_16851_Fig2_HTML.jpg",
+      "final_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-16851-y/MediaObjects/41598_2017_16851_Fig2_HTML.jpg",
+      "method": "Unmodified public publisher/archive download; RGB crops preserve source pixels",
+      "studies": [
+        "CHE17"
+      ],
+      "license": "CC BY 4.0 (article license; attribute authors, DOI and figure; mark crops/overlays as adaptations)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "camera_originals": "Not supplied; these are published figure assets, not color-calibrated camera originals"
+    },
+    {
+      "path": "data/images/wt_research/source_figures/CHE22_fig1_high.png",
+      "sha256": "cec5f875eaabb2337fb39ad5103ccfc9b8601fdf988ca16d170c365e1189106f",
+      "width": 3662,
+      "height": 1565,
+      "source_url": "https://pub.mdpi-res.com/ijms/ijms-23-10788/article_deploy/html/images/ijms-23-10788-g001.png",
+      "final_url": "https://pub.mdpi-res.com/ijms/ijms-23-10788/article_deploy/html/images/ijms-23-10788-g001.png",
+      "method": "Unmodified public publisher/archive download; RGB crops preserve source pixels",
+      "studies": [
+        "CHE22"
+      ],
+      "license": "CC BY 4.0 (article license; attribute authors, DOI and figure; mark crops/overlays as adaptations)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "camera_originals": "Not supplied; these are published figure assets, not color-calibrated camera originals"
+    },
+    {
+      "path": "data/images/wt_research/source_figures/MIT23_fig1_high.jpg",
+      "sha256": "43453a008a0f1a09c300aceef88dc122ced8f07f1263f6f5cfb9eca9f4098e61",
+      "width": 1491,
+      "height": 1934,
+      "source_url": "https://www.frontiersin.org/files/Articles/1227349/fpls-14-1227349-HTML/image_m/fpls-14-1227349-g001.jpg",
+      "final_url": "https://www.frontiersin.org/files/Articles/1227349/fpls-14-1227349-HTML/image_m/fpls-14-1227349-g001.jpg",
+      "method": "Unmodified public publisher/archive download; RGB crops preserve source pixels",
+      "studies": [
+        "MIT23"
+      ],
+      "license": "CC BY; version not specified in the cached article copyright notice",
+      "license_url": null,
+      "camera_originals": "Not supplied; these are published figure assets, not color-calibrated camera originals"
+    },
+    {
+      "path": "data/images/wt_research/source_figures/MOU16_fig1.tif",
+      "sha256": "cb4ddb7a42cc1b877af2bc67d72c405a0e1fb7b1828059a619f000d8c5c43aff",
+      "width": 1634,
+      "height": 1678,
+      "source_url": "https://journals.plos.org/plosone/article/figure/image?download&size=original&id=10.1371/journal.pone.0154072.g001",
+      "final_url": "https://storage.googleapis.com/plos-corpus-prod/10.1371/journal.pone.0154072/1/pone.0154072.g001.tif?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=wombat-sa%40plos-prod.iam.gserviceaccount.com%2F20261025%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261025T080249Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=5c85419a9a10133c8d701bc6accca28eae4e2b24d9da385abaf456af4bbaaab8044d6209d14f97f8565f91bfc837b139b678184cfdb0e388b84c06e1c0760dd476aa1aca755d541f12796b9d759fbe3d37c6f04dc03a769e8bbd8723c8e97795b2c9162d8bf166c684a6d1e2c25b8c167584b4f9223fd77022f55a09624b90e5feb765488cac74783dee86afa234f9a9595f928aaed90f4ce379a34b57a2336a816ce0bc320dff325fb65aa99c13b05344ceed83f7b428898e85c67a9526bf50444e211cfc5816aea3bf79a8bd60f437b77626cc580ef4e2bf63cbbca99a263fef8b364fd8d344b45adc401c8da9a27b99fb43bf7f826f707d8d5dbc39b1fec6",
+      "method": "Unmodified public publisher/archive download; RGB crops preserve source pixels",
+      "studies": [
+        "MOU16"
+      ],
+      "license": "CC BY 4.0 (article license; attribute authors, DOI and figure; mark crops/overlays as adaptations)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "camera_originals": "Not supplied; these are published figure assets, not color-calibrated camera originals"
+    },
+    {
+      "path": "data/images/wt_research/source_figures/SAL23_fig5_high.png",
+      "sha256": "330f2cf70d979e9898dd18c18d04e37b0e921b0f958acc70eeca67da47d9b0e1",
+      "width": 2494,
+      "height": 1914,
+      "source_url": "https://pub.mdpi-res.com/foods/foods-12-01197/article_deploy/html/images/foods-12-01197-g005.png",
+      "final_url": "https://pub.mdpi-res.com/foods/foods-12-01197/article_deploy/html/images/foods-12-01197-g005.png",
+      "method": "Unmodified public publisher/archive download; RGB crops preserve source pixels",
+      "studies": [
+        "SAL23"
+      ],
+      "license": "CC BY 4.0 (article license; attribute authors, DOI and figure; mark crops/overlays as adaptations)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "camera_originals": "Not supplied; these are published figure assets, not color-calibrated camera originals"
+    },
+    {
+      "path": "data/images/wt_research/source_figures/TOB21_fig1.jpg",
+      "sha256": "9ce3ce20242e343159782bd9e8923b7c723085acd93f6302bd30748b21e48553",
+      "width": 3871,
+      "height": 3770,
+      "source_url": "https://www.frontiersin.org/files/Articles/765897/fpls-12-765897-HTML/image_m/fpls-12-765897-g001.jpg",
+      "final_url": "https://www.frontiersin.org/files/Articles/765897/fpls-12-765897-HTML/image_m/fpls-12-765897-g001.jpg",
+      "method": "Unmodified public publisher/archive download; RGB crops preserve source pixels",
+      "studies": [
+        "TOB21"
+      ],
+      "license": "CC BY 4.0 (article license; attribute authors, DOI and figure; mark crops/overlays as adaptations)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "camera_originals": "Not supplied; these are published figure assets, not color-calibrated camera originals"
+    },
+    {
+      "path": "data/images/wt_research/source_figures/APR25_pdf_assets/page3_0_Im0.jpg",
+      "sha256": "75679fbdde73a1a7376d5028e4ef65f23e116bec596fa84a39d6d6c45e7ecacf",
+      "width": 1393,
+      "height": 1171,
+      "source_url": "https://edepot.wur.nl/698656",
+      "parent_pdf": "papers/wt_research/APR25_article.pdf",
+      "parent_pdf_sha256": "89318c70da7b69654839495e9504314058bab5a9d9ebc22afa4743ec0cee0773",
+      "method": "Embedded JPEG extracted unchanged from the publisher PDF page3 Im0; original PDF preserved",
+      "studies": [
+        "APR25"
+      ],
+      "license": "CC BY (original publication and institutional repository)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "camera_originals": "Published figure asset; no calibrated camera original supplied"
+    }
+  ]
+}

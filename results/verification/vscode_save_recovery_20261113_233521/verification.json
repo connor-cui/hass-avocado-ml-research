@@ -1,0 +1,37 @@
+[
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data\\Gaussian_Noise_WT.ipynb",
+    "sha256": "3495a3db56bce8ab53ed2949d43b8afbb9ed836a0f520c345e80d1271d8baa75",
+    "newer_disk_preserved": true,
+    "editor_backup": "D:\\Connor's_Drive\\Codex_Editing\\results\\verification\\vscode_save_recovery_20261113_233521\\editor_backups\\Gaussian_Noise_WT.ipynb",
+    "editor_backup_sha256": "f610773759c27a4c25bc2d5e0c1b74073d2242e91dcbceb3c8d217ee35ff9f44"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\synthetic_data\\Gaussian_Observation_Noise.ipynb",
+    "sha256": "7da98b31b64afb429c9e618bbaa91723c4a60705e7ee38e5948de86f8e2cb1f6",
+    "newer_disk_preserved": true,
+    "editor_backup": "D:\\Connor's_Drive\\Codex_Editing\\results\\verification\\vscode_save_recovery_20261113_233521\\editor_backups\\Gaussian_Observation_Noise.ipynb",
+    "editor_backup_sha256": "367ab0634d980f4ce415c7014d35657d382aa1f7fc40fe6a01be72bb74262ae1"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\synthetic_data\\AugGuide_GaussianNoise_SyntheticData.ipynb",
+    "sha256": "a481b3944785bdb8cd6bb00d3f8dfc6ea1d7f4990fdc3fd7e495f52baad4a17e",
+    "newer_disk_preserved": true,
+    "editor_backup": "D:\\Connor's_Drive\\Codex_Editing\\results\\verification\\vscode_save_recovery_20261113_233521\\editor_backups\\AugGuide_GaussianNoise_SyntheticData.ipynb",
+    "editor_backup_sha256": "b469ed49ebf2421f46f1cac30f5235c16ae00cbf89d80956a4a3b1adadbb4c6e"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\synthetic_data\\Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+    "sha256": "1201bfa947ab8dc45742fe4685a643cba2a364388cf01c1d998074ca27cecf72",
+    "newer_disk_preserved": true,
+    "editor_backup": "D:\\Connor's_Drive\\Codex_Editing\\results\\verification\\vscode_save_recovery_20261113_233521\\editor_backups\\Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+    "editor_backup_sha256": "40b544b3f51c33f5686f2b9a4cc10d34c375d1c23fa89b12bfacc27bc4037387"
+  },
+  {
+    "path": "D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data\\Mechanistic_Monte_Carlo_WT.ipynb",
+    "sha256": "f641f1006ac7163d3ef912e07d332b0d67b58f71cd6d8a67e159f6b9f819cbbf",
+    "newer_disk_preserved": true,
+    "editor_backup": "D:\\Connor's_Drive\\Codex_Editing\\results\\verification\\vscode_save_recovery_20261113_233521\\editor_backups\\Mechanistic_Monte_Carlo_WT.ipynb",
+    "editor_backup_sha256": "f53f640c7fd9a259a82fd4bef024fc921019c6cac0a66bed2b4a3bc1367f5af8"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "frozen_utc": "2026-11-30T04:14:57.641207+00:00",
+  "model": "model/Hass Avocado ML/step_2/mechanism.py",
+  "model_sha256": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+  "target_dataset": "doi:10.17632/3xd9n945v8.1 (not downloaded when frozen)",
+  "central": {
+    "chamber_0.0_uL_L": {
+      "T10": {
+        "hue_half_day": 17.82,
+        "firmness_half_day": 17.46,
+        "firmness_below_15N_day": 22.46
+      },
+      "T20": {
+        "hue_half_day": 5.1,
+        "firmness_half_day": 5.38,
+        "firmness_below_15N_day": 8.04
+      },
+      "Tamb_mean": {
+        "hue_half_day": 5.58,
+        "firmness_half_day": 6.08,
+        "firmness_below_15N_day": 8.84
+      },
+      "ratio_T10_over_T20": {
+        "hue_half_day": 3.494117647058824,
+        "firmness_half_day": 3.2453531598513012,
+        "firmness_below_15N_day": 2.793532338308458
+      },
+      "ratio_Tamb_over_T20": {
+        "hue_half_day": 1.0941176470588236,
+        "firmness_half_day": 1.1301115241635689,
+        "firmness_below_15N_day": 1.099502487562189
+      }
+    },
+    "chamber_0.1_uL_L": {
+      "T10": {
+        "hue_half_day": 14.7,
+        "firmness_half_day": 14.18,
+        "firmness_below_15N_day": 19.16
+      },
+      "T20": {
+        "hue_half_day": 4.699999999999999,
+        "firmness_half_day": 4.9399999999999995,
+        "firmness_below_15N_day": 7.6
+      },
+      "Tamb_mean": {
+        "hue_half_day": 5.08,
+        "firmness_half_day": 5.54,
+        "firmness_below_15N_day": 8.299999999999999
+      },
+      "ratio_T10_over_T20": {
+        "hue_half_day": 3.1276595744680855,
+        "firmness_half_day": 2.8704453441295548,
+        "firmness_below_15N_day": 2.5210526315789474
+      },
+      "ratio_Tamb_over_T20": {
+        "hue_half_day": 1.0808510638297875,
+        "firmness_half_day": 1.1214574898785425,
+        "firmness_below_15N_day": 1.0921052631578947
+      }
+    }
+  },
+  "monte_carlo": {
+    "chamber_0.0_uL_L": {
+      "ratio_T10_over_T20": {
+        "hue_half_day": {
+          "n": 311,
+          "median": 3.3536121673003803,
+          "q05": 2.7149234440246572,
+          "q95": 6.653018247009996
+        },
+        "firmness_half_day": {
+          "n": 308,
+          "median": 3.0049020658323338,
+          "q05": 2.3606147965794246,
+          "q95": 5.989247736243324
+        },
+        "firmness_below_15N_day": {
+          "n": 304,
+          "median": 2.6332554517133957,
+          "q05": 2.1264905593407355,
+          "q95": 4.599981427546324
+        }
+      },
+      "ratio_Tamb_over_T20": {
+        "hue_half_day": {
+          "n": 357,
+          "median": 1.0952380952380951,
+          "q05": 1.0692043588595312,
+          "q95": 1.182835289265494
+        },
+        "firmness_half_day": {
+          "n": 356,
+          "median": 1.1274652535134715,
+          "q05": 1.1044676413721186,
+          "q95": 1.205376766091052
+        },
+        "firmness_below_15N_day": {
+          "n": 356,
+          "median": 1.1028001792114694,
+          "q05": 1.080350959635932,
+          "q95": 1.1728667626568932
+        }
+      }
+    },
+    "chamber_0.1_uL_L": {
+      "ratio_T10_over_T20": {
+        "hue_half_day": {
+          "n": 400,
+          "median": 3.1518341307814994,
+          "q05": 2.7148632218844986,
+          "q95": 6.592572766811643
+        },
+        "firmness_half_day": {
+          "n": 399,
+          "median": 2.8836477987421385,
+          "q05": 2.316627536474929,
+          "q95": 6.423649113363836
+        },
+        "firmness_below_15N_day": {
+          "n": 378,
+          "median": 2.518218007259103,
+          "q05": 2.0795309603262884,
+          "q95": 4.983359829623846
+        }
+      },
+      "ratio_Tamb_over_T20": {
+        "hue_half_day": {
+          "n": 400,
+          "median": 1.081896551724138,
+          "q05": 1.061875561545373,
+          "q95": 1.1282763532763531
+        },
+        "firmness_half_day": {
+          "n": 400,
+          "median": 1.1205357142857144,
+          "q05": 1.1013794433504536,
+          "q95": 1.172102064896755
+        },
+        "firmness_below_15N_day": {
+          "n": 400,
+          "median": 1.0945623342175066,
+          "q05": 1.0780759082782205,
+          "q95": 1.1507562803687712
+        }
+      }
+    }
+  },
+  "preregistered_tests": [
+    "H1 (temperature transfer): the 10 \u00b0C / 20 \u00b0C ratio of per-fruit colour-change half-times, estimated from segmented-photo hue trajectories with a hierarchical model, lies inside the frozen 90% Monte Carlo interval for hue_half_day (both chamber assumptions reported). Falsified if the estimate's 90% credible interval lies entirely outside it.",
+    "H2 (same, firmness-proxy): the 10/20 ratio of days to ripening-index stage 3 (labels) lies inside the frozen interval for firmness_below_15N_day. Secondary, because the index mixes colour and touch.",
+    "H3 (ordering): Tamb fruit (mean 18.7 \u00b0C) take longer than T20 fruit (ratio > 1).",
+    "Already-known evidence, recorded before download: the dataset paper reports days-per-stage slopes 4.390 (T10), 2.116 (T20), 1.929 (Tamb), i.e. ratio 2.07 and Tamb faster than T20; this was seen before freezing and is not counted as a test result."
+  ]
+}

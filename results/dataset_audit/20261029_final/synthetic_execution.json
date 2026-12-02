@@ -1,0 +1,49 @@
+{
+  "shape": [
+    10000,
+    5
+  ],
+  "manifest": {
+    "method": "multiplicative Gaussian emission-only observation noise",
+    "generator_sha256": "28f3ba813f98160287db4069631ed9bbda3bd19434ab2d6569d2746304b370e2",
+    "parent_fingerprint": "bd99d4d43f1e2dc0821080691ec0f6abed5d3a54eb3a7572865d08532dbe8399",
+    "parent_ids": [
+      "ECLN-0c4c37dd4036",
+      "ECLN-0d02902e83b4",
+      "ECLN-1a6a498309e0",
+      "ECLN-1cffb3f05732",
+      "ECLN-246d51245719",
+      "ECLN-3c28fb1e760d",
+      "ECLN-429e8c940312",
+      "ECLN-4555f92a47ae",
+      "ECLN-47deb34abc81",
+      "ECLN-48f2658e6e52",
+      "ECLN-5aa11461eb64",
+      "ECLN-5d2040b25143",
+      "ECLN-74083db74fa3",
+      "ECLN-79c2afe4a0c0",
+      "ECLN-94879f7100ea",
+      "ECLN-961b2a174fe9",
+      "ECLN-bdc98eefbd58",
+      "ECLN-c6bfa7b820db",
+      "ECLN-c7be403f5166",
+      "ECLN-e886561e72e9",
+      "ECLN-ef24fc557ab4",
+      "ECLN-f9b045a69d29"
+    ],
+    "rows": 10000,
+    "relative_noise_sd": 0.05,
+    "seed": 20261029,
+    "generation_id": "b381be265377e2ad7c7ad02ab1f48da47497797f2dbd9f0737ffd5aafdbffef6",
+    "time_unit": "days",
+    "target_unit": "µL/kg/h",
+    "partition": "train",
+    "negative_emissions_clipped": 0,
+    "zero_parent_policy": "Zero emission stays zero; no unmeasured error floor is invented.",
+    "independent_biological_observations_added": 0
+  },
+  "generated_sha256": "7d053217c79da76716cd32755923d8600d3deb6054ad4cf16ebd4d35a0286089",
+  "lineage_sha256": "b59d837a34cf42eeb0844ddea4926c2453ee5d0496a7f8c4b671d5f26f257b38",
+  "persisted_synthetic_rows": false,
+  "held_out_rows_generated": 0
+}

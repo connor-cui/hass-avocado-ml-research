@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "notebooks": [
+    {
+      "name": "Tomato model",
+      "path": "model/baseline/Synthetic_Data_Tomato.ipynb",
+      "purpose": "Authoritative five-state cherry-tomato calibration and scenarios."
+    },
+    {
+      "name": "Avocado reference",
+      "path": "model/baseline/Model_Final.ipynb",
+      "purpose": "Original Hass structure and supplied-example calculations."
+    },
+    {
+      "name": "Model evaluation",
+      "path": "model/validation/Chat_Tomato_Validation.ipynb",
+      "purpose": "Real-data evaluation and checkpointed synthetic recovery."
+    },
+    {
+      "name": "Original image detector",
+      "path": "image_detection/Image_Detection_Final.ipynb",
+      "purpose": "Reference colour extraction and image-augmentation tuning."
+    },
+    {
+      "name": "Traditional image detector",
+      "path": "image_detection/Image_Detection_Traditional_Improved.ipynb",
+      "purpose": "Background colour, edges and GrabCut."
+    },
+    {
+      "name": "AI image detector",
+      "path": "image_detection/Image_Detection_AI_Improved.ipynb",
+      "purpose": "Local pretrained U2NETP segmentation."
+    },
+    {
+      "name": "Gaussian synthetic data",
+      "path": "synthetic_data/AugGuide_GaussianNoise_SyntheticData.ipynb",
+      "purpose": "10,000 rows stored in synthetic_data."
+    },
+    {
+      "name": "Monte Carlo synthetic data",
+      "path": "synthetic_data/Gwanpua2018_HassEthylene_MonteCarlo.ipynb",
+      "purpose": "10,000 ODE rows stored in synthetic_data; tomato default, optional Hass mode."
+    }
+  ],
+  "helper_modules": [
+    "model/ethylene_model_core.py",
+    "model/__init__.py",
+    "synthetic_data/gwanpua2018_ode_parameter_sampling.py",
+    "synthetic_data/synthetic_data_io.py",
+    "synthetic_data/notebook_workflow.py",
+    "synthetic_data/__init__.py"
+  ],
+  "guarded_historical_scripts": [
+    "model/validation/review/original_supplied_code.py",
+    "model/validation/review/synthetic_tomato.py"
+  ],
+  "archive_note": "archive/, results/ historical audit snapshots and tmp/ recovery files are records, not current runnable entry points."
+}

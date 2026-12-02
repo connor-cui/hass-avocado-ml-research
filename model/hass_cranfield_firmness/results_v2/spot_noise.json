@@ -1,0 +1,10 @@
+{
+  "pooled_spot_sd_by_day": {
+    "0.0": 20.29794735106648,
+    "2.0": 87.2184852348782,
+    "3.0": 73.17690513026938,
+    "4.0": 99.08827714047038,
+    "6.0": 141.3848412430885
+  },
+  "note": "SD between the three impact spots of the same fruit and day (single spot reading). The fruit-level value averages three spots, so its noise SD is about this / sqrt(3)."
+}

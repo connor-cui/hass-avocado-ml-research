@@ -1,0 +1,102 @@
+{
+  "observations": 536,
+  "deleted": 0,
+  "inserted": 0,
+  "numerical_values_changed": 0,
+  "publications": 22,
+  "eligibility": {
+    "Conditional": 122,
+    "Limited-use": 266,
+    "Primary": 39,
+    "Excluded": 109
+  },
+  "verification": {
+    "Accepted numerical observation": 418,
+    "Accepted stage-only observation": 9,
+    "Not verified; excluded from calibration": 109
+  },
+  "subsets": {
+    "wt_tomato_primary": {
+      "rows": 27,
+      "series": 4,
+      "publications": 4,
+      "read_table": "PASS",
+      "metadata_contract": "PASS",
+      "model_time_contract": "PASS for applicable series",
+      "existing_frozen_tomato_domain_series": [
+        "SER-a957bf3227c8"
+      ],
+      "requires_model_extension_or_refit": [
+        "SER-3ef6277e433a",
+        "SER-8d9c3b707daa",
+        "SER-a2dbfe17003d"
+      ],
+      "scope": "Tabular ML input is usable; numeric/time compatibility does not approve automatic mechanistic recalibration."
+    },
+    "hass_primary": {
+      "rows": 12,
+      "series": 1,
+      "publications": 1,
+      "read_table": "PASS",
+      "metadata_contract": "PASS",
+      "model_time_contract": "PASS for applicable series",
+      "existing_frozen_tomato_domain_series": [],
+      "requires_model_extension_or_refit": [],
+      "scope": "Tabular ML input is usable; numeric/time compatibility does not approve automatic mechanistic recalibration."
+    },
+    "hass_conditional_reference": {
+      "rows": 102,
+      "series": 19,
+      "publications": 3,
+      "read_table": "PASS",
+      "metadata_contract": "PASS",
+      "model_time_contract": "PASS for applicable series",
+      "existing_frozen_tomato_domain_series": [],
+      "requires_model_extension_or_refit": [],
+      "scope": "Tabular ML input is usable; numeric/time compatibility does not approve automatic mechanistic recalibration."
+    }
+  },
+  "gas_conversions_checked": 65,
+  "duplicate_groups": [],
+  "hue_clock_conflicts": [],
+  "original_tabs": {
+    "Numerical Data": {
+      "sha256": "035a8c84d98c7e44132c4691795d7d3598003a7b68b7b5e6a4f516f75107260f",
+      "rows_with_entered_values": 307,
+      "retained": true
+    },
+    "Image Data": {
+      "sha256": "9b093622821ad3e4db75dae4d4f03f67fca827b4bbc6ce384aff6e37f841e21b",
+      "rows_with_entered_values": 123,
+      "retained": true
+    },
+    "Data Overview": {
+      "sha256": "b8c3e2166444f815380d70d32a41623a93ef61d47301aa558ab9b6d9a4c6ef50",
+      "rows_with_entered_values": 33,
+      "retained": true
+    }
+  },
+  "notes_changes": 536,
+  "three_cycles": [
+    "Scientific: per-row source ledger reconciliation, source methods re-read for Hass, conversions and numerical ranges checked.",
+    "Modeling: explicit biological eligibility, compact required-feature views, publication-held-out folds and synthetic API contracts.",
+    "Integrity: complete row conservation and original-tab comparisons; exported files reopened and contracts executed. Live write/read-back recorded separately."
+  ],
+  "final_integrity": {
+    "live_notes_readback": "PASS; exact full native cell comparison",
+    "all_536_original_master_rows_retained": true,
+    "all_original_tabs_preserved": true,
+    "all_csv_exports_reopened": "PASS",
+    "source_value_equivalence": "PASS",
+    "publication_holdout_leakage": "PASS",
+    "stable_series_registry": "PASS",
+    "tests_passed": 35,
+    "test_breakdown": {
+      "units_schema_metadata": 9,
+      "model_real_inputs": 5,
+      "sampling_time_units": 2,
+      "wt_image_integration": 19
+    },
+    "broad_synthetic_suite": "Stopped without completion; replaced by scoped units/schema checks and actual exported-data contracts. No full-suite pass claimed."
+  }
+}

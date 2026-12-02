@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "run": "preliminary",
+  "finished_local": "2026-11-11T23:19:07.700902-05:00",
+  "models_reopened": 336,
+  "metric_rows_recomputed": 252,
+  "generation_manifests_regenerated": 228,
+  "initialized_suffix_hidden_target_checks": 294,
+  "numerical_failures": 0,
+  "method_hashes": {
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\run_phase3.py": "afaecc8655aca8a0a36ae084fecc945c9663cb0a8398b5c724c4eefa4a912882",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_common.py": "fda687f1623fd3060ed1179ef7dfe4226fb151c5a4de5a998e991bb95c07415b",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_methods.py": "cf79f50a9a1a42b177c5d471a5ef15c305821c9ef8b167ea7580adebc5cf9ba8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\src\\fit_models.py": "fecd90d71563c51f52f0630c908caf80a2528bf32aa42cb20e4100febb9c5355",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation\\src\\common.py": "ac217bfb3cd7bf819b23b84611f2aadc15329ebc28af687d61a7e9300b786d79",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\src\\learners.py": "e6fd56c626e89f7ee56c7f719ad89b568356cbf37ad3baddf7f21cb00489b617",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\adapter.py": "b34372bc948a641c5ac62d44a36b3ff4ca5e861184a3f8172ad3f29940966fe6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\gaussian_kernel.py": "14e8a4d6b72e49725b1a1645e19a9d726d541d1d19f254d27a2efd962e5d4765"
+  },
+  "protocol_sha256": "37fc871cd55ad4506ddf2d3244c1ac45362e5d8662b0d94d494320ee94ac9996",
+  "protected_files_unchanged": 8842,
+  "review_sha256": "d792d20aa1bfbccffe028495db2412ba5582e750bb6ce69773644f68dd7f2863",
+  "support_policy_sha256": "8ebaabda9813abe30cc0ff72065a09066d4bb2acaef67682e23840137f2800c7",
+  "amendment_1_sha256": "575fdb014fab116b50e6b02abd76ef3f63cc25fa8384d685e12875f2baa03d52",
+  "critique": "A training-group guard does not guarantee protection at an unseen temperature. Report every outer deterioration and preserve M0 as a separate reference."
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Stage-specific temperature kinetics of Hass ripening: a hidden multi-state Arrhenius model with fruit frailty for per-fruit shelf-life forecasting",
+  "written": "2026-12-02, before any model in this folder was fitted.",
+  "extends": {
+    "Xavier, Rodrigues & Silva 2024, Foods 13:1150": "Same dataset. They estimated days-left with a linear stage regression and CNN classifiers (mean shelf-life error about 0.92 days, within temperature, Table 6). This study replaces the linear rule with a probabilistic per-fruit state model, adds temperature transfer and calibrated uncertainty, and reports a like-for-like days-left error for comparison.",
+    "Gwanpua, Qian & East 2018, PHB&T 136:1-13": "Their model assigns one activation energy per process (climacteric 59, softening 136, hue 275 kJ/mol) fitted to one 2017 harvest. This study estimates a separate activation energy for each ripening-stage transition on an independent 2022 harvest and compares them."
+  },
+  "status": "EXPLORATORY method development. The Xavier labels were already analysed in model/hass_thermal_time (event times, cross-temperature errors). Results here cannot confirm anything; a confirmatory test needs unseen data (the photos, or another harvest). Pre-specification below still applies.",
+  "data": "data/external/hass_xavier_2024/Avocado_Ripening_Dataset.xlsx via model/hass_thermal_time/data.py (integrity check passed). One label per fruit-day (the two sides are identical). 478 fruit: T10 (10 C), T20 (20 C), Tamb (room, mean 18.7 C, used as constant).",
+  "model": {
+    "states": "true ripeness stage 1-5, forward transitions k -> k+1 only (k = 1..4), stage 5 absorbing",
+    "intensity": "q_k(T, i) = u_i * exp(a_k - (Ea_k / R) * (1/T - 1/293.15))",
+    "frailty": "u_i lognormal(0, s_u^2), integrated with 15-node Gauss-Hermite quadrature",
+    "observation": "hidden-Markov emission: observed label = true stage with prob 1 - e, one stage higher or lower with prob e/2 each (renormalised at 1 and 5)",
+    "likelihood": "exact for daily panel data: forward algorithm with P = expm(Q * 1 day); right censoring is automatic (sequences simply end)",
+    "priors": "a_k ~ N(log 0.3, 2^2); Ea_k ~ N(66.7 kJ/mol, 30^2) (the frozen firmness-pathway value used in hass_thermal_time); log s_u ~ N(log 0.3, 1); logit e ~ N(-3, 1.5^2)",
+    "inference": "MAP by L-BFGS from multiple starts, then posterior by the project's tested affine-invariant ensemble sampler; R-hat and acceptance reported",
+    "ablations": ["no frailty (s_u = 0)", "no misclassification (e = 0)", "one shared activation energy for all transitions"]
+  },
+  "validation": {
+    "V1_new_condition": "fit on T10 + T20, forecast Tamb (unseen condition, interpolated temperature)",
+    "V2_cross_temperature": "fit on T20 only, forecast T10, and fit on T10 only, forecast T20; activation energies are then informed only by the prior (tests the transferred Gwanpua value inside a stochastic model)",
+    "V3_within": "5-fold cross-validation grouped by fruit on all 478 fruit",
+    "forecast_task": "for each test fruit, given its labels on days 0..d (d = 3), the filtered state distribution (forward algorithm) gives a predictive distribution for each later label and for T5 (first day observed label = 5)",
+    "metrics_primary": "mean predictive log-likelihood per later observation (log score) on test fruit",
+    "metrics_secondary": ["ranked probability score of later labels", "MAE of predicted median T5 (days)", "80% predictive interval coverage of T5", "days-left MAE on photos with stage <= 4, for comparison with Xavier 2024 Table 6 (not like-for-like: their CNN used images)"],
+    "baselines": ["scaled population median from hass_thermal_time (frozen-ratio transfer)", "temperature-free Markov model (rates from training data only)", "ablations above"]
+  },
+  "reporting": "Report all splits, all ablations and posterior activation energies with 90% intervals beside Gwanpua's values; state that the data were previously analysed."
+}

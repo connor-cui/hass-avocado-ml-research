@@ -1,0 +1,62 @@
+[
+  {
+    "split": "V1",
+    "n": 128,
+    "model_mae": 0.86,
+    "baseline": "B1_T20_median",
+    "baseline_mae": 0.8,
+    "diff": 0.05,
+    "ci95": [
+      -0.11,
+      0.21
+    ],
+    "coverage80": 0.98,
+    "median_width": 4.0,
+    "failures": 0
+  },
+  {
+    "split": "V2a",
+    "n": 155,
+    "model_mae": 1.94,
+    "baseline": "B1_scaled",
+    "baseline_mae": 4.34,
+    "diff": -2.39,
+    "ci95": [
+      -2.76,
+      -2.02
+    ],
+    "coverage80": 0.97,
+    "median_width": 11.0,
+    "failures": 0
+  },
+  {
+    "split": "V2b",
+    "n": 125,
+    "model_mae": 0.59,
+    "baseline": "B1_scaled",
+    "baseline_mae": 0.91,
+    "diff": -0.32,
+    "ci95": [
+      -0.45,
+      -0.19
+    ],
+    "coverage80": 0.98,
+    "median_width": 4.0,
+    "failures": 0
+  },
+  {
+    "split": "V3",
+    "n": 408,
+    "model_mae": 1.25,
+    "baseline": "B1_median_per_temperature",
+    "baseline_mae": 1.01,
+    "diff": 0.24,
+    "ci95": [
+      0.16,
+      0.32
+    ],
+    "coverage80": 0.98,
+    "median_width": 4.0,
+    "failures": 0
+  }
+]

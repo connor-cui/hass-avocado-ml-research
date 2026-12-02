@@ -1,0 +1,19 @@
+validation_group,storage_temperature_C,storage_day,chamber_ethylene_uL_L,reading_uncertainty_uL_L,source,extraction_method,note
+F8B-20C,20,0,0.0,1.0,"Gwanpua, Qian & East (2018) Postharvest Biol. Technol. Fig. 8A (doi:10.1016/j.postharvbio.2017.10.002)",digitized_figure,"Read by eye from the figure image embedded in the local PDF (papers/ethylene_modeling); approximate"
+F8B-20C,20,3,43.5,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-20C,20,4,25.0,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-20C,20,6,21.5,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-20C,20,7,20.0,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-20C,20,8,36.0,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-20C,20,10,13.0,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,0,0.0,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,3,0.5,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,4,0.6,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,5,0.8,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,6,7.7,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,7,18.3,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,10,40.5,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,11,28.7,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,12,25.5,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,13,45.0,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate
+F8B-10C,10,14,39.5,1.0,Gwanpua 2018 Fig. 8A,digitized_figure,approximate

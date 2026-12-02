@@ -1,0 +1,69 @@
+# Hass avocado ML research: summary (2 Dec 2026, updated after the semi-Markov and H1 reviews)
+
+This is the one-page entry point. Every analysis below was planned in advance, validated on groups kept apart from training, and independently reviewed. Corrections from review are applied, and each report keeps its errata. Tomato work from earlier in the project is in `model/ml_calibration/` and is outside the current Hass focus.
+
+## What we can claim
+
+1. **ML trained at one storage temperature does not transfer to another unless temperature physics is built in.**
+   - Report: [`model/hass_thermal_time`](../model/hass_thermal_time/README.md).
+   - Data: 478 fruit from Xavier et al. 2024.
+   - Temperature-blind ML forecast the end of shelf life at 10 °C 11.7 days too early.
+   - Scaling by the temperature factor from Gwanpua's frozen firmness-pathway prediction (2.6–2.8× between 10 and 20 °C) removed 70–90% of that error. The hue-pathway factor did not.
+   - Gwanpua's frozen 10/20 °C prediction was not falsified on this independent harvest (secondary test).
+2. **Within one batch, Hass ripening timing is very regular.**
+   - Report: [`model/hass_multistate`](../model/hass_multistate/README.md).
+   - End of shelf life varies by a coefficient of variation of only 6–13% between fruit.
+   - Simple per-temperature medians, and a lookup by stage and day, beat a hidden-Markov Arrhenius model and match or beat the published image CNN.
+   - Any per-fruit ML must beat these baselines. A semi-Markov (regular-timing) model is the indicated next structure.
+3. **The published Gwanpua firmness model does not fit commercially cold-chained fruit.**
+   - Report: [`model/hass_cranfield_firmness`](../model/hass_cranfield_firmness/README.md); data: 360 Cranfield fruit.
+   - These fruit soften from day 0. Machine learning beats the model on the training harvest. The comparison across harvests is mixed and exploratory.
+4. **Apparent temperature sensitivity of ripening timing (exploratory).**
+   - Report: [`model/hass_meta`](../model/hass_meta/README.md).
+   - Xavier's harvest gives 58–63 kJ/mol, similar to the firmness-timing value Gwanpua's model implies (about 67).
+   - The cross-harvest pooling is too weak to conclude anything (effectively 2 harvests).
+
+5. **Ripening timing has structure a better model can use (exploratory).**
+   - Report: [`model/hass_semimarkov`](../model/hass_semimarkov/README.md).
+   - A regular-timing (semi-Markov) model beats the scaled-median baseline when forecasting from 20 °C to 10 °C: MAE 1.94 vs 4.34 days.
+   - The gain comes from a temperature-independent lag in ripening time, not from per-fruit forecasting. At a known temperature, simple medians still win.
+   - Stage durations compensate one another: a fruit slow in one stage catches up later. Together with the lag, this gives two testable hypotheses.
+6. **Frozen colour prediction H1 on unseen photos (9,899 photos): not falsified, but fragile.**
+   - Report: [`model/hass_independent_harvest/README_H1.md`](../model/hass_independent_harvest/README_H1.md).
+   - Observed 10 °C ÷ 20 °C colour-change ratio: 2.94 [2.73, 3.10], inside the frozen interval 2.71–6.65.
+   - A one-day shift of the time origin falsifies it (2.55). The dataset paper does not define day 0, so this is not a clean confirmation.
+
+## Withdrawn after review
+
+- "The mechanism transfers better than ML" (Cranfield v1: 300 fruit were counted as 900).
+- "Labels alone lose to photos, so deep learning is needed" (a lookup table beats the image CNN at 20 °C and room temperature).
+- "Matches Gwanpua's climacteric 59 kJ/mol" (circular comparison).
+- "First per-fruit model that beats the strongest baseline" (semi-Markov): only 20 °C → 10 °C passes, and that is a population lag effect, not per-fruit forecasting.
+
+## Data assembled
+
+- Xavier 2024 per-fruit stage labels (478 fruit) and **9,899 photos** (10 °C and 20 °C), via a Hugging Face mirror; integrity-checked and hash-verified (`data/external/hass_xavier_2024/PROVENANCE.json`).
+- Cranfield laser vibrometry: 300 Spanish and 60 Chilean fruit, plus 103 destructive.
+- Integrated master: 140 Hass rows (Gwanpua 2018, Eaks 1983, Mena-Chacón 2025).
+- Digitised external cold-storage studies.
+- A cross-study registry: `model/hass_meta/hass_registry.csv`.
+
+**Reachable but not downloaded:**
+- Reading supply-chain firmness data: cross-sectional, one time point per fruit.
+
+**Blocked or private:** Mendeley on this network, the DeepHS hyperspectral server, and several per-fruit Hass studies whose data are not public.
+
+## Confirmatory evidence so far
+
+**H1 (colour, unseen photos):** not falsified under the project's time convention, but sensitive to an unregistered one-day origin.
+
+**Next step that would be confirmatory:** a new Hass harvest at two or more constant temperatures, with day 0 defined at storage start and forecasts frozen in advance. That would test:
+- the lag-plus-Arrhenius timing law;
+- stage compensation;
+- the colour ratio.
+
+## Status
+
+**Methods: research-grade.** Preregistration with hashes, grouped validation, independent adversarial review, errata, tests and environment records.
+
+**Evidence: exploratory beyond one harvest per question.** No external Hass result is confirmatory yet.

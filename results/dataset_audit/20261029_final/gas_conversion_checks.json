@@ -1,0 +1,587 @@
+[
+  {
+    "observation_id": "ECLN-d67f084ad72f",
+    "original_nmol_kg_s": 0.039,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 3.2045255950497573,
+    "actual_master_uL_kg_h": 3.2,
+    "absolute_rounding_difference": 0.004525595049757136
+  },
+  {
+    "observation_id": "ECLN-cc843a52e410",
+    "original_nmol_kg_s": 0.02,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.6433464589998754,
+    "actual_master_uL_kg_h": 1.64,
+    "absolute_rounding_difference": 0.0033464589998755123
+  },
+  {
+    "observation_id": "ECLN-bbc16de27ce0",
+    "original_nmol_kg_s": 0.015,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.2325098442499067,
+    "actual_master_uL_kg_h": 1.23,
+    "absolute_rounding_difference": 0.0025098442499067453
+  },
+  {
+    "observation_id": "ECLN-a2dc28cf4dc0",
+    "original_nmol_kg_s": 0.008,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.6573385835999502,
+    "actual_master_uL_kg_h": 0.66,
+    "absolute_rounding_difference": 0.0026614164000497986
+  },
+  {
+    "observation_id": "ECLN-817923e2ee94",
+    "original_nmol_kg_s": 0.011,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.9038405524499314,
+    "actual_master_uL_kg_h": 0.9,
+    "absolute_rounding_difference": 0.0038405524499314225
+  },
+  {
+    "observation_id": "ECLN-961e239f298c",
+    "original_nmol_kg_s": 0.016,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.3146771671999005,
+    "actual_master_uL_kg_h": 1.31,
+    "absolute_rounding_difference": 0.004677167199900412
+  },
+  {
+    "observation_id": "ECLN-fd60320ca16d",
+    "original_nmol_kg_s": 0.023,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.8898484278498566,
+    "actual_master_uL_kg_h": 1.89,
+    "absolute_rounding_difference": 0.0001515721501432754
+  },
+  {
+    "observation_id": "ECLN-16c5de164750",
+    "original_nmol_kg_s": 0.008,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.6573385835999502,
+    "actual_master_uL_kg_h": 0.66,
+    "absolute_rounding_difference": 0.0026614164000497986
+  },
+  {
+    "observation_id": "ECLN-67e887a97925",
+    "original_nmol_kg_s": 0.041,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 3.368860240949745,
+    "actual_master_uL_kg_h": 3.37,
+    "absolute_rounding_difference": 0.0011397590502553179
+  },
+  {
+    "observation_id": "ECLN-32d118b9d901",
+    "original_nmol_kg_s": 0.015,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.2325098442499067,
+    "actual_master_uL_kg_h": 1.23,
+    "absolute_rounding_difference": 0.0025098442499067453
+  },
+  {
+    "observation_id": "ECLN-b8dd72f46c3e",
+    "original_nmol_kg_s": 0.032,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 2.629354334399801,
+    "actual_master_uL_kg_h": 2.63,
+    "absolute_rounding_difference": 0.0006456656001989636
+  },
+  {
+    "observation_id": "ECLN-fc6344b740f8",
+    "original_nmol_kg_s": 0.012,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.9860078753999253,
+    "actual_master_uL_kg_h": 0.99,
+    "absolute_rounding_difference": 0.003992124600074698
+  },
+  {
+    "observation_id": "ECLN-4ed56b5c14f9",
+    "original_nmol_kg_s": 0.031,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 2.547187011449807,
+    "actual_master_uL_kg_h": 2.55,
+    "absolute_rounding_difference": 0.002812988550192852
+  },
+  {
+    "observation_id": "ECLN-2c672061219e",
+    "original_nmol_kg_s": 0.03,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 2.4650196884998135,
+    "actual_master_uL_kg_h": 2.47,
+    "absolute_rounding_difference": 0.00498031150018674
+  },
+  {
+    "observation_id": "ECLN-74195ddf7239",
+    "original_nmol_kg_s": 0.005,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.41083661474996885,
+    "actual_master_uL_kg_h": 0.41,
+    "absolute_rounding_difference": 0.0008366147499688781
+  },
+  {
+    "observation_id": "ECLN-fb3b15b6478c",
+    "original_nmol_kg_s": 0.005,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.41083661474996885,
+    "actual_master_uL_kg_h": 0.41,
+    "absolute_rounding_difference": 0.0008366147499688781
+  },
+  {
+    "observation_id": "ECLN-6cc6f2ba1533",
+    "original_nmol_kg_s": 0.007,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.5751712606499564,
+    "actual_master_uL_kg_h": 0.58,
+    "absolute_rounding_difference": 0.004828739350043576
+  },
+  {
+    "observation_id": "ECLN-ad35c4e68905",
+    "original_nmol_kg_s": 0.012,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.9860078753999253,
+    "actual_master_uL_kg_h": 0.99,
+    "absolute_rounding_difference": 0.003992124600074698
+  },
+  {
+    "observation_id": "ECLN-32b2f28721c7",
+    "original_nmol_kg_s": 0.019,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.5611791360498815,
+    "actual_master_uL_kg_h": 1.56,
+    "absolute_rounding_difference": 0.0011791360498814019
+  },
+  {
+    "observation_id": "ECLN-60a6ce559a15",
+    "original_nmol_kg_s": 0.014,
+    "temperature_C": 5,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.1503425212999128,
+    "actual_master_uL_kg_h": 1.15,
+    "absolute_rounding_difference": 0.00034252129991285685
+  },
+  {
+    "observation_id": "ECLN-1b41de703cb8",
+    "original_nmol_kg_s": 0.005,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 0.4182217776971191,
+    "actual_master_uL_kg_h": 0.42,
+    "absolute_rounding_difference": 0.001778222302880883
+  },
+  {
+    "observation_id": "ECLN-ed8ca528fac4",
+    "original_nmol_kg_s": 0.036,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 3.011196799419258,
+    "actual_master_uL_kg_h": 3.01,
+    "absolute_rounding_difference": 0.0011967994192580989
+  },
+  {
+    "observation_id": "ECLN-4e2600e6ac62",
+    "original_nmol_kg_s": 0.043,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 3.5967072881952245,
+    "actual_master_uL_kg_h": 3.6,
+    "absolute_rounding_difference": 0.0032927118047756387
+  },
+  {
+    "observation_id": "ECLN-d9ee4085a7be",
+    "original_nmol_kg_s": 0.094,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 7.862569420705839,
+    "actual_master_uL_kg_h": 7.86,
+    "absolute_rounding_difference": 0.002569420705838432
+  },
+  {
+    "observation_id": "ECLN-7ae03d7881ed",
+    "original_nmol_kg_s": 0.118,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 9.870033953652012,
+    "actual_master_uL_kg_h": 9.87,
+    "absolute_rounding_difference": 3.3953652012641555e-05
+  },
+  {
+    "observation_id": "ECLN-a523ecb6f0fb",
+    "original_nmol_kg_s": 0.143,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 11.961142842137606,
+    "actual_master_uL_kg_h": 11.96,
+    "absolute_rounding_difference": 0.0011428421376056264
+  },
+  {
+    "observation_id": "ECLN-ffa001ed8df4",
+    "original_nmol_kg_s": 0.282,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 23.587708262117516,
+    "actual_master_uL_kg_h": 23.59,
+    "absolute_rounding_difference": 0.002291737882483602
+  },
+  {
+    "observation_id": "ECLN-eaabc8cc6a02",
+    "original_nmol_kg_s": 0.074,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 6.189682309917363,
+    "actual_master_uL_kg_h": 6.19,
+    "absolute_rounding_difference": 0.0003176900826371565
+  },
+  {
+    "observation_id": "ECLN-054d73c340a9",
+    "original_nmol_kg_s": 0.179,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 14.972339641556864,
+    "actual_master_uL_kg_h": 14.97,
+    "absolute_rounding_difference": 0.002339641556863725
+  },
+  {
+    "observation_id": "ECLN-dd51c9672a91",
+    "original_nmol_kg_s": 0.207,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 17.31438159666073,
+    "actual_master_uL_kg_h": 17.31,
+    "absolute_rounding_difference": 0.004381596660731901
+  },
+  {
+    "observation_id": "ECLN-363799bd7a39",
+    "original_nmol_kg_s": 0.248,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 20.74380017377711,
+    "actual_master_uL_kg_h": 20.74,
+    "absolute_rounding_difference": 0.003800173777111837
+  },
+  {
+    "observation_id": "ECLN-a6998f332a06",
+    "original_nmol_kg_s": 0.022,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.840175821867324,
+    "actual_master_uL_kg_h": 1.84,
+    "absolute_rounding_difference": 0.00017582186732401084
+  },
+  {
+    "observation_id": "ECLN-fbd1460fc9ad",
+    "original_nmol_kg_s": 0.071,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 5.938749243299091,
+    "actual_master_uL_kg_h": 5.94,
+    "absolute_rounding_difference": 0.0012507567009096832
+  },
+  {
+    "observation_id": "ECLN-d4f539c8d555",
+    "original_nmol_kg_s": 0.113,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 9.451812175954894,
+    "actual_master_uL_kg_h": 9.45,
+    "absolute_rounding_difference": 0.0018121759548943572
+  },
+  {
+    "observation_id": "ECLN-646d2e0d0652",
+    "original_nmol_kg_s": 0.081,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 6.775192798693331,
+    "actual_master_uL_kg_h": 6.78,
+    "absolute_rounding_difference": 0.004807201306669562
+  },
+  {
+    "observation_id": "ECLN-31ea115691e4",
+    "original_nmol_kg_s": 0.085,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 7.109770220851025,
+    "actual_master_uL_kg_h": 7.11,
+    "absolute_rounding_difference": 0.00022977914897559515
+  },
+  {
+    "observation_id": "ECLN-bd67d75af38f",
+    "original_nmol_kg_s": 0.631,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 54.643603473237164,
+    "actual_master_uL_kg_h": 54.64,
+    "absolute_rounding_difference": 0.003603473237163257
+  },
+  {
+    "observation_id": "ECLN-8337e70e1b35",
+    "original_nmol_kg_s": 0.058,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 5.022708401660469,
+    "actual_master_uL_kg_h": 5.02,
+    "absolute_rounding_difference": 0.002708401660469484
+  },
+  {
+    "observation_id": "ECLN-51748685cc42",
+    "original_nmol_kg_s": 0.552,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 47.80232823649274,
+    "actual_master_uL_kg_h": 47.8,
+    "absolute_rounding_difference": 0.0023282364927439403
+  },
+  {
+    "observation_id": "ECLN-9fd0f707a321",
+    "original_nmol_kg_s": 1.877,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 162.54523568821895,
+    "actual_master_uL_kg_h": 162.55,
+    "absolute_rounding_difference": 0.004764311781059405
+  },
+  {
+    "observation_id": "ECLN-e22e933aadcd",
+    "original_nmol_kg_s": 1.034,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 89.54276702270559,
+    "actual_master_uL_kg_h": 89.54,
+    "absolute_rounding_difference": 0.0027670227055835994
+  },
+  {
+    "observation_id": "ECLN-1eebee9bdd58",
+    "original_nmol_kg_s": 0.436,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 37.756911433171794,
+    "actual_master_uL_kg_h": 37.76,
+    "absolute_rounding_difference": 0.003088566828203909
+  },
+  {
+    "observation_id": "ECLN-ef29a93d3ec4",
+    "original_nmol_kg_s": 0.872,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 75.51382286634359,
+    "actual_master_uL_kg_h": 75.51,
+    "absolute_rounding_difference": 0.0038228663435830867
+  },
+  {
+    "observation_id": "ECLN-6f7d26981b21",
+    "original_nmol_kg_s": 0.851,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 73.69525603125962,
+    "actual_master_uL_kg_h": 73.7,
+    "absolute_rounding_difference": 0.004743968740385185
+  },
+  {
+    "observation_id": "ECLN-fdaa73e3cd69",
+    "original_nmol_kg_s": 1.254,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 108.59441958072803,
+    "actual_master_uL_kg_h": 108.59,
+    "absolute_rounding_difference": 0.004419580728026062
+  },
+  {
+    "observation_id": "ECLN-b1895baadd62",
+    "original_nmol_kg_s": 0.502,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 43.47240720057853,
+    "actual_master_uL_kg_h": 43.47,
+    "absolute_rounding_difference": 0.0024072005785313877
+  },
+  {
+    "observation_id": "ECLN-1c117f3b0ab5",
+    "original_nmol_kg_s": 0.216,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 18.70525887514933,
+    "actual_master_uL_kg_h": 18.71,
+    "absolute_rounding_difference": 0.004741124850671241
+  },
+  {
+    "observation_id": "ECLN-a070ac8d22b7",
+    "original_nmol_kg_s": 0.1,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 8.659842071828395,
+    "actual_master_uL_kg_h": 8.66,
+    "absolute_rounding_difference": 0.00015792817160509287
+  },
+  {
+    "observation_id": "ECLN-077aa1a37e10",
+    "original_nmol_kg_s": 0.021,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 1.818566835083963,
+    "actual_master_uL_kg_h": 1.82,
+    "absolute_rounding_difference": 0.0014331649160370663
+  },
+  {
+    "observation_id": "ECLN-4ff7829ba05e",
+    "original_nmol_kg_s": 0.046,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 3.983527353041061,
+    "actual_master_uL_kg_h": 3.98,
+    "absolute_rounding_difference": 0.0035273530410608878
+  },
+  {
+    "observation_id": "ECLN-fc591943c448",
+    "original_nmol_kg_s": 0.395,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 34.206376183722156,
+    "actual_master_uL_kg_h": 34.21,
+    "absolute_rounding_difference": 0.0036238162778445826
+  },
+  {
+    "observation_id": "ECLN-4aa5fc269c76",
+    "original_nmol_kg_s": 0.469,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 40.61465931687516,
+    "actual_master_uL_kg_h": 40.61,
+    "absolute_rounding_difference": 0.0046593168751627445
+  },
+  {
+    "observation_id": "ECLN-69f90a28da36",
+    "original_nmol_kg_s": 0.54,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 46.76314718787333,
+    "actual_master_uL_kg_h": 46.76,
+    "absolute_rounding_difference": 0.0031471878733313474
+  },
+  {
+    "observation_id": "ECLN-ac0b1e7550db",
+    "original_nmol_kg_s": 0.428,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 37.064124067425524,
+    "actual_master_uL_kg_h": 37.06,
+    "absolute_rounding_difference": 0.004124067425522071
+  },
+  {
+    "observation_id": "ECLN-fe2863c8142f",
+    "original_nmol_kg_s": 0.075,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 6.494881553871295,
+    "actual_master_uL_kg_h": 6.49,
+    "absolute_rounding_difference": 0.0048815538712947415
+  },
+  {
+    "observation_id": "ECLN-b81b4fbbbf2c",
+    "original_nmol_kg_s": 0.088,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 7.360703287469296,
+    "actual_master_uL_kg_h": 7.36,
+    "absolute_rounding_difference": 0.0007032874692960434
+  },
+  {
+    "observation_id": "ECLN-f77ea8ec3932",
+    "original_nmol_kg_s": 0.149,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 12.463008975374152,
+    "actual_master_uL_kg_h": 12.46,
+    "absolute_rounding_difference": 0.0030089753741506797
+  },
+  {
+    "observation_id": "ECLN-4ccd1a4db246",
+    "original_nmol_kg_s": 0.146,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 12.212075908755882,
+    "actual_master_uL_kg_h": 12.21,
+    "absolute_rounding_difference": 0.0020759087558808176
+  },
+  {
+    "observation_id": "ECLN-7f906ba5aafb",
+    "original_nmol_kg_s": 0.317,
+    "temperature_C": 10,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 26.515260705997353,
+    "actual_master_uL_kg_h": 26.52,
+    "absolute_rounding_difference": 0.004739294002646943
+  },
+  {
+    "observation_id": "ECLN-800a415f37c1",
+    "original_nmol_kg_s": 0.497,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 43.03941509698711,
+    "actual_master_uL_kg_h": 43.04,
+    "absolute_rounding_difference": 0.000584903012885718
+  },
+  {
+    "observation_id": "ECLN-e9a3c40b7b36",
+    "original_nmol_kg_s": 0.54,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 46.76314718787333,
+    "actual_master_uL_kg_h": 46.76,
+    "absolute_rounding_difference": 0.0031471878733313474
+  },
+  {
+    "observation_id": "ECLN-ba162b5ccc8c",
+    "original_nmol_kg_s": 0.463,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 40.09506879256546,
+    "actual_master_uL_kg_h": 40.1,
+    "absolute_rounding_difference": 0.00493120743453801
+  },
+  {
+    "observation_id": "ECLN-ac113a950fc8",
+    "original_nmol_kg_s": 0.22,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 19.051652558022464,
+    "actual_master_uL_kg_h": 19.05,
+    "absolute_rounding_difference": 0.0016525580224637793
+  },
+  {
+    "observation_id": "ECLN-1403b7b423b2",
+    "original_nmol_kg_s": 0.125,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 10.824802589785492,
+    "actual_master_uL_kg_h": 10.82,
+    "absolute_rounding_difference": 0.004802589785491307
+  },
+  {
+    "observation_id": "ECLN-075731270c06",
+    "original_nmol_kg_s": 0.159,
+    "temperature_C": 20,
+    "assumed_pressure_Pa": 101325,
+    "recomputed_uL_kg_h": 13.769148894207145,
+    "actual_master_uL_kg_h": 13.77,
+    "absolute_rounding_difference": 0.0008511057928544119
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "title": "Test of frozen hypothesis H1: does skin colour change 2.7-6.7x slower at 10 C than at 20 C on an independent Hass harvest?",
+  "written": "2026-12-02, before any photo was downloaded or viewed.",
+  "hypothesis_source": "frozen_predictions.json (sha256 e201e0f8... LF), H1: 'the 10 C / 20 C ratio of per-fruit colour-change half-times ... lies inside the frozen 90% Monte Carlo interval for hue_half_day (both chamber assumptions reported). Falsified if the estimate's 90% credible interval lies entirely outside it.' Frozen intervals: chamber 0 -> [2.71, 6.65] (median 3.35); chamber 0.1 uL/L -> [2.71, 6.59] (median 3.15).",
+  "data": "Xavier et al. 2024 photos via huggingface.co/datasets/c2p-cmd/hass_avocado, folder 'Avocado Ripening Dataset' (mirror holds T10 and T20 only; ambient photos absent). Files named <group>_d<day>_<sample>_<side>_<n>.jpg. Saved unmodified to data/external/hass_xavier_2024/images/.",
+  "colour_pipeline": {
+    "conversion": "sRGB (IEC 61966-2-1, D65) -> CIE XYZ -> CIELAB (D65 white). No colour chart exists; the lightbox, camera settings and distance were fixed (paper Methods), so only relative change is used.",
+    "segmentation": "fruit pixels = L* < 80 and not near-neutral background (the matte white lightbox); largest 8-connected component; specular highlights (L* > 90 inside the component) excluded; images with < 2% fruit pixels flagged and excluded",
+    "image_colour": "median a* and median b* over fruit pixels; hue h = atan2(b*, a*) in degrees, unwrapped so purple/black hues above 180 deg map to h - 360 (green ~ +100..130 deg decreasing through 0 to negative as skin darkens)",
+    "fruit_day_colour": "mean of the two sides' hue"
+  },
+  "quality_control_before_analysis": "Segmentation overlays for 20 randomly chosen images (seed 7) are inspected before any colour trajectory is computed; thresholds may be changed only at this step and the change is recorded. No hue time course is looked at before QC is closed.",
+  "endpoint": {
+    "threshold": "h_mid = midpoint between (i) the median day-0 hue over all fruit of both groups and (ii) the median hue on the first observed stage-5 day over all fruit of both groups (same threshold for both temperatures, so the ratio is scale-free)",
+    "half_time": "per fruit, first storage day at which the fruit-day hue <= h_mid, linearly interpolated between the bracketing days; right-censored if never reached",
+    "group_estimate": "Kaplan-Meier median half-time per group",
+    "ratio": "KM median (T10) / KM median (T20); 90% interval by fruit bootstrap (2000 resamples within group)"
+  },
+  "decision": {
+    "consistent": "bootstrap 90% interval overlaps the frozen interval",
+    "falsified": "bootstrap 90% interval lies entirely outside the frozen interval",
+    "report": "both chamber intervals, the point ratio, censoring counts, excluded images, and the same ratio for the visual stage-3 day (already known: 2.5) for context"
+  },
+  "limits_stated_in_advance": "camera hue is not spectrophotometer hue at the stem end (Gwanpua measured near the stem end); late dark skin gives noisy hue; one harvest; daily resolution; the paper summary (days per stage) was known before the frozen interval was set, but no colour data were."
+}

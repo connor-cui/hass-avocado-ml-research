@@ -1,0 +1,93 @@
+{
+  "estimates": [
+    {
+      "study": "Gwanpua 2018 (NZ 2017)",
+      "endpoint": "ethylene peak (air barrels)",
+      "temps": "5/10/20",
+      "Ea_kJ": 53.81806803601829,
+      "se_kJ": 28.807328176581155,
+      "se_method": "OLS, 1 df, scaled to t(1) 68% width"
+    },
+    {
+      "study": "Xavier 2024 (Portugal 2022)",
+      "endpoint": "stage 3 median day",
+      "temps": "10/20",
+      "Ea_kJ": 63.23387238466478,
+      "se_kJ": 0.561517362564721,
+      "se_method": "fruit bootstrap (2000)"
+    },
+    {
+      "study": "Xavier 2024 (Portugal 2022)",
+      "endpoint": "stage 5 median day",
+      "temps": "10/20",
+      "Ea_kJ": 58.47262545801066,
+      "se_kJ": 1.8559237040057253,
+      "se_method": "fruit bootstrap (2000)"
+    },
+    {
+      "study": "Cranfield (Chile 12 C vs Spain 18 C)",
+      "endpoint": "firmness half-time",
+      "temps": "12/18",
+      "Ea_kJ": 28.899953486907272,
+      "se_kJ": NaN,
+      "se_method": "not estimable here; origin confounded with temperature"
+    }
+  ],
+  "random_effects": {
+    "mu_median": 60.98456356034846,
+    "mu_90": [
+      43.95291355106001,
+      77.29400652496692
+    ],
+    "tau_median": 8.512739015685904,
+    "tau_90": [
+      1.28910328493573,
+      42.64047047438374
+    ],
+    "new_harvest_Ea_90": [
+      28.632775103807557,
+      92.62352768515495
+    ],
+    "ratio_10_20_new_harvest_90": [
+      1.514224407050873,
+      3.8273079591922547
+    ],
+    "k": 3
+  },
+  "leave_one_out": [
+    {
+      "left_out": "Gwanpua 2018 (NZ 2017) / ethylene peak (air barrels)",
+      "observed_Ea": 53.81806803601829,
+      "predicted_90": [
+        19.544983199126744,
+        105.46704821147797
+      ],
+      "inside": true
+    },
+    {
+      "left_out": "Xavier 2024 (Portugal 2022) / stage 3 median day",
+      "observed_Ea": 63.23387238466478,
+      "predicted_90": [
+        2.1887043058889644,
+        118.71934795387713
+      ],
+      "inside": true
+    },
+    {
+      "left_out": "Xavier 2024 (Portugal 2022) / stage 5 median day",
+      "observed_Ea": 58.47262545801066,
+      "predicted_90": [
+        4.722124073281216,
+        121.49867683871129
+      ],
+      "inside": true
+    }
+  ],
+  "gwanpua_published_kJ": {
+    "climacteric (Eaclim)": 59.0,
+    "softening (EaEsoft)": 136.0,
+    "hue (EaEHue)": 275.0,
+    "frozen firmness-pathway timing (hass_thermal_time)": 66.7
+  },
+  "note": "Exploratory. Xavier T3 and T5 come from the same fruit and are not independent; the pooled fit treats them as separate estimates, which overstates information. Cranfield is excluded from pooling (origin confounded)."
+}

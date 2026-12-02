@@ -1,0 +1,5377 @@
+{
+  "headers": [
+    "Observation ID",
+    "Series ID",
+    "Synthetic dataset ID",
+    "Eligibility",
+    "Verification status",
+    "Hue Angle",
+    "Hue Angle scale",
+    "Instrument hue (deg)"
+  ],
+  "rows": [
+    [
+      "ECLN-d67f084ad72f",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cc843a52e410",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bbc16de27ce0",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a2dc28cf4dc0",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-817923e2ee94",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-961e239f298c",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fd60320ca16d",
+      "SER-94645bf49d3d",
+      "synthetic_data_#46",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-16c5de164750",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-67e887a97925",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-32d118b9d901",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b8dd72f46c3e",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fc6344b740f8",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4ed56b5c14f9",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2c672061219e",
+      "SER-f8737d65369c",
+      "synthetic_data_#85",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-74195ddf7239",
+      "SER-8af74bfacf2f",
+      "synthetic_data_#39",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fb3b15b6478c",
+      "SER-8af74bfacf2f",
+      "synthetic_data_#39",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6cc6f2ba1533",
+      "SER-8af74bfacf2f",
+      "synthetic_data_#39",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ad35c4e68905",
+      "SER-8af74bfacf2f",
+      "synthetic_data_#39",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-32b2f28721c7",
+      "SER-8af74bfacf2f",
+      "synthetic_data_#39",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-60a6ce559a15",
+      "SER-8af74bfacf2f",
+      "synthetic_data_#39",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1b41de703cb8",
+      "SER-3800e534ca26",
+      "synthetic_data_#15",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ed8ca528fac4",
+      "SER-3800e534ca26",
+      "synthetic_data_#15",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4e2600e6ac62",
+      "SER-3800e534ca26",
+      "synthetic_data_#15",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d9ee4085a7be",
+      "SER-3800e534ca26",
+      "synthetic_data_#15",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7ae03d7881ed",
+      "SER-3800e534ca26",
+      "synthetic_data_#15",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a523ecb6f0fb",
+      "SER-3800e534ca26",
+      "synthetic_data_#15",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ffa001ed8df4",
+      "SER-df45a39034d8",
+      "synthetic_data_#73",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-eaabc8cc6a02",
+      "SER-df45a39034d8",
+      "synthetic_data_#73",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-054d73c340a9",
+      "SER-df45a39034d8",
+      "synthetic_data_#73",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-dd51c9672a91",
+      "SER-df45a39034d8",
+      "synthetic_data_#73",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-363799bd7a39",
+      "SER-df45a39034d8",
+      "synthetic_data_#73",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a6998f332a06",
+      "SER-9a7dbf1e0fcc",
+      "synthetic_data_#50",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fbd1460fc9ad",
+      "SER-9a7dbf1e0fcc",
+      "synthetic_data_#50",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d4f539c8d555",
+      "SER-9a7dbf1e0fcc",
+      "synthetic_data_#50",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-646d2e0d0652",
+      "SER-9a7dbf1e0fcc",
+      "synthetic_data_#50",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-31ea115691e4",
+      "SER-9a7dbf1e0fcc",
+      "synthetic_data_#50",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bd67d75af38f",
+      "SER-01f4b70fbd26",
+      "synthetic_data_#2",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8337e70e1b35",
+      "SER-01f4b70fbd26",
+      "synthetic_data_#2",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-51748685cc42",
+      "SER-01f4b70fbd26",
+      "synthetic_data_#2",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9fd0f707a321",
+      "SER-01f4b70fbd26",
+      "synthetic_data_#2",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e22e933aadcd",
+      "SER-01f4b70fbd26",
+      "synthetic_data_#2",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1eebee9bdd58",
+      "SER-01f4b70fbd26",
+      "synthetic_data_#2",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ef29a93d3ec4",
+      "SER-4f7079a90ca5",
+      "synthetic_data_#24",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6f7d26981b21",
+      "SER-4f7079a90ca5",
+      "synthetic_data_#24",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fdaa73e3cd69",
+      "SER-4f7079a90ca5",
+      "synthetic_data_#24",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b1895baadd62",
+      "SER-4f7079a90ca5",
+      "synthetic_data_#24",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1c117f3b0ab5",
+      "SER-4f7079a90ca5",
+      "synthetic_data_#24",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a070ac8d22b7",
+      "SER-4f7079a90ca5",
+      "synthetic_data_#24",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-077aa1a37e10",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4ff7829ba05e",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fc591943c448",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4aa5fc269c76",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-69f90a28da36",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ac0b1e7550db",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fe2863c8142f",
+      "SER-56bbf4587b9f",
+      "synthetic_data_#26",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b81b4fbbbf2c",
+      "SER-ab82ed1cd45d",
+      "synthetic_data_#56",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      99.2
+    ],
+    [
+      "ECLN-f77ea8ec3932",
+      "SER-ab82ed1cd45d",
+      "synthetic_data_#56",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      91.9
+    ],
+    [
+      "ECLN-4ccd1a4db246",
+      "SER-ab82ed1cd45d",
+      "synthetic_data_#56",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      83.1
+    ],
+    [
+      "ECLN-7f906ba5aafb",
+      "SER-ab82ed1cd45d",
+      "synthetic_data_#56",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      73.3
+    ],
+    [
+      "ECLN-800a415f37c1",
+      "SER-d74d572f3d28",
+      "synthetic_data_#66",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e9a3c40b7b36",
+      "SER-d74d572f3d28",
+      "synthetic_data_#66",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      75.2
+    ],
+    [
+      "ECLN-ba162b5ccc8c",
+      "SER-d74d572f3d28",
+      "synthetic_data_#66",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ac113a950fc8",
+      "SER-d74d572f3d28",
+      "synthetic_data_#66",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      45.0
+    ],
+    [
+      "ECLN-1403b7b423b2",
+      "SER-d74d572f3d28",
+      "synthetic_data_#66",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      44.2
+    ],
+    [
+      "ECLN-075731270c06",
+      "SER-d74d572f3d28",
+      "synthetic_data_#66",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      44.2
+    ],
+    [
+      "ECLN-7e10d46f97c8",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-45983d3c64b9",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2f14430f832c",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a8f35b0fa85c",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-513cf3d9f4db",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-08f9ae8541e1",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f7cff3320ab5",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-efddaab56937",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-228c508f672c",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a3bd655890f3",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-921b79868b3d",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1c7587ee015a",
+      "SER-ee51f676f1e6",
+      "synthetic_data_#80",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-66e60cc5f0c2",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c5bfff0a4da5",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-097cc1d51b84",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-88dc3bdc79e3",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7eef274d3dd4",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5f1baa294241",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-becc0ec8e045",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-50ec4e47afcd",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9c550c3eea39",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6f5fc94bc81f",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c284fdc0282c",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-20c75ca7ef13",
+      "SER-30df2ed1da0b",
+      "synthetic_data_#12",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0470bfae2d70",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fbb990b984ec",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-22eafdd34cf9",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-eb1328c395cb",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3b0f2a2d7e09",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c6ae94deb76f",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4234a6497b77",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2498da13789c",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-93b0c1bf68bc",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-07cddd02c013",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a5948113db0c",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a57b59ced058",
+      "SER-651636567a9a",
+      "synthetic_data_#28",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b3664956e2e4",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1bbcbe66f725",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0264e7018995",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1f7919571cd3",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-be431d34ee62",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e407a338822e",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-03c109f258d6",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fb87fa2e181b",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e25ee456ec65",
+      "SER-b4e9b067f4b1",
+      "synthetic_data_#58",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-38f192d660e5",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1d8d206bdba4",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4c45fadd856a",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-98716c044a42",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5331d11a368d",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9ec6480c4db4",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1c7a8b2bad9f",
+      "SER-4d6a62b732af",
+      "synthetic_data_#22",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f90d81941f07",
+      "SER-e3ba0b7cae88",
+      "synthetic_data_#77",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c508f6ef2b25",
+      "SER-e3ba0b7cae88",
+      "synthetic_data_#77",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-560e6a93a037",
+      "SER-e3ba0b7cae88",
+      "synthetic_data_#77",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8b018a1c0f21",
+      "SER-e3ba0b7cae88",
+      "synthetic_data_#77",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-444466b87975",
+      "SER-e3ba0b7cae88",
+      "synthetic_data_#77",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3a6eadf2e698",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-043e31ddbd58",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a7f54a858ee9",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e1c155091f50",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-51517089392a",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8ea76762a993",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d380f08fd856",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c00f6b830d76",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-13e907bb4bdf",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f74b9ed3e83c",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0bce937e8365",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e8e1f25ca48a",
+      "SER-e0617df3d355",
+      "synthetic_data_#75",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5ba3be4d5538",
+      "SER-aaf132c3561e",
+      "synthetic_data_#55",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-68c94f6645dd",
+      "SER-9133989b9ad2",
+      "synthetic_data_#45",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b64af93b01c8",
+      "SER-166672c6b759",
+      "synthetic_data_#6",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3a378b0c0a2b",
+      "SER-d158b4628cb2",
+      "synthetic_data_#63",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9dc5f48ce31d",
+      "SER-488fd044cfea",
+      "synthetic_data_#21",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a329e51b824d",
+      "SER-5080220784a0",
+      "synthetic_data_#25",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1cffb3f05732",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c6bfa7b820db",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f9b045a69d29",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5aa11461eb64",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-74083db74fa3",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-47deb34abc81",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4555f92a47ae",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5d2040b25143",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-94879f7100ea",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bdc98eefbd58",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-429e8c940312",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c7be403f5166",
+      "SER-a2dbfe17003d",
+      "synthetic_data_#53",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8fa026657d0b",
+      "SER-e56dc77338fc",
+      "synthetic_data_#78",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-eff156587dca",
+      "SER-da348f4a718f",
+      "synthetic_data_#70",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7279a477928e",
+      "SER-da348f4a718f",
+      "synthetic_data_#70",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-388ad23edbbe",
+      "SER-da348f4a718f",
+      "synthetic_data_#70",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-68442fc59b22",
+      "SER-88363673357d",
+      "synthetic_data_#38",
+      "Limited-use",
+      "Accepted numerical observation",
+      64.61121986280561,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-229201467b93",
+      "SER-88363673357d",
+      "synthetic_data_#38",
+      "Limited-use",
+      "Accepted numerical observation",
+      65.11026822806019,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-609daf2d0c8b",
+      "SER-88363673357d",
+      "synthetic_data_#38",
+      "Limited-use",
+      "Accepted numerical observation",
+      58.83918072617135,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-e58cd298c70f",
+      "SER-88363673357d",
+      "synthetic_data_#38",
+      "Limited-use",
+      "Accepted numerical observation",
+      35.457397497659386,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-df9b3245f29a",
+      "SER-88363673357d",
+      "synthetic_data_#38",
+      "Limited-use",
+      "Accepted numerical observation",
+      10.158789527063586,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-7d6735929ac8",
+      "SER-88363673357d",
+      "synthetic_data_#38",
+      "Limited-use",
+      "Accepted numerical observation",
+      12.4034274926466,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-785555b25166",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3978bbdae23a",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-49d9c0e626f8",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-573f0b154002",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ed55b7c4c2e8",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-df6985503df8",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ca5e7de4c284",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1daef0047919",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5909e30a0774",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1012b6bc3888",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-eec6d1f71638",
+      "SER-f2f66fba3d75",
+      "synthetic_data_#83",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-594e8c9e2a8a",
+      "SER-a957bf3227c8",
+      "synthetic_data_#54",
+      "Primary",
+      "Accepted numerical observation",
+      65.50096582014237,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-869534b10e9d",
+      "SER-a957bf3227c8",
+      "synthetic_data_#54",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ed10b1a88dfc",
+      "SER-a957bf3227c8",
+      "synthetic_data_#54",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2833d700f24c",
+      "SER-a957bf3227c8",
+      "synthetic_data_#54",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-462a729d469f",
+      "SER-a957bf3227c8",
+      "synthetic_data_#54",
+      "Primary",
+      "Accepted numerical observation",
+      12.831427955144251,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-7c86a57b8d07",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d171cb14cb14",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-850710299388",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0735cb1122a0",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a0baed3843cd",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9a6d48d53180",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-72bca648c597",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8fd5806b2cb3",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5e3aaf336bff",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bff4297db4f2",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-51e3ed110e87",
+      "SER-ecd9a95e16af",
+      "synthetic_data_#79",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c42a90191f9e",
+      "SER-ac207ef71724",
+      "synthetic_data_#57",
+      "Limited-use",
+      "Accepted numerical observation",
+      57.17083135428996,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-37d91995a8e0",
+      "SER-ac207ef71724",
+      "synthetic_data_#57",
+      "Limited-use",
+      "Accepted numerical observation",
+      63.73791553918799,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-a4d2db4c78da",
+      "SER-ac207ef71724",
+      "synthetic_data_#57",
+      "Limited-use",
+      "Accepted numerical observation",
+      57.249670182055645,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-706f57a71133",
+      "SER-ac207ef71724",
+      "synthetic_data_#57",
+      "Limited-use",
+      "Accepted numerical observation",
+      35.596742577114874,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-336bb9cd0071",
+      "SER-ac207ef71724",
+      "synthetic_data_#57",
+      "Limited-use",
+      "Accepted numerical observation",
+      32.34947882507226,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-86a1c774b71d",
+      "SER-ac207ef71724",
+      "synthetic_data_#57",
+      "Limited-use",
+      "Accepted numerical observation",
+      20.358725457120027,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-da3fd3b79f72",
+      "SER-db8bab303988",
+      "synthetic_data_#71",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4422c704b3fe",
+      "SER-db8bab303988",
+      "synthetic_data_#71",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e4e3faf90dac",
+      "SER-db8bab303988",
+      "synthetic_data_#71",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f198a243f2a3",
+      "SER-db8bab303988",
+      "synthetic_data_#71",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c28eba3e219e",
+      "SER-db8bab303988",
+      "synthetic_data_#71",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c1412bad0efd",
+      "SER-db8bab303988",
+      "synthetic_data_#71",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-79c2afe4a0c0",
+      "SER-8d9c3b707daa",
+      "synthetic_data_#42",
+      "Primary",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-961b2a174fe9",
+      "SER-8d9c3b707daa",
+      "synthetic_data_#42",
+      "Primary",
+      "Accepted numerical observation",
+      45.695282781512,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-e886561e72e9",
+      "SER-8d9c3b707daa",
+      "synthetic_data_#42",
+      "Primary",
+      "Accepted numerical observation",
+      29.073648324016567,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-0d02902e83b4",
+      "SER-8d9c3b707daa",
+      "synthetic_data_#42",
+      "Primary",
+      "Accepted numerical observation",
+      16.840060018050725,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-246d51245719",
+      "SER-8d9c3b707daa",
+      "synthetic_data_#42",
+      "Primary",
+      "Accepted numerical observation",
+      22.637923303908792,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-ae717827b2ae",
+      "SER-a01030642039",
+      "synthetic_data_#51",
+      "Conditional",
+      "Accepted numerical observation",
+      76.40752567776957,
+      "HSV degrees; group/day photo proxy",
+      106.5
+    ],
+    [
+      "ECLN-803201f4270b",
+      "SER-a01030642039",
+      "synthetic_data_#51",
+      "Conditional",
+      "Accepted numerical observation",
+      70.5746323108796,
+      "HSV degrees; group/day photo proxy",
+      101.8
+    ],
+    [
+      "ECLN-70930a8da665",
+      "SER-a01030642039",
+      "synthetic_data_#51",
+      "Conditional",
+      "Accepted numerical observation",
+      67.6803706212834,
+      "HSV degrees; group/day photo proxy",
+      104.5
+    ],
+    [
+      "ECLN-d314ad52a542",
+      "SER-a01030642039",
+      "synthetic_data_#51",
+      "Conditional",
+      "Accepted numerical observation",
+      58.30145988129886,
+      "HSV degrees; group/day photo proxy",
+      72.0
+    ],
+    [
+      "ECLN-3ccf4575de91",
+      "SER-a01030642039",
+      "synthetic_data_#51",
+      "Conditional",
+      "Accepted numerical observation",
+      37.08911006487909,
+      "HSV degrees; group/day photo proxy",
+      48.7
+    ],
+    [
+      "ECLN-0dfbde2def9f",
+      "SER-a01030642039",
+      "synthetic_data_#51",
+      "Conditional",
+      "Accepted numerical observation",
+      11.43333917866977,
+      "HSV degrees; group/day photo proxy",
+      47.7
+    ],
+    [
+      "ECLN-761af8b196ad",
+      "SER-2a7945416886",
+      "synthetic_data_#9",
+      "Limited-use",
+      "Accepted numerical observation",
+      66.89836558988729,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-0c9c24b4a0f5",
+      "SER-8bcf10351906",
+      "synthetic_data_#40",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7158c1c24ba8",
+      "SER-2a7945416886",
+      "synthetic_data_#9",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c404754a8404",
+      "SER-2a7945416886",
+      "synthetic_data_#9",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-919b348884ec",
+      "SER-2a7945416886",
+      "synthetic_data_#9",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bdba3e825fdb",
+      "SER-b715854a4a75",
+      "synthetic_data_#59",
+      "Limited-use",
+      "Accepted numerical observation",
+      67.88738711194198,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-35dbf09a58e7",
+      "SER-b715854a4a75",
+      "synthetic_data_#59",
+      "Limited-use",
+      "Accepted numerical observation",
+      64.09637225018727,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-87b5990acdb7",
+      "SER-b715854a4a75",
+      "synthetic_data_#59",
+      "Limited-use",
+      "Accepted numerical observation",
+      62.974364104528455,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-30d975927cb7",
+      "SER-b715854a4a75",
+      "synthetic_data_#59",
+      "Limited-use",
+      "Accepted numerical observation",
+      56.466289184292386,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-0d68b9ddf20c",
+      "SER-b715854a4a75",
+      "synthetic_data_#59",
+      "Limited-use",
+      "Accepted numerical observation",
+      25.622747644424024,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-a09f0714a0f0",
+      "SER-b715854a4a75",
+      "synthetic_data_#59",
+      "Limited-use",
+      "Accepted numerical observation",
+      10.368258820137473,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-2595c6e0e543",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-39af07846b00",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2804958e8270",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a204d3c80367",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a9b33d50f9c1",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-231add703d70",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cb7f477a4a1e",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7f33d272b1ef",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-acda56f9a845",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-88c7ca643933",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-773c921a99cc",
+      "SER-2f0996039a4c",
+      "synthetic_data_#10",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0c09d8563f4a",
+      "SER-f0830f882761",
+      "synthetic_data_#82",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a5ed72441a80",
+      "SER-f0830f882761",
+      "synthetic_data_#82",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c69613344850",
+      "SER-f0830f882761",
+      "synthetic_data_#82",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3c28fb1e760d",
+      "SER-3ef6277e433a",
+      "synthetic_data_#18",
+      "Primary",
+      "Accepted numerical observation",
+      37.879828782975174,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-1a6a498309e0",
+      "SER-3ef6277e433a",
+      "synthetic_data_#18",
+      "Primary",
+      "Accepted numerical observation",
+      18.39242556441455,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-48f2658e6e52",
+      "SER-3ef6277e433a",
+      "synthetic_data_#18",
+      "Primary",
+      "Accepted numerical observation",
+      12.289401341904556,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-ef24fc557ab4",
+      "SER-3ef6277e433a",
+      "synthetic_data_#18",
+      "Primary",
+      "Accepted numerical observation",
+      20.03289741042856,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-0c4c37dd4036",
+      "SER-3ef6277e433a",
+      "synthetic_data_#18",
+      "Primary",
+      "Accepted numerical observation",
+      11.099513484153457,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-18fab9bc4ae2",
+      "SER-8d44ebb88259",
+      "synthetic_data_#41",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4fc2245c6814",
+      "SER-8d44ebb88259",
+      "synthetic_data_#41",
+      "Limited-use",
+      "Accepted numerical observation",
+      58.07989071535593,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-7222d946fdda",
+      "SER-710366072172",
+      "synthetic_data_#32",
+      "Limited-use",
+      "Accepted numerical observation",
+      44.55205111121392,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-7f6c65526851",
+      "SER-8d44ebb88259",
+      "synthetic_data_#41",
+      "Limited-use",
+      "Accepted numerical observation",
+      15.601456819319928,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-ef30d646a41e",
+      "SER-8d44ebb88259",
+      "synthetic_data_#41",
+      "Limited-use",
+      "Accepted numerical observation",
+      13.437796407357778,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-bbd509f55377",
+      "SER-8d44ebb88259",
+      "synthetic_data_#41",
+      "Limited-use",
+      "Accepted numerical observation",
+      9.432556616347451,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-115277774828",
+      "SER-877b96df274a",
+      "synthetic_data_#37",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8811add6cf67",
+      "SER-877b96df274a",
+      "synthetic_data_#37",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ac529a6cd71f",
+      "SER-877b96df274a",
+      "synthetic_data_#37",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0ddb767eab7a",
+      "SER-877b96df274a",
+      "synthetic_data_#37",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a5d2c5c03fa1",
+      "SER-877b96df274a",
+      "synthetic_data_#37",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cc0f9e15e0c8",
+      "SER-877b96df274a",
+      "synthetic_data_#37",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0a5f2f81fe16",
+      "SER-d7570d59020c",
+      "synthetic_data_#67",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2e0ef020461b",
+      "SER-d7570d59020c",
+      "synthetic_data_#67",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-305a073f3e1a",
+      "SER-d7570d59020c",
+      "synthetic_data_#67",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-44899cb84f50",
+      "SER-d7570d59020c",
+      "synthetic_data_#67",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4e1c74ed238d",
+      "SER-d7570d59020c",
+      "synthetic_data_#67",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5ec9476ec2b5",
+      "SER-d7570d59020c",
+      "synthetic_data_#67",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5c7569ac5d3b",
+      "SER-3dcfe306915a",
+      "synthetic_data_#17",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-efc3115e7712",
+      "SER-3dcfe306915a",
+      "synthetic_data_#17",
+      "Limited-use",
+      "Accepted numerical observation",
+      64.3205339459664,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-f4532ca093fa",
+      "SER-3dcfe306915a",
+      "synthetic_data_#17",
+      "Limited-use",
+      "Accepted numerical observation",
+      43.84692978268209,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-ab777b147954",
+      "SER-cfadffe24c34",
+      "synthetic_data_#61",
+      "Limited-use",
+      "Accepted numerical observation",
+      27.532627501756807,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-1cf56fef1ba4",
+      "SER-3dcfe306915a",
+      "synthetic_data_#17",
+      "Limited-use",
+      "Accepted numerical observation",
+      8.030560332856851,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-563e95db658a",
+      "SER-3dcfe306915a",
+      "synthetic_data_#17",
+      "Limited-use",
+      "Accepted numerical observation",
+      8.704573789902518,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-f3b3c3708e0d",
+      "SER-74137f1167d3",
+      "synthetic_data_#33",
+      "Conditional",
+      "Accepted numerical observation",
+      69.75515535802869,
+      "HSV degrees; group/day photo proxy",
+      120.0
+    ],
+    [
+      "ECLN-640116a2f976",
+      "SER-74137f1167d3",
+      "synthetic_data_#33",
+      "Conditional",
+      "Accepted numerical observation",
+      74.31148756759191,
+      "HSV degrees; group/day photo proxy",
+      102.4
+    ],
+    [
+      "ECLN-6ef4dea40c8c",
+      "SER-74137f1167d3",
+      "synthetic_data_#33",
+      "Conditional",
+      "Accepted numerical observation",
+      null,
+      null,
+      85.2
+    ],
+    [
+      "ECLN-ab08083d28e9",
+      "SER-74137f1167d3",
+      "synthetic_data_#33",
+      "Conditional",
+      "Accepted numerical observation",
+      17.967744410526084,
+      "HSV degrees; group/day photo proxy",
+      32.2
+    ],
+    [
+      "ECLN-700fec6c17fe",
+      "SER-74137f1167d3",
+      "synthetic_data_#33",
+      "Conditional",
+      "Accepted numerical observation",
+      11.228141398660423,
+      "HSV degrees; group/day photo proxy",
+      24.1
+    ],
+    [
+      "ECLN-fa9c8d36acf2",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ee5c458ad252",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8bf0571705a0",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4be8b4e496d8",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-82eb5530d4d6",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-31d03d4a627d",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-283730d623ba",
+      "SER-df4bb271c1f2",
+      "synthetic_data_#74",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8e32f95844bd",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a8dfc70197a7",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5b2b611f2f89",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-acc92d9a1461",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d16d7505c766",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-abc1c1e33a35",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8e1e788985ee",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fbb3fa7eb560",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-59e6b663a8c3",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1f3ba337153d",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e6de9e8f6120",
+      "SER-98ec94101a82",
+      "synthetic_data_#49",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-67920954d3c6",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      82.43322166051142,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-747e0847f4b3",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      82.73609213956969,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-23dac284874e",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      73.84472999914144,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-aab500e4856e",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      60.74735954192704,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-bd54925019a0",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      39.938583033971376,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-d68c6642ff70",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      28.522085341893803,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-d319b74f3fda",
+      "SER-a0e3c42e3423",
+      "synthetic_data_#52",
+      "Conditional",
+      "Accepted numerical observation",
+      24.63002249155712,
+      "HSV degrees; group/day photo proxy",
+      null
+    ],
+    [
+      "ECLN-4f9a87ff6b9d",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6c14935d86db",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-51699d05a42c",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a8f19abbc75b",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9e4c547276ad",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4d5efe4ec2ce",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f2f6a15b419f",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4fa1c814b995",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-15e6720ca15c",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-83d3e7f02895",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b3493eb9d8bf",
+      "SER-d4c2bd3e709a",
+      "synthetic_data_#64",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3388bcee098a",
+      "SER-ee89307c4c7c",
+      "synthetic_data_#81",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-450b4cdda4b4",
+      "SER-0033b568e7f2",
+      "synthetic_data_#1",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e719e3da76fe",
+      "SER-0033b568e7f2",
+      "synthetic_data_#1",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-945aa33dadbd",
+      "SER-0033b568e7f2",
+      "synthetic_data_#1",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d93e7183e7ce",
+      "SER-809775f9b8b8",
+      "synthetic_data_#35",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3bd83df89c13",
+      "SER-8f11d905aab8",
+      "synthetic_data_#43",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-79bd5bd99f17",
+      "SER-8f11d905aab8",
+      "synthetic_data_#43",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3d9b6488edb5",
+      "SER-8f11d905aab8",
+      "synthetic_data_#43",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a526154985c9",
+      "SER-cda7a3ea35ae",
+      "synthetic_data_#60",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6a7fad6097ba",
+      "SER-d4d5b7b9dd56",
+      "synthetic_data_#65",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cb19ab67692f",
+      "SER-d4d5b7b9dd56",
+      "synthetic_data_#65",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2aa592ace386",
+      "SER-d4d5b7b9dd56",
+      "synthetic_data_#65",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-08be61c47325",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-fc63355781ba",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6086d5c317c6",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-18636aa067f1",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1ff46883355d",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-788037c32f13",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2e42fa6a0eb4",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f205f680eed4",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-46a0e0ee8603",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0d90633985aa",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1e69d5027119",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-410126b4466c",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d0d674f3e0ba",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2d16cd54fe28",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-660000a174e7",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e9fa88f2c886",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-dd0d9e88888f",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9175c60efdd0",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a749a619103e",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8b33807aca00",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-28c5a95171a8",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6ba135d69273",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-655b27022631",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cd801f24a085",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6815daa1eb49",
+      "SER-f52f7149dffb",
+      "synthetic_data_#84",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6c139be8a440",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-828595720a67",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f8694ad48f18",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a999dd3a1a8f",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-63423cfa1ce8",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5b5181394298",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-09c327585c26",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9c88145a35e7",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b306fcf972fe",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f33f498962f3",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-eca5a34393fb",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b9dcc1e4781d",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e45ea16a9b36",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-53431e993d7e",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-47e5d7dab03a",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-89ff433d347e",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3f865b1ed70e",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-be05a25a53ac",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4dbced125dfa",
+      "SER-7a6e97b5eb61",
+      "synthetic_data_#34",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2df3ae1ac64e",
+      "SER-3f7e6ad45f42",
+      "synthetic_data_#19",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3ae63b528220",
+      "SER-3f7e6ad45f42",
+      "synthetic_data_#19",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8e1a1754bb47",
+      "SER-3f7e6ad45f42",
+      "synthetic_data_#19",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4c24821f6dfe",
+      "SER-3f7e6ad45f42",
+      "synthetic_data_#19",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5bf5251d5ce2",
+      "SER-3f7e6ad45f42",
+      "synthetic_data_#19",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-eeaa2ec60728",
+      "SER-3f7e6ad45f42",
+      "synthetic_data_#19",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e99f8a64d20a",
+      "SER-ff6b22b3d838",
+      "synthetic_data_#86",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9fe640dcacf7",
+      "SER-ff6b22b3d838",
+      "synthetic_data_#86",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6f5ddf96b20b",
+      "SER-ff6b22b3d838",
+      "synthetic_data_#86",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5f10d8420913",
+      "SER-ff6b22b3d838",
+      "synthetic_data_#86",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e0c2444385ce",
+      "SER-ff6b22b3d838",
+      "synthetic_data_#86",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1a26bd87fe17",
+      "SER-ff6b22b3d838",
+      "synthetic_data_#86",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9b56a78c0549",
+      "SER-4f50abcdf5f7",
+      "synthetic_data_#23",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-976de500e411",
+      "SER-e10f831b3036",
+      "synthetic_data_#76",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-25e7c8ad978c",
+      "SER-4f50abcdf5f7",
+      "synthetic_data_#23",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f0f62e539476",
+      "SER-4f50abcdf5f7",
+      "synthetic_data_#23",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-adcf341a78e2",
+      "SER-4f50abcdf5f7",
+      "synthetic_data_#23",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-68afc6f6a9a1",
+      "SER-869eac7a91ae",
+      "synthetic_data_#36",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bcde6cee619c",
+      "SER-69ef7defed25",
+      "synthetic_data_#29",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0e743571ff47",
+      "SER-869eac7a91ae",
+      "synthetic_data_#36",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-372617b95a1f",
+      "SER-869eac7a91ae",
+      "synthetic_data_#36",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ef33fd16cf7d",
+      "SER-869eac7a91ae",
+      "synthetic_data_#36",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bb2815e135f9",
+      "SER-63a74cbefcca",
+      "synthetic_data_#27",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c7302042e30c",
+      "SER-2f190faab5cd",
+      "synthetic_data_#11",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1b466b176ee0",
+      "SER-63a74cbefcca",
+      "synthetic_data_#27",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-57965de1f639",
+      "SER-63a74cbefcca",
+      "synthetic_data_#27",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bad1b96bfce2",
+      "SER-63a74cbefcca",
+      "synthetic_data_#27",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2080f2a73f8c",
+      "SER-315decbf7ce9",
+      "synthetic_data_#13",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3ab013c9baaf",
+      "SER-0c3e7dd86090",
+      "synthetic_data_#4",
+      "Limited-use",
+      "Accepted stage-only observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0730cba972b6",
+      "SER-315decbf7ce9",
+      "synthetic_data_#13",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3f9de7fe0e82",
+      "SER-315decbf7ce9",
+      "synthetic_data_#13",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9cc9017459d8",
+      "SER-315decbf7ce9",
+      "synthetic_data_#13",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3a1584a66476",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7c619245b379",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ba1151171e84",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-29844c9cc7e9",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-defacb83a64c",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2422987c7d16",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-708e6e66f317",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f832dfa526db",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4713609bdcbc",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c9d7c32189de",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-447dfa032803",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f3d1b521354f",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f22968b6f56e",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-842901bd4615",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-330436ee85cb",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e79778a08ef9",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d8d779850c44",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8a0b06a1588c",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-905f3c8a2cf5",
+      "SER-9595ba99c0d3",
+      "synthetic_data_#47",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-81c909db7458",
+      "SER-0a7a50611c00",
+      "synthetic_data_#3",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1b7ca30de596",
+      "SER-0a7a50611c00",
+      "synthetic_data_#3",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-17d853f10b8a",
+      "SER-0a7a50611c00",
+      "synthetic_data_#3",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f3ecb593d7da",
+      "SER-205da1c15184",
+      "synthetic_data_#8",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a826ac353f75",
+      "SER-205da1c15184",
+      "synthetic_data_#8",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f07047cfee48",
+      "SER-205da1c15184",
+      "synthetic_data_#8",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-89ccaecd5a9f",
+      "SER-6dae61486015",
+      "synthetic_data_#30",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e79dcaef1269",
+      "SER-6dae61486015",
+      "synthetic_data_#30",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-89ce2aa2c318",
+      "SER-6dae61486015",
+      "synthetic_data_#30",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-34ca4099bea2",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5bed920da033",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d4e36e588fff",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-76c074f35f6e",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-af9ec64a43ef",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-357944427cdc",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e82c8bd9cda4",
+      "SER-dd7dd5d2c3f4",
+      "synthetic_data_#72",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a5dbf0ae8ef7",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8d34fda0c0c8",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4a505b12231c",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-01983076019f",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5dcd79a3c2a7",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f768ad20a77d",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-424f648aa1af",
+      "SER-978eb960de5a",
+      "synthetic_data_#48",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-be1d435aea2f",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-35673c0adffa",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bfb58d97c52d",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cfb8b07c7d57",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3a069a3cc4b2",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e39a9790355e",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-05b740a49524",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3edbed2c8cbd",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-058a98d1ed38",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-05ef439afd0c",
+      "SER-da02bd47499e",
+      "synthetic_data_#69",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-16f02b791218",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1098e77f20bb",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bc5062a49cee",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ce53c6e43734",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4e88251af9cf",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0b94a1a1a6d3",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0adb871d4914",
+      "SER-195537343ef0",
+      "synthetic_data_#7",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-299e5cddd93e",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-690e52541a5c",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a7047085ff0d",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-719b0de1c1a2",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3cc7b179cb01",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-43792e70becf",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-4feb69d197d6",
+      "SER-d007e5875dc5",
+      "synthetic_data_#62",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cf8de85be09f",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d46429f9ddd3",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-baeabc41ae18",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-48c649faaa4b",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f22273074ed3",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6e8da18104d2",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e254d92cd2d6",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b28f828efa22",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d127fc2ed14e",
+      "SER-0d41198d25d0",
+      "synthetic_data_#5",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ad9ad4b94b18",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-605b8d1880d2",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cd3ea4bdb625",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a1a4a248de28",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9c4133cc157f",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b3b99510ede1",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-3fbceeb39b12",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-cdb9e0da40d2",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-046a71f3be84",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5fade711525e",
+      "SER-348eb8463430",
+      "synthetic_data_#14",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e88864bf9fc4",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2cedefab6946",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-2f1fd7a98f67",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-abc593d66f2d",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f417f161f62e",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-83a303f947a7",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-635e005c3719",
+      "SER-d76f76644a97",
+      "synthetic_data_#68",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-22e915f94ec1",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a3bd2ecfeda6",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a7018bae5067",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-9a38309586e6",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-c0e7bf7e4cca",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-104d70d98dab",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-6e988f499a18",
+      "SER-3d60849f5893",
+      "synthetic_data_#16",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-376cf4af3c7d",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-100d26921465",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-736d446a2cdb",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1f374a048f12",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-1a3bdf63b09d",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-badc0d5149da",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-0f2257ad8260",
+      "SER-6e9f97e87725",
+      "synthetic_data_#31",
+      "Limited-use",
+      "Accepted numerical observation",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-bbd03db51ca9",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-42b8ec06dd18",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-38219b4ac6d9",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-24b60b5689a8",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8a423bfd96a7",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-adc47f40c897",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-938f842c1cae",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f04aab5941e4",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-922f909cd756",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ace7757ea9ba",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-5e353575df83",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7bdb069e68df",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-44354817d539",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e729a1493266",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-324f741074d4",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d1aa2a8c8b23",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7fa1726aff6d",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f4b82d409794",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b11b7b8dc422",
+      "SER-912f0825e7e8",
+      "synthetic_data_#44",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-a7aad789773d",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-526d69cc08c4",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-8abb31e4d5fb",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-7791e8a748f5",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-638a248abdff",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b05129a0afbc",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d14e1f4032ac",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b14168b3b647",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-e06ed7d4455b",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-ef7fb1f2c590",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d894fb5c73e9",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-38f06febcc67",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-43a7f137b3ac",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-b3a97cde119a",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-d08f6b011558",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ],
+    [
+      "ECLN-f24a7cd3d5a6",
+      "SER-44c6cf004333",
+      "synthetic_data_#20",
+      "Excluded",
+      "Not verified; excluded from calibration",
+      null,
+      null,
+      null
+    ]
+  ],
+  "target_spreadsheet": "1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA",
+  "sheet_id": 19060001,
+  "range": "K1:R537"
+}

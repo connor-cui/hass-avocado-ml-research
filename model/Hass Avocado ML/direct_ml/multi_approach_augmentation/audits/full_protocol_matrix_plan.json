@@ -1,0 +1,9 @@
+{
+  "role": "Secondary same-harvest coverage check, declared before execution",
+  "purpose": "Evaluate the four added protocol barrels too, while preserving the primary thirty-observation benchmark",
+  "groups": "All nine Figure 3 treatment barrels; not nine independent harvests",
+  "efficiency": "Reuse the sixty already fitted nine-pool primary-fold models; train only the forty-eight missing extra-barrel folds",
+  "methods_and_settings": "Identical categorical protocol models, modest inner grids and copies from the completed extension",
+  "reporting": "Separate full_matrix 55-point, primary_subset 30-point and extra_subset 25-point scores. Never compare the full 55-point average directly to historical V0's 30-point score.",
+  "no_new_selection": "No new features, hyperparameter ranges or model-choice policy is selected from these outer outcomes. This is exploratory development, not external validation."
+}

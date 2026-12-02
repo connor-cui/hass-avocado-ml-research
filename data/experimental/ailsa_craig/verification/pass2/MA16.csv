@@ -1,0 +1,13 @@
+Series,Time (days),Ethylene (uL/kg/h),Error half-length,Notes
+"MA16 Fig1 Control (MG1, filled circles)",0.01,0.006,,no control bar visible (caps in this column belong to y ticks / OGs series)
+"MA16 Fig1 Control (MG1, filled circles)",0.99,0.006,,no control bar visible (caps in this column belong to y ticks / OGs series)
+"MA16 Fig1 Control (MG1, filled circles)",1.98,0.11,0.358,"upper cap only, very close to marker (low confidence)"
+"MA16 Fig1 Control (MG1, filled circles)",3.0,0.742,1.031,upper cap only (lower hidden by axis/marker)
+"MA16 Fig1 Control (MG1, filled circles)",3.99,2.036,0.883,upper 0.89 lower 0.88
+"MA16 Fig1 Control (MG1, filled circles)",4.99,2.723,0.73,upper 0.74 lower 0.72
+"MA16 Fig1 Control (MG1, filled circles)",5.98,3.863,0.71,upper 0.64 lower 0.78
+"MA16 Fig1 Control (MG1, filled circles)",7.01,4.214,1.229,manual cap choice; upper 1.25 lower 1.21
+"MA16 Fig1 Control (MG1, filled circles)",8.0,5.724,,"control and OGs markers coincide; two bars present, ownership ambiguous; candidate half-lengths 1.19"
+"MA16 Fig1 Control (MG1, filled circles)",8.99,5.087,,"control and OGs markers coincide; two bars present, ownership ambiguous; candidate half-lengths 1.5, 2.96"
+"MA16 Fig1 Control (MG1, filled circles)",9.98,4.098,,"control and OGs markers coincide; two bars present, ownership ambiguous; candidate half-lengths 1.34, 2.53"
+"MA16 Fig1 Control (MG1, filled circles)",10.97,3.164,,"control and OGs markers coincide; two bars present, ownership ambiguous; candidate half-lengths 1.15, 2.11"

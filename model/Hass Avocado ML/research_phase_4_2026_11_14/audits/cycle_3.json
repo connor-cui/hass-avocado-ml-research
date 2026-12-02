@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "finished_utc": "2026-11-14T06:37:35.661435+00:00",
+  "run": "preliminary",
+  "models_reopened": 632,
+  "metric_rows_recomputed": 438,
+  "synthetic_training_rows_regenerated": 92880,
+  "actual_emission_estimator_row_occurrences": 106380,
+  "inner_manifests_checked": 9450,
+  "hidden_targets_removed_or_poisoned_for_every_saved_model": true,
+  "unchanged_copy_and_global_scaling_controls_passed": true,
+  "all_coverage_complete": true,
+  "current_initialization_scale_metadata_checks": 924,
+  "saved_scale_metadata_current": false,
+  "protocol_sha256": "2fd6284c85bf8c022e769a1d57b902ade3376ed374cbca63bc5028c13fc91205",
+  "source_integrity": {
+    "passed": true,
+    "historical_files_checked": 8842,
+    "accepted_changes": 3,
+    "additional_sources_checked": 1002
+  },
+  "critique": "Published calibration is same-harvest informed. Paired outer results are exploratory comparisons, not an outer-tuning loop or independent confirmation. No row-level confidence intervals are inferred.",
+  "current_experiment_source_sha256": "88c5dce93a0d076d3c83814c7a5b86b03572fb97a82337c386f1e725a80a7aea",
+  "scientific_review_sha256": "588d2599a613bafb3ed4d437ed65deaaf486850f248e8fb7721218b4b92f991d",
+  "metadata_correction": "Effective initialized amplitude now includes its allowed prefix gain; 924 current scoring-function reconstruction cases passed without refitting. Final fresh run must save and verify the corrected metadata."
+}

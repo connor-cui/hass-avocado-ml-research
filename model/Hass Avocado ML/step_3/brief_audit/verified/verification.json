@@ -1,0 +1,133 @@
+{
+  "notebook_parity": {
+    "fixed_input_temperature_K": 293,
+    "fixed_input_outlet_uL_L": 1,
+    "right_hand_side_cases": 15,
+    "same_solver_max_state_difference": 4.973799150320701e-14,
+    "notebook_default_to_tight_max_efflux_difference": 3.2449771104059444e-05,
+    "table_2_parameters": {
+      "Vmax_C2H4": 0.49,
+      "kdiff_ref": 1.36,
+      "kclim_ref": 0.35,
+      "kEsoft_ref": 0.09,
+      "kEHue_ref": 0.1
+    },
+    "status": "passed"
+  },
+  "target_perturbations": {
+    "T02": {
+      "held": [
+        "T02"
+      ],
+      "training": [
+        "T03",
+        "T05",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 6,
+      "prediction_rows_unchanged": 30,
+      "fitted_pipeline_unchanged": true
+    },
+    "T03": {
+      "held": [
+        "T03"
+      ],
+      "training": [
+        "T02",
+        "T05",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 6,
+      "prediction_rows_unchanged": 30,
+      "fitted_pipeline_unchanged": true
+    },
+    "T05": {
+      "held": [
+        "T05"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 6,
+      "prediction_rows_unchanged": 30,
+      "fitted_pipeline_unchanged": true
+    },
+    "T06": {
+      "held": [
+        "T06"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T05",
+        "T08"
+      ],
+      "target_values_changed": 5,
+      "prediction_rows_unchanged": 25,
+      "fitted_pipeline_unchanged": true
+    },
+    "T08": {
+      "held": [
+        "T08"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T05",
+        "T06"
+      ],
+      "target_values_changed": 7,
+      "prediction_rows_unchanged": 35,
+      "fitted_pipeline_unchanged": true
+    },
+    "10C": {
+      "held": [
+        "T05",
+        "T06"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T08"
+      ],
+      "target_values_changed": 11,
+      "prediction_rows_unchanged": 55,
+      "fitted_pipeline_unchanged": true
+    },
+    "20C": {
+      "held": [
+        "T02",
+        "T03"
+      ],
+      "training": [
+        "T05",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 12,
+      "prediction_rows_unchanged": 60,
+      "fitted_pipeline_unchanged": true
+    }
+  },
+  "cross_fitted_rows": 404,
+  "mechanistic_fits_rebuilt": 31,
+  "max_primary_and_stress_log_shift": 0.1059396030256805,
+  "step2_baseline_rows_matched": 186,
+  "predictions_reproduced": 465,
+  "barrel_scores_reproduced": 85,
+  "macro_scores_reproduced": 35,
+  "figures_reproduced": [
+    "heldout_barrels.png",
+    "locked_barrels.png"
+  ],
+  "distinct_conditional_observations": 19,
+  "conditional_prediction_rows": 190,
+  "step2_conditional_rows_matched": 304,
+  "max_conditional_log_shift": 0.024338036005185526,
+  "protected_files_byte_identical": 82
+}

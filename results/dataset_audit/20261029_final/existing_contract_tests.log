@@ -1,0 +1,14 @@
+test_all_specified_conversion_factors (__main__.UnitsAndSchemaTests.test_all_specified_conversion_factors) ... ok
+test_conversion_invalid_values_and_overflow (__main__.UnitsAndSchemaTests.test_conversion_invalid_values_and_overflow) ... ok
+test_group_identity_and_partition_integrity (__main__.UnitsAndSchemaTests.test_group_identity_and_partition_integrity) ... ok
+test_metadata_alignment_uses_positions_not_dataframe_index (__main__.UnitsAndSchemaTests.test_metadata_alignment_uses_positions_not_dataframe_index) ... ok
+test_molar_conversion_requires_reporting_conditions (__main__.UnitsAndSchemaTests.test_molar_conversion_requires_reporting_conditions) ... ok
+test_reject_boolean_or_complex_measurements (__main__.UnitsAndSchemaTests.test_reject_boolean_or_complex_measurements) ... ok
+test_schema_missing_values_and_order (__main__.UnitsAndSchemaTests.test_schema_missing_values_and_order) ... ok
+test_sd_se_are_not_interchangeable (__main__.UnitsAndSchemaTests.test_sd_se_are_not_interchangeable) ... ok
+test_shared_image_cannot_cross_partitions (__main__.UnitsAndSchemaTests.test_shared_image_cannot_cross_partitions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.140s
+
+OK

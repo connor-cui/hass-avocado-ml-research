@@ -1,0 +1,15 @@
+### loro Mon Nov 30 01:24:41 EST 2026
+== loro
+== loro done in 1852 s
+### rerun Mon Nov 30 01:55:40 EST 2026
+== rerun
+D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py:343: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  fresh = ~diag["rerun"].fillna(False).astype(bool) if "rerun" in diag else np.ones(len(diag), bool)
+[{'stage': 'loso', 'reran': 0}, {'stage': 'loro', 'reran': 29}]
+== rerun done in 4513 s
+### full Mon Nov 30 03:10:56 EST 2026
+== full
+== full done in 1461 s
+### supplement Mon Nov 30 03:35:23 EST 2026
+== supplement
+== supplement done in 4318 s

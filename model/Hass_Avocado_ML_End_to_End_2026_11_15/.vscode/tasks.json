@@ -1,0 +1,206 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}"
+  },
+  "tasks": [
+    {
+      "label": "Hass: status",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "status"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: run full development pipeline",
+      "type": "process",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "run",
+        "--profile",
+        "grouped-development"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: smoke run (fast software check)",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "run",
+        "--profile",
+        "smoke"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: resume a run",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "run",
+        "--resume",
+        "${input:runId}"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: audit data + integrity",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "audit"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: verify a run (leakage/lineage)",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "verify",
+        "--run",
+        "${input:runId}"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: regenerate figures + report",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "report",
+        "--run",
+        "${input:runId}"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: external check",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "external-check"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: external predict (target-blind)",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "external-predict",
+        "--features",
+        "${input:features}",
+        "--manifest",
+        "${input:manifest}",
+        "--model",
+        "${input:model}",
+        "--models-from",
+        "${input:modelsFrom}",
+        "--receipt-id",
+        "${input:receiptId}"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: external score (separate)",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "external-score",
+        "--prediction-receipt",
+        "${input:receiptId}",
+        "--targets",
+        "${input:targets}"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Hass: run tests",
+      "type": "process",
+      "command": "${workspaceFolder}/../../.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "run_pipeline.py",
+        "test"
+      ],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "runId",
+      "type": "promptString",
+      "description": "RUN_ID (folder name under results/)"
+    },
+    {
+      "id": "features",
+      "type": "promptString",
+      "description": "Accepted feature JSON path"
+    },
+    {
+      "id": "manifest",
+      "type": "promptString",
+      "description": "Review manifest JSON path"
+    },
+    {
+      "id": "model",
+      "type": "pickString",
+      "description": "Frozen model",
+      "options": [
+        "M0",
+        "M1",
+        "M2",
+        "M2_S2",
+        "M3",
+        "M3_S2",
+        "M4",
+        "M4_S2"
+      ],
+      "default": "M0"
+    },
+    {
+      "id": "receiptId",
+      "type": "promptString",
+      "description": "Prediction receipt id (new folder name)"
+    },
+    {
+      "id": "targets",
+      "type": "promptString",
+      "description": "Reviewed target CSV path"
+    },
+    {
+      "id": "modelsFrom",
+      "type": "promptString",
+      "description": "Frozen models: 'phase4' or a RUN_ID",
+      "default": "phase4"
+    }
+  ]
+}

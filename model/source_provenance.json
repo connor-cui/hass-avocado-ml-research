@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "tomato_definition_sha256": "a7a1cfdc6716771ac95177f472c98dc96aebe97672966f08f67540db15a7bb15",
+  "tomato_core_sha256": "0fa5db1c7503bc82bac71d4aab5147d2b944e2ecaa4f25be1f0699b8b533b8ee",
+  "avocado_scientific_ast_sha256": "b19b33abab97a55db6ba5312957edd9de02708993ec015cb97f3637dee9dc7f0",
+  "definition": "Tomato: exact tagged code; avocado: AST of literal constants and five scientific functions before experimental example data. Outputs, execution counts and notebook metadata do not define a model.",
+  "review": "Task 3 independent derivative/unit/solver and image-mathematics checks; no biological validation implied.",
+  "numerical_input_review": "2026-10-21: simulate rejects complex parameters/times and Boolean/date/duration time arrays; aligned fitting observations reject Boolean/date/duration arrays before float conversion. Governing equations, numeric-input computation and fitted values unchanged. See results/model/project_audit_20261021/model_input_review.json."
+}

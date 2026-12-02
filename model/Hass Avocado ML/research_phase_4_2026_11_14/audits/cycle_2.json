@@ -1,0 +1,856 @@
+{
+  "passed": true,
+  "finished_utc": "2026-11-14T06:28:36.200662+00:00",
+  "outer_configuration_checks": 104,
+  "checks": [
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T02",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T03",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T05",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T06",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "barrel_holdout",
+      "fold": "T08",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_5",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_10",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "protocol",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "protocol",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "protocol",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "protocol",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "protocol",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M0",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M1",
+      "arm": "S0",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S2_inner_selected",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M2",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M3",
+      "arm": "S3_share_0.5",
+      "passed": true
+    },
+    {
+      "scope": "temperature_holdout",
+      "fold": "temperature_20",
+      "task": "replay",
+      "model": "M4",
+      "arm": "S3_share_0.5",
+      "passed": true
+    }
+  ],
+  "initialized_suffix_checks": 100,
+  "synthetic_rows_reached_estimator": 216,
+  "synthetic_target_influence_demonstrated": true,
+  "global_scale_control_passed": true,
+  "future_unexplained_source_change_rejected": true,
+  "protocol_sha256": "2fd6284c85bf8c022e769a1d57b902ade3376ed374cbca63bc5028c13fc91205",
+  "method_hashes": {
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_4_2026_11_14\\src\\methods.py": "21937b013e8fe4753d514c4ed2460db98639dadfce9a3cd1c1b5c92ec323bef6",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_4_2026_11_14\\src\\metrics.py": "b9e36b42db8d72d19aff9f4ca8434d08844a78746d1d21a45f5d10d8cedf0e08",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_4_2026_11_14\\src\\phase4_common.py": "988c519881d2cc42b387f1cbcc4e19ebb61f2a226eb20587b2994ed773cbe741"
+  },
+  "source_integrity": {
+    "passed": true,
+    "historical_files_checked": 8842,
+    "accepted_changes": 3,
+    "additional_sources_checked": 1002
+  }
+}

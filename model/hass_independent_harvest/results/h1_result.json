@@ -1,0 +1,44 @@
+{
+  "h_mid_deg": 63.39281807787823,
+  "day0_median_hue": 118.77886420559157,
+  "stage5_median_hue": 8.006771950164886,
+  "turnbull_median_half_time_days": {
+    "T10": 11.724105665800789,
+    "T20": 3.9851132122865613
+  },
+  "ratio_T10_over_T20": 2.941975557847146,
+  "ratio_boot90": [
+    2.7342127199987685,
+    3.1029130872947936
+  ],
+  "decision": {
+    "chamber_0.0_uL_L": {
+      "frozen_90": [
+        2.7149234440246572,
+        6.653018247009996
+      ],
+      "verdict": "consistent"
+    },
+    "chamber_0.1_uL_L": {
+      "frozen_90": [
+        2.7148632218844986,
+        6.592572766811643
+      ],
+      "verdict": "consistent"
+    }
+  },
+  "interval_counts": {
+    "T10|exact (interpolated)": 165,
+    "T10|interval": 1,
+    "T10|right-censored": 26,
+    "T20|exact (interpolated)": 100,
+    "T20|interval": 18,
+    "T20|left-censored": 13,
+    "T20|right-censored": 8
+  },
+  "n_fruit": {
+    "T10": 192,
+    "T20": 139
+  },
+  "context_stage3_ratio_known_beforehand": 2.5
+}

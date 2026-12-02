@@ -1,0 +1,18 @@
+{
+  "src\\check_package.py": "fd0ade18d61d552251e707592571449da9b65309e7fb502f0f067027a83c15b9",
+  "src\\diagnose_failures.py": "cc2d1e0f980ca641540b677fd1095f51ee64213bdbbc3cdbbaa58c3cfc903dc5",
+  "src\\external_contract_v3.py": "d1c6469326f1d8a6f78039259b6f005fb050d1ca64f49f624f2dd5e2f3de9195",
+  "src\\freeze_models.py": "61c3d90011b4ec44640b07d551bb417bd1a72a411681fb7f24ecffb6ccc77fca",
+  "src\\freeze_protocol.py": "57172ba42c78ce0a9781a44c9decea563a0510b288f936e78784a4199efc99f7",
+  "src\\make_figures.py": "5e062073d9e3b6c227d0865fb7109922a476712865b543e4a31f7dde45303ab0",
+  "src\\phase3_common.py": "fda687f1623fd3060ed1179ef7dfe4226fb151c5a4de5a998e991bb95c07415b",
+  "src\\phase3_methods.py": "cf79f50a9a1a42b177c5d471a5ef15c305821c9ef8b167ea7580adebc5cf9ba8",
+  "src\\predict_frozen.py": "b1ff09865d0dbba96944e73472ba7d642e6da957fc51098d2525c520ee1bb631",
+  "src\\reproduce_baselines.py": "33f8d06f0d4c4c3f1b62f32da52b740bec5d8274f5e5b87641032f9b00b31f8c",
+  "src\\run_phase3.py": "afaecc8655aca8a0a36ae084fecc945c9663cb0a8398b5c724c4eefa4a912882",
+  "src\\summarize_final.py": "5c6d4d2ede423edcb3fca5f3b52cb771ecb01e8d9c5862ca3c72d36b25a4b3d7",
+  "src\\support_policy.py": "8ebaabda9813abe30cc0ff72065a09066d4bb2acaef67682e23840137f2800c7",
+  "src\\validate_methods.py": "10f57f2442749a8fede609a0b01df13e8a5dd9793150b3361684c1b8c824e58a",
+  "src\\verify_frozen.py": "0a75f5fb7e8e93e03fbdd3b6929940e2f564c4134c8aef93855cf6fd3a1ff882",
+  "src\\verify_results.py": "559e11963b3d274bca1ff8d61341212df6423fa066af8b6013f1c364260924bd"
+}

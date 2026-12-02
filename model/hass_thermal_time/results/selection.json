@@ -1,0 +1,208 @@
+{
+  "S1": {
+    "T3/ml_blind": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.2874307553867182,
+        "gp": 0.30010642647054564,
+        "mlp": 0.2694648393314297
+      }
+    },
+    "T3/ml_thermal_published_firmness": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.2874307553867182,
+        "gp": 0.30010642647054564,
+        "mlp": 0.2694648393314297
+      }
+    },
+    "T3/ml_thermal_published_hue": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.2874307553867182,
+        "gp": 0.30010642647054564,
+        "mlp": 0.2694648393314297
+      }
+    },
+    "T3/test_counts": {
+      "eligible": 190,
+      "scored": 173,
+      "censored": 17
+    },
+    "T5/ml_blind": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 0.3569397878402213,
+        "gp": 0.3684786723059023,
+        "mlp": 0.36745282982213595
+      }
+    },
+    "T5/ml_thermal_published_firmness": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 0.3569397878402213,
+        "gp": 0.3684786723059023,
+        "mlp": 0.36745282982213595
+      }
+    },
+    "T5/ml_thermal_published_hue": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 0.3569397878402213,
+        "gp": 0.3684786723059023,
+        "mlp": 0.36745282982213595
+      }
+    },
+    "T5/test_counts": {
+      "eligible": 192,
+      "scored": 155,
+      "censored": 37
+    }
+  },
+  "S2": {
+    "T3/ml_blind": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.9521921546640769,
+        "gp": 0.9457162751722284,
+        "mlp": 0.9447003967923535
+      }
+    },
+    "T3/ml_thermal_published_firmness": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.952192154664076,
+        "gp": 0.945716275167634,
+        "mlp": 0.9447003967923535
+      }
+    },
+    "T3/ml_thermal_published_hue": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.952192154664076,
+        "gp": 0.9457162751793078,
+        "mlp": 0.9447003967923544
+      }
+    },
+    "T3/test_counts": {
+      "eligible": 105,
+      "scored": 97,
+      "censored": 8
+    },
+    "T5/ml_blind": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 2.024294997819635,
+        "gp": 2.0737603340537,
+        "mlp": 2.037436467084984
+      }
+    },
+    "T5/ml_thermal_published_firmness": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 2.024294997819635,
+        "gp": 2.073760333694276,
+        "mlp": 2.0374364670849836
+      }
+    },
+    "T5/ml_thermal_published_hue": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 2.024294997819636,
+        "gp": 2.0737603347843017,
+        "mlp": 2.0374364670849836
+      }
+    },
+    "T5/test_counts": {
+      "eligible": 143,
+      "scored": 127,
+      "censored": 16
+    }
+  },
+  "S3": {
+    "T3/ml_blind": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 0.8941653656804921,
+        "gp": 0.8968471448470889,
+        "mlp": 0.8852582662814287
+      }
+    },
+    "T3/ml_thermal_published_firmness": {
+      "learner": "gp",
+      "cv_mae": {
+        "ridge": 0.8452522178376951,
+        "gp": 0.8355406119564458,
+        "mlp": 0.8380830485820144
+      }
+    },
+    "T3/ml_thermal_published_hue": {
+      "learner": "gp",
+      "cv_mae": {
+        "ridge": 0.9418843852679646,
+        "gp": 0.9326977022886681,
+        "mlp": 0.9337102701927423
+      }
+    },
+    "T3/ml_temperature_covariate": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 0.7302275032577705,
+        "gp": 0.7488626825962653,
+        "mlp": 0.7313355353698525
+      }
+    },
+    "T3/ml_thermal_learned": {
+      "learner": "mlp",
+      "Ea": 35000.0,
+      "cv_mae": 0.7260393069015362
+    },
+    "T3/test_counts": {
+      "eligible": 78,
+      "scored": 71,
+      "censored": 7
+    },
+    "T5/ml_blind": {
+      "learner": "gp",
+      "cv_mae": {
+        "ridge": 2.0576711077292678,
+        "gp": 1.792261316060006,
+        "mlp": 1.8048988733539604
+      }
+    },
+    "T5/ml_thermal_published_firmness": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 1.342058227237729,
+        "gp": 1.346698316242684,
+        "mlp": 1.3562448214568472
+      }
+    },
+    "T5/ml_thermal_published_hue": {
+      "learner": "ridge",
+      "cv_mae": {
+        "ridge": 1.4596581315740933,
+        "gp": 1.485945950626231,
+        "mlp": 1.4807911480486609
+      }
+    },
+    "T5/ml_temperature_covariate": {
+      "learner": "mlp",
+      "cv_mae": {
+        "ridge": 1.3177094041121,
+        "gp": 1.2902966944852694,
+        "mlp": 1.2884692195644105
+      }
+    },
+    "T5/ml_thermal_learned": {
+      "learner": "ridge",
+      "Ea": 55000.0,
+      "cv_mae": 1.282338522553865
+    },
+    "T5/test_counts": {
+      "eligible": 143,
+      "scored": 128,
+      "censored": 15
+    }
+  }
+}

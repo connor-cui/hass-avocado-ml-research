@@ -1,0 +1,21 @@
+{
+  "audit_results.json": "90431020b6a2d78fc2307ad842a71e1e4fbcd162e9b687e33e6efeecac74e55d",
+  "Dataset_Audit.md": "b7b6bd508585f00527a5590c8e3ec058c4a1d52a816f75ac12cdc509366917ad",
+  "hass_conditional_reference.csv": "22f5e024ae44cca945df5f18de5dc73e9666f4842cd25d43ca51e76c78860fca",
+  "hass_conditional_reference.metadata.csv": "7f71f73a63ce75df62e68e7c1d9908e82da36bf660352aa827423a1be123d3b2",
+  "hass_primary.csv": "9b0e269a3f9190ca677dcf37dbfe647090a31b0c34c45a772a1afd71cac5aae9",
+  "hass_primary.metadata.csv": "8919a18a2cb2995dc40a56eb8296d783c00311a7dfc616f995707af0a5ee202d",
+  "hue_clock_review.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "hue_measurements.csv": "18ae59de446c3536412eacf406671ae046b55582424cc66372a14eaea391be5c",
+  "live_after.json": "bfdfbbd5116a3bbf390e0c33cc75b9528d334059a0a260a2ba82218dc61e4efc",
+  "live_before.json": "8cc509c28f099bc0b2b4bf356eab497f323d33f32d8f4b8e7e76b169c5e8ba2b",
+  "notes_changes.json": "eac42386253f68db5821515f0bcf2df71e2f1e4fe5b1b05c5a97caa77efec7b9",
+  "publication_folds.json": "255d5bf6965c8c237776944c3849a3fc17b536188c4719a25863e4cdebcc5077",
+  "row_audit.csv": "0d3fb161158029c5ed123cc589dde641361fe197f3e3473848e192f24a3c833e",
+  "row_provenance.json": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0",
+  "series_registry.json": "0529c3f690a8e25210e4afd39b91cc8f7d3da67dc5ce030e5a5019e2027b0265",
+  "source_audit.json": "a088de572366059efe28331171c6885cd98a4893d3910761b4f300253b9b0953",
+  "unit_conversion_checks.json": "a737e65670bb726d3b8589454ee0b0d003c0d6b6a40a25c24084c06f86af916a",
+  "wt_tomato_primary.csv": "f98e462cf49729d1255cbbafad47a522b0e681025e2c2ba993cb3bbaf80d40bd",
+  "wt_tomato_primary.metadata.csv": "d766e37dbf34729f7c8844b20cf878154c8df992b8c55b80a0bce8de4a2c4005"
+}

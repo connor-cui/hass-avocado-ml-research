@@ -1,0 +1,107 @@
+{
+  "description": "Predeclared Phase 5 protocol. The scientific settings are inherited unchanged from the frozen Phase 4 protocol (research_phase_4_2026_11_14/audits/protocol.json, sha256 recorded below); Phase 5 adds orchestration, redirected outputs and extra leakage tests, not new tuning.",
+  "phase4_protocol_sha256": "2fd6284c85bf8c022e769a1d57b902ade3376ed374cbca63bc5028c13fc91205",
+  "primary_metric": "Equal-barrel MAE in nmol/kg/s (MAE within each held-out barrel, then the unweighted mean across barrels)",
+  "reference_tolerance": {
+    "metric_abs": 1e-09,
+    "prediction_abs": 1e-09,
+    "why": "Same code, seeds and inputs as Phase 4; any larger difference must be explained."
+  },
+  "default_profile": "grouped-development",
+  "profiles": {
+    "grouped-development": {
+      "description": "Complete Phase 4-equivalent development campaign: 5 whole-barrel + 3 whole-temperature outer holdouts, protocol and replay tasks, M0-M4, all predeclared synthetic arms, 2-day and 4-day initialization on protocol.",
+      "folds": "all",
+      "tasks": [
+        "protocol",
+        "replay"
+      ],
+      "extra_tasks": [
+        "initialized"
+      ],
+      "initialization_windows": [
+        2.0,
+        4.0
+      ],
+      "models": [
+        "M0",
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "arms": "all",
+      "leakage_poison_folds": "all",
+      "compare_to_phase4": true,
+      "freeze": true,
+      "external_fixture": true,
+      "robustness": true
+    },
+    "smoke": {
+      "description": "Fast software check (two outer folds, real-only/one Gaussian/one mechanistic arm). Not a scientific result.",
+      "folds": [
+        "T02",
+        "temperature_20"
+      ],
+      "tasks": [
+        "protocol",
+        "replay"
+      ],
+      "extra_tasks": [
+        "initialized"
+      ],
+      "initialization_windows": [
+        2.0,
+        4.0
+      ],
+      "models": [
+        "M0",
+        "M1",
+        "M2",
+        "M4"
+      ],
+      "arms": [
+        "S0",
+        "S1_share_0.5",
+        "S2_5_share_0.5",
+        "S3_share_0.8"
+      ],
+      "leakage_poison_folds": [
+        "T02"
+      ],
+      "compare_to_phase4": true,
+      "freeze": false,
+      "external_fixture": false,
+      "robustness": true
+    }
+  },
+  "historical_reference_results_nmol_kg_s": {
+    "source": "research_phase_4_2026_11_14/results/final/metrics.csv (barrel_holdout, S0 unless stated)",
+    "protocol": {
+      "M0": 0.172662,
+      "M1": 0.166613,
+      "M2": 0.240421,
+      "M3": 0.240421,
+      "M4": 0.29417
+    },
+    "replay": {
+      "M0": 0.165689,
+      "M1": 0.157952,
+      "M2": 0.221412,
+      "M3": 0.221412,
+      "M4": 0.285374,
+      "M2_S3_share_0.8": 0.190585
+    },
+    "role": "Verification targets for reproduction, NOT scores to optimize toward. The 80% mechanistic arm is not promoted to a default because it was compared on outer test folds."
+  },
+  "decision_rule": "A method is called better than the published mechanism (M0) only if it lowers equal-barrel MAE on the same task AND does not worsen the worst-barrel MAE, absolute bias, or warm (20 C) temperature-holdout MAE. Lower average MAE alone is not sufficient. With 5 barrels from one harvest no significance test is claimed.",
+  "equivalence_margin": {
+    "declared_utc": "2026-11-16, before any full fold-refit evaluation (only a one-fold software test on T02 had been run)",
+    "rule": "Delta = max(digitization_tolerance, fraction_of_reference_mae x equal-barrel MAE of the reference)",
+    "digitization_tolerance_nmol_kg_s": 0.012,
+    "fraction_of_reference_mae": 0.1,
+    "primary_fair_reference": "M0-CV-wide (mechanism refitted inside each fold with a weak, 3x-widened Table 2 prior)",
+    "tests": "exact sign-flip test over all 2^5 sign patterns (two-sided p >= 0.0625 with 5 barrels, so it can never reach 0.05), t interval df=4, and exact sign-flip equivalence (TOST) / non-inferiority at 5%",
+    "source": "reports/Small data hybrid ethylene ML.md (Kapoor & Narayanan 2023 L1.1; Lakens TOST; exact randomisation tests)"
+  }
+}

@@ -1,0 +1,251 @@
+[
+  {
+    "source": "https://bmcplantbiol.biomedcentral.com/articles/10.1186/s12870-019-1904-x",
+    "rows": 7,
+    "verification": {
+      "Accepted numerical observation": 7
+    },
+    "eligibility": {
+      "Limited-use": 7
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "rows": 65,
+    "verification": {
+      "Accepted numerical observation": 65
+    },
+    "eligibility": {
+      "Conditional": 65
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://doi.org/10.1093/jxb/erp185",
+    "rows": 12,
+    "verification": {
+      "Accepted numerical observation": 12
+    },
+    "eligibility": {
+      "Primary": 12
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "rows": 25,
+    "verification": {
+      "Accepted numerical observation": 20,
+      "Accepted stage-only observation": 5
+    },
+    "eligibility": {
+      "Limited-use": 25
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://doi.org/10.1104/pp.52.1.38",
+    "rows": 63,
+    "verification": {
+      "Accepted numerical observation": 44,
+      "Not verified; excluded from calibration": 19
+    },
+    "eligibility": {
+      "Limited-use": 44,
+      "Excluded": 19
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://doi.org/10.17113/ftb.58.02.20.6207",
+    "rows": 7,
+    "verification": {
+      "Accepted numerical observation": 7
+    },
+    "eligibility": {
+      "Limited-use": 7
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://doi.org/10.3390/foods12061197",
+    "rows": 5,
+    "verification": {
+      "Accepted numerical observation": 5
+    },
+    "eligibility": {
+      "Primary": 5
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154072",
+    "rows": 21,
+    "verification": {
+      "Accepted numerical observation": 21
+    },
+    "eligibility": {
+      "Conditional": 7,
+      "Limited-use": 14
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "rows": 33,
+    "verification": {
+      "Accepted numerical observation": 33
+    },
+    "eligibility": {
+      "Limited-use": 33
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10416649/",
+    "rows": 5,
+    "verification": {
+      "Accepted numerical observation": 5
+    },
+    "eligibility": {
+      "Primary": 5
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC549760/?page=5",
+    "rows": 17,
+    "verification": {
+      "Accepted numerical observation": 17
+    },
+    "eligibility": {
+      "Limited-use": 17
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "rows": 16,
+    "verification": {
+      "Accepted stage-only observation": 4,
+      "Accepted numerical observation": 12
+    },
+    "eligibility": {
+      "Limited-use": 16
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421474/",
+    "rows": 18,
+    "verification": {
+      "Accepted numerical observation": 18
+    },
+    "eligibility": {
+      "Limited-use": 18
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "rows": 69,
+    "verification": {
+      "Accepted numerical observation": 69
+    },
+    "eligibility": {
+      "Conditional": 33,
+      "Limited-use": 24,
+      "Primary": 12
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.765897/full",
+    "rows": 11,
+    "verification": {
+      "Accepted numerical observation": 11
+    },
+    "eligibility": {
+      "Conditional": 11
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "rows": 42,
+    "verification": {
+      "Accepted numerical observation": 42
+    },
+    "eligibility": {
+      "Limited-use": 42
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "rows": 12,
+    "verification": {
+      "Accepted numerical observation": 12
+    },
+    "eligibility": {
+      "Limited-use": 12
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "rows": 55,
+    "verification": {
+      "Not verified; excluded from calibration": 55
+    },
+    "eligibility": {
+      "Excluded": 55
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.researchgate.net/figure/Time-course-of-ethylene-evolution-by-young-stage-I-and-mature-stage-III-Valencia_fig1_5423397",
+    "rows": 7,
+    "verification": {
+      "Accepted numerical observation": 7
+    },
+    "eligibility": {
+      "Limited-use": 7
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.researchgate.net/figure/Time-course-of-tomato-fruit-ripening-manipulated-by-ethylene-or-1-MCP-Green-mature_fig9_321395470",
+    "rows": 5,
+    "verification": {
+      "Accepted numerical observation": 5
+    },
+    "eligibility": {
+      "Primary": 5
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.researchgate.net/profile/Islam-El-Sharkawy/publication/263745137_TIR1-like_auxin-receptors_are_involved_in_the_regulation_of_plum_fruit_development/links/0f31753c77aaf423bf000000/TIR1-like-auxin-receptors-are-involved-in-the-regulation-of-plum-fruit-development.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19",
+    "rows": 35,
+    "verification": {
+      "Not verified; excluded from calibration": 35
+    },
+    "eligibility": {
+      "Excluded": 35
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  },
+  {
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "rows": 6,
+    "verification": {
+      "Accepted numerical observation": 6
+    },
+    "eligibility": {
+      "Conditional": 6
+    },
+    "evidence_reuse": "18–27 October row/source record; no claim of new independent digitization on 28 October"
+  }
+]

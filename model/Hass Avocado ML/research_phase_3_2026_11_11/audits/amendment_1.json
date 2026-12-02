@@ -1,0 +1,13 @@
+{
+  "stage": "After preliminary grouped results; before the final rerun",
+  "exploratory": true,
+  "original_protocol_preserved": true,
+  "observed_problem": "Inner group guards accepted corrections that worsened held-out warm-temperature replay. Training-group protection did not imply extrapolation protection.",
+  "specific_hypothesis": "An input-support rule can prevent extrapolation of the learned correction while retaining the published anchor.",
+  "policy": "For M2_supported and M3_supported, use the corresponding correction only inside the closed interval of training temperatures. Outside it, return M0 with the same permitted forcing.",
+  "threshold_source": "Minimum and maximum training protocol temperatures; no target values or outer-error threshold tuning",
+  "no_new_fits": true,
+  "no_new_normalization": true,
+  "limits": "The policy cannot fix failures within that interval. Falling back to M0 does not establish M0 validity outside its original 5–20 C domain. Results remain exploratory on previously viewed data.",
+  "tests": ["Reopen policy models", "Exact M0 equality outside support", "Exact correction equality inside support", "Hidden suffix targets do not affect initialization", "Future measured gas cannot affect protocol prediction"]
+}

@@ -1,0 +1,191 @@
+### rerun Sun Nov 29 23:02:27 EST 2026
+== rerun
+[{'stage': 'loso', 'reran': 20}]
+== rerun done in 1722 s
+### loro Sun Nov 29 23:31:13 EST 2026
+== loro
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 172, in loro_task
+    res = bayes.calibrate(prob, seed + 101 * s_index + drop)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\bayes.py", line 428, in calibrate
+    run = gibbs_sample(problem, seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\bayes.py", line 299, in gibbs_sample
+    start = initial_walkers(problem, chains, seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\bayes.py", line 194, in initial_walkers
+    walkers[bad] = walkers[np.flatnonzero(~bad)[rng.integers(0, (~bad).sum(), bad.sum())]] \
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 679, in numpy.random._generator.Generator.integers
+  File "numpy/random/_bounded_integers.pyx", line 2701, in numpy.random._bounded_integers._rand_int64
+ValueError: high <= 0
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 408, in <module>
+    jobs[name]()
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 182, in loro
+    rows, diags, _ = run_parallel(tasks, loro_task)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 132, in run_parallel
+    for out in pool.map(fn, tasks):
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: high <= 0
+FAILED loro
+### rerun Sun Nov 29 23:55:29 EST 2026
+== rerun
+D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py:342: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  fresh = ~diag["rerun"].fillna(False).astype(bool) if "rerun" in diag else np.ones(len(diag), bool)
+[{'stage': 'loso', 'reran': 0}]
+== rerun done in 0 s
+### full Sun Nov 29 23:55:33 EST 2026
+== full
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 408, in <module>
+    jobs[name]()
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 204, in full
+    diags.append(diag_row("full", "hierarchical", series[0], res, dict(series="all four")))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 56, in diag_row
+    return dict(fold=fold, model=model, series=C.short(series), walkers=res["walkers"],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'series'
+FAILED full
+### supplement Mon Nov 30 00:08:57 EST 2026
+== supplement
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 271, in supplement_task
+    diags.append(diag_row(f"hold Ustun k={k}", model, ustun[0], res, dict(k=k, series="Ustun x5")))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 56, in diag_row
+    return dict(fold=fold, model=model, series=C.short(series), walkers=res["walkers"],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'series'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 408, in <module>
+    jobs[name]()
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 290, in supplement
+    rows, diags, _ = run_parallel(tasks, supplement_task)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ml_calibration\run_study.py", line 132, in run_parallel
+    for out in pool.map(fn, tasks):
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+TypeError: dict() got multiple values for keyword argument 'series'
+FAILED supplement
+### parity Mon Nov 30 00:26:02 EST 2026
+== parity
+{
+  "emulator": {
+    "seconds": 41.504348278045654,
+    "steps": 6000,
+    "walkers": 48,
+    "acceptance": 0.26605555555555555,
+    "median": [
+      -1.141451166952249,
+      -0.6838471309860481,
+      -1.3901944842574405,
+      -0.37301427920052743,
+      -0.6771673625323584
+    ],
+    "q05": [
+      -1.996100475283046,
+      -2.842435787861529,
+      -3.212309625641823,
+      -2.309035471998575,
+      -1.333458196465836
+    ],
+    "q95": [
+      0.7397150191751967,
+      1.5792306080188072,
+      -0.417780385968341,
+      1.4117654164073916,
+      -0.03421415663191821
+    ]
+  },
+  "exact_ode": {
+    "seconds": 3446.1118915081024,
+    "steps": 1500,
+    "walkers": 48,
+    "acceptance": 0.31166666666666665,
+    "median": [
+      -1.3571879268319662,
+      -0.7226258079059721,
+      -1.2080316589084679,
+      -0.6018884536368426,
+      -0.6965283053646723
+    ],
+    "q05": [
+      -2.0152241752848723,
+      -2.8788258927064105,
+      -3.162967743605532,
+      -2.4305698854015696,
+      -1.4434141497804132
+    ],
+    "q95": [
+      0.733722280675758,
+      1.0016825904124225,
+      -0.19400164495758196,
+      1.252648658450303,
+      0.03552370669503668
+    ]
+  },
+  "names": [
+    "log_Vmax_C2H4",
+    "log_kdiff_ref",
+    "log_kclim_ref",
+    "logit_fclim_0",
+    "log_sigma"
+  ]
+}
+== parity done in 3488 s

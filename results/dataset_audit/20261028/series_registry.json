@@ -1,0 +1,1398 @@
+[
+  {
+    "series_id": "SER-94645bf49d3d",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 5°C; supplied 1ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-d67f084ad72f",
+      "ECLN-cc843a52e410",
+      "ECLN-bbc16de27ce0",
+      "ECLN-a2dc28cf4dc0",
+      "ECLN-817923e2ee94",
+      "ECLN-961e239f298c",
+      "ECLN-fd60320ca16d"
+    ],
+    "dataset_number": "synthetic_data_#46"
+  },
+  {
+    "series_id": "SER-f8737d65369c",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 5°C; supplied 10ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-16c5de164750",
+      "ECLN-67e887a97925",
+      "ECLN-32d118b9d901",
+      "ECLN-b8dd72f46c3e",
+      "ECLN-fc6344b740f8",
+      "ECLN-4ed56b5c14f9",
+      "ECLN-2c672061219e"
+    ],
+    "dataset_number": "synthetic_data_#85"
+  },
+  {
+    "series_id": "SER-8af74bfacf2f",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 5°C; supplied Air ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-74195ddf7239",
+      "ECLN-fb3b15b6478c",
+      "ECLN-6cc6f2ba1533",
+      "ECLN-ad35c4e68905",
+      "ECLN-32b2f28721c7",
+      "ECLN-60a6ce559a15"
+    ],
+    "dataset_number": "synthetic_data_#39"
+  },
+  {
+    "series_id": "SER-3800e534ca26",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 10°C; supplied 1ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-1b41de703cb8",
+      "ECLN-ed8ca528fac4",
+      "ECLN-4e2600e6ac62",
+      "ECLN-d9ee4085a7be",
+      "ECLN-7ae03d7881ed",
+      "ECLN-a523ecb6f0fb"
+    ],
+    "dataset_number": "synthetic_data_#15"
+  },
+  {
+    "series_id": "SER-df45a39034d8",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 10°C; supplied 10ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-ffa001ed8df4",
+      "ECLN-eaabc8cc6a02",
+      "ECLN-054d73c340a9",
+      "ECLN-dd51c9672a91",
+      "ECLN-363799bd7a39"
+    ],
+    "dataset_number": "synthetic_data_#73"
+  },
+  {
+    "series_id": "SER-9a7dbf1e0fcc",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 10°C; supplied Air ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-a6998f332a06",
+      "ECLN-fbd1460fc9ad",
+      "ECLN-d4f539c8d555",
+      "ECLN-646d2e0d0652",
+      "ECLN-31ea115691e4"
+    ],
+    "dataset_number": "synthetic_data_#50"
+  },
+  {
+    "series_id": "SER-01f4b70fbd26",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 20°C; supplied 1ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-bd67d75af38f",
+      "ECLN-8337e70e1b35",
+      "ECLN-51748685cc42",
+      "ECLN-9fd0f707a321",
+      "ECLN-e22e933aadcd",
+      "ECLN-1eebee9bdd58"
+    ],
+    "dataset_number": "synthetic_data_#2"
+  },
+  {
+    "series_id": "SER-4f7079a90ca5",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 20°C; supplied 10ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-ef29a93d3ec4",
+      "ECLN-6f7d26981b21",
+      "ECLN-fdaa73e3cd69",
+      "ECLN-b1895baadd62",
+      "ECLN-1c117f3b0ab5",
+      "ECLN-a070ac8d22b7"
+    ],
+    "dataset_number": "synthetic_data_#24"
+  },
+  {
+    "series_id": "SER-56bbf4587b9f",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Cal; 20°C; supplied Air ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-077aa1a37e10",
+      "ECLN-4ff7829ba05e",
+      "ECLN-fc591943c448",
+      "ECLN-4aa5fc269c76",
+      "ECLN-69f90a28da36",
+      "ECLN-ac0b1e7550db",
+      "ECLN-fe2863c8142f"
+    ],
+    "dataset_number": "synthetic_data_#26"
+  },
+  {
+    "series_id": "SER-ab82ed1cd45d",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Val; 10°C; supplied 0.06ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-b81b4fbbbf2c",
+      "ECLN-f77ea8ec3932",
+      "ECLN-4ccd1a4db246",
+      "ECLN-7f906ba5aafb"
+    ],
+    "dataset_number": "synthetic_data_#56"
+  },
+  {
+    "series_id": "SER-d74d572f3d28",
+    "study_id": "STUDY-7a547879d7",
+    "source": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "cultivar": "hass",
+    "experimental_series": "Val; 20°C; supplied 0.06ppm ethylene (not rate)",
+    "observation_ids": [
+      "ECLN-800a415f37c1",
+      "ECLN-e9a3c40b7b36",
+      "ECLN-ba162b5ccc8c",
+      "ECLN-ac113a950fc8",
+      "ECLN-1403b7b423b2",
+      "ECLN-075731270c06"
+    ],
+    "dataset_number": "synthetic_data_#66"
+  },
+  {
+    "series_id": "SER-ee51f676f1e6",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "cold 00C 02weeks",
+    "observation_ids": [
+      "ECLN-7e10d46f97c8",
+      "ECLN-45983d3c64b9",
+      "ECLN-2f14430f832c",
+      "ECLN-a8f35b0fa85c",
+      "ECLN-513cf3d9f4db",
+      "ECLN-08f9ae8541e1",
+      "ECLN-f7cff3320ab5",
+      "ECLN-efddaab56937",
+      "ECLN-228c508f672c",
+      "ECLN-a3bd655890f3",
+      "ECLN-921b79868b3d",
+      "ECLN-1c7587ee015a"
+    ],
+    "dataset_number": "synthetic_data_#80"
+  },
+  {
+    "series_id": "SER-30df2ed1da0b",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "cold 00C 04weeks",
+    "observation_ids": [
+      "ECLN-66e60cc5f0c2",
+      "ECLN-c5bfff0a4da5",
+      "ECLN-097cc1d51b84",
+      "ECLN-88dc3bdc79e3",
+      "ECLN-7eef274d3dd4",
+      "ECLN-5f1baa294241",
+      "ECLN-becc0ec8e045",
+      "ECLN-50ec4e47afcd",
+      "ECLN-9c550c3eea39",
+      "ECLN-6f5fc94bc81f",
+      "ECLN-c284fdc0282c",
+      "ECLN-20c75ca7ef13"
+    ],
+    "dataset_number": "synthetic_data_#12"
+  },
+  {
+    "series_id": "SER-651636567a9a",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "cold 00C 06weeks",
+    "observation_ids": [
+      "ECLN-0470bfae2d70",
+      "ECLN-fbb990b984ec",
+      "ECLN-22eafdd34cf9",
+      "ECLN-eb1328c395cb",
+      "ECLN-3b0f2a2d7e09",
+      "ECLN-c6ae94deb76f",
+      "ECLN-4234a6497b77",
+      "ECLN-2498da13789c",
+      "ECLN-93b0c1bf68bc",
+      "ECLN-07cddd02c013",
+      "ECLN-a5948113db0c",
+      "ECLN-a57b59ced058"
+    ],
+    "dataset_number": "synthetic_data_#28"
+  },
+  {
+    "series_id": "SER-b4e9b067f4b1",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "cold 10C 02weeks",
+    "observation_ids": [
+      "ECLN-b3664956e2e4",
+      "ECLN-1bbcbe66f725",
+      "ECLN-0264e7018995",
+      "ECLN-1f7919571cd3",
+      "ECLN-be431d34ee62",
+      "ECLN-e407a338822e",
+      "ECLN-03c109f258d6",
+      "ECLN-fb87fa2e181b",
+      "ECLN-e25ee456ec65"
+    ],
+    "dataset_number": "synthetic_data_#58"
+  },
+  {
+    "series_id": "SER-4d6a62b732af",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "cold 10C 04weeks",
+    "observation_ids": [
+      "ECLN-38f192d660e5",
+      "ECLN-1d8d206bdba4",
+      "ECLN-4c45fadd856a",
+      "ECLN-98716c044a42",
+      "ECLN-5331d11a368d",
+      "ECLN-9ec6480c4db4",
+      "ECLN-1c7a8b2bad9f"
+    ],
+    "dataset_number": "synthetic_data_#22"
+  },
+  {
+    "series_id": "SER-e3ba0b7cae88",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "cold 10C 06weeks",
+    "observation_ids": [
+      "ECLN-f90d81941f07",
+      "ECLN-c508f6ef2b25",
+      "ECLN-560e6a93a037",
+      "ECLN-8b018a1c0f21",
+      "ECLN-444466b87975"
+    ],
+    "dataset_number": "synthetic_data_#77"
+  },
+  {
+    "series_id": "SER-e0617df3d355",
+    "study_id": "STUDY-db729d7c4b",
+    "source": "https://www.avocadosource.com/Journals/HortScience/HortSci_1983_18_PG_235-237.pdf",
+    "cultivar": "hass",
+    "experimental_series": "control",
+    "observation_ids": [
+      "ECLN-3a6eadf2e698",
+      "ECLN-043e31ddbd58",
+      "ECLN-a7f54a858ee9",
+      "ECLN-e1c155091f50",
+      "ECLN-51517089392a",
+      "ECLN-8ea76762a993",
+      "ECLN-d380f08fd856",
+      "ECLN-c00f6b830d76",
+      "ECLN-13e907bb4bdf",
+      "ECLN-f74b9ed3e83c",
+      "ECLN-0bce937e8365",
+      "ECLN-e8e1f25ca48a"
+    ],
+    "dataset_number": "synthetic_data_#75"
+  },
+  {
+    "series_id": "SER-aaf132c3561e",
+    "study_id": "STUDY-8449ecddaa",
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "cultivar": "hass",
+    "experimental_series": "DM high",
+    "observation_ids": [
+      "ECLN-5ba3be4d5538"
+    ],
+    "dataset_number": "synthetic_data_#55"
+  },
+  {
+    "series_id": "SER-9133989b9ad2",
+    "study_id": "STUDY-8449ecddaa",
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "cultivar": "hass",
+    "experimental_series": "DM high",
+    "observation_ids": [
+      "ECLN-68c94f6645dd"
+    ],
+    "dataset_number": "synthetic_data_#45"
+  },
+  {
+    "series_id": "SER-166672c6b759",
+    "study_id": "STUDY-8449ecddaa",
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "cultivar": "hass",
+    "experimental_series": "DM high",
+    "observation_ids": [
+      "ECLN-b64af93b01c8"
+    ],
+    "dataset_number": "synthetic_data_#6"
+  },
+  {
+    "series_id": "SER-d158b4628cb2",
+    "study_id": "STUDY-8449ecddaa",
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "cultivar": "hass",
+    "experimental_series": "DM low",
+    "observation_ids": [
+      "ECLN-3a378b0c0a2b"
+    ],
+    "dataset_number": "synthetic_data_#63"
+  },
+  {
+    "series_id": "SER-488fd044cfea",
+    "study_id": "STUDY-8449ecddaa",
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "cultivar": "hass",
+    "experimental_series": "DM low",
+    "observation_ids": [
+      "ECLN-9dc5f48ce31d"
+    ],
+    "dataset_number": "synthetic_data_#21"
+  },
+  {
+    "series_id": "SER-5080220784a0",
+    "study_id": "STUDY-8449ecddaa",
+    "source": "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S1027-152X2025000100012&script=sci_arttext&tlng=en",
+    "cultivar": "hass",
+    "experimental_series": "DM low",
+    "observation_ids": [
+      "ECLN-a329e51b824d"
+    ],
+    "dataset_number": "synthetic_data_#25"
+  },
+  {
+    "series_id": "SER-a2dbfe17003d",
+    "study_id": "STUDY-c26517d08c",
+    "source": "https://doi.org/10.1093/jxb/erp185",
+    "cultivar": "ailsa craig",
+    "experimental_series": "Yokotani 2009 | Ailsa Craig WT | no 1-MCP | 24°C | Fig5",
+    "observation_ids": [
+      "ECLN-1cffb3f05732",
+      "ECLN-c6bfa7b820db",
+      "ECLN-f9b045a69d29",
+      "ECLN-5aa11461eb64",
+      "ECLN-74083db74fa3",
+      "ECLN-47deb34abc81",
+      "ECLN-4555f92a47ae",
+      "ECLN-5d2040b25143",
+      "ECLN-94879f7100ea",
+      "ECLN-bdc98eefbd58",
+      "ECLN-429e8c940312",
+      "ECLN-c7be403f5166"
+    ],
+    "dataset_number": "synthetic_data_#53"
+  },
+  {
+    "series_id": "SER-e56dc77338fc",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "WT; I11",
+    "observation_ids": [
+      "ECLN-8fa026657d0b"
+    ],
+    "dataset_number": "synthetic_data_#78"
+  },
+  {
+    "series_id": "SER-da348f4a718f",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "WT; I11",
+    "observation_ids": [
+      "ECLN-eff156587dca",
+      "ECLN-7279a477928e",
+      "ECLN-388ad23edbbe"
+    ],
+    "dataset_number": "synthetic_data_#70"
+  },
+  {
+    "series_id": "SER-88363673357d",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "ailsa craig",
+    "experimental_series": "ailsa craig",
+    "observation_ids": [
+      "ECLN-68442fc59b22",
+      "ECLN-229201467b93",
+      "ECLN-609daf2d0c8b",
+      "ECLN-e58cd298c70f",
+      "ECLN-df9b3245f29a",
+      "ECLN-7d6735929ac8"
+    ],
+    "dataset_number": "synthetic_data_#38"
+  },
+  {
+    "series_id": "SER-f2f66fba3d75",
+    "study_id": "STUDY-bdec943c29",
+    "source": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "cultivar": "alberty tomato",
+    "experimental_series": "Alberty Tomato; N25",
+    "observation_ids": [
+      "ECLN-785555b25166",
+      "ECLN-3978bbdae23a",
+      "ECLN-49d9c0e626f8",
+      "ECLN-573f0b154002",
+      "ECLN-ed55b7c4c2e8",
+      "ECLN-df6985503df8",
+      "ECLN-ca5e7de4c284",
+      "ECLN-1daef0047919",
+      "ECLN-5909e30a0774",
+      "ECLN-1012b6bc3888",
+      "ECLN-eec6d1f71638"
+    ],
+    "dataset_number": "synthetic_data_#83"
+  },
+  {
+    "series_id": "SER-a957bf3227c8",
+    "study_id": "STUDY-3119e3e2a2",
+    "source": "https://www.researchgate.net/figure/Time-course-of-tomato-fruit-ripening-manipulated-by-ethylene-or-1-MCP-Green-mature_fig9_321395470",
+    "cultivar": "cherry (cultivar not reported)",
+    "experimental_series": "Cherry Tomato; I01",
+    "observation_ids": [
+      "ECLN-594e8c9e2a8a",
+      "ECLN-869534b10e9d",
+      "ECLN-ed10b1a88dfc",
+      "ECLN-2833d700f24c",
+      "ECLN-462a729d469f"
+    ],
+    "dataset_number": "synthetic_data_#54"
+  },
+  {
+    "series_id": "SER-ecd9a95e16af",
+    "study_id": "STUDY-bdec943c29",
+    "source": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "cultivar": "gulpembe tomato",
+    "experimental_series": "Gulpembe Tomato; N24",
+    "observation_ids": [
+      "ECLN-7c86a57b8d07",
+      "ECLN-d171cb14cb14",
+      "ECLN-850710299388",
+      "ECLN-0735cb1122a0",
+      "ECLN-a0baed3843cd",
+      "ECLN-9a6d48d53180",
+      "ECLN-72bca648c597",
+      "ECLN-8fd5806b2cb3",
+      "ECLN-5e3aaf336bff",
+      "ECLN-bff4297db4f2",
+      "ECLN-51e3ed110e87"
+    ],
+    "dataset_number": "synthetic_data_#79"
+  },
+  {
+    "series_id": "SER-ac207ef71724",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "m82",
+    "experimental_series": "m82",
+    "observation_ids": [
+      "ECLN-c42a90191f9e",
+      "ECLN-37d91995a8e0",
+      "ECLN-a4d2db4c78da",
+      "ECLN-706f57a71133",
+      "ECLN-336bb9cd0071",
+      "ECLN-86a1c774b71d"
+    ],
+    "dataset_number": "synthetic_data_#57"
+  },
+  {
+    "series_id": "SER-db8bab303988",
+    "study_id": "STUDY-14279cd076",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421474/",
+    "cultivar": "micro-tom",
+    "experimental_series": "WT Tomato; I03",
+    "observation_ids": [
+      "ECLN-da3fd3b79f72",
+      "ECLN-4422c704b3fe",
+      "ECLN-e4e3faf90dac",
+      "ECLN-f198a243f2a3",
+      "ECLN-c28eba3e219e",
+      "ECLN-c1412bad0efd"
+    ],
+    "dataset_number": "synthetic_data_#71"
+  },
+  {
+    "series_id": "SER-8d9c3b707daa",
+    "study_id": "STUDY-eccba15a82",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10416649/",
+    "cultivar": "micro-tom",
+    "experimental_series": "Mitalo 2023 | Micro-Tom WT | 20°C non-treated | Fig1D",
+    "observation_ids": [
+      "ECLN-79c2afe4a0c0",
+      "ECLN-961b2a174fe9",
+      "ECLN-e886561e72e9",
+      "ECLN-0d02902e83b4",
+      "ECLN-246d51245719"
+    ],
+    "dataset_number": "synthetic_data_#42"
+  },
+  {
+    "series_id": "SER-a01030642039",
+    "study_id": "STUDY-6ca0572be1",
+    "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.765897/full",
+    "cultivar": "micro-tom",
+    "experimental_series": "CTRL; buffer-injected reference (not strictly untouched)",
+    "observation_ids": [
+      "ECLN-ae717827b2ae",
+      "ECLN-803201f4270b",
+      "ECLN-70930a8da665",
+      "ECLN-d314ad52a542",
+      "ECLN-3ccf4575de91",
+      "ECLN-0dfbde2def9f"
+    ],
+    "dataset_number": "synthetic_data_#51"
+  },
+  {
+    "series_id": "SER-2a7945416886",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "WT Tomato; I06",
+    "observation_ids": [
+      "ECLN-761af8b196ad",
+      "ECLN-7158c1c24ba8",
+      "ECLN-c404754a8404",
+      "ECLN-919b348884ec"
+    ],
+    "dataset_number": "synthetic_data_#9"
+  },
+  {
+    "series_id": "SER-8bcf10351906",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "WT Tomato; I06",
+    "observation_ids": [
+      "ECLN-0c9c24b4a0f5"
+    ],
+    "dataset_number": "synthetic_data_#40"
+  },
+  {
+    "series_id": "SER-b715854a4a75",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "moneymaker",
+    "experimental_series": "moneymaker",
+    "observation_ids": [
+      "ECLN-bdba3e825fdb",
+      "ECLN-35dbf09a58e7",
+      "ECLN-87b5990acdb7",
+      "ECLN-30d975927cb7",
+      "ECLN-0d68b9ddf20c",
+      "ECLN-a09f0714a0f0"
+    ],
+    "dataset_number": "synthetic_data_#59"
+  },
+  {
+    "series_id": "SER-2f0996039a4c",
+    "study_id": "STUDY-bdec943c29",
+    "source": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "cultivar": "olmeca tomato",
+    "experimental_series": "Olmeca Tomato; N23",
+    "observation_ids": [
+      "ECLN-2595c6e0e543",
+      "ECLN-39af07846b00",
+      "ECLN-2804958e8270",
+      "ECLN-a204d3c80367",
+      "ECLN-a9b33d50f9c1",
+      "ECLN-231add703d70",
+      "ECLN-cb7f477a4a1e",
+      "ECLN-7f33d272b1ef",
+      "ECLN-acda56f9a845",
+      "ECLN-88c7ca643933",
+      "ECLN-773c921a99cc"
+    ],
+    "dataset_number": "synthetic_data_#10"
+  },
+  {
+    "series_id": "SER-f0830f882761",
+    "study_id": "STUDY-2970ab0470",
+    "source": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "cultivar": "panarea",
+    "experimental_series": "Tap-water control; first/second/third truss sampled by day",
+    "observation_ids": [
+      "ECLN-0c09d8563f4a",
+      "ECLN-a5ed72441a80",
+      "ECLN-c69613344850"
+    ],
+    "dataset_number": "synthetic_data_#82"
+  },
+  {
+    "series_id": "SER-3ef6277e433a",
+    "study_id": "STUDY-7963ba3f64",
+    "source": "https://doi.org/10.3390/foods12061197",
+    "cultivar": "rojito",
+    "experimental_series": "Rojito 2023 | untreated unpackaged open-box control | 20±2°C | Fig2",
+    "observation_ids": [
+      "ECLN-3c28fb1e760d",
+      "ECLN-1a6a498309e0",
+      "ECLN-48f2658e6e52",
+      "ECLN-ef24fc557ab4",
+      "ECLN-0c4c37dd4036"
+    ],
+    "dataset_number": "synthetic_data_#18"
+  },
+  {
+    "series_id": "SER-8d44ebb88259",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "s. lycopersicum var. cerasiforme",
+    "experimental_series": "s. lycopersicum var. cerasiforme",
+    "observation_ids": [
+      "ECLN-18fab9bc4ae2",
+      "ECLN-4fc2245c6814",
+      "ECLN-7f6c65526851",
+      "ECLN-ef30d646a41e",
+      "ECLN-bbd509f55377"
+    ],
+    "dataset_number": "synthetic_data_#41"
+  },
+  {
+    "series_id": "SER-710366072172",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "s. lycopersicum var. cerasiforme",
+    "experimental_series": "s. lycopersicum var. cerasiforme",
+    "observation_ids": [
+      "ECLN-7222d946fdda"
+    ],
+    "dataset_number": "synthetic_data_#32"
+  },
+  {
+    "series_id": "SER-877b96df274a",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "s. pennellii",
+    "experimental_series": "s. pennellii",
+    "observation_ids": [
+      "ECLN-115277774828",
+      "ECLN-8811add6cf67",
+      "ECLN-ac529a6cd71f",
+      "ECLN-0ddb767eab7a",
+      "ECLN-a5d2c5c03fa1",
+      "ECLN-cc0f9e15e0c8"
+    ],
+    "dataset_number": "synthetic_data_#37"
+  },
+  {
+    "series_id": "SER-d7570d59020c",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "s. peruvianum",
+    "experimental_series": "s. peruvianum",
+    "observation_ids": [
+      "ECLN-0a5f2f81fe16",
+      "ECLN-2e0ef020461b",
+      "ECLN-305a073f3e1a",
+      "ECLN-44899cb84f50",
+      "ECLN-4e1c74ed238d",
+      "ECLN-5ec9476ec2b5"
+    ],
+    "dataset_number": "synthetic_data_#67"
+  },
+  {
+    "series_id": "SER-3dcfe306915a",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "s. pimpinellifolium",
+    "experimental_series": "s. pimpinellifolium",
+    "observation_ids": [
+      "ECLN-5c7569ac5d3b",
+      "ECLN-efc3115e7712",
+      "ECLN-f4532ca093fa",
+      "ECLN-1cf56fef1ba4",
+      "ECLN-563e95db658a"
+    ],
+    "dataset_number": "synthetic_data_#17"
+  },
+  {
+    "series_id": "SER-cfadffe24c34",
+    "study_id": "STUDY-754890336f",
+    "source": "https://www.mdpi.com/1422-0067/23/18/10788",
+    "cultivar": "s. pimpinellifolium",
+    "experimental_series": "s. pimpinellifolium",
+    "observation_ids": [
+      "ECLN-ab777b147954"
+    ],
+    "dataset_number": "synthetic_data_#61"
+  },
+  {
+    "series_id": "SER-74137f1167d3",
+    "study_id": "STUDY-6ca0572be1",
+    "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.765897/full",
+    "cultivar": "sweet grape",
+    "experimental_series": "CTRL; buffer-injected reference (not strictly untouched)",
+    "observation_ids": [
+      "ECLN-f3b3c3708e0d",
+      "ECLN-640116a2f976",
+      "ECLN-6ef4dea40c8c",
+      "ECLN-ab08083d28e9",
+      "ECLN-700fec6c17fe"
+    ],
+    "dataset_number": "synthetic_data_#33"
+  },
+  {
+    "series_id": "SER-df4bb271c1f2",
+    "study_id": "STUDY-75df41dcf1",
+    "source": "https://doi.org/10.17113/ftb.58.02.20.6207",
+    "cultivar": "ta234",
+    "experimental_series": "Velázquez-López 2020 | TA234 WT | no exogenous ethylene | Fig3a",
+    "observation_ids": [
+      "ECLN-fa9c8d36acf2",
+      "ECLN-ee5c458ad252",
+      "ECLN-8bf0571705a0",
+      "ECLN-4be8b4e496d8",
+      "ECLN-82eb5530d4d6",
+      "ECLN-31d03d4a627d",
+      "ECLN-283730d623ba"
+    ],
+    "dataset_number": "synthetic_data_#74"
+  },
+  {
+    "series_id": "SER-98ec94101a82",
+    "study_id": "STUDY-bdec943c29",
+    "source": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "cultivar": "torry tomato",
+    "experimental_series": "Torry Tomato; N22",
+    "observation_ids": [
+      "ECLN-8e32f95844bd",
+      "ECLN-a8dfc70197a7",
+      "ECLN-5b2b611f2f89",
+      "ECLN-acc92d9a1461",
+      "ECLN-d16d7505c766",
+      "ECLN-abc1c1e33a35",
+      "ECLN-8e1e788985ee",
+      "ECLN-fbb3fa7eb560",
+      "ECLN-59e6b663a8c3",
+      "ECLN-1f3ba337153d",
+      "ECLN-e6de9e8f6120"
+    ],
+    "dataset_number": "synthetic_data_#49"
+  },
+  {
+    "series_id": "SER-a0e3c42e3423",
+    "study_id": "STUDY-e9218935d3",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154072",
+    "cultivar": "xintaiyang cherry",
+    "experimental_series": "CK water-injected control",
+    "observation_ids": [
+      "ECLN-67920954d3c6",
+      "ECLN-747e0847f4b3",
+      "ECLN-23dac284874e",
+      "ECLN-aab500e4856e",
+      "ECLN-bd54925019a0",
+      "ECLN-d68c6642ff70",
+      "ECLN-d319b74f3fda"
+    ],
+    "dataset_number": "synthetic_data_#52"
+  },
+  {
+    "series_id": "SER-d4c2bd3e709a",
+    "study_id": "STUDY-bdec943c29",
+    "source": "https://www.researchgate.net/figure/Ethylene-production-of-big-fruited-tomato-cultivars-during-ripening-Values-are-the-means_fig7_362119668",
+    "cultivar": "yukselkoy tomato",
+    "experimental_series": "Yukselkoy Tomato; N21",
+    "observation_ids": [
+      "ECLN-4f9a87ff6b9d",
+      "ECLN-6c14935d86db",
+      "ECLN-51699d05a42c",
+      "ECLN-a8f19abbc75b",
+      "ECLN-9e4c547276ad",
+      "ECLN-4d5efe4ec2ce",
+      "ECLN-f2f6a15b419f",
+      "ECLN-4fa1c814b995",
+      "ECLN-15e6720ca15c",
+      "ECLN-83d3e7f02895",
+      "ECLN-b3493eb9d8bf"
+    ],
+    "dataset_number": "synthetic_data_#64"
+  },
+  {
+    "series_id": "SER-ee89307c4c7c",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "RIN-CRISPR-3; I14",
+    "observation_ids": [
+      "ECLN-3388bcee098a"
+    ],
+    "dataset_number": "synthetic_data_#81"
+  },
+  {
+    "series_id": "SER-0033b568e7f2",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "RIN-CRISPR-3; I14",
+    "observation_ids": [
+      "ECLN-450b4cdda4b4",
+      "ECLN-e719e3da76fe",
+      "ECLN-945aa33dadbd"
+    ],
+    "dataset_number": "synthetic_data_#1"
+  },
+  {
+    "series_id": "SER-809775f9b8b8",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "RIN-CRISPR-2; I13",
+    "observation_ids": [
+      "ECLN-d93e7183e7ce"
+    ],
+    "dataset_number": "synthetic_data_#35"
+  },
+  {
+    "series_id": "SER-8f11d905aab8",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "RIN-CRISPR-2; I13",
+    "observation_ids": [
+      "ECLN-3bd83df89c13",
+      "ECLN-79bd5bd99f17",
+      "ECLN-3d9b6488edb5"
+    ],
+    "dataset_number": "synthetic_data_#43"
+  },
+  {
+    "series_id": "SER-cda7a3ea35ae",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "RIN-CRISPR-1; I12",
+    "observation_ids": [
+      "ECLN-a526154985c9"
+    ],
+    "dataset_number": "synthetic_data_#60"
+  },
+  {
+    "series_id": "SER-d4d5b7b9dd56",
+    "study_id": "STUDY-9c1157e529",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7154718/",
+    "cultivar": "ailsa craig",
+    "experimental_series": "RIN-CRISPR-1; I12",
+    "observation_ids": [
+      "ECLN-6a7fad6097ba",
+      "ECLN-cb19ab67692f",
+      "ECLN-2aa592ace386"
+    ],
+    "dataset_number": "synthetic_data_#65"
+  },
+  {
+    "series_id": "SER-f52f7149dffb",
+    "study_id": "STUDY-e936854c72",
+    "source": "https://doi.org/10.1104/pp.52.1.38",
+    "cultivar": "evergreen tomato",
+    "experimental_series": "Evergreen Tomato; N20",
+    "observation_ids": [
+      "ECLN-08be61c47325",
+      "ECLN-fc63355781ba",
+      "ECLN-6086d5c317c6",
+      "ECLN-18636aa067f1",
+      "ECLN-1ff46883355d",
+      "ECLN-788037c32f13",
+      "ECLN-2e42fa6a0eb4",
+      "ECLN-f205f680eed4",
+      "ECLN-46a0e0ee8603",
+      "ECLN-0d90633985aa",
+      "ECLN-1e69d5027119",
+      "ECLN-410126b4466c",
+      "ECLN-d0d674f3e0ba",
+      "ECLN-2d16cd54fe28",
+      "ECLN-660000a174e7",
+      "ECLN-e9fa88f2c886",
+      "ECLN-dd0d9e88888f",
+      "ECLN-9175c60efdd0",
+      "ECLN-a749a619103e",
+      "ECLN-8b33807aca00",
+      "ECLN-28c5a95171a8",
+      "ECLN-6ba135d69273",
+      "ECLN-655b27022631",
+      "ECLN-cd801f24a085",
+      "ECLN-6815daa1eb49"
+    ],
+    "dataset_number": "synthetic_data_#84"
+  },
+  {
+    "series_id": "SER-7a6e97b5eb61",
+    "study_id": "STUDY-e936854c72",
+    "source": "https://doi.org/10.1104/pp.52.1.38",
+    "cultivar": "green flesh tomato",
+    "experimental_series": "Green Flesh Tomato; N19",
+    "observation_ids": [
+      "ECLN-6c139be8a440",
+      "ECLN-828595720a67",
+      "ECLN-f8694ad48f18",
+      "ECLN-a999dd3a1a8f",
+      "ECLN-63423cfa1ce8",
+      "ECLN-5b5181394298",
+      "ECLN-09c327585c26",
+      "ECLN-9c88145a35e7",
+      "ECLN-b306fcf972fe",
+      "ECLN-f33f498962f3",
+      "ECLN-eca5a34393fb",
+      "ECLN-b9dcc1e4781d",
+      "ECLN-e45ea16a9b36",
+      "ECLN-53431e993d7e",
+      "ECLN-47e5d7dab03a",
+      "ECLN-89ff433d347e",
+      "ECLN-3f865b1ed70e",
+      "ECLN-be05a25a53ac",
+      "ECLN-4dbced125dfa"
+    ],
+    "dataset_number": "synthetic_data_#34"
+  },
+  {
+    "series_id": "SER-3f7e6ad45f42",
+    "study_id": "STUDY-14279cd076",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421474/",
+    "cultivar": "micro-tom",
+    "experimental_series": "Nr Tomato; I04",
+    "observation_ids": [
+      "ECLN-2df3ae1ac64e",
+      "ECLN-3ae63b528220",
+      "ECLN-8e1a1754bb47",
+      "ECLN-4c24821f6dfe",
+      "ECLN-5bf5251d5ce2",
+      "ECLN-eeaa2ec60728"
+    ],
+    "dataset_number": "synthetic_data_#19"
+  },
+  {
+    "series_id": "SER-ff6b22b3d838",
+    "study_id": "STUDY-14279cd076",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421474/",
+    "cultivar": "micro-tom",
+    "experimental_series": "Slein2-1 Tomato; I05",
+    "observation_ids": [
+      "ECLN-e99f8a64d20a",
+      "ECLN-9fe640dcacf7",
+      "ECLN-6f5ddf96b20b",
+      "ECLN-5f10d8420913",
+      "ECLN-e0c2444385ce",
+      "ECLN-1a26bd87fe17"
+    ],
+    "dataset_number": "synthetic_data_#86"
+  },
+  {
+    "series_id": "SER-4f50abcdf5f7",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nl1-cr1 Tomato; I09",
+    "observation_ids": [
+      "ECLN-9b56a78c0549",
+      "ECLN-25e7c8ad978c",
+      "ECLN-f0f62e539476",
+      "ECLN-adcf341a78e2"
+    ],
+    "dataset_number": "synthetic_data_#23"
+  },
+  {
+    "series_id": "SER-e10f831b3036",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nl1-cr1 Tomato; I09",
+    "observation_ids": [
+      "ECLN-976de500e411"
+    ],
+    "dataset_number": "synthetic_data_#76"
+  },
+  {
+    "series_id": "SER-869eac7a91ae",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nl1-cr2 Tomato; I10",
+    "observation_ids": [
+      "ECLN-68afc6f6a9a1",
+      "ECLN-0e743571ff47",
+      "ECLN-372617b95a1f",
+      "ECLN-ef33fd16cf7d"
+    ],
+    "dataset_number": "synthetic_data_#36"
+  },
+  {
+    "series_id": "SER-69ef7defed25",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nl1-cr2 Tomato; I10",
+    "observation_ids": [
+      "ECLN-bcde6cee619c"
+    ],
+    "dataset_number": "synthetic_data_#29"
+  },
+  {
+    "series_id": "SER-63a74cbefcca",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nor-cr1 Tomato; I07",
+    "observation_ids": [
+      "ECLN-bb2815e135f9",
+      "ECLN-1b466b176ee0",
+      "ECLN-57965de1f639",
+      "ECLN-bad1b96bfce2"
+    ],
+    "dataset_number": "synthetic_data_#27"
+  },
+  {
+    "series_id": "SER-2f190faab5cd",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nor-cr1 Tomato; I07",
+    "observation_ids": [
+      "ECLN-c7302042e30c"
+    ],
+    "dataset_number": "synthetic_data_#11"
+  },
+  {
+    "series_id": "SER-315decbf7ce9",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nor-cr2 Tomato; I08",
+    "observation_ids": [
+      "ECLN-2080f2a73f8c",
+      "ECLN-0730cba972b6",
+      "ECLN-3f9de7fe0e82",
+      "ECLN-9cc9017459d8"
+    ],
+    "dataset_number": "synthetic_data_#13"
+  },
+  {
+    "series_id": "SER-0c3e7dd86090",
+    "study_id": "STUDY-b793ac01bd",
+    "source": "https://doi.org/10.1093/plphys/kiaf291",
+    "cultivar": "moneyberg study (background-qualified)",
+    "experimental_series": "nor-cr2 Tomato; I08",
+    "observation_ids": [
+      "ECLN-3ab013c9baaf"
+    ],
+    "dataset_number": "synthetic_data_#4"
+  },
+  {
+    "series_id": "SER-9595ba99c0d3",
+    "study_id": "STUDY-e936854c72",
+    "source": "https://doi.org/10.1104/pp.52.1.38",
+    "cultivar": "never ripe tomato",
+    "experimental_series": "Never Ripe Tomato; N18",
+    "observation_ids": [
+      "ECLN-3a1584a66476",
+      "ECLN-7c619245b379",
+      "ECLN-ba1151171e84",
+      "ECLN-29844c9cc7e9",
+      "ECLN-defacb83a64c",
+      "ECLN-2422987c7d16",
+      "ECLN-708e6e66f317",
+      "ECLN-f832dfa526db",
+      "ECLN-4713609bdcbc",
+      "ECLN-c9d7c32189de",
+      "ECLN-447dfa032803",
+      "ECLN-f3d1b521354f",
+      "ECLN-f22968b6f56e",
+      "ECLN-842901bd4615",
+      "ECLN-330436ee85cb",
+      "ECLN-e79778a08ef9",
+      "ECLN-d8d779850c44",
+      "ECLN-8a0b06a1588c",
+      "ECLN-905f3c8a2cf5"
+    ],
+    "dataset_number": "synthetic_data_#47"
+  },
+  {
+    "series_id": "SER-0a7a50611c00",
+    "study_id": "STUDY-2970ab0470",
+    "source": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "cultivar": "panarea",
+    "experimental_series": "Caffeine fertilizer; first/second/third truss sampled by day",
+    "observation_ids": [
+      "ECLN-81c909db7458",
+      "ECLN-1b7ca30de596",
+      "ECLN-17d853f10b8a"
+    ],
+    "dataset_number": "synthetic_data_#3"
+  },
+  {
+    "series_id": "SER-205da1c15184",
+    "study_id": "STUDY-2970ab0470",
+    "source": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "cultivar": "panarea",
+    "experimental_series": "Zn fertilizer; first/second/third truss sampled by day",
+    "observation_ids": [
+      "ECLN-f3ecb593d7da",
+      "ECLN-a826ac353f75",
+      "ECLN-f07047cfee48"
+    ],
+    "dataset_number": "synthetic_data_#8"
+  },
+  {
+    "series_id": "SER-6dae61486015",
+    "study_id": "STUDY-2970ab0470",
+    "source": "https://www.mdpi.com/2076-3921/13/9/1100",
+    "cultivar": "panarea",
+    "experimental_series": "Zn plus caffeine; first/second/third truss sampled by day",
+    "observation_ids": [
+      "ECLN-89ccaecd5a9f",
+      "ECLN-e79dcaef1269",
+      "ECLN-89ce2aa2c318"
+    ],
+    "dataset_number": "synthetic_data_#30"
+  },
+  {
+    "series_id": "SER-dd7dd5d2c3f4",
+    "study_id": "STUDY-e9218935d3",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154072",
+    "cultivar": "xintaiyang cherry",
+    "experimental_series": "ABA 10mM injected",
+    "observation_ids": [
+      "ECLN-34ca4099bea2",
+      "ECLN-5bed920da033",
+      "ECLN-d4e36e588fff",
+      "ECLN-76c074f35f6e",
+      "ECLN-af9ec64a43ef",
+      "ECLN-357944427cdc",
+      "ECLN-e82c8bd9cda4"
+    ],
+    "dataset_number": "synthetic_data_#72"
+  },
+  {
+    "series_id": "SER-978eb960de5a",
+    "study_id": "STUDY-e9218935d3",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154072",
+    "cultivar": "xintaiyang cherry",
+    "experimental_series": "NDGA 1mM injected",
+    "observation_ids": [
+      "ECLN-a5dbf0ae8ef7",
+      "ECLN-8d34fda0c0c8",
+      "ECLN-4a505b12231c",
+      "ECLN-01983076019f",
+      "ECLN-5dcd79a3c2a7",
+      "ECLN-f768ad20a77d",
+      "ECLN-424f648aa1af"
+    ],
+    "dataset_number": "synthetic_data_#48"
+  },
+  {
+    "series_id": "SER-da02bd47499e",
+    "study_id": "STUDY-1c0c4a2f17",
+    "source": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "cultivar": "deliva",
+    "experimental_series": "Kanellis 1986 | Deliva | harvested 15 days after anthesis",
+    "observation_ids": [
+      "ECLN-be1d435aea2f",
+      "ECLN-35673c0adffa",
+      "ECLN-bfb58d97c52d",
+      "ECLN-cfb8b07c7d57",
+      "ECLN-3a069a3cc4b2",
+      "ECLN-e39a9790355e",
+      "ECLN-05b740a49524",
+      "ECLN-3edbed2c8cbd",
+      "ECLN-058a98d1ed38",
+      "ECLN-05ef439afd0c"
+    ],
+    "dataset_number": "synthetic_data_#69"
+  },
+  {
+    "series_id": "SER-195537343ef0",
+    "study_id": "STUDY-1c0c4a2f17",
+    "source": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "cultivar": "deliva",
+    "experimental_series": "Kanellis 1986 | Deliva | harvested 20 days after anthesis",
+    "observation_ids": [
+      "ECLN-16f02b791218",
+      "ECLN-1098e77f20bb",
+      "ECLN-bc5062a49cee",
+      "ECLN-ce53c6e43734",
+      "ECLN-4e88251af9cf",
+      "ECLN-0b94a1a1a6d3",
+      "ECLN-0adb871d4914"
+    ],
+    "dataset_number": "synthetic_data_#7"
+  },
+  {
+    "series_id": "SER-d007e5875dc5",
+    "study_id": "STUDY-1c0c4a2f17",
+    "source": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "cultivar": "deliva",
+    "experimental_series": "Kanellis 1986 | Deliva | harvested 25 days after anthesis",
+    "observation_ids": [
+      "ECLN-299e5cddd93e",
+      "ECLN-690e52541a5c",
+      "ECLN-a7047085ff0d",
+      "ECLN-719b0de1c1a2",
+      "ECLN-3cc7b179cb01",
+      "ECLN-43792e70becf",
+      "ECLN-4feb69d197d6"
+    ],
+    "dataset_number": "synthetic_data_#62"
+  },
+  {
+    "series_id": "SER-0d41198d25d0",
+    "study_id": "STUDY-1c0c4a2f17",
+    "source": "https://pdfs.semanticscholar.org/9286/786c030eda0573026cbb18fa70792ff4d83b.pdf",
+    "cultivar": "deliva",
+    "experimental_series": "Kanellis 1986 | Deliva | harvested 30 days after anthesis",
+    "observation_ids": [
+      "ECLN-cf8de85be09f",
+      "ECLN-d46429f9ddd3",
+      "ECLN-baeabc41ae18",
+      "ECLN-48c649faaa4b",
+      "ECLN-f22273074ed3",
+      "ECLN-6e8da18104d2",
+      "ECLN-e254d92cd2d6",
+      "ECLN-b28f828efa22",
+      "ECLN-d127fc2ed14e"
+    ],
+    "dataset_number": "synthetic_data_#5"
+  },
+  {
+    "series_id": "SER-348eb8463430",
+    "study_id": "STUDY-095b7f8295",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC549760/?page=5",
+    "cultivar": "haden mangoes",
+    "experimental_series": "Haden Mangoes; N10",
+    "observation_ids": [
+      "ECLN-ad9ad4b94b18",
+      "ECLN-605b8d1880d2",
+      "ECLN-cd3ea4bdb625",
+      "ECLN-a1a4a248de28",
+      "ECLN-9c4133cc157f",
+      "ECLN-b3b99510ede1",
+      "ECLN-3fbceeb39b12",
+      "ECLN-cdb9e0da40d2",
+      "ECLN-046a71f3be84",
+      "ECLN-5fade711525e"
+    ],
+    "dataset_number": "synthetic_data_#14"
+  },
+  {
+    "series_id": "SER-d76f76644a97",
+    "study_id": "STUDY-095b7f8295",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC549760/?page=5",
+    "cultivar": "kent mangoes",
+    "experimental_series": "Kent Mangoes; N09",
+    "observation_ids": [
+      "ECLN-e88864bf9fc4",
+      "ECLN-2cedefab6946",
+      "ECLN-2f1fd7a98f67",
+      "ECLN-abc593d66f2d",
+      "ECLN-f417f161f62e",
+      "ECLN-83a303f947a7",
+      "ECLN-635e005c3719"
+    ],
+    "dataset_number": "synthetic_data_#68"
+  },
+  {
+    "series_id": "SER-3d60849f5893",
+    "study_id": "STUDY-c4d982b20d",
+    "source": "https://www.researchgate.net/figure/Time-course-of-ethylene-evolution-by-young-stage-I-and-mature-stage-III-Valencia_fig1_5423397",
+    "cultivar": "valencia oranges",
+    "experimental_series": "Valencia Oranges; N11",
+    "observation_ids": [
+      "ECLN-22e915f94ec1",
+      "ECLN-a3bd2ecfeda6",
+      "ECLN-a7018bae5067",
+      "ECLN-9a38309586e6",
+      "ECLN-c0e7bf7e4cca",
+      "ECLN-104d70d98dab",
+      "ECLN-6e988f499a18"
+    ],
+    "dataset_number": "synthetic_data_#16"
+  },
+  {
+    "series_id": "SER-6e9f97e87725",
+    "study_id": "STUDY-555ee5a141",
+    "source": "https://bmcplantbiol.biomedcentral.com/articles/10.1186/s12870-019-1904-x",
+    "cultivar": "papaya",
+    "experimental_series": "Papaya Suiyou-2 | ethephon experiment; legacy curve assignment unresolved",
+    "observation_ids": [
+      "ECLN-376cf4af3c7d",
+      "ECLN-100d26921465",
+      "ECLN-736d446a2cdb",
+      "ECLN-1f374a048f12",
+      "ECLN-1a3bdf63b09d",
+      "ECLN-badc0d5149da",
+      "ECLN-0f2257ad8260"
+    ],
+    "dataset_number": "synthetic_data_#31"
+  },
+  {
+    "series_id": "SER-912f0825e7e8",
+    "study_id": "STUDY-5b8461ad6c",
+    "source": "https://www.researchgate.net/profile/Islam-El-Sharkawy/publication/263745137_TIR1-like_auxin-receptors_are_involved_in_the_regulation_of_plum_fruit_development/links/0f31753c77aaf423bf000000/TIR1-like-auxin-receptors-are-involved-in-the-regulation-of-plum-fruit-development.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19",
+    "cultivar": "plums (eg cultivar-early ripening)",
+    "experimental_series": "Plums (EG cultivar-early ripening); N12",
+    "observation_ids": [
+      "ECLN-bbd03db51ca9",
+      "ECLN-42b8ec06dd18",
+      "ECLN-38219b4ac6d9",
+      "ECLN-24b60b5689a8",
+      "ECLN-8a423bfd96a7",
+      "ECLN-adc47f40c897",
+      "ECLN-938f842c1cae",
+      "ECLN-f04aab5941e4",
+      "ECLN-922f909cd756",
+      "ECLN-ace7757ea9ba",
+      "ECLN-5e353575df83",
+      "ECLN-7bdb069e68df",
+      "ECLN-44354817d539",
+      "ECLN-e729a1493266",
+      "ECLN-324f741074d4",
+      "ECLN-d1aa2a8c8b23",
+      "ECLN-7fa1726aff6d",
+      "ECLN-f4b82d409794",
+      "ECLN-b11b7b8dc422"
+    ],
+    "dataset_number": "synthetic_data_#44"
+  },
+  {
+    "series_id": "SER-44c6cf004333",
+    "study_id": "STUDY-5b8461ad6c",
+    "source": "https://www.researchgate.net/profile/Islam-El-Sharkawy/publication/263745137_TIR1-like_auxin-receptors_are_involved_in_the_regulation_of_plum_fruit_development/links/0f31753c77aaf423bf000000/TIR1-like-auxin-receptors-are-involved-in-the-regulation-of-plum-fruit-development.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6Il9kaXJlY3QiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19",
+    "cultivar": "plums (v9 cultivar-late ripening ",
+    "experimental_series": "Plums (V9 cultivar-late ripening ; N13",
+    "observation_ids": [
+      "ECLN-a7aad789773d",
+      "ECLN-526d69cc08c4",
+      "ECLN-8abb31e4d5fb",
+      "ECLN-7791e8a748f5",
+      "ECLN-638a248abdff",
+      "ECLN-b05129a0afbc",
+      "ECLN-d14e1f4032ac",
+      "ECLN-b14168b3b647",
+      "ECLN-e06ed7d4455b",
+      "ECLN-ef7fb1f2c590",
+      "ECLN-d894fb5c73e9",
+      "ECLN-38f06febcc67",
+      "ECLN-43a7f137b3ac",
+      "ECLN-b3a97cde119a",
+      "ECLN-d08f6b011558",
+      "ECLN-f24a7cd3d5a6"
+    ],
+    "dataset_number": "synthetic_data_#20"
+  }
+]

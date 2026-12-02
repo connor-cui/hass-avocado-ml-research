@@ -1,0 +1,59 @@
+.....FFFF.........D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+......................................................................
+======================================================================
+FAIL: test_existing_data_images_figures_not_regenerated (test_project_layout.RelocationTests.test_existing_data_images_figures_not_regenerated) (path='results/image_detection/augmentation_drift_summary.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_project_layout.py", line 233, in test_existing_data_images_figures_not_regenerated
+    self.assertEqual(digest(target), row["sha256_before"])
+AssertionError: '0df4094285db238bda9658a5e33463ca7daab82ab469847c14dbacd4b18e1c3b' != 'e8e7a207832343cbff58faee24f18b6c544696ccad3c4279a9e479dd351e30ca'
+- 0df4094285db238bda9658a5e33463ca7daab82ab469847c14dbacd4b18e1c3b
++ e8e7a207832343cbff58faee24f18b6c544696ccad3c4279a9e479dd351e30ca
+
+
+======================================================================
+FAIL: test_existing_data_images_figures_not_regenerated (test_project_layout.RelocationTests.test_existing_data_images_figures_not_regenerated) (path='results/image_detection/augmentation_examples.png')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_project_layout.py", line 233, in test_existing_data_images_figures_not_regenerated
+    self.assertEqual(digest(target), row["sha256_before"])
+AssertionError: '017b72197ee8fa7d48ab8cebec76ecc18217385308fa70a54f45d9fb14bdca68' != 'ae0ee52c745ff5fe0eb014e30a2287a5dbd9e028561cc458847f81cde9bec29a'
+- 017b72197ee8fa7d48ab8cebec76ecc18217385308fa70a54f45d9fb14bdca68
++ ae0ee52c745ff5fe0eb014e30a2287a5dbd9e028561cc458847f81cde9bec29a
+
+
+======================================================================
+FAIL: test_existing_data_images_figures_not_regenerated (test_project_layout.RelocationTests.test_existing_data_images_figures_not_regenerated) (path='results/image_detection/original_image_results.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_project_layout.py", line 233, in test_existing_data_images_figures_not_regenerated
+    self.assertEqual(digest(target), row["sha256_before"])
+AssertionError: '4e0bd45b9a73fc384fdbbb490a5ce0a7438df0bc1ad20c691558c33fea0259bc' != 'f4f2eaa141795f0d897dc71ab586f824c9ae68f3ad721113411e9b3025e62f09'
+- 4e0bd45b9a73fc384fdbbb490a5ce0a7438df0bc1ad20c691558c33fea0259bc
++ f4f2eaa141795f0d897dc71ab586f824c9ae68f3ad721113411e9b3025e62f09
+
+
+======================================================================
+FAIL: test_existing_data_images_figures_not_regenerated (test_project_layout.RelocationTests.test_existing_data_images_figures_not_regenerated) (path='results/image_detection/tuning_scores.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\tests\test_project_layout.py", line 233, in test_existing_data_images_figures_not_regenerated
+    self.assertEqual(digest(target), row["sha256_before"])
+AssertionError: 'c0a0d92a54ce2238a409894e7564e124bc267fd53c0cc9aa00a3266bd4137b89' != '5a8a5201d4351ea0c6fe77e261815c7080673ab3286b33ab616269db02555200'
+- c0a0d92a54ce2238a409894e7564e124bc267fd53c0cc9aa00a3266bd4137b89
++ 5a8a5201d4351ea0c6fe77e261815c7080673ab3286b33ab616269db02555200
+
+
+----------------------------------------------------------------------
+Ran 85 tests in 36.029s
+
+FAILED (failures=4)

@@ -1,0 +1,30 @@
+{
+  "authoritative_url": "https://docs.google.com/spreadsheets/d/1R8xpLUb3X0igIFSLNQ2OBEA-TSXPhrl0qtp5r-8oZWA/edit#gid=19060001",
+  "observations": 536,
+  "cache_role": "Pinned export of Integrated Data; not an independent master",
+  "snapshot": {
+    "path": "results/dataset_audit/20261029_final/verified_master_snapshot.json",
+    "sha256": "2ee78fa52cfad93a65208296c54cac5a29e91506a3c3556e4e7490c1fb344bb2"
+  },
+  "row_metadata": {
+    "path": "results/dataset_audit/20261029_final/row_metadata.json",
+    "sha256": "e4a692456e16cec8cfbf23912797060906f9a22c1c7a9609d1d606573f163ab9"
+  },
+  "series_registry": {
+    "path": "results/dataset_audit/20261028/series_registry.json",
+    "sha256": "0529c3f690a8e25210e4afd39b91cc8f7d3da67dc5ce030e5a5019e2027b0265"
+  },
+  "source_ledger": {
+    "path": "results/dataset_audit/20261028/row_provenance.json",
+    "sha256": "b3d86613821074705b0b0eb319f43d98dcc7d06bf58cbae049845ae9c59020b0"
+  },
+  "predictors": [
+    "time_days",
+    "temperature_C",
+    "clock_anchor",
+    "harvest_stage"
+  ],
+  "target": "ethylene_uL_kg_h",
+  "cultivar_policy": "Optional provenance; unreported cultivar remains missing and is not a required predictor",
+  "optional_hue_policy": "HSV photographic hue is not instrumental hue and is not required for ethylene prediction"
+}

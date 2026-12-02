@@ -1,0 +1,21 @@
+{
+  "experiment_folder": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\multi_approach_augmentation",
+  "WT_source": "D:\\Connor's_Drive\\Codex_Editing\\WT_synthetic_data\\Gaussian_Noise_WT.ipynb",
+  "WT_source_sha256": "4da96e7953a769839c04623345fe738170a462e0a7e16af05f6c71572c2aec45",
+  "WT_numerical_function": "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\direct_ml\\synthetic_augmentation\\refinement_20261111\\gaussian_kernel.py",
+  "protected_files_count": 1582,
+  "papers": [
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Mehreen_2026_Data_Augmentation_Guide.pdf",
+      "sha256": "5d120a6436581b6ee9ae3f4f992e6dc017503f945273f27200510875d3d06501"
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Wendering_Nikoloski_2026_Mechanistic_ML.pdf",
+      "sha256": "79703460c7b7c3f0218c2cc68693ebc7c566e92569a7f7420bfdaba8cb1ea84e"
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\ethylene_modeling\\Gwanpua_2018_Hass_Ethylene_Model.pdf",
+      "sha256": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3"
+    }
+  ]
+}

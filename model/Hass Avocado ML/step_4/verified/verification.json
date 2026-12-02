@@ -1,0 +1,247 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "notebook_parity": {
+    "fixed_input_temperature_K": 293,
+    "fixed_input_outlet_uL_L": 1,
+    "right_hand_side_cases": 15,
+    "same_solver_max_state_difference": 4.973799150320701e-14,
+    "notebook_default_to_tight_max_efflux_difference": 3.2449771104059444e-05,
+    "table_2_parameters": {
+      "Vmax_C2H4": 0.49,
+      "kdiff_ref": 1.36,
+      "kclim_ref": 0.35,
+      "kEsoft_ref": 0.09,
+      "kEHue_ref": 0.1
+    },
+    "status": "passed"
+  },
+  "target_perturbations": {
+    "T02": {
+      "held": [
+        "T02"
+      ],
+      "training": [
+        "T03",
+        "T05",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 6,
+      "prediction_rows_unchanged": 30,
+      "fitted_pipeline_unchanged": true
+    },
+    "T03": {
+      "held": [
+        "T03"
+      ],
+      "training": [
+        "T02",
+        "T05",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 6,
+      "prediction_rows_unchanged": 30,
+      "fitted_pipeline_unchanged": true
+    },
+    "T05": {
+      "held": [
+        "T05"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 6,
+      "prediction_rows_unchanged": 30,
+      "fitted_pipeline_unchanged": true
+    },
+    "T06": {
+      "held": [
+        "T06"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T05",
+        "T08"
+      ],
+      "target_values_changed": 5,
+      "prediction_rows_unchanged": 25,
+      "fitted_pipeline_unchanged": true
+    },
+    "T08": {
+      "held": [
+        "T08"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T05",
+        "T06"
+      ],
+      "target_values_changed": 7,
+      "prediction_rows_unchanged": 35,
+      "fitted_pipeline_unchanged": true
+    },
+    "10C": {
+      "held": [
+        "T05",
+        "T06"
+      ],
+      "training": [
+        "T02",
+        "T03",
+        "T08"
+      ],
+      "target_values_changed": 11,
+      "prediction_rows_unchanged": 55,
+      "fitted_pipeline_unchanged": true
+    },
+    "20C": {
+      "held": [
+        "T02",
+        "T03"
+      ],
+      "training": [
+        "T05",
+        "T06",
+        "T08"
+      ],
+      "target_values_changed": 12,
+      "prediction_rows_unchanged": 60,
+      "fitted_pipeline_unchanged": true
+    }
+  },
+  "cross_fitted_rows": 404,
+  "mechanistic_fits_rebuilt": 31,
+  "max_abs_log1p_shift": 0.1059396030256805,
+  "predictions_reproduced": 465,
+  "step2_baseline_rows_matched": 186,
+  "barrel_scores_recomputed": 85,
+  "macro_scores_recomputed": 35,
+  "tighter_solver_max_difference": {
+    "T02": 1.618852315532493e-07,
+    "T03": 2.79488396204286e-07,
+    "T05": 6.065030089263956e-09,
+    "T06": 8.188661665409214e-09,
+    "T08": 6.376769206423161e-09
+  },
+  "initial_state_local_sensitivity": [
+    {
+      "barrel": "T02",
+      "first_two_days": [
+        2.0,
+        3.0
+      ],
+      "all_days_rank": 3,
+      "first_two_days_rank": 2,
+      "all_days_singular_values": [
+        3.6106661833707623,
+        1.1035702018817513,
+        0.2578690204929317
+      ],
+      "first_two_days_singular_values": [
+        2.2217733742292975,
+        0.027309766039607067
+      ],
+      "logit_start_sensitivity_first_two_days": [
+        0.2521706760228615,
+        0.6403917955491112
+      ]
+    },
+    {
+      "barrel": "T03",
+      "first_two_days": [
+        2.0,
+        3.0
+      ],
+      "all_days_rank": 3,
+      "first_two_days_rank": 2,
+      "all_days_singular_values": [
+        2.786225372182756,
+        1.0030040559080935,
+        0.21493763473852912
+      ],
+      "first_two_days_singular_values": [
+        2.1106750263443477,
+        0.08504449840073607
+      ],
+      "logit_start_sensitivity_first_two_days": [
+        0.3521521957761786,
+        0.3867780585632197
+      ]
+    },
+    {
+      "barrel": "T05",
+      "first_two_days": [
+        3.0,
+        5.0
+      ],
+      "all_days_rank": 3,
+      "first_two_days_rank": 2,
+      "all_days_singular_values": [
+        2.008417022388945,
+        0.1358522580608512,
+        0.021005775226095997
+      ],
+      "first_two_days_singular_values": [
+        0.26270577911408116,
+        0.00034781178238442337
+      ],
+      "logit_start_sensitivity_first_two_days": [
+        0.016421145525424754,
+        0.08726896819545235
+      ]
+    },
+    {
+      "barrel": "T06",
+      "first_two_days": [
+        3.0,
+        7.0
+      ],
+      "all_days_rank": 3,
+      "first_two_days_rank": 2,
+      "all_days_singular_values": [
+        1.535581525862374,
+        0.22682203705860263,
+        0.042564552677953414
+      ],
+      "first_two_days_singular_values": [
+        0.8564019646346162,
+        0.015624730297227864
+      ],
+      "logit_start_sensitivity_first_two_days": [
+        0.07388012329201561,
+        0.22606223149284066
+      ]
+    },
+    {
+      "barrel": "T08",
+      "first_two_days": [
+        4.0,
+        11.0
+      ],
+      "all_days_rank": 3,
+      "first_two_days_rank": 2,
+      "all_days_singular_values": [
+        0.6565516449148074,
+        0.0063402322520151955,
+        9.458554916656634e-05
+      ],
+      "first_two_days_singular_values": [
+        0.07607411239124856,
+        6.362250247083322e-05
+      ],
+      "logit_start_sensitivity_first_two_days": [
+        0.003030822989331136,
+        0.02560281697063056
+      ]
+    }
+  ],
+  "protected_files_byte_identical": 69
+}

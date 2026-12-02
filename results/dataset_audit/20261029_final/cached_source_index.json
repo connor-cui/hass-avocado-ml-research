@@ -1,0 +1,52 @@
+[
+  {
+    "path": "papers/wt_research/CHE22_article.xml",
+    "sha256": "add2bb85cfba6b692a3f62798bb1a6e6ff6ccac0d313c18176a2f1ce7ba1a9d6",
+    "text": "results/dataset_audit/20261029_final/source_text/CHE22_article.txt"
+  },
+  {
+    "path": "papers/wt_research/CHE22_pmc.html",
+    "sha256": "9ce81bc470163164303946f990d7aeba51ec63de7a8ec99002b51e6cad82247c",
+    "text": "results/dataset_audit/20261029_final/source_text/CHE22_pmc.txt"
+  },
+  {
+    "path": "papers/wt_research/CHERRY17_article.html",
+    "sha256": "35d73bb857664b0420cdee6c7a25999645b39a68f67a88b521ba43bf51cb33e9",
+    "text": "results/dataset_audit/20261029_final/source_text/CHERRY17_article.txt"
+  },
+  {
+    "path": "papers/wt_research/LEAD01_pmc.html",
+    "sha256": "c0acd9125d0c13ba4799705a7de5880e7916c2776aef42ef8621d51a9010461f",
+    "text": "results/dataset_audit/20261029_final/source_text/LEAD01_pmc.txt"
+  },
+  {
+    "path": "papers/wt_research/LEAD02_article.html",
+    "sha256": "462550810de31c09f8ce873d9834dc0d49495ef7d2b2b241830d2cd341b11381",
+    "text": "results/dataset_audit/20261029_final/source_text/LEAD02_article.txt"
+  },
+  {
+    "path": "papers/wt_research/LEAD03_article.html",
+    "sha256": "dc9cf8a62b04705d50f1b6703de85b34c70c52082db7fc148225f7f9c5a55482",
+    "text": "results/dataset_audit/20261029_final/source_text/LEAD03_article.txt"
+  },
+  {
+    "path": "papers/wt_research/QUEUE02_article.html",
+    "sha256": "0d1196dbaa9a75fac9a66e0344c3e140794bcdbfcae2ff50eb125007bb485aa4",
+    "text": "results/dataset_audit/20261029_final/source_text/QUEUE02_article.txt"
+  },
+  {
+    "path": "papers/ethylene_modeling/Gwanpua_2018_Hass_Ethylene_Model.pdf",
+    "sha256": "f2a13c2edbd5f60858be4436ec5a81e33e29a88b8e3af728f17df4750d0a6fa3",
+    "text": "results/dataset_audit/20261029_final/source_text/Gwanpua_2018_Hass_Ethylene_Model.txt"
+  },
+  {
+    "path": "papers/synthetic_data_methods/Mehreen_2026_Data_Augmentation_Guide.pdf",
+    "sha256": "5d120a6436581b6ee9ae3f4f992e6dc017503f945273f27200510875d3d06501",
+    "text": "results/dataset_audit/20261029_final/source_text/Mehreen_2026_Data_Augmentation_Guide.txt"
+  },
+  {
+    "path": "papers/synthetic_data_methods/Wendering_Nikoloski_2026_Mechanistic_ML.pdf",
+    "sha256": "79703460c7b7c3f0218c2cc68693ebc7c566e92569a7f7420bfdaba8cb1ea84e",
+    "text": "results/dataset_audit/20261029_final/source_text/Wendering_Nikoloski_2026_Mechanistic_ML.txt"
+  }
+]

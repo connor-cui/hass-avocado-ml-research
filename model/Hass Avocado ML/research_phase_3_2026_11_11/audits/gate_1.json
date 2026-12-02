@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "protocol_sha256": "37fc871cd55ad4506ddf2d3244c1ac45362e5d8662b0d94d494320ee94ac9996",
+  "baseline_reproduction_sha256": "9245683ea56575a1b1308291016d7d8d314d4f7ec833a420064872de9951fe88",
+  "protected_files_unchanged": 8842,
+  "critique": "Published parameters are source-informed by the same harvest. Prior causal and full-history tasks must remain distinct. Early initialization has one-point support in several groups."
+}

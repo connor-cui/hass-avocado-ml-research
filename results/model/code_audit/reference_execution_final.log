@@ -1,0 +1,10 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  validate(nb)
+model/baseline/Model_Final.ipynb: cell 2/3
+model/baseline/Model_Final.ipynb: cell 3/3
+Supplied-example optimizer success: True `ftol` termination condition is satisfied.
+Supplied-example fitted parameters: {'Vmax_C2H4': 0.2805638951364673, 'kdiff_ref': 1.5989243899768524, 'kclim_ref': 0.5281828511410366, 'kEsoft_ref': 0.08642897523296154, 'kEHue_ref': 0.25630987296080815}
+Simulated temperature (K): 293.0 ; reference temperature (K): 283.0
+Observable is Eq. 4 ethylene efflux (nmol/kg/s), not internal concentration.
+Input arrays are retained supplied examples; full multi-treatment published-fit reproduction is not established.
+PASS: model/baseline/Model_Final.ipynb executed and saved (110,735 bytes).

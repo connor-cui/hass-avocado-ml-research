@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "path": "data/synthetic/cherry_tomato_synthetic.csv",
+      "sha256": "1f765462811f55317a3413d2689f7df3afa9e7415fa853dbf3dc11737c945d81",
+      "rows": 27391,
+      "columns": [
+        "scenario_id",
+        "day",
+        "ethylene_ul_kg_h",
+        "hue",
+        "source",
+        "hue_unit",
+        "calibration_group",
+        "Vmax_C2H4",
+        "kdiff_ref",
+        "kclim_ref",
+        "kEHue_ref",
+        "fclim_0"
+      ],
+      "status": "current fitted curve/scenarios; baseline parity checked",
+      "original_path": "cherry_tomato_synthetic.csv"
+    },
+    {
+      "path": "data/synthetic/review/cherry_tomato_daily_synthetic.csv",
+      "sha256": "17f9b5361183a4bb7c3cce189736b5c9832c5f6ac51246b0949843d54b631727",
+      "rows": 10,
+      "columns": [
+        "day",
+        "ethylene_ul_kg_h",
+        "hue_degrees",
+        "source"
+      ],
+      "status": "historical export retained without regeneration; do not pool as current output",
+      "original_path": "cherry_tomato_daily_synthetic.csv"
+    },
+    {
+      "path": "data/synthetic/review/cherry_tomato_synthetic_scenario_envelope.csv",
+      "sha256": "e1d92e7f1e33543cea2f9a071e8772e315510b1091ef4238309e7b08747a17cf",
+      "rows": 361,
+      "columns": [
+        "time_day",
+        "ethylene_q05",
+        "ethylene_median",
+        "ethylene_q95",
+        "hue_q05",
+        "hue_median",
+        "hue_q95"
+      ],
+      "status": "historical export retained without regeneration; do not pool as current output",
+      "original_path": "cherry_tomato_synthetic_scenario_envelope.csv"
+    },
+    {
+      "path": "results/model/review/cherry_tomato_sensitivity_summary.csv",
+      "sha256": "82965d9c0c4a8f31c253490bb03fcaae140295d918e530a17e97e3f096841658",
+      "rows": 5,
+      "columns": [
+        "parameter",
+        "avg_abs_change_peak_ethylene_percent",
+        "avg_abs_change_day9_hue_percent"
+      ],
+      "status": "historical export retained without regeneration; do not pool as current output",
+      "original_path": "cherry_tomato_sensitivity_summary.csv"
+    },
+    {
+      "path": "results/model/review/scenario_summary.csv",
+      "sha256": "9550f7e558e068ea4bc1ad9f3b350ed8c2b3a4d053e236ed52c11a5b2c213966",
+      "rows": 301,
+      "columns": [
+        "scenario_id",
+        "numerical_validity",
+        "source",
+        "ethylene_calibration_rmse",
+        "hue_calibration_rmse",
+        "Vmax_C2H4",
+        "kdiff_ref",
+        "kclim_ref",
+        "kEHue_ref",
+        "fclim_0"
+      ],
+      "status": "historical export retained without regeneration; do not pool as current output",
+      "original_path": "output/tomato_current/scenario_summary.csv"
+    },
+    {
+      "path": "data/synthetic/cherry_tomato_daily_synthetic.csv",
+      "sha256": "e5cb73768bb111c05ee88dc2654b61f8250d639523868c504d31107d993ede5e",
+      "rows": 10,
+      "columns": [
+        "day",
+        "ethylene_ul_kg_h",
+        "hue",
+        "ethylene_model_ul_kg_h",
+        "hue_model",
+        "source",
+        "hue_unit",
+        "calibration_group"
+      ],
+      "status": "Current authorized Task 3 rerun; model-derived output, not additional experimental measurements"
+    },
+    {
+      "path": "data/synthetic/cherry_tomato_synthetic_scenario_envelope.csv",
+      "sha256": "b60e45a1e2fd58910651b431ba2effd85c37735971237dd3716a8c7ff2e55c44",
+      "rows": 91,
+      "columns": [
+        "day",
+        "ethylene_scenario_p5",
+        "ethylene_scenario_p50",
+        "ethylene_scenario_p95",
+        "hue_scenario_p5",
+        "hue_scenario_p50",
+        "hue_scenario_p95"
+      ],
+      "status": "Current authorized Task 3 rerun; model-derived output, not additional experimental measurements"
+    },
+    {
+      "path": "results/model/cherry_tomato_sensitivity_summary.csv",
+      "sha256": "cc3635c3c00d84ab71085b5378dc10897358ddd47ed4eee137f13a863ac8b303",
+      "rows": 10,
+      "columns": [
+        "parameter",
+        "output",
+        "median_absolute_relative_sensitivity"
+      ],
+      "status": "Current authorized Task 3 rerun; local designed sensitivity, not parameter confidence intervals"
+    }
+  ],
+  "note": "Original relocation entries retain their historical provenance. Task 3 adds current exports separately; review/ files remain historical and must not be pooled with current results."
+}

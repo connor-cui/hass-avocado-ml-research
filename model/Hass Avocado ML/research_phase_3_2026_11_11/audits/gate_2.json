@@ -1,0 +1,511 @@
+{
+  "passed": true,
+  "finished_local": "2026-11-11T22:52:14.001816-05:00",
+  "protocol_sha256": "37fc871cd55ad4506ddf2d3244c1ac45362e5d8662b0d94d494320ee94ac9996",
+  "fit_and_hidden_target_checks": 28,
+  "unchanged_copy_checks": 28,
+  "initialized_suffix_checks": 21,
+  "checks": [
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "M0",
+      "selected": "published"
+    },
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "M1",
+      "selected": 0.9413120722577693
+    },
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "M2",
+      "selected": "identity"
+    },
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "M3",
+      "selected": "identity"
+    },
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "N0",
+      "selected": 10.0
+    },
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "N1",
+      "selected": 10.0
+    },
+    {
+      "held": "T02",
+      "task": "protocol",
+      "model": "N2",
+      "selected": 10.0
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "M0",
+      "selected": "published"
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "M1",
+      "selected": 0.883973972673738
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "M2",
+      "selected": "identity"
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "M3",
+      "selected": "identity"
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "N0",
+      "selected": 10.0
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "N1",
+      "selected": 10.0
+    },
+    {
+      "held": "T02",
+      "task": "replay",
+      "model": "N2",
+      "selected": 10.0
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "M0",
+      "selected": "published"
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "M1",
+      "selected": 0.9213499371469798
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "M2",
+      "selected": "identity"
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "M3",
+      "selected": "identity"
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "N0",
+      "selected": 10.0
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "N1",
+      "selected": 10.0
+    },
+    {
+      "held": "T08",
+      "task": "protocol",
+      "model": "N2",
+      "selected": 10.0
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "M0",
+      "selected": "published"
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "M1",
+      "selected": 0.9022032635743461
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "M2",
+      "selected": "identity"
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "M3",
+      "selected": "identity"
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "N0",
+      "selected": 10.0
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "N1",
+      "selected": 10.0
+    },
+    {
+      "held": "T08",
+      "task": "replay",
+      "model": "N2",
+      "selected": 10.0
+    }
+  ],
+  "initialization": [
+    {
+      "held": "T02",
+      "model": "M0",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M0",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M1",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M1",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M2",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M2",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M3",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "M3",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "N0",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "N0",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "N1",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "N1",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "N2",
+      "window": 2.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f"
+      ],
+      "suffix_ids": [
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42",
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T02",
+      "model": "N2",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-bd67d75af38f",
+        "ECLN-8337e70e1b35",
+        "ECLN-51748685cc42"
+      ],
+      "suffix_ids": [
+        "ECLN-9fd0f707a321",
+        "ECLN-e22e933aadcd",
+        "ECLN-1eebee9bdd58"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "M0",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "M1",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "M2",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "M3",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "N0",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "N1",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    },
+    {
+      "held": "T08",
+      "model": "N2",
+      "window": 4.0,
+      "prefix_ids": [
+        "ECLN-d67f084ad72f"
+      ],
+      "suffix_ids": [
+        "ECLN-cc843a52e410",
+        "ECLN-bbc16de27ce0",
+        "ECLN-a2dc28cf4dc0",
+        "ECLN-817923e2ee94",
+        "ECLN-961e239f298c",
+        "ECLN-fd60320ca16d"
+      ]
+    }
+  ],
+  "source_hashes": {
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\freeze_protocol.py": "57172ba42c78ce0a9781a44c9decea563a0510b288f936e78784a4199efc99f7",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_common.py": "fda687f1623fd3060ed1179ef7dfe4226fb151c5a4de5a998e991bb95c07415b",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\phase3_methods.py": "cf79f50a9a1a42b177c5d471a5ef15c305821c9ef8b167ea7580adebc5cf9ba8",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\reproduce_baselines.py": "33f8d06f0d4c4c3f1b62f32da52b740bec5d8274f5e5b87641032f9b00b31f8c",
+    "D:\\Connor's_Drive\\Codex_Editing\\model\\Hass Avocado ML\\research_phase_3_2026_11_11\\src\\validate_methods.py": "10f57f2442749a8fede609a0b01df13e8a5dd9793150b3361684c1b8c824e58a"
+  },
+  "protected_files_unchanged": 8842,
+  "critique": "One prefix point identifies only a regularized scale under fixed model assumptions. Guards use reading tolerance, not biological confidence. Full replay remains retrospective."
+}

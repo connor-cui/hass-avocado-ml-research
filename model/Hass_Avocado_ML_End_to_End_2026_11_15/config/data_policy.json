@@ -1,0 +1,36 @@
+{
+  "description": "Admission rules for real Hass observations. Compatibility is decided by the experiment, not by whether numbers look similar.",
+  "primary_population": {
+    "study": "Gwanpua, Qian & East (2018) Postharvest Biol. Technol. 136:138-150, Figure 3",
+    "doi": "https://doi.org/10.1016/j.postharvbio.2017.10.002",
+    "harvest": "2017-01-09 NZ shared harvest",
+    "barrels": ["T02", "T03", "T05", "T06", "T08"],
+    "rows": 30,
+    "unit": "nmol/kg/s",
+    "target": "jar-assay ethylene efflux (not necessarily pure endogenous biosynthesis)",
+    "independent_biological_groups": 5,
+    "independent_harvests": 1
+  },
+  "expected_phase4_counts": {"A": 30, "B": 35, "C": 69, "D": 6},
+  "admission_required_criteria": "See ADMISSION_REQUIRED in src/hass_e2e/data_compatibility.py; every one must pass.",
+  "classes": {
+    "A": "Matched primary: development training and grouped evaluation",
+    "B": "Qualified: same harvest but missing/assumed forcing, censored inlet, air or 0.06 uL/L exposure, or different flow; exploratory only",
+    "C": "Out-of-domain: different studies/harvest pools, cold-storage histories, flow-through assays, unverified volume conventions",
+    "D": "Incompatible endpoints for the trajectory task",
+    "E": "Unverified future source leads; Candidate -> source review -> numerical review -> experimental compatibility -> accepted role"
+  },
+  "never": [
+    "Pool tomato measurements or tomato-generated outputs into Hass training",
+    "Infer individual-fruit observations from published means",
+    "Treat repeated time points in one barrel as independent groups",
+    "Invent gas-volume conversion conditions",
+    "Import historical synthetic CSV exports into training (regenerate inside each training partition)",
+    "Promote previously viewed outcomes to untouched confirmation"
+  ],
+  "external_roles": {
+    "development_fixture": "Known development observations; software test only",
+    "exploratory_external": "Previously inspected or qualified data; transfer evidence only",
+    "untouched_confirmation": "Independent harvest whose outcomes were not viewed before the exact model freeze"
+  }
+}

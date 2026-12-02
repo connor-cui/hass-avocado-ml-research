@@ -1,0 +1,1385 @@
+{
+  "protected_files_checked": 325,
+  "all_unchanged": true,
+  "checks": [
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\ethylene_modeling\\Gwanpua_2018_Hass_Ethylene_Model.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\other_references\\Li_Wang_2025_Michaelis_Constants.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\other_references\\Pleiss_2024_Enzyme_Kinetics.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Mehreen_2026_Data_Augmentation_Guide.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Wendering_Nikoloski_2026_Mechanistic_ML.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\experimental\\Ethylene_Data_Image_Data_Compilation.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_000.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_001.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_002.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_003.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_004.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_005.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_006.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_007.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_008.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_009.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_010.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_011.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_012.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_013.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_014.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_015.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_016.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_017.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_018.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_019.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_020.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_021.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_022.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_023.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_024.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_025.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_026.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_027.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_028.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_029.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_030.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_031.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_032.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_033.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_034.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_035.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_036.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_037.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_038.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_039.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_040.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_041.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_042.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_043.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_044.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_045.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_046.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_047.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_048.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_049.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_050.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_051.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_052.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_053.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_054.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_055.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_056.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_057.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_058.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_059.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_060.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_061.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_062.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_063.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_064.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_065.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_066.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_067.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_068.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_069.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_070.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_071.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_072.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_073.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_074.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_075.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_076.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_077.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_078.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_079.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_080.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_081.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_082.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_083.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_084.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_085.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_086.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_087.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_088.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_089.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_090.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_091.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_092.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_093.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_094.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_095.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_096.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_097.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_098.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_00_copy_099.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_000.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_001.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_002.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_003.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_004.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_005.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_006.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_007.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_008.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_009.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_010.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_011.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_012.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_013.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_014.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_015.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_016.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_017.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_018.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_019.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_020.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_021.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_022.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_023.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_024.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_025.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_026.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_027.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_028.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_029.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_030.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_031.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_032.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_033.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_034.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_035.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_036.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_037.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_038.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_039.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_040.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_041.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_042.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_043.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_044.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_045.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_046.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_047.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_048.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_049.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_050.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_051.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_052.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_053.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_054.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_055.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_056.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_057.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_058.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_059.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_060.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_061.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_062.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_063.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_064.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_065.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_066.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_067.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_068.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_069.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_070.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_071.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_072.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_073.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_074.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_075.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_076.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_077.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_078.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_079.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_080.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_081.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_082.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_083.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_084.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_085.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_086.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_087.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_088.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_089.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_090.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_091.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_092.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_093.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_094.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_095.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_096.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_097.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_098.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_05_copy_099.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_000.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_001.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_002.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_003.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_004.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_005.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_006.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_007.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_008.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_009.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_010.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_011.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_012.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_013.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_014.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_015.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_016.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_017.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_018.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_019.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_020.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_021.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_022.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_023.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_024.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_025.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_026.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_027.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_028.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_029.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_030.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_031.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_032.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_033.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_034.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_035.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_036.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_037.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_038.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_039.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_040.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_041.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_042.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_043.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_044.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_045.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_046.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_047.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_048.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_049.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_050.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_051.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_052.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_053.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_054.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_055.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_056.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_057.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_058.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_059.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_060.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_061.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_062.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_063.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_064.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_065.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_066.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_067.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_068.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_069.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_070.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_071.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_072.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_073.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_074.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_075.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_076.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_077.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_078.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_079.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_080.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_081.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_082.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_083.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_084.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_085.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_086.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_087.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_088.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_089.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_090.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_091.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_092.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_093.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_094.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_095.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_096.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_097.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_098.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\images\\augmented\\day_09_copy_099.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\synthetic\\review\\cherry_tomato_daily_synthetic.csv",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\synthetic\\review\\cherry_tomato_synthetic_scenario_envelope.csv",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_3.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_5.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_7.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\OneDrive\\Cherry_Tomato_Images\\Cherry_Tomato_9.png",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Transfer_Stuff_To_Connor_Computer\\ethylene model.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\ethylene_modeling\\Gwanpua_2018_Hass_Ethylene_Model.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\Downloads\\Synthetic Data Paper.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Wendering_Nikoloski_2026_Mechanistic_ML.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\Downloads\\The Complete Guide to Data Augmentation for Machine Learning - Ethylene.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\synthetic_data_methods\\Mehreen_2026_Data_Augmentation_Guide.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\Downloads\\Modeling Enzyme Kinetics_Current challenges and future prespectives.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\other_references\\Pleiss_2024_Enzyme_Kinetics.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\Downloads\\Deep_Learning Approach to Ethylene Kinetics.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\papers\\other_references\\Li_Wang_2025_Michaelis_Constants.pdf",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\cslha\\Downloads\\Ethylene Data - Image Data (3).pdf",
+      "unchanged": true
+    },
+    {
+      "path": "D:\\Connor's_Drive\\Codex_Editing\\data\\experimental\\Ethylene_Data_Image_Data_Compilation.pdf",
+      "unchanged": true
+    }
+  ],
+  "direct_dependency_versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "ipykernel": "6.29.5",
+    "opencv-python-headless": "4.11.0.86"
+  },
+  "project_policy_toml_valid": true,
+  "final_main_numeric_shape": [
+    27391,
+    9
+  ],
+  "final_main_max_absolute_difference": 0.0,
+  "study_status": "PASS: fresh source-matching five-fit / 60-recovery evaluation completed",
+  "training_fits": 5,
+  "recovery_runs": 60,
+  "recovery_successes": 60,
+  "historical_training_fit_numerics_identical": true,
+  "historical_recovery_numeric_fields_compared": 1140,
+  "historical_recovery_max_abs_difference": 0.0,
+  "evaluation_section_counts": {
+    "synthetic_recovery": 60,
+    "calibration": 4,
+    "anchored": 4,
+    "comparison": 4,
+    "forward": 2,
+    "external_validation": 1
+  },
+  "comparison_metrics": [
+    {
+      "evaluation": "anchored",
+      "method": "mechanistic",
+      "RMSE": 21.01624069236043,
+      "MAE": 17.582509924007883,
+      "completed": 4.0
+    },
+    {
+      "evaluation": "anchored",
+      "method": "straight-line baseline",
+      "RMSE": 20.967892121050223,
+      "MAE": 16.275,
+      "completed": 4.0
+    },
+    {
+      "evaluation": "forward",
+      "method": "mechanistic",
+      "RMSE": 23.884492786361832,
+      "MAE": 23.84845404962858,
+      "completed": 2.0
+    },
+    {
+      "evaluation": "forward",
+      "method": "straight-line baseline",
+      "RMSE": 26.767517628648346,
+      "MAE": 22.5,
+      "completed": 2.0
+    }
+  ],
+  "figures_reviewed": "Four current main plots, four fresh evaluation plots, seven method/reference embedded figures and actual-image mask diagnostic",
+  "final_tests": {
+    "total": 98,
+    "passed": 98,
+    "failed": 0,
+    "blocked": 0,
+    "skipped": 0,
+    "log": "results/model/code_audit/final_regression_verified.log"
+  },
+  "inventory_coverage": {
+    "source_config_discovered": 24,
+    "source_registry": 1,
+    "supplemental_metadata_and_documents": 8,
+    "manifest_entries": 33,
+    "missing": []
+  },
+  "end_utc": "2026-10-17T02:08:54.207335+00:00",
+  "elapsed_minutes": 68.09816666666667
+}
