@@ -1,0 +1,120 @@
+{
+  "note": "Post-hoc nested symbolic-law CV (terms chosen inside each outer fold). Not preregistered.",
+  "nested_cv_mae_per_fruit": 79.10490002102321,
+  "n_fruit_scored": 240,
+  "folds": {
+    "fold0": "no law reached R^2 >= 0.95",
+    "fold1": {
+      "threshold": 0.001,
+      "terms": [
+        "1",
+        "Esoft",
+        "Esoft^2",
+        "log10C2H4",
+        "fclim",
+        "tau",
+        "exp(-tau)",
+        "Esoft*tau"
+      ],
+      "r2_vs_fold_ude": 0.9932566683994951,
+      "law_coefficients_raw": [
+        -0.6988173127174377,
+        0.2581481337547302,
+        -1.5375113487243652,
+        -0.04070688784122467,
+        -1.1850395202636719,
+        0.7103027701377869,
+        -1.045983076095581,
+        0.5929182767868042
+      ],
+      "cv_mae": 85.63123541937937
+    },
+    "fold2": {
+      "threshold": 0.1,
+      "terms": [
+        "1",
+        "Esoft",
+        "Esoft^2",
+        "tau",
+        "exp(-tau)",
+        "Esoft*tau"
+      ],
+      "r2_vs_fold_ude": 0.9945187851443678,
+      "law_coefficients_raw": [
+        -0.7594044804573059,
+        -0.6561330556869507,
+        -1.3556427955627441,
+        0.6645888090133667,
+        -0.9115206003189087,
+        0.719637930393219
+      ],
+      "cv_mae": 69.73389163547091
+    },
+    "fold3": {
+      "threshold": 0.1,
+      "terms": [
+        "1",
+        "Esoft",
+        "Esoft^2",
+        "fclim",
+        "tau",
+        "exp(-tau)",
+        "Esoft*tau"
+      ],
+      "r2_vs_fold_ude": 0.9935336729853311,
+      "law_coefficients_raw": [
+        -0.6589279174804688,
+        -0.4728454649448395,
+        -1.2574577331542969,
+        -1.0013858079910278,
+        0.7603793740272522,
+        -0.9167130589485168,
+        0.7132737040519714
+      ],
+      "cv_mae": 81.93006456163195
+    },
+    "fold4": {
+      "threshold": 0.001,
+      "terms": [
+        "1",
+        "Esoft",
+        "Esoft^2",
+        "log10C2H4",
+        "fclim",
+        "tau",
+        "exp(-tau)",
+        "Esoft*tau"
+      ],
+      "r2_vs_fold_ude": 0.9946967357955404,
+      "law_coefficients_raw": [
+        -0.7782567739486694,
+        0.32748132944107056,
+        -1.8324412107467651,
+        -0.054447680711746216,
+        -1.3544371128082275,
+        0.7377780675888062,
+        -1.0769249200820923,
+        0.7004458904266357
+      ],
+      "cv_mae": 79.12440846761068
+    }
+  },
+  "term_frequency": {
+    "1": 4,
+    "Esoft": 4,
+    "Esoft^2": 4,
+    "log10C2H4": 2,
+    "fclim": 3,
+    "tau": 4,
+    "exp(-tau)": 4,
+    "Esoft*tau": 4
+  },
+  "identical_term_sets_across_folds": false,
+  "compare": {
+    "ude_cv": 80.44993794759114,
+    "law_cv_terms_from_full_data": 79.85056486341688,
+    "v2_gp": 78.8,
+    "v2_mechanism_rate_refit": 93.9,
+    "v2_mechanism_published": 105.6
+  }
+}
