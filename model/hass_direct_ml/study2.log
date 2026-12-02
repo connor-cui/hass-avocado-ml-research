@@ -1,0 +1,78 @@
+epoch 1: val NLL 3.924
+epoch 2: val NLL 3.593
+epoch 3: val NLL 3.507
+epoch 4: val NLL 3.379
+epoch 5: val NLL 3.326
+epoch 6: val NLL 3.309
+epoch 7: val NLL 3.295
+epoch 8: val NLL 3.286
+epoch 9: val NLL 3.262
+epoch 10: val NLL 3.223
+epoch 11: val NLL 3.253
+epoch 12: val NLL 3.269
+epoch 13: val NLL 3.223
+epoch 14: val NLL 3.182
+epoch 15: val NLL 3.212
+epoch 16: val NLL 3.200
+epoch 17: val NLL 3.232
+epoch 18: val NLL 3.199
+epoch 19: val NLL 3.167
+epoch 20: val NLL 3.146
+epoch 21: val NLL 3.148
+epoch 22: val NLL 3.140
+epoch 23: val NLL 3.140
+epoch 24: val NLL 3.161
+epoch 25: val NLL 3.121
+epoch 26: val NLL 3.093
+epoch 27: val NLL 3.114
+epoch 28: val NLL 3.105
+epoch 29: val NLL 3.093
+epoch 30: val NLL 3.125
+epoch 31: val NLL 3.111
+epoch 32: val NLL 3.065
+epoch 33: val NLL 3.103
+epoch 34: val NLL 3.139
+epoch 35: val NLL 3.129
+epoch 36: val NLL 3.081
+epoch 37: val NLL 3.114
+epoch 38: val NLL 3.088
+epoch 39: val NLL 3.082
+epoch 40: val NLL 3.113
+{
+ "sbc": {
+  "coverage": {
+   "0.5": [
+    0.487,
+    0.502,
+    0.545,
+    0.501
+   ],
+   "0.8": [
+    0.798,
+    0.809,
+    0.796,
+    0.787
+   ],
+   "0.95": [
+    0.931,
+    0.942,
+    0.945,
+    0.927
+   ]
+  },
+  "rank_chi2_10bins": [
+   6.24,
+   16.96,
+   22.12,
+   7.3
+  ],
+  "chi2_95pct_critical": 16.92
+ },
+ "success_criterion": {
+  "sbc_coverage_ok": true,
+  "mcmc_agreement_ok": false,
+  "success": false
+ },
+ "timing_ms_per_barrel_posterior": 1.2093305587768555
+}
+exit 0
