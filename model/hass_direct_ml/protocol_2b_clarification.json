@@ -1,0 +1,4 @@
+{
+  "date": "2026-12-02, after a smoke test on random weights and before Study 2b training",
+  "text": "protocol_2b.json says samples mapped through published + 3.05 tanh(u) lie inside the prior support. That is not exactly true: the transform bound is +/-3.05, while the prior support is +/-3, so draws can fall in the 3.00-3.05 band. The support check is reported both ways: fraction beyond +/-3 (prior support; expected small, not zero) and fraction beyond +/-3.05 (zero by construction). Model, data, criteria and all other settings are unchanged."
+}
