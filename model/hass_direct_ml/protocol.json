@@ -30,5 +30,15 @@
     "baselines": "shared-parameter least-squares refit on the training barrels (fair fold-refit baseline) and the published parameters (in-sample, optimistic, reported for context)",
     "success": "hierarchical LOBO MAE (nmol/kg/s, equal barrel weight) lower than the fold-refit baseline by >= 0.01 with the paired difference favouring the hierarchical model in a majority of barrels"
   },
-  "reporting": "One combined report with all three results (success or failure), deviations, and an independent adversarial review of each."
+  "reporting": "One combined report with all three results (success or failure), deviations, and an independent adversarial review of each.",
+  "clarifications_before_fitting": {
+    "study_2_and_3": [
+      "Barrels: the 10 with both an ethylene response series and an outlet-gas history: T01-T06, T08-T11 (T07 blocked, T12 no response).",
+      "Gas history: measured_trace where available, otherwise assumption_low; assumption_high reported as a sensitivity check.",
+      "Units: master ethylene (uL/kg/h) converted to nmol/kg/s at the storage temperature and 101,325 Pa (inverse of the master conversion).",
+      "Study 3 early-data forecasts: population-predictive draws importance-weighted by the exact-ODE likelihood of the held-out barrel first 2 readings.",
+      "Study 3 MCMC: adaptive Metropolis-within-Gibbs (per-barrel blocks, conjugate mu, random-walk log tau and log sigma), 4 chains, 20,000 iterations, 5,000 burn-in, using the emulator; R-hat reported.",
+      "Study 3 success criterion uses the design-only (population predictive) forecast, the like-for-like comparison with the shared fold-refit; the 2-reading forecast is secondary. Observation-noise prior sigma ~ HalfNormal(0.5). Emulator acceptance curves: peak efflux 0.01-2 nmol/kg/s."
+    ]
+  }
 }
