@@ -1,0 +1,21 @@
+{
+  "emulator": {
+    "rmse_all": 0.038032349199056625,
+    "rmse_realistic": 0.03811938688158989,
+    "n_test": 5000,
+    "n_realistic": 3857,
+    "passes": true,
+    "reused_saved_weights": true
+  },
+  "lobo_mean": {
+    "mae_hier_pop": 0.13778621494222715,
+    "mae_refit": 0.13233388715387648,
+    "mae_published": 0.15070899752443573,
+    "mae_hier_k2": 0.16847381220210178,
+    "mae_refit_after2": 0.13615429675279508
+  },
+  "rhat_max": 1.3472502033012441,
+  "hier_minus_refit": 0.0054523277883506555,
+  "barrels_hier_better": 4,
+  "success": false
+}

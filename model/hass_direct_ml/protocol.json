@@ -40,5 +40,12 @@
       "Study 3 MCMC: adaptive Metropolis-within-Gibbs (per-barrel blocks, conjugate mu, random-walk log tau and log sigma), 4 chains, 20,000 iterations, 5,000 burn-in, using the emulator; R-hat reported.",
       "Study 3 success criterion uses the design-only (population predictive) forecast, the like-for-like comparison with the shared fold-refit; the 2-reading forecast is secondary. Observation-noise prior sigma ~ HalfNormal(0.5). Emulator acceptance curves: peak efflux 0.01-2 nmol/kg/s."
     ]
-  }
+  },
+  "deviations": [
+    {
+      "date": "2026-12-02",
+      "type": "resource only (no scientific change)",
+      "text": "Studies 2 and 3 first runs crashed with MemoryError (about 0.6-1.3 GB of 15.4 GB RAM free; Study 3 started 10 torch workers). Rerun: Study 3 reloads the emulator weights already trained and saved by the crashed run (same seed, same code; test RMSE recomputed and reported), and runs LOBO folds with 2 workers instead of 10; Study 2 is rerun alone, unchanged. Models, data, folds, seeds, priors and success criteria are unchanged. This file's preregistered hash refers to protocol_as_hashed.json, which is not modified."
+    }
+  ]
 }

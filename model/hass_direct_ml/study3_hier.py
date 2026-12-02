@@ -30,7 +30,8 @@ class Emulator(torch.nn.Module):
         return self.f(torch.cat([theta - torch.as_tensor(B.PUBLISHED_THETA, dtype=torch.float32), onehot], -1))
 
 
-def train_emulator():
+def train_emulator(reuse=True):
+    """Train (or, after the 2 Dec resource-only rerun, reload the already-trained weights) and test."""
     torch.manual_seed(SEED)
     bank = np.load(B.HERE / "artifacts" / "simbank.npz")
     th, bi, y = bank["theta"], bank["barrel"], bank["logeff"]
@@ -38,6 +39,10 @@ def train_emulator():
     n = len(th)
     test = np.arange(n) < 5000
     em = Emulator()
+    if reuse and (OUT / "emulator.pt").exists():
+        em.load_state_dict(torch.load(OUT / "emulator.pt"))
+        em.eval()
+        return em, _test_report(em, th, bi, y, mask, test, reused=True)
     opt = torch.optim.Adam(em.parameters(), lr=1e-3)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, 60)
     T = torch.as_tensor(th)
@@ -54,6 +59,13 @@ def train_emulator():
             loss.backward()
             opt.step()
         sched.step()
+    torch.save(em.state_dict(), OUT / "emulator.pt")
+    return em, _test_report(em, th, bi, y, mask, test, reused=False)
+
+
+def _test_report(em, th, bi, y, mask, test, reused):
+    T = torch.as_tensor(th)
+    O = torch.as_tensor(np.eye(NB, dtype=np.float32)[bi])
     with torch.no_grad():
         te = np.flatnonzero(test)
         pred = em(T[te], O[te]).numpy()
@@ -62,9 +74,9 @@ def train_emulator():
     real = (peak >= 0.01) & (peak <= 2.0)
     err_real = (pred - np.nan_to_num(y[te]))[real][mask[te][real]]
     rep = dict(rmse_all=float(np.sqrt(np.mean(err ** 2))), rmse_realistic=float(np.sqrt(np.mean(err_real ** 2))),
-               n_test=int(len(te)), n_realistic=int(real.sum()), passes=bool(np.sqrt(np.mean(err_real ** 2)) < 0.05))
-    torch.save(em.state_dict(), OUT / "emulator.pt")
-    return em, rep
+               n_test=int(len(te)), n_realistic=int(real.sum()), passes=bool(np.sqrt(np.mean(err_real ** 2)) < 0.05),
+               reused_saved_weights=reused)
+    return rep
 
 
 def gibbs(em, obs, iters=20000, burn=5000, chains=4, seed=0, thin=10):
@@ -199,7 +211,10 @@ def main():
     OUT.mkdir(exist_ok=True)
     em, rep = train_emulator()
     print("emulator", rep, flush=True)
-    with ProcessPoolExecutor(max_workers=10) as ex:
+    del em                                           # workers reload the weights; free memory first
+    import gc, os
+    gc.collect()
+    with ProcessPoolExecutor(max_workers=int(os.environ.get("STUDY3_WORKERS", "2"))) as ex:
         folds = list(ex.map(lobo_fold, range(NB)))
     import pandas as pd
     df = pd.DataFrame(folds)
