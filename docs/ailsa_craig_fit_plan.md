@@ -117,3 +117,40 @@ no AC colour data, digitised literature data, structural post-peak limits).
 - No change to `model/ethylene_model_core.py` or the source notebooks.
 - Locked test sets are scored once, after the development choices are frozen.
 - `.venv` is broken; scripts run with the system Python 3.12 borrowing `.venv` packages; no installs.
+
+## Amendments (dated; earlier text above is left unchanged)
+
+AI-written amendments (Claude), recorded before any locked test is scored. They become binding
+only once the user reviews them and freezes them in the hashed tomato protocol.
+
+**2026-12-02, bug fixes (section A of `results/ailsa_craig_fit/method_critique.md`):** see
+`results/ailsa_craig_fit/bugfix_audit.md`.
+- CHY24-30H: its time origin is breaker (about 4 d after its MG harvest). It keeps the
+  breaker origin and is assigned to the breaker-start ("BR+") group for cold-start predictions,
+  rather than shifting time by +4 d. All other series were checked: each stage label matches its
+  time origin.
+
+**2026-12-03, partial section B:**
+- Fix 13, new baseline: a lab-weighted population mean curve on 25 C-equivalent days.
+  - Cold: the curve itself. Warm: the curve shifted in time and level to the first 2 points.
+  - Bandwidth h = 2 d is primary; h = 1 and h = 4 d are sensitivities only.
+  - The three values were tried in the critique after results were seen, so h = 2 d (the middle
+    value) is now fixed and is not tuned further.
+  - Code: `model/ailsa_craig/baseline_meancurve.py`.
+- Fix 14, repaired decision rule (`model/ailsa_craig/stage4_ml.py`):
+  - The criteria stay: gain >= 10% of the comparator, >= 6/8 labs improved, no lab worse than 3x
+    the margin, and the addition beats its control.
+  - The percentile lab bootstrap is replaced by a t(7) 95% interval (lower bound > 0) and an exact
+    sign-flip test.
+  - Holm adjustment is applied within each task's family of additions vs Gwanpua (ripe, tail,
+    stacking, KRR); the adjusted p must be < 0.05.
+  - One primary comparison per task, against the best baseline (warm: template; cold: mean
+    curve, h = 2 d). The candidate is chosen on the development folds, so it is labelled post hoc.
+  - The old-rule verdict is still reported alongside.
+- Fix 18: test set B is demoted to an "on-vine plausibility check (descriptive)".
+  - It is not validation and no claim rests on it.
+  - Breaker must be defined from development data before it is looked at.
+  - Report one value per lab, and flag 17-24 h sealed assays.
+  - Test B had no pass-2/pass-3 data verification (see `verification_scope_note.md`).
+- Still open (not done): fixes 15-17 and 19-30. Test A is to be scored once, by institution
+  cluster, after the tomato protocol is hashed and archived.
