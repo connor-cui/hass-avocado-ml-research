@@ -5,7 +5,7 @@
 Calibration: no tick marks drawn; y tick-label centres 594.5 (0), 506 (5), 418.5 (10),
 330 (15); x axis line at row 595 agrees with label 0.
 Bars: red colour mask (R>170, G<90, B<90) inside panel b; bar top = first row where >= 60 %
-of the bar width is red. Error bars: dark (<90 grey) pixels in the bar's centre column, followed
+of the bar width is red. Error bars: black pixels (red channel < 110) in the bar's centre column, followed
 up from the top (upper cap) and down inside the bar (lower cap).
 """
 import sys
@@ -39,7 +39,7 @@ for h, b in zip(hours, bars_c):
     ftop = top - float(frac[top - y0 - 1]) if top - y0 - 1 >= 0 else top
     val = ay * ftop + by
     cxi = int(round(cx))
-    colg = g[:, cxi - 1:cxi + 2].min(1)
+    colg = R[:, cxi - 1:cxi + 2].min(1)  # black whisker: low red channel (red bar and white are high)
     # upper whisker: from top-1 upwards while dark (<110) with gap <=2
     y, last, gap = top - 1, None, 0
     while y > y0 and gap <= 2:
@@ -52,7 +52,7 @@ for h, b in zip(hours, bars_c):
     # lower whisker inside red bar: dark pixels below top
     y, lastd, gap = top, None, 0
     while y < 594 and gap <= 2:
-        if colg[y] < 90:
+        if colg[y] < 110:
             lastd, gap = y, 0
         else:
             gap += 1

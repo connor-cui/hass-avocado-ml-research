@@ -1,0 +1,12 @@
+Parameters,Collinearity index
+Vmax + kdiff_ref + kclim_ref + Km_clim,31.04
+kdiff_ref + kclim_ref + Km_clim,30.74
+Vmax + kdiff_ref + Km_clim,29.87
+kdiff_ref + Km_clim,29.67
+Vmax + kdiff_ref + kclim_ref,14.26
+Vmax + kclim_ref + Km_clim,14.05
+Vmax + Km_clim,13.52
+Vmax + kdiff_ref,12.91
+kdiff_ref + kclim_ref,11.49
+kclim_ref + Km_clim,10.5
+Vmax + kclim_ref,9.12

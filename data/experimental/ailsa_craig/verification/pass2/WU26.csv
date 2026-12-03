@@ -1,0 +1,7 @@
+Series,Time (days),Ethylene (uL/kg/h),Error half-length,Notes
+"WU26 Fig2b CON (air, 25 C) WT grey bars",0,0.482,0.237,"bar x 303-309, top outline row 578; one-sided (upper) error bar; bar only ~3 px tall: low precision"
+"WU26 Fig2b CON (air, 25 C) WT grey bars",2,3.009,0.395,"bar x 341-347, top outline row 546; one-sided (upper) error bar"
+"WU26 Fig2b CON (air, 25 C) WT grey bars",4,4.43,1.027,"bar x 378-385, top outline row 528; one-sided (upper) error bar"
+"WU26 Fig2b CON (air, 25 C) WT grey bars",7,6.168,1.185,"bar x 416-423, top outline row 506; one-sided (upper) error bar"
+"WU26 Fig2b CON (air, 25 C) WT grey bars",10,3.088,0.395,"bar x 454-461, top outline row 545; one-sided (upper) error bar"
+"WU26 Fig2b CON (air, 25 C) WT grey bars",15,2.061,0.948,"bar x 492-499, top outline row 558; one-sided (upper) error bar"

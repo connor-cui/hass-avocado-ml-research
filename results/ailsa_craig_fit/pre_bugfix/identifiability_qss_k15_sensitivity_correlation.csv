@@ -1,0 +1,4 @@
+,Vmax,kclim_ref,Km_clim
+Vmax,1.0,0.991,-1.0
+kclim_ref,0.991,1.0,-0.99
+Km_clim,-1.0,-0.99,1.0

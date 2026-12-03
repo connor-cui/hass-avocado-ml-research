@@ -1,0 +1,6 @@
+,Cold log-RMSE,Cold log-RMSE,Warm log-RMSE,Warm log-RMSE,Cold MAPE %,Cold MAPE %,Warm MAPE %,Warm MAPE %
+,mean,median,mean,median,mean,median,mean,median
+Model,,,,,,,,
+Mechanistic,1.369,1.099,0.794,0.704,82.086,74.43,58.392,57.346
+Naive,0.883,0.917,1.323,1.049,64.432,62.447,68.829,75.007
+Template (shift+scale),0.953,0.914,0.562,0.559,67.143,54.369,39.065,35.965

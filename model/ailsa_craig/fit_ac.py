@@ -1,0 +1,326 @@
+"""Stage 3: penalised fit of the Gwanpua (2018) ethylene module to Ailsa Craig series.
+
+Design (docs/ailsa_craig_fit_plan.md):
+- shared: log Vmax, log kdiff_ref, log kclim_ref, log Km_clim (reference T 283 K, Ea fixed);
+- per series: logit f_clim,0 with a weak prior N(logit 0.24, 2.5^2);
+- per lab: log scale factor s with prior N(0, 0.6^2) and a soft sum-to-zero constraint;
+- data residual on log(y + 0.1), weighted 1/sqrt(n_series), sd = sqrt(sigma^2 + sd_dig^2) where
+  sd_dig is the Stage 1 digitisation floor (3% of value + extraction tolerance) on the log scale.
+
+Run:  python -I model/ailsa_craig/fit_ac.py fit --starts 60 --workers 5
+"""
+from __future__ import annotations
+
+import sys
+sys.path.insert(0, r"D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages")
+
+import argparse
+import json
+import time
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from scipy.optimize import least_squares
+from scipy.special import expit, logit
+from scipy.stats import qmc
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from model.ailsa_craig.simulate_ac import simulate_efflux  # noqa: E402
+
+DATA = ROOT / "data" / "experimental" / "ailsa_craig" / "Ailsa_Craig_Integrated.csv"
+OUT = ROOT / "results" / "ailsa_craig_fit"
+ETH, TEMP = "Ethylene (µL/kg/h)", "Temp (°C)"
+C_LOG = 0.1
+SHARED_ALL = ["Vmax", "kdiff_ref", "kclim_ref", "Km_clim", "Ea_clim", "p_ripe", "b_tail"]
+SHARED = SHARED_ALL[:4]
+LOG_LO = np.log([1e-3, 0.1, 0.01, 1e-7, 2.0e4, 1e-6, 0.3])
+LOG_HI = np.log([2.0, 100.0, 20.0, 0.05, 1.5e5, 1.0, 6.0])
+EXT_PARAM = {"ripe": "p_ripe", "tail": "b_tail"}   # labelled tomato extensions (not in Gwanpua 2018)
+EA_CLIM_DEFAULT = 59000.0
+
+
+def kdiff_ref_from_25c(k25):
+    """Reference (283 K) kdiff giving k25 at 25 C with the fixed Ea_diff."""
+    from model.ailsa_craig.simulate_ac import arrhenius, EA_DIFF
+    return k25 / arrhenius(1.0, EA_DIFF, 298.15)
+F0_PRIOR_MU, F0_PRIOR_SD = logit(0.24), 2.5
+LAB_SD, SUM_SD = 0.6, 0.05
+
+DEV_SERIES = ["YOK09-F5-WT-no1MCP", "SAL07-F2A-WT", "GAM20-F2A-MG", "GAM20-F2B-BR", "GAM20-F2C-EO",
+              "MA16-F1-MG1", "MA16-AF1-MG2", "MA16-AF1-MG3", "ITO21-F3C-WT", "LI20-F2B-AIR",
+              "WU26-F2B-CON", "CAN09-T1-MGH", "CAN09-T1-RRH"]
+TEST_A = ["BAR12-F4B-AC", "CHY24-F1F-30H", "GAR24-F4B-C", "WAN14-F5B-AC"]
+
+
+def lab_of(dataset_id: str) -> str:
+    return dataset_id.split("-")[0]
+
+
+# Stage 1 digitisation floor (bug fix 11, 2026-12-02): 3% of value plus max(point tolerance, 1% of the
+# series' full scale) in quadrature; doubled for line-only / hidden-marker / low-resolution series;
+# plus a time-axis term sigma_t*|dy/dt| where day placement is uncertain.
+DOUBLE_FLOOR = {"SAL07-F2A-WT", "BAR12-F4B-AC", "CHY24-F1F-30H", "CHY24-F1F-20H", "CHY24-F1F-15H"}
+TIME_SD = {"SAL07-F2A-WT": 0.5}
+
+
+def digitisation_sd(ds, t, y, tol):
+    fs = max(float(np.max(y)), 1e-9)                    # series full scale used as the axis proxy
+    sd = np.sqrt((0.03 * y) ** 2 + np.maximum(tol, 0.01 * fs) ** 2)
+    if ds in DOUBLE_FLOOR:
+        sd = 2.0 * sd
+    if ds in TIME_SD and len(t) > 1:
+        sd = np.sqrt(sd ** 2 + (TIME_SD[ds] * np.abs(np.gradient(y, t))) ** 2)
+    return sd
+
+
+def load_series(ids, default_temp=None):
+    d = pd.read_csv(DATA, encoding="utf-8-sig")
+    out = []
+    for ds in ids:
+        g = d[d["Dataset ID"] == ds].copy()
+        g["t"] = pd.to_numeric(g["Time (days)"], errors="coerce")
+        g["y"] = pd.to_numeric(g[ETH], errors="coerce")
+        g = g.dropna(subset=["t", "y"]).sort_values("t")
+        temp = pd.to_numeric(g[TEMP], errors="coerce").median()
+        if np.isnan(temp):
+            if default_temp is None:
+                raise ValueError(f"{ds} has no temperature")
+            temp = default_temp
+        tol = pd.to_numeric(g.get("Extraction tolerance"), errors="coerce").fillna(0).to_numpy()
+        y = g["y"].to_numpy()
+        sd_dig = digitisation_sd(ds, g["t"].to_numpy(), y, tol) / (y + C_LOG)
+        out.append({"id": ds, "lab": lab_of(ds), "t": g["t"].to_numpy(), "y": y, "temp": float(temp),
+                    "sd_dig": sd_dig})
+    return out
+
+
+class Problem:
+    """Parameter vector: [4 shared logs] + [n_series logit f0] + [n_lab log scale]."""
+
+    def __init__(self, series, sigma=0.3, fixed=None, c0_mode="phi0", free_ea=False, ext=None):
+        self.series = series
+        self.labs = sorted({s["lab"] for s in series})
+        self.lab_idx = [self.labs.index(s["lab"]) for s in series]
+        self.ns, self.nl = len(series), len(self.labs)
+        self.sigma = sigma
+        self.fixed = dict(fixed or {})     # e.g. {"kdiff_ref": 10.0}
+        self.c0_mode, self.free_ea, self.ext = c0_mode, free_ea, ext
+        names = list(SHARED) + (["Ea_clim"] if free_ea else []) + ([EXT_PARAM[ext]] if ext else [])
+        if not free_ea:
+            self.fixed.setdefault("Ea_clim", EA_CLIM_DEFAULT)
+        self.free_shared = [k for k in names if k not in self.fixed]
+
+    def options(self):
+        return {"fixed": self.fixed, "c0_mode": self.c0_mode, "free_ea": self.free_ea, "ext": self.ext}
+
+    # ---- packing -------------------------------------------------------------------------
+    def bounds(self):
+        lo = [LOG_LO[SHARED_ALL.index(k)] for k in self.free_shared] + [-8.0] * self.ns + [-3.0] * self.nl
+        hi = [LOG_HI[SHARED_ALL.index(k)] for k in self.free_shared] + [6.0] * self.ns + [3.0] * self.nl
+        return np.array(lo), np.array(hi)
+
+    def jac_sparsity(self):
+        """Rows = residuals, cols = parameters. f0_i touches only series i (and its prior);
+        a lab scale touches only that lab's series, its prior and the sum-to-zero row."""
+        k = len(self.free_shared)
+        n_data = [len(s["t"]) for s in self.series]
+        n_rows = sum(n_data) + self.ns + self.nl + 1
+        A = np.zeros((n_rows, k + self.ns + self.nl), dtype=int)
+        row = 0
+        for i, n in enumerate(n_data):
+            A[row:row + n, :k] = 1
+            A[row:row + n, k + i] = 1
+            A[row:row + n, k + self.ns + self.lab_idx[i]] = 1
+            row += n
+        for i in range(self.ns):
+            A[row + i, k + i] = 1
+        row += self.ns
+        for j in range(self.nl):
+            A[row + j, k + self.ns + j] = 1
+        row += self.nl
+        A[row, k + self.ns:] = 1
+        return A
+
+    def unpack(self, x):
+        k = len(self.free_shared)
+        shared = {}
+        for i, name in enumerate(self.free_shared):
+            shared[name] = float(np.exp(x[i]))
+        shared.update(self.fixed)
+        f0 = expit(x[k:k + self.ns])
+        s = x[k + self.ns:]
+        return shared, f0, s
+
+    # ---- model ---------------------------------------------------------------------------
+    def predict(self, shared, f0_i, s_lab, ser, times=None):
+        t = ser["t"] if times is None else times
+        y = simulate_efflux(t, shared["Vmax"], shared["kdiff_ref"], shared["kclim_ref"],
+                            shared["Km_clim"], float(f0_i), ser["temp"],
+                            ea_clim=shared.get("Ea_clim", EA_CLIM_DEFAULT), c0_mode=self.c0_mode,
+                            p_ripe=shared.get("p_ripe", 0.0), b_tail=shared.get("b_tail", 1.0))
+        return np.exp(s_lab) * y
+
+    def residuals(self, x):
+        shared, f0, s = self.unpack(x)
+        res = []
+        for i, ser in enumerate(self.series):
+            w = 1.0 / np.sqrt(len(ser["t"]))
+            sd = np.sqrt(self.sigma ** 2 + ser["sd_dig"] ** 2)
+            try:
+                yhat = self.predict(shared, f0[i], s[self.lab_idx[i]], ser)
+                r = (np.log(ser["y"] + C_LOG) - np.log(yhat + C_LOG)) / sd * w
+                if not np.all(np.isfinite(r)):
+                    raise RuntimeError
+            except (RuntimeError, ValueError):
+                r = np.full(len(ser["t"]), 50.0)
+            res.append(r)
+        k = len(self.free_shared)
+        res.append((x[k:k + self.ns] - F0_PRIOR_MU) / F0_PRIOR_SD)
+        res.append(s / LAB_SD)
+        res.append(np.atleast_1d(s.sum() / SUM_SD))
+        return np.concatenate(res)
+
+    def neg_loglik(self, x):
+        """Gaussian negative log-likelihood of the penalised objective (comparable across sigma)."""
+        r = self.residuals(x)
+        n_data = sum(len(s["t"]) for s in self.series)
+        logsd = 0.0
+        for ser in self.series:
+            w = 1.0 / np.sqrt(len(ser["t"]))
+            logsd += np.sum(np.log(np.sqrt(self.sigma ** 2 + ser["sd_dig"] ** 2) / w))
+        return float(0.5 * np.sum(r ** 2) + logsd + 0.5 * n_data * np.log(2 * np.pi))
+
+    def data_rmse_log(self, x):
+        shared, f0, s = self.unpack(x)
+        r = []
+        for i, ser in enumerate(self.series):
+            yhat = self.predict(shared, f0[i], s[self.lab_idx[i]], ser)
+            r.append(np.sqrt(np.mean((np.log(ser["y"] + C_LOG) - np.log(yhat + C_LOG)) ** 2)))
+        return np.array(r)
+
+
+def _one_start(args):
+    prob, x0, seed = args
+    lo, hi = prob.bounds()
+    t0 = time.time()
+    try:
+        r = least_squares(prob.residuals, np.clip(x0, lo + 1e-9, hi - 1e-9), bounds=(lo, hi),
+                          method="trf", x_scale="jac", max_nfev=300,
+                          jac_sparsity=prob.jac_sparsity(), tr_solver="lsmr")
+        return {"seed": seed, "cost": float(r.cost), "x": r.x.tolist(), "ok": bool(r.success),
+                "nfev": int(r.nfev), "secs": round(time.time() - t0, 1)}
+    except Exception as e:  # keep the multistart alive
+        return {"seed": seed, "cost": float("inf"), "x": list(x0), "ok": False, "error": str(e)}
+
+
+def starts(prob, n, seed=2026):
+    lo, hi = prob.bounds()
+    k = len(prob.free_shared)
+    u = qmc.LatinHypercube(d=k, seed=seed).random(n)
+    xs = []
+    rng = np.random.default_rng(seed)
+    for row in u:
+        x = np.empty(len(lo))
+        x[:k] = lo[:k] + row * (hi[:k] - lo[:k])
+        x[k:k + prob.ns] = rng.normal(F0_PRIOR_MU, 1.0, prob.ns)
+        x[k + prob.ns:] = 0.0
+        xs.append(x)
+    return xs
+
+
+def multistart(prob, n, workers, seed=2026, extra=None):
+    xs = starts(prob, n, seed)
+    n_extra = 0
+    if extra is not None:
+        xs = [np.asarray(e) for e in extra] + xs
+        n_extra = len(extra)
+    with ProcessPoolExecutor(max_workers=workers) as ex:
+        res = list(ex.map(_one_start, [(prob, x, i) for i, x in enumerate(xs)]))
+    for r in res:
+        r["random"] = r["seed"] >= n_extra            # False for re-used seeds from an earlier round
+        r["start_seed"] = seed
+    return sorted(res, key=lambda r: r["cost"])
+
+
+def refine_sigma(prob, x):
+    """Set sigma to the (data-weighted) residual RMS on the log scale at x."""
+    r = prob.data_rmse_log(x)
+    prob.sigma = float(max(0.05, np.sqrt(np.mean(r ** 2))))
+    return prob.sigma
+
+
+def fit_until_sigma_converges(prob, n_random, workers, seed=2026, extra=None, max_rounds=5, rtol=0.01):
+    """Bug fix 10: alternate (multistart fit | sigma update) until sigma changes by < rtol.
+    Bug fix 9: acceptance counts only the fresh random starts of the final round; failed starts dropped."""
+    history = []
+    res = multistart(prob, n_random, workers, seed=seed, extra=extra)
+    for rnd in range(max_rounds):
+        best = next(r for r in res if r.get("ok") or np.isfinite(r["cost"]))
+        old = prob.sigma
+        new = refine_sigma(prob, np.asarray(best["x"]))
+        history.append({"round": rnd, "sigma_used": old, "sigma_next": new, "best_cost": best["cost"]})
+        if abs(new - old) / old < rtol:
+            break
+        res = multistart(prob, max(10, n_random // 3), workers, seed=seed + 101 * (rnd + 1),
+                         extra=[r["x"] for r in res[:5]])
+    return res, history
+
+
+def summarise(prob, best):
+    shared, f0, s = prob.unpack(np.asarray(best["x"]))
+    return {"shared": shared,
+            "f0": dict(zip([s_["id"] for s_ in prob.series], np.round(f0, 4).tolist())),
+            "lab_scale": dict(zip(prob.labs, np.round(np.exp(s), 4).tolist())),
+            "sigma": prob.sigma, "cost": best["cost"],
+            "rmse_log_by_series": dict(zip([s_["id"] for s_ in prob.series],
+                                           np.round(prob.data_rmse_log(np.asarray(best["x"])), 4).tolist()))}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("mode", choices=["fit"])
+    ap.add_argument("--starts", type=int, default=60)
+    ap.add_argument("--workers", type=int, default=5)
+    ap.add_argument("--fix-kdiff", type=float, default=None, help="kdiff_ref at 283 K")
+    ap.add_argument("--kdiff25", type=float, default=None, help="fix kdiff to this value at 25 C (d-1)")
+    ap.add_argument("--c0", choices=["phi0", "qss"], default="phi0")
+    ap.add_argument("--free-ea", action="store_true", help="estimate Ea_clim instead of fixing 59 kJ/mol")
+    ap.add_argument("--ext", choices=["ripe", "tail"], default=None, help="labelled tomato extension")
+    ap.add_argument("--tag", default="dev_full")
+    a = ap.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    series = load_series(DEV_SERIES)
+    fixed = {}
+    if a.fix_kdiff:
+        fixed["kdiff_ref"] = a.fix_kdiff
+    if a.kdiff25:
+        fixed["kdiff_ref"] = float(kdiff_ref_from_25c(a.kdiff25))
+    prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode=a.c0, free_ea=a.free_ea, ext=a.ext)
+    t0 = time.time()
+    res, hist = fit_until_sigma_converges(prob, a.starts, a.workers)
+    # Final acceptance round at the converged sigma: fresh random starts only (plus the incumbent).
+    final = multistart(prob, a.starts, a.workers, seed=9001, extra=[res[0]["x"]])
+    final = [r for r in final if r.get("ok") or np.isfinite(r["cost"])]
+    best = final[0]
+    tol = 1e-3 * max(1.0, abs(best["cost"]))
+    rand = [r for r in final if r["random"]]
+    n_hit = sum(1 for r in rand if r["cost"] - best["cost"] <= tol)
+    summ = summarise(prob, best)
+    summ.update({"random_starts_final": len(rand), "random_starts_reaching_best": n_hit,
+                 "starts_reaching_best": n_hit, "sigma_history": hist,
+                 "neg_loglik": prob.neg_loglik(np.asarray(best["x"])),
+                 "fixed": prob.fixed, "options": prob.options(),
+                 "minutes": round((time.time() - t0) / 60, 1),
+                 "waterfall": [r["cost"] for r in final],
+                 "final_seed_block": 9001})
+    (OUT / f"fit_{a.tag}.json").write_text(json.dumps(summ, indent=2))
+    (OUT / f"fit_{a.tag}_best_x.json").write_text(json.dumps(best["x"]))
+    print(json.dumps({k: summ[k] for k in ["shared", "lab_scale", "sigma", "cost", "starts_reaching_best",
+                                           "minutes"]}, indent=1))
+
+
+if __name__ == "__main__":
+    main()

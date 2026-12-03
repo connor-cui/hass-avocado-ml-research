@@ -1,0 +1,13 @@
+Comparison,Parent mean,Child mean,Mean improvement,Required (10%),Bootstrap 95% CI,Labs improved,Worst lab change,Control mean,Beats control,Test-A direction,"Works (rule, dev only)"
+Warm: Extension ripe vs Gwanpua (current),0.77,0.635,0.135,0.077,-0.057 to 0.306,5/8,-0.405,,n/a,pending,False
+Warm: Extension tail vs Gwanpua (current),0.77,0.688,0.082,0.077,0.009 to 0.148,7/8,-0.121,,n/a,pending,True
+Warm: Gwanpua + stacking vs Gwanpua (current),0.77,0.536,0.233,0.077,0.063 to 0.431,6/8,-0.054,0.763,True,pending,True
+Warm: Gwanpua + residual KRR vs Gwanpua (current),0.77,0.606,0.164,0.077,-0.027 to 0.324,6/8,-0.328,0.735,True,pending,False
+Warm: Gwanpua (current) vs Naive,1.323,0.77,0.553,0.132,0.314 to 0.819,8/8,0.142,,n/a,pending,True
+Warm: Gwanpua (current) vs Template,0.562,0.77,-0.208,0.056,-0.484 to 0.019,3/8,-0.946,,n/a,pending,False
+Cold: Extension ripe vs Gwanpua (current),0.914,0.752,0.162,0.091,-0.015 to 0.344,7/8,-0.328,,n/a,pending,False
+Cold: Extension tail vs Gwanpua (current),0.914,0.929,-0.015,0.091,-0.065 to 0.033,4/8,-0.149,,n/a,pending,False
+Cold: Gwanpua + stacking vs Gwanpua (current),0.914,0.906,0.008,0.091,-0.155 to 0.110,6/8,-0.532,0.777,False,pending,False
+Cold: Gwanpua + residual KRR vs Gwanpua (current),0.914,0.832,0.082,0.091,0.014 to 0.154,5/8,-0.024,0.941,True,pending,False
+Cold: Gwanpua (current) vs Naive,0.883,0.914,-0.031,0.088,-0.166 to 0.116,3/8,-0.274,,n/a,pending,False
+Cold: Gwanpua (current) vs Template,0.953,0.914,0.039,0.095,-0.147 to 0.298,4/8,-0.205,,n/a,pending,False

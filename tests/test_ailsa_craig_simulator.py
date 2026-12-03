@@ -74,6 +74,35 @@ class Physics(unittest.TestCase):
         ys = ac.simulate_efflux(np.sort(t), 0.5, 10.0, 0.35, 0.016, 0.05, 25.0)
         np.testing.assert_allclose(y, ys[[2, 0, 1]])
 
+    def test_extensions_off_by_default_and_tail_is_slower(self):
+        t = np.linspace(0, 25, 101)
+        base = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, **self.P)
+        same = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, p_ripe=0.0, b_tail=1.0, **self.P)
+        np.testing.assert_allclose(base, same, rtol=0, atol=0)
+        ripe = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, p_ripe=0.05, **self.P)
+        tail = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, b_tail=2.5, **self.P)
+        # after the peak, both extensions keep more ethylene than the paper's symmetric peak
+        late = t > t[np.argmax(base)] + 4
+        self.assertTrue(np.all(ripe[late] / ripe.max() > base[late] / base.max()))
+        self.assertTrue(np.mean(tail[late] / tail.max()) > np.mean(base[late] / base.max()))
+
+    def test_qss_start_is_a_fixed_point_for_every_extension(self):
+        # Bug fix 2026-12-02: with p_ripe > 0 the old formula was not a fixed point of Eq. 2.
+        for p, b in [(0.0, 1.0), (0.002, 1.0), (0.05, 1.0), (0.0, 2.1), (0.01, 1.5)]:
+            for f in (0.12, 0.2, 0.4):
+                vmax, kd, kc, km = 0.1, 15.0, 0.6, 3.8e-4
+                c = ac.qss_c0(vmax, kd, kc, km, f, p, b)
+                self.assertGreaterEqual(c, 0.0)
+                dcdt, _ = ac.ethylene_rhs(0, [c, f], vmax, kd, kc, km, 0.0, p, b)
+                self.assertAlmostEqual(dcdt / max(kd * c, 1e-12), 0.0, places=9)
+
+    def test_take_off_threshold(self):
+        vmax, kd, kc, km = 0.1, 15.0, 0.6, 3.8e-4
+        fs = ac.take_off_threshold(vmax, kd, kc, km)
+        self.assertAlmostEqual(kc * fs * (1 - fs), kd * km / vmax, places=10)
+        self.assertEqual(ac.qss_c0(vmax, kd, kc, km, fs * 0.99), 0.0)
+        self.assertGreater(ac.qss_c0(vmax, kd, kc, km, fs * 1.01), 0.0)
+
     def test_rejects_bad_inputs(self):
         with self.assertRaises(ValueError):
             ac.simulate_efflux([0, 1], 0.5, 10, 0.35, 0.016, 1.2, 25)

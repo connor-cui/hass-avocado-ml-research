@@ -1,0 +1,24 @@
+﻿Paper,Dataset ID,Pass 2 series,Points pass 1,Matched,Median abs diff,Max abs diff,Max diff at day,Peak,Threshold,Points over threshold,Status,Pass 2 status
+YOK09,YOK09-F5-WT-no1MCP,"YOK09 Fig5 Wild-type, no 1-MCP (open circles)",12.0,11.0,0.009,0.018,7.0,6.62,0.331,0.0,OK,verified by blind re-digitisation
+SAL07,SAL07-F2A-WT,"SAL07 Fig2A AC (WT) dashed line, continuous trace",10.0,10.0,0.1,1.19,1.0,12.15,2.32,0.0,OK,verified by blind re-digitisation
+GAM20,GAM20-F2A-MG,GAM20 Fig2A filled circles,9.0,9.0,0.008,0.027,11.0,7.29,0.364,0.0,OK,verified by blind re-digitisation
+GAM20,GAM20-F2B-BR,GAM20 Fig2B filled circles,9.0,9.0,0.006,0.012,11.0,6.51,0.326,0.0,OK,verified by blind re-digitisation
+GAM20,GAM20-F2C-EO,GAM20 Fig2C filled circles,9.0,9.0,0.007,0.011,17.0,7.09,0.355,0.0,OK,verified by blind re-digitisation
+MA16,MA16-AF1-MG2,"MA16 Fig1 Control (MG1, filled circles)",10.0,10.0,3.339,6.713,4.0,8.75,0.437,9.0,NOT RE-DIGITISABLE (vector-exact),"not re-digitisable blind (vector-only supplement, no renderer); pass-1 values are exact vector coordinates and match the text staging ranges"
+MA16,MA16-AF1-MG3,"MA16 Fig1 Control (MG1, filled circles)",10.0,10.0,3.327,7.913,3.0,8.65,0.433,10.0,NOT RE-DIGITISABLE (vector-exact),"not re-digitisable blind (vector-only supplement, no renderer); pass-1 values are exact vector coordinates and match the text staging ranges"
+MA16,MA16-F1-MG1,"MA16 Fig1 Control (MG1, filled circles)",12.0,12.0,0.021,0.141,8.0,5.58,0.279,0.0,OK,verified by blind re-digitisation
+ITO21,ITO21-F3C-WT,"ITO21 Fig3C RIN/RIN (WT, open triangles)",7.0,7.0,0.003,0.005,6.0,5.06,0.253,0.0,OK,verified by blind re-digitisation
+LI20,LI20-F2A-STAGE,,,,,,,,,,NO MATCHING PASS 2 SERIES,NO MATCHING PASS 2 SERIES
+LI20,LI20-F2B-AIR,"LI20 Fig2b WT (air, red bars)",6.0,6.0,0.049,0.08,3.0,5.05,0.252,0.0,OK,verified by blind re-digitisation
+WU26,WU26-F1F-WT,,,,,,,,,,NO MATCHING PASS 2 SERIES,NO MATCHING PASS 2 SERIES
+WU26,WU26-F2B-CON,"WU26 Fig2b CON (air, 25 C) WT grey bars",6.0,6.0,0.079,0.082,7.0,6.25,0.312,0.0,OK,verified by blind re-digitisation
+CAN09,CAN09-T1-MGH,CAN09 Table I AC H MG,3.0,3.0,0.0,0.0,1.0,2.39,0.15,0.0,OK,verified by blind re-digitisation
+CAN09,CAN09-T1-MGW,CAN09 Table I AC W MG,3.0,3.0,0.0,0.0,1.0,5.54,0.277,0.0,OK,verified by blind re-digitisation
+CAN09,CAN09-T1-RRH,CAN09 Table I AC H RR,3.0,3.0,0.0,0.0,1.0,13.51,0.676,0.0,OK,verified by blind re-digitisation
+CAN09,CAN09-T1-RRW,CAN09 Table I AC W RR,3.0,3.0,0.0,0.0,1.0,11.05,0.553,0.0,OK,verified by blind re-digitisation
+BAR12,BAR12-F4B-AC,BAR12 Fig4B AC detached MG,10.0,10.0,0.02,0.08,3.0,18.51,0.926,0.0,OK,verified by blind re-digitisation
+CHY24,CHY24-F1F-15H,CHY24 Fig1F AC 15H,4.0,4.0,0.02,0.02,5.0,4.64,0.26,0.0,OK,verified by blind re-digitisation
+CHY24,CHY24-F1F-20H,CHY24 Fig1F AC 20H,4.0,4.0,0.01,0.03,5.0,4.09,0.26,0.0,OK,verified by blind re-digitisation
+CHY24,CHY24-F1F-30H,CHY24 Fig1F AC 30H,4.0,4.0,0.085,0.11,15.0,8.38,0.419,0.0,OK,verified by blind re-digitisation
+GAR24,GAR24-F4B-C,GAR24 Fig4B AC control (C),4.0,4.0,0.005,0.01,3.0,6.92,0.346,0.0,OK,verified by blind re-digitisation
+WAN14,WAN14-F5B-AC,WAN14 Fig5B AC,6.0,6.0,0.005,0.04,3.0,6.21,0.31,0.0,OK,verified by blind re-digitisation

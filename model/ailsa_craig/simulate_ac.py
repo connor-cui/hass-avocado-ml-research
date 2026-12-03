@@ -15,7 +15,7 @@ uL kg-1 h-1 (gas volume at the assay temperature, 101325 Pa).
 from __future__ import annotations
 
 import numpy as np
-from scipy.integrate import solve_ivp
+from scipy.integrate import odeint
 
 R = 8.314            # J mol-1 K-1, as in the paper and the frozen core
 P_ATM = 101325.0     # Pa
@@ -33,12 +33,43 @@ def arrhenius(kref, ea, temp_k):
     return kref * np.exp(-(ea / R) * (1.0 / temp_k - 1.0 / T_REF))
 
 
-def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0):
-    """Gwanpua 2018 Eq. 1 (climacteric state) and Eq. 2 (endogenous ethylene mass balance)."""
+def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tail=1.0):
+    """Gwanpua 2018 Eq. 1 (climacteric state) and Eq. 2 (endogenous ethylene mass balance).
+
+    Labelled tomato extensions (both OFF by default, so defaults reproduce the paper exactly):
+      p_ripe (mol m-3 d-1): sustained ethylene production by ripe tissue, + p_ripe * f in Eq. 2;
+      b_tail (-): Eq. 1 uses (1 - f)**b_tail; b_tail > 1 slows the approach to f = 1 (slower decline).
+    """
     c, f = y
-    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f)          # Eq. 1
-    dcdt = vmax * dfdt - kdiff * (c - c_out)                    # Eq. 2
+    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+    dcdt = vmax * dfdt + p_ripe * f - kdiff * (c - c_out)       # Eq. 2 (p_ripe = 0 in the paper)
     return [dcdt, dfdt]
+
+
+def qss_c0(vmax, kdiff, kclim, km_clim, f, p_ripe=0.0, b_tail=1.0):
+    """Exact positive fixed point of Eq. 2 (dC/dt = 0) at climacteric state f.
+
+    kdiff*C*(Km + C) = Vmax*kclim*g*C + P*f*(Km + C), with g = f(1-f)^b, is the quadratic
+    kdiff*C^2 + B*C - P*f*Km = 0 with B = kdiff*Km - Vmax*kclim*g - P*f. Its non-negative root is
+    returned; with P = 0 this equals max(Vmax*kclim*g/kdiff - Km, 0) (the earlier formula).
+    """
+    g = f * (1.0 - f) ** b_tail
+    b = kdiff * km_clim - vmax * kclim * g - p_ripe * f
+    disc = b * b + 4.0 * kdiff * p_ripe * f * km_clim
+    return (-b + np.sqrt(disc)) / (2.0 * kdiff)
+
+
+def take_off_threshold(vmax, kdiff, kclim, km_clim, b_tail=1.0):
+    """Smallest f at which the autocatalytic loop can start (P = 0, b = 1):
+    kclim*f(1-f) = kdiff*Km/Vmax  ->  f* = (1 - sqrt(1 - 4*theta/kclim)) / 2, theta = kdiff*Km/Vmax.
+    Returns nan if no f in (0, 1) satisfies it (the loop can never start)."""
+    if b_tail != 1.0:
+        grid = np.linspace(1e-6, 1 - 1e-6, 200001)
+        ok = vmax * kclim * grid * (1 - grid) ** b_tail > kdiff * km_clim
+        return float(grid[ok][0]) if ok.any() else float("nan")
+    theta = kdiff * km_clim / vmax
+    disc = 1.0 - 4.0 * theta / kclim
+    return float((1.0 - np.sqrt(disc)) / 2.0) if disc > 0 else float("nan")
 
 
 def efflux_nmol(c, kdiff, rho):
@@ -53,11 +84,16 @@ def nmol_s_to_ul_h(phi, temp_k):
 
 def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
                     rho=RHO_TOMATO, phi0=PHI0_NMOL, ea_diff=EA_DIFF, ea_clim=EA_CLIM,
-                    assay_temp_c=None, return_states=False):
+                    assay_temp_c=None, return_states=False, c0_mode="phi0", p_ripe=0.0, b_tail=1.0):
     """Simulate ethylene efflux (uL kg-1 h-1) at `times` (days, >= 0) for one series.
 
     vmax, kdiff_ref, kclim_ref are reference-temperature (283 K) values as in the paper;
     Vmax has no temperature dependence (EaC2H4 = 0 in the paper).
+
+    c0_mode: "phi0" (paper: initial ethylene from a small initial efflux phi0) or "qss"
+    (tomato choice: internal ethylene starts at the non-trivial fixed point of Eq. 2 for the
+    starting climacteric state, C0 = Vmax*kclim*f0(1-f0)/kdiff - Km, floored at the phi0 value;
+    justified because tomato exchanges ethylene within hours, so C is near balance at harvest).
     """
     times = np.asarray(times, dtype=float)
     if times.ndim != 1 or times.size == 0 or not np.all(np.isfinite(times)) or times.min() < 0:
@@ -72,15 +108,25 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
     kclim = arrhenius(kclim_ref, ea_clim, temp_k)
     vmax_t = arrhenius(vmax, EA_VMAX, temp_k)
     c0 = phi0 * 86400.0 * rho / (kdiff * 1e9)                   # inverse of Eq. 4 (paper Fig. 1)
+    if c0_mode == "qss":
+        c0 = max(c0, qss_c0(vmax_t, kdiff, kclim, km_clim, f0, p_ripe, b_tail))
+    elif c0_mode != "phi0":
+        raise ValueError("c0_mode must be 'phi0' or 'qss'")
     order = np.argsort(times)
     t_sorted = times[order]
-    t_end = max(t_sorted[-1], 1e-9)
-    sol = solve_ivp(ethylene_rhs, (0.0, t_end), [c0, f0], t_eval=np.unique(np.r_[0.0, t_sorted]),
-                    args=(vmax_t, kdiff, kclim, km_clim), method="LSODA", rtol=RTOL, atol=ATOL)
-    if not sol.success:
-        raise RuntimeError(f"ODE solver failed: {sol.message}")
-    c_at = np.interp(t_sorted, sol.t, sol.y[0])
-    f_at = np.interp(t_sorted, sol.t, sol.y[1])
+    grid = np.unique(np.r_[0.0, t_sorted])
+    if grid.size == 1:
+        sol_y = np.array([[c0], [f0]])
+    else:
+        # Fortran LSODA (same method as the frozen core's solve_ivp "LSODA"), far less overhead.
+        y, info = odeint(ethylene_rhs, [c0, f0], grid,
+                         args=(vmax_t, kdiff, kclim, km_clim, 0.0, p_ripe, b_tail),
+                         tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
+        if info.get("message") != "Integration successful.":
+            raise RuntimeError(f"ODE solver failed: {info.get('message')}")
+        sol_y = y.T
+    c_at = np.interp(t_sorted, grid, sol_y[0])
+    f_at = np.interp(t_sorted, grid, sol_y[1])
     if np.any(c_at < -1e-10) or np.any(f_at < -1e-9) or np.any(f_at > 1 + 1e-9):
         raise RuntimeError("non-physical trajectory")
     out = np.empty_like(times)
