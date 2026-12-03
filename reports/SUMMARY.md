@@ -1,4 +1,4 @@
-# Hass avocado ML research: summary (2 Dec 2026, updated after the semi-Markov and H1 reviews)
+# Hass avocado ML research: summary (2 Dec 2026, updated after the direct-ML studies)
 
 This is the one-page entry point. Every analysis below was planned in advance, validated on groups kept apart from training, and independently reviewed. Corrections from review are applied, and each report keeps its errata. Tomato work from earlier in the project is in `model/ml_calibration/` and is outside the current Hass focus.
 
@@ -33,12 +33,22 @@ This is the one-page entry point. Every analysis below was planned in advance, v
    - Observed 10 °C ÷ 20 °C colour-change ratio: 2.94 [2.73, 3.10], inside the frozen interval 2.71–6.65.
    - A one-day shift of the time origin falsifies it (2.55). The dataset paper does not define day 0, so this is not a clean confirmation.
 
+7. **ML placed directly inside the Gwanpua model: amortised simulation-based inference works (exploratory).**
+   - Report: [`model/hass_direct_ml`](../model/hass_direct_ml/README.md). Each study was preregistered and hashed, and the outcomes are reported whatever they were.
+   - **Study 2b (met).** A bounded mixture-density neural posterior estimator returns the Gwanpua ethylene parameters for a Hass barrel in 8 ms, against 14–17 minutes for exact MCMC. It is calibrated on 1,000 held-out simulations, with the coverage and rank tests passing. Its medians fall within 0.25 of exact MCMC on the two barrels checked.
+     - It is a follow-up designed after the Gaussian version (Study 2) failed its check.
+   - **Study 1 (met, as non-inferiority).** A neural softening-rate term inside the Gwanpua firmness equation reaches 80.4 Hz cross-validated error on Cranfield fruit. That matches black-box ML (GP 78.8) and beats the mechanism (93.9). It is the best model on Chile (143.1).
+     - It fails on an unseen ethylene treatment (226.7).
+     - Its symbolic law is not identifiable.
+   - **Study 3 (not met).** A neural emulator plus hierarchical Bayes did not beat one shared refit across held-out barrels (0.138 vs 0.132 nmol/kg/s).
+
 ## Withdrawn after review
 
 - "The mechanism transfers better than ML" (Cranfield v1: 300 fruit were counted as 900).
 - "Labels alone lose to photos, so deep learning is needed" (a lookup table beats the image CNN at 20 °C and room temperature).
 - "Matches Gwanpua's climacteric 59 kJ/mol" (circular comparison).
 - "First per-fruit model that beats the strongest baseline" (semi-Markov): only 20 °C → 10 °C passes, and that is a population lag effect, not per-fruit forecasting.
+- "The UDE recovers a readable softening law" (two Cranfield treatments share identical inputs; the law's terms change from fold to fold).
 
 ## Data assembled
 
