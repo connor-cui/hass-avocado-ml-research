@@ -36,18 +36,45 @@ C = 0.1
 RNG = np.random.default_rng(2026)
 
 
+TAG = "qss_k15_lw"            # fix 20 (2026-12-04): parent refitted with per-lab weights
+PARENT = "Mechanistic v2"     # fixes 1, 15, 16: gap-pooled f0, empirical warm prior, f0-averaged cold
+BLEND_W = 0.25                # fix 26: fixed weight on Gwanpua in the template blend
+KRR_LS = (0.5, 1.0, 2.0, 4.0, 8.0)
+KRR_LAM = (0.3, 1.0, 3.0, 10.0, 30.0)
+
+
 def load_points(tag):
     p = pd.read_csv(OUT / f"lolo_{tag}_points.csv")
     return p
 
 
-def lab_scores(df, col, warm=True):
-    """Per-lab mean of per-series log-RMSE for prediction column `col`."""
-    d = df[df["Index"] >= 2] if warm else df
-    d = d.dropna(subset=[col])
-    s = (d.assign(e=(np.log(d["y"] + C) - np.log(d[col].clip(lower=0) + C)) ** 2)
-         .groupby(["Held-out lab", "Series"])["e"].mean().pow(0.5))
+def _err(d, col, c=C):
+    return (np.log(d["y"] + c) - np.log(d[col].clip(lower=0) + c)) ** 2
+
+
+def lab_scores(df, col, warm=True, start=None, c=C, how="series"):
+    """Per-lab error for prediction column `col` (log(y + c) RMSE).
+    how = "series" (primary): series RMSE, then mean over the lab's series.
+          "points": RMSE pooled over all the lab's scored points (fix 20 sensitivity).
+    start: first scored index (warm k=2 -> 2, warm k=3 -> 3, cold -> 0)."""
+    start = (2 if warm else 0) if start is None else start
+    d = df[df["Index"] >= start].dropna(subset=[col])
+    d = d.assign(e=_err(d, col, c))
+    if how == "points":
+        return d.groupby("Held-out lab")["e"].mean().pow(0.5)
+    s = d.groupby(["Held-out lab", "Series"])["e"].mean().pow(0.5)
     return s.groupby("Held-out lab").mean()
+
+
+def series_weighted(df, col, warm=True, start=None):
+    """Fix 20 sensitivity: mean over series of series RMSE, ignoring labs."""
+    start = (2 if warm else 0) if start is None else start
+    d = df[df["Index"] >= start].dropna(subset=[col])
+    return float(d.assign(e=_err(d, col)).groupby("Series")["e"].mean().pow(0.5).mean())
+
+
+def n_scored(df, col, start):
+    return df[df["Index"] >= start].dropna(subset=[col]).groupby("Held-out lab").size()
 
 
 # ------------------------------------------------------------------------------------------ additions
@@ -72,6 +99,37 @@ def stack(mech, tmpl, kind):
         weights[lab] = best_w
         out.append(te)
     return pd.concat(out), weights
+
+
+def fixed_blend(mech, partner, kind, w=BLEND_W, col_partner=None):
+    """Fix 26: log-space blend w*Gwanpua + (1-w)*partner with w fixed a priori (no second-level fit)."""
+    col = f"{kind} pred"
+    m = mech.set_index(["Held-out lab", "Series", "Index"])
+    t = partner.set_index(["Held-out lab", "Series", "Index"])[col_partner or col].rename("partner")
+    d = m.join(t).reset_index()
+    d["pred"] = np.exp(w * np.log(d[col].clip(lower=0) + C) + (1 - w) * np.log(d["partner"].clip(lower=0) + C)) - C
+    return d
+
+
+def recalibrate(mech, kind, how):
+    """Fix 25 competitors to KRR, trained on the other labs only: "bias" adds the mean training residual;
+    "linear" regresses observed on predicted log level over training points and applies the line."""
+    col = f"{kind} pred"
+    d = mech.dropna(subset=[col]).copy()
+    out = []
+    for lab in d["Held-out lab"].unique():
+        tr = d[d["Held-out lab"] != lab]
+        tr = tr[tr["Index"] >= 2] if kind == "Warm" else tr
+        zp, zo = np.log(tr[col].clip(lower=0) + C), np.log(tr["y"] + C)
+        te = d[d["Held-out lab"] == lab].copy()
+        zt = np.log(te[col].clip(lower=0) + C)
+        if how == "bias":
+            te["pred"] = np.exp(zt + (zo - zp).mean()) - C
+        else:
+            b1, b0 = np.polyfit(zp, zo, 1)
+            te["pred"] = np.exp(b0 + b1 * zt) - C
+        out.append(te)
+    return pd.concat(out)
 
 
 def _rbf(a, b, ls):
@@ -121,7 +179,8 @@ def krr(mech, kind, shuffle=False, seed=11):
     col = f"{kind} pred"
     d = mech.dropna(subset=[col]).copy()
     rng = np.random.default_rng(seed)               # own RNG, independent of the bootstrap
-    grid = [(ls, lam) for ls in (0.5, 1.0, 2.0) for lam in (1.0, 3.0, 10.0, 30.0)]
+    # Fix 25 (2026-12-04): wider grid (length scale to 8, ridge down to 0.3); boundary hits are reported.
+    grid = [(ls, lam) for ls in KRR_LS for lam in KRR_LAM]
     out, chosen = [], {}
     for lab in d["Held-out lab"].unique():
         tr = d[d["Held-out lab"] != lab]
@@ -207,63 +266,116 @@ def finalise(rows, family):
     return rows
 
 
+def lab_mean_metric(df, col):
+    """Series mean of a per-point metric (e.g. CRPS), then lab mean."""
+    d = df.dropna(subset=[col])
+    return d.groupby(["Held-out lab", "Series"])[col].mean().groupby("Held-out lab").mean()
+
+
 def main():
-    base = load_points("qss_k15")
-    mech = base[base["Model"] == "Mechanistic"].copy()
-    tmpl = base[base["Model"] == "Template (shift+scale)"].copy()
-    naive = base[base["Model"] == "Naive"].copy()
+    base = load_points(TAG)
+    by = {m: base[base["Model"] == m].copy() for m in base["Model"].unique()}
+    mech, tmpl, naive = by[PARENT], by["Template (shift+scale)"], by["Naive"]
     mc_all = pd.read_csv(OUT / "lolo_meancurve_points.csv")
-    all_rows, extra = [], {}
+    for m in mc_all["Model"].unique():
+        by[m] = mc_all[mc_all["Model"] == m].copy()
+    exts = {}
+    for name, tag in [("Extension ripe", "qss_k15_ripe_lw"), ("Extension tail", "qss_k15_tail_lw"),
+                      ("Variant Ea free", "qss_k15_ea_lw")]:
+        f = OUT / f"lolo_{tag}_points.csv"
+        if f.exists():
+            e = load_points(tag)
+            exts[name] = e[e["Model"] == PARENT].copy()
+    all_rows, extra, metric_rows = [], {}, []
     for kind in ["Warm", "Cold"]:
         col = f"{kind} pred"
         w_ = kind == "Warm"
-        sc = {"Gwanpua (current)": lab_scores(mech, col, w_),
-              "Template": lab_scores(tmpl, col, w_),
-              "Naive": lab_scores(naive, col, w_)}
-        for m in sorted(mc_all["Model"].unique()):
-            sc[m] = lab_scores(mc_all[mc_all["Model"] == m], col, w_)
-        for ext in ["qss_k15_ripe", "qss_k15_tail"]:
-            f = OUT / f"lolo_{ext}_points.csv"
-            if f.exists():
-                e = load_points(ext)
-                sc[f"Extension {ext.split('_')[-1]}"] = lab_scores(e[e["Model"] == "Mechanistic"], col, w_)
-        st, w = stack(mech, tmpl, kind)
-        sc["Gwanpua + stacking"] = lab_scores(st, "pred", w_)
-        # Bug fix 4: control for stacking = the same blending procedure with an uninformative partner.
-        stn, _ = stack(mech, naive, kind)
-        sc["Control: stacking with naive"] = lab_scores(stn, "pred", w_)
+        frames = {"Gwanpua v2 (parent)": mech, "Gwanpua original warm prior / median cold": by["Mechanistic"],
+                  "Template": tmpl, "Naive": naive,
+                  **{m: by[m] for m in sorted(mc_all["Model"].unique())}, **exts}
+        if w_:
+            for m in ["Mechanistic v2 [prior SD x0.5]", "Mechanistic v2 [prior SD x2]",
+                      "Template [prior SD x0.5]", "Template [prior SD x2]"]:
+                frames[m + " [sensitivity]"] = by[m]
+        frames[f"Template + {int(BLEND_W * 100)}% Gwanpua blend"] = fixed_blend(mech, tmpl, kind)
+        frames[f"Control: template + {int(BLEND_W * 100)}% naive blend"] = fixed_blend(naive, tmpl, kind)
+        st, wts = stack(mech, tmpl, kind)
+        frames["Blend, weight chosen by nested LOLO [sensitivity]"] = st
+        frames["Gwanpua + bias recalibration"] = recalibrate(mech, kind, "bias")
+        frames["Gwanpua + linear recalibration"] = recalibrate(mech, kind, "linear")
         kr, ch = krr(mech, kind)
-        sc["Gwanpua + residual KRR"] = lab_scores(kr, "pred", w_)
+        frames["Gwanpua + residual KRR"] = kr
         krs, _ = krr(mech, kind, shuffle=True)
-        sc["Control: KRR lab-block shuffled"] = lab_scores(krs, "pred", w_)
-        extra[kind] = {"stack_weights_on_mechanistic": w, "krr_choices": {k: list(v) for k, v in ch.items()}}
+        frames["Control: KRR lab-block shuffled"] = krs
+        pcol = {k: ("pred" if "pred" in v.columns else col) for k, v in frames.items()}
+        sc = {k: lab_scores(v, pcol[k], w_) for k, v in frames.items()}
+        boundary = {lab: bool(v[0] in (KRR_LS[0], KRR_LS[-1]) or v[1] in (KRR_LAM[0], KRR_LAM[-1]))
+                    for lab, v in ch.items()}
+        extra[kind] = {"nested_blend_weights_on_gwanpua": wts, "krr_choices": {k: list(v) for k, v in ch.items()},
+                       "krr_boundary_hits": f"{sum(boundary.values())}/{len(boundary)}"}
         table = pd.DataFrame(sc)
         table.round(3).to_csv(OUT / f"stage4_{kind.lower()}_per_lab.csv")
         print(f"\n{kind} start: per-lab log-RMSE\n", table.round(3).to_string())
         print(table.mean().round(3).to_string())
-        parent = sc["Gwanpua (current)"]
-        controls = {"Gwanpua + stacking": sc["Control: stacking with naive"],
+        # Secondary metrics (fixes 16 and 20); descriptive, not used for decisions.
+        start = 2 if w_ else 0
+        for k, v in frames.items():
+            if "[sensitivity]" in k and "Mean curve" not in k:
+                continue
+            r = {"Task": kind, "Model": k, "Primary (per-lab, series RMSE)": sc[k].mean(),
+                 "Points pooled per lab": lab_scores(v, pcol[k], w_, how="points").mean(),
+                 "Series-weighted": series_weighted(v, pcol[k], w_)}
+            for c in (0.01, 0.03, 0.3, 1.0):
+                r[f"c = {c:g}"] = lab_scores(v, pcol[k], w_, c=c).mean()
+            if w_ and "Warm3 pred" in v.columns and pcol[k] == col:
+                r["Warm k=3 (score points 4+)"] = lab_scores(v, "Warm3 pred", start=3).mean()
+            if not w_ and "Cold CRPS" in v.columns and v["Cold CRPS"].notna().any():
+                r["Cold CRPS (log)"] = lab_mean_metric(v, "Cold CRPS").mean()
+                pit = v["Cold PIT"].dropna()
+                r["50% coverage"] = float(((pit >= 0.25) & (pit <= 0.75)).mean())
+                r["90% coverage"] = float(((pit >= 0.05) & (pit <= 0.95)).mean())
+            metric_rows.append(r)
+        ns = n_scored(mech, col, start)
+        extra[kind]["labs_with_fewer_than_3_scored_points"] = {k: int(v) for k, v in ns[ns < 3].items()}
+        parent = sc["Gwanpua v2 (parent)"]
+        blend = f"Template + {int(BLEND_W * 100)}% Gwanpua blend"
+        controls = {blend: sc[f"Control: template + {int(BLEND_W * 100)}% naive blend"],
                     "Gwanpua + residual KRR": sc["Control: KRR lab-block shuffled"]}
-        additions = ["Extension ripe", "Extension tail", "Gwanpua + stacking", "Gwanpua + residual KRR"]
-        additions = [a for a in additions if a in sc]
-        rows = [decide(parent, sc[a], f"{kind}: {a} vs Gwanpua (current)", control=controls.get(a))
-                for a in additions]
+        additions = [a for a in ["Extension ripe", "Extension tail", "Variant Ea free", blend,
+                                 "Gwanpua + residual KRR"] if a in sc]
+        rows = [decide(parent, sc[a], f"{kind}: {a} vs Gwanpua v2", control=controls.get(a)) for a in additions]
         family = list(range(len(rows)))                      # Holm family: the additions vs the parent
-        # Fix 14: one PRIMARY comparison per task, against the best baseline for that task
-        # (warm: template; cold: mean curve h = 2 d). The candidate is the lowest-error model among the
-        # current Gwanpua model and its additions (selected on these dev folds, so labelled post hoc).
-        best_base = "Template" if kind == "Warm" else "Mean curve (h=2 d)"
-        cands = ["Gwanpua (current)"] + additions
+        rows.append(decide(sc["Gwanpua + linear recalibration"], sc["Gwanpua + residual KRR"],
+                           f"{kind}: residual KRR vs linear recalibration (fix 25)"))
+        rows.append(decide(sc["Gwanpua original warm prior / median cold"], parent,
+                           f"{kind}: Gwanpua v2 vs original Gwanpua (fixes 15/16, descriptive)"))
+        # Fix 14: one PRIMARY comparison per task against the best baseline (warm: template; cold: mean curve
+        # h = 2 d). Candidate = lowest-error model among Gwanpua v2 and its additions (post hoc).
+        best_base = "Template" if w_ else "Mean curve (h=2 d)"
+        cands = ["Gwanpua v2 (parent)"] + additions
         best = min(cands, key=lambda k: sc[k].mean())
         rows.append(decide(sc[best_base], sc[best], f"{kind} PRIMARY: {best} vs {best_base} (candidate chosen post hoc)"))
         for b in ["Naive", "Template", "Mean curve (h=2 d)"]:
-            rows.append(decide(sc[b], parent, f"{kind}: Gwanpua (current) vs {b}"))
+            rows.append(decide(sc[b], parent, f"{kind}: Gwanpua v2 vs {b}"))
         all_rows += finalise(rows, family)
     dec = pd.DataFrame(all_rows).drop(columns=["_core", "_t_lo"])
     dec.to_csv(OUT / "stage4_decisions.csv", index=False)
+    met = pd.DataFrame(metric_rows)
+    met.round(3).to_csv(OUT / "stage4_secondary_metrics.csv", index=False)
+    # Peak metrics (cold), from the per-series score tables.
+    sc_rows = pd.read_csv(OUT / f"lolo_{TAG}_predictions_scores.csv")
+    sc_rows = pd.concat([sc_rows, pd.read_csv(OUT / "lolo_meancurve_scores.csv")], ignore_index=True)
+    pk = sc_rows.dropna(subset=["Peak-day error (t25 d)"])
+    pk = pk[pk["Obs peak interior"].astype(bool)]
+    peak = pk.assign(abs_err=pk["Peak-day error (t25 d)"].abs()).groupby(["Model", "Held-out lab"])[
+        ["abs_err", "Log peak ratio"]].mean().groupby("Model").mean().round(3)
+    peak.columns = ["Mean |peak-day error| (t25 d)", "Mean log peak ratio"]
+    peak.to_csv(OUT / "stage4_peak_metrics.csv")
     (OUT / "stage4_details.json").write_text(json.dumps(extra, indent=1, default=str))
     pd.set_option("display.width", 300)
     print("\n", dec.to_string(index=False))
+    print("\n", met.round(3).to_string(index=False))
+    print("\n", peak.to_string())
 
 
 if __name__ == "__main__":

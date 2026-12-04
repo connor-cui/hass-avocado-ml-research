@@ -28,6 +28,7 @@ from scipy.optimize import least_squares
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from model.ailsa_craig import fit_ac as F  # noqa: E402
+from model.ailsa_craig import evaluate_ac as E  # noqa: E402
 
 C = F.C_LOG
 PRIMARY_H = 2.0
@@ -72,25 +73,36 @@ def warm(m, ser, k_fit=2):
 
 
 def main():
+    """2026-12-04 additions (fixes 15/16): a k = 3 warm start, cold CRPS/PIT under a Gaussian on the log
+    scale whose SD is the curve's lab-weighted residual RMS on the training labs, and peak metrics."""
     series = F.load_series(F.DEV_SERIES)
     labs = sorted({s["lab"] for s in series})
-    pts = []
+    pts, rows = [], []
     for held in labs:
         train = [s for s in series if s["lab"] != held]
         test = [s for s in series if s["lab"] == held]
         for h in (PRIMARY_H, *SENS_H):
             m = build_curve(train, h)
+            sd_ = E.labw_rms(train, [np.exp(m(t25(s_))) - C for s_ in train])
             name = f"Mean curve (h={h:g} d)" + ("" if h == PRIMARY_H else " [sensitivity]")
             for ser in test:
                 cold = np.exp(m(t25(ser))) - C
                 w = warm(m, ser) if len(ser["y"]) >= 3 else None
+                w3 = warm(m, ser, k_fit=3) if len(ser["y"]) >= 4 else None
+                tt = np.linspace(0, ser["t"].max() + 2.0, 300)
+                rows.append({"Held-out lab": held, "Series": ser["id"], "Model": name, "Pred SD (log)": sd_,
+                             **E.peak_metrics(ser, lambda u: np.exp(m(t25({**ser, "t": u}))) - C, tt)})
                 for j in range(len(ser["y"])):
+                    cr, pit = E.crps_pit(np.log(ser["y"][j] + C), np.log(cold[j] + C), sd_, 1.0)
                     pts.append({"Held-out lab": held, "Series": ser["id"], "Model": name, "Index": j,
                                 "t": float(ser["t"][j]), "Temp": ser["temp"], "y": float(ser["y"][j]),
                                 "Cold pred": float(cold[j]),
-                                "Warm pred": float(w[j]) if w is not None else np.nan})
+                                "Warm pred": float(w[j]) if w is not None else np.nan,
+                                "Warm3 pred": float(w3[j]) if w3 is not None else np.nan,
+                                "Cold CRPS": cr, "Cold PIT": pit})
     df = pd.DataFrame(pts)
     df.to_csv(F.OUT / "lolo_meancurve_points.csv", index=False)
+    pd.DataFrame(rows).to_csv(F.OUT / "lolo_meancurve_scores.csv", index=False)
     print(df.groupby("Model").size())
 
 

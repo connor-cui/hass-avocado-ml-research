@@ -100,7 +100,8 @@ def load_series(ids, default_temp=None):
 class Problem:
     """Parameter vector: [4 shared logs] + [n_series logit f0] + [n_lab log scale]."""
 
-    def __init__(self, series, sigma=0.3, fixed=None, c0_mode="phi0", free_ea=False, ext=None):
+    def __init__(self, series, sigma=0.3, fixed=None, c0_mode="phi0", free_ea=False, ext=None,
+                 weighting="series"):
         self.series = series
         self.labs = sorted({s["lab"] for s in series})
         self.lab_idx = [self.labs.index(s["lab"]) for s in series]
@@ -108,13 +109,26 @@ class Problem:
         self.sigma = sigma
         self.fixed = dict(fixed or {})     # e.g. {"kdiff_ref": 10.0}
         self.c0_mode, self.free_ea, self.ext = c0_mode, free_ea, ext
+        # Data weights (critique fix 20, 2026-12-04). "series": every series has total weight 1
+        # (w = 1/sqrt(n), the original design). "lab": every lab has equal total weight, shared equally
+        # by its series and then its points, which matches the per-lab scoring unit. Both give a total
+        # weight of n_series, so the priors keep the same overall strength.
+        self.weighting = weighting
+        per_lab = {lab: sum(1 for s in series if s["lab"] == lab) for lab in self.labs}
+        if weighting == "series":
+            self.w = [1.0 / np.sqrt(len(s["t"])) for s in series]
+        elif weighting == "lab":
+            self.w = [np.sqrt((self.ns / self.nl) / (per_lab[s["lab"]] * len(s["t"]))) for s in series]
+        else:
+            raise ValueError(weighting)
         names = list(SHARED) + (["Ea_clim"] if free_ea else []) + ([EXT_PARAM[ext]] if ext else [])
         if not free_ea:
             self.fixed.setdefault("Ea_clim", EA_CLIM_DEFAULT)
         self.free_shared = [k for k in names if k not in self.fixed]
 
     def options(self):
-        return {"fixed": self.fixed, "c0_mode": self.c0_mode, "free_ea": self.free_ea, "ext": self.ext}
+        return {"fixed": self.fixed, "c0_mode": self.c0_mode, "free_ea": self.free_ea, "ext": self.ext,
+                "weighting": self.weighting}
 
     # ---- packing -------------------------------------------------------------------------
     def bounds(self):
@@ -167,7 +181,7 @@ class Problem:
         shared, f0, s = self.unpack(x)
         res = []
         for i, ser in enumerate(self.series):
-            w = 1.0 / np.sqrt(len(ser["t"]))
+            w = self.w[i]
             sd = np.sqrt(self.sigma ** 2 + ser["sd_dig"] ** 2)
             try:
                 yhat = self.predict(shared, f0[i], s[self.lab_idx[i]], ser)
@@ -188,8 +202,8 @@ class Problem:
         r = self.residuals(x)
         n_data = sum(len(s["t"]) for s in self.series)
         logsd = 0.0
-        for ser in self.series:
-            w = 1.0 / np.sqrt(len(ser["t"]))
+        for i, ser in enumerate(self.series):
+            w = self.w[i]
             logsd += np.sum(np.log(np.sqrt(self.sigma ** 2 + ser["sd_dig"] ** 2) / w))
         return float(0.5 * np.sum(r ** 2) + logsd + 0.5 * n_data * np.log(2 * np.pi))
 
@@ -289,6 +303,8 @@ def main():
     ap.add_argument("--c0", choices=["phi0", "qss"], default="phi0")
     ap.add_argument("--free-ea", action="store_true", help="estimate Ea_clim instead of fixing 59 kJ/mol")
     ap.add_argument("--ext", choices=["ripe", "tail"], default=None, help="labelled tomato extension")
+    ap.add_argument("--weighting", choices=["series", "lab"], default="series",
+                    help="data weights: per series (original) or per lab then series (fix 20)")
     ap.add_argument("--tag", default="dev_full")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -298,7 +314,8 @@ def main():
         fixed["kdiff_ref"] = a.fix_kdiff
     if a.kdiff25:
         fixed["kdiff_ref"] = float(kdiff_ref_from_25c(a.kdiff25))
-    prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode=a.c0, free_ea=a.free_ea, ext=a.ext)
+    prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode=a.c0, free_ea=a.free_ea, ext=a.ext,
+                   weighting=a.weighting)
     t0 = time.time()
     res, hist = fit_until_sigma_converges(prob, a.starts, a.workers)
     # Final acceptance round at the converged sigma: fresh random starts only (plus the incumbent).

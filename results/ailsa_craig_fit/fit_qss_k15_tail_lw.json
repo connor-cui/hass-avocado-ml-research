@@ -1,0 +1,15 @@
+{
+ "options_only": true,
+ "sigma": 0.3,
+ "options": {
+  "fixed": {
+   "kdiff_ref": 9.951453295824564,
+   "Ea_clim": 59000.0
+  },
+  "c0_mode": "qss",
+  "free_ea": false,
+  "ext": "tail",
+  "weighting": "lab"
+ },
+ "note": "2026-12-04: options for the per-lab-weighted LOLO (fix 20); no full-data fit stored here"
+}

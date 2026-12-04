@@ -22,6 +22,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import least_squares
 from scipy.special import expit, logit
+from scipy.stats import norm
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
@@ -61,7 +62,7 @@ def load_best(tag="dev_full"):
 def problem_from_meta(series, meta):
     o = meta.get("options") or {"fixed": meta.get("fixed") or {}, "c0_mode": "phi0", "free_ea": False}
     return F.Problem(series, sigma=meta["sigma"], fixed=o["fixed"], c0_mode=o["c0_mode"], free_ea=o["free_ea"],
-                     ext=o.get("ext"))
+                     ext=o.get("ext"), weighting=o.get("weighting", "series"))
 
 
 def prob_from_fit(tag="dev_full"):
@@ -94,6 +95,34 @@ def ident(tag="dev_full"):
         OUT / f"identifiability_{tag}_sensitivity_correlation.csv")
     print(out.to_string(index=False))
     print(pd.DataFrame(corr, index=p.free_shared, columns=p.free_shared).round(3))
+    # Critique fix 21 (2026-12-04): collinearity on the full data Jacobian, including the lab log scales
+    # (data rows only, so the sum-to-zero anchor and priors are excluded on purpose: this shows what the
+    # data alone can separate).
+    ncol = len(x)
+    Sf = np.empty((n_data, ncol))
+    for j in range(ncol):
+        xp = x.copy(); xp[j] += eps
+        Sf[:, j] = (p.residuals(xp)[:n_data] - base) / eps
+    norms = np.linalg.norm(Sf, axis=0)
+    Sfn = Sf / np.where(norms > 0, norms, 1.0)
+    scale_cols = list(range(k + p.ns, ncol))
+    full = []
+    for r in range(1, k + 1):
+        for combo in itertools.combinations(range(k), r):
+            cols = list(combo) + scale_cols
+            ev = np.linalg.eigvalsh(Sfn[:, cols].T @ Sfn[:, cols])
+            full.append({"Parameters": " + ".join(p.free_shared[c] for c in combo) + " + all lab scales",
+                         "Collinearity index": round(float(1 / np.sqrt(max(ev.min(), 1e-300))), 1)})
+    fdf = pd.DataFrame(full).sort_values("Collinearity index", ascending=False)
+    fdf.to_csv(OUT / f"identifiability_{tag}_collinearity_with_lab_scales.csv", index=False)
+    print(fdf.to_string(index=False))
+    shared, _, _ = p.unpack(x)
+    der = derived(shared)
+    pd.DataFrame([{"Quantity": k_, "Value": v} for k_, v in
+                  {**{f"{n_} (given kdiff = 15 d-1 at 25 C)" if n_ == "Km_clim" else n_: shared[n_]
+                      for n_ in p.free_shared}, **der}.items()]).to_csv(
+        OUT / f"identifiability_{tag}_identified_quantities.csv", index=False)
+    print(der)
 
 
 # ---------------------------------------------------------------------- profile likelihood
@@ -126,7 +155,8 @@ def _profile_side(args):
     for i in range(1, 31):
         val = float(np.exp(x[j] + direction * step * i))
         fixed = dict(p.fixed); fixed[name] = val
-        q = F.Problem(p.series, sigma=p.sigma, fixed=fixed, c0_mode=p.c0_mode, free_ea=p.free_ea, ext=p.ext)
+        q = F.Problem(p.series, sigma=p.sigma, fixed=fixed, c0_mode=p.c0_mode, free_ea=p.free_ea, ext=p.ext,
+                      weighting=p.weighting)
         r = _fit_fixed(q, prev_x)
         retried = False
         if r.cost < prev_cost - 0.05 or r.cost > prev_cost + 25:
@@ -277,14 +307,15 @@ def mech_cold(prob, shared, gap_by_stage, ser):
     return prob.predict(shared, f0, 0.0, ser)
 
 
-def templ_warm(tp, ser, k_fit=2):
+def templ_warm(tp, ser, k_fit=2, sd_mult=1.0):
     t = ser["t"] * 2 ** ((ser["temp"] - 25) / 10)
     y = ser["y"]
     mu0 = np.median(list(tp["mu"].values())); a0 = np.median(list(tp["loga"].values()))
 
     def res(q):
         yh = template(t[:k_fit], q[0], np.exp(q[1]), tp["sr"], tp["sf"], tp["b"])
-        return np.r_[(np.log(y[:k_fit] + C) - np.log(yh + C)) / 0.3, (q[0] - mu0) / 5.0, (q[1] - a0) / 1.0]
+        return np.r_[(np.log(y[:k_fit] + C) - np.log(yh + C)) / 0.3, (q[0] - mu0) / (5.0 * sd_mult),
+                     (q[1] - a0) / (1.0 * sd_mult)]
     r = least_squares(res, [mu0, a0])
     return template(t, r.x[0], np.exp(r.x[1]), tp["sr"], tp["sf"], tp["b"])
 
@@ -294,6 +325,102 @@ def templ_cold(tp, ser, train_ids):
     grp = [i for i in train_ids if STAGE.get(i) == STAGE.get(ser["id"])] or train_ids
     mu = np.median([tp["mu"][i] for i in grp]); a = np.median([tp["loga"][i] for i in grp])
     return template(t, mu, np.exp(a), tp["sr"], tp["sf"], tp["b"])
+
+
+# ---------------------------------------------------------------------- fixes 15 and 16 (2026-12-04)
+def gap_groups(train, gaps):
+    """Training-fold gaps (logit f0 - logit f*(T)) per start-stage group, with lab-equal weights.
+    A group is used only with >= 3 training series from >= 2 labs; otherwise "all" is used."""
+    out = {}
+    for g in ["all", "MG", "lateMG", "BR+"]:
+        idx = [i for i, s in enumerate(train) if g == "all" or STAGE.get(s["id"]) == g]
+        labs = [train[i]["lab"] for i in idx]
+        if len(idx) < 3 or len(set(labs)) < 2:
+            continue
+        w = np.array([1.0 / labs.count(lab) for lab in labs])
+        out[g] = (np.array([gaps[i] for i in idx]), w / w.sum())
+    return out
+
+
+def pick_group(groups, sid):
+    return groups.get(STAGE.get(sid), groups["all"])
+
+
+def weighted_mean_sd(v, w, floor=0.5):
+    m = float(np.sum(w * v))
+    return m, float(max(floor, np.sqrt(np.sum(w * (v - m) ** 2))))
+
+
+def mech_warm_emp(prob, shared, ser, mu, sd, k_fit=2, sd_mult=1.0):
+    """Fix 15: warm start with an empirical prior. f0 is parameterised as its gap above the take-off
+    threshold at the series' temperature; the gap prior N(mu, sd) comes from the training fold (by stage,
+    lab-weighted). The gap stays >= 0.02 (fix 5). The lab-scale prior is unchanged. sd_mult scales
+    both prior SDs (sensitivity x0.5 / x2)."""
+    t, y = ser["t"], ser["y"]
+    yf = y[:k_fit]
+    lf = _logit_floor(prob, shared, ser["temp"], eps=0.0)
+    lf = lf if lf > -8 else 0.0
+    g_hi = max(6.0 - lf, 0.1)
+
+    def res(q):
+        try:
+            yh = prob.predict(shared, float(expit(lf + q[0])), q[1], ser, times=t[:k_fit])
+        except (RuntimeError, ValueError):
+            return np.full(k_fit + 2, 50.0)
+        return np.r_[(np.log(yf + C) - np.log(yh + C)) / prob.sigma,
+                     (q[0] - mu) / (sd * sd_mult), q[1] / (F.LAB_SD * sd_mult)]
+    best = None
+    for g0 in sorted({0.05, mu, mu + 1.0, mu + 2.5}):
+        g0 = float(np.clip(g0, 0.03, g_hi - 0.01))
+        r = least_squares(res, [g0, 0.0], bounds=([0.02, -3], [g_hi, 3]))
+        if best is None or r.cost < best.cost:
+            best = r
+    return prob.predict(shared, float(expit(lf + best.x[0])), best.x[1], ser)
+
+
+def mech_cold_components(prob, shared, gv, ser, times=None):
+    """Fix 16: one cold prediction per training gap in the series' stage group (gap kept >= 0.05)."""
+    lf = _logit_floor(prob, shared, ser["temp"], eps=0.0)
+    out = []
+    for g in gv:
+        f0 = float(expit(lf + max(g, 0.05))) if lf > -8 else float(expit(g))
+        out.append(prob.predict(shared, f0, 0.0, ser, times=times))
+    return np.array(out)                          # (n_gaps, n_times)
+
+
+def _A(m, s):
+    z = m / s
+    return 2 * s * norm.pdf(z) + m * (2 * norm.cdf(z) - 1)
+
+
+def crps_pit(z, mus, sds, w):
+    """CRPS and PIT of observation z under a Gaussian mixture (log scale; Grimit et al. 2006 form)."""
+    mus, sds, w = np.atleast_1d(mus), np.atleast_1d(sds), np.atleast_1d(w)
+    t1 = np.sum(w * _A(z - mus, sds))
+    dm = mus[:, None] - mus[None, :]
+    ds = np.sqrt(sds[:, None] ** 2 + sds[None, :] ** 2)
+    t2 = 0.5 * np.sum(w[:, None] * w[None, :] * _A(dm, ds))
+    return float(t1 - t2), float(np.sum(w * norm.cdf((z - mus) / sds)))
+
+
+def labw_rms(train, preds):
+    """Lab-weighted RMS of log errors: series MSE -> lab mean -> mean over labs -> sqrt."""
+    per = {}
+    for s, yh in zip(train, preds):
+        per.setdefault(s["lab"], []).append(np.mean((np.log(s["y"] + C) - np.log(np.clip(yh, 0, None) + C)) ** 2))
+    return float(np.sqrt(np.mean([np.mean(v) for v in per.values()])))
+
+
+def peak_metrics(ser, f_dense, tt):
+    """Peak-day error in 25 C-equivalent days and log peak-height ratio (observed peak from the data)."""
+    y = ser["y"]
+    j = int(np.argmax(y))
+    yd = f_dense(tt)
+    tp = float(tt[int(np.argmax(yd))])
+    q = 2 ** ((ser["temp"] - 25) / 10)
+    return {"Obs peak interior": bool(0 < j < len(y) - 1),
+            "Peak-day error (t25 d)": (tp - float(ser["t"][j])) * q,
+            "Log peak ratio": float(np.log((yd.max() + C) / (y.max() + C)))}
 
 
 def score(y, yh, start=0):
@@ -336,34 +463,88 @@ def _lolo_fold(args):
         v = [gaps[i] for i, ser in enumerate(train) if STAGE.get(ser["id"]) == g]
         if v:
             f0_by[g] = float(np.median(v))
+    groups = gap_groups(train, gaps)
     fold_f0 = {ser["id"]: {"f0": float(f0[i]), "gap": gaps[i], "temp": ser["temp"],
                            "f_star": f_star(prob, shared, ser["temp"])} for i, ser in enumerate(train)}
     fold_scale = dict(zip(prob.labs, np.exp(s).tolist()))
     tp = fit_template(train)
-    pooled = np.mean(np.concatenate([np.log(s_["y"] + C) for s_ in train]))
+    train_ids = [s_["id"] for s_ in train]
+    pooled_v = np.concatenate([np.log(s_["y"] + C) for s_ in train])
+    pooled = np.mean(pooled_v)
+    # Predictive spreads on the log scale for CRPS / PIT (fix 16), all from the training fold only:
+    # plug-in models use their own lab-weighted cold residual RMS on the training series; the f0 mixture
+    # uses the fit sigma plus the between-lab scale variance (its f0 spread is explicit).
+    sd_mech = labw_rms(train, [mech_cold(prob, shared, f0_by, s_) for s_ in train])
+    sd_tmpl = labw_rms(train, [templ_cold(tp, s_, train_ids) for s_ in train])
+    sd_naive = float(np.std(pooled_v))
+    sd_mix = float(np.sqrt(prob.sigma ** 2 + np.mean(s ** 2)))
     rows, points = [], []
     for ser in test:
         y = ser["y"]
-        preds = {"Mechanistic": (mech_cold(prob, shared, f0_by, ser),
-                                 mech_warm(prob, shared, ser) if len(y) >= 3 else None),
-                 "Template (shift+scale)": (templ_cold(tp, ser, [s_["id"] for s_ in train]),
-                                            templ_warm(tp, ser) if len(y) >= 3 else None),
-                 "Naive": (np.full(len(y), np.exp(pooled) - C),
-                           np.full(len(y), np.mean(y[:2])) if len(y) >= 3 else None)}
-        for model, (cold, warm) in preds.items():
-            rc, mc = score(y, cold)
+        n = len(y)
+        z = np.log(y + C)
+        gv, gw = pick_group(groups, ser["id"])
+        mu_g, sd_g = weighted_mean_sd(gv, gw)
+        comp = mech_cold_components(prob, shared, gv, ser)
+        lcomp = np.log(np.clip(comp, 0, None) + C)
+        pp = np.exp(gw @ lcomp) - C                 # posterior-predictive mean on the log scale
+        tt = np.linspace(0, ser["t"].max() + 2.0, 300)
+        templ_c = templ_cold(tp, ser, train_ids)
+        mech_c = mech_cold(prob, shared, f0_by, ser)
+        warm2 = n >= 3
+        warm3 = n >= 4
+        preds = {
+            "Mechanistic": (mech_c,
+                            mech_warm(prob, shared, ser) if warm2 else None,
+                            mech_warm(prob, shared, ser, k_fit=3) if warm3 else None),
+            "Mechanistic v2": (pp,
+                               mech_warm_emp(prob, shared, ser, mu_g, sd_g) if warm2 else None,
+                               mech_warm_emp(prob, shared, ser, mu_g, sd_g, k_fit=3) if warm3 else None),
+            "Mechanistic v2 [prior SD x0.5]": (None,
+                                               mech_warm_emp(prob, shared, ser, mu_g, sd_g, sd_mult=0.5)
+                                               if warm2 else None, None),
+            "Mechanistic v2 [prior SD x2]": (None,
+                                             mech_warm_emp(prob, shared, ser, mu_g, sd_g, sd_mult=2.0)
+                                             if warm2 else None, None),
+            "Template (shift+scale)": (templ_c,
+                                       templ_warm(tp, ser) if warm2 else None,
+                                       templ_warm(tp, ser, k_fit=3) if warm3 else None),
+            "Template [prior SD x0.5]": (None, templ_warm(tp, ser, sd_mult=0.5) if warm2 else None, None),
+            "Template [prior SD x2]": (None, templ_warm(tp, ser, sd_mult=2.0) if warm2 else None, None),
+            "Naive": (np.full(n, np.exp(pooled) - C),
+                      np.full(n, np.mean(y[:2])) if warm2 else None,
+                      np.full(n, np.mean(y[:3])) if warm3 else None)}
+        dense = {"Mechanistic": lambda u: mech_cold(prob, shared, f0_by, {**ser, "t": u}),
+                 "Mechanistic v2": lambda u: np.exp(gw @ np.log(np.clip(
+                     mech_cold_components(prob, shared, gv, ser, times=u), 0, None) + C)) - C,
+                 "Template (shift+scale)": lambda u: templ_cold(tp, {**ser, "t": u}, train_ids)}
+        for model, (cold, warm, w3) in preds.items():
+            rc, mc = score(y, cold) if cold is not None else (np.nan, np.nan)
             rw, mw = score(y, warm, start=2) if warm is not None else (np.nan, np.nan)
-            rows.append({"Held-out lab": held, "Series": ser["id"], "Model": model,
-                         "Cold log-RMSE": rc, "Cold MAPE %": mc, "Warm log-RMSE": rw, "Warm MAPE %": mw,
-                         "Obs peak day": float(ser["t"][np.argmax(y)]),
-                         "Cold pred peak day": float(ser["t"][np.argmax(cold)])})
-            for j in range(len(y)):
+            r3, _ = score(y, w3, start=3) if w3 is not None else (np.nan, np.nan)
+            row = {"Held-out lab": held, "Series": ser["id"], "Model": model,
+                   "Cold log-RMSE": rc, "Cold MAPE %": mc, "Warm log-RMSE": rw, "Warm MAPE %": mw,
+                   "Warm k=3 log-RMSE": r3, "Obs peak day": float(ser["t"][np.argmax(y)]),
+                   "Cold pred peak day": float(ser["t"][np.argmax(cold)]) if cold is not None else np.nan}
+            if model in dense:
+                row.update(peak_metrics(ser, dense[model], tt))
+            rows.append(row)
+            for j in range(n):
+                cr, pit = np.nan, np.nan
+                if model == "Mechanistic v2":
+                    cr, pit = crps_pit(z[j], lcomp[:, j], np.full(len(gw), sd_mix), gw)
+                elif cold is not None:
+                    sd_ = {"Mechanistic": sd_mech, "Template (shift+scale)": sd_tmpl, "Naive": sd_naive}[model]
+                    cr, pit = crps_pit(z[j], np.log(max(cold[j], 0) + C), sd_, 1.0)
                 points.append({"Held-out lab": held, "Series": ser["id"], "Model": model, "Index": j,
                                "t": float(ser["t"][j]), "Temp": ser["temp"], "y": float(y[j]),
-                               "Cold pred": float(cold[j]),
-                               "Warm pred": float(warm[j]) if warm is not None else np.nan})
+                               "Cold pred": float(cold[j]) if cold is not None else np.nan,
+                               "Warm pred": float(warm[j]) if warm is not None else np.nan,
+                               "Warm3 pred": float(w3[j]) if w3 is not None else np.nan,
+                               "Cold CRPS": cr, "Cold PIT": pit})
     return {"held": held, "rows": rows, "points": points, "shared": shared, "fold_cost": best["cost"],
-            "sigma": prob.sigma, "fold_f0": fold_f0, "fold_scale": fold_scale, "gap_by_stage": f0_by}
+            "sigma": prob.sigma, "fold_f0": fold_f0, "fold_scale": fold_scale, "gap_by_stage": f0_by,
+            "pred_sd": {"mech": sd_mech, "template": sd_tmpl, "naive": sd_naive, "mixture": sd_mix}}
 
 
 def lolo(workers, starts_n=12, tag="dev_full"):
@@ -376,14 +557,15 @@ def lolo(workers, starts_n=12, tag="dev_full"):
     df.to_csv(OUT / f"lolo_{tag}_predictions_scores.csv", index=False)
     pd.DataFrame([p for f in folds for p in f["points"]]).to_csv(OUT / f"lolo_{tag}_points.csv", index=False)
     pd.DataFrame([{"Held-out lab": f["held"], **f["shared"], "Fold cost": f["fold_cost"], "Fold sigma": f["sigma"],
-                   **{f"gap_{k}": v for k, v in f["gap_by_stage"].items()}} for f in folds]).to_csv(
+                   **{f"gap_{k}": v for k, v in f["gap_by_stage"].items()},
+                   **{f"pred_sd_{k}": v for k, v in f["pred_sd"].items()}} for f in folds]).to_csv(
         OUT / f"lolo_{tag}_fold_parameters.csv", index=False)
     pd.DataFrame([{"Held-out lab": f["held"], "Series": sid, **v} for f in folds for sid, v in f["fold_f0"].items()]
                  ).to_csv(OUT / f"lolo_{tag}_fold_f0.csv", index=False)
     pd.DataFrame([{"Held-out lab": f["held"], "Lab": lab, "Scale": sc} for f in folds
                   for lab, sc in f["fold_scale"].items()]).to_csv(OUT / f"lolo_{tag}_fold_lab_scales.csv", index=False)
-    lab_mean = df.groupby(["Model", "Held-out lab"])[["Cold log-RMSE", "Warm log-RMSE", "Cold MAPE %",
-                                                       "Warm MAPE %"]].mean()
+    lab_mean = df.groupby(["Model", "Held-out lab"])[["Cold log-RMSE", "Warm log-RMSE", "Warm k=3 log-RMSE",
+                                                       "Cold MAPE %", "Warm MAPE %"]].mean()
     summ = lab_mean.groupby("Model").agg(["mean", "median"]).round(3)
     summ.to_csv(OUT / f"lolo_{tag}_summary.csv")
     print(summ.to_string())
