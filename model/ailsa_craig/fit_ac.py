@@ -76,7 +76,22 @@ def digitisation_sd(ds, t, y, tol):
     return sd
 
 
+DUPLICATES = DATA.parent / "duplicates.csv"
+
+
+def duplicate_guard(ids):
+    """Fix 30 (2026-12-04): refuse to pool a series with its recorded duplicate (duplicates.csv)."""
+    if not DUPLICATES.exists():
+        return
+    dup = pd.read_csv(DUPLICATES)
+    ids = set(ids)
+    for _, r in dup.iterrows():
+        if r["Dataset ID"] in ids and r["Duplicate of"] in ids:
+            raise ValueError(f"{r['Dataset ID']} duplicates {r['Duplicate of']}; do not pool both")
+
+
 def load_series(ids, default_temp=None):
+    duplicate_guard(ids)
     d = pd.read_csv(DATA, encoding="utf-8-sig")
     out = []
     for ds in ids:

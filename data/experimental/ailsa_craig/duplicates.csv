@@ -1,0 +1,5 @@
+Dataset ID,Duplicate of,Where the original lives,Evidence,Recorded
+CHH22-F1B-AC,CHE22-PDF-AC,Ethylene_Integrated_536_With_Hue.xlsx (workbook),"Same Chen 2022 Fig 1B curve re-digitised for provenance; values agree (0.2, 0.5, 0.5, 2.1, 6.2, 2.8)",2026-12-04
+DON14-F6A-WT,DON13-F5-WT,Ailsa_Craig_Integrated.csv,"Dong 2014 WT bars within 0.1 of Dong 2013 WT with near-identical SE (same lab, same first author)",2026-12-04
+WAN19-F2C-AC,WAN19-F2B-AC,Ailsa_Craig_Integrated.csv,Fig 2c is Fig 2b re-indexed to breaker; only BK9 is new,2026-12-04
+LI20-F2B-AIR,OTHER-PDF-b97d861b1e,Ethylene_Integrated_536_With_Hue.xlsx (workbook),"Data critic (critique notes, critic_data_and_splits.md): the LI20 stage series also exists in the workbook under this ID",2026-12-04
