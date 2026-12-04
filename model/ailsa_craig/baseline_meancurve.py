@@ -62,12 +62,12 @@ def build_curve(train, h):
     return m
 
 
-def warm(m, ser, k_fit=2):
+def warm(m, ser, k_fit=2, sd_mult=1.0):
     t, y = t25(ser), ser["y"]
 
     def res(q):
         z = m(t[:k_fit] - q[0]) + q[1]
-        return np.r_[(np.log(y[:k_fit] + C) - z) / 0.3, q[0] / 5.0, q[1] / 1.0]
+        return np.r_[(np.log(y[:k_fit] + C) - z) / 0.3, q[0] / (5.0 * sd_mult), q[1] / (1.0 * sd_mult)]
     r = least_squares(res, [0.0, 0.0])
     return np.exp(m(t - r.x[0]) + r.x[1]) - C
 

@@ -33,7 +33,7 @@ def arrhenius(kref, ea, temp_k):
     return kref * np.exp(-(ea / R) * (1.0 / temp_k - 1.0 / T_REF))
 
 
-def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tail=1.0):
+def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tail=1.0, p_basal=0.0):
     """Gwanpua 2018 Eq. 1 (climacteric state) and Eq. 2 (endogenous ethylene mass balance).
 
     Labelled tomato extensions (both OFF by default, so defaults reproduce the paper exactly):
@@ -42,11 +42,24 @@ def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tai
     """
     c, f = y
     dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
-    dcdt = vmax * dfdt + p_ripe * f - kdiff * (c - c_out)       # Eq. 2 (p_ripe = 0 in the paper)
+    dcdt = vmax * dfdt + p_ripe * f + p_basal - kdiff * (c - c_out)   # Eq. 2 (p_ripe = p_basal = 0 in the paper)
     return [dcdt, dfdt]
 
 
-def qss_c0(vmax, kdiff, kclim, km_clim, f, p_ripe=0.0, b_tail=1.0):
+def ethylene_rhs_lag(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tail=1.0, p_basal=0.0,
+                     k_lag=1.0):
+    """Labelled tomato extension (critique 32, 2026-12-04; not in Gwanpua 2018): ethylene-forming capacity A
+    follows the production demand Vmax*df/dt with a first-order lag, dA/dt = k_lag (Vmax df/dt - A), and
+    Eq. 2 becomes dC/dt = A + p_ripe f + p_basal - kdiff (C - C_out). As k_lag -> infinity, A = Vmax df/dt
+    and the paper's model is recovered. k_lag has no temperature dependence (assumption; data are 20-25 C)."""
+    c, f, a = y
+    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail
+    dcdt = a + p_ripe * f + p_basal - kdiff * (c - c_out)
+    dadt = k_lag * (vmax * dfdt - a)
+    return [dcdt, dfdt, dadt]
+
+
+def qss_c0(vmax, kdiff, kclim, km_clim, f, p_ripe=0.0, b_tail=1.0, p_basal=0.0):
     """Exact positive fixed point of Eq. 2 (dC/dt = 0) at climacteric state f.
 
     kdiff*C*(Km + C) = Vmax*kclim*g*C + P*f*(Km + C), with g = f(1-f)^b, is the quadratic
@@ -54,8 +67,9 @@ def qss_c0(vmax, kdiff, kclim, km_clim, f, p_ripe=0.0, b_tail=1.0):
     returned; with P = 0 this equals max(Vmax*kclim*g/kdiff - Km, 0) (the earlier formula).
     """
     g = f * (1.0 - f) ** b_tail
-    b = kdiff * km_clim - vmax * kclim * g - p_ripe * f
-    disc = b * b + 4.0 * kdiff * p_ripe * f * km_clim
+    p = p_ripe * f + p_basal                       # constant production terms (p_basal: critique 31)
+    b = kdiff * km_clim - vmax * kclim * g - p
+    disc = b * b + 4.0 * kdiff * p * km_clim
     return (-b + np.sqrt(disc)) / (2.0 * kdiff)
 
 
@@ -84,7 +98,8 @@ def nmol_s_to_ul_h(phi, temp_k):
 
 def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
                     rho=RHO_TOMATO, phi0=PHI0_NMOL, ea_diff=EA_DIFF, ea_clim=EA_CLIM,
-                    assay_temp_c=None, return_states=False, c0_mode="phi0", p_ripe=0.0, b_tail=1.0):
+                    assay_temp_c=None, return_states=False, c0_mode="phi0", p_ripe=0.0, b_tail=1.0,
+                    p_basal=0.0, k_lag=None):
     """Simulate ethylene efflux (uL kg-1 h-1) at `times` (days, >= 0) for one series.
 
     vmax, kdiff_ref, kclim_ref are reference-temperature (283 K) values as in the paper;
@@ -109,7 +124,7 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
     vmax_t = arrhenius(vmax, EA_VMAX, temp_k)
     c0 = phi0 * 86400.0 * rho / (kdiff * 1e9)                   # inverse of Eq. 4 (paper Fig. 1)
     if c0_mode == "qss":
-        c0 = max(c0, qss_c0(vmax_t, kdiff, kclim, km_clim, f0, p_ripe, b_tail))
+        c0 = max(c0, qss_c0(vmax_t, kdiff, kclim, km_clim, f0, p_ripe, b_tail, p_basal))
     elif c0_mode != "phi0":
         raise ValueError("c0_mode must be 'phi0' or 'qss'")
     order = np.argsort(times)
@@ -119,9 +134,16 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
         sol_y = np.array([[c0], [f0]])
     else:
         # Fortran LSODA (same method as the frozen core's solve_ivp "LSODA"), far less overhead.
-        y, info = odeint(ethylene_rhs, [c0, f0], grid,
-                         args=(vmax_t, kdiff, kclim, km_clim, 0.0, p_ripe, b_tail),
-                         tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
+        if k_lag is None:
+            y, info = odeint(ethylene_rhs, [c0, f0], grid,
+                             args=(vmax_t, kdiff, kclim, km_clim, 0.0, p_ripe, b_tail, p_basal),
+                             tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
+        else:
+            # A starts in balance with the production demand at (C0, f0), so the start is a steady state too.
+            a0 = vmax_t * kclim * c0 / (km_clim + c0) * f0 * (1.0 - f0) ** b_tail
+            y, info = odeint(ethylene_rhs_lag, [c0, f0, a0], grid,
+                             args=(vmax_t, kdiff, kclim, km_clim, 0.0, p_ripe, b_tail, p_basal, k_lag),
+                             tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
         if info.get("message") != "Integration successful.":
             raise RuntimeError(f"ODE solver failed: {info.get('message')}")
         sol_y = y.T

@@ -96,6 +96,31 @@ class Physics(unittest.TestCase):
                 dcdt, _ = ac.ethylene_rhs(0, [c, f], vmax, kd, kc, km, 0.0, p, b)
                 self.assertAlmostEqual(dcdt / max(kd * c, 1e-12), 0.0, places=9)
 
+    def test_basal_and_lag_extensions(self):
+        # Critique 31/32 (2026-12-04): both nest the paper's model and start at a steady state.
+        t = np.linspace(0, 25, 101)
+        base = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, c0_mode="qss", **self.P)
+        off = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, c0_mode="qss", p_basal=0.0, k_lag=None, **self.P)
+        np.testing.assert_allclose(base, off, rtol=0, atol=0)
+        fast = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, c0_mode="qss", k_lag=1e4, **self.P)
+        np.testing.assert_allclose(fast, base, rtol=2e-3, atol=1e-6)
+        slow = ac.simulate_efflux(t, f0=0.24, temp_c=25.0, c0_mode="qss", k_lag=0.3, **self.P)
+        late = t > t[np.argmax(slow)] + 3
+        self.assertTrue(np.mean(slow[late] / slow.max()) > np.mean(base[t > t[np.argmax(base)] + 3] / base.max()))
+        # qss start with p_basal is a fixed point of Eq. 2 (and of the lag system with A in balance)
+        vmax, kd, kc, km = 0.1, 15.0, 0.6, 3.8e-4
+        for pb in (1e-6, 1e-4, 1e-3):
+            for f in (0.05, 0.12, 0.3):
+                c = ac.qss_c0(vmax, kd, kc, km, f, 0.0, 1.0, pb)
+                dcdt, _ = ac.ethylene_rhs(0, [c, f], vmax, kd, kc, km, 0.0, 0.0, 1.0, pb)
+                self.assertAlmostEqual(dcdt / max(kd * c, 1e-12), 0.0, places=9)
+        # with basal production a fruit below the old take-off threshold still ripens (no hard threshold)
+        tt = np.linspace(0, 60, 241)
+        y0 = ac.simulate_efflux(tt, 0.1, 9.95, 0.17, 4e-4, 0.08, 25.0, c0_mode="qss")
+        y1 = ac.simulate_efflux(tt, 0.1, 9.95, 0.17, 4e-4, 0.08, 25.0, c0_mode="qss", p_basal=2e-4)
+        self.assertEqual(np.argmax(y0), 0)
+        self.assertGreater(y1.max(), 5 * y1[0])
+
     def test_take_off_threshold(self):
         vmax, kd, kc, km = 0.1, 15.0, 0.6, 3.8e-4
         fs = ac.take_off_threshold(vmax, kd, kc, km)

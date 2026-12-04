@@ -548,7 +548,7 @@ def _lolo_fold(args):
 
 
 def lolo(workers, starts_n=12, tag="dev_full"):
-    x_full = load_best(tag)
+    x_full = None                                # bug fix 8: folds no longer use the full-data optimum
     labs = sorted({F.lab_of(s) for s in F.DEV_SERIES})
     with ProcessPoolExecutor(max_workers=workers) as ex:
         folds = list(ex.map(_lolo_fold, [(lab, starts_n, x_full, tag) for lab in labs]))

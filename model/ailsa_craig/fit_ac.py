@@ -34,11 +34,12 @@ DATA = ROOT / "data" / "experimental" / "ailsa_craig" / "Ailsa_Craig_Integrated.
 OUT = ROOT / "results" / "ailsa_craig_fit"
 ETH, TEMP = "Ethylene (µL/kg/h)", "Temp (°C)"
 C_LOG = 0.1
-SHARED_ALL = ["Vmax", "kdiff_ref", "kclim_ref", "Km_clim", "Ea_clim", "p_ripe", "b_tail"]
+SHARED_ALL = ["Vmax", "kdiff_ref", "kclim_ref", "Km_clim", "Ea_clim", "p_ripe", "b_tail", "p_basal", "k_lag"]
 SHARED = SHARED_ALL[:4]
-LOG_LO = np.log([1e-3, 0.1, 0.01, 1e-7, 2.0e4, 1e-6, 0.3])
-LOG_HI = np.log([2.0, 100.0, 20.0, 0.05, 1.5e5, 1.0, 6.0])
-EXT_PARAM = {"ripe": "p_ripe", "tail": "b_tail"}   # labelled tomato extensions (not in Gwanpua 2018)
+LOG_LO = np.log([1e-3, 0.1, 0.01, 1e-7, 2.0e4, 1e-6, 0.3, 1e-8, 0.05])
+LOG_HI = np.log([2.0, 100.0, 20.0, 0.05, 1.5e5, 1.0, 6.0, 1e-2, 50.0])
+# Labelled tomato extensions (not in Gwanpua 2018). basal/lag added 2026-12-04 (critique 31/32).
+EXT_PARAM = {"ripe": "p_ripe", "tail": "b_tail", "basal": "p_basal", "lag": "k_lag"}
 EA_CLIM_DEFAULT = 59000.0
 
 
@@ -189,7 +190,8 @@ class Problem:
         y = simulate_efflux(t, shared["Vmax"], shared["kdiff_ref"], shared["kclim_ref"],
                             shared["Km_clim"], float(f0_i), ser["temp"],
                             ea_clim=shared.get("Ea_clim", EA_CLIM_DEFAULT), c0_mode=self.c0_mode,
-                            p_ripe=shared.get("p_ripe", 0.0), b_tail=shared.get("b_tail", 1.0))
+                            p_ripe=shared.get("p_ripe", 0.0), b_tail=shared.get("b_tail", 1.0),
+                            p_basal=shared.get("p_basal", 0.0), k_lag=shared.get("k_lag"))
         return np.exp(s_lab) * y
 
     def residuals(self, x):
@@ -317,7 +319,7 @@ def main():
     ap.add_argument("--kdiff25", type=float, default=None, help="fix kdiff to this value at 25 C (d-1)")
     ap.add_argument("--c0", choices=["phi0", "qss"], default="phi0")
     ap.add_argument("--free-ea", action="store_true", help="estimate Ea_clim instead of fixing 59 kJ/mol")
-    ap.add_argument("--ext", choices=["ripe", "tail"], default=None, help="labelled tomato extension")
+    ap.add_argument("--ext", choices=list(EXT_PARAM), default=None, help="labelled tomato extension")
     ap.add_argument("--weighting", choices=["series", "lab"], default="series",
                     help="data weights: per series (original) or per lab then series (fix 20)")
     ap.add_argument("--tag", default="dev_full")
