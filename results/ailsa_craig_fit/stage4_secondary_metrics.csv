@@ -1,0 +1,31 @@
+Task,Model,"Primary (per-lab, series RMSE)",Points pooled per lab,Series-weighted,c = 0.01,c = 0.03,c = 0.3,c = 1,Warm k=3 (score points 4+),Cold CRPS (log),50% coverage,90% coverage
+Warm,Gwanpua v2 (parent),0.69,0.729,0.662,0.724,0.716,0.635,0.517,0.752,,,
+Warm,Gwanpua original warm prior / median cold,0.769,0.85,0.797,0.878,0.833,0.686,0.545,0.761,,,
+Warm,Template,0.562,0.592,0.535,0.589,0.582,0.52,0.427,0.699,,,
+Warm,Naive,1.323,1.382,1.249,1.49,1.429,1.158,0.876,1.243,,,
+Warm,Mean curve (h=1 d) [sensitivity],0.744,0.776,0.737,0.784,0.773,0.682,0.548,0.759,,,
+Warm,Mean curve (h=2 d),1.029,1.062,0.994,1.093,1.076,0.932,0.732,1.006,,,
+Warm,Mean curve (h=4 d) [sensitivity],1.215,1.253,1.179,1.308,1.283,1.086,0.839,1.199,,,
+Warm,Extension ripe,0.635,0.686,0.615,0.673,0.663,0.573,0.45,0.725,,,
+Warm,Extension tail,0.584,0.619,0.544,0.612,0.605,0.538,0.44,0.637,,,
+Warm,Template + 25% Gwanpua blend,0.515,0.545,0.495,0.538,0.532,0.477,0.393,,,,
+Warm,Control: template + 25% naive blend,0.698,0.744,0.649,0.729,0.721,0.646,0.527,,,,
+Warm,Gwanpua + bias recalibration,0.743,0.775,0.738,0.769,0.763,0.699,0.594,,,,
+Warm,Gwanpua + linear recalibration,0.54,0.548,0.539,0.563,0.557,0.502,0.419,,,,
+Warm,Gwanpua + residual KRR,0.553,0.57,0.524,0.576,0.57,0.514,0.428,,,,
+Warm,Control: KRR lab-block shuffled,0.749,0.783,0.734,0.779,0.771,0.701,0.591,,,,
+Cold,Gwanpua v2 (parent),0.932,0.976,0.87,1.015,0.987,0.835,0.656,,0.601,0.434,0.811
+Cold,Gwanpua original warm prior / median cold,0.898,0.933,0.852,0.978,0.951,0.806,0.638,,0.556,0.462,0.849
+Cold,Template,0.953,0.972,0.832,1.095,1.049,0.808,0.594,,0.584,0.547,0.84
+Cold,Naive,0.883,0.899,0.876,0.968,0.94,0.786,0.609,,0.53,0.594,0.915
+Cold,Mean curve (h=1 d) [sensitivity],0.746,0.798,0.754,0.825,0.798,0.658,0.506,,0.471,0.613,0.896
+Cold,Mean curve (h=2 d),0.782,0.818,0.791,0.864,0.836,0.689,0.528,,0.48,0.623,0.896
+Cold,Mean curve (h=4 d) [sensitivity],0.842,0.864,0.845,0.926,0.898,0.745,0.573,,0.504,0.585,0.896
+Cold,Extension ripe,0.777,0.831,0.743,0.852,0.826,0.693,0.546,,0.495,0.481,0.774
+Cold,Extension tail,0.938,0.979,0.865,1.022,0.994,0.84,0.658,,0.604,0.443,0.821
+Cold,Template + 25% Gwanpua blend,0.907,0.932,0.798,1.014,0.98,0.787,0.591,,0.601,0.434,0.811
+Cold,Control: template + 25% naive blend,0.819,0.846,0.738,0.909,0.879,0.717,0.546,,0.53,0.594,0.915
+Cold,Gwanpua + bias recalibration,0.982,1.027,0.917,1.067,1.039,0.88,0.691,,0.601,0.434,0.811
+Cold,Gwanpua + linear recalibration,0.865,0.909,0.836,0.949,0.921,0.769,0.596,,0.601,0.434,0.811
+Cold,Gwanpua + residual KRR,0.965,1.007,0.942,1.051,1.022,0.865,0.679,,0.601,0.434,0.811
+Cold,Control: KRR lab-block shuffled,1.022,1.073,0.932,1.102,1.075,0.928,0.752,,0.601,0.434,0.811

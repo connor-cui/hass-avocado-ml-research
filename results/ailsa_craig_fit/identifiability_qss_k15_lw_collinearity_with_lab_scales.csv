@@ -1,0 +1,8 @@
+Parameters,Collinearity index
+Vmax + kclim_ref + Km_clim + all lab scales,2121.8
+Vmax + Km_clim + all lab scales,2119.3
+Vmax + kclim_ref + all lab scales,12.9
+kclim_ref + Km_clim + all lab scales,12.4
+Vmax + all lab scales,1.6
+kclim_ref + all lab scales,1.5
+Km_clim + all lab scales,1.4

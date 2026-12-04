@@ -24,6 +24,7 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import least_squares
 from scipy.special import expit, logit
+from scipy.stats import norm
 from scipy.stats import qmc
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -34,12 +35,20 @@ DATA = ROOT / "data" / "experimental" / "ailsa_craig" / "Ailsa_Craig_Integrated.
 OUT = ROOT / "results" / "ailsa_craig_fit"
 ETH, TEMP = "Ethylene (µL/kg/h)", "Temp (°C)"
 C_LOG = 0.1
-SHARED_ALL = ["Vmax", "kdiff_ref", "kclim_ref", "Km_clim", "Ea_clim", "p_ripe", "b_tail", "p_basal", "k_lag"]
+SHARED_ALL = ["Vmax", "kdiff_ref", "kclim_ref", "Km_clim", "Ea_clim", "p_ripe", "b_tail", "p_basal", "k_lag",
+              "s_disp"]
 SHARED = SHARED_ALL[:4]
-LOG_LO = np.log([1e-3, 0.1, 0.01, 1e-7, 2.0e4, 1e-6, 0.3, 1e-8, 0.05])
-LOG_HI = np.log([2.0, 100.0, 20.0, 0.05, 1.5e5, 1.0, 6.0, 1e-2, 50.0])
+LOG_LO = np.log([1e-3, 0.1, 0.01, 1e-7, 2.0e4, 1e-6, 0.3, 1e-8, 0.05, 0.02])
+LOG_HI = np.log([2.0, 100.0, 20.0, 0.05, 1.5e5, 1.0, 6.0, 1e-2, 50.0, 3.0])
 # Labelled tomato extensions (not in Gwanpua 2018). basal/lag added 2026-12-04 (critique 31/32).
-EXT_PARAM = {"ripe": "p_ripe", "tail": "b_tail", "basal": "p_basal", "lag": "k_lag"}
+EXT_PARAM = {"ripe": "p_ripe", "tail": "b_tail", "basal": "p_basal", "lag": "k_lag", "disp": "s_disp"}
+# Fruit-to-fruit ripening spread (critique 33, 2026-12-04): a lab curve is the mean over fruit whose logit f0 is
+# spread N(logit f0, s_disp^2) around the series value; 5-node Gauss-Hermite quadrature.
+GH_X, GH_W = np.polynomial.hermite_e.hermegauss(5)
+GH_W = GH_W / GH_W.sum()
+# Left-censored points (critique 24, 2026-12-04): markers on the x-axis or hidden low markers, by series and day.
+# Censoring level = lowest non-censored value in the series ("lowest positive value plotted" rule).
+CENSORED = {"MA16-F1-MG1": (0.0, 1.0), "YOK09-F5-WT-no1MCP": (1.0, 3.0)}
 EA_CLIM_DEFAULT = 59000.0
 
 
@@ -117,7 +126,7 @@ class Problem:
     """Parameter vector: [4 shared logs] + [n_series logit f0] + [n_lab log scale]."""
 
     def __init__(self, series, sigma=0.3, fixed=None, c0_mode="phi0", free_ea=False, ext=None,
-                 weighting="series"):
+                 weighting="series", censor=False):
         self.series = series
         self.labs = sorted({s["lab"] for s in series})
         self.lab_idx = [self.labs.index(s["lab"]) for s in series]
@@ -130,6 +139,12 @@ class Problem:
         # by its series and then its points, which matches the per-lab scoring unit. Both give a total
         # weight of n_series, so the priors keep the same overall strength.
         self.weighting = weighting
+        self.censor = censor
+        self.cens, self.lod = [], []
+        for s in series:
+            m = np.isin(s["t"], CENSORED.get(s["id"], ())) if censor else np.zeros(len(s["t"]), bool)
+            self.cens.append(m)
+            self.lod.append(float(s["y"][~m].min()) if m.any() else np.nan)
         per_lab = {lab: sum(1 for s in series if s["lab"] == lab) for lab in self.labs}
         if weighting == "series":
             self.w = [1.0 / np.sqrt(len(s["t"])) for s in series]
@@ -144,7 +159,7 @@ class Problem:
 
     def options(self):
         return {"fixed": self.fixed, "c0_mode": self.c0_mode, "free_ea": self.free_ea, "ext": self.ext,
-                "weighting": self.weighting}
+                "weighting": self.weighting, "censor": self.censor}
 
     # ---- packing -------------------------------------------------------------------------
     def bounds(self):
@@ -187,12 +202,20 @@ class Problem:
     # ---- model ---------------------------------------------------------------------------
     def predict(self, shared, f0_i, s_lab, ser, times=None):
         t = ser["t"] if times is None else times
-        y = simulate_efflux(t, shared["Vmax"], shared["kdiff_ref"], shared["kclim_ref"],
+        sd = shared.get("s_disp")
+        if sd:
+            lf = np.log(f0_i / (1.0 - f0_i))
+            y = sum(w * self._sim(shared, float(np.clip(expit(lf + sd * x), 1e-6, 1 - 1e-6)), ser, t)
+                    for x, w in zip(GH_X, GH_W))
+            return np.exp(s_lab) * y
+        return np.exp(s_lab) * self._sim(shared, f0_i, ser, t)
+
+    def _sim(self, shared, f0_i, ser, t):
+        return simulate_efflux(t, shared["Vmax"], shared["kdiff_ref"], shared["kclim_ref"],
                             shared["Km_clim"], float(f0_i), ser["temp"],
                             ea_clim=shared.get("Ea_clim", EA_CLIM_DEFAULT), c0_mode=self.c0_mode,
                             p_ripe=shared.get("p_ripe", 0.0), b_tail=shared.get("b_tail", 1.0),
                             p_basal=shared.get("p_basal", 0.0), k_lag=shared.get("k_lag"))
-        return np.exp(s_lab) * y
 
     def residuals(self, x):
         shared, f0, s = self.unpack(x)
@@ -203,6 +226,11 @@ class Problem:
             try:
                 yhat = self.predict(shared, f0[i], s[self.lab_idx[i]], ser)
                 r = (np.log(ser["y"] + C_LOG) - np.log(yhat + C_LOG)) / sd * w
+                m = self.cens[i]
+                if m.any():   # Tobit: P(y <= LOD) = Phi((log(LOD + c) - log(yhat + c)) / sd)
+                    z = (np.log(self.lod[i] + C_LOG) - np.log(yhat[m] + C_LOG)) / sd[m]
+                    nll = -norm.logcdf(z)
+                    r[m] = (np.sqrt(2 * nll + 1e-6) - np.sqrt(1e-6)) * w
                 if not np.all(np.isfinite(r)):
                     raise RuntimeError
             except (RuntimeError, ValueError):
@@ -322,6 +350,7 @@ def main():
     ap.add_argument("--ext", choices=list(EXT_PARAM), default=None, help="labelled tomato extension")
     ap.add_argument("--weighting", choices=["series", "lab"], default="series",
                     help="data weights: per series (original) or per lab then series (fix 20)")
+    ap.add_argument("--censor", action="store_true", help="left-censored likelihood for non-detects (fix 24)")
     ap.add_argument("--tag", default="dev_full")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -332,7 +361,7 @@ def main():
     if a.kdiff25:
         fixed["kdiff_ref"] = float(kdiff_ref_from_25c(a.kdiff25))
     prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode=a.c0, free_ea=a.free_ea, ext=a.ext,
-                   weighting=a.weighting)
+                   weighting=a.weighting, censor=a.censor)
     t0 = time.time()
     res, hist = fit_until_sigma_converges(prob, a.starts, a.workers)
     # Final acceptance round at the converged sigma: fresh random starts only (plus the incumbent).

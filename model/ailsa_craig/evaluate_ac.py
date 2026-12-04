@@ -62,7 +62,8 @@ def load_best(tag="dev_full"):
 def problem_from_meta(series, meta):
     o = meta.get("options") or {"fixed": meta.get("fixed") or {}, "c0_mode": "phi0", "free_ea": False}
     return F.Problem(series, sigma=meta["sigma"], fixed=o["fixed"], c0_mode=o["c0_mode"], free_ea=o["free_ea"],
-                     ext=o.get("ext"), weighting=o.get("weighting", "series"))
+                     ext=o.get("ext"), weighting=o.get("weighting", "series"),
+                     censor=o.get("censor", False))
 
 
 def prob_from_fit(tag="dev_full"):
@@ -156,7 +157,7 @@ def _profile_side(args):
         val = float(np.exp(x[j] + direction * step * i))
         fixed = dict(p.fixed); fixed[name] = val
         q = F.Problem(p.series, sigma=p.sigma, fixed=fixed, c0_mode=p.c0_mode, free_ea=p.free_ea, ext=p.ext,
-                      weighting=p.weighting)
+                      weighting=p.weighting, censor=p.censor)
         r = _fit_fixed(q, prev_x)
         retried = False
         if r.cost < prev_cost - 0.05 or r.cost > prev_cost + 25:

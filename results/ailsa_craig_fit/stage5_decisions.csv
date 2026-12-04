@@ -1,0 +1,22 @@
+Comparison,Parent mean,Child mean,Mean improvement,Required (10%),t7 95% CI,Sign-flip p,Holm p,Labs improved,Worst lab change,Control mean,Beats control,"Works (repaired rule, dev only)",Task,Child shape score
+Warm: Gwanpua v2 (parent) vs Template (hand-set prior),0.562,0.69,-0.128,0.056,-0.378 to 0.122,0.3438,1.0,4/8,-0.716,,n/a,False,Warm,
+Warm: Gwanpua v2 (CV prior strength) vs Template (hand-set prior),0.562,0.767,-0.205,0.056,-0.508 to 0.099,0.2188,1.0,4/8,-0.716,,n/a,False,Warm,
+Warm: Template (CV prior strength) vs Template (hand-set prior),0.562,0.361,0.201,0.056,0.017 to 0.384,0.0234,0.1872,7/8,-0.096,,n/a,False,Warm,
+Warm: Mean curve h=2 d (CV prior strength) vs Template (hand-set prior),0.562,0.555,0.007,0.056,-0.228 to 0.243,0.9297,1.0,4/8,-0.494,,n/a,False,Warm,
+Warm: Gwanpua v2 (EB priors) vs Template (hand-set prior),0.562,0.74,-0.178,0.056,-0.435 to 0.079,0.1719,1.0,2/8,-0.687,,n/a,False,Warm,
+Warm: Template (EB priors) vs Template (hand-set prior),0.562,0.663,-0.101,0.056,-0.657 to 0.455,0.9062,1.0,6/8,-1.662,,n/a,False,Warm,
+Warm: Mean curve h=2 d (EB priors) vs Template (hand-set prior),0.562,0.78,-0.218,0.056,-0.425 to -0.011,0.0547,0.3829,2/8,-0.487,,n/a,False,Warm,
+Warm: Extension ripe (v2) vs Template (hand-set prior),0.562,0.635,-0.073,0.056,-0.478 to 0.332,0.8516,1.0,5/8,-1.174,,n/a,False,Warm,
+Warm: Gwanpua v2 (parent) vs Template (CV prior strength) (fair baseline),0.361,0.69,-0.329,0.036,-0.620 to -0.037,0.0234,,1/8,-0.821,,n/a,False,Warm,
+Warm: Gwanpua v2 (CV prior strength) vs Template (CV prior strength) (fair baseline),0.361,0.767,-0.406,0.036,-0.685 to -0.126,0.0156,,1/8,-0.821,,n/a,False,Warm,
+Warm: Gwanpua v2 (EB priors) vs Template (CV prior strength) (fair baseline),0.361,0.74,-0.379,0.036,-0.637 to -0.121,0.0156,,1/8,-0.792,,n/a,False,Warm,
+Warm: Extension ripe (v2) vs Template (CV prior strength) (fair baseline),0.361,0.635,-0.274,0.036,-0.665 to 0.117,0.1328,,3/8,-1.279,,n/a,False,Warm,
+Cold: Gwanpua median f0 vs Mean curve h=2 d,0.782,0.898,-0.116,0.078,-0.311 to 0.078,0.2109,1.0,3/8,-0.448,,n/a,False,Cold,0.499
+Cold: Gwanpua v2 (parent) vs Mean curve h=2 d,0.782,0.932,-0.15,0.078,-0.390 to 0.090,0.1953,1.0,4/8,-0.571,,n/a,False,Cold,0.544
+"Cold: Gwanpua, stage covariate vs Mean curve h=2 d",0.782,0.927,-0.146,0.078,-0.362 to 0.070,0.2344,1.0,4/8,-0.549,,n/a,False,Cold,0.523
+Cold: Mechanistic + temperature level vs Mean curve h=2 d,0.782,0.834,-0.053,0.078,-0.265 to 0.159,0.6094,1.0,4/8,-0.518,,n/a,False,Cold,0.499
+Cold: Mechanistic v2 + temperature level vs Mean curve h=2 d,0.782,0.887,-0.105,0.078,-0.330 to 0.120,0.3203,1.0,4/8,-0.544,,n/a,False,Cold,0.544
+Cold: Extension ripe (median f0) vs Mean curve h=2 d,0.782,0.767,0.015,0.078,-0.150 to 0.179,0.8203,1.0,6/8,-0.349,,n/a,False,Cold,0.496
+Cold: Extension ripe shape + mean-curve level vs Mean curve h=2 d,0.782,0.699,0.082,0.078,-0.006 to 0.171,0.0547,0.4376,7/8,-0.13,,n/a,False,Cold,0.496
+Cold: Gwanpua shape + mean-curve level vs Mean curve h=2 d,0.782,0.708,0.074,0.078,0.023 to 0.124,0.0234,0.2106,7/8,-0.016,,n/a,False,Cold,0.499
+Cold: Gwanpua v2 shape + mean-curve level vs Mean curve h=2 d,0.782,0.744,0.037,0.078,-0.029 to 0.103,0.2266,1.0,7/8,-0.126,,n/a,False,Cold,0.544

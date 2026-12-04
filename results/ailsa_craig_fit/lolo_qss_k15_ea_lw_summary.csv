@@ -1,0 +1,11 @@
+,Cold log-RMSE,Cold log-RMSE,Warm log-RMSE,Warm log-RMSE,Warm k=3 log-RMSE,Warm k=3 log-RMSE,Cold MAPE %,Cold MAPE %,Warm MAPE %,Warm MAPE %
+,mean,median,mean,median,mean,median,mean,median,mean,median
+Model,,,,,,,,,,
+Mechanistic,0.935,1.045,0.77,0.578,0.761,0.766,57.626,59.382,57.411,51.543
+Mechanistic v2,0.873,0.891,0.706,0.574,0.757,0.759,55.517,54.203,56.129,51.388
+Mechanistic v2 [prior SD x0.5],,,0.704,0.573,,,,,57.506,53.193
+Mechanistic v2 [prior SD x2],,,0.74,0.611,,,,,55.864,46.492
+Naive,0.883,0.917,1.323,1.049,1.243,0.974,64.432,62.447,68.829,75.007
+Template (shift+scale),0.953,0.914,0.562,0.559,0.699,0.574,67.143,54.369,39.065,35.965
+Template [prior SD x0.5],,,0.385,0.389,,,,,28.202,27.789
+Template [prior SD x2],,,0.995,0.736,,,,,55.197,53.531
