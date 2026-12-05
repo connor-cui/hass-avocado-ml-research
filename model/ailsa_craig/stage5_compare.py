@@ -80,6 +80,13 @@ def main():
         d = pd.read_csv(p)
         warm["Template + stretch (CV prior strength)"] = (d, "Warm pred")
         cold["Template + stretch"] = (d, "Cold pred")
+    # 2026-12-05: predictors trained on fold-honest synthetic data (stage5_synth.py), each with its own control.
+    p = OUT / f"lolo_synth_{TAG}_points.csv"
+    if p.exists():
+        d = pd.read_csv(p)
+        for m in d["Model"].unique():
+            warm[m] = (pick(d, m), "Warm pred")
+            cold[m] = (pick(d, m), "Cold pred")
     cold["Gwanpua shape + mean-curve level"] = (hybrid(pick(base, "Mechanistic"), mc2), "pred")
     cold["Gwanpua v2 shape + mean-curve level"] = (hybrid(pick(base, "Mechanistic v2"), mc2), "pred")
     # Critique fix (2026-12-04, reviewer A): controls for the hybrid. Same mean-curve level, but the shape
@@ -100,9 +107,12 @@ def main():
         tables[kind] = pd.DataFrame(sc)
         shp = {k: shape_score(v, c).mean() for k, (v, c) in frames.items()} if kind == "Cold" else {}
         ctrl = sc.get("Control: template shape + mean-curve level")
+        synth_ctrl = {"Synthetic: mean curve on mechanistic interpolation": "Control: mean curve on log-linear interpolation",
+                      "Synthetic: parameter-sample bank": "Control: observed-noise bank"}
+        ctrl_for = lambda k: (ctrl if "shape + mean-curve level" in k else sc.get(synth_ctrl.get(k)))  # noqa: E731
         cand = [k for k in sc if not is_base(k)]
         r_ = [S.decide(sc[base_name], sc[k], f"{kind}: {k} vs {base_name}",
-                       control=ctrl if "shape + mean-curve level" in k else None, n_boot=50) for k in cand]
+                       control=ctrl_for(k), n_boot=50) for k in cand]
         r_ = S.finalise(r_, list(range(len(r_))))
         for r in r_:
             r["Role"] = "candidate"
