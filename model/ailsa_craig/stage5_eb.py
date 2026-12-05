@@ -135,7 +135,7 @@ def mech_warm_eb(prob, shared, ser, mu_g, sd_g, sd_s, k_fit):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tag", default="qss_k15_lw")
+    ap.add_argument("--tag", default="qss_k15_lw" + F.RUN_SUFFIX)
     a = ap.parse_args()
     meta = json.loads((OUT / f"fit_{a.tag}.json").read_text())
     fp = pd.read_csv(OUT / f"lolo_{a.tag}_fold_parameters.csv").set_index("Held-out lab")

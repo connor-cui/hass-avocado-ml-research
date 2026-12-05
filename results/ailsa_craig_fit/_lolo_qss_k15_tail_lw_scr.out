@@ -1,0 +1,37 @@
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+  dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+  y, info = odeint(ethylene_rhs, [c0, f0], grid,
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+  dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+  y, info = odeint(ethylene_rhs, [c0, f0], grid,
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+  dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+  y, info = odeint(ethylene_rhs, [c0, f0], grid,
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+  dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+  y, info = odeint(ethylene_rhs, [c0, f0], grid,
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+  dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+  y, info = odeint(ethylene_rhs, [c0, f0], grid,
+                               Cold log-RMSE        Warm log-RMSE        Warm k=3 log-RMSE        Cold MAPE %         Warm MAPE %        
+                                        mean median          mean median              mean median        mean  median        mean  median
+Model                                                                                                                                    
+Mechanistic                            1.256  1.218         0.906  0.934             0.903  0.883     109.619  70.115      61.732  59.509
+Mechanistic v2                         1.181  1.158         0.791  0.935             0.890  0.883     107.129  71.404      58.294  59.696
+Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.806  0.925               NaN    NaN         NaN     NaN      61.762  59.943
+Mechanistic v2 [prior SD x2]             NaN    NaN         0.820  0.969               NaN    NaN         NaN     NaN      57.320  59.719
+Naive                                  0.878  1.057         1.302  1.269             1.186  1.209      80.381  82.849      72.040  77.144
+Template (shift+scale)                 1.226  0.758         0.696  0.652             0.551  0.548      78.590  77.399      42.398  42.767
+Template [prior SD x0.5]                 NaN    NaN         0.420  0.436               NaN    NaN         NaN     NaN      30.629  36.190
+Template [prior SD x2]                   NaN    NaN         0.951  0.774               NaN    NaN         NaN     NaN      48.870  48.185
+     lab    Vmax  kclim_ref  Km_clim  b_tail  kdiff_ref  Ea_clim
+0  CAN09  0.0958     0.2320   0.0004  1.3556     9.9515  59000.0
+1  GAM20  0.0810     0.2668   0.0004  1.1506     9.9515  59000.0
+2  ITO21  0.1365     0.2766   0.0007  1.6220     9.9515  59000.0
+3   MA16  0.1653     0.1465   0.0005  1.0364     9.9515  59000.0
+4  SAL07  0.1048     0.2564   0.0004  1.7505     9.9515  59000.0

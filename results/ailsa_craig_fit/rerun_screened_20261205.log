@@ -1,0 +1,17 @@
+start (dev set: 10 series) Sat Dec  5 01:33:51 EST 2026
+mean curve rc=0 Sat Dec  5 01:33:55 EST 2026
+stretch rc=0 Sat Dec  5 01:34:24 EST 2026
+lolo parent rc=0 Sat Dec  5 01:43:24 EST 2026
+stage5_cv rc=0 Sat Dec  5 01:45:26 EST 2026
+stage5_eb rc=0 Sat Dec  5 01:45:41 EST 2026
+stage5_stage rc=0 Sat Dec  5 01:45:44 EST 2026
+stage5_level rc=0 Sat Dec  5 01:45:48 EST 2026
+full fit rc=0 Sat Dec  5 02:01:37 EST 2026
+ident rc=0 Sat Dec  5 02:01:42 EST 2026
+lolo ripe rc=0 Sat Dec  5 02:03:29 EST 2026
+lolo tail rc=0 Sat Dec  5 02:10:19 EST 2026
+profile rc=0 Sat Dec  5 02:15:28 EST 2026
+lolo ea rc=0 Sat Dec  5 02:18:33 EST 2026
+lolo basal rc=0 Sat Dec  5 02:24:25 EST 2026
+lolo lag rc=0 Sat Dec  5 02:28:24 EST 2026
+lolo tobit rc=0 Sat Dec  5 02:41:16 EST 2026

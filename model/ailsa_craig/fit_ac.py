@@ -92,6 +92,7 @@ EXCLUDED = {"YOK09-F5-WT-no1MCP": "X3: airtight chamber with soda lime, opened o
             "WU26-F2B-CON": "X3: sealed container, gas replaced every 24 h for 3 cycles"}
 DEV_SERIES = [s for s in DEV_SERIES_PRE_SCREEN if s not in EXCLUDED]
 DEV_SET_ID = "screened_20261205"   # recorded in every fit's options; old fits (no id) cannot be re-evaluated
+RUN_SUFFIX = "_scr"                 # appended to tags and untagged outputs made on the screened set
 TEST_A = ["BAR12-F4B-AC", "CHY24-F1F-30H", "GAR24-F4B-C", "WAN14-F5B-AC"]
 
 

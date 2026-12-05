@@ -1,0 +1,5 @@
+Parameters,Collinearity index
+Vmax + kclim_ref + Km_clim,13.18
+Vmax + Km_clim,12.81
+kclim_ref + Km_clim,10.86
+Vmax + kclim_ref,9.65

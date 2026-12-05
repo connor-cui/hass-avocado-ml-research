@@ -101,8 +101,8 @@ def main():
                                 "Warm3 pred": float(w3[j]) if w3 is not None else np.nan,
                                 "Cold CRPS": cr, "Cold PIT": pit})
     df = pd.DataFrame(pts)
-    df.to_csv(F.OUT / "lolo_meancurve_points.csv", index=False)
-    pd.DataFrame(rows).to_csv(F.OUT / "lolo_meancurve_scores.csv", index=False)
+    df.to_csv(F.OUT / f"lolo_meancurve{F.RUN_SUFFIX}_points.csv", index=False)
+    pd.DataFrame(rows).to_csv(F.OUT / f"lolo_meancurve{F.RUN_SUFFIX}_scores.csv", index=False)
     print(df.groupby("Model").size())
 
 

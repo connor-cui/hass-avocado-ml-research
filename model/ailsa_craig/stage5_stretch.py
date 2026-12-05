@@ -105,8 +105,8 @@ def main():
                             "Cold pred": float(c[j]), "Warm pred": float(w2[j]) if w2 is not None else np.nan,
                             "Warm3 pred": float(w3[j]) if w3 is not None else np.nan})
         print(held, lam, flush=True)
-    pd.DataFrame(pts).to_csv(OUT / "lolo_stretch_points.csv", index=False)
-    pd.DataFrame(chosen).to_csv(OUT / "lolo_stretch_chosen_lambda.csv", index=False)
+    pd.DataFrame(pts).to_csv(OUT / f"lolo_stretch{F.RUN_SUFFIX}_points.csv", index=False)
+    pd.DataFrame(chosen).to_csv(OUT / f"lolo_stretch{F.RUN_SUFFIX}_chosen_lambda.csv", index=False)
 
 
 if __name__ == "__main__":

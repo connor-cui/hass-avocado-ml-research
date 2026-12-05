@@ -154,3 +154,13 @@ only once the user reviews them and freezes them in the hashed tomato protocol.
   - Test B had no pass-2/pass-3 data verification (see `verification_scope_note.md`).
 - Still open (not done): fixes 15-17 and 19-30. Test A is to be scored once, by institution
   cluster, after the tomato protocol is hashed and archived.
+- 2026-12-05, protocol screen and rule amendment (written before any re-run on the screened set):
+  - Development set: YOK09, LI20-F2B-AIR and WU26-F2B-CON excluded (rule X3, fruit kept enclosed without
+    ethylene scrubbing); 10 series / 5 labs remain (`docs/ailsa_craig_protocol_screen.md`). Post hoc.
+  - Decision rule on development folds: gain >= 10% of the comparator, >= 75% of labs improved (4/5),
+    no lab worse than 3x the margin, and the addition beats its control. With 5 labs the smallest exact
+    sign-flip p is 0.0625, so p-values, Holm and t intervals are reported but do not decide.
+  - Confirmation stays as drafted for test A: same direction in both institution clusters, scored once
+    after the protocol is hashed (2 clusters allow no significance test).
+  - All studies are re-run under new tags ending `_scr`; the 13-series results remain as provenance and
+    serve as the "before screening" comparison.

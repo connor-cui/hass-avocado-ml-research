@@ -38,7 +38,8 @@ C = 0.1
 RNG = np.random.default_rng(2026)
 
 
-TAG = "qss_k15_lw"            # fix 20 (2026-12-04): parent refitted with per-lab weights
+SFX = "_scr"                   # protocol-screened development set (2026-12-05); must equal fit_ac.RUN_SUFFIX
+TAG = "qss_k15_lw" + SFX       # fix 20 (2026-12-04): parent refitted with per-lab weights
 PARENT = "Mechanistic v2"     # fixes 1, 15, 16: gap-pooled f0, empirical warm prior, f0-averaged cold
 BLEND_W = 0.25                # fix 26: fixed weight on Gwanpua in the template blend
 KRR_LS = (0.5, 1.0, 2.0, 4.0, 8.0)
@@ -245,14 +246,19 @@ def decide(parent: pd.Series, child: pd.Series, name, control: pd.Series | None 
     beats_control = None if control is None else bool(c.mean() < control[labs].mean())
     # Critique fix (2026-12-04): the plan requires every addition to pass a control; with no control the
     # repaired verdict is False ("no control"). The effect criteria are also reported on their own.
-    effect = (diff.mean() >= margin) and (n_better >= 6) and (worst > -3 * margin)
+    # Amendment (2026-12-05, after the protocol screen left 5 labs): the labs criterion is >= 75% of labs
+    # (6/8 as planned; 4/5 now). With 5 labs no exact sign-flip test can reach p < 0.05 (minimum 2/32), so on
+    # development folds the verdict uses the effect criteria and the control only; p-values, Holm and the t
+    # interval are reported as descriptive. Significance is tested once, on locked test A.
+    need = int(np.ceil(0.75 * n))
+    effect = (diff.mean() >= margin) and (n_better >= need) and (worst > -3 * margin)
     core = effect and (beats_control is True)
     return {"Comparison": name, "Parent mean": round(p.mean(), 3), "Child mean": round(c.mean(), 3),
             "Mean improvement": round(diff.mean(), 3), "Required (10%)": round(margin, 3),
             "Bootstrap 95% CI": f"{lo:.3f} to {hi:.3f}",
             "t7 95% CI": f"{diff.mean() - half:.3f} to {diff.mean() + half:.3f}",
             "Sign-flip p": round(sign_flip_p(diff), 4), "Holm p": np.nan,
-            "Labs improved": f"{n_better}/{n}", "Worst lab change": round(worst, 3),
+            "Labs improved": f"{n_better}/{n}", "Labs needed": need, "Worst lab change": round(worst, 3),
             "Control mean": None if control is None else round(control[labs].mean(), 3),
             "Beats control": "no control" if beats_control is None else beats_control,
             "Test-A direction": "pending",
@@ -273,9 +279,9 @@ def finalise(rows, family):
         # size m can only pass if m * 2/2^n < 0.05; report that bound and the criteria other than multiplicity.
         r["Family size"] = m if i in adj else 1
         r["Smallest achievable adjusted p"] = round(min(1.0, (m if i in adj else 1) * 2.0 / 2 ** n), 4)
-        r["Effect criteria met (unadjusted p < 0.05)"] = bool(r["_effect"] and r["_t_lo"] > 0
-                                                              and r["Sign-flip p"] < 0.05)
+        r["Effect criteria met"] = bool(r["_effect"])
         r["Works (repaired rule, dev only)"] = bool(r["_core"] and r["_t_lo"] > 0 and p_used < 0.05)
+        r["Works (dev effect rule, 2026-12-05)"] = bool(r["_core"])
     return rows
 
 
@@ -289,14 +295,14 @@ def main():
     base = load_points(TAG)
     by = {m: base[base["Model"] == m].copy() for m in base["Model"].unique()}
     mech, tmpl, naive = by[PARENT], by["Template (shift+scale)"], by["Naive"]
-    mc_all = pd.read_csv(OUT / "lolo_meancurve_points.csv")
+    mc_all = pd.read_csv(OUT / f"lolo_meancurve{SFX}_points.csv")
     for m in mc_all["Model"].unique():
         by[m] = mc_all[mc_all["Model"] == m].copy()
     exts = {}
-    for name, tag in [("Extension ripe", "qss_k15_ripe_lw"), ("Extension tail", "qss_k15_tail_lw"),
-                      ("Variant Ea free", "qss_k15_ea_lw"), ("Extension basal", "qss_k15_basal_lw"),
-                      ("Extension lag", "qss_k15_lag_lw"), ("Extension fruit spread", "qss_k15_disp_lw"),
-                      ("Censored likelihood", "qss_k15_tobit_lw")]:
+    for name, tag in [("Extension ripe", "qss_k15_ripe_lw" + SFX), ("Extension tail", "qss_k15_tail_lw" + SFX),
+                      ("Variant Ea free", "qss_k15_ea_lw" + SFX), ("Extension basal", "qss_k15_basal_lw" + SFX),
+                      ("Extension lag", "qss_k15_lag_lw" + SFX), ("Extension fruit spread", "qss_k15_disp_lw" + SFX),
+                      ("Censored likelihood", "qss_k15_tobit_lw" + SFX)]:
         f = OUT / f"lolo_{tag}_points.csv"
         if f.exists():
             e = load_points(tag)
@@ -396,7 +402,7 @@ def main():
     met.round(3).to_csv(OUT / "stage4_secondary_metrics.csv", index=False)
     # Peak metrics (cold), from the per-series score tables.
     sc_rows = pd.read_csv(OUT / f"lolo_{TAG}_predictions_scores.csv")
-    sc_rows = pd.concat([sc_rows, pd.read_csv(OUT / "lolo_meancurve_scores.csv")], ignore_index=True)
+    sc_rows = pd.concat([sc_rows, pd.read_csv(OUT / f"lolo_meancurve{SFX}_scores.csv")], ignore_index=True)
     pk = sc_rows.dropna(subset=["Peak-day error (t25 d)"])
     pk = pk[pk["Obs peak interior"].astype(bool)]
     peak = pk.assign(abs_err=pk["Peak-day error (t25 d)"].abs()).groupby(["Model", "Held-out lab"])[

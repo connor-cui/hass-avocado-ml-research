@@ -1,0 +1,16 @@
+{
+ "options_only": true,
+ "sigma": 0.3,
+ "options": {
+  "fixed": {
+   "kdiff_ref": 9.951453295824564,
+   "Ea_clim": 59000.0
+  },
+  "c0_mode": "qss",
+  "free_ea": false,
+  "weighting": "lab",
+  "ext": "lag",
+  "dev_set": "screened_20261205"
+ },
+ "note": "2026-12-05: options for the exploratory LOLO of extension 'lag' on the protocol-screened development set (copied from fit_qss_k15_lag_lw.json); no full-data fit stored here"
+}

@@ -29,9 +29,9 @@ from model.ailsa_craig import stage4_ml as S  # noqa: E402
 OUT = S.OUT
 TAG = S.TAG
 KEY = ["Held-out lab", "Series", "Index"]
-EXT_TAGS = {"ripe": "qss_k15_ripe_lw", "tail": "qss_k15_tail_lw", "Ea free": "qss_k15_ea_lw",
-            "basal": "qss_k15_basal_lw", "lag": "qss_k15_lag_lw", "fruit spread": "qss_k15_disp_lw",
-            "censored likelihood": "qss_k15_tobit_lw"}
+EXT_TAGS = {"ripe": "qss_k15_ripe_lw" + S.SFX, "tail": "qss_k15_tail_lw" + S.SFX, "Ea free": "qss_k15_ea_lw" + S.SFX,
+            "basal": "qss_k15_basal_lw" + S.SFX, "lag": "qss_k15_lag_lw" + S.SFX, "fruit spread": "qss_k15_disp_lw" + S.SFX,
+            "censored likelihood": "qss_k15_tobit_lw" + S.SFX}
 
 
 def hybrid(gw, mc):
@@ -54,7 +54,7 @@ def shape_score(df, col):
 def main():
     base = S.load_points(TAG)
     pick = lambda df, m: df[df["Model"] == m].copy()  # noqa: E731
-    mc = pd.read_csv(OUT / "lolo_meancurve_points.csv")
+    mc = pd.read_csv(OUT / f"lolo_meancurve{S.SFX}_points.csv")
     mc2 = pick(mc, "Mean curve (h=2 d)")
     warm, cold = {}, {}
     warm["Template (hand-set prior)"] = (pick(base, "Template (shift+scale)"), "Warm pred")
@@ -75,7 +75,7 @@ def main():
             warm[f"Extension {name} (v2)"] = (pick(e, "Mechanistic v2"), "Warm pred")
             cold[f"Extension {name} (median f0)"] = (pick(e, "Mechanistic"), "Cold pred")
             cold[f"Extension {name} shape + mean-curve level"] = (hybrid(pick(e, "Mechanistic"), mc2), "pred")
-    p = OUT / "lolo_stretch_points.csv"
+    p = OUT / f"lolo_stretch{S.SFX}_points.csv"
     if p.exists():
         d = pd.read_csv(p)
         warm["Template + stretch (CV prior strength)"] = (d, "Warm pred")
@@ -124,8 +124,9 @@ def main():
         tab.round(3).to_csv(OUT / f"stage5_{kind.lower()}_per_lab.csv")
         print(f"\n{kind}: mean per-lab log-RMSE\n", tab.mean().sort_values().round(3).to_string())
     pd.set_option("display.width", 320); pd.set_option("display.max_colwidth", 90)
-    print("\n", dec[["Comparison", "Parent mean", "Child mean", "Labs improved", "Sign-flip p", "Holm p",
-                     "Works (repaired rule, dev only)"] + (["Child shape score"] if "Child shape score" in dec else [])
+    print("\n", dec[["Comparison", "Role", "Parent mean", "Child mean", "Labs improved", "Worst lab change",
+                     "Sign-flip p", "Beats control", "Effect criteria met",
+                     "Works (dev effect rule, 2026-12-05)"] + (["Child shape score"] if "Child shape score" in dec else [])
                 ].to_string(index=False))
 
 

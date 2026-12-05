@@ -19,6 +19,12 @@ Only metadata was read: series IDs, time points, labs and time origins.
 | GAR24-F4B-C | Kao-Kniffin lab, Cornell (with Giovannoni) → **BTI network** | BR+ | 1-4 daily | 4 | |
 | WAN14-F5B-AC | Ye / Zhang lab, Huazhong Agricultural University → **Huazhong** | BR+ | 0-15, every 3 d | 6 | |
 
+Secondary only (decided 2026-12-05, before any test-A scoring): CHY24-F1F-20H and CHY24-F1F-15H pass every
+test-A data rule (protocol screen, `docs/ailsa_craig_protocol_screen.md`) but are very early harvests (20 and
+15 DPA) from a lab already in test A. They are scored and reported separately and never enter the headline
+cluster verdict. Development set changed on 2026-12-05 (10 series / 5 labs); the frozen models must be fitted
+on that set.
+
 Limits to state with every result:
 - There are effectively **2 independent clusters**, not 4 labs, so no significance test is possible.
   Results are directions and sizes per series and per cluster.

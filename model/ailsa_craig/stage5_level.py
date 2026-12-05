@@ -26,7 +26,7 @@ OUT = F.OUT
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tag", default="qss_k15_lw")
+    ap.add_argument("--tag", default="qss_k15_lw" + F.RUN_SUFFIX)
     a = ap.parse_args()
     pts = pd.read_csv(OUT / f"lolo_{a.tag}_points.csv")
     fs = pd.read_csv(OUT / f"lolo_{a.tag}_fold_lab_scales.csv")

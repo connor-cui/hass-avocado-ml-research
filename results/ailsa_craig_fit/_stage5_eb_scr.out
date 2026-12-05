@@ -1,0 +1,11 @@
+Held-out lab  Gwanpua lab-scale SD  Gwanpua residual SD  Template residual SD  Mean-curve residual SD
+       CAN09                   0.5                0.500                 0.253                   0.516
+       GAM20                   0.5                0.429                 0.202                   0.600
+       ITO21                   0.5                0.478                 0.244                   0.581
+        MA16                   0.5                0.428                 0.226                   0.497
+       SAL07                   0.5                0.418                 0.192                   0.529
+Model
+Gwanpua v2 (EB priors)          82
+Mean curve h=2 d (EB priors)    82
+Template (EB priors)            82
+dtype: int64
