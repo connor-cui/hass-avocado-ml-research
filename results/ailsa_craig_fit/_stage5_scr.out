@@ -8,6 +8,7 @@ Extension fruit spread (v2)                           0.687
 Template (hand-set prior)                             0.696
 Control: observed-noise bank                          0.719
 Extension tail (v2)                                   0.791
+Synthetic: parameter-sample bank                      0.795
 Extension ripe (v2)                                   0.797
 Gwanpua v2 (EB priors)                                0.809
 Extension censored likelihood (v2)                    0.814
@@ -17,7 +18,6 @@ Mean curve h=2 d (EB priors)                          0.850
 Gwanpua v2 (CV prior strength)                        0.882
 Extension basal (v2)                                  0.889
 Extension Ea free (v2)                                0.917
-Synthetic: parameter-sample bank                      0.957
 Control: mean curve on log-linear interpolation       1.102
 Synthetic: mean curve on mechanistic interpolation    1.214
 
@@ -38,6 +38,7 @@ Extension Ea free shape + mean-curve level                0.907
 Extension basal shape + mean-curve level                  0.915
 Control: flat shape + mean-curve level                    0.925
 Mechanistic v2 + temperature level                        0.981
+Synthetic: parameter-sample bank                          1.010
 Mechanistic + temperature level                           1.012
 Extension ripe (median f0)                                1.106
 Gwanpua v2 (parent)                                       1.161
@@ -50,7 +51,6 @@ Extension Ea free (median f0)                             1.232
 Extension tail (median f0)                                1.256
 Extension basal (median f0)                               1.311
 Gwanpua, stage covariate                                  1.451
-Synthetic: parameter-sample bank                          1.654
 
                                                                                Comparison                             Role  Parent mean  Child mean Labs improved  Worst lab change  Sign-flip p Beats control  Effect criteria met  Works (dev effect rule, 2026-12-05)  Child shape score
                                Warm: Gwanpua v2 (parent) vs Template (CV prior strength)                        candidate        0.389       0.818           1/5            -0.754       0.1250    no control                False                                False                NaN
@@ -64,7 +64,7 @@ Synthetic: parameter-sample bank                          1.654
                        Warm: Extension fruit spread (v2) vs Template (CV prior strength)                        candidate        0.389       0.687           1/5            -0.515       0.1250    no control                False                                False                NaN
                 Warm: Extension censored likelihood (v2) vs Template (CV prior strength)                        candidate        0.389       0.814           1/5            -0.754       0.1250    no control                False                                False                NaN
 Warm: Synthetic: mean curve on mechanistic interpolation vs Template (CV prior strength)                        candidate        0.389       1.214           0/5            -1.635       0.0625         False                False                                False                NaN
-                  Warm: Synthetic: parameter-sample bank vs Template (CV prior strength)                        candidate        0.389       0.957           0/5            -1.038       0.0625         False                False                                False                NaN
+                  Warm: Synthetic: parameter-sample bank vs Template (CV prior strength)                        candidate        0.389       0.795           0/5            -0.760       0.0625         False                False                                False                NaN
                          Warm: Template (hand-set prior) vs Template (CV prior strength) baseline or control (own family)        0.389       0.696           1/5            -0.824       0.1250    no control                False                                False                NaN
               Warm: Mean curve h=2 d (CV prior strength) vs Template (CV prior strength) baseline or control (own family)        0.389       0.573           1/5            -0.342       0.1250    no control                False                                False                NaN
                               Warm: Template (EB priors) vs Template (CV prior strength) baseline or control (own family)        0.389       0.533           1/5            -0.262       0.1875    no control                False                                False                NaN
@@ -92,7 +92,7 @@ Warm: Synthetic: mean curve on mechanistic interpolation vs Template (CV prior s
                      Cold: Extension censored likelihood (median f0) vs Mean curve h=2 d                        candidate        0.840       1.206           0/5            -0.717       0.0625    no control                False                                False              0.523
         Cold: Extension censored likelihood shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.824           4/5            -0.428       0.9375          True                False                                False              0.523
             Cold: Synthetic: mean curve on mechanistic interpolation vs Mean curve h=2 d                        candidate        0.840       0.906           0/5            -0.157       0.0625         False                False                                False              0.607
-                              Cold: Synthetic: parameter-sample bank vs Mean curve h=2 d                        candidate        0.840       1.654           0/5            -1.311       0.0625         False                False                                False              0.588
+                              Cold: Synthetic: parameter-sample bank vs Mean curve h=2 d                        candidate        0.840       1.010           0/5            -0.397       0.0625         False                False                                False              0.534
                               Cold: Gwanpua shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.827           4/5            -0.443       0.9375          True                False                                False              0.525
                            Cold: Gwanpua v2 shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.838           2/5            -0.174       1.0000         False                False                                False              0.573
                                             Cold: Template + stretch vs Mean curve h=2 d baseline or control (own family)        0.840       1.229           1/5            -1.080       0.3125    no control                False                                False              0.583
