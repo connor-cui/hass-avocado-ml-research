@@ -16,3 +16,7 @@ lolo basal rc=0 Sat Dec  5 02:24:25 EST 2026
 lolo lag rc=0 Sat Dec  5 02:28:24 EST 2026
 lolo tobit rc=0 Sat Dec  5 02:41:16 EST 2026
 resume after interruption Sat Dec  5 12:30:06 EST 2026
+lolo disp rc=0 Sat Dec  5 14:05:12 EST 2026
+stage4 rc=0 Sat Dec  5 14:07:41 EST 2026
+stage5 rc=0 Sat Dec  5 14:08:00 EST 2026
+all done Sat Dec  5 14:08:00 EST 2026
