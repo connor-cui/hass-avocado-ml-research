@@ -1,36 +1,43 @@
 # Ailsa Craig work: status and resume point
 
-AI-maintained (Claude). Updated at every step and committed with it, so work can be resumed from any device or
-session. Branch: `ailsa-craig-tomato`. Last update: 2026-12-05 (EST).
+AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-05 14:40 EST.
 
 ## Where things stand
 
 | Step | State | Output |
 |---|---|---|
-| Protocol screen and PDF audit (10 series, 5 labs) | done, committed | `docs/ailsa_craig_protocol_screen.md` |
-| Dev decision rule amended (effect criteria; test A = direction in both clusters) | done, committed | `docs/ailsa_craig_fit_plan.md` |
-| Screened rerun: full fit, ident, profile, mean curve, stretch, parent + 6 extension LOLOs, stage-5 methods | done (rc=0) | `results/ailsa_craig_fit/*_scr*` |
-| Fruit-spread LOLO, then stage 4 and stage 5 comparisons | done (rc=0); no candidate meets the dev effect rule | `_stage5_scr.out`, `stage5_decisions.csv` |
-| Synthetic data, one file per original dataset, fold-honest | done | `model/ailsa_craig/synthetic_ac.py`; files in `data/synthetic/ailsa_craig/` (gitignored, regenerate with the script, seed fixed) |
-| Synthetic-trained predictors + non-mechanistic controls | done, not yet critiqued | `model/ailsa_craig/stage5_synth.py`, `lolo_synth_qss_k15_lw_scr_points.csv` |
-| Synthetic parameter recovery + 5 %/10 % noise robustness | done: Km_clim and theta poorly recovered (2/12 and 3/12 within 25 %, biased up ~50 % and ~35 %); Vmax, kclim biased up ~15 %; stable under 5-10 % noise | `model/ailsa_craig/synthetic_recovery.py`, `synthetic_recovery_*.csv` |
-| Peak timing vs 17 other-source series (plausibility only) | done, not yet critiqued | `model/ailsa_craig/peak_timing_check.py`, `peak_timing_*.csv` |
-| Double independent critique of all of the above | running (two independent reviewers) | reports go to the session scratchpad, then into `docs/ailsa_craig_deviations_log.md` |
-| Fix, re-run affected parts, commit, then send final metrics | after critique | |
+| Protocol screen and PDF audit (10 series, 5 labs) | done; ITO21 now found to fail rule X4 as written (no stated temperature for its ethylene fruit) - **waiting for the user's decision** | `docs/ailsa_craig_protocol_screen.md` |
+| Dev decision rule amended (effect criteria; test A = direction in both clusters) | written 12-05 before the rerun; binds after the user's review | `docs/ailsa_craig_fit_plan.md` |
+| Screened rerun: every fit, LOLO, extension and stage-4/5 comparison | done (rc=0) | `results/ailsa_craig_fit/*_scr*`, `stage4_decisions.csv`, `stage5_decisions.csv` |
+| Synthetic data, one file per original dataset, fold-honest | done (regenerated after fix A1) | `model/ailsa_craig/synthetic_ac.py`; files in `data/synthetic/ailsa_craig/` (gitignored; regenerate with the script, seed fixed) |
+| Synthetic-trained predictors + non-mechanistic controls | done, critiqued, fixed | `model/ailsa_craig/stage5_synth.py` |
+| Synthetic parameter recovery + 5 %/10 % noise robustness | done, critiqued | `synthetic_recovery_*.csv` |
+| Peak timing vs other sources | withdrawn as evidence (overlaps demoted test B; threshold-dependent) | deviations log |
+| Double independent critique | done; all confirmed fixes applied and affected parts re-run | `docs/ailsa_craig_deviations_log.md` (12-05 rows, identifiability decision, bounds table) |
+| Final metrics sent to the user | 2026-12-05 | |
 
-## Interim numbers (not yet critiqued; mean per-lab log-RMSE, lower is better)
+## Final development results (screened set, 5 labs; mean per-lab log-RMSE, lower is better)
 
-Synthetic-trained methods do **not** beat their baselines or their own non-mechanistic controls:
-cold: mean curve 0.840, mechanistic-interpolation mean curve 0.906 (control 0.856), parameter-sample bank 1.654
-(control "observed-noise bank" 0.765); warm k=2: CV template 0.389, bank 0.957 (control 0.719).
-Peak timing: other sources peak a median 3 d after breaker (IQR 3-4, 17 series); the fitted model gives
-4.9 d at 25 C and 8.2 d at 20 C (25 % breaker threshold), i.e. a slower rise-to-peak than on-vine fruit.
+All exploratory (methods chosen after earlier results were seen); no locked test has been scored.
+- **No method meets the dev effect rule against the best baseline.**
+- Warm start (first 2 points): best = template with CV prior strength 0.389. Best mechanistic: fruit-spread
+  extension 0.687; Gwanpua v2 0.818.
+- Cold start: mean curve (h = 2 d) 0.840. Best mechanistic: tail-shape + mean-curve level 0.815 (4/5 labs, gain
+  3 %, needs 10 %); Gwanpua shape + mean-curve level 0.827; Gwanpua v2 alone 1.161. Strongest predictor overall:
+  "observed-noise bank" 0.765 (a non-mechanistic control; post hoc, a lead only).
+- Synthetic-trained: parameter-sample bank cold 1.010 / warm 0.795 (after fix A1; was 1.654 / 0.957), loses to
+  baselines and to its control; mechanistic-interpolation mean curve cold 0.906 vs its control 0.856.
+- Stage 4 passes vs Gwanpua v2 only: warm 25 % Gwanpua + template blend (fails against its own template, 3/5) and
+  cold residual KRR (provisional, second-order leak; still loses to the mean curve).
+- Calibration (cold, nominal 90 %): Gwanpua v2 covers 72 %, mean curve 89 %.
+- Identifiability: Km_clim not identifiable; theta and Vmax weak; kclim within about 2-3x. Recovery is biased up
+  (11/12 replicates above truth).
 
 ## How to resume
 
-1. Check the log above for `all done`. If a step is missing, re-run only that step (commands in the scripts).
-2. Run `model/ailsa_craig/stage5_compare.py` again after `stage5_synth.py` so the synthetic methods are scored.
-3. Run the double critique (code + outputs only, no conclusions), fix, commit, push, then report metrics.
-
-Still open: hierarchical Bayesian method; fixes 19, 28, 29; the user must freeze and hash the test-A protocol
-before test A is scored; paywalled sources MUR93, LIL17, YOK09 supplement, LU01.
+1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-05 rows).
+2. Pending user decisions: (a) exclude ITO21 under X4 (then everything re-runs on 4 labs); (b) freeze and hash
+   the test-A protocol before test A is scored.
+3. Still open: hierarchical Bayesian method; nested-fold KRR; fixes 19, 28, 29; paywalled sources MUR93, LIL17,
+   YOK09 supplement, LU01.
