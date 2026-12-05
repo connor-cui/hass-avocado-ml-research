@@ -1,0 +1,18 @@
+                Parameters  Collinearity index
+Vmax + kclim_ref + Km_clim               16.86
+            Vmax + Km_clim               15.54
+       kclim_ref + Km_clim               12.81
+          Vmax + kclim_ref               10.39
+            Vmax  kclim_ref  Km_clim
+Vmax       1.000      0.994   -0.999
+kclim_ref  0.994      1.000   -0.993
+Km_clim   -0.999     -0.993    1.000
+                                 Parameters  Collinearity index
+Vmax + kclim_ref + Km_clim + all lab scales               911.0
+            Vmax + Km_clim + all lab scales               904.7
+          Vmax + kclim_ref + all lab scales                13.9
+       kclim_ref + Km_clim + all lab scales                13.6
+                      Vmax + all lab scales                 1.5
+                   Km_clim + all lab scales                 1.4
+                 kclim_ref + all lab scales                 1.4
+{'kclim_25C': 0.7582669266059215, 'Vmax_over_rho': 0.00011540657827914821, 'theta_25C': 0.07528053688637174}
