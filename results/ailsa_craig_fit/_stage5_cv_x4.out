@@ -1,0 +1,4 @@
+{'Held-out lab': 'CAN09', 'Gwanpua v2 (CV prior strength)': 0.125, 'Template (CV prior strength)': 0.125, 'Mean curve h=2 d (CV prior strength)': 0.0625}
+{'Held-out lab': 'GAM20', 'Gwanpua v2 (CV prior strength)': 0.25, 'Template (CV prior strength)': 0.125, 'Mean curve h=2 d (CV prior strength)': 0.125}
+{'Held-out lab': 'MA16', 'Gwanpua v2 (CV prior strength)': 0.125, 'Template (CV prior strength)': 0.5, 'Mean curve h=2 d (CV prior strength)': 0.125}
+{'Held-out lab': 'SAL07', 'Gwanpua v2 (CV prior strength)': 0.5, 'Template (CV prior strength)': 0.125, 'Mean curve h=2 d (CV prior strength)': 0.0625}
