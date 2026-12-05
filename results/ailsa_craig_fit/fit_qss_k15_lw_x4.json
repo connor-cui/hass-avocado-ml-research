@@ -1,0 +1,16 @@
+{
+ "options_only": true,
+ "sigma": 0.3,
+ "options": {
+  "fixed": {
+   "kdiff_ref": 9.951453295824564,
+   "Ea_clim": 59000.0
+  },
+  "c0_mode": "qss",
+  "free_ea": false,
+  "ext": null,
+  "weighting": "lab",
+  "dev_set": "screened_x4_20261205"
+ },
+ "note": "2026-12-05: parent options for the 4-lab LOLO; replaced by the full fit when it finishes"
+}
