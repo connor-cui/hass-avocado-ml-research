@@ -1,0 +1,20 @@
+                               Cold log-RMSE        Warm log-RMSE        Warm k=3 log-RMSE        Cold MAPE %         Warm MAPE %        
+                                        mean median          mean median              mean median        mean  median        mean  median
+Model                                                                                                                                    
+Mechanistic                            0.902  0.902         0.771  0.540             0.763  0.701      72.412  60.926      61.579  53.281
+Mechanistic v2                         0.934  0.957         0.691  0.517             0.754  0.701      72.292  55.292      58.906  52.154
+Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.707  0.518               NaN    NaN         NaN     NaN      61.206  52.726
+Mechanistic v2 [prior SD x2]             NaN    NaN         0.715  0.536               NaN    NaN         NaN     NaN      58.347  47.151
+Naive                                  0.883  0.917         1.323  1.049             1.243  0.974      64.432  62.447      68.829  75.007
+Template (shift+scale)                 0.953  0.914         0.562  0.559             0.699  0.574      67.143  54.369      39.065  35.965
+Template [prior SD x0.5]                 NaN    NaN         0.385  0.389               NaN    NaN         NaN     NaN      28.202  27.789
+Template [prior SD x2]                   NaN    NaN         0.995  0.736               NaN    NaN         NaN     NaN      55.197  53.531
+     lab    Vmax  kclim_ref  Km_clim  kdiff_ref  Ea_clim
+0  CAN09  0.0920     0.1661   0.0004     9.9515  59000.0
+1  GAM20  0.1004     0.1694   0.0004     9.9515  59000.0
+2  ITO21  0.1047     0.1688   0.0004     9.9515  59000.0
+3   LI20  0.1004     0.1637   0.0003     9.9515  59000.0
+4   MA16  0.1077     0.1595   0.0004     9.9515  59000.0
+5  SAL07  0.0933     0.1624   0.0003     9.9515  59000.0
+6   WU26  0.1018     0.1820   0.0004     9.9515  59000.0
+7  YOK09  0.1109     0.1584   0.0004     9.9515  59000.0

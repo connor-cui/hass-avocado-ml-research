@@ -42,8 +42,13 @@ STAGE = {"YOK09-F5-WT-no1MCP": "MG", "SAL07-F2A-WT": "MG", "GAM20-F2A-MG": "MG",
 
 
 def f_star(prob, shared, temp_c):
-    """Take-off threshold f*(T) for the fitted shared parameters at temperature temp_c (P = 0)."""
+    """Take-off threshold f*(T) for the fitted shared parameters at temperature temp_c (P = 0).
+    Critique fix (2026-12-04, reviewer B): with constant production (p_ripe > 0 or p_basal > 0) there is no
+    hard threshold (every f0 > 0 ripens eventually; see tests), so nan is returned and callers use the
+    no-threshold branch (f0 parameterised directly on the logit scale)."""
     from model.ailsa_craig.simulate_ac import arrhenius, EA_DIFF, take_off_threshold
+    if shared.get("p_ripe", 0.0) > 0 or shared.get("p_basal", 0.0) > 0:
+        return float("nan")
     tk = temp_c + 273.15
     kd = arrhenius(shared["kdiff_ref"], EA_DIFF, tk)
     kc = arrhenius(shared["kclim_ref"], shared.get("Ea_clim", F.EA_CLIM_DEFAULT), tk)
@@ -61,6 +66,10 @@ def load_best(tag="dev_full"):
 
 def problem_from_meta(series, meta):
     o = meta.get("options") or {"fixed": meta.get("fixed") or {}, "c0_mode": "phi0", "free_ea": False}
+    # Protocol screen (2026-12-05): a fit made on another development set must not be re-evaluated on this one.
+    if o.get("dev_set") != F.DEV_SET_ID:
+        raise ValueError(f"fit options are for development set {o.get('dev_set')!r}, current is {F.DEV_SET_ID!r}; "
+                         "refit under a new tag")
     return F.Problem(series, sigma=meta["sigma"], fixed=o["fixed"], c0_mode=o["c0_mode"], free_ea=o["free_ea"],
                      ext=o.get("ext"), weighting=o.get("weighting", "series"),
                      censor=o.get("censor", False))
@@ -360,6 +369,9 @@ def mech_warm_emp(prob, shared, ser, mu, sd, k_fit=2, sd_mult=1.0):
     t, y = ser["t"], ser["y"]
     yf = y[:k_fit]
     lf = _logit_floor(prob, shared, ser["temp"], eps=0.0)
+    # Critique fix (2026-12-04): with no threshold the "gap" is logit f0 itself and may be negative;
+    # the old code set lf = 0 and kept the 0.02 lower bound, which forced f0 >= 0.5.
+    g_lo = 0.02 if lf > -8 else -8.0
     lf = lf if lf > -8 else 0.0
     g_hi = max(6.0 - lf, 0.1)
 
@@ -372,8 +384,8 @@ def mech_warm_emp(prob, shared, ser, mu, sd, k_fit=2, sd_mult=1.0):
                      (q[0] - mu) / (sd * sd_mult), q[1] / (F.LAB_SD * sd_mult)]
     best = None
     for g0 in sorted({0.05, mu, mu + 1.0, mu + 2.5}):
-        g0 = float(np.clip(g0, 0.03, g_hi - 0.01))
-        r = least_squares(res, [g0, 0.0], bounds=([0.02, -3], [g_hi, 3]))
+        g0 = float(np.clip(g0, g_lo + 0.01, g_hi - 0.01))
+        r = least_squares(res, [g0, 0.0], bounds=([g_lo, -3], [g_hi, 3]))
         if best is None or r.cost < best.cost:
             best = r
     return prob.predict(shared, float(expit(lf + best.x[0])), best.x[1], ser)

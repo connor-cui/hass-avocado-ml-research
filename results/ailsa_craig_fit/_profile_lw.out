@@ -1,0 +1,11 @@
+Parameter     Best  95% profile CI low  95% profile CI high  Lower bounded  Upper bounded  Points retried
+  Km_clim 0.000365            0.000029             0.001316           True           True               1
+     Vmax 0.102125            0.060223             0.199429           True           True               0
+kclim_ref 0.164528            0.096456             0.262783           True           True               0
+     Quantity     Best  Bootstrap 2.5%  Bootstrap 97.5%  Bootstrap median
+         Vmax 0.102125        0.079509         0.123382          0.103242
+    kclim_ref 0.164528        0.144188         0.210803          0.170132
+      Km_clim 0.000365        0.000299         0.000504          0.000371
+    kclim_25C 0.588318        0.515588         0.753787          0.608357
+Vmax_over_rho 0.000102        0.000080         0.000123          0.000103
+    theta_25C 0.053639        0.044426         0.081847          0.056574

@@ -6,7 +6,7 @@ Gwanpua: lab-scale SD 0.6) favour some methods by accident: halving the template
 error from 0.56 to 0.39. Here every warm-start hyperparameter is estimated from the training fold only:
 - prior centre: lab-weighted mean of the per-series parameter in the series' start-stage group
   (group used only with >= 3 training series from >= 2 labs, else all training series);
-- prior SD: lab-weighted SD of that parameter over the same series (floor 0.1);
+- prior SD: lab-weighted SD of that parameter over the same series (floor 0.5 after the critique; was 0.1);
 - residual SD: the method's own lab-weighted residual RMS on its training fits.
 The same rule is applied to all three methods, so none gets hand-tuned priors.
 
@@ -36,12 +36,19 @@ from model.ailsa_craig import baseline_meancurve as MC  # noqa: E402
 
 C = F.C_LOG
 OUT = F.OUT
-SD_FLOOR = 0.1
+# Critique fix (2026-12-04, reviewer A): the hyperparameters came partly from unidentified per-series fits
+# (e.g. CAN09-RRH, 3 declining points, peak time -8 d), and the 0.1 SD floor let them dominate. Now series
+# with fewer than MIN_N points are left out of the hyperparameter estimates, and the SD floor is 0.5 (the
+# floor used by Gwanpua v2's empirical prior).
+SD_FLOOR = 0.5
+MIN_N = 4
 
 
 def groups_for(train, values):
-    """Per start-stage group: (values, lab-equal weights), same eligibility rule as evaluate_ac.gap_groups."""
-    return E.gap_groups(train, values)
+    """Per start-stage group: (values, lab-equal weights), same eligibility rule as evaluate_ac.gap_groups,
+    using only training series with at least MIN_N points."""
+    keep = [i for i, s in enumerate(train) if len(s["y"]) >= MIN_N]
+    return E.gap_groups([train[i] for i in keep], [values[i] for i in keep])
 
 
 def centre_sd(groups, sid):
@@ -144,7 +151,7 @@ def main():
         shared = {k: float(fp.loc[held, k]) for k in F.SHARED_ALL if k in fp.columns and pd.notna(fp.loc[held, k])}
         g = ff[ff["Held-out lab"] == held].set_index("Series")
         gaps = [float(g.loc[s["id"], "gap"]) for s in train]
-        ggroups = E.gap_groups(train, gaps)
+        ggroups = groups_for(train, gaps)
         ls = np.log(fs[fs["Held-out lab"] == held]["Scale"].to_numpy())
         sd_s = float(max(SD_FLOOR, np.sqrt(np.mean(ls ** 2))))
         tp, gmu, gla, tres = template_eb(train)

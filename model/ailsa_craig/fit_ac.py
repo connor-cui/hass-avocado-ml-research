@@ -29,7 +29,7 @@ from scipy.stats import qmc
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from model.ailsa_craig.simulate_ac import simulate_efflux  # noqa: E402
+from model.ailsa_craig.simulate_ac import simulate_efflux, simulate_efflux_multi  # noqa: E402
 
 DATA = ROOT / "data" / "experimental" / "ailsa_craig" / "Ailsa_Craig_Integrated.csv"
 OUT = ROOT / "results" / "ailsa_craig_fit"
@@ -46,9 +46,31 @@ EXT_PARAM = {"ripe": "p_ripe", "tail": "b_tail", "basal": "p_basal", "lag": "k_l
 # spread N(logit f0, s_disp^2) around the series value; 5-node Gauss-Hermite quadrature.
 GH_X, GH_W = np.polynomial.hermite_e.hermegauss(5)
 GH_W = GH_W / GH_W.sum()
+# Critique fix (2026-12-04, both reviewers): the integrand has a step at the take-off threshold f* and a
+# near-singular region just above it (time to take-off diverges), so 5-node Gauss-Hermite was off by up to
+# ~1.3 log units. Now: Gauss-Legendre on the probability scale u = Phi(z), split at
+# u* = Phi((logit f* - logit f0) / s_disp), DISP_N nodes per side clustered towards u* (u = u* +- v^3),
+# all fruit solved in one stacked ODE (simulate_efflux_multi). Checked against a 600-node reference at
+# the saved fold optima: max error 0.025 log units (5-node GH: 1.37). With no threshold, split at the median.
+DISP_N, DISP_P = 16, 3
+GL_X, GL_W = np.polynomial.legendre.leggauss(DISP_N)
+
+
+def disp_nodes(lf, sd, lfs=None):
+    """Nodes (logit f0 values) and weights for E[g(lf + sd * Z)], Z ~ N(0, 1), split at logit f* = lfs."""
+    u_s = norm.cdf((lfs - lf) / sd) if lfs is not None and np.isfinite(lfs) else 0.5
+    u_s = float(np.clip(u_s, 1e-12, 1 - 1e-12))
+    v, wv = (GL_X + 1) / 2, GL_W / 2
+    dv = DISP_P * v ** (DISP_P - 1) * wv
+    u = np.r_[u_s - u_s * v ** DISP_P, u_s + (1 - u_s) * v ** DISP_P]
+    w = np.r_[u_s * dv, (1 - u_s) * dv]
+    u = np.clip(u, 1e-15, 1 - 1e-15)
+    return lf + sd * norm.ppf(u), w
 # Left-censored points (critique 24, 2026-12-04): markers on the x-axis or hidden low markers, by series and day.
 # Censoring level = lowest non-censored value in the series ("lowest positive value plotted" rule).
-CENSORED = {"MA16-F1-MG1": (0.0, 1.0), "YOK09-F5-WT-no1MCP": (1.0, 3.0)}
+# Critique fix (2026-12-04, both reviewers): YOK09 day 3 removed. Its recorded value (0.21) is above the
+# censoring level (0.15), so treating it as "<= 0.15" contradicted the reading; critique 24 named day 1 only.
+CENSORED = {"MA16-F1-MG1": (0.0, 1.0), "YOK09-F5-WT-no1MCP": (1.0,)}
 EA_CLIM_DEFAULT = 59000.0
 
 
@@ -59,9 +81,17 @@ def kdiff_ref_from_25c(k25):
 F0_PRIOR_MU, F0_PRIOR_SD = logit(0.24), 2.5
 LAB_SD, SUM_SD = 0.6, 0.05
 
-DEV_SERIES = ["YOK09-F5-WT-no1MCP", "SAL07-F2A-WT", "GAM20-F2A-MG", "GAM20-F2B-BR", "GAM20-F2C-EO",
-              "MA16-F1-MG1", "MA16-AF1-MG2", "MA16-AF1-MG3", "ITO21-F3C-WT", "LI20-F2B-AIR",
-              "WU26-F2B-CON", "CAN09-T1-MGH", "CAN09-T1-RRH"]
+DEV_SERIES_PRE_SCREEN = ["YOK09-F5-WT-no1MCP", "SAL07-F2A-WT", "GAM20-F2A-MG", "GAM20-F2B-BR", "GAM20-F2C-EO",
+                         "MA16-F1-MG1", "MA16-AF1-MG2", "MA16-AF1-MG3", "ITO21-F3C-WT", "LI20-F2B-AIR",
+                         "WU26-F2B-CON", "CAN09-T1-MGH", "CAN09-T1-RRH"]
+# Protocol-fitness screen (2026-12-05, user request; rules and evidence in docs/ailsa_craig_protocol_screen.md).
+# These controls were kept enclosed without ethylene scrubbing, so headspace ethylene built up (rule X3); each
+# was confirmed in the paper's own Methods. Excluded from fitting, not deleted. Post hoc (logged).
+EXCLUDED = {"YOK09-F5-WT-no1MCP": "X3: airtight chamber with soda lime, opened once a day for ventilation",
+            "LI20-F2B-AIR": "X3: air-tight 1 L container, kept continually, air replaced every 24 h",
+            "WU26-F2B-CON": "X3: sealed container, gas replaced every 24 h for 3 cycles"}
+DEV_SERIES = [s for s in DEV_SERIES_PRE_SCREEN if s not in EXCLUDED]
+DEV_SET_ID = "screened_20261205"   # recorded in every fit's options; old fits (no id) cannot be re-evaluated
 TEST_A = ["BAR12-F4B-AC", "CHY24-F1F-30H", "GAR24-F4B-C", "WAN14-F5B-AC"]
 
 
@@ -159,7 +189,7 @@ class Problem:
 
     def options(self):
         return {"fixed": self.fixed, "c0_mode": self.c0_mode, "free_ea": self.free_ea, "ext": self.ext,
-                "weighting": self.weighting, "censor": self.censor}
+                "weighting": self.weighting, "censor": self.censor, "dev_set": DEV_SET_ID}
 
     # ---- packing -------------------------------------------------------------------------
     def bounds(self):
@@ -205,10 +235,29 @@ class Problem:
         sd = shared.get("s_disp")
         if sd:
             lf = np.log(f0_i / (1.0 - f0_i))
-            y = sum(w * self._sim(shared, float(np.clip(expit(lf + sd * x), 1e-6, 1 - 1e-6)), ser, t)
-                    for x, w in zip(GH_X, GH_W))
+            xs, ws = disp_nodes(lf, sd, self._logit_fstar(shared, ser["temp"]))
+            f0s = np.clip(expit(xs), 1e-6, 1 - 1e-6)
+            if shared.get("k_lag") is None:
+                y = ws @ simulate_efflux_multi(
+                    t, shared["Vmax"], shared["kdiff_ref"], shared["kclim_ref"], shared["Km_clim"], f0s,
+                    ser["temp"], ea_clim=shared.get("Ea_clim", EA_CLIM_DEFAULT), c0_mode=self.c0_mode,
+                    p_ripe=shared.get("p_ripe", 0.0), b_tail=shared.get("b_tail", 1.0),
+                    p_basal=shared.get("p_basal", 0.0))
+            else:
+                y = sum(w * self._sim(shared, float(f), ser, t) for f, w in zip(f0s, ws))
             return np.exp(s_lab) * y
         return np.exp(s_lab) * self._sim(shared, f0_i, ser, t)
+
+    @staticmethod
+    def _logit_fstar(shared, temp_c):
+        from model.ailsa_craig.simulate_ac import arrhenius, EA_DIFF, take_off_threshold
+        if shared.get("p_ripe", 0.0) > 0 or shared.get("p_basal", 0.0) > 0:
+            return None
+        tk = temp_c + 273.15
+        fs = take_off_threshold(shared["Vmax"], arrhenius(shared["kdiff_ref"], EA_DIFF, tk),
+                                arrhenius(shared["kclim_ref"], shared.get("Ea_clim", EA_CLIM_DEFAULT), tk),
+                                shared["Km_clim"], shared.get("b_tail", 1.0))
+        return float(np.log(fs / (1 - fs))) if np.isfinite(fs) and 0 < fs < 1 else None
 
     def _sim(self, shared, f0_i, ser, t):
         return simulate_efflux(t, shared["Vmax"], shared["kdiff_ref"], shared["kclim_ref"],
@@ -257,7 +306,9 @@ class Problem:
         r = []
         for i, ser in enumerate(self.series):
             yhat = self.predict(shared, f0[i], s[self.lab_idx[i]], ser)
-            r.append(np.sqrt(np.mean((np.log(ser["y"] + C_LOG) - np.log(yhat + C_LOG)) ** 2)))
+            # Critique fix (2026-12-04): censored points are bounds, not readings; leave them out of sigma.
+            keep = ~self.cens[i]
+            r.append(np.sqrt(np.mean((np.log(ser["y"][keep] + C_LOG) - np.log(yhat[keep] + C_LOG)) ** 2)))
         return np.array(r)
 
 

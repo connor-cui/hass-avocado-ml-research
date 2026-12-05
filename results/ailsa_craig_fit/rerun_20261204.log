@@ -12,3 +12,8 @@ profile done rc=0 Fri Dec  4 02:21:29 EST 2026
 stage4 done rc=0 Fri Dec  4 02:35:54 EST 2026
 lolo qss_k15_ea_lw (retry) done rc=0 Fri Dec  4 02:41:32 EST 2026
 lolo qss_k15_basal_lw done rc=0 Fri Dec  4 02:52:10 EST 2026
+lolo qss_k15_lag_lw done rc=0 Fri Dec  4 03:02:06 EST 2026
+lolo qss_k15_tobit_lw done rc=0 Fri Dec  4 03:09:27 EST 2026
+lolo qss_k15_disp_lw done rc=0 Fri Dec  4 05:00:57 EST 2026
+critique-fix reruns start Fri Dec  4 05:27:03 EST 2026
+critique-fix reruns (relaunch; first launch was stopped at session end) start Sat Dec  5 00:11:57 EST 2026

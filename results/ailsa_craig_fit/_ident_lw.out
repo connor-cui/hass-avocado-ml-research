@@ -1,0 +1,19 @@
+                Parameters  Collinearity index
+Vmax + kclim_ref + Km_clim               13.48
+            Vmax + Km_clim               12.20
+       kclim_ref + Km_clim               11.03
+          Vmax + kclim_ref                8.75
+            Vmax  kclim_ref  Km_clim
+Vmax       1.000      0.991   -0.999
+kclim_ref  0.991      1.000   -0.990
+Km_clim   -0.999     -0.990    1.000
+                                 Parameters  Collinearity index
+Vmax + kclim_ref + Km_clim + all lab scales              2121.8
+            Vmax + Km_clim + all lab scales              2119.3
+          Vmax + kclim_ref + all lab scales                12.9
+       kclim_ref + Km_clim + all lab scales                12.4
+                      Vmax + all lab scales                 1.6
+                 kclim_ref + all lab scales                 1.5
+                   Km_clim + all lab scales                 1.4
+{'kclim_25C': 0.5883184588033168, 'Vmax_over_rho': 0.00010212458454235952, 'theta_25C': 0.05363935777461292}
+saved D:\Connor's_Drive\Codex_Editing\results\ailsa_craig_fit\fit_qss_k15_lw_series.png

@@ -1,16 +1,18 @@
 Comparison,Parent mean,Child mean,Mean improvement,Required (10%),Bootstrap 95% CI,t7 95% CI,Sign-flip p,Holm p,Labs improved,Worst lab change,Control mean,Beats control,Test-A direction,"Works (old rule, dev only)","Works (repaired rule, dev only)"
-Warm: Extension ripe vs Gwanpua v2,0.69,0.635,0.055,0.069,-0.118 to 0.194,-0.149 to 0.258,0.5547,0.625,6/8,-0.458,,n/a,pending,False,False
-Warm: Extension tail vs Gwanpua v2,0.69,0.584,0.106,0.069,0.021 to 0.183,0.003 to 0.209,0.0625,0.25,7/8,-0.112,,n/a,pending,True,False
-Warm: Template + 25% Gwanpua blend vs Gwanpua v2,0.69,0.515,0.175,0.069,0.027 to 0.370,-0.049 to 0.399,0.0703,0.25,6/8,-0.064,0.698,True,pending,True,False
-Warm: Gwanpua + residual KRR vs Gwanpua v2,0.69,0.553,0.137,0.069,-0.111 to 0.358,-0.171 to 0.446,0.3125,0.625,5/8,-0.477,0.749,True,pending,False,False
+Warm: Extension ripe vs Gwanpua v2,0.69,0.635,0.055,0.069,-0.118 to 0.194,-0.149 to 0.258,0.5547,1.0,6/8,-0.458,,n/a,pending,False,False
+Warm: Extension tail vs Gwanpua v2,0.69,0.584,0.106,0.069,0.021 to 0.183,0.003 to 0.209,0.0625,0.3125,7/8,-0.112,,n/a,pending,True,False
+Warm: Variant Ea free vs Gwanpua v2,0.69,0.706,-0.017,0.069,-0.110 to 0.071,-0.134 to 0.101,0.75,1.0,4/8,-0.269,,n/a,pending,False,False
+Warm: Template + 25% Gwanpua blend vs Gwanpua v2,0.69,0.515,0.175,0.069,0.027 to 0.370,-0.049 to 0.399,0.0703,0.3125,6/8,-0.064,0.698,True,pending,True,False
+Warm: Gwanpua + residual KRR vs Gwanpua v2,0.69,0.553,0.137,0.069,-0.111 to 0.358,-0.171 to 0.446,0.3125,0.9375,5/8,-0.477,0.749,True,pending,False,False
 Warm: residual KRR vs linear recalibration (fix 25),0.54,0.553,-0.013,0.054,-0.138 to 0.084,-0.157 to 0.131,0.8828,,4/8,-0.384,,n/a,pending,False,False
 "Warm: Gwanpua v2 vs original Gwanpua (fixes 15/16, descriptive)",0.769,0.69,0.079,0.077,0.008 to 0.202,-0.062 to 0.221,0.0547,,6/8,-0.005,,n/a,pending,True,False
 Warm PRIMARY: Template + 25% Gwanpua blend vs Template (candidate chosen post hoc),0.562,0.515,0.047,0.056,0.003 to 0.086,-0.007 to 0.102,0.0781,,7/8,-0.084,,n/a,pending,False,False
 Warm: Gwanpua v2 vs Naive,1.323,0.69,0.633,0.132,0.400 to 0.866,0.337 to 0.929,0.0078,,8/8,0.202,,n/a,pending,True,True
 Warm: Gwanpua v2 vs Template,0.562,0.69,-0.128,0.056,-0.338 to 0.043,-0.378 to 0.122,0.3438,,4/8,-0.716,,n/a,pending,False,False
 Warm: Gwanpua v2 vs Mean curve (h=2 d),1.029,0.69,0.339,0.103,0.234 to 0.440,0.203 to 0.475,0.0078,,8/8,0.113,,n/a,pending,True,True
-Cold: Extension ripe vs Gwanpua v2,0.932,0.777,0.155,0.093,-0.047 to 0.368,-0.116 to 0.426,0.2422,0.9688,7/8,-0.368,,n/a,pending,False,False
+Cold: Extension ripe vs Gwanpua v2,0.932,0.777,0.155,0.093,-0.047 to 0.368,-0.116 to 0.426,0.2422,1.0,7/8,-0.368,,n/a,pending,False,False
 Cold: Extension tail vs Gwanpua v2,0.932,0.938,-0.007,0.093,-0.052 to 0.032,-0.063 to 0.049,0.8125,1.0,4/8,-0.137,,n/a,pending,False,False
+Cold: Variant Ea free vs Gwanpua v2,0.932,0.873,0.058,0.093,-0.042 to 0.170,-0.079 to 0.195,0.3672,1.0,6/8,-0.157,,n/a,pending,False,False
 Cold: Template + 25% Gwanpua blend vs Gwanpua v2,0.932,0.907,0.024,0.093,-0.175 to 0.172,-0.208 to 0.256,0.875,1.0,5/8,-0.61,0.819,False,pending,False,False
 Cold: Gwanpua + residual KRR vs Gwanpua v2,0.932,0.965,-0.033,0.093,-0.111 to 0.040,-0.133 to 0.067,0.4766,1.0,4/8,-0.219,1.022,True,pending,False,False
 Cold: residual KRR vs linear recalibration (fix 25),0.865,0.965,-0.1,0.086,-0.178 to -0.034,-0.192 to -0.008,0.0234,,1/8,-0.311,,n/a,pending,False,False

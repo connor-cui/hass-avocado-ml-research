@@ -1,9 +1,11 @@
 """Stage 5 comparison (2026-12-04): every exploratory method on the development folds, repaired rule.
 
 All methods here were chosen after development results were seen, so every verdict is exploratory.
-Family (Holm) per task = the stage-5 methods compared with that task's best hand-set baseline
-(warm: template; cold: mean curve h = 2 d). Extra rows compare against the fairer baselines
-introduced here (template and mean curve with cross-validated prior strength).
+Revised after the double critique (2026-12-04): comparator per task = warm: template with CV-chosen prior
+strength (the fair baseline); cold: mean curve h = 2 d. Holm family = candidate methods only; baselines and
+controls form their own family. Hybrids must beat the "template shape + mean-curve level" control; other
+candidates have no control, so under the plan they cannot "work". The output also reports the smallest
+achievable adjusted p (with 8 labs and a family of m, at least m * 2/256), so an unpassable test is visible.
 
 Cold hybrid "Gwanpua shape + mean-curve level": the Gwanpua cold prediction is shifted on the log scale
 so that its mean over the series' observation times equals the mean curve's mean over the same times
@@ -80,36 +82,43 @@ def main():
         cold["Template + stretch"] = (d, "Cold pred")
     cold["Gwanpua shape + mean-curve level"] = (hybrid(pick(base, "Mechanistic"), mc2), "pred")
     cold["Gwanpua v2 shape + mean-curve level"] = (hybrid(pick(base, "Mechanistic v2"), mc2), "pred")
+    # Critique fix (2026-12-04, reviewer A): controls for the hybrid. Same mean-curve level, but the shape
+    # comes from the template (a non-mechanistic shape) or is flat (no shape at all).
+    cold["Control: template shape + mean-curve level"] = (hybrid(pick(base, "Template (shift+scale)"), mc2), "pred")
+    flat = pick(base, "Mechanistic").assign(**{"Cold pred": 1.0})
+    cold["Control: flat shape + mean-curve level"] = (hybrid(flat, mc2), "pred")
 
-    rows, tables = [], {}
-    for kind, frames, base_name, fair in [
-            ("Warm", warm, "Template (hand-set prior)", "Template (CV prior strength)"),
-            ("Cold", cold, "Mean curve h=2 d", None)]:
+    # Critique fix (2026-12-04, both reviewers): baselines and controls are not candidates, so they are kept
+    # out of the Holm family; the warm comparator is the fair CV-tuned template; hybrids must beat the
+    # template-shape control; other candidates have no control, so (as the plan requires) cannot "work".
+    is_base = lambda k: (k.startswith("Template") or k.startswith("Mean curve") or k.startswith("Control"))  # noqa: E731
+    rows = []
+    tables = {}
+    for kind, frames, base_name in [("Warm", warm, "Template (CV prior strength)"),
+                                    ("Cold", cold, "Mean curve h=2 d")]:
         sc = {k: S.lab_scores(v, c, warm=(kind == "Warm")) for k, (v, c) in frames.items()}
-        tab = pd.DataFrame(sc)
-        tables[kind] = tab
-        if kind == "Cold":
-            shp = {k: shape_score(v, c).mean() for k, (v, c) in frames.items()}
-        r_ = []
-        family = []
-        for k in sc:
-            if k in (base_name,):
-                continue
-            family.append(len(r_))
-            r_.append(S.decide(sc[base_name], sc[k], f"{kind}: {k} vs {base_name}", n_boot=50))
-        if fair and fair in sc:
-            for k in sc:
-                if k.startswith("Gwanpua") or k.startswith("Extension"):
-                    r_.append(S.decide(sc[fair], sc[k], f"{kind}: {k} vs {fair} (fair baseline)", n_boot=50))
-        r_ = S.finalise(r_, family)
+        tables[kind] = pd.DataFrame(sc)
+        shp = {k: shape_score(v, c).mean() for k, (v, c) in frames.items()} if kind == "Cold" else {}
+        ctrl = sc.get("Control: template shape + mean-curve level")
+        cand = [k for k in sc if not is_base(k)]
+        r_ = [S.decide(sc[base_name], sc[k], f"{kind}: {k} vs {base_name}",
+                       control=ctrl if "shape + mean-curve level" in k else None, n_boot=50) for k in cand]
+        r_ = S.finalise(r_, list(range(len(r_))))
         for r in r_:
+            r["Role"] = "candidate"
+        b_ = [S.decide(sc[base_name], sc[k], f"{kind}: {k} vs {base_name}", n_boot=50)
+              for k in sc if is_base(k) and k != base_name]
+        b_ = S.finalise(b_, list(range(len(b_))))
+        for r in b_:
+            r["Role"] = "baseline or control (own family)"
+        for r in r_ + b_:
             r["Task"] = kind
             if kind == "Cold":
                 nm = r["Comparison"].split(": ", 1)[1].split(" vs ")[0]
                 r["Child shape score"] = round(shp.get(nm, np.nan), 3)
-        rows += r_
-    dec = pd.DataFrame(rows).drop(columns=["_core", "_t_lo", "Bootstrap 95% CI", "Works (old rule, dev only)",
-                                           "Test-A direction"])
+        rows += r_ + b_
+    dec = pd.DataFrame(rows).drop(columns=["_core", "_effect", "_t_lo", "Bootstrap 95% CI",
+                                           "Works (old rule, dev only)", "Test-A direction"])
     dec.to_csv(OUT / "stage5_decisions.csv", index=False)
     for kind, tab in tables.items():
         tab.round(3).to_csv(OUT / f"stage5_{kind.lower()}_per_lab.csv")

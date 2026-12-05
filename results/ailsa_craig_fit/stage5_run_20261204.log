@@ -1,0 +1,92 @@
+
+Warm: mean per-lab log-RMSE
+ Template (CV prior strength)              0.361
+Template + stretch (CV prior strength)    0.387
+Mean curve h=2 d (CV prior strength)      0.555
+Template (hand-set prior)                 0.562
+Extension tail (v2)                       0.584
+Extension ripe (v2)                       0.635
+Template (EB priors)                      0.663
+Extension basal (v2)                      0.690
+Gwanpua v2 (parent)                       0.690
+Extension censored likelihood (v2)        0.691
+Extension fruit spread (v2)               0.698
+Extension lag (v2)                        0.699
+Extension Ea free (v2)                    0.706
+Gwanpua v2 (EB priors)                    0.740
+Gwanpua v2 (CV prior strength)            0.767
+Mean curve h=2 d (EB priors)              0.780
+
+Cold: mean per-lab log-RMSE
+ Extension tail shape + mean-curve level                   0.681
+Extension ripe shape + mean-curve level                   0.699
+Extension basal shape + mean-curve level                  0.708
+Gwanpua shape + mean-curve level                          0.708
+Extension censored likelihood shape + mean-curve level    0.708
+Extension lag shape + mean-curve level                    0.709
+Gwanpua v2 shape + mean-curve level                       0.744
+Extension Ea free shape + mean-curve level                0.767
+Extension ripe (median f0)                                0.767
+Mean curve h=2 d                                          0.782
+Extension fruit spread shape + mean-curve level           0.799
+Mechanistic + temperature level                           0.834
+Mechanistic v2 + temperature level                        0.887
+Extension lag (median f0)                                 0.894
+Extension basal (median f0)                               0.898
+Gwanpua median f0                                         0.898
+Extension censored likelihood (median f0)                 0.902
+Extension tail (median f0)                                0.919
+Gwanpua, stage covariate                                  0.927
+Gwanpua v2 (parent)                                       0.932
+Extension Ea free (median f0)                             0.935
+Template + stretch                                        0.956
+Extension fruit spread (median f0)                        1.050
+
+                                                                               Comparison  Parent mean  Child mean Labs improved  Sign-flip p  Holm p  Works (repaired rule, dev only)  Child shape score
+                                  Warm: Gwanpua v2 (parent) vs Template (hand-set prior)        0.562       0.690           4/8       0.3438  1.0000                            False                NaN
+                       Warm: Gwanpua v2 (CV prior strength) vs Template (hand-set prior)        0.562       0.767           4/8       0.2188  1.0000                            False                NaN
+                         Warm: Template (CV prior strength) vs Template (hand-set prior)        0.562       0.361           7/8       0.0234  0.3510                            False                NaN
+                 Warm: Mean curve h=2 d (CV prior strength) vs Template (hand-set prior)        0.562       0.555           4/8       0.9297  1.0000                            False                NaN
+                               Warm: Gwanpua v2 (EB priors) vs Template (hand-set prior)        0.562       0.740           2/8       0.1719  1.0000                            False                NaN
+                                 Warm: Template (EB priors) vs Template (hand-set prior)        0.562       0.663           6/8       0.9062  1.0000                            False                NaN
+                         Warm: Mean curve h=2 d (EB priors) vs Template (hand-set prior)        0.562       0.780           2/8       0.0547  0.7111                            False                NaN
+                                  Warm: Extension ripe (v2) vs Template (hand-set prior)        0.562       0.635           5/8       0.8516  1.0000                            False                NaN
+                                  Warm: Extension tail (v2) vs Template (hand-set prior)        0.562       0.584           4/8       0.8125  1.0000                            False                NaN
+                               Warm: Extension Ea free (v2) vs Template (hand-set prior)        0.562       0.706           4/8       0.3750  1.0000                            False                NaN
+                                 Warm: Extension basal (v2) vs Template (hand-set prior)        0.562       0.690           4/8       0.3438  1.0000                            False                NaN
+                                   Warm: Extension lag (v2) vs Template (hand-set prior)        0.562       0.699           4/8       0.3594  1.0000                            False                NaN
+                          Warm: Extension fruit spread (v2) vs Template (hand-set prior)        0.562       0.698           2/8       0.2109  1.0000                            False                NaN
+                   Warm: Extension censored likelihood (v2) vs Template (hand-set prior)        0.562       0.691           4/8       0.3438  1.0000                            False                NaN
+               Warm: Template + stretch (CV prior strength) vs Template (hand-set prior)        0.562       0.387           7/8       0.0234  0.3510                            False                NaN
+               Warm: Gwanpua v2 (parent) vs Template (CV prior strength) (fair baseline)        0.361       0.690           1/8       0.0234     NaN                            False                NaN
+    Warm: Gwanpua v2 (CV prior strength) vs Template (CV prior strength) (fair baseline)        0.361       0.767           1/8       0.0156     NaN                            False                NaN
+            Warm: Gwanpua v2 (EB priors) vs Template (CV prior strength) (fair baseline)        0.361       0.740           1/8       0.0156     NaN                            False                NaN
+               Warm: Extension ripe (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.635           3/8       0.1328     NaN                            False                NaN
+               Warm: Extension tail (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.584           3/8       0.0938     NaN                            False                NaN
+            Warm: Extension Ea free (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.706           1/8       0.0234     NaN                            False                NaN
+              Warm: Extension basal (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.690           1/8       0.0234     NaN                            False                NaN
+                Warm: Extension lag (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.699           1/8       0.0234     NaN                            False                NaN
+       Warm: Extension fruit spread (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.698           2/8       0.0312     NaN                            False                NaN
+Warm: Extension censored likelihood (v2) vs Template (CV prior strength) (fair baseline)        0.361       0.691           1/8       0.0234     NaN                            False                NaN
+                                             Cold: Gwanpua median f0 vs Mean curve h=2 d        0.782       0.898           3/8       0.2109  1.0000                            False              0.499
+                                           Cold: Gwanpua v2 (parent) vs Mean curve h=2 d        0.782       0.932           4/8       0.1953  1.0000                            False              0.544
+                                      Cold: Gwanpua, stage covariate vs Mean curve h=2 d        0.782       0.927           4/8       0.2344  1.0000                            False              0.523
+                               Cold: Mechanistic + temperature level vs Mean curve h=2 d        0.782       0.834           4/8       0.6094  1.0000                            False              0.499
+                            Cold: Mechanistic v2 + temperature level vs Mean curve h=2 d        0.782       0.887           4/8       0.3203  1.0000                            False              0.544
+                                    Cold: Extension ripe (median f0) vs Mean curve h=2 d        0.782       0.767           6/8       0.8203  1.0000                            False              0.496
+                       Cold: Extension ripe shape + mean-curve level vs Mean curve h=2 d        0.782       0.699           7/8       0.0547  0.8752                            False              0.496
+                                    Cold: Extension tail (median f0) vs Mean curve h=2 d        0.782       0.919           3/8       0.2266  1.0000                            False              0.469
+                       Cold: Extension tail shape + mean-curve level vs Mean curve h=2 d        0.782       0.681           8/8       0.0078  0.1716                            False              0.469
+                                 Cold: Extension Ea free (median f0) vs Mean curve h=2 d        0.782       0.935           3/8       0.2422  1.0000                            False              0.566
+                    Cold: Extension Ea free shape + mean-curve level vs Mean curve h=2 d        0.782       0.767           6/8       0.8516  1.0000                            False              0.566
+                                   Cold: Extension basal (median f0) vs Mean curve h=2 d        0.782       0.898           3/8       0.2109  1.0000                            False              0.499
+                      Cold: Extension basal shape + mean-curve level vs Mean curve h=2 d        0.782       0.708           7/8       0.0234  0.4680                            False              0.499
+                                     Cold: Extension lag (median f0) vs Mean curve h=2 d        0.782       0.894           4/8       0.2188  1.0000                            False              0.500
+                        Cold: Extension lag shape + mean-curve level vs Mean curve h=2 d        0.782       0.709           7/8       0.0234  0.4680                            False              0.500
+                            Cold: Extension fruit spread (median f0) vs Mean curve h=2 d        0.782       1.050           1/8       0.0156  0.3276                            False              0.598
+               Cold: Extension fruit spread shape + mean-curve level vs Mean curve h=2 d        0.782       0.799           5/8       0.7891  1.0000                            False              0.598
+                     Cold: Extension censored likelihood (median f0) vs Mean curve h=2 d        0.782       0.902           2/8       0.1953  1.0000                            False              0.499
+        Cold: Extension censored likelihood shape + mean-curve level vs Mean curve h=2 d        0.782       0.708           7/8       0.0391  0.6647                            False              0.499
+                                            Cold: Template + stretch vs Mean curve h=2 d        0.782       0.956           4/8       0.4141  1.0000                            False              0.566
+                              Cold: Gwanpua shape + mean-curve level vs Mean curve h=2 d        0.782       0.708           7/8       0.0234  0.4680                            False              0.499
+                           Cold: Gwanpua v2 shape + mean-curve level vs Mean curve h=2 d        0.782       0.744           7/8       0.2266  1.0000                            False              0.544

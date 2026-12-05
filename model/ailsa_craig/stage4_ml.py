@@ -1,7 +1,9 @@
 """Stage 4: verified machine-learning additions and model comparison on leave-one-lab-out predictions.
 
-Works only from the saved out-of-lab predictions (`lolo_<tag>_points.csv`), so no addition ever
-sees the held-out lab. Task scored: warm start (first 2 points of each series known; score points 3+)
+Works only from the saved out-of-lab predictions (`lolo_<tag>_points.csv`). Correction (double critique,
+2026-12-04): STACK, recalibration and KRR train on the other labs' out-of-fold predictions, and each of
+those came from a fold fit that included the held-out lab, so they have a second-order leak (not nested;
+it favours these additions). The fixed 25% blend is unaffected. Task scored: warm start (first 2 points of each series known; score points 3+)
 and cold start (all points). Metric: per-lab mean of series log(y+0.1) RMSE, labs weighted equally.
 
 Additions to the current (unchanged Gwanpua) model:
@@ -241,7 +243,10 @@ def decide(parent: pd.Series, child: pd.Series, name, control: pd.Series | None 
     n_better = int((diff > 0).sum())
     worst = float(diff.min())
     beats_control = None if control is None else bool(c.mean() < control[labs].mean())
-    core = (diff.mean() >= margin) and (n_better >= 6) and (worst > -3 * margin) and (beats_control is not False)
+    # Critique fix (2026-12-04): the plan requires every addition to pass a control; with no control the
+    # repaired verdict is False ("no control"). The effect criteria are also reported on their own.
+    effect = (diff.mean() >= margin) and (n_better >= 6) and (worst > -3 * margin)
+    core = effect and (beats_control is True)
     return {"Comparison": name, "Parent mean": round(p.mean(), 3), "Child mean": round(c.mean(), 3),
             "Mean improvement": round(diff.mean(), 3), "Required (10%)": round(margin, 3),
             "Bootstrap 95% CI": f"{lo:.3f} to {hi:.3f}",
@@ -249,19 +254,27 @@ def decide(parent: pd.Series, child: pd.Series, name, control: pd.Series | None 
             "Sign-flip p": round(sign_flip_p(diff), 4), "Holm p": np.nan,
             "Labs improved": f"{n_better}/{n}", "Worst lab change": round(worst, 3),
             "Control mean": None if control is None else round(control[labs].mean(), 3),
-            "Beats control": "n/a" if beats_control is None else beats_control,
+            "Beats control": "no control" if beats_control is None else beats_control,
             "Test-A direction": "pending",
             "Works (old rule, dev only)": bool(core and lo > 0),
-            "_core": bool(core), "_t_lo": diff.mean() - half}
+            "_core": bool(core), "_effect": bool(effect), "_t_lo": diff.mean() - half}
 
 
 def finalise(rows, family):
     """Holm-adjust the sign-flip p-values within `family` (list of row indices) and set the repaired verdict."""
     adj = holm({i: rows[i]["Sign-flip p"] for i in family})
+    m = len(family)
     for i, r in enumerate(rows):
+        n = int(r["Labs improved"].split("/")[1])
         if i in adj:
             r["Holm p"] = round(adj[i], 4)
         p_used = r["Holm p"] if i in adj else r["Sign-flip p"]
+        # Critique fix (2026-12-04): with n labs the smallest exact sign-flip p is 2/2^n, so a Holm family of
+        # size m can only pass if m * 2/2^n < 0.05; report that bound and the criteria other than multiplicity.
+        r["Family size"] = m if i in adj else 1
+        r["Smallest achievable adjusted p"] = round(min(1.0, (m if i in adj else 1) * 2.0 / 2 ** n), 4)
+        r["Effect criteria met (unadjusted p < 0.05)"] = bool(r["_effect"] and r["_t_lo"] > 0
+                                                              and r["Sign-flip p"] < 0.05)
         r["Works (repaired rule, dev only)"] = bool(r["_core"] and r["_t_lo"] > 0 and p_used < 0.05)
     return rows
 
@@ -281,7 +294,9 @@ def main():
         by[m] = mc_all[mc_all["Model"] == m].copy()
     exts = {}
     for name, tag in [("Extension ripe", "qss_k15_ripe_lw"), ("Extension tail", "qss_k15_tail_lw"),
-                      ("Variant Ea free", "qss_k15_ea_lw")]:
+                      ("Variant Ea free", "qss_k15_ea_lw"), ("Extension basal", "qss_k15_basal_lw"),
+                      ("Extension lag", "qss_k15_lag_lw"), ("Extension fruit spread", "qss_k15_disp_lw"),
+                      ("Censored likelihood", "qss_k15_tobit_lw")]:
         f = OUT / f"lolo_{tag}_points.csv"
         if f.exists():
             e = load_points(tag)
@@ -294,6 +309,12 @@ def main():
                   "Template": tmpl, "Naive": naive,
                   **{m: by[m] for m in sorted(mc_all["Model"].unique())}, **exts}
         if w_:
+            cvp = OUT / f"lolo_cvprior_{TAG}_points.csv"
+            if cvp.exists():          # critique fix (2026-12-04): fair, CV-tuned warm baselines
+                d = pd.read_csv(cvp)
+                for m in ["Template (CV prior strength)", "Mean curve h=2 d (CV prior strength)"]:
+                    if m in set(d["Model"]):
+                        frames[m] = d[d["Model"] == m].copy()
             for m in ["Mechanistic v2 [prior SD x0.5]", "Mechanistic v2 [prior SD x2]",
                       "Template [prior SD x0.5]", "Template [prior SD x2]"]:
                 frames[m + " [sensitivity]"] = by[m]
@@ -308,6 +329,11 @@ def main():
         krs, _ = krr(mech, kind, shuffle=True)
         frames["Control: KRR lab-block shuffled"] = krs
         pcol = {k: ("pred" if "pred" in v.columns else col) for k, v in frames.items()}
+        # Critique fix (2026-12-04): derived predictions (blends, recalibration, KRR) inherited the parent's
+        # or Naive's CRPS/PIT columns; they have no predictive distribution of their own, so blank them.
+        for k in frames:
+            if pcol[k] == "pred":
+                frames[k] = frames[k].drop(columns=["Cold CRPS", "Cold PIT"], errors="ignore")
         sc = {k: lab_scores(v, pcol[k], w_) for k, v in frames.items()}
         boundary = {lab: bool(v[0] in (KRR_LS[0], KRR_LS[-1]) or v[1] in (KRR_LAM[0], KRR_LAM[-1]))
                     for lab, v in ch.items()}
@@ -341,7 +367,9 @@ def main():
         blend = f"Template + {int(BLEND_W * 100)}% Gwanpua blend"
         controls = {blend: sc[f"Control: template + {int(BLEND_W * 100)}% naive blend"],
                     "Gwanpua + residual KRR": sc["Control: KRR lab-block shuffled"]}
-        additions = [a for a in ["Extension ripe", "Extension tail", "Variant Ea free", blend,
+        # Critique fix (2026-12-04): every addition that was run vs the parent is in the Holm family.
+        additions = [a for a in ["Extension ripe", "Extension tail", "Variant Ea free", "Extension basal",
+                                 "Extension lag", "Extension fruit spread", "Censored likelihood", blend,
                                  "Gwanpua + residual KRR"] if a in sc]
         rows = [decide(parent, sc[a], f"{kind}: {a} vs Gwanpua v2", control=controls.get(a)) for a in additions]
         family = list(range(len(rows)))                      # Holm family: the additions vs the parent
@@ -351,14 +379,18 @@ def main():
                            f"{kind}: Gwanpua v2 vs original Gwanpua (fixes 15/16, descriptive)"))
         # Fix 14: one PRIMARY comparison per task against the best baseline (warm: template; cold: mean curve
         # h = 2 d). Candidate = lowest-error model among Gwanpua v2 and its additions (post hoc).
-        best_base = "Template" if w_ else "Mean curve (h=2 d)"
+        # Critique fix (2026-12-04): the warm comparator is the template with CV-chosen prior strength (fairer).
+        best_base = "Template (CV prior strength)" if (w_ and "Template (CV prior strength)" in sc) else (
+            "Template" if w_ else "Mean curve (h=2 d)")
         cands = ["Gwanpua v2 (parent)"] + additions
         best = min(cands, key=lambda k: sc[k].mean())
         rows.append(decide(sc[best_base], sc[best], f"{kind} PRIMARY: {best} vs {best_base} (candidate chosen post hoc)"))
-        for b in ["Naive", "Template", "Mean curve (h=2 d)"]:
-            rows.append(decide(sc[b], parent, f"{kind}: Gwanpua v2 vs {b}"))
+        for b in ["Naive", "Template", "Mean curve (h=2 d)", "Template (CV prior strength)",
+                  "Mean curve h=2 d (CV prior strength)"]:
+            if b in sc:
+                rows.append(decide(sc[b], parent, f"{kind}: Gwanpua v2 vs {b}"))
         all_rows += finalise(rows, family)
-    dec = pd.DataFrame(all_rows).drop(columns=["_core", "_t_lo"])
+    dec = pd.DataFrame(all_rows).drop(columns=["_core", "_effect", "_t_lo"])
     dec.to_csv(OUT / "stage4_decisions.csv", index=False)
     met = pd.DataFrame(metric_rows)
     met.round(3).to_csv(OUT / "stage4_secondary_metrics.csv", index=False)

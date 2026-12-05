@@ -135,5 +135,68 @@ class Physics(unittest.TestCase):
             ac.simulate_efflux([-1, 1], 0.5, 10, 0.35, 0.016, 0.1, 25)
 
 
+class CritiqueFixes20261204(unittest.TestCase):
+    """Tests added with the 2026-12-04 double-critique fixes (AI-written, Claude)."""
+    SH = {"Vmax": 0.1, "kdiff_ref": 9.9515, "kclim_ref": 0.17, "Km_clim": 3.7e-4, "Ea_clim": 59000.0}
+
+    def test_multi_matches_single(self):
+        t = np.linspace(0, 20, 21)
+        f0s = np.array([0.05, 0.12, 0.3, 0.6])
+        m = ac.simulate_efflux_multi(t, 0.1, 9.95, 0.17, 3.7e-4, f0s, 22.0, c0_mode="qss")
+        for j, f in enumerate(f0s):
+            s1 = ac.simulate_efflux(t, 0.1, 9.95, 0.17, 3.7e-4, f, 22.0, c0_mode="qss")
+            np.testing.assert_allclose(m[j], s1, rtol=1e-4, atol=1e-8)
+
+    def test_no_threshold_with_production_terms(self):
+        from model.ailsa_craig import evaluate_ac as E
+        self.assertTrue(np.isfinite(E.f_star(None, self.SH, 25.0)))
+        self.assertTrue(np.isnan(E.f_star(None, {**self.SH, "p_ripe": 1e-5}, 25.0)))
+        self.assertTrue(np.isnan(E.f_star(None, {**self.SH, "p_basal": 1e-8}, 25.0)))
+        self.assertEqual(E._logit_floor(None, {**self.SH, "p_ripe": 1e-5}, 25.0), -8.0)
+
+    def _problem(self):
+        from model.ailsa_craig import fit_ac as F
+        ser = {"id": "X", "lab": "L", "t": np.array([0, 2, 4, 6, 8, 10, 12.0]), "y": np.ones(7),
+               "temp": 25.0, "sd_dig": np.zeros(7)}
+        return F, ser
+
+    def test_dispersion_quadrature_accurate_and_null(self):
+        from scipy.special import expit
+        from scipy.stats import norm
+        from model.ailsa_craig import fit_ac as F
+        t = np.linspace(0, 14, 15)
+        sh = dict(self.SH)
+        fs = ac.take_off_threshold(sh["Vmax"], ac.arrhenius(sh["kdiff_ref"], ac.EA_DIFF, 298.15),
+                                   ac.arrhenius(sh["kclim_ref"], 59000.0, 298.15), sh["Km_clim"])
+        lfs = np.log(fs / (1 - fs))
+        for gap, sd in [(0.05, 0.1), (0.3, 0.1), (0.02, 0.05), (1.0, 0.5)]:
+            lf = lfs + gap
+            xs, ws = F.disp_nodes(lf, sd, lfs)
+            self.assertAlmostEqual(ws.sum(), 1.0, places=10)
+            y = ws @ ac.simulate_efflux_multi(t, sh["Vmax"], sh["kdiff_ref"], sh["kclim_ref"], sh["Km_clim"],
+                                              expit(xs), 25.0)
+            u = (np.arange(1500) + 0.5) / 1500
+            ref = ac.simulate_efflux_multi(t, sh["Vmax"], sh["kdiff_ref"], sh["kclim_ref"], sh["Km_clim"],
+                                           np.clip(expit(lf + sd * norm.ppf(u)), 1e-9, 1 - 1e-9), 25.0).mean(0)
+            self.assertLess(np.max(np.abs(np.log(y + 0.1) - np.log(ref + 0.1))), 0.05)
+        # s_disp -> 0 recovers the single-fruit curve
+        f0 = float(expit(lfs + 0.5))
+        xs, ws = F.disp_nodes(np.log(f0 / (1 - f0)), 1e-4, lfs)
+        y = ws @ ac.simulate_efflux_multi(t, sh["Vmax"], sh["kdiff_ref"], sh["kclim_ref"], sh["Km_clim"],
+                                          expit(xs), 25.0)
+        y1 = ac.simulate_efflux(t, sh["Vmax"], sh["kdiff_ref"], sh["kclim_ref"], sh["Km_clim"], f0, 25.0,
+                                c0_mode="qss")
+        np.testing.assert_allclose(y, y1, rtol=1e-3, atol=1e-8)
+
+    def test_tobit_residual(self):
+        from scipy.stats import norm
+        # residual sqrt(2 * -log Phi(z)) is ~0 when the prediction is far below the censoring level
+        # and grows when the prediction exceeds it
+        for z, small in [(6.0, True), (-3.0, False)]:
+            nll = -norm.logcdf(z)
+            r = np.sqrt(2 * nll + 1e-6) - np.sqrt(1e-6)
+            self.assertEqual(r < 1e-3, small)
+
+
 if __name__ == "__main__":
     unittest.main()

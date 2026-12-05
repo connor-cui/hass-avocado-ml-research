@@ -1,0 +1,20 @@
+                               Cold log-RMSE        Warm log-RMSE        Warm k=3 log-RMSE        Cold MAPE %         Warm MAPE %        
+                                        mean median          mean median              mean median        mean  median        mean  median
+Model                                                                                                                                    
+Mechanistic                            0.935  1.045         0.770  0.578             0.761  0.766      57.626  59.382      57.411  51.543
+Mechanistic v2                         0.873  0.891         0.706  0.574             0.757  0.759      55.517  54.203      56.129  51.388
+Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.704  0.573               NaN    NaN         NaN     NaN      57.506  53.193
+Mechanistic v2 [prior SD x2]             NaN    NaN         0.740  0.611               NaN    NaN         NaN     NaN      55.864  46.492
+Naive                                  0.883  0.917         1.323  1.049             1.243  0.974      64.432  62.447      68.829  75.007
+Template (shift+scale)                 0.953  0.914         0.562  0.559             0.699  0.574      67.143  54.369      39.065  35.965
+Template [prior SD x0.5]                 NaN    NaN         0.385  0.389               NaN    NaN         NaN     NaN      28.202  27.789
+Template [prior SD x2]                   NaN    NaN         0.995  0.736               NaN    NaN         NaN     NaN      55.197  53.531
+     lab    Vmax  kclim_ref  Km_clim     Ea_clim  kdiff_ref
+0  CAN09  0.0962     0.3468   0.0005  26127.8868     9.9515
+1  GAM20  0.1013     0.4162   0.0005  20000.7638     9.9515
+2  ITO21  0.1062     0.3986   0.0006  20008.9755     9.9515
+3   LI20  0.1037     0.3936   0.0005  20006.5906     9.9515
+4   MA16  0.1093     0.3858   0.0006  20001.5904     9.9515
+5  SAL07  0.0973     0.3340   0.0005  26679.7085     9.9515
+6   WU26  0.1062     0.3908   0.0006  23220.9575     9.9515
+7  YOK09  0.1113     0.3888   0.0006  20000.9026     9.9515

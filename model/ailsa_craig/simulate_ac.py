@@ -158,3 +158,69 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
         c_full[order] = c_at; f_full[order] = f_at
         return out, c_full, f_full
     return out
+
+
+def _rhs_multi(t, y, vmax, kdiff, kclim, km_clim, p_ripe, b_tail, p_basal):
+    n = y.size // 2
+    c, f = y[:n], y[n:]
+    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail
+    return np.concatenate([vmax * dfdt + p_ripe * f + p_basal - kdiff * c, dfdt])
+
+
+def _jac_multi(t, y, vmax, kdiff, kclim, km_clim, p_ripe, b_tail, p_basal):
+    """Analytic Jacobian of _rhs_multi (each fruit couples only its own c and f)."""
+    n = y.size // 2
+    c, f = y[:n], y[n:]
+    g = f * (1.0 - f) ** b_tail
+    dg = (1.0 - f) ** b_tail - b_tail * f * (1.0 - f) ** (b_tail - 1.0)
+    h = kclim * c / (km_clim + c)
+    dh = kclim * km_clim / (km_clim + c) ** 2
+    i = np.arange(n)
+    J = np.zeros((2 * n, 2 * n))
+    J[i, i] = vmax * dh * g - kdiff
+    J[i, n + i] = vmax * h * dg + p_ripe
+    J[n + i, i] = dh * g
+    J[n + i, n + i] = h * dg
+    return J
+
+
+def simulate_efflux_multi(times, vmax, kdiff_ref, kclim_ref, km_clim, f0s, temp_c,
+                          rho=RHO_TOMATO, phi0=PHI0_NMOL, ea_diff=EA_DIFF, ea_clim=EA_CLIM,
+                          c0_mode="qss", p_ripe=0.0, b_tail=1.0, p_basal=0.0):
+    """Many independent fruit (one f0 each) solved as one stacked ODE system; returns (len(f0s), len(times)).
+    Same equations, start and units as simulate_efflux (no lag state). Used by the fruit-spread extension
+    (critique fix, 2026-12-04) so an accurate many-node quadrature stays affordable. AI-written (Claude)."""
+    times = np.asarray(times, dtype=float)
+    f0s = np.asarray(f0s, dtype=float)
+    if times.ndim != 1 or times.size == 0 or not np.all(np.isfinite(times)) or times.min() < 0:
+        raise ValueError("times must be a non-empty 1-D array of finite days >= 0")
+    if np.any(f0s <= 0) or np.any(f0s >= 1):
+        raise ValueError("f0 must be in (0, 1)")
+    temp_k = temp_c + 273.15
+    kdiff = arrhenius(kdiff_ref, ea_diff, temp_k)
+    kclim = arrhenius(kclim_ref, ea_clim, temp_k)
+    vmax_t = arrhenius(vmax, EA_VMAX, temp_k)
+    cfloor = phi0 * 86400.0 * rho / (kdiff * 1e9)
+    if c0_mode == "qss":
+        c0 = np.array([max(cfloor, qss_c0(vmax_t, kdiff, kclim, km_clim, f, p_ripe, b_tail, p_basal)) for f in f0s])
+    else:
+        c0 = np.full(f0s.size, cfloor)
+    order = np.argsort(times)
+    t_sorted = times[order]
+    grid = np.unique(np.r_[0.0, t_sorted])
+    n = f0s.size
+    if grid.size == 1:
+        sol = np.r_[c0, f0s][None, :]
+    else:
+        sol, info = odeint(_rhs_multi, np.r_[c0, f0s], grid, Dfun=_jac_multi,
+                           args=(vmax_t, kdiff, kclim, km_clim, p_ripe, b_tail, p_basal),
+                           tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
+        if info.get("message") != "Integration successful.":
+            raise RuntimeError(f"ODE solver failed: {info.get('message')}")
+    c_at = np.array([np.interp(t_sorted, grid, sol[:, j]) for j in range(n)])
+    f_at = np.array([np.interp(t_sorted, grid, sol[:, n + j]) for j in range(n)])
+    if np.any(c_at < -1e-10) or np.any(f_at < -1e-9) or np.any(f_at > 1 + 1e-9):
+        raise RuntimeError("non-physical trajectory")
+    out = np.empty((n, times.size))
+    out[:, order] = nmol_s_to_ul_h(efflux_nmol(c_at, kdiff, rho), temp_k)
+    return out
