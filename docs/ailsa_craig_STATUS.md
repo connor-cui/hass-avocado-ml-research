@@ -10,12 +10,12 @@ session. Branch: `ailsa-craig-tomato`. Last update: 2026-12-05 (EST).
 | Protocol screen and PDF audit (10 series, 5 labs) | done, committed | `docs/ailsa_craig_protocol_screen.md` |
 | Dev decision rule amended (effect criteria; test A = direction in both clusters) | done, committed | `docs/ailsa_craig_fit_plan.md` |
 | Screened rerun: full fit, ident, profile, mean curve, stretch, parent + 6 extension LOLOs, stage-5 methods | done (rc=0) | `results/ailsa_craig_fit/*_scr*` |
-| Fruit-spread LOLO, then stage 4 and stage 5 comparisons | running (`scripts/ailsa_craig/rerun_screened_20261205_resume.sh`) | log: `results/ailsa_craig_fit/rerun_screened_20261205.log` |
+| Fruit-spread LOLO, then stage 4 and stage 5 comparisons | done (rc=0); no candidate meets the dev effect rule | `_stage5_scr.out`, `stage5_decisions.csv` |
 | Synthetic data, one file per original dataset, fold-honest | done | `model/ailsa_craig/synthetic_ac.py`; files in `data/synthetic/ailsa_craig/` (gitignored, regenerate with the script, seed fixed) |
 | Synthetic-trained predictors + non-mechanistic controls | done, not yet critiqued | `model/ailsa_craig/stage5_synth.py`, `lolo_synth_qss_k15_lw_scr_points.csv` |
 | Synthetic parameter recovery + 5 %/10 % noise robustness | running | `model/ailsa_craig/synthetic_recovery.py`, `synthetic_recovery_*.csv` |
 | Peak timing vs 17 other-source series (plausibility only) | done, not yet critiqued | `model/ailsa_craig/peak_timing_check.py`, `peak_timing_*.csv` |
-| Double independent critique of all of the above | next | |
+| Double independent critique of all of the above | running (two independent reviewers) | reports go to the session scratchpad, then into `docs/ailsa_craig_deviations_log.md` |
 | Fix, re-run affected parts, commit, then send final metrics | after critique | |
 
 ## Interim numbers (not yet critiqued; mean per-lab log-RMSE, lower is better)
