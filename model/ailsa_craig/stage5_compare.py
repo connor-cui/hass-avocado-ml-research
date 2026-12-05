@@ -5,7 +5,8 @@ Revised after the double critique (2026-12-04): comparator per task = warm: temp
 strength (the fair baseline); cold: mean curve h = 2 d. Holm family = candidate methods only; baselines and
 controls form their own family. Hybrids must beat the "template shape + mean-curve level" control; other
 candidates have no control, so under the plan they cannot "work". The output also reports the smallest
-achievable adjusted p (with 8 labs and a family of m, at least m * 2/256), so an unpassable test is visible.
+achievable adjusted p (with n labs and a family of m, at least m * 2/2^n; 2026-12-05: 5 labs), so an unpassable
+test is visible. 2026-12-05: synthetic-trained methods (stage5_synth.py) are judged against their own controls.
 
 Cold hybrid "Gwanpua shape + mean-curve level": the Gwanpua cold prediction is shifted on the log scale
 so that its mean over the series' observation times equals the mean curve's mean over the same times

@@ -12,7 +12,9 @@ Labels used below:
 - **Exploratory**: a candidate not in the plan. It is reported, but it cannot support a
   confirmatory claim until a locked test confirms it.
 
-No locked test set (A or B) has been scored. Every number below comes from the 8 development labs.
+No locked test set (A or B) has been scored. Numbers dated up to 12-04 come from the earlier 13-series / 8-lab
+development set; from 12-05 on they come from the screened 10-series / 5-lab set (tags ending `_scr`).
+Note (12-05): the on-vine peak-timing check below overlaps demoted test B; see its row.
 
 ## Deviations from the plan
 
@@ -42,12 +44,16 @@ No locked test set (A or B) has been scored. Every number below comes from the 8
 | 12-04 | Test-A primary cold metric (draft) | log-RMSE | Centred shape score proposed in the draft test-A protocol. Note: proposed on 12-04 after the development shape scores had been seen | Post hoc (draft only, not frozen) |
 | 12-04 | Double critique fixes | — | (1) No take-off threshold when p_ripe or p_basal > 0 (cold clamp and warm 0.02 bound removed in that case; the no-threshold warm bound had forced f0 >= 0.5). (2) Fruit-spread quadrature: 5-node Gauss-Hermite (error up to 1.37 log units) replaced by split, clustered Gauss-Legendre with 32 nodes solved as one stacked ODE (error <= 0.025). (3) Tobit: YOK09 day 3 no longer censored; censored points excluded from the sigma update. (4) Decision rule implemented as in the plan: an addition needs a control to "work"; all additions run vs the parent are in the Holm family; baselines/controls kept out of candidate families; the smallest achievable adjusted p is reported. (5) Warm comparator = template with CV-chosen prior strength. (6) Inherited CRPS/PIT removed for derived predictions. (7) Hybrid controls: template-shape and flat-shape hybrids. (8) EB hyperparameters: series with < 4 points excluded, SD floor 0.5. (9) Second-order leak in stack/recalibration/KRR stated (not nested). Ripe, basal, Tobit and fruit-spread LOLO re-run; pre-fix outputs kept in `results/ailsa_craig_fit/pre_critique_fix_20261204/` | Repairs (bug fixes); (4)-(8) change the evaluation after results were seen |
 | 12-05 | Development set | 13 series / 8 labs (detached, stated constant temperature) | Protocol-fitness screen at the user's request (docs/ailsa_craig_protocol_screen.md): YOK09, LI20-F2B-AIR and WU26-F2B-CON excluded (X3, fruit kept enclosed without ethylene scrubbing); 10 series / 5 labs remain. Data corrections from a PDF re-audit logged | Post hoc (rules written after results and digitiser notes were known) |
+| 12-05 | Synthetic data | Not in the plan | At the user's request: fold-honest synthetic data, one file per original dataset (`model/ailsa_craig/synthetic_ac.py`), adapted from the `synthetic_data/` methods (mechanistic interpolation; a +/-10 % parameter box on Vmax, kclim_ref, Km_clim, f0 and the lab scale, which replace the notebooks' kdiff and hue terms; 5 % Gaussian observation noise). Used only by data-driven predictors with non-mechanistic controls (`stage5_synth.py`) and a labelled recovery study; the mechanistic model is never refitted to its own trajectories as data | Exploratory |
+| 12-05 | Peak-timing check | Fix 18: test B demoted to a descriptive on-vine check; breaker defined from development data first, one value per lab, long assays flagged | `peak_timing_check.py` was run on 17 other-source on-vine series without those conditions: breaker threshold (25 %) chosen without development data, 6 series from one lab, 7 with 17-24 h sealed assays not flagged. Reviewer B showed the result depends on the threshold and on day sampling. The output is withdrawn as evidence; it is recorded only as a deviation | Post hoc, withdrawn |
+| 12-05 | ITO21 temperature (screen X4) | — | The screen kept ITO21 on the sentence "The fruits were stored at 25°C". Reviewer B and a re-read of the full text (PMC8061929) show that sentence continues "and their firmness was measured": it describes the firmness fruit. No storage temperature is stated for the Fig 3C ethylene fruit (plants grown at 25 °C). Under X4 as written ITO21 should be excluded from fitting; this is put to the user before any re-run | Repair (pending user decision) |
+| 12-05 | Double critique fixes (screened set) | — | (A1/B-F2) synthetic bank members moved between temperatures by their gap above the take-off threshold, not raw f0 (about 40 % of bank weight never ripened in 20 °C folds); f0 box drawn on the gap scale. (A4) the 75 % template blend is also judged against its own template. (A3) KRR verdicts labelled provisional (second-order leak). (A5) censored points scored as exact values, stated. (A7) EB warm no-threshold floor fixed (latent). (B-F4) recovery summary reports mean log ratio and sign counts. Records and docstrings updated | Repair |
 
 ## Records (critique fix 30)
 
 - **Duplicates.** `data/experimental/ailsa_craig/duplicates.csv` lists every known duplicate:
-  CHH22 = workbook CHE22, DON14 = DON13, WAN19-F2C = WAN19-F2B, and LI20-F2B = workbook
-  `OTHER-PDF-b97d861b1e`. `fit_ac.load_series` refuses to load a series together with its duplicate.
+  CHH22 = workbook CHE22, DON14 = DON13, WAN19-F2C = WAN19-F2B, and LI20-F2A-STAGE = workbook
+  `OTHER-PDF-b97d861b1e` (corrected 12-05 from LI20-F2B; the earlier entry was wrong). `fit_ac.load_series` refuses to load a series together with its duplicate.
 - **Why the development rule overrides "Support" labels.** The `Applicability` labels were written by
   the digitisers to describe how usable each series is, mostly by point count and design. The split
   rule is objective: detached fruit at a stated constant temperature. Sparse series are kept, with
@@ -61,6 +67,35 @@ No locked test set (A or B) has been scored. Every number below comes from the 8
   the mean ethylene production of a lab's fruit sample, averaged over fruit that ripen at different
   times. They are not the kinetics of a single fruit. Km_clim is identified only through
   theta = kdiff·Km/Vmax, so it is reported "given kdiff = 15 d-1" (fix 21).
+
+## Identifiability decision, screened fit (2026-12-05; plan step 3-4, critique B-F5)
+
+Fit `qss_k15_lw_scr` (10 series, 5 labs, kdiff fixed at 15 d-1 at 25 C): 51/100 starts reach the best cost.
+- **Km_clim: not identifiable.** The profile has no lower 95 % limit (it rises only 1.62 at a value 20x below
+  the best). The reported upper limit (0.00194) is not valid: the profile path falls into a second local optimum
+  (cost 5.24, reached by about 37 % of fit starts) and is interpolated across an unretried jump. In synthetic
+  recovery at the real design it came back within 25 % in only 2/12 replicates, biased up (median ratio 1.52,
+  11/12 above the truth). Report it only "given kdiff", and do not interpret its value.
+- **theta = kdiff*Km/Vmax (25 C): weakly identified**, bootstrap 0.045-0.104; recovery biased up (x1.35, 3/12
+  within 25 %).
+- **Vmax: weakly identified.** Profile 0.056-1.23 (upper end nearly flat, close to the 2.0 box bound);
+  collinearity with Km_clim and the lab scales is high (index about 1350 with lab scales, 12.8 without).
+  Recovery biased up about 16 %.
+- **kclim_ref / kclim at 25 C: identified within a factor of about 2-3** (profile 0.052-0.418; recovery biased up
+  about 15 %, 9/12 within 25 %).
+- The file `identifiability_qss_k15_lw_scr_identified_quantities.csv` lists point estimates only; it does not
+  mean those quantities are identified. The bootstrap is 30 resamples of 5 labs (with repeats), so its
+  percentiles are crude.
+
+## Extension parameters at bounds in the screened LOLO folds (critique B-F6)
+
+| Extension | Parameter | Folds at or near a bound | Meaning |
+|---|---|---|---|
+| basal | p_basal | 5/5 at the lower bound 1e-8 | the term does nothing; because p_basal > 0 still switches off the take-off threshold, its scores measure that code path, not basal production |
+| lag | k_lag | 3/5 at about 50 (upper bound) | the lag is effectively off |
+| Ea free | Ea_clim | 2/5 at the 20 kJ/mol lower bound | with only 20 and 25 C, each tied to particular labs, Ea is confounded with lab |
+| ripe | Vmax, kclim_ref | GAM20 fold: Vmax at 1e-3, kclim_ref at about 20 (both bounds) | that fold's fit is degenerate |
+| tail, fruit spread, censored, parent | — | none | — |
 
 ## Development (LOLO) scores of every variant tried
 

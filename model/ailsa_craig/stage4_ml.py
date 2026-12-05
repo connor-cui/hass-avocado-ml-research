@@ -18,6 +18,10 @@ the improvement excludes 0, >= 6 of 8 labs improve, no lab is worse by more than
 beats its shuffled control. Repaired rule (fix 14, 2026-12-03): t(7) interval and exact sign-flip test
 with Holm adjustment replace the percentile bootstrap; one primary comparison per task against the best
 baseline. Locked test sets are scored separately, once, at the end.
+Screened set (2026-12-05): 5 labs, so the counts above become 4 of 5 labs and t(n-1) = t(4); the deciding
+rule is now the dev effect rule (docs/ailsa_craig_fit_plan.md amendment): p-values are descriptive only.
+Censored points (fit_ac.CENSORED) are scored as exact values here (convention; reviewer A checked that
+dropping them or scoring them as intervals changes no verdict).
 """
 from __future__ import annotations
 
@@ -231,7 +235,8 @@ def decide(parent: pd.Series, child: pd.Series, name, control: pd.Series | None 
     no lab worse by > 3x the margin, beats its control.
     REPAIRED rule (critique fix 14, 2026-12-03): the same margin, labs and harm criteria, but the
     percentile bootstrap is replaced by a t(7) 95% interval and an exact sign-flip test; p-values are
-    Holm-adjusted within each task's family of additions (filled in by `finalise`)."""
+    Holm-adjusted within each task's family of additions (filled in by `finalise`).
+    With n labs the code uses ceil(0.75 n) labs and t(n-1); 6/8 and t(7) above are the 8-lab values."""
     rng = np.random.default_rng(seed)
     labs = parent.index.intersection(child.index)
     p, c = parent[labs], child[labs]
@@ -379,6 +384,10 @@ def main():
                                  "Gwanpua + residual KRR"] if a in sc]
         rows = [decide(parent, sc[a], f"{kind}: {a} vs Gwanpua v2", control=controls.get(a)) for a in additions]
         family = list(range(len(rows)))                      # Holm family: the additions vs the parent
+        # Critique fix (2026-12-05, reviewer A): the blend is 75 % template, so it must also beat the template
+        # it is built on; a pass against Gwanpua alone mostly measures the template.
+        rows.append(decide(sc["Template"], sc[blend], f"{kind}: {blend} vs its own template (fix A4)",
+                           control=controls[blend]))
         rows.append(decide(sc["Gwanpua + linear recalibration"], sc["Gwanpua + residual KRR"],
                            f"{kind}: residual KRR vs linear recalibration (fix 25)"))
         rows.append(decide(sc["Gwanpua original warm prior / median cold"], parent,
@@ -397,6 +406,14 @@ def main():
                 rows.append(decide(sc[b], parent, f"{kind}: Gwanpua v2 vs {b}"))
         all_rows += finalise(rows, family)
     dec = pd.DataFrame(all_rows).drop(columns=["_core", "_effect", "_t_lo"])
+    # Critique fix (2026-12-05, reviewer A): KRR trains on other labs' out-of-fold predictions, each made by a
+    # fold fit that included the held-out lab (second-order leak, documented above). Until nested folds are
+    # run, any KRR verdict is provisional.
+    dec["Caveat"] = np.where(dec["Comparison"].str.contains("KRR"),
+                             "provisional: second-order leak (KRR trained on predictions from fits that saw the "
+                             "held-out lab)", "")
+    dec["Caveat"] = np.where(dec["Comparison"].str.contains("blend vs Gwanpua v2"),
+                             "75 % template: see the 'vs its own template' row", dec["Caveat"])
     dec.to_csv(OUT / "stage4_decisions.csv", index=False)
     met = pd.DataFrame(metric_rows)
     met.round(3).to_csv(OUT / "stage4_secondary_metrics.csv", index=False)

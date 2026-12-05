@@ -79,19 +79,33 @@ def main():
             rows.append(record(study, rep, p, best, f0_t))
             pd.DataFrame(rows).to_csv(out, index=False)
             print(study, rep, flush=True)
-    df = pd.DataFrame(rows)
+    summarise(pd.DataFrame(rows))
+
+
+def summarise(df):
+    """Critique fix (2026-12-05, reviewer B): also report the mean log ratio and how many replicates land above
+    the truth, so a one-sided bias is visible (the median and 'within 25 %' alone hide it)."""
+    from scipy.stats import binomtest
     q = ["Vmax", "kclim_ref", "Km_clim", "kclim_25C", "Vmax_over_rho", "theta_25C"]
     t = df.iloc[0]
     summ = []
     for study, g in df.iloc[1:].groupby("Study"):
         for k in q:
             lr = np.log(g[k] / t[k])
+            up = int((lr > 0).sum())
             summ.append({"Study": study, "Quantity": k, "Truth / real fit": t[k], "Median": g[k].median(),
-                         "Median log ratio": lr.median(), "SD of log ratio": lr.std(ddof=1),
+                         "Median log ratio": lr.median(), "Mean log ratio": lr.mean(),
+                         "Median ratio": float(np.exp(lr.median())), "SD of log ratio": lr.std(ddof=1),
+                         "Replicates above truth": f"{up}/{len(g)}",
+                         "Sign test p (two-sided)": binomtest(up, len(g)).pvalue,
                          "Within 25 % of truth": f"{int((lr.abs() < np.log(1.25)).sum())}/{len(g)}"})
-    pd.DataFrame(summ).to_csv(F.OUT / "synthetic_recovery_summary.csv", index=False)
-    print(pd.DataFrame(summ).round(3).to_string(index=False))
+    out = pd.DataFrame(summ)
+    out.to_csv(F.OUT / "synthetic_recovery_summary.csv", index=False)
+    print(out.round(3).to_string(index=False))
 
 
 if __name__ == "__main__":
-    main()
+    if "--summary-only" in sys.argv:
+        summarise(pd.read_csv(F.OUT / "synthetic_recovery_replicates.csv"))
+    else:
+        main()

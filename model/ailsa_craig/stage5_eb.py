@@ -115,6 +115,9 @@ def mech_warm_eb(prob, shared, ser, mu_g, sd_g, sd_s, k_fit):
     """As evaluate_ac.mech_warm_emp, but the lab-scale prior SD is the fold's between-lab SD (sd_s)."""
     t, y = ser["t"], ser["y"]
     lf = E._logit_floor(prob, shared, ser["temp"], eps=0.0)
+    # Critique fix (2026-12-05, reviewer A): with no take-off threshold the 0.02 gap floor would force f0 >= 0.5;
+    # use the full logit range instead, as evaluate_ac.mech_warm_emp does.
+    g_lo = 0.02 if lf > -8 else -8.0
     lf = lf if lf > -8 else 0.0
     g_hi = max(6.0 - lf, 0.1)
 
@@ -126,8 +129,8 @@ def mech_warm_eb(prob, shared, ser, mu_g, sd_g, sd_s, k_fit):
         return np.r_[(np.log(y[:k_fit] + C) - np.log(yh + C)) / prob.sigma, (q[0] - mu_g) / sd_g, q[1] / sd_s]
     best = None
     for g0 in sorted({0.05, mu_g, mu_g + 1.0, mu_g + 2.5}):
-        g0 = float(np.clip(g0, 0.03, g_hi - 0.01))
-        r = least_squares(res, [g0, 0.0], bounds=([0.02, -3], [g_hi, 3]))
+        g0 = float(np.clip(g0, g_lo + 0.01, g_hi - 0.01))
+        r = least_squares(res, [g0, 0.0], bounds=([g_lo, -3], [g_hi, 3]))
         if best is None or r.cost < best.cost:
             best = r
     return prob.predict(shared, float(expit(lf + best.x[0])), best.x[1], ser)

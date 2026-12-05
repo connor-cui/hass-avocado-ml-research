@@ -15,7 +15,7 @@ Methods (cold and warm k = 2, 3 on the same terms as the mean-curve baseline):
       Same, but the dense curve is a straight line in log(y + 0.1) between the measured points (no mechanism).
   Synthetic: parameter-sample bank
       Every param_sample member (100 per training series, +/-10 % box) re-simulated at the held-out series'
-      temperature. Cold: lab-weighted mean of log(y + 0.1). Warm: each member gets a level shift b
+      temperature, keeping its gap above the take-off threshold (critique fix A1, 2026-12-05). Cold: lab-weighted mean of log(y + 0.1). Warm: each member gets a level shift b
       (prior SD 1, residual SD 0.3, as the template and mean curve) and a weight proportional to its
       lab-equal base weight times exp(-cost / 2) on the first k points.
   Control: observed-noise bank
@@ -101,12 +101,19 @@ def fold(held, prob, fits, series, workers):
         d = SY.load_synthetic(s["id"], held, "param_sample").drop_duplicates("Trajectory")
         for _, r in d.iterrows():
             members.append((dict(shared, Vmax=r["Vmax"], kclim_ref=r["kclim_ref"], Km_clim=r["Km_clim"]),
-                            float(r["f0"]), float(r["Log lab scale"])))
+                            float(r["f0"]), float(r["Log lab scale"]), float(r["Gap above threshold (logit)"])))
             base_w.append(w_ser[s["id"]] / len(d))
     base_w = np.array(base_w)
     sims = {}
     for temp in sorted({s["temp"] for s in test}):
-        chunks = [members[i::workers] for i in range(workers)]
+        # Critique fix (2026-12-05, reviewer A): move each member to the held-out temperature by its gap above
+        # the take-off threshold, not its raw f0 (raw f0 from 25 C is often sub-threshold at 20 C).
+        moved = []
+        for sh, f0, sc_, gap in members:
+            lfs = F.Problem._logit_fstar(sh, temp)
+            f0t = f0 if (lfs is None or not np.isfinite(gap)) else float(1 / (1 + np.exp(-(lfs + gap))))
+            moved.append((sh, f0t, sc_))
+        chunks = [moved[i::workers] for i in range(workers)]
         with ProcessPoolExecutor(workers) as ex:
             res = list(ex.map(_sim_members, [(prob, c, temp) for c in chunks]))
         out = [None] * len(members)

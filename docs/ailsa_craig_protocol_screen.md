@@ -69,7 +69,7 @@ paths (MG2/MG3 had never been re-digitised before). Cell corrections (96 edits) 
 | YOK09-F5-WT-no1MCP | fitting | **Excluded, X3** | Stored "in an airtight chamber with soda lime at 24 °C"; removed "daily for ventilation" (Methods, 1-MCP treatment) |
 | LI20-F2B-AIR | fitting | **Excluded, X3** | MG fruit in an air-tight 1 L container "continually"; gases "replenished every 24 h" (Methods) |
 | WU26-F2B-CON | fitting | **Excluded, X3** | "placed in sealed containers"; gas "replenished every 24 h for 3 cycles" (Methods) |
-| ITO21-F3C-WT | fitting | Kept | The ethylene assay is in "Characterization of fruit phenotypes", which states "The fruits were stored at 25°C" (auditor read X4 literally; Claude judged the temperature stated) |
+| ITO21-F3C-WT | fitting | **Fails X4 as written (correction 12-05); kept until the user decides** | The first verdict quoted "The fruits were stored at 25°C", but that sentence continues "and their firmness was measured" (firmness fruit). The Fig 3C ethylene fruit have no stated storage temperature; plants were grown at 25 °C. Harvest stage is also inconsistent (Results: mature green; legend: just before breaker) |
 | GAM20 MG/BR/EO | fitting | Kept + F1 | Control fruit enclosed 20 h in barrels at day 0 (strongly implied) |
 | MA16 MG1/MG2/MG3 | fitting | Kept + F2, F4 | Mock vacuum infiltration; stage defined by own ethylene; ventilated 25 °C room |
 | SAL07-F2A-WT | fitting | Kept | 20 °C, daily 2 h jars; smoothed line without markers |
@@ -77,7 +77,7 @@ paths (MG2/MG3 had never been re-digitised before). Cell corrections (96 edits) 
 | CAN09 MGW/RRW | unused | Excluded, X2 (unchanged) | Mock-wounded |
 | BAR12, GAR24, CHY24-30H | test A | Kept | No X code; values match |
 | WAN14 | test A | Kept + F1 | Sealed 4 h per day |
-| CHY24 15H/20H | unused | Open question for the user | Pass every test-A rule; left out only for very early harvest (15/20 DPA), which is not a rule |
+| CHY24 15H/20H | unused | Decided 12-05: test A, secondary only (see the test-A draft) | Pass every test-A rule; very early harvest (15/20 DPA) |
 | All other unused series | unused | Exclusions confirmed | On-vine (X1), treated (X2) or no storage temperature (X4); none wrongly excluded |
 
 **Other fixes.** `duplicates.csv`: the workbook duplicate is LI20-F2A-STAGE, not LI20-F2B-AIR. BAR12 days 1-2

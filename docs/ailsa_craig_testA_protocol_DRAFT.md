@@ -36,7 +36,7 @@ Limits to state with every result:
 
 ## 2. Frozen models (fill in before hashing)
 
-Each model is fitted on all 8 development labs with the code at the frozen commit:
+Each model is fitted on all development labs (screened set, 2026-12-05: 5 labs, or 4 if ITO21 is excluded) with the code at the frozen commit:
 - the Gwanpua parent, as finally chosen on development data (currently "Gwanpua v2": gap-pooled f0,
   empirical warm prior, cold prediction averaged over f0, per-lab weights);
 - the baselines: naive, template, and mean curve (h = 2 d);

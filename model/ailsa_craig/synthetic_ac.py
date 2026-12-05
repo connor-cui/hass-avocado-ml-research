@@ -9,7 +9,8 @@ Ailsa Craig model instead of the cherry-tomato core:
   mech_interp   Gwanpua mechanistic interpolation: the series' own fitted curve on a 0.25 d grid inside its
                 observed window (Gwanpua_MechanisticInterpolation_SyntheticData.ipynb).
   param_sample  Gwanpua Monte Carlo / Wendering parameter sampling: Vmax, kclim_ref, Km_clim, f0 and the lab
-                scale drawn independently and uniformly within +/-10 % of the series' fitted values; days 0-16
+                scale drawn independently and uniformly within +/-10 % of the series' fitted values (f0 via its gap
+                above the take-off threshold, see sample_params); days 0-16
                 (Gwanpua2018_HassEthylene_MonteCarlo.ipynb, Wendering_ParameterSampling_SyntheticData.ipynb).
                 The +/-10 % box is a designed scenario, not a confidence interval.
   obs_noise     Gaussian observation noise (AugGuide_GaussianNoise_SyntheticData.ipynb): the measured points,
@@ -75,15 +76,35 @@ def problem():
                      free_ea=o["free_ea"], ext=o.get("ext"), weighting=o.get("weighting", "series"))
 
 
-def sample_params(shared, f0, s, n, rng):
-    """+/-10 % independent uniform box around one series' fitted values (designed scenarios)."""
+GAP_FLOOR = 0.02   # same floor as evaluate_ac._logit_floor
+
+
+def logit(v):
+    return float(np.log(v / (1 - v)))
+
+
+def sample_params(shared, f0, s, n, rng, temp):
+    """+/-10 % independent uniform box around one series' fitted values (designed scenarios).
+
+    Critique fix (2026-12-05, reviewer A): f0 is perturbed on the scale of its gap above the take-off
+    threshold f*(T) of the member's own parameters (as evaluate_ac bug fix 1 does for cold starts), so a
+    member never falls below the threshold just because Vmax, kclim or Km moved. Each member keeps its gap,
+    so it can be moved to another temperature without becoming a fruit that never ripens."""
     u = lambda: rng.uniform(1 - BOX, 1 + BOX, n)  # noqa: E731
     out = []
     vm, kc, km, ff, sc = u(), u(), u(), u(), u()
+    lfs0 = F.Problem._logit_fstar(shared, temp)
+    gap0 = max(logit(f0) - lfs0, GAP_FLOOR) if lfs0 is not None else None
     for j in range(n):
         sh = dict(shared, Vmax=shared["Vmax"] * vm[j], kclim_ref=shared["kclim_ref"] * kc[j],
                   Km_clim=shared["Km_clim"] * km[j])
-        out.append((sh, float(np.clip(f0 * ff[j], 1e-6, 1 - 1e-6)), float(np.log(np.exp(s) * sc[j]))))
+        lfs = F.Problem._logit_fstar(sh, temp)
+        if gap0 is not None and lfs is not None:
+            gap = gap0 * ff[j]
+            f0j = 1 / (1 + np.exp(-(lfs + gap)))
+        else:
+            gap, f0j = np.nan, float(np.clip(f0 * ff[j], 1e-6, 1 - 1e-6))
+        out.append((sh, float(np.clip(f0j, 1e-6, 1 - 1e-6)), float(np.log(np.exp(s) * sc[j])), float(gap)))
     return out
 
 
@@ -99,13 +120,13 @@ def generate(prob, fits, ser, rng):
         rows += [{**base, "Fold (held-out lab)": fold, "Method": "mech_interp", "Trajectory": 0,
                   "Time (days)": t, "Ethylene synthetic (µL/kg/h)": v, "Inside observed window": True}
                  for t, v in zip(tg, y)]
-        for j, (sh, ff, ss) in enumerate(sample_params(shared, f0, s, N_SAMPLE, rng)):
+        for j, (sh, ff, ss, gp) in enumerate(sample_params(shared, f0, s, N_SAMPLE, rng, ser["temp"])):
             y = prob.predict(sh, ff, ss, ser, times=T_BANK)
             inside = (T_BANK >= ser["t"].min()) & (T_BANK <= ser["t"].max())
             rows += [{**base, "Fold (held-out lab)": fold, "Method": "param_sample", "Trajectory": j,
                       "Time (days)": t, "Ethylene synthetic (µL/kg/h)": v, "Inside observed window": bool(w),
                       "Vmax": sh["Vmax"], "kclim_ref": sh["kclim_ref"], "Km_clim": sh["Km_clim"], "f0": ff,
-                      "Log lab scale": ss} for t, v, w in zip(T_BANK, y, inside)]
+                      "Log lab scale": ss, "Gap above threshold (logit)": gp} for t, v, w in zip(T_BANK, y, inside)]
         for j in range(N_SAMPLE):
             yn = np.clip(ser["y"] * (1 + rng.normal(0, NOISE_SD, len(ser["y"]))), 0, None)
             rows += [{**base, "Fold (held-out lab)": fold, "Method": "obs_noise", "Trajectory": j,
