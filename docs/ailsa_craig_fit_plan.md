@@ -164,3 +164,8 @@ only once the user reviews them and freezes them in the hashed tomato protocol.
     after the protocol is hashed (2 clusters allow no significance test).
   - All studies are re-run under new tags ending `_scr`; the 13-series results remain as provenance and
     serve as the "before screening" comparison.
+- 2026-12-05, ITO21 (after the double critique; written before any 4-lab result):
+  - ITO21 fails rule X4 as written (its only 25 C sentence describes the firmness fruit). Primary development
+    set: 9 series / 4 labs (tags `_x4`). The 5-lab screened set stays as a sensitivity analysis (tags `_scr`).
+  - Dev effect rule with 4 labs: gain >= 10 %, >= 3/4 labs improved, no lab worse than 3x the margin, beats its
+    control. A method is reported as "works on development folds" only if it meets the rule in both sets.

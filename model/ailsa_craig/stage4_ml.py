@@ -38,11 +38,13 @@ from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "ailsa_craig_fit"
+sys.path.insert(0, str(ROOT))
+from model.ailsa_craig import fit_ac as F  # noqa: E402
 C = 0.1
 RNG = np.random.default_rng(2026)
 
 
-SFX = "_scr"                   # protocol-screened development set (2026-12-05); must equal fit_ac.RUN_SUFFIX
+SFX = F.RUN_SUFFIX              # development set suffix (fit_ac.DEV_SETS; "_x4" primary, "_scr" sensitivity)
 TAG = "qss_k15_lw" + SFX       # fix 20 (2026-12-04): parent refitted with per-lab weights
 PARENT = "Mechanistic v2"     # fixes 1, 15, 16: gap-pooled f0, empirical warm prior, f0-averaged cold
 BLEND_W = 0.25                # fix 26: fixed weight on Gwanpua in the template blend
@@ -351,7 +353,7 @@ def main():
         extra[kind] = {"nested_blend_weights_on_gwanpua": wts, "krr_choices": {k: list(v) for k, v in ch.items()},
                        "krr_boundary_hits": f"{sum(boundary.values())}/{len(boundary)}"}
         table = pd.DataFrame(sc)
-        table.round(3).to_csv(OUT / f"stage4_{kind.lower()}_per_lab.csv")
+        table.round(3).to_csv(OUT / f"stage4{SFX}_{kind.lower()}_per_lab.csv")
         print(f"\n{kind} start: per-lab log-RMSE\n", table.round(3).to_string())
         print(table.mean().round(3).to_string())
         # Secondary metrics (fixes 16 and 20); descriptive, not used for decisions.
@@ -414,9 +416,9 @@ def main():
                              "held-out lab)", "")
     dec["Caveat"] = np.where(dec["Comparison"].str.contains("blend vs Gwanpua v2"),
                              "75 % template: see the 'vs its own template' row", dec["Caveat"])
-    dec.to_csv(OUT / "stage4_decisions.csv", index=False)
+    dec.to_csv(OUT / f"stage4{SFX}_decisions.csv", index=False)
     met = pd.DataFrame(metric_rows)
-    met.round(3).to_csv(OUT / "stage4_secondary_metrics.csv", index=False)
+    met.round(3).to_csv(OUT / f"stage4{SFX}_secondary_metrics.csv", index=False)
     # Peak metrics (cold), from the per-series score tables.
     sc_rows = pd.read_csv(OUT / f"lolo_{TAG}_predictions_scores.csv")
     sc_rows = pd.concat([sc_rows, pd.read_csv(OUT / f"lolo_meancurve{SFX}_scores.csv")], ignore_index=True)
@@ -425,8 +427,8 @@ def main():
     peak = pk.assign(abs_err=pk["Peak-day error (t25 d)"].abs()).groupby(["Model", "Held-out lab"])[
         ["abs_err", "Log peak ratio"]].mean().groupby("Model").mean().round(3)
     peak.columns = ["Mean |peak-day error| (t25 d)", "Mean log peak ratio"]
-    peak.to_csv(OUT / "stage4_peak_metrics.csv")
-    (OUT / "stage4_details.json").write_text(json.dumps(extra, indent=1, default=str))
+    peak.to_csv(OUT / f"stage4{SFX}_peak_metrics.csv")
+    (OUT / f"stage4{SFX}_details.json").write_text(json.dumps(extra, indent=1, default=str))
     pd.set_option("display.width", 300)
     print("\n", dec.to_string(index=False))
     print("\n", met.round(3).to_string(index=False))

@@ -42,7 +42,7 @@ sys.path.insert(0, str(ROOT))
 from model.ailsa_craig import fit_ac as F  # noqa: E402
 
 TAG = "qss_k15_lw" + F.RUN_SUFFIX
-SYN_DIR = ROOT / "data" / "synthetic" / "ailsa_craig"
+SYN_DIR = ROOT / "data" / "synthetic" / "ailsa_craig" / F.RUN_SUFFIX.strip("_")   # one folder per dev set
 N_SAMPLE = 100
 BOX = 0.10
 NOISE_SD = 0.05

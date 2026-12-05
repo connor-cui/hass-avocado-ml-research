@@ -58,7 +58,7 @@ def main():
     sh_t, f0_t, s_t = prob0.unpack(x_true)
     rows = [{"Study": "truth (full-data fit)", "Replicate": 0, "Cost": meta["cost"], "Sigma": sig,
              **{k: sh_t[k] for k in ("Vmax", "kclim_ref", "Km_clim")}, **E.derived(sh_t)}]
-    out = F.OUT / "synthetic_recovery_replicates.csv"
+    out = F.OUT / f"synthetic_recovery{F.RUN_SUFFIX}_replicates.csv"
     rng = np.random.default_rng(20261205)
     for rep in range(N_REC):
         syn = []
@@ -100,12 +100,12 @@ def summarise(df):
                          "Sign test p (two-sided)": binomtest(up, len(g)).pvalue,
                          "Within 25 % of truth": f"{int((lr.abs() < np.log(1.25)).sum())}/{len(g)}"})
     out = pd.DataFrame(summ)
-    out.to_csv(F.OUT / "synthetic_recovery_summary.csv", index=False)
+    out.to_csv(F.OUT / f"synthetic_recovery{F.RUN_SUFFIX}_summary.csv", index=False)
     print(out.round(3).to_string(index=False))
 
 
 if __name__ == "__main__":
     if "--summary-only" in sys.argv:
-        summarise(pd.read_csv(F.OUT / "synthetic_recovery_replicates.csv"))
+        summarise(pd.read_csv(F.OUT / f"synthetic_recovery{F.RUN_SUFFIX}_replicates.csv"))
     else:
         main()

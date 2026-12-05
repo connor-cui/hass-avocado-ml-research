@@ -130,9 +130,9 @@ def main():
         rows += r_ + b_
     dec = pd.DataFrame(rows).drop(columns=["_core", "_effect", "_t_lo", "Bootstrap 95% CI",
                                            "Works (old rule, dev only)", "Test-A direction"])
-    dec.to_csv(OUT / "stage5_decisions.csv", index=False)
+    dec.to_csv(OUT / f"stage5{S.SFX}_decisions.csv", index=False)
     for kind, tab in tables.items():
-        tab.round(3).to_csv(OUT / f"stage5_{kind.lower()}_per_lab.csv")
+        tab.round(3).to_csv(OUT / f"stage5{S.SFX}_{kind.lower()}_per_lab.csv")
         print(f"\n{kind}: mean per-lab log-RMSE\n", tab.mean().sort_values().round(3).to_string())
     pd.set_option("display.width", 320); pd.set_option("display.max_colwidth", 90)
     print("\n", dec[["Comparison", "Role", "Parent mean", "Child mean", "Labs improved", "Worst lab change",

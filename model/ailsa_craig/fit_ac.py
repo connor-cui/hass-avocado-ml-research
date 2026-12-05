@@ -16,6 +16,7 @@ sys.path.insert(0, r"D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages")
 
 import argparse
 import json
+import os
 import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -87,12 +88,18 @@ DEV_SERIES_PRE_SCREEN = ["YOK09-F5-WT-no1MCP", "SAL07-F2A-WT", "GAM20-F2A-MG", "
 # Protocol-fitness screen (2026-12-05, user request; rules and evidence in docs/ailsa_craig_protocol_screen.md).
 # These controls were kept enclosed without ethylene scrubbing, so headspace ethylene built up (rule X3); each
 # was confirmed in the paper's own Methods. Excluded from fitting, not deleted. Post hoc (logged).
-EXCLUDED = {"YOK09-F5-WT-no1MCP": "X3: airtight chamber with soda lime, opened once a day for ventilation",
-            "LI20-F2B-AIR": "X3: air-tight 1 L container, kept continually, air replaced every 24 h",
-            "WU26-F2B-CON": "X3: sealed container, gas replaced every 24 h for 3 cycles"}
+_X3 = {"YOK09-F5-WT-no1MCP": "X3: airtight chamber with soda lime, opened once a day for ventilation",
+       "LI20-F2B-AIR": "X3: air-tight 1 L container, kept continually, air replaced every 24 h",
+       "WU26-F2B-CON": "X3: sealed container, gas replaced every 24 h for 3 cycles"}
+# 2026-12-05, after the double critique: ITO21's only temperature sentence describes the firmness fruit, so its
+# ethylene series fails X4 as written. Decided before any 4-lab result was seen: the rule is applied as written
+# (PRIMARY, 4 labs); the 5-lab set stays as a pre-specified sensitivity analysis. Select with AC_DEV_SET.
+DEV_SETS = {"screened_x4_20261205": (dict(_X3, **{"ITO21-F3C-WT": "X4: no stated storage temperature for the "
+                                                  "ethylene fruit (the 25 C sentence is about firmness fruit)"}), "_x4"),
+            "screened_20261205": (_X3, "_scr")}
+DEV_SET_ID = os.environ.get("AC_DEV_SET", "screened_x4_20261205")   # recorded in every fit's options
+EXCLUDED, RUN_SUFFIX = DEV_SETS[DEV_SET_ID]   # suffix is appended to tags and untagged outputs
 DEV_SERIES = [s for s in DEV_SERIES_PRE_SCREEN if s not in EXCLUDED]
-DEV_SET_ID = "screened_20261205"   # recorded in every fit's options; old fits (no id) cannot be re-evaluated
-RUN_SUFFIX = "_scr"                 # appended to tags and untagged outputs made on the screened set
 TEST_A = ["BAR12-F4B-AC", "CHY24-F1F-30H", "GAR24-F4B-C", "WAN14-F5B-AC"]
 
 
