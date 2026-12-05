@@ -20,3 +20,24 @@ noise_10 0
 noise_10 1
 noise_10 2
 noise_10 3
+noise_10 4
+noise_10 5
+   Study      Quantity  Truth / real fit  Median  Median log ratio  SD of log ratio Within 25 % of truth
+noise_10          Vmax             0.104   0.106             0.016            0.031                  6/6
+noise_10     kclim_ref             0.189   0.189             0.002            0.045                  6/6
+noise_10       Km_clim             0.000   0.000             0.032            0.026                  6/6
+noise_10     kclim_25C             0.674   0.676             0.002            0.045                  6/6
+noise_10 Vmax_over_rho             0.000   0.000             0.016            0.031                  6/6
+noise_10     theta_25C             0.062   0.063             0.014            0.044                  6/6
+ noise_5          Vmax             0.104   0.105             0.013            0.032                  6/6
+ noise_5     kclim_ref             0.189   0.184            -0.027            0.023                  6/6
+ noise_5       Km_clim             0.000   0.000            -0.004            0.031                  6/6
+ noise_5     kclim_25C             0.674   0.656            -0.027            0.023                  6/6
+ noise_5 Vmax_over_rho             0.000   0.000             0.013            0.032                  6/6
+ noise_5     theta_25C             0.062   0.061            -0.026            0.026                  6/6
+recovery          Vmax             0.104   0.121             0.150            0.131                 9/12
+recovery     kclim_ref             0.189   0.216             0.135            0.138                 9/12
+recovery       Km_clim             0.000   0.001             0.420            0.218                 2/12
+recovery     kclim_25C             0.674   0.772             0.135            0.138                 9/12
+recovery Vmax_over_rho             0.000   0.000             0.150            0.131                 9/12
+recovery     theta_25C             0.062   0.084             0.302            0.176                 3/12
