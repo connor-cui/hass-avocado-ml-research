@@ -13,7 +13,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 |---|---|---|
 | Protocol written, hashed, pushed | done | `protocol_2c.json` |
 | Simulator + design features | done | `design_sim.py` |
-| Simulation bank (250,000 runs) | first attempt cut off when the 2 Dec session ended; rerunning 5 Dec | `simbank_2c.py` -> `artifacts/simbank_2c.npz` |
+| Simulation bank (250,000 runs) | first attempt cut off when the 2 Dec session ended; smoke test passed 5 Dec (29/30 runs ok); full run started 5 Dec with 3 workers | `simbank_2c.py` -> `artifacts/simbank_2c.npz` |
 | Train network, SBC, hash and push weights (freeze) | pending | `study2c_train.py` -> `results_study2c/` |
 | Apply frozen network + exact MCMC reference on Eaks 1983 | pending (only after the frozen weights are pushed) | `study2c_test.py` -> `results_study2c/test.json` |
 | Double independent critique, fixes | pending | |
