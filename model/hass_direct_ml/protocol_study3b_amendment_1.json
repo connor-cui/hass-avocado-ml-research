@@ -1,0 +1,11 @@
+{
+  "study": "3b",
+  "amendment": 1,
+  "date": "2026-12-06",
+  "written_after": "the preregistered emulator FAILED its accuracy rule (realistic-curve test RMSE 0.0631 > 0.05; results_study3b/emulator.json, committed 7f4a8e1). The kill was applied: the sampler-validation gate stopped the chain and nothing was sampled. No real-barrel quantity has been computed for Study 3b.",
+  "why_allowed": "The accuracy rule is evaluated only on held-out SIMULATIONS (the first 5,000 rows of the bank); no measured data enter it. One pre-declared larger emulator is therefore an engineering amendment, not a data-dependent choice. To keep the held-out simulations a fair final check, the amendment fixes the single alternative now and evaluates it once.",
+  "change": "Emulator v2: same inputs/outputs and loss; width 512 (instead of 256), 4 hidden layers (instead of 3), 150 epochs (instead of 60), Adam 1e-3 with cosine schedule, batch 1024, seed as Study 3. Trained on the same rows; the same 5,000 held-out rows and the same pass rule (realistic RMSE < 0.05).",
+  "rule": "If v2 passes, Study 3b continues exactly as protocol_study3b.json (validation, then LOBO) with v2. If v2 fails, Study 3b STOPS and is reported as 'emulator could not reach the preregistered accuracy'; no further emulator variants.",
+  "original_record": "The failed v1 weights and report stay committed (results_study3b/emulator.pt, emulator.json); v2 is saved as emulator_v2.pt / emulator_v2.json.",
+  "author": "Claude (AI); to be reviewed by the student."
+}

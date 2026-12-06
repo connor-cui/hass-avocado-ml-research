@@ -56,7 +56,60 @@ def train_emulator():
     return rep
 
 
+class EmulatorV2(torch.nn.Module):
+    """Amendment 1: width 512, 4 hidden layers (same inputs/outputs as study3_hier.Emulator)."""
+    def __init__(self, width=512):
+        super().__init__()
+        layers, n = [], 4 + NB
+        for _ in range(4):
+            layers += [torch.nn.Linear(n, width), torch.nn.GELU()]
+            n = width
+        self.f = torch.nn.Sequential(*layers, torch.nn.Linear(width, NG))
+
+    def forward(self, theta, onehot):
+        return self.f(torch.cat([theta - torch.as_tensor(B.PUBLISHED_THETA, dtype=theta.dtype), onehot], -1))
+
+
+def train_emulator_v2():
+    import study3_hier as S3
+    torch.manual_seed(S3.SEED)
+    bank = np.load(B.HERE / "artifacts" / "simbank_3b.npz")
+    th, bi, y = bank["theta"], bank["barrel"], bank["logeff"]
+    mask = ~np.isnan(y)
+    test = np.arange(len(th)) < 5000
+    em = EmulatorV2()
+    opt = torch.optim.Adam(em.parameters(), lr=1e-3)
+    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, 150)
+    T, O = torch.as_tensor(th), torch.as_tensor(np.eye(NB, dtype=np.float32)[bi])
+    Y, Mk = torch.as_tensor(np.nan_to_num(y)), torch.as_tensor(mask.astype(np.float32))
+    tr = np.flatnonzero(~test)
+    for ep in range(150):
+        perm = np.random.default_rng(ep).permutation(tr)
+        for i in range(0, len(perm), 1024):
+            j = torch.as_tensor(perm[i:i + 1024])
+            opt.zero_grad()
+            loss = (((em(T[j], O[j]) - Y[j]) ** 2) * Mk[j]).sum() / Mk[j].sum()
+            loss.backward()
+            opt.step()
+        sched.step()
+        if ep % 25 == 0:
+            print("epoch", ep, float(loss), flush=True)
+    em.eval()
+    torch.save(em.state_dict(), OUT / "emulator_v2.pt")
+    rep = S3._test_report(em, th, bi, y, mask, test, reused=False)
+    rep.update(n_bank_ok=int(len(th)), amendment="protocol_study3b_amendment_1.json")
+    (OUT / "emulator_v2.json").write_text(json.dumps(rep, indent=2), encoding="utf-8")
+    print(rep, flush=True)
+    return rep
+
+
 def load_emulator():
+    """Amendment 1: v2 if it exists and passed, else the original v1."""
+    if (OUT / "emulator_v2.json").exists() and json.loads((OUT / "emulator_v2.json").read_text(encoding="utf-8"))["passes"]:
+        em = EmulatorV2()
+        em.load_state_dict(torch.load(OUT / "emulator_v2.pt"))
+        em.eval()
+        return em.double()
     import study3_hier as S3
     em = S3.Emulator()
     em.load_state_dict(torch.load(OUT / "emulator.pt"))
@@ -266,7 +319,8 @@ def _val_one(r):
 
 
 def validate():
-    if not json.loads((OUT / "emulator.json").read_text(encoding="utf-8"))["passes"]:
+    v2 = OUT / "emulator_v2.json"
+    if not json.loads((v2 if v2.exists() else OUT / "emulator.json").read_text(encoding="utf-8"))["passes"]:
         raise SystemExit("emulator failed its accuracy rule: kill (protocol)")
     with ProcessPoolExecutor(max_workers=int(os.environ.get("S3B_WORKERS", "3"))) as ex:
         runs = list(ex.map(_val_one, range(20)))
@@ -375,4 +429,4 @@ def lobo():
 
 
 if __name__ == "__main__":
-    {"emulator": train_emulator, "validate": validate, "lobo": lobo}[sys.argv[1]]()
+    {"emulator": train_emulator, "emulator_v2": train_emulator_v2, "validate": validate, "lobo": lobo}[sys.argv[1]]()
