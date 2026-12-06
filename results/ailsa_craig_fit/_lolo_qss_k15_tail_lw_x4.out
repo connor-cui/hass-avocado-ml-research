@@ -1,16 +1,32 @@
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:45: RuntimeWarning: invalid value encountered in scalar power
   dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:139: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
   y, info = odeint(ethylene_rhs, [c0, f0], grid,
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:45: RuntimeWarning: invalid value encountered in scalar power
   dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:139: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
   y, info = odeint(ethylene_rhs, [c0, f0], grid,
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:45: RuntimeWarning: invalid value encountered in scalar power
   dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:139: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
   y, info = odeint(ethylene_rhs, [c0, f0], grid,
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:44: RuntimeWarning: invalid value encountered in scalar power
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:45: RuntimeWarning: invalid value encountered in scalar power
   dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:138: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\simulate_ac.py:139: ODEintWarning: Excess accuracy requested (tolerances too small). Run with full_output = 1 to get quantitative information.
   y, info = odeint(ethylene_rhs, [c0, f0], grid,
+                               Cold log-RMSE        Warm log-RMSE        Warm k=3 log-RMSE        Cold MAPE %         Warm MAPE %        
+                                        mean median          mean median              mean median        mean  median        mean  median
+Model                                                                                                                                    
+Mechanistic                            1.290  1.301         0.886  0.921             1.038  0.853      95.986  76.098      55.819  61.008
+Mechanistic v2                         1.117  1.130         0.710  0.802             0.796  0.825      83.110  61.020      51.500  61.025
+Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.732  0.800               NaN    NaN         NaN     NaN      59.808  60.678
+Mechanistic v2 [prior SD x2]             NaN    NaN         0.728  0.809               NaN    NaN         NaN     NaN      45.109  48.713
+Naive                                  0.936  1.063         1.310  1.309             1.279  1.510      80.637  82.793      71.832  82.422
+Template (shift+scale)                 1.395  1.444         0.762  0.646             0.611  0.663      76.860  75.891      44.534  42.505
+Template [prior SD x0.5]                 NaN    NaN         0.471  0.438               NaN    NaN         NaN     NaN      34.671  33.288
+Template [prior SD x2]                   NaN    NaN         0.975  0.760               NaN    NaN         NaN     NaN      47.310  45.576
+     lab    Vmax  kclim_ref  Km_clim  b_tail  kdiff_ref  Ea_clim
+0  CAN09  0.1201     0.2640   0.0006  1.5125     9.9515  59000.0
+1  GAM20  0.1088     0.2916   0.0006  1.2617     9.9515  59000.0
+2   MA16  0.2095     0.3033   0.0012  1.8733     9.9515  59000.0
+3  SAL07  0.1345     0.2655   0.0006  1.8538     9.9515  59000.0
