@@ -45,11 +45,33 @@ C = F.C_LOG
 OUT = F.OUT
 SFX = F.RUN_SUFFIX
 TAG = "qss_k15_lw" + SFX
-LAMBDAS = (0.03125, 0.0625, 0.125, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0)
+# v2 (2026-12-06, critique A of v1): robust priors (lab-weighted median and 1.4826 x MAD, because unregularised
+# per-series template / mean-curve fits on 3-point series give wild values, e.g. CAN09-RRH template mu -4.9 d);
+# Gwanpua level prior centred at 0 (the fit's own sum-to-zero convention; the inner-fold mean of the other labs'
+# scales points away from the inner held-out lab); the same starts (centre, centre +/- 1 prior SD) and finite
+# bounds for every method; lambda grid extended down to 1/128 (v1 hit the lower edge). Outputs *_fairwarm_v2*.
+V2 = "--v2" in sys.argv
+LAMBDAS = ((0.0078125, 0.015625) if V2 else ()) + (0.03125, 0.0625, 0.125, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0)
+FWN = "fairwarm_v2" if V2 else "fairwarm"
 NAMES = ["Gwanpua v2 (fair prior)", "Template (fair prior)", "Mean curve h=2 d (fair prior)"]
 OLD = {"Gwanpua v2 (fair prior)": "Gwanpua v2 (CV prior strength)",
        "Template (fair prior)": "Template (CV prior strength)",
        "Mean curve h=2 d (fair prior)": "Mean curve h=2 d (CV prior strength)"}
+
+
+def _wmedian(v, w):
+    o = np.argsort(v)
+    cw = np.cumsum(np.asarray(w)[o]) / np.sum(w)
+    return float(np.asarray(v)[o][np.searchsorted(cw, 0.5)])
+
+
+def _centre_spread(v, w):
+    """v1: lab-weighted mean and SD; v2: lab-weighted median and 1.4826 x lab-weighted MAD."""
+    v, w = np.asarray(v, float), np.asarray(w, float)
+    if not V2:
+        return E.weighted_mean_sd(v, w, floor=0.0)
+    m = _wmedian(v, w)
+    return m, 1.4826 * _wmedian(np.abs(v - m), w)
 
 
 def prior(train, values, by_stage):
@@ -57,14 +79,14 @@ def prior(train, values, by_stage):
     v = np.asarray(values, float)
     groups = E.gap_groups(train, list(v))
     if "all" in groups:
-        m_all, s_all = E.weighted_mean_sd(*groups["all"], floor=0.0)
+        m_all, s_all = _centre_spread(*groups["all"])
     else:                                          # too few series / labs: unweighted fallback
         m_all, s_all = float(np.mean(v)), float(np.std(v))
     out = {}
     for s in train:
         sid = s["id"]
         if by_stage and E.STAGE.get(sid) in groups:
-            m, sd = E.weighted_mean_sd(*groups[E.STAGE.get(sid)], floor=0.0)
+            m, sd = _centre_spread(*groups[E.STAGE.get(sid)])
             sd = max(sd, 0.5 * s_all)
         else:
             m, sd = m_all, s_all
@@ -115,6 +137,8 @@ class FairMethods:
                                  (NAMES[2], m_t, m_l, m_pred)):
             by_stage, all_t = prior(train, vt, True)
             _, lev = prior(train, vl, False)
+            if V2 and name == NAMES[0]:
+                lev = (0.0, lev[1])
             self.p[name] = {"timing": by_stage, "timing_all": all_t, "level": lev, "sd_res": lab_rms(train, pr)}
 
     def priors(self, name, sid):
@@ -139,7 +163,8 @@ class FairMethods:
                     return np.full(k + 2, 50.0)
                 return np.r_[(np.log(y[:k] + C) - np.log(yh + C)) / sr, (q[0] - mt) / (st * lam),
                              (q[1] - ml) / (sl * lam)]
-            starts = [[g, ml] for g in sorted({0.05, mt, mt + 1.0, mt + 2.5})]
+            starts = ([[mt, ml], [mt - st, ml], [mt + st, ml]] if V2 else
+                      [[g, ml] for g in sorted({0.05, mt, mt + 1.0, mt + 2.5})])
             q = _ls_best(res, starts, [g_lo, -3.0], [g_hi, 3.0])
             return prob.predict(sh, float(expit(lf + q[0])), q[1], ser)
         t = MC.t25(ser)
@@ -150,13 +175,15 @@ class FairMethods:
                 yh = E.template(t[:k], q[0], np.exp(q[1]), tp["sr"], tp["sf"], tp["b"])
                 return np.r_[(np.log(y[:k] + C) - np.log(yh + C)) / sr, (q[0] - mt) / (st * lam),
                              (q[1] - ml) / (sl * lam)]
-            q = least_squares(res, [mt, ml]).x
+            q = (_ls_best(res, [[mt, ml], [mt - st, ml], [mt + st, ml]], [mt - 20.0, ml - 5.0], [mt + 20.0, ml + 5.0])
+                 if V2 else least_squares(res, [mt, ml]).x)
             return E.template(t, q[0], np.exp(q[1]), tp["sr"], tp["sf"], tp["b"])
 
         def res(q):
             return np.r_[(np.log(y[:k] + C) - (self.m(t[:k] - q[0]) + q[1])) / sr, (q[0] - mt) / (st * lam),
                          (q[1] - ml) / (sl * lam)]
-        q = _ls_best(res, [[mt, ml], [mt - 3.0, ml], [mt + 3.0, ml]], [-20.0, -10.0], [20.0, 10.0])
+        q = _ls_best(res, [[mt, ml], [mt - st, ml], [mt + st, ml]] if V2 else [[mt, ml], [mt - 3.0, ml], [mt + 3.0, ml]],
+                     [-20.0, -10.0], [20.0, 10.0])
         return np.exp(self.m(t - q[0]) + q[1]) - C
 
 
@@ -219,9 +246,9 @@ def run_lolo():
         chosen.append(row)
         print(row, flush=True)
     pts = pd.DataFrame(pts)
-    pts.to_csv(OUT / f"lolo_fairwarm{SFX}_points.csv", index=False)
-    pd.DataFrame(chosen).to_csv(OUT / f"lolo_fairwarm{SFX}_chosen_lambda.csv", index=False)
-    pd.DataFrame(pri).to_csv(OUT / f"lolo_fairwarm{SFX}_priors.csv", index=False)
+    pts.to_csv(OUT / f"lolo_{FWN}{SFX}_points.csv", index=False)
+    pd.DataFrame(chosen).to_csv(OUT / f"lolo_{FWN}{SFX}_chosen_lambda.csv", index=False)
+    pd.DataFrame(pri).to_csv(OUT / f"lolo_{FWN}{SFX}_priors.csv", index=False)
     return pts
 
 
@@ -235,7 +262,7 @@ def report(pts):
             t[OLD[n]] = S.lab_scores(old[old["Model"] == OLD[n]], col, start=start)
         tabs[kind] = pd.DataFrame(t)
     per_lab = pd.concat({k: v for k, v in tabs.items()}, names=["Task", "Held-out lab"])
-    per_lab.to_csv(OUT / f"stage5_fairwarm{SFX}_per_lab.csv")
+    per_lab.to_csv(OUT / f"stage5_{FWN}{SFX}_per_lab.csv")
     rows = []
     for kind, tab in tabs.items():
         bases = [c for c in tab.columns if c.startswith(("Template", "Mean curve"))]
@@ -254,7 +281,7 @@ def report(pts):
                          "Bayesian verdict": e["Bayesian verdict"], "P(better on a new lab)": e["P(better on a new lab)"],
                          "P(worse on a new lab)": e["P(worse on a new lab)"]})
     dec = pd.DataFrame(rows)
-    dec.to_csv(OUT / f"stage5_fairwarm{SFX}_decisions.csv", index=False)
+    dec.to_csv(OUT / f"stage5_{FWN}{SFX}_decisions.csv", index=False)
     with pd.option_context("display.width", 250, "display.max_columns", 30):
         print(per_lab.groupby(level=0).mean().T.round(3))
         print(dec[["Task", "What", "Parent mean", "Child mean", "Labs improved", "Verdict",
@@ -263,6 +290,6 @@ def report(pts):
 
 if __name__ == "__main__":
     if "--report-only" in sys.argv:
-        report(_read(OUT / f"lolo_fairwarm{SFX}_points.csv"))
+        report(_read(OUT / f"lolo_{FWN}{SFX}_points.csv"))
     else:
         report(run_lolo())
