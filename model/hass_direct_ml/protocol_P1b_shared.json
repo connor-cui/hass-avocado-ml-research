@@ -1,0 +1,22 @@
+{
+  "study": "P1b: shared-parameter (multi-temperature) misfit test of the Gwanpua mechanism on Eaks 1978",
+  "date": "2026-12-06",
+  "written_before": "any shared-parameter fit to Eaks 1978. The digitised data (data_eaks1978/eaks1978_final.csv) and the per-series P1 results are already known, so this is POST HOC with respect to the data; the fitting and decision rules are fixed here.",
+  "why": "Both P1 reviewers: a per-series score refits all 4 parameters for each series, which absorbs any failure of the model's Arrhenius-only temperature dependence. 'The model cannot produce high-temperature inhibition' is a claim about parameters SHARED across temperatures, so it must be tested with a shared fit. This is also the misfit detector that the P1 critique says could work.",
+  "data": "Eaks 1978 untreated Hass, constant 20/25/30/35/40 C from harvest; mean of digitisations A and B; daily readings only; the day-0 (~8 h) reading is DROPPED because the model's day-0 efflux is fixed by its initial state (verified: 2.2e-5 nmol/kg/s for every parameter set), so days 1-6 (6 readings per series). Units as P1 amendment 1 (gas volume at the chamber temperature). Design: no pre-storage, chamber gas 0.",
+  "fit": "Least squares on log(efflux + 0.01) (efflux nmol/kg/s), exact ODE (design_sim.simulate_design), theta = (log Vmax, log kdiff_ref, log kclim_ref, logit fclim0) bounded to published +/- 3, temperature dependence exactly as in the published model (Arrhenius), 8 starts (published, then published + N(0, 0.7^2), seed 20261210), keep the lowest cost.",
+  "primary": {
+    "in_scope_benchmark": "Leave-one-temperature-out within the in-scope pair: fit on 20 C, forecast 25 C; fit on 25 C, forecast 20 C. B = the larger of the two forecast RMS values (log units).",
+    "test": "Fit one shared theta on 20 + 25 C jointly; forecast 30, 35 and 40 C with no refitting. Forecast RMS per temperature, F_T.",
+    "decision_per_temperature": "OUT OF SCOPE at T if F_T > 2 B; IN SCOPE if F_T <= B; otherwise UNCLEAR.",
+    "overall": "The Arrhenius-only mechanism is declared to fail at high temperature if 30 and 35 C are both OUT OF SCOPE (40 C is reported but not required, because its digitised values are resolution-limited and contradicted by the text)."
+  },
+  "secondary": {
+    "shared_fit_all_five": "One shared theta on all five temperatures; per-series RMS = 'shared-parameter misfit score'; AUC for 30/35/40 vs 20/25 with the exact permutation p over C(5,3) = 10 labelings (smallest attainable p = 0.1, so descriptive only).",
+    "per_series_refit_reference": "Per-series 4-parameter refit RMS for each temperature (shows how much a free refit absorbs).",
+    "sensitivity": "(i) 40 C at the text value (0.1 uL/kg/h); (ii) digitisation A alone and B alone; (iii) day 0 kept (to show the artefact)."
+  },
+  "limits_fixed_now": "One lab, one season, 6 readings per series, no replicate-level data, digitised from a 1978 scan. The forecast also tests the published temperature sensitivities (Ea values), which were calibrated on 5-20 C barrels, so 30-40 C is an extrapolation by design. No ML is involved: this tests where the mechanism needs a correction.",
+  "kill": "Any of the 20/25/30/35 C fits failing to simulate.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
