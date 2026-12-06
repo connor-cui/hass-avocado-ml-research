@@ -8,3 +8,4 @@ stage5_eb rc=1 Sun Dec  6 12:43:41 EST 2026
 stage5_fairwarm rc=1 Sun Dec  6 12:43:59 EST 2026
 stage5_stage rc=0 Sun Dec  6 12:44:02 EST 2026
 lolo ripe rc=0 Sun Dec  6 12:49:26 EST 2026
+lolo tail rc=0 Sun Dec  6 12:57:22 EST 2026
