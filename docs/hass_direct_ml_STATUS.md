@@ -22,7 +22,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 | Amendment 2 (trust-radius rule), hashed before training | done 6 Dec | `protocol_2c_amendment_2.json` |
 | Train network, SBC, hash and push weights (freeze) | done 6 Dec: SBC criterion A passed; weights sha256 3fa1934f... pushed before any test | `study2c_train.py` -> `results_study2c/` |
 | P1 '2d-trust' protocol (detector positive controls) hashed before the test | done 6 Dec | `protocol_2d_trust_P1.json` |
-| Apply frozen network + exact MCMC reference on Eaks 1983 | pending (only after the frozen weights are pushed) | `study2c_test.py` -> `results_study2c/test.json` |
+| Apply frozen network + exact MCMC reference on Eaks 1983 | running since 6 Dec ~04:30 (NPE part done and committed; MCMC reference running, 3 workers, then secondary checks run automatically) | `study2c_test.py` -> `results_study2c/test.json` |
 | Secondary checks (after test) | pending | `study2c_secondary.py` -> `results_study2c/secondary.json` |
 | Double independent critique, fixes | pending | |
 | README / SUMMARY update, final metrics | pending | |
