@@ -63,8 +63,18 @@ Nothing is refitted, re-tuned or re-selected after test-A values are opened.
   log(y + 0.1) over that grid.
 - **Cold start.** Use no data from the series. f0 comes from the development gaps of its start-stage
   group. The lab scale is 1.
-- **Warm start.** Fit f0 (as its gap above the threshold) and the lab scale on the first 2 points,
-  with the development priors, at each temperature on the grid. Score points 3 onward.
+- **Warm start (k = 2 only).** At each temperature on the grid, fit each model's two warm parameters on the
+  first 2 points and score points 3 onward. The frozen warm priors are:
+  - Gwanpua v2: the parent's prior (fix 15: empirical gap prior by start stage from the development gaps,
+    SD floor 0.5; lab-scale prior SD 0.6; no prior-strength multiplier);
+  - template: peak day mu and log a, prior centred on the development medians with SDs 5 d and 1 log unit,
+    times the prior-strength multiplier chosen by leave-one-lab-out on the 4 primary labs (the "CV prior
+    strength" bar); the hand-set template uses multiplier 1;
+  - kernel mean curve: shift and log offset, SDs 5 d and 1 log unit, CV multiplier as for the template;
+  - naive: the mean of the first 2 measured values (linear scale) carried forward; in cold start, the
+    development mean of log(y + 0.1).
+  The template and both mean curves work on 25 C-equivalent days (Q10 = 2), so each grid temperature only
+  rescales their time axis. The exploratory fair-prior variants (`stage5_fairwarm.py`) are not frozen models.
 
 ## 4. Scores
 
@@ -85,7 +95,21 @@ For each task, compare the frozen candidate with the best development baseline o
 template with the cross-validated prior strength; cold: functional mean curve, flat ends), and Gwanpua with
 naive. The plan's pre-specified bars (hand-set template; kernel mean curve h = 2 d) are reported beside them.
 If both blanks in section 2 are "none", the comparisons are Gwanpua against naive and Gwanpua against the
-best baseline:
+best baseline. The bars are fixed by name. They were chosen on development absolute log-RMSE; their
+development shape scores (section 4) are reported beside the test-A results, and the cold bar is not re-chosen
+by shape score (draft choice; confirm or change before freezing).
+
+Development direction of each comparison (4-lab primary set; mean per-lab log-RMSE, lower is better):
+
+| Comparison | Warm (k = 2) | Cold |
+|---|---|---|
+| Gwanpua v2 vs best baseline | worse (0.829 vs template, CV prior, 0.464) | worse (1.127 vs functional mean, 0.840) |
+| Gwanpua v2 vs naive | better (0.829 vs 1.310) | worse (1.127 vs 0.936) |
+
+"Consistent with development" therefore means Gwanpua is again worse than the bars (and, in cold start, than
+naive); it is not a success criterion for the mechanism. A chance pattern meets "same direction in both
+clusters" about a quarter of the time, so results are phrased as consistent or inconsistent with the
+development estimate, never as confirmation:
 - **Consistent with development:** the difference points the same way as on development in **both**
   clusters.
 - **Mixed:** it points the same way in one cluster only.
