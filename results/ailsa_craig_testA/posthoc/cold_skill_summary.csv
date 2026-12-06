@@ -1,0 +1,51 @@
+Set,Level,Model,Shape score,Shape skill vs flat,Mean abs peak-day error (d),Mean log peak ratio
+4-lab (primary),test A cluster: BTI network,Gwanpua v2,0.49412505807279405,0.4700446312382729,,
+4-lab (primary),test A cluster: BTI network,Mean curve (h=2 d),0.8353678907438203,0.10405738110608398,,
+4-lab (primary),test A cluster: BTI network,"Mean curve, functional (flat ends)",0.9598571239956218,-0.029458894656445578,,
+4-lab (primary),test A cluster: BTI network,Naive,0.9323899467748525,0.0,,
+4-lab (primary),test A cluster: BTI network,Template (hand-set prior),0.7313508596662989,0.21561696134106778,,
+4-lab (primary),test A cluster: Huazhong,Gwanpua v2,0.2868289897190643,0.6641931199618702,,
+4-lab (primary),test A cluster: Huazhong,Mean curve (h=2 d),0.6923810313169948,0.18939046519714842,,
+4-lab (primary),test A cluster: Huazhong,"Mean curve, functional (flat ends)",0.8635869775116453,-0.011049994785339301,,
+4-lab (primary),test A cluster: Huazhong,Naive,0.8541486394992737,0.0,,
+4-lab (primary),test A cluster: Huazhong,Template (hand-set prior),0.6329474576399714,0.2589727029114941,,
+4-lab (primary),test A start stage BR+ (n=3 series),Gwanpua v2,0.24622628004039618,0.6339399076988818,2.525498253553557,-0.09906600719448533
+4-lab (primary),test A start stage BR+ (n=3 series),Mean curve (h=2 d),0.5712528809088747,0.15072882440300406,3.8729136000174127,-0.2701649774940032
+4-lab (primary),test A start stage BR+ (n=3 series),"Mean curve, functional (flat ends)",0.7815855418844819,-0.16196888307988044,3.4092868141373764,-0.17044578738595975
+4-lab (primary),test A start stage BR+ (n=3 series),Naive,0.6726389607033489,0.0,,
+4-lab (primary),test A start stage BR+ (n=3 series),Template (hand-set prior),0.6200131731957971,0.07823779260797414,1.5113146594409779,-0.24287174640448925
+4-lab (primary),test A start stage MG (n=1 series),Gwanpua v2,1.030525323816258,0.3690924967511673,0.2200416190797829,-1.009314845956551
+4-lab (primary),test A start stage MG (n=1 series),Mean curve (h=2 d),1.4847260608218316,0.09102203469131465,1.8988776757625707,-1.2139339132752662
+4-lab (primary),test A start stage MG (n=1 series),"Mean curve, functional (flat ends)",1.3984017238450652,0.14387146075872603,2.5508528434063718,-1.1179459513505137
+4-lab (primary),test A start stage MG (n=1 series),Naive,1.6334015977137843,0.0,,
+4-lab (primary),test A start stage MG (n=1 series),Template (hand-set prior),0.9669605170514766,0.4080080989238055,2.5508528434063718,-1.4462636330473002
+4-lab (primary),development LOLO (mean per lab),Gwanpua v2,0.580695958236919,0.13246549352823878,,
+4-lab (primary),development LOLO (mean per lab),"Mean curve, functional (flat ends)",0.5342113175133295,0.20191152509886534,,
+4-lab (primary),development LOLO (mean per lab),Mean curve (h=2 d),0.6038863015688638,0.09782012916498051,,
+4-lab (primary),development LOLO (mean per lab),Template (hand-set prior),0.6396671243680816,0.04436513605202963,,
+4-lab (primary),development LOLO (mean per lab),Naive,0.6693635283725985,0.0,,
+5-lab (sensitivity),test A cluster: BTI network,Gwanpua v2,0.6341397347435682,0.319877121222655,,
+5-lab (sensitivity),test A cluster: BTI network,Mean curve (h=2 d),0.8431499427277608,0.09571103201592202,,
+5-lab (sensitivity),test A cluster: BTI network,"Mean curve, functional (flat ends)",0.9651276163546104,-0.03511156431168949,,
+5-lab (sensitivity),test A cluster: BTI network,Naive,0.9323899467748525,0.0,,
+5-lab (sensitivity),test A cluster: BTI network,Template (hand-set prior),0.9065036618502305,0.027763367691986618,,
+5-lab (sensitivity),test A cluster: Huazhong,Gwanpua v2,0.4807782152735141,0.43712581974565934,,
+5-lab (sensitivity),test A cluster: Huazhong,Mean curve (h=2 d),0.7424079085508563,0.1308211776979743,,
+5-lab (sensitivity),test A cluster: Huazhong,"Mean curve, functional (flat ends)",0.9135842542591616,-0.06958462732520498,,
+5-lab (sensitivity),test A cluster: Huazhong,Naive,0.8541486394992738,0.0,,
+5-lab (sensitivity),test A cluster: Huazhong,Template (hand-set prior),0.8697554731355935,-0.01827180061478395,,
+5-lab (sensitivity),test A start stage BR+ (n=3 series),Gwanpua v2,0.4368597611872822,0.35052860938879127,3.811338167517721,-0.2778623642522039
+5-lab (sensitivity),test A start stage BR+ (n=3 series),Mean curve (h=2 d),0.6051353250862527,0.10035641638496628,4.150003046266028,-0.3574290524722436
+5-lab (sensitivity),test A start stage BR+ (n=3 series),"Mean curve, functional (flat ends)",0.8230573342497008,-0.2236242357847753,3.5650364375189514,-0.2140141955825433
+5-lab (sensitivity),test A start stage BR+ (n=3 series),Naive,0.6726389607033489,0.0,,
+5-lab (sensitivity),test A start stage BR+ (n=3 series),Template (hand-set prior),0.8772283150213185,-0.3041592388642482,2.2954959027458828,-0.3138863069457887
+5-lab (sensitivity),test A start stage MG (n=1 series),Gwanpua v2,1.072618135942372,0.34332246433229985,0.4482329277551138,-1.14724987585792
+5-lab (sensitivity),test A start stage MG (n=1 series),Mean curve (h=2 d),1.4564517614753807,0.10833210674342075,1.5076925751762895,-1.2957538577262817
+5-lab (sensitivity),test A start stage MG (n=1 series),"Mean curve, functional (flat ends)",1.3397951005738904,0.179751567251339,2.387859051495421,-1.1613970248177006
+5-lab (sensitivity),test A start stage MG (n=1 series),Naive,1.6334015977137843,0.0,,
+5-lab (sensitivity),test A start stage MG (n=1 series),Template (hand-set prior),0.9575815136223296,0.4137501059368234,2.387859051495421,-1.4372221626353008
+5-lab (sensitivity),development LOLO (mean per lab),Gwanpua v2,0.5734776822713736,0.13362273374920697,,
+5-lab (sensitivity),development LOLO (mean per lab),"Mean curve, functional (flat ends)",0.4648733720249837,0.2976959110028514,,
+5-lab (sensitivity),development LOLO (mean per lab),Mean curve (h=2 d),0.5687986827249628,0.14069149851744045,,
+5-lab (sensitivity),development LOLO (mean per lab),Template (hand-set prior),0.5840011315282716,0.11772450879543128,,
+5-lab (sensitivity),development LOLO (mean per lab),Naive,0.6619260507066066,0.0,,

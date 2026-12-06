@@ -1,7 +1,7 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-06 (afternoon) EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-06 (evening) EST.
 
 ## Where things stand
 
@@ -21,6 +21,12 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Peak timing vs other sources | withdrawn as evidence (overlaps demoted test B; threshold-dependent) | deviations log |
 | Double independent critique | done; all confirmed fixes applied and affected parts re-run | `docs/ailsa_craig_deviations_log.md` (12-05 rows, identifiability decision, bounds table) |
 | Final metrics sent to the user | 2026-12-05 | |
+| Post-test-A deep research (6 literature notes + report) | done 12-06 | `reports/Ailsa Craig gaps after test A.md` |
+| Metric-mismatch deviation logged (verdict unchanged) | done 12-06 | deviations log |
+| POST HOC decomposition of the test-A cold win (saved scores only) | done 12-06: win is in the 3 breaker-start series (Gwanpua shape skill 0.63 vs <= 0.15 for mean curves); not better peak timing but the size of the rise and fall; functional mean worse than flat on test A | `results/ailsa_craig_testA/posthoc/` |
+| Exploratory dev-only aligned mean curve (candidate cold baseline for test B) | done 12-06: dev shape 0.496 (4-lab; Gwanpua 0.581, functional mean 0.534) / 0.490 (5-lab; 0.573, 0.465). Must never be scored on test A | `model/ailsa_craig/baseline_aligned.py`, `aligned_meancurve_{x4,scr}_shape.csv` |
+| Avocado-to-tomato parameter table (kept / refitted / per batch) | done 12-06 | `docs/ailsa_craig_parameter_transfer_table.md` |
+| NEXT (from the report; need user OK where noted) | rebuild `.venv` (install OK needed); identifiability reparameterisation; hierarchical shift-and-scale model; write and hash test-B rules before re-screening the already-digitised labs; own two-temperature jar experiment; author emails stay drafts | report section (a)-(b) |
 
 ## Development results (after the 12-06 fixes and two double critiques)
 
