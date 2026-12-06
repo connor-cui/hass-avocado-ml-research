@@ -51,7 +51,7 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
   stays (4-lab: Km_clim above truth 24/24, median x1.36; kclim_ref 22/24, x1.14; Vmax 21/24, x1.09; 5-lab similar).
   The truth start never found a lower optimum (0/48), so the bias is the likelihood ridge, not clipping or the
   optimiser. With 5 %/10 % measurement noise on the real data, all parameters stay within 25 % (6/6). Limitation:
-  synthetic noise omits the digitisation SD (slightly optimistic).
+  synthetic noise omits the digitisation SD; v3 (12-06) adds it and gives the same result.
 - Honest headline: not shown to help; with 4-5 labs, gains below about 10-20 % cannot be detected.
 
 ## In progress (2026-12-06, afternoon)
@@ -60,7 +60,7 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 |---|---|---|
 | Test-A draft: 4-lab set primary everywhere, 5-lab as a labelled sensitivity row, current baselines listed | fixed (08f3056); still a DRAFT until you freeze and hash it | `docs/ailsa_craig_testA_protocol_DRAFT.md` |
 | Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets, plus ablation (1ea16ef); both critiques applied; v2 run (6cdde16) | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
-| Synthetic recovery v3 (noise includes each point's digitisation SD) | running, both sets (~1 h) | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
+| Synthetic recovery v3 (noise includes each point's digitisation SD) | done 13:14, both sets: same as v2 (4-lab Km_clim x1.36, 24/24 above truth; kclim_ref x1.14, 21/24; Vmax x1.10, 21/24; truth start found no lower optimum 0/24 per set). The digitisation-SD omission did not make v2 optimistic | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
 | 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | done 12:59 (full fit, LOLO parent/ripe/tail, stage 4, effect and bounds reports). Inner-LOLO steps (stage5_cv/eb/fairwarm, stage5_compare) cannot work with 3 labs (each inner fold trains on 1 lab): failed or degenerate, NOT reported (`lolo_fairwarm_20c_*` invalid) | `scripts/ailsa_craig/run_20c_20261206.sh`, `stage4_20c_*`, `run_20c_20261206.log` |
 
 Fair-prior result (warm k = 2, mean per-lab log-RMSE, 4-lab / 5-lab; exploratory, post hoc; critique B applied).
