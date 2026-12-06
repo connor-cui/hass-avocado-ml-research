@@ -91,7 +91,7 @@ Gwanpua against the template, compared like with like:
 - Critique A (code/leakage): no finding reverses the direction. It showed the common rule is not neutral: the
   template and mean-curve per-series values are unregularised fits (CAN09-RRH template peak -4.9 d from 3 points)
   while Gwanpua's are shrunk by its priors; v1's inner Gwanpua level centre leaned against the inner held-out lab.
-  v2 fixes these and makes every method worse (lambda at the new lower edge in 6/12 and 4/15 fold-method pairs).
+  v2 fixes these and makes every method worse (lambda at the new lower edge in 7/12 and 3/15 fold-method pairs).
   So with 3-5 labs no single common prior rule settles fairness, and the Gwanpua-template gap depends on the rule
   (from about 0.36 to near zero in the 5-lab set). Gwanpua is never better than the best warm baseline under any
   of the six rules tried. `stage5_fairwarm*` stays exploratory and is not a frozen model.
