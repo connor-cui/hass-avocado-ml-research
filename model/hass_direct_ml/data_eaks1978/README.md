@@ -20,3 +20,21 @@ Limits:
   sensitivity run uses 0.1 for 40 C.
 - The gas-volume convention and the fruit count per point are not stated in the paper.
 - These figures were viewed in an earlier phase (research_phase_3); no model in this folder has used them.
+
+## Agreement (6 Dec)
+
+Digitisation B (an independent agent; tick-centre calibration):
+- Fig. 1: 61.24 px per 100 uL/kg/h; 74.49 px/day.
+- Fig. 2: piecewise days between ticks.
+
+A and B were matched point by point (40 points). |A - B|: mean 1.5, largest 9.2 uL/kg/h (25 C, day 6, where markers
+are stacked). No point exceeds the protocol's 25 uL/kg/h re-read limit.
+
+Both digitisers independently resolved the hardest point, 20 C day 4, the same way: 362 / 360.5. Two dots share one
+error bar there, and the lower one lies on the solid CO2 curve. The other reading would be about 339.
+
+B flags the first reading (~0.35 d, about 8 h after harvest) as between-day. The protocol keeps it as day 0, so
+`eaks1978_final.csv` labels it daily.
+
+B also notes a difference inside the paper: Fig. 2 shows a 35 C between-day peak of about 32, but Fig. 3's summary
+shows about 15.
