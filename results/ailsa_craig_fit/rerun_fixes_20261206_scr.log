@@ -2,3 +2,8 @@ start (dev set: screened_20261205) Sun Dec  6 04:29:53 EST 2026
 lolo ripe rc=0 Sun Dec  6 04:36:58 EST 2026
 lolo basal rc=0 Sun Dec  6 04:44:19 EST 2026
 lolo tail rc=0 Sun Dec  6 04:55:19 EST 2026
+stage5_eb rc=0 Sun Dec  6 04:55:28 EST 2026
+stage5_stage rc=0 Sun Dec  6 04:55:29 EST 2026
+stage5_level rc=0 Sun Dec  6 04:55:31 EST 2026
+baseline_funcmean rc=0 Sun Dec  6 04:55:33 EST 2026
+peak_timing_check rc=0 Sun Dec  6 04:55:35 EST 2026
