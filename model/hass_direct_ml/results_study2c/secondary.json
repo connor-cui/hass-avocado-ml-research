@@ -356,5 +356,11 @@
         ]
       }
     }
+  },
+  "S6_failed_simulations": {
+    "work_cap": 156,
+    "other_solver_failure": 0,
+    "nonfinite_or_negative": 17514,
+    "total_failed": 17670
   }
 }

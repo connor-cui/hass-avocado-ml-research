@@ -1,0 +1,24 @@
+SER-e0617df3d355 done
+SER-ee51f676f1e6 done
+SER-b4e9b067f4b1 done
+SER-4d6a62b732af done
+SER-e3ba0b7cae88 done
+SER-30df2ed1da0b done
+SER-651636567a9a done
+{
+ "score1_residual_sd": {
+  "auc": 0.7,
+  "exact_permutation_p": 0.2857142857142857,
+  "n_labelings": 21
+ },
+ "score2_knn_percentile": {
+  "auc": 0.0,
+  "exact_permutation_p": 1.0,
+  "n_labelings": 21
+ },
+ "baseline_published_residual_sd": {
+  "auc": 1.0,
+  "exact_permutation_p": 0.047619047619047616,
+  "n_labelings": 21
+ }
+}

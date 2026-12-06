@@ -1,0 +1,93 @@
+{
+  "protocol": "protocol_2d_trust_P1.json",
+  "status": "CASE STUDY ONLY (2 positives; min p = 1/21)",
+  "series": {
+    "SER-e0617df3d355": {
+      "label": "direct 20C control",
+      "positive": false,
+      "n_prior_ok": 433,
+      "score1_residual_sd": 0.3158508090120873,
+      "score1_n_sims_used_of_200": 199,
+      "score1_raw_s4b_as_amendment1": 0.3162237445591859,
+      "score2_knn_percentile": 0.9561200923787528,
+      "baseline_published_residual_sd": 1.644135039248499
+    },
+    "SER-ee51f676f1e6": {
+      "label": "2 wk 0C then 20C",
+      "positive": false,
+      "n_prior_ok": 399,
+      "score1_residual_sd": 0.7074239459841435,
+      "score1_n_sims_used_of_200": 194,
+      "score1_raw_s4b_as_amendment1": 0.7074239459841435,
+      "score2_knn_percentile": 0.899749373433584,
+      "baseline_published_residual_sd": 0.9109566795092634
+    },
+    "SER-b4e9b067f4b1": {
+      "label": "2 wk 10C then 20C",
+      "positive": false,
+      "n_prior_ok": 418,
+      "score1_residual_sd": 0.3498517312127921,
+      "score1_n_sims_used_of_200": 198,
+      "score1_raw_s4b_as_amendment1": 0.3498517312127921,
+      "score2_knn_percentile": 0.9282296650717703,
+      "baseline_published_residual_sd": 0.7628857830324446
+    },
+    "SER-4d6a62b732af": {
+      "label": "4 wk 10C then 20C",
+      "positive": false,
+      "n_prior_ok": 382,
+      "score1_residual_sd": 0.5167081845109988,
+      "score1_n_sims_used_of_200": 199,
+      "score1_raw_s4b_as_amendment1": 0.5155195869880804,
+      "score2_knn_percentile": 0.9031413612565445,
+      "baseline_published_residual_sd": 0.5105325639731588
+    },
+    "SER-e3ba0b7cae88": {
+      "label": "6 wk 10C then 20C",
+      "positive": false,
+      "n_prior_ok": 380,
+      "score1_residual_sd": 0.33950193110033955,
+      "score1_n_sims_used_of_200": 196,
+      "score1_raw_s4b_as_amendment1": NaN,
+      "score2_knn_percentile": 0.8921052631578947,
+      "baseline_published_residual_sd": 0.5860542892686479
+    },
+    "SER-30df2ed1da0b": {
+      "label": "4 wk 0C then 20C (chilling-injured)",
+      "positive": true,
+      "n_prior_ok": 360,
+      "score1_residual_sd": 0.6337889009398336,
+      "score1_n_sims_used_of_200": 199,
+      "score1_raw_s4b_as_amendment1": 0.6337889009398336,
+      "score2_knn_percentile": 0.8805555555555555,
+      "baseline_published_residual_sd": 2.4696163192606613
+    },
+    "SER-651636567a9a": {
+      "label": "6 wk 0C then 20C (chilling-injured)",
+      "positive": true,
+      "n_prior_ok": 362,
+      "score1_residual_sd": 0.356828558787109,
+      "score1_n_sims_used_of_200": 200,
+      "score1_raw_s4b_as_amendment1": 0.356828558787109,
+      "score2_knn_percentile": 0.7099447513812155,
+      "baseline_published_residual_sd": 2.771318420878856
+    }
+  },
+  "detectors": {
+    "score1_residual_sd": {
+      "auc": 0.7,
+      "exact_permutation_p": 0.2857142857142857,
+      "n_labelings": 21
+    },
+    "score2_knn_percentile": {
+      "auc": 0.0,
+      "exact_permutation_p": 1.0,
+      "n_labelings": 21
+    },
+    "baseline_published_residual_sd": {
+      "auc": 1.0,
+      "exact_permutation_p": 0.047619047619047616,
+      "n_labelings": 21
+    }
+  }
+}
