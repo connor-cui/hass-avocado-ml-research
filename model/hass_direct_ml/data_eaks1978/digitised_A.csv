@@ -1,0 +1,41 @@
+temperature_C,day,ethylene_uL_kg_h,point_type,note
+20,0.33,1,daily,overlaps 25 C marker
+20,1,3,daily,overlaps 25 C marker
+20,2,12,daily,overlapping error bars with 25 C; +/-5
+20,3,98,daily,
+20,4,362,daily,dashed-line dot above the CO2 dot (338 on the ethylene grid is the solid CO2 curve); +/-10
+20,4.33,337,between_day,
+20,5,189,daily,
+20,6,29,daily,
+25,0.33,1,daily,overlaps 20 C marker
+25,1,3,daily,overlaps 20 C marker
+25,2,30,daily,overlapping error bars with 20 C; +/-5
+25,3,338,daily,
+25,3.33,323,between_day,
+25,4,141,daily,
+25,5,36,daily,
+25,6,4,daily,
+30,0.38,4,daily,all three series overlap at baseline
+30,1,24,daily,
+30,2,58,daily,
+30,2.7,101,between_day,
+30,3,71,daily,
+30,3.33,29,between_day,
+30,4,18,daily,
+30,5,10,daily,
+30,6,5,daily,
+35,0.38,3,daily,all three series overlap at baseline
+35,1,3,daily,
+35,2,2,daily,
+35,2.67,33,between_day,
+35,3,17,daily,
+35,4,5,daily,
+35,5,5,daily,
+35,6,3,daily,
+40,0.38,1,daily,resolution-limited; text says < 0.1 uL/kg/h throughout
+40,1,2,daily,resolution-limited; text says < 0.1
+40,2,3,daily,resolution-limited; text says < 0.1
+40,3,9,daily,open circle drawn above baseline; conflicts with text (< 0.1)
+40,4,4,daily,resolution-limited; text says < 0.1
+40,5,6,daily,resolution-limited; text says < 0.1
+40,6,3,daily,resolution-limited; text says < 0.1
