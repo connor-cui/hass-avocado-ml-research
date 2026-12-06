@@ -1,0 +1,42 @@
+fold 1 done (300 F1m draws)
+fold 0 done (300 F1m draws)
+fold 2 done (300 F1m draws)
+fold 3 done (300 F1m draws)
+fold 5 done (300 F1m draws)
+fold 4 done (300 F1m draws)
+fold 6 done (300 F1m draws)
+fold 8 done (300 F1m draws)
+fold 7 done (300 F1m draws)
+fold 9 done (300 F1m draws)
+{
+ "barrel_weighted_diff_F1m_minus_F4_is90": 0.6731967446840211,
+ "t95": [
+  -0.6086851769361589,
+  1.955078666304201
+ ],
+ "verdict": "no difference shown",
+ "ci_half_width": 1.28188192162018,
+ "per_barrel_diff": {
+  "GWA18-T01": -0.372,
+  "GWA18-T02": 4.522,
+  "GWA18-T03": 0.468,
+  "GWA18-T04": 0.948,
+  "GWA18-T05": -1.514,
+  "GWA18-T06": -0.669,
+  "GWA18-T08": -1.154,
+  "GWA18-T09": 0.904,
+  "GWA18-T10": 1.377,
+  "GWA18-T11": 2.222
+ },
+ "barrels_F1m_better": 4,
+ "sign_test_p": 0.75390625,
+ "wilcoxon_p": 0.375,
+ "reading_weighted_bootstrap": {
+  "diff_A1_minus_A4_is90": 0.5940249561916975,
+  "boot95": [
+   -0.34078879020572306,
+   1.7870683256662587
+  ],
+  "verdict": "no difference shown"
+ }
+}
