@@ -43,6 +43,7 @@ This is the one-page entry point. Every analysis below was planned in advance, v
      - On both, the network's log kdiff_ref median was about 1.3 off, against a limit of 0.3.
      - Forecasts from the first 4 readings were worse than the published parameters on 4 of 4 series.
      - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
+     - A post-hoc recheck with importance sampling confirmed the MCMC reference on 2 wk 0 °C and found no mode the sampler had missed. The network's error there (1.26) is real.
      - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
    - **Study 1 (met, as non-inferiority).** A neural softening-rate term inside the Gwanpua firmness equation reaches 80.4 Hz cross-validated error on Cranfield fruit. That matches black-box ML (GP 78.8) and beats the mechanism (93.9). It is the best model on Chile (143.1).
      - It fails on an unseen ethylene treatment (226.7).

@@ -191,6 +191,35 @@ AI-written code (Claude). Everything below is in `results_study2c/`.
      | Published-parameter residual SD (no ML) | 1.00 | 0.048 |
 
      Never cite "not OOD" as support.
+- **Reference recheck (post hoc, 6 Dec; student asked to "check again").**
+  - Protocol `protocol_2c_recheck.json` was hashed and pushed (`a04674b`) before any run. The script is
+    `study2c_recheck.py`, with output in `results_study2c/recheck.json`.
+  - Two methods that share nothing with the stretch-move sampler were run against the same exact target, with
+    σ integrated out:
+    - Pareto-smoothed importance sampling: 40,000 draws per series from a defensive mixture of t around the
+      MCMC, t around the network posterior, and the prior.
+    - Multi-start Nelder-Mead.
+
+| Series | PSIS k̂ / ESS | Recheck verdict (rule fixed in advance) | IS vs clean MCMC medians | Network vs IS (log kdiff_ref gap) |
+|---|---|---|---|---|
+| Control | 0.47 / 489 | inconclusive (ESS < 1,000) | within 0.07 | 1.39 |
+| 2 wk 0 °C | −0.19 / 6,138 | **MCMC confirmed** | within 0.01 | 1.26 (disagrees) |
+| 2 wk 10 °C | 0.79 / 82 | inconclusive (k̂ ≥ 0.7) | within 0.12 | 0.52 |
+| 4 wk 10 °C | 0.09 / 1,300 | **MCMC confirmed** | within 0.11 | 0.13 (agrees) |
+| 6 wk 10 °C | 0.61 / 338 | inconclusive (ESS < 1,000) | within 0.19 | 0.96 |
+
+  - **No missed mode.** On every series, all 10 optimiser starts converged to the maximum the MCMC already
+    sampled (≤ 0.17 nats above its best draw, ≤ 0.04 away).
+    - The one exception is a second maximum on 2 wk 10 °C. It is 1.2 nats higher and 0.76 from the nearest MCMC
+      draw, below the preregistered 2-nat threshold for "missed".
+    - This rules out reviewer A's concern that the control might have an under-weighted region near the
+      network's median. The control's upper tail for kdiff is still uncertain: q95 is 1.29 by MCMC and 0.55 by IS.
+  - **Conclusion.**
+    - On the one adequate series whose reference is now confirmed by an independent method (2 wk 0 °C), the
+      frozen network is wrong by 1.26 on log kdiff_ref and 0.94 on logit fclim0.
+    - It agrees on 4 wk 10 °C. That series was not adequate under the preregistered rule and is outside the
+      trust radius, so it cannot be cited as success.
+    - The 2c verdict stands: NOT MET.
 - **Honest verdict.** On the series that could be checked, the amortised network did **not** reproduce the
   exact posterior for a new lab, assay and design.
   - It is pulled toward the prior centre exactly where the data push log kdiff_ref and logit fclim0 into the
@@ -200,8 +229,8 @@ AI-written code (Claude). Everything below is in `results_study2c/`.
     main lesson.
   - Eaks 1983 is now spent as test data.
 - **Not tested, needed next.**
-  - An independent sampler for the control reference (parallel tempering, or NPE-proposal importance sampling
-    with PSIS k̂).
+  - A longer or tempered run for the control reference's kdiff upper tail. The PSIS recheck confirmed its median but
+    fell short of the ESS rule.
   - Censored treatment of zero readings.
   - An exact-MCMC forecast comparator from the same first k readings, which isolates the amortisation error.
   - Fresh out-of-study data (Eaks 1978 digitised; P1 quantitative test).
@@ -281,5 +310,5 @@ AI-written code (Claude). Everything below is in `results_study2c/`.
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py` and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
 `results_study*/` hold the outputs, and `*.log` hold the run logs.

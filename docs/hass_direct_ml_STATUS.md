@@ -31,7 +31,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 | P1 case study (detector vs 2 chilling-injured series; 2 positives, min p 1/21, no claim) | done 6 Dec: AUC NPE residual SD 0.70 (p 0.29), kNN percentile 0.00, published-parameter residual SD 1.00 (p 0.048) | `study2d_trust_P1_case.py` -> `results_study2c/p1_case_study.json` |
 | Double independent critique, fixes | done 6 Dec: verdict NOT MET confirmed by both reviewers. Post-hoc corrections (stuck walkers, NaN-safe S4/forecasts, leak-free C2ST with floor, trust radius, binomial z, sigma pile-up, failed NPE draws) in `study2c_posthoc.py` -> `results_study2c/posthoc_corrections.json`. With stuck walkers removed: still 2/5 adequate, both disagree (kdiff gap 1.34, 1.25); only the control is inside the trust radius | |
 | README / SUMMARY update, final metrics | done 6 Dec |
-| Reference recheck (post hoc, student asked 'check again'): PSIS importance sampling + multistart optimisation, protocol hashed first (`a04674b`) | running since 6 Dec (detached, 3 workers) | `study2c_recheck.py` -> `results_study2c/recheck.json` | |
+| Reference recheck (post hoc, student asked 'check again'): PSIS importance sampling + multistart optimisation, protocol hashed first (`a04674b`) | done 6 Dec 12:59: MCMC confirmed on 2 wk 0 C (k-hat -0.19, ESS 6,138) and 4 wk 10 C; 3 inconclusive (ESS or k-hat); no missed mode on any series. The network still misses 2 wk 0 C by 1.26 on log kdiff_ref, so the verdict stands | `study2c_recheck.py` -> `results_study2c/recheck.json` | |
 
 ## How to resume
 
