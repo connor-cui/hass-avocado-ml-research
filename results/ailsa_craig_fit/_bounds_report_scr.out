@@ -1,0 +1,11 @@
+                 Tag Held-out lab Parameter        Value At bound
+qss_k15_basal_lw_scr        GAM20   p_basal 1.000389e-08    lower
+qss_k15_basal_lw_scr        SAL07   p_basal 1.000188e-08    lower
+   qss_k15_ea_lw_scr        GAM20   Ea_clim 2.000001e+04    lower
+   qss_k15_ea_lw_scr         MA16   Ea_clim 2.000316e+04    lower
+  qss_k15_lag_lw_scr        GAM20     k_lag 4.999876e+01    upper
+  qss_k15_lag_lw_scr        ITO21     k_lag 4.977398e+01    upper
+ qss_k15_ripe_lw_scr        GAM20      Vmax 1.000014e-03    lower
+ qss_k15_ripe_lw_scr        GAM20 kclim_ref 1.999502e+01    upper
+
+degenerate extensions: []

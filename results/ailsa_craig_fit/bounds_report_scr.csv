@@ -1,0 +1,151 @@
+Development set,Tag,Extension,Held-out lab,Parameter,Value,At bound,Extension degenerate (own parameter at bound in >= half the folds)
+screened_20261205,qss_k15_basal_lw_scr,basal,CAN09,Vmax,0.0922425694651008,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,CAN09,kclim_ref,0.1891413149399319,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,CAN09,Km_clim,0.0004169321021412,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,CAN09,p_basal,1.0839855502561213e-08,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,GAM20,Vmax,0.0774602677987806,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,GAM20,kclim_ref,0.2494903956537314,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,GAM20,Km_clim,0.0003773521951756,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,GAM20,p_basal,1.000389253397022e-08,lower,False
+screened_20261205,qss_k15_basal_lw_scr,basal,ITO21,Vmax,0.1153426735270402,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,ITO21,kclim_ref,0.2122973452738059,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,ITO21,Km_clim,0.0005799253148623,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,ITO21,p_basal,1.5001931142154474e-08,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,MA16,Vmax,0.1628689049956759,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,MA16,kclim_ref,0.1448490520965277,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,MA16,Km_clim,0.0005125979381594,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,MA16,p_basal,1.1024491980806933e-08,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,SAL07,Vmax,0.0922590014458388,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,SAL07,kclim_ref,0.1865130594031689,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,SAL07,Km_clim,0.0003918167419978,,False
+screened_20261205,qss_k15_basal_lw_scr,basal,SAL07,p_basal,1.000187827422332e-08,lower,False
+screened_20261205,qss_k15_disp_lw_scr,disp,CAN09,Vmax,0.1363112743143346,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,CAN09,kclim_ref,0.3023335131336376,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,CAN09,Km_clim,0.0012656506008911,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,CAN09,s_disp,0.1005943978404944,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,GAM20,Vmax,0.1345352972998753,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,GAM20,kclim_ref,0.3560457579341891,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,GAM20,Km_clim,0.0013627246353904,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,GAM20,s_disp,0.09395814318683,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,ITO21,Vmax,0.1254401079137957,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,ITO21,kclim_ref,0.2934465974717109,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,ITO21,Km_clim,0.0009841418654221,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,ITO21,s_disp,0.071070732829032,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,MA16,Vmax,0.2399085991001764,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,MA16,kclim_ref,0.3969228584900892,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,MA16,Km_clim,0.00336536023716,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,MA16,s_disp,0.1131279046821999,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,SAL07,Vmax,0.1294491905668665,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,SAL07,kclim_ref,0.2690537771524096,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,SAL07,Km_clim,0.0009960343370191,,False
+screened_20261205,qss_k15_disp_lw_scr,disp,SAL07,s_disp,0.1158824396319192,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,CAN09,Vmax,0.1030828232345291,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,CAN09,kclim_ref,0.3176483978211316,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,CAN09,Km_clim,0.0005750581853513,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,CAN09,Ea_clim,33255.14183279165,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,GAM20,Vmax,0.07883874441671,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,GAM20,kclim_ref,0.6242458735024767,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,GAM20,Km_clim,0.0006254681406766,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,GAM20,Ea_clim,20000.010565478417,lower,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,ITO21,Vmax,0.1179444884702957,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,ITO21,kclim_ref,0.2856270673504422,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,ITO21,Km_clim,0.0006426781204605,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,ITO21,Ea_clim,42317.19735299407,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,MA16,Vmax,0.1485242742588449,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,MA16,kclim_ref,0.3555760783279422,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,MA16,Km_clim,0.0007458144269924,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,MA16,Ea_clim,20003.160541365127,lower,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,SAL07,Vmax,0.1032965408644486,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,SAL07,kclim_ref,0.269521647494155,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,SAL07,Km_clim,0.0005025161965826,,False
+screened_20261205,qss_k15_ea_lw_scr,Ea free,SAL07,Ea_clim,39213.77491300776,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,CAN09,Vmax,0.0914100524699665,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,CAN09,kclim_ref,0.1865518089099029,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,CAN09,Km_clim,0.0003989155640856,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,CAN09,k_lag,49.39466712135708,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,GAM20,Vmax,0.0766824444348973,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,GAM20,kclim_ref,0.2480665913243111,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,GAM20,Km_clim,0.0003631005777313,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,GAM20,k_lag,49.99875625409475,upper,False
+screened_20261205,qss_k15_lag_lw_scr,lag,ITO21,Vmax,0.1140019478829933,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,ITO21,kclim_ref,0.2071103602376866,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,ITO21,Km_clim,0.0005443966857831,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,ITO21,k_lag,49.77398106947629,upper,False
+screened_20261205,qss_k15_lag_lw_scr,lag,MA16,Vmax,0.1555876925706512,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,MA16,kclim_ref,0.1409031493139411,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,MA16,Km_clim,0.0004379862186661,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,MA16,k_lag,24.793843196294624,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,SAL07,Vmax,0.0928838314188499,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,SAL07,kclim_ref,0.1773911709799318,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,SAL07,Km_clim,0.0003531636434615,,False
+screened_20261205,qss_k15_lag_lw_scr,lag,SAL07,k_lag,46.38516395612706,,False
+screened_20261205,qss_k15_lw_scr,,CAN09,Vmax,0.0921592920197853,,False
+screened_20261205,qss_k15_lw_scr,,CAN09,kclim_ref,0.1889354732297218,,False
+screened_20261205,qss_k15_lw_scr,,CAN09,Km_clim,0.0004153295084745,,False
+screened_20261205,qss_k15_lw_scr,,GAM20,Vmax,0.0774600604717875,,False
+screened_20261205,qss_k15_lw_scr,,GAM20,kclim_ref,0.2494977030911469,,False
+screened_20261205,qss_k15_lw_scr,,GAM20,Km_clim,0.0003773876507932,,False
+screened_20261205,qss_k15_lw_scr,,ITO21,Vmax,0.115362669005928,,False
+screened_20261205,qss_k15_lw_scr,,ITO21,kclim_ref,0.2125074464835025,,False
+screened_20261205,qss_k15_lw_scr,,ITO21,Km_clim,0.0005811250576664,,False
+screened_20261205,qss_k15_lw_scr,,MA16,Vmax,0.1628522609319665,,False
+screened_20261205,qss_k15_lw_scr,,MA16,kclim_ref,0.144872367697939,,False
+screened_20261205,qss_k15_lw_scr,,MA16,Km_clim,0.0005126810491388,,False
+screened_20261205,qss_k15_lw_scr,,SAL07,Vmax,0.0924669619492656,,False
+screened_20261205,qss_k15_lw_scr,,SAL07,kclim_ref,0.1862019581811797,,False
+screened_20261205,qss_k15_lw_scr,,SAL07,Km_clim,0.0003920840633069,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,CAN09,Vmax,0.0400998171594641,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,CAN09,kclim_ref,0.3713360437966274,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,CAN09,Km_clim,0.0004274344431891,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,CAN09,p_ripe,0.0022992568681291,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,GAM20,Vmax,0.0010000137058001,lower,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,GAM20,kclim_ref,19.99501758617648,upper,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,GAM20,Km_clim,0.0081193664938163,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,GAM20,p_ripe,0.0070510429877661,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,ITO21,Vmax,0.0565752674071239,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,ITO21,kclim_ref,0.3743456891688471,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,ITO21,Km_clim,0.0005078554324577,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,ITO21,p_ripe,0.0025038383598584,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,MA16,Vmax,0.0500973033872407,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,MA16,kclim_ref,0.3623318951291389,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,MA16,Km_clim,0.0004235952952319,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,MA16,p_ripe,0.0022809729348447,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,SAL07,Vmax,0.0409786279135642,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,SAL07,kclim_ref,0.3176045095583322,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,SAL07,Km_clim,0.0002928862790654,,False
+screened_20261205,qss_k15_ripe_lw_scr,ripe,SAL07,p_ripe,0.00225808936828,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,CAN09,Vmax,0.0958237137006445,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,CAN09,kclim_ref,0.2319939530323357,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,CAN09,Km_clim,0.0004450825468702,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,CAN09,b_tail,1.3556382907381006,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,GAM20,Vmax,0.0809543522640252,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,GAM20,kclim_ref,0.2668356033901677,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,GAM20,Km_clim,0.0003902549344212,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,GAM20,b_tail,1.150632215609822,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,ITO21,Vmax,0.1364660769210544,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,ITO21,kclim_ref,0.2766001788814411,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,ITO21,Km_clim,0.0006596199377824,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,ITO21,b_tail,1.6227289198759494,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,MA16,Vmax,0.165323445841554,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,MA16,kclim_ref,0.1464600375952307,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,MA16,Km_clim,0.0005152528651314,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,MA16,b_tail,1.0364321558978595,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,SAL07,Vmax,0.1047698156818868,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,SAL07,kclim_ref,0.256418250706633,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,SAL07,Km_clim,0.0004222652995477,,False
+screened_20261205,qss_k15_tail_lw_scr,tail,SAL07,b_tail,1.750379038969357,,False
+screened_20261205,qss_k15_tobit_lw_scr,,CAN09,Vmax,0.0918875009963212,,False
+screened_20261205,qss_k15_tobit_lw_scr,,CAN09,kclim_ref,0.1882443244058601,,False
+screened_20261205,qss_k15_tobit_lw_scr,,CAN09,Km_clim,0.0004121700621461,,False
+screened_20261205,qss_k15_tobit_lw_scr,,GAM20,Vmax,0.0778091493960047,,False
+screened_20261205,qss_k15_tobit_lw_scr,,GAM20,kclim_ref,0.2454627400118011,,False
+screened_20261205,qss_k15_tobit_lw_scr,,GAM20,Km_clim,0.0003673951934427,,False
+screened_20261205,qss_k15_tobit_lw_scr,,ITO21,Vmax,0.1166400230149022,,False
+screened_20261205,qss_k15_tobit_lw_scr,,ITO21,kclim_ref,0.2089823891373643,,False
+screened_20261205,qss_k15_tobit_lw_scr,,ITO21,Km_clim,0.0005763385796853,,False
+screened_20261205,qss_k15_tobit_lw_scr,,MA16,Vmax,0.1628522609319665,,False
+screened_20261205,qss_k15_tobit_lw_scr,,MA16,kclim_ref,0.144872367697939,,False
+screened_20261205,qss_k15_tobit_lw_scr,,MA16,Km_clim,0.0005126810491388,,False
+screened_20261205,qss_k15_tobit_lw_scr,,SAL07,Vmax,0.0917384432731438,,False
+screened_20261205,qss_k15_tobit_lw_scr,,SAL07,kclim_ref,0.186241115774663,,False
+screened_20261205,qss_k15_tobit_lw_scr,,SAL07,Km_clim,0.0003889584486126,,False

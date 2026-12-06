@@ -7,3 +7,8 @@ stage5_stage rc=0 Sun Dec  6 04:55:29 EST 2026
 stage5_level rc=0 Sun Dec  6 04:55:31 EST 2026
 baseline_funcmean rc=0 Sun Dec  6 04:55:33 EST 2026
 peak_timing_check rc=0 Sun Dec  6 04:55:35 EST 2026
+stage4_ml rc=0 Sun Dec  6 04:56:40 EST 2026
+stage5_compare rc=0 Sun Dec  6 04:56:43 EST 2026
+effect_report rc=0 Sun Dec  6 04:58:47 EST 2026
+bounds_report rc=0 Sun Dec  6 04:58:49 EST 2026
+main results done Sun Dec  6 04:58:49 EST 2026
