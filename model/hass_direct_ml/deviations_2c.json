@@ -1,0 +1,21 @@
+{
+  "study": "2c",
+  "note": "protocol_2c.json stays as hashed; deviations are recorded here with dates, before any training or test.",
+  "deviations": [
+    {
+      "date": "2026-12-06",
+      "kind": "resource-only",
+      "what": "simbank_2c.py saves each 2,500-run chunk as it finishes and skips finished chunks on restart.",
+      "why": "Two runs were cut off by session ends (2 Dec, 5 Dec).",
+      "effect_on_results": "None: each chunk is seeded by [SEED, k] alone, so the assembled bank is identical."
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "simulator robustness (affects which simulations count as failed)",
+      "what": "design_sim.simulate_design stops a run after 50,000 right-hand-side evaluations (both phases together) and raises SolverBudgetExceeded, which every caller already treats as a failed simulation (bank: excluded; MCMC: log-density -inf; forecasts: draw skipped).",
+      "why": "Simulation 2146 of chunk 0 (theta - published = [0.45, 1.49, 1.58, -0.81], 15.6 C after 36.5 d at 0.9 C) made LSODA crawl for over 15 minutes without finishing, stalling the whole bank. Measured on 2,140 chunk-0 runs: median 376, max 2,077 evaluations, so the cap is about 24x the largest normal run.",
+      "effect_on_results": "Only pathological parameter/design combinations are dropped, the same way the protocol already drops solver failures. The number of failed runs is reported in simbank_2c.log. Chosen before any training, test data use, or scoring.",
+      "found_by": "Claude (AI), diagnosed by timing chunk 0 serially"
+    }
+  ]
+}

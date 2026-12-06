@@ -23,15 +23,31 @@ def ppm_to_mol(ppm, T_C):
     return np.asarray(ppm, float) * 1e-6 * B.P_ATM / (B.R_GAS * (T_C + 273.15))
 
 
+MAX_RHS_EVALS = 50_000   # 6 Dec deviation: deterministic work cap; normal runs use <= ~2,100 evaluations
+
+
+class SolverBudgetExceeded(RuntimeError):
+    pass
+
+
 def simulate_design(theta, des, days=None):
-    """Exact efflux (nmol/kg/s) at the design's sampling days."""
+    """Exact efflux (nmol/kg/s) at the design's sampling days.  A run that needs more than MAX_RHS_EVALS
+    right-hand-side evaluations (both phases together) raises SolverBudgetExceeded and is treated like any
+    other failed simulation (6 Dec: one in chunk 0 of the bank otherwise ran for 15+ min without finishing)."""
     days = np.asarray(des["days"] if days is None else days, float)
+    count = [0]
+
+    def f(y, gas, cap, r):
+        count[0] += 1
+        if count[0] > MAX_RHS_EVALS:
+            raise SolverBudgetExceeded("rhs evaluation budget exceeded")
+        return M.rhs(y, gas, cap, r)
     params, fclim0 = B.theta_to_params(theta)
     if des["dpre"] > 0:
         rp = M.rates_at(des["Tpre_C"] + 273.15, params)
         y0 = list(M.initial_state(rp[0]))
         y0[1] = fclim0
-        s1 = solve_ivp(lambda t, y: M.rhs(y, 0.0, params[0], rp), (0.0, des["dpre"]), y0, method="LSODA",
+        s1 = solve_ivp(lambda t, y: f(y, 0.0, params[0], rp), (0.0, des["dpre"]), y0, method="LSODA",
                        rtol=1e-7, atol=M.STATE_ATOL, max_step=1.0)
         if not s1.success:
             raise RuntimeError(s1.message)
@@ -43,7 +59,7 @@ def simulate_design(theta, des, days=None):
     gas = ppm_to_mol(des["gas_ppm"], des["T_C"])
     ch = lambda t: float(np.interp(t, GRID, gas))
     t_end = float(max(days.max(), 1e-3))
-    sol = solve_ivp(lambda t, y: M.rhs(y, ch(t), params[0], rates), (0.0, t_end), y0,
+    sol = solve_ivp(lambda t, y: f(y, ch(t), params[0], rates), (0.0, t_end), y0,
                     t_eval=np.unique(np.r_[0.0, days]), method="LSODA", rtol=1e-7, atol=M.STATE_ATOL, max_step=0.25)
     if not sol.success:
         raise RuntimeError(sol.message)
