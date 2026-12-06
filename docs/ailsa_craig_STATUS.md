@@ -61,7 +61,7 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 | Test-A draft: 4-lab set primary everywhere, 5-lab as a labelled sensitivity row, current baselines listed | fixed (08f3056); still a DRAFT until you freeze and hash it | `docs/ailsa_craig_testA_protocol_DRAFT.md` |
 | Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets, plus ablation (1ea16ef); both critiques applied; v2 run (6cdde16) | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
 | Synthetic recovery v3 (noise includes each point's digitisation SD) | running, both sets (~1 h) | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
-| 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | running: full fit, LOLO parent/ripe/tail, stage 5 warm, stage 4/5, effect report | `scripts/ailsa_craig/run_20c_20261206.sh`, `run_20c_20261206.log` |
+| 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | done 12:59 (full fit, LOLO parent/ripe/tail, stage 4, effect and bounds reports). Inner-LOLO steps (stage5_cv/eb/fairwarm, stage5_compare) cannot work with 3 labs (each inner fold trains on 1 lab): failed or degenerate, NOT reported (`lolo_fairwarm_20c_*` invalid) | `scripts/ailsa_craig/run_20c_20261206.sh`, `stage4_20c_*`, `run_20c_20261206.log` |
 
 Fair-prior result (warm k = 2, mean per-lab log-RMSE, 4-lab / 5-lab; exploratory, post hoc; critique B applied).
 Gwanpua against the template, compared like with like:
@@ -95,6 +95,10 @@ Gwanpua against the template, compared like with like:
   So with 3-5 labs no single common prior rule settles fairness, and the Gwanpua-template gap depends on the rule
   (from about 0.36 to near zero in the 5-lab set). Gwanpua is never better than the best warm baseline under any
   of the six rules tried. `stage5_fairwarm*` stays exploratory and is not a frozen model.
+20 C-only result (3 labs, no temperature transfer; mean per-lab log-RMSE): cold, functional mean 0.880, naive 0.910,
+kernel mean 0.936, Gwanpua v2 1.232 (better than naive only in SAL07); warm k = 2 with fixed priors (no CV with 3
+labs), template 1.086, Gwanpua v2 1.130, naive 1.132 (functional mean 0.844). Removing MA16 does not rescue
+Gwanpua: its losses are not caused by the 20 -> 25 C transfer. Very small (training on 2 labs; SAL07 has 1 series).
 If a run stopped: re-run only the missing steps of its script (each step logs rc= and commits).
 
 ## How to resume

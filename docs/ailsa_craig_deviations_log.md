@@ -116,6 +116,8 @@ Summary (`variants_summary.csv`; mean per-lab log-RMSE, warm k = 2; sensitivitie
 | 4-lab (primary) | warm | 37 | 4 | Template (hand-set prior) 0.762 | Template, CV prior strength 0.464, 12-04 |
 | 5-lab (sensitivity) | cold | 41 | 5 | Naive 0.878 | Ripe shape + mean-curve level 0.751, 12-04 |
 | 5-lab (sensitivity) | warm | 37 | 4 | Template (hand-set prior) 0.696 | Template, CV prior strength 0.389, 12-04 |
+| 3-lab 20 C only (sensitivity) | cold | 12 | 3 | Naive 0.910 | Functional mean curve 0.880, 12-06 |
+| 3-lab 20 C only (sensitivity) | warm | 12 | 3 | Template (hand-set prior) 1.086 | Functional mean curve 0.844, 12-06 |
 
 Every best-overall row was added after earlier results were seen, so each is optimistic (selection over about 40
 variants); the cold selection-adjusted scores are in `effect_report_{x4,scr}_selection.csv`. Re-run the script

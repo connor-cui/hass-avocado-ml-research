@@ -1,4 +1,44 @@
 Set,Task,Variant,Mean per-lab log-RMSE,Labs,Source,Family,First logged,Pre-specified,Second-order leak,Sensitivity or control
+3-lab 20 C only (sensitivity),cold,"Mean curve, functional (flat ends)",0.88,3,stage4_20c_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
+3-lab 20 C only (sensitivity),cold,Mean curve (h=1 d) [sensitivity],0.8996666666666666,3,stage4_20c_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+3-lab 20 C only (sensitivity),cold,Naive,0.9096666666666667,3,stage4_20c_cold_per_lab.csv,baseline: naive (plan),12-02,yes,False,False
+3-lab 20 C only (sensitivity),cold,Mean curve (h=2 d),0.9363333333333334,3,stage4_20c_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+3-lab 20 C only (sensitivity),cold,Mean curve (h=4 d) [sensitivity],0.949,3,stage4_20c_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+3-lab 20 C only (sensitivity),cold,"Mean curve, functional (covering series only) [sensitivity]",1.0063333333333333,3,stage4_20c_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,True
+3-lab 20 C only (sensitivity),cold,Extension tail,1.1606666666666667,3,stage4_20c_cold_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+3-lab 20 C only (sensitivity),cold,Control: template + 25% naive blend,1.1616666666666666,3,stage4_20c_cold_per_lab.csv,control,,no,False,True
+3-lab 20 C only (sensitivity),cold,Control: KRR lab-block shuffled,1.1813333333333331,3,stage4_20c_cold_per_lab.csv,control,,no,True,True
+3-lab 20 C only (sensitivity),cold,Extension ripe,1.1836666666666666,3,stage4_20c_cold_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+3-lab 20 C only (sensitivity),cold,Gwanpua + residual KRR,1.2203333333333333,3,stage4_20c_cold_per_lab.csv,"residual kernel ridge (plan Stage-4 candidate 3, GP -> KRR)",12-02,yes,True,False
+3-lab 20 C only (sensitivity),cold,Gwanpua v2 (parent),1.2316666666666667,3,stage4_20c_cold_per_lab.csv,"Gwanpua parent v2 (gap-pooled f0, empirical prior)",12-04,no,False,False
+3-lab 20 C only (sensitivity),cold,Gwanpua + bias recalibration,1.2336666666666665,3,stage4_20c_cold_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+3-lab 20 C only (sensitivity),cold,Template + 25% Gwanpua blend,1.3033333333333335,3,stage4_20c_cold_per_lab.csv,fixed blend with the template,12-04,no,False,False
+3-lab 20 C only (sensitivity),cold,"Blend, LOLO-chosen weight (second-order leak) [sensitivity]",1.3396666666666668,3,stage4_20c_cold_per_lab.csv,stacking by LOLO weight (plan Stage-4 candidate 2),12-02,yes,True,True
+3-lab 20 C only (sensitivity),cold,Template,1.4223333333333334,3,stage4_20c_cold_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+3-lab 20 C only (sensitivity),cold,Gwanpua original warm prior / median cold,1.4906666666666668,3,stage4_20c_cold_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+3-lab 20 C only (sensitivity),cold,Gwanpua + linear recalibration,1.5156666666666665,3,stage4_20c_cold_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+3-lab 20 C only (sensitivity),warm k=2,Gwanpua + linear recalibration,0.7126666666666668,3,stage4_20c_warm_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+3-lab 20 C only (sensitivity),warm k=2,Mean curve (h=1 d) [sensitivity],0.8296666666666667,3,stage4_20c_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,"Mean curve, functional (flat ends)",0.8436666666666667,3,stage4_20c_warm_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
+3-lab 20 C only (sensitivity),warm k=2,"Mean curve, functional (covering series only) [sensitivity]",0.997,3,stage4_20c_warm_per_lab.csv,baseline: functional mean curve,12-06,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Extension ripe,1.0016666666666667,3,stage4_20c_warm_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+3-lab 20 C only (sensitivity),warm k=2,Extension tail,1.006,3,stage4_20c_warm_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+3-lab 20 C only (sensitivity),warm k=2,Template [prior SD x0.5] [sensitivity],1.0116666666666667,3,stage4_20c_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Control: template + 25% naive blend,1.018,3,stage4_20c_warm_per_lab.csv,control,,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Mean curve (h=2 d),1.03,3,stage4_20c_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+3-lab 20 C only (sensitivity),warm k=2,Gwanpua + bias recalibration,1.0416666666666667,3,stage4_20c_warm_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+3-lab 20 C only (sensitivity),warm k=2,Template + 25% Gwanpua blend,1.0473333333333332,3,stage4_20c_warm_per_lab.csv,fixed blend with the template,12-04,no,False,False
+3-lab 20 C only (sensitivity),warm k=2,Mechanistic v2 [prior SD x0.5] [sensitivity],1.0536666666666668,3,stage4_20c_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Template,1.0856666666666668,3,stage4_20c_warm_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+3-lab 20 C only (sensitivity),warm k=2,Mean curve (h=4 d) [sensitivity],1.123,3,stage4_20c_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Template [prior SD x2] [sensitivity],1.126,3,stage4_20c_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Gwanpua original warm prior / median cold,1.1260000000000001,3,stage4_20c_warm_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+3-lab 20 C only (sensitivity),warm k=2,Gwanpua v2 (parent),1.13,3,stage4_20c_warm_per_lab.csv,"Gwanpua parent v2 (gap-pooled f0, empirical prior)",12-04,no,False,False
+3-lab 20 C only (sensitivity),warm k=2,Naive,1.1316666666666668,3,stage4_20c_warm_per_lab.csv,baseline: naive (plan),12-02,yes,False,False
+3-lab 20 C only (sensitivity),warm k=2,"Blend, LOLO-chosen weight (second-order leak) [sensitivity]",1.1460000000000001,3,stage4_20c_warm_per_lab.csv,stacking by LOLO weight (plan Stage-4 candidate 2),12-02,yes,True,True
+3-lab 20 C only (sensitivity),warm k=2,Gwanpua + residual KRR,1.1943333333333335,3,stage4_20c_warm_per_lab.csv,"residual kernel ridge (plan Stage-4 candidate 3, GP -> KRR)",12-02,yes,True,False
+3-lab 20 C only (sensitivity),warm k=2,Mechanistic v2 [prior SD x2] [sensitivity],1.3266666666666664,3,stage4_20c_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+3-lab 20 C only (sensitivity),warm k=2,Control: KRR lab-block shuffled,1.4036666666666664,3,stage4_20c_warm_per_lab.csv,control,,no,True,True
 4-lab (primary),cold,Control: observed-noise bank,0.8395,4,stage5_x4_cold_per_lab.csv,control,,no,False,True
 4-lab (primary),cold,"Mean curve, functional (flat ends)",0.83975,4,stage4_x4_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
 4-lab (primary),cold,Mean curve (h=1 d) [sensitivity],0.85225,4,stage4_x4_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
