@@ -6,7 +6,7 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
 
 ## Also in progress (6 Dec)
 
-Literature review and method plan requested by the user (deep research). Part 1 (audit) done: `reports/Hass ML methods audit.md` (24-item action list). Brief written with instant-prompt (`docs/hass_method_search_brief.md`). Pass 2 (method combinations / new methods) running: notes in `research_notes/Hass ML new method combinations/`, report will be `reports/Hass ML new method combinations.md`.
+Literature review and method plan requested by the user (deep research). Part 1 (audit) done: `reports/Hass ML methods audit.md` (24-item action list). Brief written with instant-prompt (`docs/hass_method_search_brief.md`). Pass 2 done: `reports/Hass ML new method combinations.md` (20 merged candidates, top-10, protocols P0-P7; P1 must be hashed before `study2c_test.py` runs).
 
 ## Current task: Study 2c (design-conditioned neural posterior estimator, out-of-study test)
 
