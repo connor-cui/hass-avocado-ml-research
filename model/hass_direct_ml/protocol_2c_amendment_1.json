@@ -1,0 +1,19 @@
+{
+  "study": "2c",
+  "amendment": 1,
+  "date": "2026-12-06",
+  "written_before": "network training, any use of Eaks 1983 data by the network, and any scoring. The simulation bank was still running (chunk files only; no network had been trained).",
+  "why": "Literature audit (reports/Hass ML methods audit.md, action 8): calibration checks such as SBC can pass for a posterior equal to the prior; 'inside the training support' is not 'well covered'; NPE can fail silently under misspecification; the field's standard agreement metric is C2ST, not a median rule.",
+  "primary_endpoint": "UNCHANGED. Criteria A and B of protocol_2c.json decide success. Nothing below can change the verdict.",
+  "added_secondary_checks (reported, not required)": {
+    "S1_design_neighbourhood": "For each Eaks series: number of training simulations with zero chamber gas, |T - T*| <= 1.5 C, the same pre-storage indicator and, if pre-stored, |Tpre - Tpre*| <= 1.5 C and |dpre - dpre*| <= 4 d.",
+    "S2_design_stratified_SBC": "500 prior draws simulated at each exact Eaks design (seed [20261207, series index]); coverage of 50/80/95% intervals and rank chi-square exactly as criterion A. Also the number of the 500 draws that simulate successfully.",
+    "S3_mask_range": "Whether each series' first day, last day and number of readings fall inside the trained mask distribution (first day <= 4, last day 5..25, 4..12 readings). Recorded now, before any scoring: all 5 series are inside. The preregistered secondary forecast conditions on 3 readings, which is BELOW the trained minimum of 4; it is still reported as preregistered but flagged. Added: the same forecast conditioned on the first 4 readings, for series with >= 6 readings (4 of 5 series).",
+    "S4_OOD_and_misfit": "(a) prior-predictive kNN percentile at the exact design (k = 10, noise sigma 0.3; flag > 0.99). (b) posterior-predictive residual SD of log(efflux + 0.01) from 200 NPE draws (flag > 0.5, the top of the training noise range).",
+    "S5_reference_comparison": "C2ST accuracy (5-fold, MLP 64x64, 4,000 NPE vs 4,000 MCMC draws, standardised; 0.5 = indistinguishable), median gap divided by the reference SD, and the 90%-interval width ratio, per series. Reported for every series and labelled by whether its reference is adequate. study2c_test.py additionally saves thinned MCMC draws (every 10th step) to results_study2c/mcmc_draws.npz for this.",
+    "S6_failed_simulations": "Counts of bank simulations dropped, split into work-cap hits (deviations_2c.json), other solver failures and non-finite/negative outputs."
+  },
+  "known_limitation_recorded_before_scoring": "Smoke test on 40 prior draws at the '2 wk 10 C' design: 10 failed to simulate. Failed simulations are dropped from the bank and are -inf for the MCMC reference, so both posteriors use the same effectively truncated prior; S2 and S6 quantify how much is truncated.",
+  "code": "study2c_secondary.py (new) and study2c_test.py (one added line saving MCMC draws); hashes in prerun_hashes_2c_amendment_1.json.",
+  "author": "Claude (AI), from the literature audit; to be reviewed by the student."
+}

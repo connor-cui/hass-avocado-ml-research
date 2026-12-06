@@ -137,6 +137,8 @@ def main():
     jobs = [(sid, e) for sid in eaks for e in range(ENSEMBLES)]
     with ProcessPoolExecutor(max_workers=int(os.environ.get("MCMC_WORKERS", "4"))) as ex:
         runs = list(ex.map(ensemble, jobs))
+    # amendment 1 (6 Dec, before training): keep thinned draws for the secondary C2ST in study2c_secondary.py
+    np.savez_compressed(OUT / "mcmc_draws.npz", **{f"{r[0]}_e{r[1]}": r[2][::10].astype(np.float32) for r in runs})
     adequate, agree = [], []
     for sid in eaks:
         chains = [r[2] for r in runs if r[0] == sid]
