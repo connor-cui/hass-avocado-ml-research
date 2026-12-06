@@ -58,7 +58,7 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 
 | Item | State | Where |
 |---|---|---|
-| **Test-A protocol FROZEN** (user approval in chat 12-06; additions: none / none; 4-lab primary) | frozen 13:22, commit 04cc251, SHA-256 b1d10027...14d2f9; every draft version preserved. Next: write the scoring script from the frozen protocol, hash it, then score once | `docs/ailsa_craig_testA_protocol_FROZEN_20261206.md`, `docs/ailsa_craig_protocol_hashes.md`, `docs/protocol_versions/testA/` |
+| **Test-A protocol FROZEN** (user approval in chat 12-06; additions: none / none; 4-lab primary) | frozen 13:22, commit 04cc251, SHA-256 b1d10027...14d2f9; every draft version preserved. Scoring script written, reviewed, hashed (5e806a8, SHA-256 c82747fb...38ede5); NOT run. Next: run it once on your go | `docs/ailsa_craig_testA_protocol_FROZEN_20261206.md`, `docs/ailsa_craig_protocol_hashes.md`, `docs/protocol_versions/testA/` |
 | Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets, plus ablation (1ea16ef); both critiques applied; v2 run (6cdde16) | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
 | Synthetic recovery v3 (noise includes each point's digitisation SD) | done 13:14, both sets: same as v2 (4-lab Km_clim x1.36, 24/24 above truth; kclim_ref x1.14, 21/24; Vmax x1.10, 21/24; truth start found no lower optimum 0/24 per set). The digitisation-SD omission did not make v2 optimistic | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
 | 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | done 12:59 (full fit, LOLO parent/ripe/tail, stage 4, effect and bounds reports). Inner-LOLO steps (stage5_cv/eb/fairwarm, stage5_compare) cannot work with 3 labs (each inner fold trains on 1 lab): failed or degenerate, NOT reported (`lolo_fairwarm_20c_*` invalid) | `scripts/ailsa_craig/run_20c_20261206.sh`, `stage4_20c_*`, `run_20c_20261206.log` |
@@ -106,6 +106,6 @@ If a run stopped: re-run only the missing steps of its script (each step logs rc
 1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-06 rows) and its every-variant table.
 2. If a `rerun_fixes_20261206_*` log lacks a step (or `_both` lacks `all done`), re-run only the missing steps (commands in `scripts/ailsa_craig/rerun_fixes_20261206.sh`) with the matching `AC_DEV_SET`. Older: if a tolfix log lacks `all done`, re-run only the missing steps (commands in the scripts) with the matching
    `AC_DEV_SET`. Then: double critique of the 4-lab run, fix, commit, report both sets.
-   Test-A protocol frozen 12-06 (04cc251). Next: scoring script from the frozen protocol, hash it, score once.
+   Test-A protocol frozen 12-06 (04cc251); scoring script hashed (5e806a8). Next, on the user's go: `python -I model/ailsa_craig/score_testA.py --score-test-a`, once.
 3. Still open: fair-prior run done (exploratory; inner folds not refitted); reparameterisation (r, H, f*, time to peak); hierarchical Laplace/EB model; hierarchical synthetic generator; hierarchical Bayesian method; nested-fold KRR (pair-out fits); fixes 19, 28, 29; paywalled sources MUR93, LIL17,
    YOK09 supplement, LU01.

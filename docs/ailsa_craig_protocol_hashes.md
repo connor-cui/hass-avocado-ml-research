@@ -36,3 +36,22 @@ Verify on scoring day:
 
 Pending (append below when done, before scoring): the test-A scoring script, written from the frozen protocol
 alone, with its SHA-256 and commit.
+
+## Test A scoring script, recorded 2026-12-06 (before any scoring)
+
+- Written after the freeze from the frozen protocol alone (AI-written, Claude); test-A ethylene values not opened
+  (only metadata: IDs, times, time origins). Independent review against the protocol before hashing; all findings
+  applied. Development-only dry run: `results/ailsa_craig_testA/dryrun_dev/` (in-sample code check, not a result).
+- Script commit: `5e806a826f7a981ce0962f9c5847da59f5c73ff1` (descends from the freeze commit 04cc251; the frozen
+  code, fit and data files are unchanged since the freeze, and the script verifies this before scoring).
+- Clarification of protocol step 1: 04cc251 does not contain the script, so on scoring day check out the script
+  commit (or a later commit that leaves the hashed files unchanged) and let the script verify every hash.
+
+| File | SHA-256 |
+|---|---|
+| `model/ailsa_craig/score_testA.py` | `c82747fb21b9271b85b2b89ceb337a1ea77b11d75d1aa824ec7078c71938ede5` |
+
+Scoring command (run once; it takes and commits a lock before reading test A):
+
+    python -I model/ailsa_craig/score_testA.py --score-test-a
+
