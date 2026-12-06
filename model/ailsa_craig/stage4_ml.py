@@ -82,6 +82,8 @@ def single_temperature_folds():
     return [h for h in labs if len({s["temp"] for s in series if s["lab"] != h}) < 2]
 
 
+# Cold PRIMARY bar (2026-12-06): the better (lower mean) of the kernel mean curve and the functional mean.
+COLD_BARS = ("Mean curve (h=2 d)", "Mean curve, functional (flat ends)")
 TEMP_DEPENDENT = ("Variant Ea free", "Temperature-explicit level", "Ea free")   # name fragments
 LEAKY = ("KRR", "recalibration", "nested LOLO", "LOLO-chosen")                 # second-order leak (not nested)
 
@@ -345,6 +347,14 @@ def main():
     mc_all = pd.read_csv(OUT / f"lolo_meancurve{SFX}_points.csv")
     for m in mc_all["Model"].unique():
         by[m] = mc_all[mc_all["Model"] == m].copy()
+    # 2026-12-06 (post hoc, research review): functional-mean baseline joins the baseline family, and the cold
+    # PRIMARY bar is the better of it and the kernel mean curve (see COLD_BARS).
+    fm_p = OUT / f"lolo_funcmean{SFX}_points.csv"
+    if require(fm_p):
+        fm_all = pd.read_csv(fm_p)
+        for m in fm_all["Model"].unique():
+            by[m] = fm_all[fm_all["Model"] == m].copy()
+            mc_all = pd.concat([mc_all, fm_all[fm_all["Model"] == m]], ignore_index=True)
     exts = {}
     for name, tag in [("Extension ripe", "qss_k15_ripe_lw" + SFX), ("Extension tail", "qss_k15_tail_lw" + SFX),
                       ("Variant Ea free", "qss_k15_ea_lw" + SFX), ("Extension basal", "qss_k15_basal_lw" + SFX),
@@ -438,7 +448,7 @@ def main():
         # h = 2 d). Candidate = lowest-error model among Gwanpua v2 and its additions (post hoc).
         # Critique fix (2026-12-04): the warm comparator is the template with CV-chosen prior strength (fairer).
         best_base = "Template (CV prior strength)" if (w_ and "Template (CV prior strength)" in sc) else (
-            "Template" if w_ else "Mean curve (h=2 d)")
+            "Template" if w_ else min([k for k in COLD_BARS if k in sc], key=lambda k: sc[k].mean()))
         # Fix 2026-12-06 (code audit items 2-4): leaky methods (KRR: second-order leak) and temperature-dependent
         # variants in a set with single-temperature folds cannot be the PRIMARY candidate; the candidate's own
         # control (if any) is passed, so the PRIMARY verdict is no longer False by construction.

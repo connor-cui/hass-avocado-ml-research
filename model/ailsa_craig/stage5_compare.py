@@ -114,6 +114,9 @@ def main():
                                     ("Cold", cold, "Mean curve h=2 d")]:
         sc = {k: S.lab_scores(v, c, warm=(kind == "Warm")) for k, (v, c) in frames.items()}
         tables[kind] = pd.DataFrame(sc)
+        if kind == "Cold":   # 2026-12-06: the cold bar is the better of the kernel and functional mean curves
+            base_name = min([k for k in ("Mean curve h=2 d", "Mean curve, functional (flat ends)") if k in sc],
+                            key=lambda k: sc[k].mean())
         shp = {k: shape_score(v, c).mean() for k, (v, c) in frames.items()} if kind == "Cold" else {}
         ctrl = sc.get("Control: template shape + mean-curve level")
         synth_ctrl = {"Synthetic: mean curve on mechanistic interpolation": "Control: mean curve on log-linear interpolation",
