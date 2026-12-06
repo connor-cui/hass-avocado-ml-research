@@ -1,0 +1,8 @@
+{
+ "mode": "dry",
+ "finished": "2026-12-06T13:37:15",
+ "git_head": "dry run",
+ "protocol": "docs/ailsa_craig_testA_protocol_FROZEN_20261206.md",
+ "protocol_sha256": "b1d1002701a09b2bc176e9f0c28f238ed785c46acf89131c64816ccc9014d2f9",
+ "freeze_commit": "04cc2514636f217fc137240079440480497ea30f"
+}

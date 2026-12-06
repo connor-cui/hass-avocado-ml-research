@@ -1,0 +1,821 @@
+Series,Task,Model,Index,t,Pred log(y+0.1)
+SAL07-F2A-WT,cold,Gwanpua v2,0,0.0,-0.06466443428389983
+SAL07-F2A-WT,cold,Gwanpua v2,1,1.0,0.0931791786084252
+SAL07-F2A-WT,cold,Gwanpua v2,2,2.0,0.36028253214241956
+SAL07-F2A-WT,cold,Gwanpua v2,3,3.0,0.6485642868611484
+SAL07-F2A-WT,cold,Gwanpua v2,4,4.0,0.9284143596565447
+SAL07-F2A-WT,cold,Gwanpua v2,5,5.0,1.1837216303689573
+SAL07-F2A-WT,cold,Gwanpua v2,6,6.0,1.403245586620758
+SAL07-F2A-WT,cold,Gwanpua v2,7,7.0,1.5781642883498355
+SAL07-F2A-WT,cold,Gwanpua v2,8,8.0,1.7011441034746737
+SAL07-F2A-WT,cold,Gwanpua v2,9,9.0,1.7664599343583594
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",0,0.0,0.17746278462152668
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",1,1.0,0.4498466448375494
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",2,2.0,0.9741891705171606
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",3,3.0,1.3303871116941923
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",4,4.0,1.5664890979949635
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",5,5.0,1.7116908572805871
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",6,6.0,1.7621342739873957
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",7,7.0,1.7209223772060689
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",8,8.0,1.6270144533653377
+SAL07-F2A-WT,cold,"Mean curve, functional (flat ends)",9,9.0,1.5308778139171555
+SAL07-F2A-WT,cold,Mean curve (h=2 d),0,0.0,0.9378701806268153
+SAL07-F2A-WT,cold,Mean curve (h=2 d),1,1.0,1.053928615732577
+SAL07-F2A-WT,cold,Mean curve (h=2 d),2,2.0,1.176471162445049
+SAL07-F2A-WT,cold,Mean curve (h=2 d),3,3.0,1.3031825936167085
+SAL07-F2A-WT,cold,Mean curve (h=2 d),4,4.0,1.4260464247847915
+SAL07-F2A-WT,cold,Mean curve (h=2 d),5,5.0,1.530449173567153
+SAL07-F2A-WT,cold,Mean curve (h=2 d),6,6.0,1.6004586974447488
+SAL07-F2A-WT,cold,Mean curve (h=2 d),7,7.0,1.6275629830953868
+SAL07-F2A-WT,cold,Mean curve (h=2 d),8,8.0,1.6138134767933088
+SAL07-F2A-WT,cold,Mean curve (h=2 d),9,9.0,1.5672361442898366
+SAL07-F2A-WT,cold,Template (hand-set prior),0,0.0,-1.9429520888999101
+SAL07-F2A-WT,cold,Template (hand-set prior),1,1.0,-1.2061312757657237
+SAL07-F2A-WT,cold,Template (hand-set prior),2,2.0,-0.25796858704743375
+SAL07-F2A-WT,cold,Template (hand-set prior),3,3.0,0.5684384608215144
+SAL07-F2A-WT,cold,Template (hand-set prior),4,4.0,1.1414816425067102
+SAL07-F2A-WT,cold,Template (hand-set prior),5,5.0,1.4267644369666677
+SAL07-F2A-WT,cold,Template (hand-set prior),6,6.0,1.4863947591534328
+SAL07-F2A-WT,cold,Template (hand-set prior),7,7.0,1.4708346019882352
+SAL07-F2A-WT,cold,Template (hand-set prior),8,8.0,1.4347458628419978
+SAL07-F2A-WT,cold,Template (hand-set prior),9,9.0,1.381158030417932
+SAL07-F2A-WT,cold,Naive,0,0.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,1,1.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,2,2.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,3,3.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,4,4.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,5,5.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,6,6.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,7,7.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,8,8.0,1.2106685080688369
+SAL07-F2A-WT,cold,Naive,9,9.0,1.2106685080688369
+SAL07-F2A-WT,warm,Gwanpua v2,0,0.0,-0.1559862229148384
+SAL07-F2A-WT,warm,Gwanpua v2,1,1.0,0.013031532358944442
+SAL07-F2A-WT,warm,Gwanpua v2,2,2.0,0.3252993285396176
+SAL07-F2A-WT,warm,Gwanpua v2,3,3.0,0.6595155040713442
+SAL07-F2A-WT,warm,Gwanpua v2,4,4.0,0.9840156147898338
+SAL07-F2A-WT,warm,Gwanpua v2,5,5.0,1.286176022715596
+SAL07-F2A-WT,warm,Gwanpua v2,6,6.0,1.5540222369175236
+SAL07-F2A-WT,warm,Gwanpua v2,7,7.0,1.7743429371852648
+SAL07-F2A-WT,warm,Gwanpua v2,8,8.0,1.9339074823563853
+SAL07-F2A-WT,warm,Gwanpua v2,9,9.0,2.021826885151495
+SAL07-F2A-WT,warm,Template (CV prior strength),0,0.0,-0.4916791852591339
+SAL07-F2A-WT,warm,Template (CV prior strength),1,1.0,0.41551850758530473
+SAL07-F2A-WT,warm,Template (CV prior strength),2,2.0,1.0906342288078976
+SAL07-F2A-WT,warm,Template (CV prior strength),3,3.0,1.480320573246502
+SAL07-F2A-WT,warm,Template (CV prior strength),4,4.0,1.5899278210015935
+SAL07-F2A-WT,warm,Template (CV prior strength),5,5.0,1.5811137192306246
+SAL07-F2A-WT,warm,Template (CV prior strength),6,6.0,1.5511848076412875
+SAL07-F2A-WT,warm,Template (CV prior strength),7,7.0,1.5036883534285002
+SAL07-F2A-WT,warm,Template (CV prior strength),8,8.0,1.4386886607489942
+SAL07-F2A-WT,warm,Template (CV prior strength),9,9.0,1.3562826673032526
+SAL07-F2A-WT,warm,Template (hand-set prior),0,0.0,-0.2427128693263528
+SAL07-F2A-WT,warm,Template (hand-set prior),1,1.0,0.2119412519180768
+SAL07-F2A-WT,warm,Template (hand-set prior),2,2.0,0.41263930762234885
+SAL07-F2A-WT,warm,Template (hand-set prior),3,3.0,0.4431470066207937
+SAL07-F2A-WT,warm,Template (hand-set prior),4,4.0,0.42163467320825254
+SAL07-F2A-WT,warm,Template (hand-set prior),5,5.0,0.3824475449728633
+SAL07-F2A-WT,warm,Template (hand-set prior),6,6.0,0.3268250409266985
+SAL07-F2A-WT,warm,Template (hand-set prior),7,7.0,0.2550526109076593
+SAL07-F2A-WT,warm,Template (hand-set prior),8,8.0,0.16753805008511702
+SAL07-F2A-WT,warm,Template (hand-set prior),9,9.0,0.06484702072797545
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),0,0.0,0.8164322404841335
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),1,1.0,0.9302610550225001
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),2,2.0,1.050602586582951
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),3,3.0,1.1763819729367844
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),4,4.0,1.3018311108751515
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),5,5.0,1.4143922280246601
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),6,6.0,1.4977095049354308
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),7,7.0,1.5400194541728498
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),8,8.0,1.5399208852217026
+SAL07-F2A-WT,warm,Mean curve h=2 d (CV prior strength),9,9.0,1.504002714253879
+SAL07-F2A-WT,warm,Naive,0,0.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,1,1.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,2,2.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,3,3.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,4,4.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,5,5.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,6,6.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,7,7.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,8,8.0,-0.07257069283483548
+SAL07-F2A-WT,warm,Naive,9,9.0,-0.07257069283483548
+GAM20-F2A-MG,cold,Gwanpua v2,0,4.0,0.9284143647442332
+GAM20-F2A-MG,cold,Gwanpua v2,1,6.0,1.4032455919162201
+GAM20-F2A-MG,cold,Gwanpua v2,2,8.0,1.7011441066362534
+GAM20-F2A-MG,cold,Gwanpua v2,3,10.0,1.770687909046241
+GAM20-F2A-MG,cold,Gwanpua v2,4,11.0,1.7134183347098295
+GAM20-F2A-MG,cold,Gwanpua v2,5,13.0,1.42895469353282
+GAM20-F2A-MG,cold,Gwanpua v2,6,15.0,0.9676239118264963
+GAM20-F2A-MG,cold,Gwanpua v2,7,17.0,0.4058730210628123
+GAM20-F2A-MG,cold,Gwanpua v2,8,18.0,0.11128467123726885
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",0,4.0,1.5664890979949635
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",1,6.0,1.7621342739873957
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",2,8.0,1.6270144533653377
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",3,10.0,1.465640940729972
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",4,11.0,1.4376213434355294
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",5,13.0,1.4033519279599236
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",6,15.0,1.3576742095144174
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",7,17.0,1.3337352817331858
+GAM20-F2A-MG,cold,"Mean curve, functional (flat ends)",8,18.0,1.329709609296966
+GAM20-F2A-MG,cold,Mean curve (h=2 d),0,4.0,1.4260464247847915
+GAM20-F2A-MG,cold,Mean curve (h=2 d),1,6.0,1.6004586974447488
+GAM20-F2A-MG,cold,Mean curve (h=2 d),2,8.0,1.6138134767933088
+GAM20-F2A-MG,cold,Mean curve (h=2 d),3,10.0,1.4959775459255626
+GAM20-F2A-MG,cold,Mean curve (h=2 d),4,11.0,1.4064162605922852
+GAM20-F2A-MG,cold,Mean curve (h=2 d),5,13.0,1.1999673179937256
+GAM20-F2A-MG,cold,Mean curve (h=2 d),6,15.0,1.0126835406261807
+GAM20-F2A-MG,cold,Mean curve (h=2 d),7,17.0,0.884330011050932
+GAM20-F2A-MG,cold,Mean curve (h=2 d),8,18.0,0.8414477708222444
+GAM20-F2A-MG,cold,Template (hand-set prior),0,4.0,1.1414816425067102
+GAM20-F2A-MG,cold,Template (hand-set prior),1,6.0,1.4863947591534328
+GAM20-F2A-MG,cold,Template (hand-set prior),2,8.0,1.4347458628419976
+GAM20-F2A-MG,cold,Template (hand-set prior),3,10.0,1.3101550650299958
+GAM20-F2A-MG,cold,Template (hand-set prior),4,11.0,1.2218609321976088
+GAM20-F2A-MG,cold,Template (hand-set prior),5,13.0,0.994180712484637
+GAM20-F2A-MG,cold,Template (hand-set prior),6,15.0,0.7005927232247499
+GAM20-F2A-MG,cold,Template (hand-set prior),7,17.0,0.34599713495737183
+GAM20-F2A-MG,cold,Template (hand-set prior),8,18.0,0.1485565208948287
+GAM20-F2A-MG,cold,Naive,0,4.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,1,6.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,2,8.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,3,10.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,4,11.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,5,13.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,6,15.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,7,17.0,1.2106685080688369
+GAM20-F2A-MG,cold,Naive,8,18.0,1.2106685080688369
+GAM20-F2A-MG,warm,Gwanpua v2,0,4.0,0.0610222501376391
+GAM20-F2A-MG,warm,Gwanpua v2,1,6.0,0.731759324390381
+GAM20-F2A-MG,warm,Gwanpua v2,2,8.0,1.3450346479667739
+GAM20-F2A-MG,warm,Gwanpua v2,3,10.0,1.8078717732898353
+GAM20-F2A-MG,warm,Gwanpua v2,4,11.0,1.950094218878489
+GAM20-F2A-MG,warm,Gwanpua v2,5,13.0,2.007430059545146
+GAM20-F2A-MG,warm,Gwanpua v2,6,15.0,1.7621694727019814
+GAM20-F2A-MG,warm,Gwanpua v2,7,17.0,1.2858579177523148
+GAM20-F2A-MG,warm,Gwanpua v2,8,18.0,0.9918753059886505
+GAM20-F2A-MG,warm,Template (CV prior strength),0,4.0,0.36781061741603494
+GAM20-F2A-MG,warm,Template (CV prior strength),1,6.0,1.0871730391286454
+GAM20-F2A-MG,warm,Template (CV prior strength),2,8.0,1.1412104135544479
+GAM20-F2A-MG,warm,Template (CV prior strength),3,10.0,1.023819574104729
+GAM20-F2A-MG,warm,Template (CV prior strength),4,11.0,0.9398507614086773
+GAM20-F2A-MG,warm,Template (CV prior strength),5,13.0,0.7231749034379009
+GAM20-F2A-MG,warm,Template (CV prior strength),6,15.0,0.44591540194640983
+GAM20-F2A-MG,warm,Template (CV prior strength),7,17.0,0.11737445634788565
+GAM20-F2A-MG,warm,Template (CV prior strength),8,18.0,-0.061456975362468774
+GAM20-F2A-MG,warm,Template (hand-set prior),0,4.0,0.221764510887163
+GAM20-F2A-MG,warm,Template (hand-set prior),1,6.0,0.6580785695420938
+GAM20-F2A-MG,warm,Template (hand-set prior),2,8.0,0.6150798890273046
+GAM20-F2A-MG,warm,Template (hand-set prior),3,10.0,0.5043015043893369
+GAM20-F2A-MG,warm,Template (hand-set prior),4,11.0,0.4240045083230663
+GAM20-F2A-MG,warm,Template (hand-set prior),5,13.0,0.21528969777377244
+GAM20-F2A-MG,warm,Template (hand-set prior),6,15.0,-0.05357674743109551
+GAM20-F2A-MG,warm,Template (hand-set prior),7,17.0,-0.37423458018411787
+GAM20-F2A-MG,warm,Template (hand-set prior),8,18.0,-0.5496637571360127
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),0,4.0,1.3013146683158894
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),1,6.0,1.4941271718715792
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),2,8.0,1.5328411455439697
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),3,10.0,1.4316837378101837
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),4,11.0,1.3474310529811437
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),5,13.0,1.1452076410933425
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),6,15.0,0.952289231491904
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),7,17.0,0.8143344965142938
+GAM20-F2A-MG,warm,Mean curve h=2 d (CV prior strength),8,18.0,0.7673034204344557
+GAM20-F2A-MG,warm,Naive,0,4.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,1,6.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,2,8.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,3,10.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,4,11.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,5,13.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,6,15.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,7,17.0,0.40579838589828476
+GAM20-F2A-MG,warm,Naive,8,18.0,0.40579838589828476
+GAM20-F2B-BR,cold,Gwanpua v2,0,4.0,1.5270386426765852
+GAM20-F2B-BR,cold,Gwanpua v2,1,6.0,1.6932032030457087
+GAM20-F2B-BR,cold,Gwanpua v2,2,8.0,1.6382350137269963
+GAM20-F2B-BR,cold,Gwanpua v2,3,10.0,1.3617232788543425
+GAM20-F2B-BR,cold,Gwanpua v2,4,11.0,1.1528868105950285
+GAM20-F2B-BR,cold,Gwanpua v2,5,13.0,0.6393605483306988
+GAM20-F2B-BR,cold,Gwanpua v2,6,15.0,0.06533775790551402
+GAM20-F2B-BR,cold,Gwanpua v2,7,17.0,-0.49942895609349797
+GAM20-F2B-BR,cold,Gwanpua v2,8,18.0,-0.7621121117819274
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",0,4.0,1.5664890979949635
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",1,6.0,1.7621342739873957
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",2,8.0,1.6270144533653377
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",3,10.0,1.465640940729972
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",4,11.0,1.4376213434355294
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",5,13.0,1.4033519279599236
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",6,15.0,1.3576742095144174
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",7,17.0,1.3337352817331858
+GAM20-F2B-BR,cold,"Mean curve, functional (flat ends)",8,18.0,1.329709609296966
+GAM20-F2B-BR,cold,Mean curve (h=2 d),0,4.0,1.4260464247847915
+GAM20-F2B-BR,cold,Mean curve (h=2 d),1,6.0,1.6004586974447488
+GAM20-F2B-BR,cold,Mean curve (h=2 d),2,8.0,1.6138134767933088
+GAM20-F2B-BR,cold,Mean curve (h=2 d),3,10.0,1.4959775459255626
+GAM20-F2B-BR,cold,Mean curve (h=2 d),4,11.0,1.4064162605922852
+GAM20-F2B-BR,cold,Mean curve (h=2 d),5,13.0,1.1999673179937256
+GAM20-F2B-BR,cold,Mean curve (h=2 d),6,15.0,1.0126835406261807
+GAM20-F2B-BR,cold,Mean curve (h=2 d),7,17.0,0.884330011050932
+GAM20-F2B-BR,cold,Mean curve (h=2 d),8,18.0,0.8414477708222444
+GAM20-F2B-BR,cold,Template (hand-set prior),0,4.0,1.651858982751865
+GAM20-F2B-BR,cold,Template (hand-set prior),1,6.0,1.6316719520996408
+GAM20-F2B-BR,cold,Template (hand-set prior),2,8.0,1.5275341278645114
+GAM20-F2B-BR,cold,Template (hand-set prior),3,10.0,1.3535406805230479
+GAM20-F2B-BR,cold,Template (hand-set prior),4,11.0,1.240682119612221
+GAM20-F2B-BR,cold,Template (hand-set prior),5,13.0,0.9644612542192363
+GAM20-F2B-BR,cold,Template (hand-set prior),6,15.0,0.6238866223143344
+GAM20-F2B-BR,cold,Template (hand-set prior),7,17.0,0.22562745767645281
+GAM20-F2B-BR,cold,Template (hand-set prior),8,18.0,0.008604204517943179
+GAM20-F2B-BR,cold,Naive,0,4.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,1,6.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,2,8.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,3,10.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,4,11.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,5,13.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,6,15.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,7,17.0,1.2106685080688369
+GAM20-F2B-BR,cold,Naive,8,18.0,1.2106685080688369
+GAM20-F2B-BR,warm,Gwanpua v2,0,4.0,1.5782212992269142
+GAM20-F2B-BR,warm,Gwanpua v2,1,6.0,1.7341987354182336
+GAM20-F2B-BR,warm,Gwanpua v2,2,8.0,1.5806130214284861
+GAM20-F2B-BR,warm,Gwanpua v2,3,10.0,1.167354107439782
+GAM20-F2B-BR,warm,Gwanpua v2,4,11.0,0.8942484477330926
+GAM20-F2B-BR,warm,Gwanpua v2,5,13.0,0.27807212713106255
+GAM20-F2B-BR,warm,Gwanpua v2,6,15.0,-0.3590674826999305
+GAM20-F2B-BR,warm,Gwanpua v2,7,17.0,-0.943084983618362
+GAM20-F2B-BR,warm,Gwanpua v2,8,18.0,-1.1970875743850486
+GAM20-F2B-BR,warm,Template (CV prior strength),0,4.0,1.5652458401625717
+GAM20-F2B-BR,warm,Template (CV prior strength),1,6.0,1.604465086856191
+GAM20-F2B-BR,warm,Template (CV prior strength),2,8.0,1.5150941292335611
+GAM20-F2B-BR,warm,Template (CV prior strength),3,10.0,1.3558066314195145
+GAM20-F2B-BR,warm,Template (CV prior strength),4,11.0,1.2502484248127443
+GAM20-F2B-BR,warm,Template (CV prior strength),5,13.0,0.9884237298007214
+GAM20-F2B-BR,warm,Template (CV prior strength),6,15.0,0.6617310361709127
+GAM20-F2B-BR,warm,Template (CV prior strength),7,17.0,0.27629113860188037
+GAM20-F2B-BR,warm,Template (CV prior strength),8,18.0,0.06496981307953442
+GAM20-F2B-BR,warm,Template (hand-set prior),0,4.0,1.497979475106714
+GAM20-F2B-BR,warm,Template (hand-set prior),1,6.0,1.616242174869632
+GAM20-F2B-BR,warm,Template (hand-set prior),2,8.0,1.5428883307170211
+GAM20-F2B-BR,warm,Template (hand-set prior),3,10.0,1.399424645206237
+GAM20-F2B-BR,warm,Template (hand-set prior),4,11.0,1.3016446943966704
+GAM20-F2B-BR,warm,Template (hand-set prior),5,13.0,1.0548894770359243
+GAM20-F2B-BR,warm,Template (hand-set prior),6,15.0,0.7420600910808098
+GAM20-F2B-BR,warm,Template (hand-set prior),7,17.0,0.3679920165641228
+GAM20-F2B-BR,warm,Template (hand-set prior),8,18.0,0.1607059832611269
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),0,4.0,1.4310192064528147
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),1,6.0,1.6046924875861055
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),2,8.0,1.6169135616387926
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),3,10.0,1.498281998271433
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),4,11.0,1.4084560099756558
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),5,13.0,1.2016868645919156
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),6,15.0,1.014518058464158
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),7,17.0,0.8865939843051469
+GAM20-F2B-BR,warm,Mean curve h=2 d (CV prior strength),8,18.0,0.8439288303316405
+GAM20-F2B-BR,warm,Naive,0,4.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,1,6.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,2,8.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,3,10.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,4,11.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,5,13.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,6,15.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,7,17.0,1.5571968005884096
+GAM20-F2B-BR,warm,Naive,8,18.0,1.5571968005884096
+GAM20-F2C-EO,cold,Gwanpua v2,0,4.0,1.5270386426765852
+GAM20-F2C-EO,cold,Gwanpua v2,1,6.0,1.6932032030457087
+GAM20-F2C-EO,cold,Gwanpua v2,2,8.0,1.6382350137269963
+GAM20-F2C-EO,cold,Gwanpua v2,3,10.0,1.3617232788543425
+GAM20-F2C-EO,cold,Gwanpua v2,4,11.0,1.1528868105950285
+GAM20-F2C-EO,cold,Gwanpua v2,5,13.0,0.6393605483306988
+GAM20-F2C-EO,cold,Gwanpua v2,6,15.0,0.06533775790551402
+GAM20-F2C-EO,cold,Gwanpua v2,7,17.0,-0.49942895609349797
+GAM20-F2C-EO,cold,Gwanpua v2,8,18.0,-0.7621121117819274
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",0,4.0,1.5664890979949635
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",1,6.0,1.7621342739873957
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",2,8.0,1.6270144533653377
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",3,10.0,1.465640940729972
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",4,11.0,1.4376213434355294
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",5,13.0,1.4033519279599236
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",6,15.0,1.3576742095144174
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",7,17.0,1.3337352817331858
+GAM20-F2C-EO,cold,"Mean curve, functional (flat ends)",8,18.0,1.329709609296966
+GAM20-F2C-EO,cold,Mean curve (h=2 d),0,4.0,1.4260464247847915
+GAM20-F2C-EO,cold,Mean curve (h=2 d),1,6.0,1.6004586974447488
+GAM20-F2C-EO,cold,Mean curve (h=2 d),2,8.0,1.6138134767933088
+GAM20-F2C-EO,cold,Mean curve (h=2 d),3,10.0,1.4959775459255626
+GAM20-F2C-EO,cold,Mean curve (h=2 d),4,11.0,1.4064162605922852
+GAM20-F2C-EO,cold,Mean curve (h=2 d),5,13.0,1.1999673179937256
+GAM20-F2C-EO,cold,Mean curve (h=2 d),6,15.0,1.0126835406261807
+GAM20-F2C-EO,cold,Mean curve (h=2 d),7,17.0,0.884330011050932
+GAM20-F2C-EO,cold,Mean curve (h=2 d),8,18.0,0.8414477708222444
+GAM20-F2C-EO,cold,Template (hand-set prior),0,4.0,1.651858982751865
+GAM20-F2C-EO,cold,Template (hand-set prior),1,6.0,1.6316719520996408
+GAM20-F2C-EO,cold,Template (hand-set prior),2,8.0,1.5275341278645114
+GAM20-F2C-EO,cold,Template (hand-set prior),3,10.0,1.3535406805230479
+GAM20-F2C-EO,cold,Template (hand-set prior),4,11.0,1.240682119612221
+GAM20-F2C-EO,cold,Template (hand-set prior),5,13.0,0.9644612542192363
+GAM20-F2C-EO,cold,Template (hand-set prior),6,15.0,0.6238866223143344
+GAM20-F2C-EO,cold,Template (hand-set prior),7,17.0,0.22562745767645281
+GAM20-F2C-EO,cold,Template (hand-set prior),8,18.0,0.008604204517943179
+GAM20-F2C-EO,cold,Naive,0,4.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,1,6.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,2,8.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,3,10.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,4,11.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,5,13.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,6,15.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,7,17.0,1.2106685080688369
+GAM20-F2C-EO,cold,Naive,8,18.0,1.2106685080688369
+GAM20-F2C-EO,warm,Gwanpua v2,0,4.0,1.6832205214076186
+GAM20-F2C-EO,warm,Gwanpua v2,1,6.0,1.9409791471931204
+GAM20-F2C-EO,warm,Gwanpua v2,2,8.0,1.8922350993629162
+GAM20-F2C-EO,warm,Gwanpua v2,3,10.0,1.5519412753876067
+GAM20-F2C-EO,warm,Gwanpua v2,4,11.0,1.2996615517321872
+GAM20-F2C-EO,warm,Gwanpua v2,5,13.0,0.6961114433345066
+GAM20-F2C-EO,warm,Gwanpua v2,6,15.0,0.034922823397948166
+GAM20-F2C-EO,warm,Gwanpua v2,7,17.0,-0.6086345374745982
+GAM20-F2C-EO,warm,Gwanpua v2,8,18.0,-0.902623195101108
+GAM20-F2C-EO,warm,Template (CV prior strength),0,4.0,1.660647818977994
+GAM20-F2C-EO,warm,Template (CV prior strength),1,6.0,1.7501554119536002
+GAM20-F2C-EO,warm,Template (CV prior strength),2,8.0,1.670027771655509
+GAM20-F2C-EO,warm,Template (CV prior strength),3,10.0,1.519634575869967
+GAM20-F2C-EO,warm,Template (CV prior strength),4,11.0,1.4183280978163775
+GAM20-F2C-EO,warm,Template (CV prior strength),5,13.0,1.1643856528439533
+GAM20-F2C-EO,warm,Template (CV prior strength),6,15.0,0.8441906739536533
+GAM20-F2C-EO,warm,Template (CV prior strength),7,17.0,0.4626537603801966
+GAM20-F2C-EO,warm,Template (CV prior strength),8,18.0,0.2516680645907825
+GAM20-F2C-EO,warm,Template (hand-set prior),0,4.0,1.5913500401958436
+GAM20-F2C-EO,warm,Template (hand-set prior),1,6.0,1.9415578910825388
+GAM20-F2C-EO,warm,Template (hand-set prior),2,8.0,1.8890238086050486
+GAM20-F2C-EO,warm,Template (hand-set prior),3,10.0,1.7657682733091582
+GAM20-F2C-EO,warm,Template (hand-set prior),4,11.0,1.6777620184573645
+GAM20-F2C-EO,warm,Template (hand-set prior),5,13.0,1.449535907822052
+GAM20-F2C-EO,warm,Template (hand-set prior),6,15.0,1.1530242290051151
+GAM20-F2C-EO,warm,Template (hand-set prior),7,17.0,0.7912021029250756
+GAM20-F2C-EO,warm,Template (hand-set prior),8,18.0,0.5874956581900713
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),0,4.0,1.4533891089649662
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),1,6.0,1.624630143091181
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),2,8.0,1.6336273323177024
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),3,10.0,1.5129027462865674
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),4,11.0,1.4223993201288048
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),5,13.0,1.2150349670064418
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),6,15.0,1.028551850478542
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),7,17.0,0.9018827088953311
+GAM20-F2C-EO,warm,Mean curve h=2 d (CV prior strength),8,18.0,0.8597670490609517
+GAM20-F2C-EO,warm,Naive,0,4.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,1,6.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,2,8.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,3,10.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,4,11.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,5,13.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,6,15.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,7,17.0,1.7979900189786908
+GAM20-F2C-EO,warm,Naive,8,18.0,1.7979900189786908
+MA16-F1-MG1,cold,Gwanpua v2,0,0.0,-0.06466443428389983
+MA16-F1-MG1,cold,Gwanpua v2,1,1.0,0.0931791786084252
+MA16-F1-MG1,cold,Gwanpua v2,2,2.0,0.36028253214241956
+MA16-F1-MG1,cold,Gwanpua v2,3,3.0,0.6485642868611484
+MA16-F1-MG1,cold,Gwanpua v2,4,4.0,0.9284143596565447
+MA16-F1-MG1,cold,Gwanpua v2,5,5.0,1.1837216303689573
+MA16-F1-MG1,cold,Gwanpua v2,6,6.0,1.403245586620758
+MA16-F1-MG1,cold,Gwanpua v2,7,7.0,1.5781642883498355
+MA16-F1-MG1,cold,Gwanpua v2,8,8.0,1.7011441034746735
+MA16-F1-MG1,cold,Gwanpua v2,9,9.0,1.7664599343583594
+MA16-F1-MG1,cold,Gwanpua v2,10,10.0,1.770687904361028
+MA16-F1-MG1,cold,Gwanpua v2,11,11.0,1.7134183342632774
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",0,0.0,0.17746278462152668
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",1,1.0,0.4498466448375494
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",2,2.0,0.9741891705171606
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",3,3.0,1.3303871116941923
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",4,4.0,1.5664890979949635
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",5,5.0,1.7116908572805871
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",6,6.0,1.7621342739873957
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",7,7.0,1.7209223772060689
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",8,8.0,1.6270144533653377
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",9,9.0,1.530877813917156
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",10,10.0,1.465640940729972
+MA16-F1-MG1,cold,"Mean curve, functional (flat ends)",11,11.0,1.4376213434355294
+MA16-F1-MG1,cold,Mean curve (h=2 d),0,0.0,0.9378701806268153
+MA16-F1-MG1,cold,Mean curve (h=2 d),1,1.0,1.053928615732577
+MA16-F1-MG1,cold,Mean curve (h=2 d),2,2.0,1.176471162445049
+MA16-F1-MG1,cold,Mean curve (h=2 d),3,3.0,1.3031825936167085
+MA16-F1-MG1,cold,Mean curve (h=2 d),4,4.0,1.4260464247847915
+MA16-F1-MG1,cold,Mean curve (h=2 d),5,5.0,1.530449173567153
+MA16-F1-MG1,cold,Mean curve (h=2 d),6,6.0,1.6004586974447488
+MA16-F1-MG1,cold,Mean curve (h=2 d),7,7.0,1.6275629830953868
+MA16-F1-MG1,cold,Mean curve (h=2 d),8,8.0,1.6138134767933088
+MA16-F1-MG1,cold,Mean curve (h=2 d),9,9.0,1.5672361442898368
+MA16-F1-MG1,cold,Mean curve (h=2 d),10,10.0,1.4959775459255626
+MA16-F1-MG1,cold,Mean curve (h=2 d),11,11.0,1.4064162605922852
+MA16-F1-MG1,cold,Template (hand-set prior),0,0.0,-1.9429520888999101
+MA16-F1-MG1,cold,Template (hand-set prior),1,1.0,-1.2061312757657237
+MA16-F1-MG1,cold,Template (hand-set prior),2,2.0,-0.25796858704743375
+MA16-F1-MG1,cold,Template (hand-set prior),3,3.0,0.5684384608215144
+MA16-F1-MG1,cold,Template (hand-set prior),4,4.0,1.1414816425067102
+MA16-F1-MG1,cold,Template (hand-set prior),5,5.0,1.4267644369666677
+MA16-F1-MG1,cold,Template (hand-set prior),6,6.0,1.4863947591534328
+MA16-F1-MG1,cold,Template (hand-set prior),7,7.0,1.4708346019882352
+MA16-F1-MG1,cold,Template (hand-set prior),8,8.0,1.4347458628419976
+MA16-F1-MG1,cold,Template (hand-set prior),9,9.0,1.381158030417932
+MA16-F1-MG1,cold,Template (hand-set prior),10,10.0,1.3101550650299958
+MA16-F1-MG1,cold,Template (hand-set prior),11,11.0,1.2218609321976088
+MA16-F1-MG1,cold,Naive,0,0.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,1,1.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,2,2.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,3,3.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,4,4.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,5,5.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,6,6.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,7,7.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,8,8.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,9,9.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,10,10.0,1.2106685080688369
+MA16-F1-MG1,cold,Naive,11,11.0,1.2106685080688369
+MA16-F1-MG1,warm,Gwanpua v2,0,0.0,-1.865688830497868
+MA16-F1-MG1,warm,Gwanpua v2,1,1.0,-1.8516373043305243
+MA16-F1-MG1,warm,Gwanpua v2,2,2.0,-1.8102447191631033
+MA16-F1-MG1,warm,Gwanpua v2,3,3.0,-1.739228739898039
+MA16-F1-MG1,warm,Gwanpua v2,4,4.0,-1.6331355470789923
+MA16-F1-MG1,warm,Gwanpua v2,5,5.0,-1.485282898660326
+MA16-F1-MG1,warm,Gwanpua v2,6,6.0,-1.2908934392116675
+MA16-F1-MG1,warm,Gwanpua v2,7,7.0,-1.0508545406593417
+MA16-F1-MG1,warm,Gwanpua v2,8,8.0,-0.7731439389918271
+MA16-F1-MG1,warm,Gwanpua v2,9,9.0,-0.4700772296891181
+MA16-F1-MG1,warm,Gwanpua v2,10,10.0,-0.15446693597986327
+MA16-F1-MG1,warm,Gwanpua v2,11,11.0,0.161778876469054
+MA16-F1-MG1,warm,Template (CV prior strength),0,0.0,-2.260341122132252
+MA16-F1-MG1,warm,Template (CV prior strength),1,1.0,-2.046111360119518
+MA16-F1-MG1,warm,Template (CV prior strength),2,2.0,-1.3936471575977805
+MA16-F1-MG1,warm,Template (CV prior strength),3,3.0,-0.43300523492066945
+MA16-F1-MG1,warm,Template (CV prior strength),4,4.0,0.4637615211566436
+MA16-F1-MG1,warm,Template (CV prior strength),5,5.0,1.1238036543294219
+MA16-F1-MG1,warm,Template (CV prior strength),6,6.0,1.498186774397927
+MA16-F1-MG1,warm,Template (CV prior strength),7,7.0,1.6143658323018073
+MA16-F1-MG1,warm,Template (CV prior strength),8,8.0,1.612923014539554
+MA16-F1-MG1,warm,Template (CV prior strength),9,9.0,1.5821411912769134
+MA16-F1-MG1,warm,Template (CV prior strength),10,10.0,1.5337032224340403
+MA16-F1-MG1,warm,Template (CV prior strength),11,11.0,1.4677538321491996
+MA16-F1-MG1,warm,Template (hand-set prior),0,0.0,-2.2932685879329218
+MA16-F1-MG1,warm,Template (hand-set prior),1,1.0,-2.227472157715443
+MA16-F1-MG1,warm,Template (hand-set prior),2,2.0,-1.9024730069778797
+MA16-F1-MG1,warm,Template (hand-set prior),3,3.0,-1.1204559571813903
+MA16-F1-MG1,warm,Template (hand-set prior),4,4.0,-0.15259865170816428
+MA16-F1-MG1,warm,Template (hand-set prior),5,5.0,0.6794912082253997
+MA16-F1-MG1,warm,Template (hand-set prior),6,6.0,1.2539668791641727
+MA16-F1-MG1,warm,Template (hand-set prior),7,7.0,1.542000675648878
+MA16-F1-MG1,warm,Template (hand-set prior),8,8.0,1.6118576520735128
+MA16-F1-MG1,warm,Template (hand-set prior),9,9.0,1.5993859161961572
+MA16-F1-MG1,warm,Template (hand-set prior),10,10.0,1.5631607046019842
+MA16-F1-MG1,warm,Template (hand-set prior),11,11.0,1.509373794618665
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),0,0.0,0.5708753474312512
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),1,1.0,0.6806662634051082
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),2,2.0,0.7965126818863139
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),3,3.0,0.918819044425065
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),4,4.0,1.0452824581756677
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),5,5.0,1.1679658511802193
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),6,6.0,1.2725191013972283
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),7,7.0,1.3433659302736478
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),8,8.0,1.3720206953931373
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),9,9.0,1.3601015410563457
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),10,10.0,1.3151484313410031
+MA16-F1-MG1,warm,Mean curve h=2 d (CV prior strength),11,11.0,1.2451494966549472
+MA16-F1-MG1,warm,Naive,0,0.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,1,1.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,2,2.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,3,3.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,4,4.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,5,5.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,6,6.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,7,7.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,8,8.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,9,9.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,10,10.0,-2.282782465697865
+MA16-F1-MG1,warm,Naive,11,11.0,-2.282782465697865
+MA16-AF1-MG2,cold,Gwanpua v2,0,0.0,0.4698338750688294
+MA16-AF1-MG2,cold,Gwanpua v2,1,1.0,0.6553540321252338
+MA16-AF1-MG2,cold,Gwanpua v2,2,2.0,0.921392277736856
+MA16-AF1-MG2,cold,Gwanpua v2,3,3.0,1.175449616655728
+MA16-AF1-MG2,cold,Gwanpua v2,4,4.0,1.396996436808599
+MA16-AF1-MG2,cold,Gwanpua v2,5,5.0,1.5747140766850498
+MA16-AF1-MG2,cold,Gwanpua v2,6,6.0,1.7001237448757607
+MA16-AF1-MG2,cold,Gwanpua v2,7,7.0,1.7671969689297753
+MA16-AF1-MG2,cold,Gwanpua v2,8,8.0,1.7727141043579746
+MA16-AF1-MG2,cold,Gwanpua v2,9,9.0,1.7165960103779165
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",0,0.0,0.17746278462152668
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",1,1.0,0.4498466448375494
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",2,2.0,0.9741891705171606
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",3,3.0,1.3303871116941923
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",4,4.0,1.5664890979949635
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",5,5.0,1.7116908572805871
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",6,6.0,1.7621342739873957
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",7,7.0,1.7209223772060689
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",8,8.0,1.6270144533653377
+MA16-AF1-MG2,cold,"Mean curve, functional (flat ends)",9,9.0,1.5308778139171555
+MA16-AF1-MG2,cold,Mean curve (h=2 d),0,0.0,0.9378701806268153
+MA16-AF1-MG2,cold,Mean curve (h=2 d),1,1.0,1.053928615732577
+MA16-AF1-MG2,cold,Mean curve (h=2 d),2,2.0,1.176471162445049
+MA16-AF1-MG2,cold,Mean curve (h=2 d),3,3.0,1.3031825936167085
+MA16-AF1-MG2,cold,Mean curve (h=2 d),4,4.0,1.4260464247847915
+MA16-AF1-MG2,cold,Mean curve (h=2 d),5,5.0,1.530449173567153
+MA16-AF1-MG2,cold,Mean curve (h=2 d),6,6.0,1.6004586974447488
+MA16-AF1-MG2,cold,Mean curve (h=2 d),7,7.0,1.6275629830953868
+MA16-AF1-MG2,cold,Mean curve (h=2 d),8,8.0,1.6138134767933088
+MA16-AF1-MG2,cold,Mean curve (h=2 d),9,9.0,1.5672361442898366
+MA16-AF1-MG2,cold,Template (hand-set prior),0,0.0,-0.3201772156020103
+MA16-AF1-MG2,cold,Template (hand-set prior),1,1.0,0.6613478033532566
+MA16-AF1-MG2,cold,Template (hand-set prior),2,2.0,1.4015073799238302
+MA16-AF1-MG2,cold,Template (hand-set prior),3,3.0,1.8522619640200861
+MA16-AF1-MG2,cold,Template (hand-set prior),4,4.0,2.0113793753336227
+MA16-AF1-MG2,cold,Template (hand-set prior),5,5.0,2.013222337260184
+MA16-AF1-MG2,cold,Template (hand-set prior),6,6.0,1.9864627296775639
+MA16-AF1-MG2,cold,Template (hand-set prior),7,7.0,1.9419812971351653
+MA16-AF1-MG2,cold,Template (hand-set prior),8,8.0,1.8798165957359594
+MA16-AF1-MG2,cold,Template (hand-set prior),9,9.0,1.800027670926849
+MA16-AF1-MG2,cold,Naive,0,0.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,1,1.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,2,2.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,3,3.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,4,4.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,5,5.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,6,6.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,7,7.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,8,8.0,1.2106685080688369
+MA16-AF1-MG2,cold,Naive,9,9.0,1.2106685080688369
+MA16-AF1-MG2,warm,Gwanpua v2,0,0.0,0.06684874451185994
+MA16-AF1-MG2,warm,Gwanpua v2,1,1.0,0.269995117371526
+MA16-AF1-MG2,warm,Gwanpua v2,2,2.0,0.5915320517659997
+MA16-AF1-MG2,warm,Gwanpua v2,3,3.0,0.9095614077745908
+MA16-AF1-MG2,warm,Gwanpua v2,4,4.0,1.2038140048153487
+MA16-AF1-MG2,warm,Gwanpua v2,5,5.0,1.461532840570736
+MA16-AF1-MG2,warm,Gwanpua v2,6,6.0,1.66918986407861
+MA16-AF1-MG2,warm,Gwanpua v2,7,7.0,1.8136604861217682
+MA16-AF1-MG2,warm,Gwanpua v2,8,8.0,1.884716809823376
+MA16-AF1-MG2,warm,Gwanpua v2,9,9.0,1.8775241768955189
+MA16-AF1-MG2,warm,Template (CV prior strength),0,0.0,-0.4322442069164771
+MA16-AF1-MG2,warm,Template (CV prior strength),1,1.0,0.5130314087017857
+MA16-AF1-MG2,warm,Template (CV prior strength),2,2.0,1.2239285071633026
+MA16-AF1-MG2,warm,Template (CV prior strength),3,3.0,1.6479113326114438
+MA16-AF1-MG2,warm,Template (CV prior strength),4,4.0,1.7827573853980496
+MA16-AF1-MG2,warm,Template (CV prior strength),5,5.0,1.7776276798965176
+MA16-AF1-MG2,warm,Template (CV prior strength),6,6.0,1.7495023103057652
+MA16-AF1-MG2,warm,Template (CV prior strength),7,7.0,1.703728480709216
+MA16-AF1-MG2,warm,Template (CV prior strength),8,8.0,1.640356207750129
+MA16-AF1-MG2,warm,Template (CV prior strength),9,9.0,1.5594615577940922
+MA16-AF1-MG2,warm,Template (hand-set prior),0,0.0,-0.5117474349093744
+MA16-AF1-MG2,warm,Template (hand-set prior),1,1.0,0.6734356092639844
+MA16-AF1-MG2,warm,Template (hand-set prior),2,2.0,1.6479147969124366
+MA16-AF1-MG2,warm,Template (hand-set prior),3,3.0,2.33718503195706
+MA16-AF1-MG2,warm,Template (hand-set prior),4,4.0,2.7247858651248595
+MA16-AF1-MG2,warm,Template (hand-set prior),5,5.0,2.8343167801018323
+MA16-AF1-MG2,warm,Template (hand-set prior),6,6.0,2.8265008467355544
+MA16-AF1-MG2,warm,Template (hand-set prior),7,7.0,2.7955233806416397
+MA16-AF1-MG2,warm,Template (hand-set prior),8,8.0,2.746677355359443
+MA16-AF1-MG2,warm,Template (hand-set prior),9,9.0,2.6799820908526106
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),0,0.0,0.8378011523096577
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),1,1.0,0.9520597896552476
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),2,2.0,1.072844323645555
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),3,3.0,1.1988643232748273
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),4,4.0,1.3239304316932206
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),5,5.0,1.4350494854149813
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),6,6.0,1.515864578723718
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),7,7.0,1.5551982778103504
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),8,8.0,1.5523556336965583
+MA16-AF1-MG2,warm,Mean curve h=2 d (CV prior strength),9,9.0,1.5142669116027125
+MA16-AF1-MG2,warm,Naive,0,0.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,1,1.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,2,2.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,3,3.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,4,4.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,5,5.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,6,6.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,7,7.0,0.6331317481499587
+MA16-AF1-MG2,warm,Naive,8,8.0,0.6331317481499588
+MA16-AF1-MG2,warm,Naive,9,9.0,0.6331317481499588
+MA16-AF1-MG3,cold,Gwanpua v2,0,0.0,0.4698338750688294
+MA16-AF1-MG3,cold,Gwanpua v2,1,1.0,0.6553540321252338
+MA16-AF1-MG3,cold,Gwanpua v2,2,2.0,0.921392277736856
+MA16-AF1-MG3,cold,Gwanpua v2,3,3.0,1.175449616655728
+MA16-AF1-MG3,cold,Gwanpua v2,4,4.0,1.396996436808599
+MA16-AF1-MG3,cold,Gwanpua v2,5,5.0,1.5747140766850498
+MA16-AF1-MG3,cold,Gwanpua v2,6,6.0,1.7001237448757607
+MA16-AF1-MG3,cold,Gwanpua v2,7,7.0,1.7671969689297753
+MA16-AF1-MG3,cold,Gwanpua v2,8,8.0,1.7727141043579746
+MA16-AF1-MG3,cold,Gwanpua v2,9,9.0,1.7165960103779165
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",0,0.0,0.17746278462152668
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",1,1.0,0.4498466448375494
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",2,2.0,0.9741891705171606
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",3,3.0,1.3303871116941923
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",4,4.0,1.5664890979949635
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",5,5.0,1.7116908572805871
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",6,6.0,1.7621342739873957
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",7,7.0,1.7209223772060689
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",8,8.0,1.6270144533653377
+MA16-AF1-MG3,cold,"Mean curve, functional (flat ends)",9,9.0,1.5308778139171555
+MA16-AF1-MG3,cold,Mean curve (h=2 d),0,0.0,0.9378701806268153
+MA16-AF1-MG3,cold,Mean curve (h=2 d),1,1.0,1.053928615732577
+MA16-AF1-MG3,cold,Mean curve (h=2 d),2,2.0,1.176471162445049
+MA16-AF1-MG3,cold,Mean curve (h=2 d),3,3.0,1.3031825936167085
+MA16-AF1-MG3,cold,Mean curve (h=2 d),4,4.0,1.4260464247847915
+MA16-AF1-MG3,cold,Mean curve (h=2 d),5,5.0,1.530449173567153
+MA16-AF1-MG3,cold,Mean curve (h=2 d),6,6.0,1.6004586974447488
+MA16-AF1-MG3,cold,Mean curve (h=2 d),7,7.0,1.6275629830953868
+MA16-AF1-MG3,cold,Mean curve (h=2 d),8,8.0,1.6138134767933088
+MA16-AF1-MG3,cold,Mean curve (h=2 d),9,9.0,1.5672361442898366
+MA16-AF1-MG3,cold,Template (hand-set prior),0,0.0,-0.3201772156020103
+MA16-AF1-MG3,cold,Template (hand-set prior),1,1.0,0.6613478033532566
+MA16-AF1-MG3,cold,Template (hand-set prior),2,2.0,1.4015073799238302
+MA16-AF1-MG3,cold,Template (hand-set prior),3,3.0,1.8522619640200861
+MA16-AF1-MG3,cold,Template (hand-set prior),4,4.0,2.0113793753336227
+MA16-AF1-MG3,cold,Template (hand-set prior),5,5.0,2.013222337260184
+MA16-AF1-MG3,cold,Template (hand-set prior),6,6.0,1.9864627296775639
+MA16-AF1-MG3,cold,Template (hand-set prior),7,7.0,1.9419812971351653
+MA16-AF1-MG3,cold,Template (hand-set prior),8,8.0,1.8798165957359594
+MA16-AF1-MG3,cold,Template (hand-set prior),9,9.0,1.800027670926849
+MA16-AF1-MG3,cold,Naive,0,0.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,1,1.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,2,2.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,3,3.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,4,4.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,5,5.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,6,6.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,7,7.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,8,8.0,1.2106685080688369
+MA16-AF1-MG3,cold,Naive,9,9.0,1.2106685080688369
+MA16-AF1-MG3,warm,Gwanpua v2,0,0.0,0.40686860699401434
+MA16-AF1-MG3,warm,Gwanpua v2,1,1.0,0.6312171711426017
+MA16-AF1-MG3,warm,Gwanpua v2,2,2.0,0.9480210772178073
+MA16-AF1-MG3,warm,Gwanpua v2,3,3.0,1.2456587616605441
+MA16-AF1-MG3,warm,Gwanpua v2,4,4.0,1.5080607938771933
+MA16-AF1-MG3,warm,Gwanpua v2,5,5.0,1.7217813406957625
+MA16-AF1-MG3,warm,Gwanpua v2,6,6.0,1.8734988951904152
+MA16-AF1-MG3,warm,Gwanpua v2,7,7.0,1.9523658452339723
+MA16-AF1-MG3,warm,Gwanpua v2,8,8.0,1.952660284150906
+MA16-AF1-MG3,warm,Gwanpua v2,9,9.0,1.8752737878400372
+MA16-AF1-MG3,warm,Template (CV prior strength),0,0.0,-0.031294529347298455
+MA16-AF1-MG3,warm,Template (CV prior strength),1,1.0,0.832946401518487
+MA16-AF1-MG3,warm,Template (CV prior strength),2,2.0,1.433143023183568
+MA16-AF1-MG3,warm,Template (CV prior strength),3,3.0,1.7388946114367214
+MA16-AF1-MG3,warm,Template (CV prior strength),4,4.0,1.7885303325449218
+MA16-AF1-MG3,warm,Template (CV prior strength),5,5.0,1.771259137215761
+MA16-AF1-MG3,warm,Template (CV prior strength),6,6.0,1.7361283455282952
+MA16-AF1-MG3,warm,Template (CV prior strength),7,7.0,1.6833648690455263
+MA16-AF1-MG3,warm,Template (CV prior strength),8,8.0,1.6130279273049297
+MA16-AF1-MG3,warm,Template (CV prior strength),9,9.0,1.525205376302986
+MA16-AF1-MG3,warm,Template (hand-set prior),0,0.0,-0.09875657301959072
+MA16-AF1-MG3,warm,Template (hand-set prior),1,1.0,0.9966297448512581
+MA16-AF1-MG3,warm,Template (hand-set prior),2,2.0,1.8415967235234714
+MA16-AF1-MG3,warm,Template (hand-set prior),3,3.0,2.3930447216856496
+MA16-AF1-MG3,warm,Template (hand-set prior),4,4.0,2.6427603350951134
+MA16-AF1-MG3,warm,Template (hand-set prior),5,5.0,2.6731384509363414
+MA16-AF1-MG3,warm,Template (hand-set prior),6,6.0,2.6521143010056165
+MA16-AF1-MG3,warm,Template (hand-set prior),7,7.0,2.6130203371615113
+MA16-AF1-MG3,warm,Template (hand-set prior),8,8.0,2.5560890226190116
+MA16-AF1-MG3,warm,Template (hand-set prior),9,9.0,2.481348071479377
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),0,0.0,0.8803064836126255
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),1,1.0,0.9953306160476789
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),2,2.0,1.1168832594627478
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),3,3.0,1.243263736301685
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),4,4.0,1.3675185597169834
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),5,5.0,1.4759224541943121
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),6,6.0,1.5522099650455048
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),7,7.0,1.5862946628235695
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),8,8.0,1.5786941397485261
+MA16-AF1-MG3,warm,Mean curve h=2 d (CV prior strength),9,9.0,1.5368734479271107
+MA16-AF1-MG3,warm,Naive,0,0.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,1,1.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,2,2.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,3,3.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,4,4.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,5,5.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,6,6.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,7,7.0,0.8683601981166049
+MA16-AF1-MG3,warm,Naive,8,8.0,0.8683601981166048
+MA16-AF1-MG3,warm,Naive,9,9.0,0.8683601981166048
+ITO21-F3C-WT,cold,Gwanpua v2,0,1.0,0.9425417656580766
+ITO21-F3C-WT,cold,Gwanpua v2,1,2.0,1.1701180770609159
+ITO21-F3C-WT,cold,Gwanpua v2,2,3.0,1.3697097372229108
+ITO21-F3C-WT,cold,Gwanpua v2,3,4.0,1.5270386432644474
+ITO21-F3C-WT,cold,Gwanpua v2,4,5.0,1.6363143432668927
+ITO21-F3C-WT,cold,Gwanpua v2,5,6.0,1.693203203469374
+ITO21-F3C-WT,cold,Gwanpua v2,6,7.0,1.6943707132273302
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",0,1.0,0.4498466448375494
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",1,2.0,0.9741891705171606
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",2,3.0,1.3303871116941923
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",3,4.0,1.5664890979949635
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",4,5.0,1.7116908572805876
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",5,6.0,1.7621342739873955
+ITO21-F3C-WT,cold,"Mean curve, functional (flat ends)",6,7.0,1.7209223772060684
+ITO21-F3C-WT,cold,Mean curve (h=2 d),0,1.0,1.053928615732577
+ITO21-F3C-WT,cold,Mean curve (h=2 d),1,2.0,1.176471162445049
+ITO21-F3C-WT,cold,Mean curve (h=2 d),2,3.0,1.3031825936167085
+ITO21-F3C-WT,cold,Mean curve (h=2 d),3,4.0,1.4260464247847915
+ITO21-F3C-WT,cold,Mean curve (h=2 d),4,5.0,1.5304491735671535
+ITO21-F3C-WT,cold,Mean curve (h=2 d),5,6.0,1.6004586974447488
+ITO21-F3C-WT,cold,Mean curve (h=2 d),6,7.0,1.6275629830953866
+ITO21-F3C-WT,cold,Template (hand-set prior),0,1.0,0.2757736590487256
+ITO21-F3C-WT,cold,Template (hand-set prior),1,2.0,1.0179185571854903
+ITO21-F3C-WT,cold,Template (hand-set prior),2,3.0,1.4800217368886164
+ITO21-F3C-WT,cold,Template (hand-set prior),3,4.0,1.651858982751865
+ITO21-F3C-WT,cold,Template (hand-set prior),4,5.0,1.657351013874549
+ITO21-F3C-WT,cold,Template (hand-set prior),5,6.0,1.6316719520996408
+ITO21-F3C-WT,cold,Template (hand-set prior),6,7.0,1.588380632538988
+ITO21-F3C-WT,cold,Naive,0,1.0,1.2106685080688369
+ITO21-F3C-WT,cold,Naive,1,2.0,1.2106685080688369
+ITO21-F3C-WT,cold,Naive,2,3.0,1.2106685080688369
+ITO21-F3C-WT,cold,Naive,3,4.0,1.2106685080688369
+ITO21-F3C-WT,cold,Naive,4,5.0,1.2106685080688369
+ITO21-F3C-WT,cold,Naive,5,6.0,1.2106685080688369
+ITO21-F3C-WT,cold,Naive,6,7.0,1.2106685080688369
+ITO21-F3C-WT,warm,Gwanpua v2,0,1.0,0.0233833405354301
+ITO21-F3C-WT,warm,Gwanpua v2,1,2.0,0.3377753890541068
+ITO21-F3C-WT,warm,Gwanpua v2,2,3.0,0.6686707332599855
+ITO21-F3C-WT,warm,Gwanpua v2,3,4.0,0.9872173065558282
+ITO21-F3C-WT,warm,Gwanpua v2,4,5.0,1.2810320947761238
+ITO21-F3C-WT,warm,Gwanpua v2,5,6.0,1.5377461401956236
+ITO21-F3C-WT,warm,Gwanpua v2,6,7.0,1.7438857109363177
+ITO21-F3C-WT,warm,Template (CV prior strength),0,1.0,-0.26679343161843333
+ITO21-F3C-WT,warm,Template (CV prior strength),1,2.0,0.6067693376193178
+ITO21-F3C-WT,warm,Template (CV prior strength),2,3.0,1.229573244445481
+ITO21-F3C-WT,warm,Template (CV prior strength),3,4.0,1.5619253147732544
+ITO21-F3C-WT,warm,Template (CV prior strength),4,5.0,1.6301118898335532
+ITO21-F3C-WT,warm,Template (CV prior strength),5,6.0,1.6151682151756959
+ITO21-F3C-WT,warm,Template (CV prior strength),6,7.0,1.5817860639870265
+ITO21-F3C-WT,warm,Template (hand-set prior),0,1.0,-0.239563695516945
+ITO21-F3C-WT,warm,Template (hand-set prior),1,2.0,0.5574115849103347
+ITO21-F3C-WT,warm,Template (hand-set prior),2,3.0,1.0979734333757691
+ITO21-F3C-WT,warm,Template (hand-set prior),3,4.0,1.3495023595291913
+ITO21-F3C-WT,warm,Template (hand-set prior),4,5.0,1.3836508517392316
+ITO21-F3C-WT,warm,Template (hand-set prior),5,6.0,1.3636063722229095
+ITO21-F3C-WT,warm,Template (hand-set prior),6,7.0,1.3257260308855698
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),0,1.0,0.9406421931832523
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),1,2.0,1.0611089913096028
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),2,3.0,1.1869655585339292
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),3,4.0,1.3123362166893362
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),4,5.0,1.4245411924027134
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),5,6.0,1.5071992207511984
+ITO21-F3C-WT,warm,Mean curve h=2 d (CV prior strength),6,7.0,1.5486808720580352
+ITO21-F3C-WT,warm,Naive,0,1.0,0.1988508587451653
+ITO21-F3C-WT,warm,Naive,1,2.0,0.1988508587451653
+ITO21-F3C-WT,warm,Naive,2,3.0,0.1988508587451653
+ITO21-F3C-WT,warm,Naive,3,4.0,0.1988508587451653
+ITO21-F3C-WT,warm,Naive,4,5.0,0.19885085874516534
+ITO21-F3C-WT,warm,Naive,5,6.0,0.19885085874516534
+ITO21-F3C-WT,warm,Naive,6,7.0,0.19885085874516534
+CAN09-T1-MGH,cold,Gwanpua v2,0,1.0,0.09317917860842523
+CAN09-T1-MGH,cold,Gwanpua v2,1,2.0,0.36028253214241956
+CAN09-T1-MGH,cold,Gwanpua v2,2,3.0,0.6485642868611485
+CAN09-T1-MGH,cold,"Mean curve, functional (flat ends)",0,1.0,0.4498466448375493
+CAN09-T1-MGH,cold,"Mean curve, functional (flat ends)",1,2.0,0.9741891705171607
+CAN09-T1-MGH,cold,"Mean curve, functional (flat ends)",2,3.0,1.3303871116941923
+CAN09-T1-MGH,cold,Mean curve (h=2 d),0,1.0,1.053928615732577
+CAN09-T1-MGH,cold,Mean curve (h=2 d),1,2.0,1.1764711624450488
+CAN09-T1-MGH,cold,Mean curve (h=2 d),2,3.0,1.3031825936167085
+CAN09-T1-MGH,cold,Template (hand-set prior),0,1.0,-1.2061312757657237
+CAN09-T1-MGH,cold,Template (hand-set prior),1,2.0,-0.2579685870474337
+CAN09-T1-MGH,cold,Template (hand-set prior),2,3.0,0.5684384608215144
+CAN09-T1-MGH,cold,Naive,0,1.0,1.2106685080688366
+CAN09-T1-MGH,cold,Naive,1,2.0,1.2106685080688366
+CAN09-T1-MGH,cold,Naive,2,3.0,1.2106685080688366
+CAN09-T1-MGH,warm,Gwanpua v2,0,1.0,0.054763248763822096
+CAN09-T1-MGH,warm,Gwanpua v2,1,2.0,0.3693381237782538
+CAN09-T1-MGH,warm,Gwanpua v2,2,3.0,0.702470688871834
+CAN09-T1-MGH,warm,Template (CV prior strength),0,1.0,-0.19204960668345386
+CAN09-T1-MGH,warm,Template (CV prior strength),1,2.0,0.6618037022088193
+CAN09-T1-MGH,warm,Template (CV prior strength),2,3.0,1.2594003471759143
+CAN09-T1-MGH,warm,Template (hand-set prior),0,1.0,-0.1356302417697353
+CAN09-T1-MGH,warm,Template (hand-set prior),1,2.0,0.5833109601935174
+CAN09-T1-MGH,warm,Template (hand-set prior),2,3.0,1.0368619129093177
+CAN09-T1-MGH,warm,Mean curve h=2 d (CV prior strength),0,1.0,0.9472365003796304
+CAN09-T1-MGH,warm,Mean curve h=2 d (CV prior strength),1,2.0,1.0678238349173443
+CAN09-T1-MGH,warm,Mean curve h=2 d (CV prior strength),2,3.0,1.1937468761899503
+CAN09-T1-MGH,warm,Naive,0,1.0,0.23507212217948356
+CAN09-T1-MGH,warm,Naive,1,2.0,0.23507212217948356
+CAN09-T1-MGH,warm,Naive,2,3.0,0.23507212217948356
+CAN09-T1-RRH,cold,Gwanpua v2,0,1.0,0.9425417656580766
+CAN09-T1-RRH,cold,Gwanpua v2,1,2.0,1.170118077060916
+CAN09-T1-RRH,cold,Gwanpua v2,2,3.0,1.3697097372229108
+CAN09-T1-RRH,cold,"Mean curve, functional (flat ends)",0,1.0,0.4498466448375493
+CAN09-T1-RRH,cold,"Mean curve, functional (flat ends)",1,2.0,0.9741891705171607
+CAN09-T1-RRH,cold,"Mean curve, functional (flat ends)",2,3.0,1.3303871116941923
+CAN09-T1-RRH,cold,Mean curve (h=2 d),0,1.0,1.053928615732577
+CAN09-T1-RRH,cold,Mean curve (h=2 d),1,2.0,1.1764711624450488
+CAN09-T1-RRH,cold,Mean curve (h=2 d),2,3.0,1.3031825936167085
+CAN09-T1-RRH,cold,Template (hand-set prior),0,1.0,0.2757736590487256
+CAN09-T1-RRH,cold,Template (hand-set prior),1,2.0,1.01791855718549
+CAN09-T1-RRH,cold,Template (hand-set prior),2,3.0,1.4800217368886164
+CAN09-T1-RRH,cold,Naive,0,1.0,1.2106685080688366
+CAN09-T1-RRH,cold,Naive,1,2.0,1.2106685080688366
+CAN09-T1-RRH,cold,Naive,2,3.0,1.2106685080688366
+CAN09-T1-RRH,warm,Gwanpua v2,0,1.0,2.2720465586830123
+CAN09-T1-RRH,warm,Gwanpua v2,1,2.0,2.4380211978794986
+CAN09-T1-RRH,warm,Gwanpua v2,2,3.0,2.5326796619943712
+CAN09-T1-RRH,warm,Template (CV prior strength),0,1.0,2.1010582432880156
+CAN09-T1-RRH,warm,Template (CV prior strength),1,2.0,2.165791697365294
+CAN09-T1-RRH,warm,Template (CV prior strength),2,3.0,2.150731077529662
+CAN09-T1-RRH,warm,Template (hand-set prior),0,1.0,2.4679980364366108
+CAN09-T1-RRH,warm,Template (hand-set prior),1,2.0,2.4648847810791388
+CAN09-T1-RRH,warm,Template (hand-set prior),2,3.0,2.4407559817612565
+CAN09-T1-RRH,warm,Mean curve h=2 d (CV prior strength),0,1.0,1.2198310461318393
+CAN09-T1-RRH,warm,Mean curve h=2 d (CV prior strength),1,2.0,1.3450312562165427
+CAN09-T1-RRH,warm,Mean curve h=2 d (CV prior strength),2,3.0,1.4714547663611643
+CAN09-T1-RRH,warm,Naive,0,1.0,2.5091926756681553
+CAN09-T1-RRH,warm,Naive,1,2.0,2.5091926756681553
+CAN09-T1-RRH,warm,Naive,2,3.0,2.5091926756681553

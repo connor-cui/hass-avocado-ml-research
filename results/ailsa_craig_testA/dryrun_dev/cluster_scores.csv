@@ -1,0 +1,91 @@
+Set,Task,Cluster,Model,Primary score,Series
+4-lab (primary),cold,dev:CAN09,Gwanpua v2,0.20029104410376591,2
+4-lab (primary),cold,dev:CAN09,Mean curve (h=2 d),0.24807566906812864,2
+4-lab (primary),cold,dev:CAN09,"Mean curve, functional (flat ends)",0.26412426604322164,2
+4-lab (primary),cold,dev:CAN09,Naive,0.2500902906640003,2
+4-lab (primary),cold,dev:CAN09,Template (hand-set prior),0.4050694433145597,2
+4-lab (primary),cold,dev:GAM20,Gwanpua v2,0.7649632415737416,3
+4-lab (primary),cold,dev:GAM20,Mean curve (h=2 d),0.35251516051378023,3
+4-lab (primary),cold,dev:GAM20,"Mean curve, functional (flat ends)",0.40447503158912274,3
+4-lab (primary),cold,dev:GAM20,Naive,0.468615818441489,3
+4-lab (primary),cold,dev:GAM20,Template (hand-set prior),0.42521572799603646,3
+4-lab (primary),cold,dev:MA16,Gwanpua v2,0.6609566615222855,3
+4-lab (primary),cold,dev:MA16,Mean curve (h=2 d),0.863213218953876,3
+4-lab (primary),cold,dev:MA16,"Mean curve, functional (flat ends)",0.6735505655871866,3
+4-lab (primary),cold,dev:MA16,Naive,1.0173792796334684,3
+4-lab (primary),cold,dev:MA16,Template (hand-set prior),0.3647902954517459,3
+4-lab (primary),cold,dev:SAL07,Gwanpua v2,0.6197186007995064,1
+4-lab (primary),cold,dev:SAL07,Mean curve (h=2 d),0.7425531459230529,1
+4-lab (primary),cold,dev:SAL07,"Mean curve, functional (flat ends)",0.4675820231902918,1
+4-lab (primary),cold,dev:SAL07,Naive,0.9413687247514364,1
+4-lab (primary),cold,dev:SAL07,Template (hand-set prior),0.4717404139193332,1
+4-lab (primary),warm,dev:CAN09,Gwanpua v2,0.1766166657201878,2
+4-lab (primary),warm,dev:CAN09,Mean curve h=2 d (CV prior strength),0.3179109515009731,2
+4-lab (primary),warm,dev:CAN09,Naive,0.41371891876756733,2
+4-lab (primary),warm,dev:CAN09,Template (CV prior strength),0.3005220867881686,2
+4-lab (primary),warm,dev:CAN09,Template (hand-set prior),0.1112044205073837,2
+4-lab (primary),warm,dev:GAM20,Gwanpua v2,1.2390936297184112,3
+4-lab (primary),warm,dev:GAM20,Mean curve h=2 d (CV prior strength),0.31176697141083015,3
+4-lab (primary),warm,dev:GAM20,Naive,0.7729643264199858,3
+4-lab (primary),warm,dev:GAM20,Template (CV prior strength),0.4568816000998413,3
+4-lab (primary),warm,dev:GAM20,Template (hand-set prior),0.6068324482297728,3
+4-lab (primary),warm,dev:MA16,Gwanpua v2,1.0099600142898562,3
+4-lab (primary),warm,dev:MA16,Mean curve h=2 d (CV prior strength),0.6435807549390428,3
+4-lab (primary),warm,dev:MA16,Naive,1.8452632120760344,3
+4-lab (primary),warm,dev:MA16,Template (CV prior strength),0.19821015601002476,3
+4-lab (primary),warm,dev:MA16,Template (hand-set prior),0.6803040983440694,3
+4-lab (primary),warm,dev:SAL07,Gwanpua v2,0.944522082871616,1
+4-lab (primary),warm,dev:SAL07,Mean curve h=2 d (CV prior strength),0.9412339375536478,1
+4-lab (primary),warm,dev:SAL07,Naive,2.208496009726218,1
+4-lab (primary),warm,dev:SAL07,Template (CV prior strength),0.6495540728375799,1
+4-lab (primary),warm,dev:SAL07,Template (hand-set prior),1.9016996136530149,1
+5-lab (sensitivity),cold,dev:CAN09,Gwanpua v2,0.2221178669569979,2
+5-lab (sensitivity),cold,dev:CAN09,Mean curve (h=2 d),0.24803947362308,2
+5-lab (sensitivity),cold,dev:CAN09,"Mean curve, functional (flat ends)",0.25666054760706875,2
+5-lab (sensitivity),cold,dev:CAN09,Naive,0.2500902906640003,2
+5-lab (sensitivity),cold,dev:CAN09,Template (hand-set prior),0.47010068500628005,2
+5-lab (sensitivity),cold,dev:GAM20,Gwanpua v2,0.5693067399225845,3
+5-lab (sensitivity),cold,dev:GAM20,Mean curve (h=2 d),0.3571600567254389,3
+5-lab (sensitivity),cold,dev:GAM20,"Mean curve, functional (flat ends)",0.41157372679623033,3
+5-lab (sensitivity),cold,dev:GAM20,Naive,0.468615818441489,3
+5-lab (sensitivity),cold,dev:GAM20,Template (hand-set prior),0.41657452014347846,3
+5-lab (sensitivity),cold,dev:ITO21,Gwanpua v2,0.3794566702308088,1
+5-lab (sensitivity),cold,dev:ITO21,Mean curve (h=2 d),0.451948943470032,1
+5-lab (sensitivity),cold,dev:ITO21,"Mean curve, functional (flat ends)",0.1958901151741403,1
+5-lab (sensitivity),cold,dev:ITO21,Naive,0.6321761400426387,1
+5-lab (sensitivity),cold,dev:ITO21,Template (hand-set prior),0.1863372710302935,1
+5-lab (sensitivity),cold,dev:MA16,Gwanpua v2,0.6913490989861378,3
+5-lab (sensitivity),cold,dev:MA16,Mean curve (h=2 d),0.8589970255361461,3
+5-lab (sensitivity),cold,dev:MA16,"Mean curve, functional (flat ends)",0.6756889813983135,3
+5-lab (sensitivity),cold,dev:MA16,Naive,1.0173792796334684,3
+5-lab (sensitivity),cold,dev:MA16,Template (hand-set prior),0.37467709240687413,3
+5-lab (sensitivity),cold,dev:SAL07,Gwanpua v2,0.6239375945050079,1
+5-lab (sensitivity),cold,dev:SAL07,Mean curve (h=2 d),0.742946736643431,1
+5-lab (sensitivity),cold,dev:SAL07,"Mean curve, functional (flat ends)",0.4501207998644845,1
+5-lab (sensitivity),cold,dev:SAL07,Naive,0.9413687247514364,1
+5-lab (sensitivity),cold,dev:SAL07,Template (hand-set prior),0.4676408497656299,1
+5-lab (sensitivity),warm,dev:CAN09,Gwanpua v2,0.19176312858450012,2
+5-lab (sensitivity),warm,dev:CAN09,Mean curve h=2 d (CV prior strength),0.5844874128911615,2
+5-lab (sensitivity),warm,dev:CAN09,Naive,0.41371891876756733,2
+5-lab (sensitivity),warm,dev:CAN09,Template (CV prior strength),0.2776759927998945,2
+5-lab (sensitivity),warm,dev:CAN09,Template (hand-set prior),0.1031848788819022,2
+5-lab (sensitivity),warm,dev:GAM20,Gwanpua v2,0.8800937326703862,3
+5-lab (sensitivity),warm,dev:GAM20,Mean curve h=2 d (CV prior strength),0.30260360105519685,3
+5-lab (sensitivity),warm,dev:GAM20,Naive,0.7729643264199858,3
+5-lab (sensitivity),warm,dev:GAM20,Template (CV prior strength),0.4632796504802063,3
+5-lab (sensitivity),warm,dev:GAM20,Template (hand-set prior),0.6209433216775359,3
+5-lab (sensitivity),warm,dev:ITO21,Gwanpua v2,0.3747653614186634,1
+5-lab (sensitivity),warm,dev:ITO21,Mean curve h=2 d (CV prior strength),0.1360785951215434,1
+5-lab (sensitivity),warm,dev:ITO21,Naive,1.2694927118049637,1
+5-lab (sensitivity),warm,dev:ITO21,Template (CV prior strength),0.0856252158086463,1
+5-lab (sensitivity),warm,dev:ITO21,Template (hand-set prior),0.1699446940078702,1
+5-lab (sensitivity),warm,dev:MA16,Gwanpua v2,1.0892224861797144,3
+5-lab (sensitivity),warm,dev:MA16,Mean curve h=2 d (CV prior strength),0.611996485906429,3
+5-lab (sensitivity),warm,dev:MA16,Naive,1.8452632120760344,3
+5-lab (sensitivity),warm,dev:MA16,Template (CV prior strength),0.2231954772788115,3
+5-lab (sensitivity),warm,dev:MA16,Template (hand-set prior),0.6781058503193872,3
+5-lab (sensitivity),warm,dev:SAL07,Gwanpua v2,0.9951771440670664,1
+5-lab (sensitivity),warm,dev:SAL07,Mean curve h=2 d (CV prior strength),0.8048339733653636,1
+5-lab (sensitivity),warm,dev:SAL07,Naive,2.208496009726218,1
+5-lab (sensitivity),warm,dev:SAL07,Template (CV prior strength),0.7039847996991693,1
+5-lab (sensitivity),warm,dev:SAL07,Template (hand-set prior),1.8315738472936252,1
