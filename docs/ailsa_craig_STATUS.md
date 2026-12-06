@@ -54,6 +54,21 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
   synthetic noise omits the digitisation SD (slightly optimistic).
 - Honest headline: not shown to help; with 4-5 labs, gains below about 10-20 % cannot be detected.
 
+## In progress (2026-12-06, afternoon)
+
+| Item | State | Where |
+|---|---|---|
+| Test-A draft: 4-lab set primary everywhere, 5-lab as a labelled sensitivity row, current baselines listed | fixed (08f3056); still a DRAFT until you freeze and hash it | `docs/ailsa_craig_testA_protocol_DRAFT.md` |
+| Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets (d456d70); double critique pending | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
+| Synthetic recovery v3 (noise includes each point's digitisation SD) | running, both sets (~1 h) | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
+| 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | running: full fit, LOLO parent/ripe/tail, stage 5 warm, stage 4/5, effect report | `scripts/ailsa_craig/run_20c_20261206.sh`, `run_20c_20261206.log` |
+
+Fair-prior result so far (warm k = 2, mean per-lab log-RMSE, 4-lab / 5-lab): Gwanpua v2 0.888 / 0.877 (old rule
+0.900 / 0.882); template 0.638 / 0.691 (old 0.464 / 0.389); mean curve 0.751 / 0.704 (old 0.643 / 0.573). Under the
+same rule Gwanpua still loses to the template (better in 1/4 and 1/5 labs). The old hand-set priors helped the
+baselines, not Gwanpua, so the warm bar (template, old CV prior, 0.464) stays and the conclusion is unchanged.
+If a run stopped: re-run only the missing steps of its script (each step logs rc= and commits).
+
 ## How to resume
 
 1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-05 rows).
