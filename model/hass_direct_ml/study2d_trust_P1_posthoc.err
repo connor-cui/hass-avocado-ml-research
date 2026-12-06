@@ -1,0 +1,2 @@
+D:\Connor's_Drive\Codex_Editing\model\hass_direct_ml\study2c_recheck.py:126: RuntimeWarning: invalid value encountered in log
+  lw[ts] = np.minimum(np.log(sm + np.exp(cut)), 0.0)

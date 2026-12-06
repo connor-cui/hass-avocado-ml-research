@@ -1,0 +1,46 @@
+{
+  "note": "POST HOC. Primary verdict in scorecard.json unchanged (no difference shown).",
+  "C1_per_barrel": {
+    "diff_A1_minus_A4": {
+      "GWA18-T01": 0.454,
+      "GWA18-T02": 1.019,
+      "GWA18-T03": 0.16,
+      "GWA18-T04": 0.693,
+      "GWA18-T05": -0.248,
+      "GWA18-T06": -2.313,
+      "GWA18-T08": -0.55,
+      "GWA18-T09": 0.184,
+      "GWA18-T10": 0.396,
+      "GWA18-T11": -0.468
+    },
+    "barrels_A1_better": 4,
+    "barrels_A4_better": 6,
+    "sign_test_p_two_sided": 0.75390625,
+    "mean_of_barrel_means": -0.06727613710066191,
+    "t95_half_width": 0.6672084853916395,
+    "note": "mean of per-barrel means differs from the reading-weighted primary (-0.024)"
+  },
+  "C2_inlet_only": {
+    "A4i_gp_conformal_inlet": {
+      "interval_score_90": 4.362676748834851,
+      "coverage_90": 0.9491525423728814,
+      "interval_score_50": 2.610088843673981
+    },
+    "A5i_refit_conformal_inlet": {
+      "interval_score_90": 4.3783133604725775,
+      "coverage_90": 0.8983050847457628,
+      "interval_score_50": 2.344106738669774
+    },
+    "A6i_published_conformal_inlet": {
+      "interval_score_90": 4.248482232048479,
+      "coverage_90": 0.8983050847457628,
+      "interval_score_50": 2.683970125537569
+    }
+  },
+  "C2_outlet_versions_for_comparison": {
+    "A1_mech_hier": 3.570296907457837,
+    "A4_gp_conformal": 3.5939080055767008,
+    "A5_refit_conformal": 3.3191074266640497,
+    "A6_published_conformal": 3.497011193666906
+  }
+}

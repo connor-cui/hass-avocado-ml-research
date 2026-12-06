@@ -1,0 +1,5 @@
+D1_day0_dropped {'score_1_residual_sd': 0.476, 'score_2_knn_percentile': 0.524, 'score_3_mahalanobis_percentile': 0.0, 'score_4_psis_khat': 0.286, 'baseline_published_residual_sd': 0.857}
+D2_day0_dropped_40C_text_bound {'score_1_residual_sd': 0.286, 'score_2_knn_percentile': 0.19, 'score_3_mahalanobis_percentile': 0.0, 'score_4_psis_khat': 0.381, 'baseline_published_residual_sd': 0.857}
+D3_digitisation_A_day0_dropped {'score_1_residual_sd': 0.476, 'score_2_knn_percentile': 0.571, 'score_3_mahalanobis_percentile': 0.0, 'score_4_psis_khat': 0.286, 'baseline_published_residual_sd': 0.857}
+D3_digitisation_B_day0_dropped {'score_1_residual_sd': 0.524, 'score_2_knn_percentile': 0.524, 'score_3_mahalanobis_percentile': 0.0, 'score_4_psis_khat': 0.381, 'baseline_published_residual_sd': 0.857}
+done
