@@ -1,0 +1,11 @@
+fold 2 done (mae check 0.250350)
+fold 0 done (mae check 0.106278)
+fold 1 done (mae check 0.564620)
+fold 4 done (mae check 0.031803)
+fold 3 done (mae check 0.047715)
+fold 5 done (mae check 0.109108)
+fold 6 done (mae check 0.010391)
+fold 7 done (mae check 0.066994)
+fold 8 done (mae check 0.094770)
+fold 9 done (mae check 0.095834)
+{"diff_A1_minus_A4_is90": -0.02361109811886501, "boot95": [-0.5993158594898029, 0.40532992056595646], "verdict": "no difference shown"} repro diff 6.245004513516506e-17
