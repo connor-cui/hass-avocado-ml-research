@@ -14,7 +14,7 @@ Done 6 Dec (student said do both):
 - **P0 scorecard.** No difference between the mechanistic predictive and the conformal GP (IS90 −0.02, CI −0.60 to 0.41). After critique it is uninformative and is a measured-input replay; inlet-only forecasters score about 4.3 vs 3.3–3.6.
 - **P1 Eaks 1978 detector test.** The preregistered pass (AUC 0.905) collapsed after critique. Network scores are at chance once the day-0 artefact is removed; only the published-parameter misfit works (0.86).
 
-Next candidates (student's choice):
+Now (6 Dec, student: 'do what's best'): (1) Study 3i honest inlet-driven forecasts (`protocol_study3i.json` hashed `3621458`; `study3i.py` running detached -> `results_study3i/`, resumable; no emulator retraining needed). (2) P1b shared-parameter Eaks 1978 test DONE (`a7cf801`): high-T failure not supported (30 C in scope, 35/40 C unclear); a shared fit does not even transfer 20->25 C. Next: double critique of both.
 - shared-parameter multi-temperature misfit test on Eaks 1978;
 - retrain the Study 3 emulator for inlet-only forecasts;
 - longer or tempered run for the 2c control reference;
