@@ -1,0 +1,43 @@
+recovery 0
+recovery 1
+recovery 2
+recovery 3
+recovery 4
+recovery 5
+recovery 6
+recovery 7
+recovery 8
+recovery 9
+recovery 10
+recovery 11
+noise_5 0
+noise_5 1
+noise_5 2
+noise_5 3
+noise_5 4
+noise_5 5
+noise_10 0
+noise_10 1
+noise_10 2
+noise_10 3
+noise_10 4
+noise_10 5
+   Study      Quantity  Truth / real fit  Median  Median log ratio  Mean log ratio  Median ratio  SD of log ratio Replicates above truth  Sign test p (two-sided) Within 25 % of truth
+noise_10          Vmax             0.115   0.115            -0.002          -0.004         0.998            0.028                    2/6                    0.688                  6/6
+noise_10     kclim_ref             0.212   0.210            -0.009           0.001         0.991            0.028                    2/6                    0.688                  6/6
+noise_10       Km_clim             0.001   0.001            -0.004          -0.005         0.996            0.016                    3/6                    1.000                  6/6
+noise_10     kclim_25C             0.758   0.751            -0.009           0.001         0.991            0.028                    2/6                    0.688                  6/6
+noise_10 Vmax_over_rho             0.000   0.000            -0.002          -0.004         0.998            0.028                    2/6                    0.688                  6/6
+noise_10     theta_25C             0.075   0.074            -0.015          -0.000         0.985            0.039                    2/6                    0.688                  6/6
+ noise_5          Vmax             0.115   0.116             0.008           0.008         1.008            0.008                    5/6                    0.219                  6/6
+ noise_5     kclim_ref             0.212   0.212            -0.002          -0.001         0.998            0.011                    3/6                    1.000                  6/6
+ noise_5       Km_clim             0.001   0.001             0.011           0.011         1.011            0.007                    6/6                    0.031                  6/6
+ noise_5     kclim_25C             0.758   0.757            -0.002          -0.001         0.998            0.011                    3/6                    1.000                  6/6
+ noise_5 Vmax_over_rho             0.000   0.000             0.008           0.008         1.008            0.008                    5/6                    0.219                  6/6
+ noise_5     theta_25C             0.075   0.076             0.005           0.003         1.005            0.010                    4/6                    0.688                  6/6
+recovery          Vmax             0.115   0.124             0.075           0.081         1.078            0.079                  10/12                    0.039                11/12
+recovery     kclim_ref             0.212   0.243             0.137           0.117         1.147            0.102                  11/12                    0.006                10/12
+recovery       Km_clim             0.001   0.001             0.303           0.326         1.353            0.172                  12/12                    0.000                 5/12
+recovery     kclim_25C             0.758   0.870             0.137           0.117         1.147            0.102                  11/12                    0.006                10/12
+recovery Vmax_over_rho             0.000   0.000             0.075           0.081         1.078            0.079                  10/12                    0.039                11/12
+recovery     theta_25C             0.075   0.095             0.235           0.244         1.265            0.170                  11/12                    0.006                 6/12
