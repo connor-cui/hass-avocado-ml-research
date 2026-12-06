@@ -1,0 +1,18 @@
+{
+  "study": "2c reference recheck (post hoc; requested by the student on 6 Dec: 'check again')",
+  "date": "2026-12-06",
+  "written_before": "any importance-sampling or optimisation run on any series. The 2c test, the secondary checks, the critique and study2c_posthoc.py have already been scored and committed (66f7e59), so this check is POST HOC and cannot change the preregistered 2c verdict (NOT MET).",
+  "question": "Is the exact-ODE MCMC reference used in Study 2c right? In particular, did the stretch-move ensembles miss or under-weight a region of high posterior mass (reviewer A: the control series may have a second region near the NPE median)?",
+  "target": "Exactly the MCMC target in study2c_test.logp_factory: theta prior N(published, I) truncated to |theta - published| <= 3; noise sigma ~ U(0.1, 0.5); Gaussian likelihood on log(efflux + 0.01); simulations that fail or give non-finite log predictions have zero density. Sigma is integrated out numerically (400-point grid on [0.1, 0.5]) so the importance sampler works in the 4 theta dimensions.",
+  "method_1_importance_sampling": "40,000 draws per series from a defensive mixture fixed now: 0.4 multivariate t (5 df) at the mean of the clean MCMC draws (stuck walkers removed as in study2c_posthoc.py) with 2x their covariance; 0.3 multivariate t (5 df) at the mean of the NPE posterior with 2x its covariance; 0.3 the truncated prior itself. Pareto-smoothed importance sampling (PSIS, Vehtari et al. 2024, JMLR 25(72)); Pareto k-hat and the effective sample size are reported. Seed 20261208.",
+  "method_2_multistart_optimisation": "Nelder-Mead on the sigma-marginal log posterior from the 10 highest-density importance draws that are at least 0.5 apart (Euclidean, theta space), 600 function evaluations each. Reports every local maximum found and its log density.",
+  "usable_rule": "The IS reference for a series is USABLE if k-hat < 0.7 and ESS >= 1,000.",
+  "verdicts (fixed now)": {
+    "MCMC_confirmed": "IS usable and every IS median within 0.15 of the clean-MCMC median (the same tolerance as the 2c adequacy rule) and every 90% interval endpoint within 0.3.",
+    "MCMC_missed_mass": "IS usable and some IS median more than 0.15 from the clean-MCMC median, OR the optimisation finds a local maximum more than 2 nats above the best clean MCMC draw and more than 0.5 from every clean MCMC draw.",
+    "inconclusive": "IS not usable (k-hat >= 0.7 or ESS < 1,000) and no missed maximum found."
+  },
+  "also_reported (post hoc, verdict unchanged)": "For every USABLE series, the 2c agreement rule (all 4 NPE medians within 0.3 of the IS medians and all 90% intervals overlap) against the IS reference, for all 5 series including the 3 whose MCMC reference was inadequate.",
+  "kill": "None; this is a check of the reference, not a method test.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
