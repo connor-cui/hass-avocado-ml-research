@@ -96,7 +96,15 @@ _X3 = {"YOK09-F5-WT-no1MCP": "X3: airtight chamber with soda lime, opened once a
 # (PRIMARY, 4 labs); the 5-lab set stays as a pre-specified sensitivity analysis. Select with AC_DEV_SET.
 DEV_SETS = {"screened_x4_20261205": (dict(_X3, **{"ITO21-F3C-WT": "X4: no stated storage temperature for the "
                                                   "ethylene fruit (the 25 C sentence is about firmness fruit)"}), "_x4"),
-            "screened_20261205": (_X3, "_scr")}
+            "screened_20261205": (_X3, "_scr"),
+            # 2026-12-06 (post hoc sensitivity, after the 4-lab results were seen): the 4-lab set at 20 C only.
+            # MA16 is the only 25 C lab, so in the 4-lab LOLO it is a temperature transfer for every method and
+            # trains the 25 C behaviour of the others; this set removes it from training and testing alike.
+            "screened_x4_20C_20261206": (dict(_X3, **{
+                "ITO21-F3C-WT": "X4 (as in the 4-lab set)",
+                "MA16-F1-MG1": "20 C-only sensitivity set: MA16 is the only 25 C lab",
+                "MA16-AF1-MG2": "20 C-only sensitivity set: MA16 is the only 25 C lab",
+                "MA16-AF1-MG3": "20 C-only sensitivity set: MA16 is the only 25 C lab"}), "_20c")}
 DEV_SET_ID = os.environ.get("AC_DEV_SET", "screened_x4_20261205")   # recorded in every fit's options
 EXCLUDED, RUN_SUFFIX = DEV_SETS[DEV_SET_ID]   # suffix is appended to tags and untagged outputs
 DEV_SERIES = [s for s in DEV_SERIES_PRE_SCREEN if s not in EXCLUDED]
