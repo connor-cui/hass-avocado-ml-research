@@ -1,0 +1,10 @@
+{
+  "protocol_2c_amendment_2.json": "608f2624bcad6869a378c49b108f77ffb1444b220351256aa0b5de970420242d",
+  "protocol_2c_amendment_1.json": "528a8bf60e43859e069eac2ef641ea5ec66f93aacf8285baa21a8fe59b8fb37c",
+  "study2c_train.py": "f9c8d57cf4d1121205e46a010d0d0047224288b467f9b46f3dfe5d058a9e148f",
+  "study2c_test.py": "4696203ae9f10bc4a6417f03551bc7e8ea59bd3e59001d6ba56a5026730fbb79",
+  "study2c_secondary.py": "bd5dfdd0c7ec1713f3b725e5f8a8fe2a7005327e5df3f92a36547c75a887d0f7",
+  "artifacts/simbank_2c.npz": "649e5d9cca55f237da3a2105fbcef35c6a0b4cece3b0799f9f4387daea9d6583",
+  "stamped_utc": "2026-12-06T09:14:28.293670+00:00",
+  "models_fitted": false
+}

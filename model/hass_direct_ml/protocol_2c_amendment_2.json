@@ -1,0 +1,10 @@
+{
+  "study": "2c",
+  "amendment": 2,
+  "date": "2026-12-06",
+  "written_before": "network training and any scoring. The simulation bank had just finished (232,330 of 250,000 ok); no network had been trained and no Eaks data had been passed to any network.",
+  "why": "Method-search pass 2 (research_notes/Hass ML new method combinations/future_work_designs.md, design FW-4): the rule saying when an out-of-study result lies outside the network's trust radius must be fixed before scoring.",
+  "primary_endpoint": "UNCHANGED (criteria A and B of protocol_2c.json).",
+  "trust_radius_rule (interpretation only)": "An Eaks series is INSIDE the trust radius if both: (i) S1 n_neighbours >= 200 training simulations (amendment 1 definition), and (ii) S2 design-stratified SBC coverage at that exact design is within +/-7 percentage points at 50/80/95% for all 4 parameters (wider than criterion A's +/-5 because S2 uses 500 rather than 2,000 simulations). A series outside the radius still counts toward criterion B exactly as preregistered, but its result is reported as 'outside trust radius' and cannot be cited as evidence that the network generalises to that design.",
+  "author": "Claude (AI); to be reviewed by the student."
+}

@@ -17,9 +17,10 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 |---|---|---|
 | Protocol written, hashed, pushed | done | `protocol_2c.json` |
 | Simulator + design features | done | `design_sim.py` |
-| Simulation bank (250,000 runs) | cut off by session ends on 2 Dec and 5 Dec; 6 Dec: made resumable (chunk cache in `artifacts/simbank_2c_chunks/`); found a simulation that never finished and stalled the run, so added a solver work cap (`deviations_2c.json`); relaunched detached, 2 workers. Progress: count files in that folder (100 = done) | `simbank_2c.py` -> `artifacts/simbank_2c.npz` |
+| Simulation bank (250,000 runs) | done 6 Dec 04:14: 232,330 ok (7.1% failed, dropped as preregistered); solver work cap logged in `deviations_2c.json` | `artifacts/simbank_2c.npz` (chunk cache not committed) |
 | Amendment 1 (secondary checks from the literature audit), hashed before training | done 6 Dec | `protocol_2c_amendment_1.json`, `study2c_secondary.py` |
-| Train network, SBC, hash and push weights (freeze) | pending | `study2c_train.py` -> `results_study2c/` |
+| Amendment 2 (trust-radius rule), hashed before training | done 6 Dec | `protocol_2c_amendment_2.json` |
+| Train network, SBC, hash and push weights (freeze) | running (started 6 Dec) | `study2c_train.py` -> `results_study2c/` |
 | Apply frozen network + exact MCMC reference on Eaks 1983 | pending (only after the frozen weights are pushed) | `study2c_test.py` -> `results_study2c/test.json` |
 | Secondary checks (after test) | pending | `study2c_secondary.py` -> `results_study2c/secondary.json` |
 | Double independent critique, fixes | pending | |
