@@ -25,7 +25,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 | Apply frozen network + exact MCMC reference on Eaks 1983 | done 6 Dec 06:49. **Preregistered verdict: NOT MET.** A passed; B failed: only 2/5 references adequate (control, 2 wk 0 C; needed 3) and both disagree (log kdiff_ref median gap 1.33 and 1.24 > 0.3; all intervals overlap). Secondary: forecast-from-3 beats published 2/5; Gwanpua T02/T05 check fails; kdiff rank chi2 17.9 > 16.92 | `study2c_test.py` -> `results_study2c/test.json`, `mcmc_draws.npz` |
 | Secondary checks (after test) | done 6 Dec. S6: 17,670 failed sims = 156 work cap + 17,514 negative/non-finite output. Bug: 6 wk series S4 residual SD = nan (flag silently false); fix pending critique | `results_study2c/secondary.json` |
 | P1 case study (detector vs 2 chilling-injured series; 2 positives, min p 1/21, no claim) | done 6 Dec: AUC NPE residual SD 0.70 (p 0.29), kNN percentile 0.00, published-parameter residual SD 1.00 (p 0.048) | `study2d_trust_P1_case.py` -> `results_study2c/p1_case_study.json` |
-| Double independent critique, fixes | running (2 reviewers) | |
+| Double independent critique, fixes | done 6 Dec: verdict NOT MET confirmed by both reviewers. Post-hoc corrections (stuck walkers, NaN-safe S4/forecasts, leak-free C2ST with floor, trust radius, binomial z, sigma pile-up, failed NPE draws) in `study2c_posthoc.py` -> `results_study2c/posthoc_corrections.json`. With stuck walkers removed: still 2/5 adequate, both disagree (kdiff gap 1.34, 1.25); only the control is inside the trust radius | |
 | README / SUMMARY update, final metrics | pending | |
 
 ## How to resume
