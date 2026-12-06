@@ -105,4 +105,18 @@ Fit `qss_k15_lw_scr` (10 series, 5 labs, kdiff fixed at 15 d-1 at 25 C): 51/100 
 
 ## Development (LOLO) scores of every variant tried
 
-Filled in from `results/ailsa_craig_fit/` after the 2026-12-04 re-run; see the next section.
+Filled in 2026-12-06 (AI, Claude) by `model/ailsa_craig/variants_table.py` from the saved per-lab tables (no
+refitting). Full list, one row per set, task and variant, with family, first-logged date, pre-specified (yes only
+for what the fit plan named before any fit) and a second-order-leak flag: `results/ailsa_craig_fit/variants_all.csv`.
+Summary (`variants_summary.csv`; mean per-lab log-RMSE, warm k = 2; sensitivities and controls not counted):
+
+| Set | Task | Variants | Pre-specified (no leak) | Best pre-specified (no leak) | Best overall (no leak), first logged |
+|---|---|---|---|---|---|
+| 4-lab (primary) | cold | 41 | 5 | Naive 0.936 | Functional mean curve 0.840, 12-06 |
+| 4-lab (primary) | warm | 37 | 4 | Template (hand-set prior) 0.762 | Template, CV prior strength 0.464, 12-04 |
+| 5-lab (sensitivity) | cold | 41 | 5 | Naive 0.878 | Ripe shape + mean-curve level 0.751, 12-04 |
+| 5-lab (sensitivity) | warm | 37 | 4 | Template (hand-set prior) 0.696 | Template, CV prior strength 0.389, 12-04 |
+
+Every best-overall row was added after earlier results were seen, so each is optimistic (selection over about 40
+variants); the cold selection-adjusted scores are in `effect_report_{x4,scr}_selection.csv`. Re-run the script
+after any new variant (it also picks up the 20 C-only set `_20c` when its tables exist).

@@ -1,0 +1,201 @@
+Set,Task,Variant,Mean per-lab log-RMSE,Labs,Source,Family,First logged,Pre-specified,Second-order leak,Sensitivity or control
+4-lab (primary),cold,Control: observed-noise bank,0.8395,4,stage5_x4_cold_per_lab.csv,control,,no,False,True
+4-lab (primary),cold,"Mean curve, functional (flat ends)",0.83975,4,stage4_x4_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
+4-lab (primary),cold,Mean curve (h=1 d) [sensitivity],0.85225,4,stage4_x4_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+4-lab (primary),cold,"Mean curve, functional (covering series only) [sensitivity]",0.863,4,stage4_x4_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,True
+4-lab (primary),cold,Extension ripe shape + mean-curve level,0.865,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Gwanpua v2 shape + mean-curve level,0.8735,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Extension tail shape + mean-curve level,0.8895,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Mean curve (h=2 d),0.90225,4,stage4_x4_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+4-lab (primary),cold,Mean curve h=2 d,0.90225,4,stage5_x4_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+4-lab (primary),cold,Extension censored likelihood shape + mean-curve level,0.9085,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Gwanpua shape + mean-curve level,0.913,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Control: mean curve on log-linear interpolation,0.91425,4,stage5_x4_cold_per_lab.csv,control,,no,False,True
+4-lab (primary),cold,Control: template shape + mean-curve level,0.9177500000000001,4,stage5_x4_cold_per_lab.csv,control,,no,False,True
+4-lab (primary),cold,Gwanpua + linear recalibration,0.9277500000000001,4,stage4_x4_cold_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+4-lab (primary),cold,Naive,0.9357500000000001,4,stage4_x4_cold_per_lab.csv,baseline: naive (plan),12-02,yes,False,False
+4-lab (primary),cold,Extension fruit spread shape + mean-curve level,0.9384999999999999,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Mean curve (h=4 d) [sensitivity],0.9537500000000001,4,stage4_x4_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+4-lab (primary),cold,Extension ripe,0.9610000000000001,4,stage4_x4_cold_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+4-lab (primary),cold,Control: flat shape + mean-curve level,0.9662499999999999,4,stage5_x4_cold_per_lab.csv,control,,no,False,True
+4-lab (primary),cold,Extension lag shape + mean-curve level,0.96975,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Synthetic: mean curve on mechanistic interpolation,0.97775,4,stage5_x4_cold_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+4-lab (primary),cold,Extension Ea free shape + mean-curve level,0.988,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Extension ripe (median f0),1.0305,4,stage5_x4_cold_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+4-lab (primary),cold,Mechanistic v2 + temperature level,1.0336666666666667,3,stage5_x4_cold_per_lab.csv,temperature-explicit level,12-04,no,False,False
+4-lab (primary),cold,Extension basal shape + mean-curve level,1.0394999999999999,4,stage5_x4_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+4-lab (primary),cold,Synthetic: parameter-sample bank,1.0399999999999998,4,stage5_x4_cold_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+4-lab (primary),cold,Extension basal,1.069,4,stage4_x4_cold_per_lab.csv,extension basal,12-04,no,False,False
+4-lab (primary),cold,Censored likelihood,1.10725,4,stage4_x4_cold_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+4-lab (primary),cold,Extension fruit spread,1.1127500000000001,4,stage4_x4_cold_per_lab.csv,extension fruit spread,12-04,no,False,False
+4-lab (primary),cold,Extension lag,1.1152499999999999,4,stage4_x4_cold_per_lab.csv,extension lag,12-04,no,False,False
+4-lab (primary),cold,Extension tail,1.117,4,stage4_x4_cold_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+4-lab (primary),cold,Gwanpua v2 (parent),1.12675,4,stage4_x4_cold_per_lab.csv,"Gwanpua parent v2 (gap-pooled f0, empirical prior)",12-04,no,False,False
+4-lab (primary),cold,"Blend, LOLO-chosen weight (second-order leak) [sensitivity]",1.12675,4,stage4_x4_cold_per_lab.csv,stacking by LOLO weight (plan Stage-4 candidate 2),12-02,yes,True,True
+4-lab (primary),cold,Control: template + 25% naive blend,1.14625,4,stage4_x4_cold_per_lab.csv,control,,no,False,True
+4-lab (primary),cold,Gwanpua + residual KRR,1.1505,4,stage4_x4_cold_per_lab.csv,"residual kernel ridge (plan Stage-4 candidate 3, GP -> KRR)",12-02,yes,True,False
+4-lab (primary),cold,Control: KRR lab-block shuffled,1.22075,4,stage4_x4_cold_per_lab.csv,control,,no,True,True
+4-lab (primary),cold,Variant Ea free,1.255,4,stage4_x4_cold_per_lab.csv,variant Ea free,12-04,no,False,False
+4-lab (primary),cold,Mechanistic + temperature level,1.256,3,stage5_x4_cold_per_lab.csv,temperature-explicit level,12-04,no,False,False
+4-lab (primary),cold,Extension lag (median f0),1.2665000000000002,4,stage5_x4_cold_per_lab.csv,extension lag,12-04,no,False,False
+4-lab (primary),cold,Extension censored likelihood (median f0),1.2785000000000002,4,stage5_x4_cold_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+4-lab (primary),cold,Extension tail (median f0),1.28975,4,stage5_x4_cold_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+4-lab (primary),cold,Gwanpua original warm prior / median cold,1.291,4,stage4_x4_cold_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+4-lab (primary),cold,Gwanpua median f0,1.291,4,stage5_x4_cold_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+4-lab (primary),cold,Extension basal (median f0),1.3014999999999999,4,stage5_x4_cold_per_lab.csv,extension basal,12-04,no,False,False
+4-lab (primary),cold,Template + 25% Gwanpua blend,1.311,4,stage4_x4_cold_per_lab.csv,fixed blend with the template,12-04,no,False,False
+4-lab (primary),cold,Gwanpua + bias recalibration,1.371,4,stage4_x4_cold_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+4-lab (primary),cold,Extension Ea free (median f0),1.38375,4,stage5_x4_cold_per_lab.csv,variant Ea free,12-04,no,False,False
+4-lab (primary),cold,Extension fruit spread (median f0),1.384,4,stage5_x4_cold_per_lab.csv,extension fruit spread,12-04,no,False,False
+4-lab (primary),cold,Template,1.395,4,stage4_x4_cold_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+4-lab (primary),cold,Template + stretch,1.401,4,stage5_x4_cold_per_lab.csv,template with time stretch,12-04,no,False,False
+4-lab (primary),cold,"Gwanpua, stage covariate",1.44625,4,stage5_x4_cold_per_lab.csv,"f0 stage covariate (plan Stage-4 candidate 1, simplified)",12-02,yes,False,False
+4-lab (primary),warm k=2,Template (CV prior strength),0.46375,4,stage4_x4_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+4-lab (primary),warm k=2,Template + stretch (CV prior strength),0.465,4,stage5_x4_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+4-lab (primary),warm k=2,Template [prior SD x0.5] [sensitivity],0.47125,4,stage4_x4_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+4-lab (primary),warm k=2,Gwanpua + linear recalibration,0.54575,4,stage4_x4_warm_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+4-lab (primary),warm k=2,Gwanpua + residual KRR,0.5575,4,stage4_x4_warm_per_lab.csv,"residual kernel ridge (plan Stage-4 candidate 3, GP -> KRR)",12-02,yes,True,False
+4-lab (primary),warm k=2,Template (EB priors),0.58325,4,stage5_x4_warm_per_lab.csv,empirical-Bayes priors,12-04,no,False,False
+4-lab (primary),warm k=2,Template (fair prior),0.6384423521303587,4,stage5_fairwarm_x4_per_lab.csv,"warm prior, one rule for all methods",12-06,no,False,False
+4-lab (primary),warm k=2,Mean curve h=2 d (CV prior strength),0.6435,4,stage4_x4_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+4-lab (primary),warm k=2,Mean curve (h=1 d) [sensitivity],0.66825,4,stage4_x4_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+4-lab (primary),warm k=2,Template + 25% Gwanpua blend,0.7070000000000001,4,stage4_x4_warm_per_lab.csv,fixed blend with the template,12-04,no,False,False
+4-lab (primary),warm k=2,"Blend, LOLO-chosen weight (second-order leak) [sensitivity]",0.70875,4,stage4_x4_warm_per_lab.csv,stacking by LOLO weight (plan Stage-4 candidate 2),12-02,yes,True,True
+4-lab (primary),warm k=2,Extension tail,0.71,4,stage4_x4_warm_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+4-lab (primary),warm k=2,Extension tail (v2),0.71,4,stage5_x4_warm_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+4-lab (primary),warm k=2,"Mean curve, functional (covering series only) [sensitivity]",0.72,4,stage4_x4_warm_per_lab.csv,baseline: functional mean curve,12-06,no,False,True
+4-lab (primary),warm k=2,Extension fruit spread,0.7397499999999999,4,stage4_x4_warm_per_lab.csv,extension fruit spread,12-04,no,False,False
+4-lab (primary),warm k=2,Extension fruit spread (v2),0.7397499999999999,4,stage5_x4_warm_per_lab.csv,extension fruit spread,12-04,no,False,False
+4-lab (primary),warm k=2,Mean curve h=2 d (fair prior),0.7511491284196739,4,stage5_fairwarm_x4_per_lab.csv,"warm prior, one rule for all methods",12-06,no,False,False
+4-lab (primary),warm k=2,Template,0.7622500000000001,4,stage4_x4_warm_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+4-lab (primary),warm k=2,Template (hand-set prior),0.7622500000000001,4,stage5_x4_warm_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+4-lab (primary),warm k=2,Gwanpua + bias recalibration,0.79575,4,stage4_x4_warm_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+4-lab (primary),warm k=2,Gwanpua v2 (EB priors),0.796,4,stage5_x4_warm_per_lab.csv,empirical-Bayes priors,12-04,no,False,False
+4-lab (primary),warm k=2,Control: observed-noise bank,0.8245,4,stage5_x4_warm_per_lab.csv,control,,no,False,True
+4-lab (primary),warm k=2,Gwanpua v2 (parent),0.82925,4,stage4_x4_warm_per_lab.csv,"Gwanpua parent v2 (gap-pooled f0, empirical prior)",12-04,no,False,False
+4-lab (primary),warm k=2,Censored likelihood,0.8322499999999999,4,stage4_x4_warm_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+4-lab (primary),warm k=2,Extension censored likelihood (v2),0.8322499999999999,4,stage5_x4_warm_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+4-lab (primary),warm k=2,Control: template + 25% naive blend,0.8420000000000001,4,stage4_x4_warm_per_lab.csv,control,,no,False,True
+4-lab (primary),warm k=2,Mechanistic v2 [prior SD x0.5] [sensitivity],0.846,4,stage4_x4_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+4-lab (primary),warm k=2,"Mean curve, functional (flat ends)",0.864,4,stage4_x4_warm_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
+4-lab (primary),warm k=2,Mechanistic v2 [prior SD x2] [sensitivity],0.8672500000000001,4,stage4_x4_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+4-lab (primary),warm k=2,Control: KRR lab-block shuffled,0.88775,4,stage4_x4_warm_per_lab.csv,control,,no,True,True
+4-lab (primary),warm k=2,Gwanpua v2 (fair prior),0.8880692942884708,4,stage5_fairwarm_x4_per_lab.csv,"warm prior, one rule for all methods",12-06,no,False,False
+4-lab (primary),warm k=2,Mean curve h=2 d (EB priors),0.89,4,stage5_x4_warm_per_lab.csv,empirical-Bayes priors,12-04,no,False,False
+4-lab (primary),warm k=2,Extension ripe,0.895,4,stage4_x4_warm_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+4-lab (primary),warm k=2,Extension ripe (v2),0.895,4,stage5_x4_warm_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+4-lab (primary),warm k=2,Gwanpua v2 (CV prior strength),0.9005,4,stage5_x4_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+4-lab (primary),warm k=2,Synthetic: parameter-sample bank,0.92525,4,stage5_x4_warm_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+4-lab (primary),warm k=2,Gwanpua original warm prior / median cold,0.97175,4,stage4_x4_warm_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+4-lab (primary),warm k=2,Template [prior SD x2] [sensitivity],0.97475,4,stage4_x4_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+4-lab (primary),warm k=2,Extension basal,0.982,4,stage4_x4_warm_per_lab.csv,extension basal,12-04,no,False,False
+4-lab (primary),warm k=2,Extension basal (v2),0.982,4,stage5_x4_warm_per_lab.csv,extension basal,12-04,no,False,False
+4-lab (primary),warm k=2,Variant Ea free,0.9982500000000001,4,stage4_x4_warm_per_lab.csv,variant Ea free,12-04,no,False,False
+4-lab (primary),warm k=2,Extension Ea free (v2),0.9982500000000001,4,stage5_x4_warm_per_lab.csv,variant Ea free,12-04,no,False,False
+4-lab (primary),warm k=2,Extension lag,1.0130000000000001,4,stage4_x4_warm_per_lab.csv,extension lag,12-04,no,False,False
+4-lab (primary),warm k=2,Extension lag (v2),1.0130000000000001,4,stage5_x4_warm_per_lab.csv,extension lag,12-04,no,False,False
+4-lab (primary),warm k=2,Mean curve (h=2 d),1.079,4,stage4_x4_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+4-lab (primary),warm k=2,Control: mean curve on log-linear interpolation,1.1395,4,stage5_x4_warm_per_lab.csv,control,,no,False,True
+4-lab (primary),warm k=2,Synthetic: mean curve on mechanistic interpolation,1.2832500000000002,4,stage5_x4_warm_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+4-lab (primary),warm k=2,Mean curve (h=4 d) [sensitivity],1.2845,4,stage4_x4_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+4-lab (primary),warm k=2,Naive,1.31,4,stage4_x4_warm_per_lab.csv,baseline: naive (plan),12-02,yes,False,False
+5-lab (sensitivity),cold,Extension ripe shape + mean-curve level,0.7512000000000001,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,"Mean curve, functional (flat ends)",0.7650000000000001,5,stage4_scr_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
+5-lab (sensitivity),cold,Control: observed-noise bank,0.7651999999999999,5,stage5_scr_cold_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),cold,"Mean curve, functional (covering series only) [sensitivity]",0.7938,5,stage4_scr_cold_per_lab.csv,baseline: functional mean curve,12-06,no,False,True
+5-lab (sensitivity),cold,Mean curve (h=1 d) [sensitivity],0.7963999999999999,5,stage4_scr_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+5-lab (sensitivity),cold,Extension tail shape + mean-curve level,0.8144,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Extension censored likelihood shape + mean-curve level,0.8239999999999998,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Extension basal shape + mean-curve level,0.8266,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Gwanpua shape + mean-curve level,0.8266,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Extension lag shape + mean-curve level,0.8294,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Control: template shape + mean-curve level,0.8342,5,stage5_scr_cold_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),cold,Gwanpua v2 shape + mean-curve level,0.8384,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Mean curve (h=2 d),0.8402,5,stage4_scr_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+5-lab (sensitivity),cold,Mean curve h=2 d,0.8402,5,stage5_scr_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+5-lab (sensitivity),cold,Control: mean curve on log-linear interpolation,0.8560000000000001,5,stage5_scr_cold_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),cold,Extension fruit spread shape + mean-curve level,0.8593999999999999,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Naive,0.8782,5,stage4_scr_cold_per_lab.csv,baseline: naive (plan),12-02,yes,False,False
+5-lab (sensitivity),cold,Gwanpua + linear recalibration,0.8834,5,stage4_scr_cold_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+5-lab (sensitivity),cold,Mean curve (h=4 d) [sensitivity],0.8878,5,stage4_scr_cold_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+5-lab (sensitivity),cold,Synthetic: mean curve on mechanistic interpolation,0.9056,5,stage5_scr_cold_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+5-lab (sensitivity),cold,Extension Ea free shape + mean-curve level,0.907,5,stage5_scr_cold_per_lab.csv,hybrid: mechanistic shape + mean-curve level,12-04,no,False,False
+5-lab (sensitivity),cold,Control: flat shape + mean-curve level,0.9248000000000001,5,stage5_scr_cold_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),cold,Extension ripe,0.9518000000000001,5,stage4_scr_cold_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+5-lab (sensitivity),cold,Extension ripe (median f0),0.9576,5,stage5_scr_cold_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+5-lab (sensitivity),cold,Mechanistic v2 + temperature level,0.9808,5,stage5_scr_cold_per_lab.csv,temperature-explicit level,12-04,no,False,False
+5-lab (sensitivity),cold,Gwanpua + residual KRR,0.9940000000000001,5,stage4_scr_cold_per_lab.csv,"residual kernel ridge (plan Stage-4 candidate 3, GP -> KRR)",12-02,yes,True,False
+5-lab (sensitivity),cold,Synthetic: parameter-sample bank,1.0104,5,stage5_scr_cold_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+5-lab (sensitivity),cold,Mechanistic + temperature level,1.0122,5,stage5_scr_cold_per_lab.csv,temperature-explicit level,12-04,no,False,False
+5-lab (sensitivity),cold,Control: template + 25% naive blend,1.0272,5,stage4_scr_cold_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),cold,Extension fruit spread,1.126,5,stage4_scr_cold_per_lab.csv,extension fruit spread,12-04,no,False,False
+5-lab (sensitivity),cold,Extension lag,1.1504,5,stage4_scr_cold_per_lab.csv,extension lag,12-04,no,False,False
+5-lab (sensitivity),cold,Censored likelihood,1.1552,5,stage4_scr_cold_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+5-lab (sensitivity),cold,Extension basal,1.1603999999999999,5,stage4_scr_cold_per_lab.csv,extension basal,12-04,no,False,False
+5-lab (sensitivity),cold,Gwanpua v2 (parent),1.1614,5,stage4_scr_cold_per_lab.csv,"Gwanpua parent v2 (gap-pooled f0, empirical prior)",12-04,no,False,False
+5-lab (sensitivity),cold,Extension fruit spread (median f0),1.1751999999999998,5,stage5_scr_cold_per_lab.csv,extension fruit spread,12-04,no,False,False
+5-lab (sensitivity),cold,Extension tail,1.1816,5,stage4_scr_cold_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+5-lab (sensitivity),cold,Template + 25% Gwanpua blend,1.1838000000000002,5,stage4_scr_cold_per_lab.csv,fixed blend with the template,12-04,no,False,False
+5-lab (sensitivity),cold,Extension lag (median f0),1.1966,5,stage5_scr_cold_per_lab.csv,extension lag,12-04,no,False,False
+5-lab (sensitivity),cold,Variant Ea free,1.2036000000000002,5,stage4_scr_cold_per_lab.csv,variant Ea free,12-04,no,False,False
+5-lab (sensitivity),cold,Extension censored likelihood (median f0),1.2066,5,stage5_scr_cold_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+5-lab (sensitivity),cold,Gwanpua original warm prior / median cold,1.2078,5,stage4_scr_cold_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+5-lab (sensitivity),cold,Gwanpua median f0,1.2078,5,stage5_scr_cold_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+5-lab (sensitivity),cold,Extension basal (median f0),1.2082000000000002,5,stage5_scr_cold_per_lab.csv,extension basal,12-04,no,False,False
+5-lab (sensitivity),cold,Template,1.2262,5,stage4_scr_cold_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+5-lab (sensitivity),cold,Template + stretch,1.2292,5,stage5_scr_cold_per_lab.csv,template with time stretch,12-04,no,False,False
+5-lab (sensitivity),cold,Extension Ea free (median f0),1.2326000000000001,5,stage5_scr_cold_per_lab.csv,variant Ea free,12-04,no,False,False
+5-lab (sensitivity),cold,Extension tail (median f0),1.2564,5,stage5_scr_cold_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+5-lab (sensitivity),cold,"Blend, LOLO-chosen weight (second-order leak) [sensitivity]",1.3098,5,stage4_scr_cold_per_lab.csv,stacking by LOLO weight (plan Stage-4 candidate 2),12-02,yes,True,True
+5-lab (sensitivity),cold,Control: KRR lab-block shuffled,1.3134000000000001,5,stage4_scr_cold_per_lab.csv,control,,no,True,True
+5-lab (sensitivity),cold,Gwanpua + bias recalibration,1.3344,5,stage4_scr_cold_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+5-lab (sensitivity),cold,"Gwanpua, stage covariate",1.4507999999999999,5,stage5_scr_cold_per_lab.csv,"f0 stage covariate (plan Stage-4 candidate 1, simplified)",12-02,yes,False,False
+5-lab (sensitivity),warm k=2,Template (CV prior strength),0.3892,5,stage4_scr_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Template + stretch (CV prior strength),0.3984,5,stage5_scr_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Template [prior SD x0.5] [sensitivity],0.41980000000000006,5,stage4_scr_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+5-lab (sensitivity),warm k=2,Gwanpua + linear recalibration,0.5078,5,stage4_scr_warm_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+5-lab (sensitivity),warm k=2,Template (EB priors),0.5327999999999999,5,stage5_scr_warm_per_lab.csv,empirical-Bayes priors,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Gwanpua + residual KRR,0.5346,5,stage4_scr_warm_per_lab.csv,"residual kernel ridge (plan Stage-4 candidate 3, GP -> KRR)",12-02,yes,True,False
+5-lab (sensitivity),warm k=2,Mean curve h=2 d (CV prior strength),0.5734,5,stage4_scr_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+5-lab (sensitivity),warm k=2,"Mean curve, functional (covering series only) [sensitivity]",0.6068,5,stage4_scr_warm_per_lab.csv,baseline: functional mean curve,12-06,no,False,True
+5-lab (sensitivity),warm k=2,Template + 25% Gwanpua blend,0.6348,5,stage4_scr_warm_per_lab.csv,fixed blend with the template,12-04,no,False,False
+5-lab (sensitivity),warm k=2,"Blend, LOLO-chosen weight (second-order leak) [sensitivity]",0.6502,5,stage4_scr_warm_per_lab.csv,stacking by LOLO weight (plan Stage-4 candidate 2),12-02,yes,True,True
+5-lab (sensitivity),warm k=2,"Mean curve, functional (flat ends)",0.6798,5,stage4_scr_warm_per_lab.csv,baseline: functional mean curve,12-06,no,False,False
+5-lab (sensitivity),warm k=2,Extension fruit spread,0.6876,5,stage4_scr_warm_per_lab.csv,extension fruit spread,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Extension fruit spread (v2),0.6876,5,stage5_scr_warm_per_lab.csv,extension fruit spread,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Template (fair prior),0.6909027007611896,5,stage5_fairwarm_scr_per_lab.csv,"warm prior, one rule for all methods",12-06,no,False,False
+5-lab (sensitivity),warm k=2,Template,0.6956,5,stage4_scr_warm_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+5-lab (sensitivity),warm k=2,Template (hand-set prior),0.6956,5,stage5_scr_warm_per_lab.csv,baseline: template (plan),12-02,yes,False,False
+5-lab (sensitivity),warm k=2,Mean curve h=2 d (fair prior),0.7044708918748512,5,stage5_fairwarm_scr_per_lab.csv,"warm prior, one rule for all methods",12-06,no,False,False
+5-lab (sensitivity),warm k=2,Mean curve (h=1 d) [sensitivity],0.7176,5,stage4_scr_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+5-lab (sensitivity),warm k=2,Control: observed-noise bank,0.7192000000000001,5,stage5_scr_warm_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),warm k=2,Extension ripe,0.7816000000000001,5,stage4_scr_warm_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+5-lab (sensitivity),warm k=2,Extension ripe (v2),0.7816000000000001,5,stage5_scr_warm_per_lab.csv,extension ripe (not in plan),12-02,no,False,False
+5-lab (sensitivity),warm k=2,Extension tail,0.7908000000000001,5,stage4_scr_warm_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+5-lab (sensitivity),warm k=2,Extension tail (v2),0.7908000000000001,5,stage5_scr_warm_per_lab.csv,extension tail (not in plan),12-02,no,False,False
+5-lab (sensitivity),warm k=2,Synthetic: parameter-sample bank,0.7948,5,stage5_scr_warm_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+5-lab (sensitivity),warm k=2,Control: template + 25% naive blend,0.8062000000000001,5,stage4_scr_warm_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),warm k=2,Gwanpua v2 (EB priors),0.8088,5,stage5_scr_warm_per_lab.csv,empirical-Bayes priors,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Censored likelihood,0.8138,5,stage4_scr_warm_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Extension censored likelihood (v2),0.8138,5,stage5_scr_warm_per_lab.csv,censored (Tobit) likelihood,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Gwanpua v2 (parent),0.8176,5,stage4_scr_warm_per_lab.csv,"Gwanpua parent v2 (gap-pooled f0, empirical prior)",12-04,no,False,False
+5-lab (sensitivity),warm k=2,Extension lag,0.8370000000000001,5,stage4_scr_warm_per_lab.csv,extension lag,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Extension lag (v2),0.8370000000000001,5,stage5_scr_warm_per_lab.csv,extension lag,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Mechanistic v2 [prior SD x0.5] [sensitivity],0.8394,5,stage4_scr_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+5-lab (sensitivity),warm k=2,Mean curve h=2 d (EB priors),0.85,5,stage5_scr_warm_per_lab.csv,empirical-Bayes priors,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Mechanistic v2 [prior SD x2] [sensitivity],0.8522000000000001,5,stage4_scr_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+5-lab (sensitivity),warm k=2,Gwanpua + bias recalibration,0.858,5,stage4_scr_warm_per_lab.csv,recalibration of Gwanpua,12-04,no,True,False
+5-lab (sensitivity),warm k=2,Gwanpua v2 (fair prior),0.877481023459963,5,stage5_fairwarm_scr_per_lab.csv,"warm prior, one rule for all methods",12-06,no,False,False
+5-lab (sensitivity),warm k=2,Gwanpua v2 (CV prior strength),0.8821999999999999,5,stage5_scr_warm_per_lab.csv,warm prior strength by inner LOLO,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Control: KRR lab-block shuffled,0.8984,5,stage4_scr_warm_per_lab.csv,control,,no,True,True
+5-lab (sensitivity),warm k=2,Extension basal,0.9120000000000001,5,stage4_scr_warm_per_lab.csv,extension basal,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Extension basal (v2),0.9120000000000001,5,stage5_scr_warm_per_lab.csv,extension basal,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Variant Ea free,0.9166000000000001,5,stage4_scr_warm_per_lab.csv,variant Ea free,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Extension Ea free (v2),0.9166000000000001,5,stage5_scr_warm_per_lab.csv,variant Ea free,12-04,no,False,False
+5-lab (sensitivity),warm k=2,Gwanpua original warm prior / median cold,0.9324,5,stage4_scr_warm_per_lab.csv,Gwanpua parent v1 (plan),12-02,yes,False,False
+5-lab (sensitivity),warm k=2,Template [prior SD x2] [sensitivity],0.9506,5,stage4_scr_warm_per_lab.csv,prior-strength sensitivity,12-04,no,False,True
+5-lab (sensitivity),warm k=2,Mean curve (h=2 d),1.0484,5,stage4_scr_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,False
+5-lab (sensitivity),warm k=2,Control: mean curve on log-linear interpolation,1.1018000000000001,5,stage5_scr_warm_per_lab.csv,control,,no,False,True
+5-lab (sensitivity),warm k=2,Synthetic: mean curve on mechanistic interpolation,1.2144,5,stage5_scr_warm_per_lab.csv,synthetic-data predictor,12-05,no,False,False
+5-lab (sensitivity),warm k=2,Mean curve (h=4 d) [sensitivity],1.2452,5,stage4_scr_warm_per_lab.csv,baseline: kernel mean curve,12-03,no,False,True
+5-lab (sensitivity),warm k=2,Naive,1.3018,5,stage4_scr_warm_per_lab.csv,baseline: naive (plan),12-02,yes,False,False
