@@ -1,0 +1,27 @@
+{
+  "note": "POST HOC; preregistered verdict (no difference shown) unchanged.",
+  "G1_F2i_inlet_trained": {
+    "interval_score_90": 10.624764264162643,
+    "coverage_90": 0.5423728813559322,
+    "F2_mismatched_is90": 6.816417254035676
+  },
+  "G2_refit_decomposition": {
+    "replay_A5": 3.3191074266640497,
+    "consistent_inlet_A5i": 4.3783133604725775,
+    "mismatched_F5": 5.5256465793148,
+    "true_leak": 1.0592059338085278,
+    "mismatch_handicap": 1.1473332188422223
+  },
+  "G3_day0_outlet_as_inlet": {
+    "F4_is90": 4.394555331179656,
+    "F6_is90": 4.608642719384925,
+    "nominal_inlet_F4": 4.362676748834851,
+    "nominal_inlet_F6": 4.248482232048479
+  },
+  "G4_wilcoxon_F1_minus_F4": {
+    "p": 0.845703125,
+    "median": 0.424,
+    "note": "scorecard.json 'detectable_difference_t95_half_width' is the CI half-width, not a minimum detectable effect (about 2.3 at 80% power, reviewer B)"
+  },
+  "relabel": "scorecard.json 'leak_size_is90_inlet_minus_outlet_replay' = replay-to-forecast change (leak + train/forecast gas mismatch for F1/F2/F5 + feature change for F3/F4), not the leak alone."
+}

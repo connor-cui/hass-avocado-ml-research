@@ -1,0 +1,76 @@
+{
+  "note": "POST HOC; the preregistered verdict (failure rule not met) is unchanged.",
+  "peaks_and_residuals": {
+    "30": {
+      "residuals_pred_minus_obs": [
+        0.54,
+        1.76,
+        0.51,
+        0.42,
+        -0.37,
+        -0.71
+      ],
+      "pred_peak_day": 2.0,
+      "obs_peak_day": 3.0,
+      "peak_log_height_error": 1.559215036245406,
+      "peak_ratio_pred_over_obs": 4.7550872086792015
+    },
+    "35": {
+      "residuals_pred_minus_obs": [
+        4.49,
+        4.44,
+        0.96,
+        0.32,
+        -0.7,
+        -1.22
+      ],
+      "pred_peak_day": 1.0,
+      "obs_peak_day": 3.0,
+      "peak_log_height_error": 2.847681247977161,
+      "peak_ratio_pred_over_obs": 17.247742200392548
+    },
+    "40": {
+      "residuals_pred_minus_obs": [
+        5.22,
+        3.22,
+        0.54,
+        -0.4,
+        -1.47,
+        -1.44
+      ],
+      "pred_peak_day": 1.0,
+      "obs_peak_day": 3.0,
+      "peak_log_height_error": 3.972875988318503,
+      "peak_ratio_pred_over_obs": 53.13713306735954
+    }
+  },
+  "thresholds": {
+    "preregistered_2xB_max": 3.6514836902928933,
+    "2xB_min": 2.7113345651087974,
+    "2x_joint_in_sample": 1.4010055485191308
+  },
+  "alternative_rules": {
+    "preregistered_2xB_max": {
+      "30": "not out",
+      "35": "not out",
+      "40": "not out"
+    },
+    "2xB_min": {
+      "30": "not out",
+      "35": "not out",
+      "40": "not out"
+    },
+    "2x_joint_in_sample": {
+      "30": "not out",
+      "35": "OUT",
+      "40": "OUT"
+    },
+    "2x_own_refit_rms": {
+      "30": "OUT",
+      "35": "OUT",
+      "40": "OUT"
+    }
+  },
+  "wording_correction": "'a shared fit does not even transfer 20->25 C' was wrong: the large benchmark comes from SINGLE-temperature fits (4 parameters on 6 points); the joint 20+25 C fit has in-sample RMS {'20': 0.7005027742595654, '25': 0.6367706465700294}.",
+  "between_day_peaks_dropped": "30 C: 101 uL/kg/h at 2.69 d; 35 C: 32.6 at 2.67 d (only daily readings kept)."
+}
