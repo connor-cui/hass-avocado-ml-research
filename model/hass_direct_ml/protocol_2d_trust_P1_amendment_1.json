@@ -1,0 +1,31 @@
+{
+  "study": "2d-trust (P1) amendment 1: the quantitative detector test on Eaks 1978",
+  "date": "2026-12-06",
+  "written_before": "any Eaks 1978 value was digitised or scored. Status of the data, stated honestly: the Eaks 1978 figures were viewed in an earlier project phase (research_phase_3 source_audit.md), and while writing this amendment Claude looked at page 2 (Fig. 1, 20 and 25 C) to list which series exist. No number was extracted and no network or detector has been applied to any 1978 series. The detector scores below were all fixed in protocol_2d_trust_P1.json or are fixed here; none can be tuned on these data.",
+  "parent": "protocol_2d_trust_P1.json (its 'quantitative_test (later)' section). This amendment fills in the parts left open there.",
+  "series": {
+    "positives (fixed now, from the published biology, not from any digitised value)": "Eaks 1978 untreated Hass held at constant 30, 35 and 40 C from harvest (Fig. 2). The paper states that ethylene production at 30-35 C peaked far lower than at 20-25 C and was essentially absent at 40 C, with no climacteric at 40 C. The Gwanpua mechanism has only Arrhenius temperature dependence and cannot produce high-temperature inhibition, so these series are known to lie outside the model's scope. Caveat fixed now: they are also outside the 2c network's training temperature range (4-25 C), so a detector may flag them for the design alone; this confound is reported, not removed.",
+    "negatives": "Eaks 1978 untreated Hass at 20 and 25 C (Fig. 1) plus the 5 eligible Eaks 1983 series of protocol_2c.json (already scored by the P1 case study on scores 1, 2 and baseline; reused as negatives, which protocol_2d_trust_P1.json allows because it requires fresh POSITIVES).",
+    "secondary set": "Primary set plus the 2 chilling-injured Eaks 1983 series as extra positives (5 positives vs 7 negatives).",
+    "excluded": "Fig. 4 (temperature switch after two days) and Fig. 5 (propylene)."
+  },
+  "digitisation (fixed now)": {
+    "method": "Axis calibration from tick-label pixel positions on the page images in model/Hass Avocado ML/research_phase_3_2026_11_11/data/sources/ (no download); right-hand ethylene axis (uL C2H4/kg/h) only; dashed-line markers only, solid CO2 curves ignored.",
+    "independent_repeat": "A second, independent digitisation by a separate agent that does not see the first. Final value = mean of the two; the per-point absolute difference is reported. If the two disagree by more than 25 uL/kg/h on any point, that point is re-read by both and the disagreement is reported.",
+    "readings_kept": "Daily readings only: points within 0.2 d of an integer day; between-day peak markers are dropped (the paper says daily averages were supplemented by between-day peaks). The first reading (about 8 h after harvest) is assigned to day 0 if it lies below 0.5 d.",
+    "design_mapping": "T_C = chamber temperature; no pre-storage; chamber gas 0 (Purafil-scrubbed flow-through air); day 0 = harvest. Units: uL/kg/h converted to nmol/kg/s with the gas volume at the chamber temperature and 101,325 Pa (assumption: the paper does not state the volume convention).",
+    "usable": "At least 4 kept readings, first kept day <= 4, and the published-parameter simulation succeeds."
+  },
+  "scores (higher = more suspicious)": {
+    "score_1 (PRIMARY)": "Posterior-predictive residual SD with the frozen 2c network (P1 score_1), with the NaN-safe rule of study2d_trust_P1_case.py (failed, non-finite or negative simulations dropped and counted).",
+    "score_2": "Prior-predictive kNN percentile at the exact design (P1 score_2).",
+    "score_3 (density model, new)": "Exact-design prior-predictive density: 500 prior draws simulated at the series' design plus N(0, 0.3^2) noise on the kept readings; a Gaussian with Ledoit-Wolf-style shrinkage (covariance shrunk 20% toward its diagonal) is fitted; the score is the percentile of the observed curve's Mahalanobis distance among the 500 simulated curves' distances. Replaces the sbi logprob/MMD idea, which would need a library not installed here.",
+    "score_4 (PSIS, new)": "Pareto k-hat of importance weights w = exact sigma-marginal posterior / NPE density for 2,000 NPE draws (target as in study2c_recheck.py; NPE density = mixture density in u-space times the tanh-bound Jacobian). k-hat above 0.7 means the NPE posterior is not a usable approximation for that series.",
+    "baseline": "Residual SD of the published-parameter simulation (P1 baseline, no network)."
+  },
+  "dropped": "RNPE (robust NPE with spike-and-slab summary errors) would need a new trained network; it is not part of this test.",
+  "analysis": "AUC of each score (positives vs negatives, ties count 0.5) and the exact permutation p over all C(10,3) = 120 labelings (primary set) or C(12,5) = 792 (secondary set).",
+  "criteria (primary set, primary score_1)": "PASS: AUC >= 0.8. UNRELIABLE: AUC < 0.6, in which case no in-distribution result from score_1 may be cited as support for real-data validity. Between 0.6 and 0.8: inconclusive. The other scores are reported with the same thresholds as secondary results (no multiplicity correction; 5 scores are compared, which is stated).",
+  "kill": "Fewer than 3 usable positives or fewer than 3 usable negatives.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
