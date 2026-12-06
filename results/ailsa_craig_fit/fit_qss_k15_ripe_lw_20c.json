@@ -1,0 +1,16 @@
+{
+ "options_only": true,
+ "sigma": 0.3,
+ "options": {
+  "fixed": {
+   "kdiff_ref": 9.951453295824564,
+   "Ea_clim": 59000.0
+  },
+  "c0_mode": "qss",
+  "free_ea": false,
+  "ext": "ripe",
+  "weighting": "lab",
+  "dev_set": "screened_x4_20C_20261206"
+ },
+ "note": "2026-12-06: extension options for the 20 C-only LOLO (copied from the 4-lab run)"
+}
