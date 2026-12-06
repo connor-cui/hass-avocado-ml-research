@@ -1,7 +1,5 @@
-D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_level.py:38: RankWarning: Polyfit may be poorly conditioned
-  b1, b0 = np.polyfit(x, y, 1)
 Held-out lab  Slope per C  Scale applied
        CAN09       -0.085          1.152
        GAM20       -0.102          1.185
-        MA16       -0.000          1.000
+        MA16          NaN            NaN
        SAL07       -0.108          1.197
