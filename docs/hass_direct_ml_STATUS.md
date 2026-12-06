@@ -20,6 +20,13 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 
 **Study 3m** is done (6 Dec) and was double-critiqued. With Eq. 14, consistent mechanistic forecasters reach parity with the conformal GP (refit + conformal 4.55 vs 4.36; t95 −1.10 to 1.59) but do not beat it. F1m is unchanged (4.96): its posterior is mismatched and unconverged. Next best step: retrain the Study 3 emulator on mass-balance designs and sample with NUTS, for a fully consistent and converged hierarchical forecaster (audit item Study 3b).
 
+**Study 3b** is in progress (6 Dec). It pairs a consistent mass-balance emulator with a validated adaptive HMC.
+- The protocol was hashed at `8a18f66`, and the bank is built (117,332 runs).
+- Emulator v1 FAILED its simulation-only accuracy rule (0.063 > 0.05). The kill was applied (`7f4a8e1`).
+- Amendment 1 (one larger emulator, evaluated once) was hashed at `06b09d0`. The detached chain `study3b.py emulator_v2 -> validate -> lobo` is running, with gates.
+- If v2 fails, Study 3b stops.
+- Resume: rerun the first missing step. LOBO resumes from `results_study3b/fold_XX.npz`.
+
 Next candidates:
 - **(a)** done as Study 3m.
 - **(b)** Learned temperature-response correction (UDE-style), tested on fresh high-T data.
