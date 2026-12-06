@@ -1,0 +1,38 @@
+# Protocol hashes (append-only)
+
+Every frozen protocol, scoring script and frozen model file is recorded here with its SHA-256 and the commit that
+contains it. Rows are only ever added, never edited or removed. Hashes are of the file content as committed
+(`git show <commit>:<path> | sha256sum`), so Windows line-ending conversion in a working copy cannot change them.
+
+## Test A protocol, frozen 2026-12-06
+
+- Approval: the user, in chat on 2026-12-06 ("sure, but preserve every version"), replying to "Do you want to
+  freeze and hash the test-A protocol now?". AI-prepared (Claude).
+- Freeze commit (protocol and the frozen code): `04cc2514636f217fc137240079440480497ea30f`, committed
+  2026-12-06T13:22:58-05:00, pushed to `origin/ailsa-craig-tomato` (remote head confirmed equal to this commit).
+- Test-A ethylene values had not been opened by the AI at freezing (only metadata: series IDs, times, labs, origins).
+
+| File | SHA-256 |
+|---|---|
+| `docs/ailsa_craig_testA_protocol_FROZEN_20261206.md` | `b1d1002701a09b2bc176e9f0c28f238ed785c46acf89131c64816ccc9014d2f9` |
+| `docs/ailsa_craig_testA_protocol_DRAFT.md` (draft as of b3a243b, kept unchanged) | `598c0f19b281d9a513ae61c352a9553730c3fd6a1564b389ff79ef86e27f1764` |
+| `results/ailsa_craig_fit/fit_qss_k15_lw_x4.json` (Gwanpua v2 parent, 4-lab primary fit) | `979964844a52b9caa6b7aaaaa96a926ab7e03cfc2046f8066d97da60459b495c` |
+| `results/ailsa_craig_fit/fit_qss_k15_lw_x4_best_x.json` | `80b2411fe4074c05e1a6cfe884331abeae608ca91edc907e8f192cccff965be5` |
+| `results/ailsa_craig_fit/fit_qss_k15_lw_scr.json` (same model, 5-lab sensitivity fit) | `8f3dad6607243208a154822eeb6aeab8233ec326a9a341c81808bf2d4899e805` |
+| `results/ailsa_craig_fit/fit_qss_k15_lw_scr_best_x.json` | `a67cccc277335816fea7f713d4e01c5ae552d5f1a0c7620f2a6e9f57ac688a53` |
+| `model/ailsa_craig/fit_ac.py` | `a7df8a362e300294feade3ad5b341487b2b5025a12f554b2d9fb4edbb53166e2` |
+| `model/ailsa_craig/evaluate_ac.py` | `799bca4ea1afbf88d4a884077779bacb335e85095885be7f782f6141b99a7806` |
+| `model/ailsa_craig/simulate_ac.py` | `a60a52d04360da07740dd4b2596006a2eff0478871e0abe4a3d8dfca237638cd` |
+| `model/ailsa_craig/baseline_meancurve.py` | `502197707571f0f20a2a4d24bf297efc7a5525de1ee93a7a80f28617619b3f8b` |
+| `model/ailsa_craig/baseline_funcmean.py` | `bb28e575f299823c71f0296911b0e46411131f9f8912239142bed4a55b904d55` |
+
+Earlier draft versions (unchanged copies, `docs/protocol_versions/testA/`): 1d716e2 (12-04), 9e65edc and c285ebd
+(12-05), 08f3056 and b3a243b (12-06).
+
+Verify on scoring day:
+
+    git checkout 04cc2514636f217fc137240079440480497ea30f
+    git show 04cc251:docs/ailsa_craig_testA_protocol_FROZEN_20261206.md | sha256sum
+
+Pending (append below when done, before scoring): the test-A scoring script, written from the frozen protocol
+alone, with its SHA-256 and commit.
