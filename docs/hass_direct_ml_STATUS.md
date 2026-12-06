@@ -4,6 +4,10 @@ AI-maintained (Claude). Updated and committed with every change so any session o
 stopped. Branch: `main` (committed with `scripts/hass_commit.sh` while a tomato session holds the shared
 working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full write-up: its `README.md`.
 
+## Also in progress (6 Dec)
+
+Literature review and method plan requested by the user (deep research): output will be `docs/hass_ml_literature_review.md`.
+
 ## Current task: Study 2c (design-conditioned neural posterior estimator, out-of-study test)
 
 Protocol `protocol_2c.json`, hash in `prerun_hashes_2c.json`, pushed 2 Dec 22:06 (`75641d9`) before any
@@ -13,7 +17,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 |---|---|---|
 | Protocol written, hashed, pushed | done | `protocol_2c.json` |
 | Simulator + design features | done | `design_sim.py` |
-| Simulation bank (250,000 runs) | first attempt cut off when the 2 Dec session ended; smoke test passed 5 Dec (29/30 runs ok); full run started 5 Dec with 3 workers | `simbank_2c.py` -> `artifacts/simbank_2c.npz` |
+| Simulation bank (250,000 runs) | cut off by session ends on 2 Dec and 5 Dec; 6 Dec: made resumable (each chunk of 2,500 cached in `artifacts/simbank_2c_chunks/`, identical output) and relaunched as a detached process, 2 workers (other projects are using the CPU). Progress: count files in that folder (100 = done) | `simbank_2c.py` -> `artifacts/simbank_2c.npz` |
 | Train network, SBC, hash and push weights (freeze) | pending | `study2c_train.py` -> `results_study2c/` |
 | Apply frozen network + exact MCMC reference on Eaks 1983 | pending (only after the frozen weights are pushed) | `study2c_test.py` -> `results_study2c/test.json` |
 | Double independent critique, fixes | pending | |
