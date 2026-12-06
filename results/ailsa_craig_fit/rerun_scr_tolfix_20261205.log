@@ -2,3 +2,7 @@ start (dev set: screened_20261205 10 series) Sun Dec  6 01:53:05 EST 2026
 mean curve rc=0 Sun Dec  6 01:53:08 EST 2026
 stretch rc=0 Sun Dec  6 01:53:44 EST 2026
 lolo parent rc=0 Sun Dec  6 02:04:37 EST 2026
+stage5_cv rc=0 Sun Dec  6 02:07:12 EST 2026
+stage5_eb rc=0 Sun Dec  6 02:07:15 EST 2026
+stage5_stage rc=0 Sun Dec  6 02:07:17 EST 2026
+stage5_level rc=0 Sun Dec  6 02:07:19 EST 2026
