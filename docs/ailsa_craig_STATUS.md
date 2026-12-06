@@ -96,7 +96,7 @@ Gwanpua against the template, compared like with like:
   (from about 0.36 to near zero in the 5-lab set). Gwanpua is never better than the best warm baseline under any
   of the six rules tried. `stage5_fairwarm*` stays exploratory and is not a frozen model.
 20 C-only result (3 labs, no temperature transfer; mean per-lab log-RMSE): cold, functional mean 0.880, naive 0.910,
-kernel mean 0.936, Gwanpua v2 1.232 (better than naive only in SAL07); warm k = 2 with fixed priors (no CV with 3
+kernel mean 0.936, Gwanpua v2 1.232 (better than naive in SAL07 and marginally CAN09, much worse in GAM20: 1.84 vs 0.63); warm k = 2 with fixed priors (no CV with 3
 labs), template 1.086, Gwanpua v2 1.130, naive 1.132 (functional mean 0.844). Removing MA16 does not rescue
 Gwanpua: its losses are not caused by the 20 -> 25 C transfer. Very small (training on 2 labs; SAL07 has 1 series).
 If a run stopped: re-run only the missing steps of its script (each step logs rc= and commits).
