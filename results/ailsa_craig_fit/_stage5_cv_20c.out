@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_cv.py", line 116, in <module>
+    main()
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_cv.py", line 95, in main
+    inner_err[n][lam].append(lab_err(ite, [meth.predict(n, s, 2, lam) for s in ite]))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_cv.py", line 61, in predict
+    mu, sd = E.weighted_mean_sd(*E.pick_group(self.groups, ser["id"]))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\evaluate_ac.py", line 435, in pick_group
+    return groups.get(STAGE.get(sid), groups["all"])
+                                      ~~~~~~^^^^^^^
+KeyError: 'all'

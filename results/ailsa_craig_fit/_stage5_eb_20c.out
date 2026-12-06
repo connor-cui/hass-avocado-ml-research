@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_eb.py", line 188, in <module>
+    main()
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_eb.py", line 163, in main
+    mu_g, sd_g = E.weighted_mean_sd(*E.pick_group(ggroups, ser["id"]), floor=SD_FLOOR)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\evaluate_ac.py", line 435, in pick_group
+    return groups.get(STAGE.get(sid), groups["all"])
+                                      ~~~~~~^^^^^^^
+KeyError: 'all'

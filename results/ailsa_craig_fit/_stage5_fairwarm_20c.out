@@ -1,0 +1,16 @@
+{'Held-out lab': 'CAN09', 'Gwanpua v2 (fair prior)': 0.03125, 'Gwanpua v2 (fair prior) at grid edge': True, 'Template (fair prior)': 0.03125, 'Template (fair prior) at grid edge': True, 'Mean curve h=2 d (fair prior)': 0.03125, 'Mean curve h=2 d (fair prior) at grid edge': True}
+{'Held-out lab': 'GAM20', 'Gwanpua v2 (fair prior)': 0.03125, 'Gwanpua v2 (fair prior) at grid edge': True, 'Template (fair prior)': 8.0, 'Template (fair prior) at grid edge': True, 'Mean curve h=2 d (fair prior)': 0.03125, 'Mean curve h=2 d (fair prior) at grid edge': True}
+{'Held-out lab': 'SAL07', 'Gwanpua v2 (fair prior)': 0.03125, 'Gwanpua v2 (fair prior) at grid edge': True, 'Template (fair prior)': 4.0, 'Template (fair prior) at grid edge': False, 'Mean curve h=2 d (fair prior)': 2.0, 'Mean curve h=2 d (fair prior) at grid edge': False}
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_fairwarm.py", line 268, in <module>
+    bases = [c for c in tab.columns if c.startswith(("Template", "Mean curve"))]
+    ^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_fairwarm.py", line 229, in report
+    meth = FairMethods(train, prob, shared, gaps, lsc, f0s)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_fairwarm.py", line 164, in _read
+    return np.r_[(np.log(y[:k] + C) - np.log(yh + C)) / sr, (q[0] - mt) / (st * lam),
+^^^^^^^
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage4_ml.py", line 65, in require
+    raise FileNotFoundError(f"expected input missing: {path} (set AC_ALLOW_MISSING=1 to skip it knowingly)")
+FileNotFoundError: expected input missing: D:\Connor's_Drive\Codex_Editing\results\ailsa_craig_fit\lolo_cvprior_qss_k15_lw_20c_points.csv (set AC_ALLOW_MISSING=1 to skip it knowingly)
