@@ -1,0 +1,5 @@
+primary B=1.826 {30: 0.862, 35: 2.673, 40: 2.657} {30: 'IN SCOPE', 35: 'UNCLEAR', 40: 'UNCLEAR'} fails: False
+sens_40C_text_bound B=1.826 {30: 0.862, 35: 2.673, 40: 3.461} {30: 'IN SCOPE', 35: 'UNCLEAR', 40: 'UNCLEAR'} fails: False
+sens_digitisation_A B=1.676 {30: 1.058, 35: 2.651, 40: 2.74} {30: 'IN SCOPE', 35: 'UNCLEAR', 40: 'UNCLEAR'} fails: False
+sens_digitisation_B B=1.940 {30: 0.795, 35: 2.745, 40: 2.583} {30: 'IN SCOPE', 35: 'UNCLEAR', 40: 'UNCLEAR'} fails: False
+sens_day0_kept B=1.719 {30: 1.133, 35: 2.542, 40: 2.504} {30: 'IN SCOPE', 35: 'UNCLEAR', 40: 'UNCLEAR'} fails: False
