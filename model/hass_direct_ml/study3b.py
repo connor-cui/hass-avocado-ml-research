@@ -266,6 +266,8 @@ def _val_one(r):
 
 
 def validate():
+    if not json.loads((OUT / "emulator.json").read_text(encoding="utf-8"))["passes"]:
+        raise SystemExit("emulator failed its accuracy rule: kill (protocol)")
     with ProcessPoolExecutor(max_workers=int(os.environ.get("S3B_WORKERS", "3"))) as ex:
         runs = list(ex.map(_val_one, range(20)))
     n_conv = sum(r["converged"] for r in runs)
@@ -324,6 +326,8 @@ def fold(h):
 
 def lobo():
     import p0_scorecard as P
+    if not json.loads((OUT / "sampler_validation.json").read_text(encoding="utf-8"))["PASS"]:
+        raise SystemExit("sampler validation failed: kill (protocol)")
     with ProcessPoolExecutor(max_workers=int(os.environ.get("S3B_WORKERS", "3"))) as ex:
         list(ex.map(fold, range(NB)))
     s3m = OUT.parent / "results_study3m"
