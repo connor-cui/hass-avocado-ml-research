@@ -1,6 +1,6 @@
 # Test A scoring protocol (DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-04, as critique fix 17. **Status: draft for review.** The protocol becomes
+AI-drafted (Claude), 2026-12-04, as critique fix 17; development-set text corrected 2026-12-06. **Status: draft for review.** The protocol becomes
 binding only when you:
 1. edit and approve it;
 2. fill in the frozen model list in section 2;
@@ -22,8 +22,15 @@ Only metadata was read: series IDs, time points, labs and time origins.
 Secondary only (decided 2026-12-05, before any test-A scoring): CHY24-F1F-20H and CHY24-F1F-15H pass every
 test-A data rule (protocol screen, `docs/ailsa_craig_protocol_screen.md`) but are very early harvests (20 and
 15 DPA) from a lab already in test A. They are scored and reported separately and never enter the headline
-cluster verdict. Development set changed on 2026-12-05 (10 series / 5 labs); the frozen models must be fitted
-on that set.
+cluster verdict.
+
+Development sets (decided 2026-12-05, before any test-A scoring; text corrected 2026-12-06, where section 1
+said 5 labs and section 2 said 4):
+- **Primary:** `screened_x4_20261205`, 9 series from 4 labs (CAN09, GAM20, MA16, SAL07). ITO21 is excluded
+  because it fails screening rule X4 as written. All headline test-A results use models fitted on this set.
+- **Sensitivity only:** `screened_20261205`, 10 series from 5 labs (adds ITO21 at an assumed 25 C). The same
+  frozen models are fitted on this set as well and scored as a second, clearly labelled row. It never
+  replaces or decides the primary result.
 
 Limits to state with every result:
 - There are effectively **2 independent clusters**, not 4 labs, so no significance test is possible.
@@ -36,12 +43,16 @@ Limits to state with every result:
 
 ## 2. Frozen models (fill in before hashing)
 
-Each model is fitted on all development labs (screened set, 2026-12-05: 5 labs, or 4 if ITO21 is excluded) with the code at the frozen commit:
+Each model is fitted on all labs of the primary development set (4 labs, section 1) with the code at the frozen
+commit, and again on the 5-lab sensitivity set:
 - the Gwanpua parent, as finally chosen on development data (currently "Gwanpua v2": gap-pooled f0,
   empirical warm prior, cold prediction averaged over f0, per-lab weights);
-- the baselines: naive, template, and mean curve (h = 2 d);
+- the baselines: naive (constant); template with the cross-validated prior strength; template with the
+  hand-set prior (the plan's pre-specified bar); kernel mean curve (h = 2 d); functional mean curve
+  (flat ends);
 - at most one addition per task, chosen on development data before hashing: ________ (warm),
-  ________ (cold). If no addition passed the repaired rule, write "none".
+  ________ (cold). If no addition passed the repaired rule, write "none". (Development result as of
+  2026-12-06: nothing met the rule in either task or either set, so both blanks are currently "none".)
 
 Nothing is refitted, re-tuned or re-selected after test-A values are opened.
 
@@ -70,8 +81,11 @@ BAR12 is also reported on its own.
 
 ## 5. What counts as a result
 
-For each task, compare the frozen candidate with the best development baseline (warm: template;
-cold: mean curve), and Gwanpua with naive:
+For each task, compare the frozen candidate with the best development baseline on the primary set (warm:
+template with the cross-validated prior strength; cold: functional mean curve, flat ends), and Gwanpua with
+naive. The plan's pre-specified bars (hand-set template; kernel mean curve h = 2 d) are reported beside them.
+If both blanks in section 2 are "none", the comparisons are Gwanpua against naive and Gwanpua against the
+best baseline:
 - **Consistent with development:** the difference points the same way as on development in **both**
   clusters.
 - **Mixed:** it points the same way in one cluster only.
