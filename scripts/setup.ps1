@@ -30,7 +30,8 @@ try {
     foreach ($relative in @('results/model/current', 'data/synthetic')) {
         New-Item -ItemType Directory -Path (Join-Path $projectRoot $relative) -Force | Out-Null
     }
-    & $venvPython -c 'import numpy, pandas, scipy, matplotlib, nbformat, cv2; print("All project imports passed.")'
+    # Inner quotes are single quotes: Windows PowerShell 5.1 strips embedded double quotes from native arguments.
+    & $venvPython -c "import numpy, pandas, scipy, matplotlib, nbformat, cv2; print('All project imports passed.')"
     if ($LASTEXITCODE -ne 0) { throw 'Import verification failed.' }
     if ($CheckOnly) { Write-Host 'CheckOnly passed: existing dependencies usable; nothing installed.' }
     else { Write-Host 'Setup complete. Run: .\.venv\Scripts\python.exe tests/check_model.py' }

@@ -1,6 +1,7 @@
 # Environments and caches
 .venv/
 .venv_dl/
+.venv_broken_codex_20261206/
 tmp/
 __pycache__/
 *.pyc
