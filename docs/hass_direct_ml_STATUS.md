@@ -20,7 +20,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 | Simulation bank (250,000 runs) | done 6 Dec 04:14: 232,330 ok (7.1% failed, dropped as preregistered); solver work cap logged in `deviations_2c.json` | `artifacts/simbank_2c.npz` (chunk cache not committed) |
 | Amendment 1 (secondary checks from the literature audit), hashed before training | done 6 Dec | `protocol_2c_amendment_1.json`, `study2c_secondary.py` |
 | Amendment 2 (trust-radius rule), hashed before training | done 6 Dec | `protocol_2c_amendment_2.json` |
-| Train network, SBC, hash and push weights (freeze) | running (started 6 Dec) | `study2c_train.py` -> `results_study2c/` |
+| Train network, SBC, hash and push weights (freeze) | done 6 Dec: SBC criterion A passed; weights sha256 3fa1934f... pushed before any test | `study2c_train.py` -> `results_study2c/` |
 | P1 '2d-trust' protocol (detector positive controls) hashed before the test | done 6 Dec | `protocol_2d_trust_P1.json` |
 | Apply frozen network + exact MCMC reference on Eaks 1983 | pending (only after the frozen weights are pushed) | `study2c_test.py` -> `results_study2c/test.json` |
 | Secondary checks (after test) | pending | `study2c_secondary.py` -> `results_study2c/secondary.json` |
