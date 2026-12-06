@@ -1,0 +1,31 @@
+recovery 0
+recovery 1
+recovery 2
+recovery 3
+recovery 4
+recovery 5
+recovery 6
+recovery 7
+recovery 8
+recovery 9
+recovery 10
+recovery 11
+recovery 12
+recovery 13
+recovery 14
+recovery 15
+recovery 16
+recovery 17
+recovery 18
+recovery 19
+recovery 20
+recovery 21
+recovery 22
+recovery 23
+   Study      Quantity  Truth / real fit  Median  Median log ratio  Mean log ratio  Median ratio  SD of log ratio Replicates above truth  Sign test p (two-sided) Within 25 % of truth
+recovery          Vmax             0.115   0.126             0.091           0.104         1.095            0.106                  21/24                      0.0                22/24
+recovery     kclim_ref             0.212   0.241             0.127           0.115         1.136            0.103                  21/24                      0.0                18/24
+recovery       Km_clim             0.001   0.001             0.306           0.352         1.359            0.186                  24/24                      0.0                 6/24
+recovery     kclim_25C             0.758   0.861             0.127           0.115         1.136            0.103                  21/24                      0.0                18/24
+recovery Vmax_over_rho             0.000   0.000             0.091           0.104         1.095            0.106                  21/24                      0.0                22/24
+recovery     theta_25C             0.075   0.094             0.222           0.248         1.249            0.168                  23/24                      0.0                12/24
