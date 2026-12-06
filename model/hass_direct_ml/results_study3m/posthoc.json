@@ -1,0 +1,33 @@
+{
+  "note": "POST HOC (after the Study 3m critique; reviewer B: 'F5m roughly level with F4' was untested). Same barrel t-interval as the primary.",
+  "tests": {
+    "F5m_refit_cvconformal_minus_F4": {
+      "mean": 0.2441434351718616,
+      "t95": [
+        -1.1040641986289148,
+        1.5923510689726381
+      ],
+      "barrels_better_than_F4": 5,
+      "wilcoxon_p": 0.76953125
+    },
+    "F6m_published_cvconformal_minus_F4": {
+      "mean": -0.06280896545033716,
+      "t95": [
+        -1.1739317380263738,
+        1.0483138071256994
+      ],
+      "barrels_better_than_F4": 6,
+      "wilcoxon_p": 0.431640625
+    },
+    "F2m_laplace_minus_F4": {
+      "mean": 1.5613676879235006,
+      "t95": [
+        -1.1805121554863822,
+        4.303247531333383
+      ],
+      "barrels_better_than_F4": 5,
+      "wilcoxon_p": 0.431640625
+    }
+  },
+  "F6m_caveat": "published parameters were calibrated on T01-T09 (8 of the 10 scored barrels): not a leak-free forecaster"
+}
