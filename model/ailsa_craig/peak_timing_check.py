@@ -75,9 +75,9 @@ def model_gaps():
 
 def main():
     obs = observed()
-    obs.to_csv(F.OUT / "peak_timing_observed.csv", index=False)
+    obs.to_csv(F.OUT / f"peak_timing_observed{F.RUN_SUFFIX}.csv", index=False)
     mod = model_gaps()
-    mod.to_csv(F.OUT / "peak_timing_model.csv", index=False)
+    mod.to_csv(F.OUT / f"peak_timing_model{F.RUN_SUFFIX}.csv", index=False)
     used = obs[obs["Bracketed"]]
     print(used[["Series", "Peak day after breaker", "Days"]].to_string(index=False))
     print(f"\nEligible {len(obs)}, bracketed {len(used)}; observed peak day: median "

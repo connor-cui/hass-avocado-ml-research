@@ -65,25 +65,33 @@ def main():
     cold["Gwanpua v2 (parent)"] = (pick(base, "Mechanistic v2"), "Cold pred")
     for f, kind in [("lolo_cvprior_", "warm"), ("lolo_eb_", "warm"), ("lolo_stagecov_", "cold"), ("lolo_level_", "cold")]:
         p = OUT / f"{f}{TAG}_points.csv"
-        if p.exists():
+        if S.require(p):
             d = pd.read_csv(p)
             for m in d["Model"].unique():
                 (warm if kind == "warm" else cold)[m] = (pick(d, m), "Warm pred" if kind == "warm" else "Cold pred")
     for name, tag in EXT_TAGS.items():
         p = OUT / f"lolo_{tag}_points.csv"
-        if p.exists():
+        if S.require(p):
             e = S.load_points(tag)
             warm[f"Extension {name} (v2)"] = (pick(e, "Mechanistic v2"), "Warm pred")
             cold[f"Extension {name} (median f0)"] = (pick(e, "Mechanistic"), "Cold pred")
             cold[f"Extension {name} shape + mean-curve level"] = (hybrid(pick(e, "Mechanistic"), mc2), "pred")
+    # 2026-12-06 (post hoc, research review): functional-mean baseline (baseline_funcmean.py). Its names start
+    # with "Mean curve", so it joins the baseline family; effect_report.py uses the hardest baseline per task.
+    p = OUT / f"lolo_funcmean{S.SFX}_points.csv"
+    if S.require(p):
+        d = pd.read_csv(p)
+        for m in d["Model"].unique():
+            warm[m] = (pick(d, m), "Warm pred")
+            cold[m] = (pick(d, m), "Cold pred")
     p = OUT / f"lolo_stretch{S.SFX}_points.csv"
-    if p.exists():
+    if S.require(p):
         d = pd.read_csv(p)
         warm["Template + stretch (CV prior strength)"] = (d, "Warm pred")
         cold["Template + stretch"] = (d, "Cold pred")
     # 2026-12-05: predictors trained on fold-honest synthetic data (stage5_synth.py), each with its own control.
     p = OUT / f"lolo_synth_{TAG}_points.csv"
-    if p.exists():
+    if S.require(p):
         d = pd.read_csv(p)
         for m in d["Model"].unique():
             warm[m] = (pick(d, m), "Warm pred")
@@ -130,13 +138,19 @@ def main():
         rows += r_ + b_
     dec = pd.DataFrame(rows).drop(columns=["_core", "_effect", "_t_lo", "Bootstrap 95% CI",
                                            "Works (old rule, dev only)", "Test-A direction"])
+    stf = S.single_temperature_folds()        # fix 2026-12-06 (code audit item 4)
+    dec["Caveat"] = ""
+    if stf:
+        dec["Caveat"] = np.where(dec["Comparison"].str.contains("|".join(S.TEMP_DEPENDENT) + "|level, temperature|temperature level"),
+                                 f"uninformative in this set: fold(s) {', '.join(stf)} train on one temperature", "")
+    dec.insert(1, "Development set", S.F.DEV_SET_ID)
     dec.to_csv(OUT / f"stage5{S.SFX}_decisions.csv", index=False)
     for kind, tab in tables.items():
         tab.round(3).to_csv(OUT / f"stage5{S.SFX}_{kind.lower()}_per_lab.csv")
         print(f"\n{kind}: mean per-lab log-RMSE\n", tab.mean().sort_values().round(3).to_string())
     pd.set_option("display.width", 320); pd.set_option("display.max_colwidth", 90)
     print("\n", dec[["Comparison", "Role", "Parent mean", "Child mean", "Labs improved", "Worst lab change",
-                     "Sign-flip p", "Beats control", "Effect criteria met",
+                     "Sign-flip p", "Beats control", "Effect criteria met", "Verdict",
                      "Works (dev effect rule, 2026-12-05)"] + (["Child shape score"] if "Child shape score" in dec else [])
                 ].to_string(index=False))
 

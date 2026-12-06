@@ -11,7 +11,13 @@ the real design (10 series, 5 labs, these times and temperatures) can and cannot
              The real measurements, each multiplied by 1 + N(0, 0.05) or N(0, 0.10) (the AugGuide method in
              synthetic_data/), refitted the same way with sigma re-estimated. 6 replicates each. Shows how
              stable the fitted parameters are to small measurement changes.
-Output: results/ailsa_craig_fit/synthetic_recovery_{replicates,summary}.csv
+Output: results/ailsa_craig_fit/synthetic_recovery{suffix}_{replicates,summary}.csv
+
+Version 2 (2026-12-06, research review "Ailsa Craig fixes after X4 rerun", mechanistic notes): `--v2` writes
+synthetic_recovery{suffix}_v2_*.csv with (a) no clipping at 0 (log(y + 0.1) is defined for y > -0.1, so the
+noise matches the fit's error model exactly; clipping lifted near-zero points by about sigma/sqrt(2 pi)),
+(b) 24 replicates and 24 starts, and (c) one extra start AT the truth, recorded separately, so an optimiser
+failure (truth start reaches a lower cost than the random starts) can be told apart from a real ridge.
 """
 from __future__ import annotations
 
@@ -30,7 +36,9 @@ from model.ailsa_craig import fit_ac as F  # noqa: E402
 from model.ailsa_craig import evaluate_ac as E  # noqa: E402
 
 TAG = "qss_k15_lw" + F.RUN_SUFFIX
-N_REC, N_NOISE, STARTS, WORKERS = 12, 6, 12, 3
+V2 = "--v2" in sys.argv
+N_REC, N_NOISE, STARTS, WORKERS = (24, 6, 24, 3) if V2 else (12, 6, 12, 3)
+VSFX = F.RUN_SUFFIX + ("_v2" if V2 else "")
 C = F.C_LOG
 
 
@@ -58,17 +66,22 @@ def main():
     sh_t, f0_t, s_t = prob0.unpack(x_true)
     rows = [{"Study": "truth (full-data fit)", "Replicate": 0, "Cost": meta["cost"], "Sigma": sig,
              **{k: sh_t[k] for k in ("Vmax", "kclim_ref", "Km_clim")}, **E.derived(sh_t)}]
-    out = F.OUT / f"synthetic_recovery{F.RUN_SUFFIX}_replicates.csv"
+    out = F.OUT / f"synthetic_recovery{VSFX}_replicates.csv"
     rng = np.random.default_rng(20261205)
     for rep in range(N_REC):
         syn = []
         for i, ser in enumerate(real):
             m = prob0.predict(sh_t, f0_t[i], s_t[prob0.lab_idx[i]], ser)
-            y = np.clip(np.exp(np.log(m + C) + rng.normal(0, sig, len(m))) - C, 0, None)
-            syn.append({**ser, "y": y})
+            y = np.exp(np.log(m + C) + rng.normal(0, sig, len(m))) - C
+            syn.append({**ser, "y": y if V2 else np.clip(y, 0, None)})
         p = make_problem(syn, sig, o)
         best = F.multistart(p, STARTS, WORKERS, seed=7000 + rep)[0]
-        rows.append(record("recovery", rep, p, best, f0_t))
+        row = record("recovery", rep, p, best, f0_t)
+        if V2:
+            tr = F._one_start((p, x_true, -1))
+            row["Truth-start cost"] = tr["cost"]
+            row["Random starts missed a lower optimum"] = bool(tr["cost"] < best["cost"] - 1e-6)
+        rows.append(row)
         pd.DataFrame(rows).to_csv(out, index=False)
         print("recovery", rep, flush=True)
     for study, sd in (("noise_5", 0.05), ("noise_10", 0.10)):
@@ -100,12 +113,12 @@ def summarise(df):
                          "Sign test p (two-sided)": binomtest(up, len(g)).pvalue,
                          "Within 25 % of truth": f"{int((lr.abs() < np.log(1.25)).sum())}/{len(g)}"})
     out = pd.DataFrame(summ)
-    out.to_csv(F.OUT / f"synthetic_recovery{F.RUN_SUFFIX}_summary.csv", index=False)
+    out.to_csv(F.OUT / f"synthetic_recovery{VSFX}_summary.csv", index=False)
     print(out.round(3).to_string(index=False))
 
 
 if __name__ == "__main__":
     if "--summary-only" in sys.argv:
-        summarise(pd.read_csv(F.OUT / f"synthetic_recovery{F.RUN_SUFFIX}_replicates.csv"))
+        summarise(pd.read_csv(F.OUT / f"synthetic_recovery{VSFX}_replicates.csv"))
     else:
         main()

@@ -34,6 +34,15 @@ def arrhenius(kref, ea, temp_k):
     return kref * np.exp(-(ea / R) * (1.0 / temp_k - 1.0 / T_REF))
 
 
+def _omf(f, b_tail, lo=0.0):
+    """(1 - f) ** b_tail. Fix 2026-12-06 (code audit item 9): for a non-integer exponent, f a round-off above 1
+    (allowed by F_TOL) gave NaN and the solver failed; 1 - f is clipped at `lo` when b_tail != 1. b_tail = 1 (the
+    paper's Eq. 1) is left exactly as before."""
+    if b_tail == 1.0:
+        return 1.0 - f
+    return np.clip(1.0 - f, lo, None) ** b_tail
+
+
 def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tail=1.0, p_basal=0.0):
     """Gwanpua 2018 Eq. 1 (climacteric state) and Eq. 2 (endogenous ethylene mass balance).
 
@@ -42,7 +51,7 @@ def ethylene_rhs(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b_tai
       b_tail (-): Eq. 1 uses (1 - f)**b_tail; b_tail > 1 slows the approach to f = 1 (slower decline).
     """
     c, f = y
-    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail  # Eq. 1 (b_tail = 1 in the paper)
+    dfdt = kclim * c / (km_clim + c) * f * _omf(f, b_tail)  # Eq. 1 (b_tail = 1 in the paper)
     dcdt = vmax * dfdt + p_ripe * f + p_basal - kdiff * (c - c_out)   # Eq. 2 (p_ripe = p_basal = 0 in the paper)
     return [dcdt, dfdt]
 
@@ -54,7 +63,7 @@ def ethylene_rhs_lag(t, y, vmax, kdiff, kclim, km_clim, c_out=0.0, p_ripe=0.0, b
     Eq. 2 becomes dC/dt = A + p_ripe f + p_basal - kdiff (C - C_out). As k_lag -> infinity, A = Vmax df/dt
     and the paper's model is recovered. k_lag has no temperature dependence (assumption; data are 20-25 C)."""
     c, f, a = y
-    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail
+    dfdt = kclim * c / (km_clim + c) * f * _omf(f, b_tail)
     dcdt = a + p_ripe * f + p_basal - kdiff * (c - c_out)
     dadt = k_lag * (vmax * dfdt - a)
     return [dcdt, dfdt, dadt]
@@ -67,7 +76,7 @@ def qss_c0(vmax, kdiff, kclim, km_clim, f, p_ripe=0.0, b_tail=1.0, p_basal=0.0):
     kdiff*C^2 + B*C - P*f*Km = 0 with B = kdiff*Km - Vmax*kclim*g - P*f. Its non-negative root is
     returned; with P = 0 this equals max(Vmax*kclim*g/kdiff - Km, 0) (the earlier formula).
     """
-    g = f * (1.0 - f) ** b_tail
+    g = f * _omf(f, b_tail)
     p = p_ripe * f + p_basal                       # constant production terms (p_basal: critique 31)
     b = kdiff * km_clim - vmax * kclim * g - p
     disc = b * b + 4.0 * kdiff * p * km_clim
@@ -141,7 +150,7 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
                              tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
         else:
             # A starts in balance with the production demand at (C0, f0), so the start is a steady state too.
-            a0 = vmax_t * kclim * c0 / (km_clim + c0) * f0 * (1.0 - f0) ** b_tail
+            a0 = vmax_t * kclim * c0 / (km_clim + c0) * f0 * _omf(f0, b_tail)
             y, info = odeint(ethylene_rhs_lag, [c0, f0, a0], grid,
                              args=(vmax_t, kdiff, kclim, km_clim, 0.0, p_ripe, b_tail, p_basal, k_lag),
                              tfirst=True, rtol=RTOL, atol=ATOL, full_output=True, mxstep=50000)
@@ -167,7 +176,7 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
 def _rhs_multi(t, y, vmax, kdiff, kclim, km_clim, p_ripe, b_tail, p_basal):
     n = y.size // 2
     c, f = y[:n], y[n:]
-    dfdt = kclim * c / (km_clim + c) * f * (1.0 - f) ** b_tail
+    dfdt = kclim * c / (km_clim + c) * f * _omf(f, b_tail)
     return np.concatenate([vmax * dfdt + p_ripe * f + p_basal - kdiff * c, dfdt])
 
 
@@ -175,8 +184,8 @@ def _jac_multi(t, y, vmax, kdiff, kclim, km_clim, p_ripe, b_tail, p_basal):
     """Analytic Jacobian of _rhs_multi (each fruit couples only its own c and f)."""
     n = y.size // 2
     c, f = y[:n], y[n:]
-    g = f * (1.0 - f) ** b_tail
-    dg = (1.0 - f) ** b_tail - b_tail * f * (1.0 - f) ** (b_tail - 1.0)
+    g = f * _omf(f, b_tail)
+    dg = _omf(f, b_tail) - (b_tail * f * _omf(f, b_tail - 1.0, lo=1e-12) if b_tail != 1.0 else f)
     h = kclim * c / (km_clim + c)
     dh = kclim * km_clim / (km_clim + c) ** 2
     i = np.arange(n)
