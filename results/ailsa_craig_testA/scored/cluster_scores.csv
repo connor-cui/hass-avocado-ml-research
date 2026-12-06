@@ -1,0 +1,81 @@
+Set,Task,Cluster,Model,Primary score,Series
+4-lab (primary),cold,BTI network,Gwanpua v2,0.49412505807279405,3
+4-lab (primary),cold,BTI network,Mean curve (h=2 d),0.8353678907438203,3
+4-lab (primary),cold,BTI network,"Mean curve, functional (flat ends)",0.9598571239956221,3
+4-lab (primary),cold,BTI network,Naive,0.9323899467748525,3
+4-lab (primary),cold,BTI network,Template (hand-set prior),0.7313508596662986,3
+4-lab (primary),cold,Huazhong,Gwanpua v2,0.2868289897190643,1
+4-lab (primary),cold,Huazhong,Mean curve (h=2 d),0.6923810313169948,1
+4-lab (primary),cold,Huazhong,"Mean curve, functional (flat ends)",0.8635869775116453,1
+4-lab (primary),cold,Huazhong,Naive,0.8541486394992737,1
+4-lab (primary),cold,Huazhong,Template (hand-set prior),0.6329474576399714,1
+4-lab (primary),cold,secondary,Gwanpua v2,0.5472079465002678,2
+4-lab (primary),cold,secondary,Mean curve (h=2 d),0.2402753417483755,2
+4-lab (primary),cold,secondary,"Mean curve, functional (flat ends)",0.5484922329931583,2
+4-lab (primary),cold,secondary,Naive,0.4485307857818457,2
+4-lab (primary),cold,secondary,Template (hand-set prior),0.4542729963545576,2
+4-lab (primary),cold,BAR12 alone,Gwanpua v2,1.030525323816258,1
+4-lab (primary),cold,BAR12 alone,"Mean curve, functional (flat ends)",1.3984017238450652,1
+4-lab (primary),cold,BAR12 alone,Mean curve (h=2 d),1.4847260608218316,1
+4-lab (primary),cold,BAR12 alone,Template (hand-set prior),0.9669605170514766,1
+4-lab (primary),cold,BAR12 alone,Naive,1.6334015977137843,1
+4-lab (primary),warm,BTI network,Gwanpua v2,0.9490397690863931,3
+4-lab (primary),warm,BTI network,Mean curve h=2 d (CV prior strength),0.9105282413785849,3
+4-lab (primary),warm,BTI network,Naive,1.7881959734416542,3
+4-lab (primary),warm,BTI network,Template (CV prior strength),0.5283834622802875,3
+4-lab (primary),warm,BTI network,Template (hand-set prior),0.804816023148997,3
+4-lab (primary),warm,Huazhong,Gwanpua v2,0.7491146695375135,1
+4-lab (primary),warm,Huazhong,Mean curve h=2 d (CV prior strength),1.1237314512794478,1
+4-lab (primary),warm,Huazhong,Naive,1.2736545409026927,1
+4-lab (primary),warm,Huazhong,Template (CV prior strength),0.9186592616830196,1
+4-lab (primary),warm,Huazhong,Template (hand-set prior),0.9509376964515344,1
+4-lab (primary),warm,secondary,Gwanpua v2,1.0451041073620893,2
+4-lab (primary),warm,secondary,Mean curve h=2 d (CV prior strength),0.4995936527757379,2
+4-lab (primary),warm,secondary,Naive,0.5993296771153022,2
+4-lab (primary),warm,secondary,Template (CV prior strength),0.4229465316277804,2
+4-lab (primary),warm,secondary,Template (hand-set prior),0.3941831282526907,2
+4-lab (primary),warm,BAR12 alone,Gwanpua v2,1.9638155850403016,1
+4-lab (primary),warm,BAR12 alone,Template (CV prior strength),0.980395114495386,1
+4-lab (primary),warm,BAR12 alone,Template (hand-set prior),1.6768440838630088,1
+4-lab (primary),warm,BAR12 alone,Mean curve h=2 d (CV prior strength),1.427926570457121,1
+4-lab (primary),warm,BAR12 alone,Naive,3.381926450167001,1
+5-lab (sensitivity),cold,BTI network,Gwanpua v2,0.6341397347435682,3
+5-lab (sensitivity),cold,BTI network,Mean curve (h=2 d),0.8431499427277608,3
+5-lab (sensitivity),cold,BTI network,"Mean curve, functional (flat ends)",0.9651276163546104,3
+5-lab (sensitivity),cold,BTI network,Naive,0.9323899467748525,3
+5-lab (sensitivity),cold,BTI network,Template (hand-set prior),0.9065036618502305,3
+5-lab (sensitivity),cold,Huazhong,Gwanpua v2,0.4807782152735141,1
+5-lab (sensitivity),cold,Huazhong,Mean curve (h=2 d),0.7424079085508563,1
+5-lab (sensitivity),cold,Huazhong,"Mean curve, functional (flat ends)",0.9135842542591616,1
+5-lab (sensitivity),cold,Huazhong,Naive,0.8541486394992738,1
+5-lab (sensitivity),cold,Huazhong,Template (hand-set prior),0.8697554731355935,1
+5-lab (sensitivity),cold,secondary,Gwanpua v2,0.276989147652313,2
+5-lab (sensitivity),cold,secondary,Mean curve (h=2 d),0.2609057216765073,2
+5-lab (sensitivity),cold,secondary,"Mean curve, functional (flat ends)",0.5849506035172205,2
+5-lab (sensitivity),cold,secondary,Naive,0.4485307857818457,2
+5-lab (sensitivity),cold,secondary,Template (hand-set prior),0.7569106404330488,2
+5-lab (sensitivity),cold,BAR12 alone,Gwanpua v2,1.072618135942372,1
+5-lab (sensitivity),cold,BAR12 alone,"Mean curve, functional (flat ends)",1.3397951005738904,1
+5-lab (sensitivity),cold,BAR12 alone,Mean curve (h=2 d),1.4564517614753807,1
+5-lab (sensitivity),cold,BAR12 alone,Template (hand-set prior),0.9575815136223296,1
+5-lab (sensitivity),cold,BAR12 alone,Naive,1.6334015977137843,1
+5-lab (sensitivity),warm,BTI network,Gwanpua v2,0.8339834611743863,3
+5-lab (sensitivity),warm,BTI network,Mean curve h=2 d (CV prior strength),0.8889556440986333,3
+5-lab (sensitivity),warm,BTI network,Naive,1.7881959734416542,3
+5-lab (sensitivity),warm,BTI network,Template (CV prior strength),0.5273343069271617,3
+5-lab (sensitivity),warm,BTI network,Template (hand-set prior),0.7790048783225171,3
+5-lab (sensitivity),warm,Huazhong,Gwanpua v2,0.893386343653938,1
+5-lab (sensitivity),warm,Huazhong,Mean curve h=2 d (CV prior strength),1.1332126893904366,1
+5-lab (sensitivity),warm,Huazhong,Naive,1.2736545409026927,1
+5-lab (sensitivity),warm,Huazhong,Template (CV prior strength),0.8553901937560265,1
+5-lab (sensitivity),warm,Huazhong,Template (hand-set prior),0.922499098663995,1
+5-lab (sensitivity),warm,secondary,Gwanpua v2,0.651150556581341,2
+5-lab (sensitivity),warm,secondary,Mean curve h=2 d (CV prior strength),0.5208413371620773,2
+5-lab (sensitivity),warm,secondary,Naive,0.5993296771153022,2
+5-lab (sensitivity),warm,secondary,Template (CV prior strength),0.4220384358664083,2
+5-lab (sensitivity),warm,secondary,Template (hand-set prior),0.394689646978025,2
+5-lab (sensitivity),warm,BAR12 alone,Gwanpua v2,1.9886147247651875,1
+5-lab (sensitivity),warm,BAR12 alone,Template (CV prior strength),1.0286709207046334,1
+5-lab (sensitivity),warm,BAR12 alone,Template (hand-set prior),1.6726214342552792,1
+5-lab (sensitivity),warm,BAR12 alone,Mean curve h=2 d (CV prior strength),1.2199156948338126,1
+5-lab (sensitivity),warm,BAR12 alone,Naive,3.381926450167001,1

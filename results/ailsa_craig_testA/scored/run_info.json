@@ -1,0 +1,12 @@
+{
+ "mode": "score",
+ "finished": "2026-12-06T14:31:22",
+ "git_head": "1fd0935575533ecf7edcbbaed476efff775851d1",
+ "protocol": "docs/ailsa_craig_testA_protocol_FROZEN_20261206.md",
+ "protocol_sha256": "b1d1002701a09b2bc176e9f0c28f238ed785c46acf89131c64816ccc9014d2f9",
+ "freeze_commit": "04cc2514636f217fc137240079440480497ea30f",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "numpy": "2.2.6",
+ "pandas": "2.2.3",
+ "scipy": "1.15.3"
+}

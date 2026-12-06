@@ -1,0 +1,13 @@
+Set,Task,Comparison,Role,Development direction (frozen rule),BTI network: diff (Gwanpua - comparator),Huazhong: diff (Gwanpua - comparator),Result,Development shape-score diff (Gwanpua - comparator),"Development direction (shape score, reported beside)"
+4-lab (primary),warm,Gwanpua v2 vs Template (CV prior strength),best development baseline,Gwanpua worse,0.4207,-0.1695,Mixed,,
+4-lab (primary),warm,Gwanpua v2 vs Naive,naive,Gwanpua better,-0.8392,-0.5245,Consistent with development,,
+4-lab (primary),warm,Gwanpua v2 vs Template (hand-set prior),pre-specified bar (reported beside),Gwanpua worse,0.1442,-0.2018,Mixed,,
+4-lab (primary),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",best development baseline,Gwanpua worse,-0.4657,-0.5768,Not consistent,0.0465,Gwanpua worse
+4-lab (primary),cold,Gwanpua v2 vs Naive,naive,Gwanpua worse,-0.4383,-0.5673,Not consistent,-0.0887,Gwanpua better
+4-lab (primary),cold,Gwanpua v2 vs Mean curve (h=2 d),pre-specified bar (reported beside),Gwanpua worse,-0.3412,-0.4056,Not consistent,-0.0232,Gwanpua better
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),best development baseline,Gwanpua worse,0.3066,0.038,Consistent with development,,
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,naive,Gwanpua better,-0.9542,-0.3803,Consistent with development,,
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),pre-specified bar (reported beside),Gwanpua worse,0.055,-0.0291,Mixed,,
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",best development baseline,Gwanpua worse,-0.331,-0.4328,Not consistent,0.1086,Gwanpua worse
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,naive,Gwanpua worse,-0.2983,-0.3734,Not consistent,-0.0884,Gwanpua better
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),pre-specified bar (reported beside),Gwanpua worse,-0.209,-0.2616,Not consistent,0.0047,Gwanpua worse
