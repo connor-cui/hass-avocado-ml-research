@@ -12,7 +12,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Research review of fixes (deep research, 4 notes) | done 12-06 | `reports/Ailsa Craig fixes after X4 rerun.md` |
 | **Review fixes implemented** (bug-1 gap reference in ripe/basal, tail round-off, verdicts naming effect/control, leak and single-temperature guards, functional-mean baseline, effect report with Bayesian verdict and selection adjustment, bounds report, both-set combiner, recovery v2) | done, 32 tests pass; branch `ailsa-craig-fixes-20261206` merged (f5b4dc2) | deviations log 12-06 row |
 | Fixes rerun, both sets (LOLO ripe/basal/tail, stage 5, functional mean, stage 4/5, effect + bounds reports, combiner) | main results done 04:58 (all rc=0). Follow-up fixes 05:00-05:15: effect report kept all labs in the selection set, blend counted as a candidate, duplicates counted once; cold bar in stage 4/5 = better of kernel and functional mean curves (ed03a76, 4ab398d). **Synthetic recovery v2 still running** (both sets, about 1.5-3 h) | `rerun_fixes_20261206_{x4,scr,both}.log`, `effect_report_{x4,scr}*.csv`, `dev_sets_combined_*.csv`, `bounds_report_{x4,scr}.csv` |
-| Double independent critique of the fixes rerun | **running** (code/leakage reviewer + evaluation reviewer) | |
+| Second double independent critique (code/leakage + evaluation) | done 12-06; all confirmed fixes applied, ripe LOLO and reports re-run (4ec148e, 60d88d1) | deviations log 12-06 rows |
 | Dev decision rule amended (effect criteria; test A = direction in both clusters) | written 12-05 before the rerun; binds after the user's review | `docs/ailsa_craig_fit_plan.md` |
 | Screened rerun: every fit, LOLO, extension and stage-4/5 comparison | done (rc=0) | `results/ailsa_craig_fit/*_scr*`, `stage4_decisions.csv`, `stage5_decisions.csv` |
 | Synthetic data, one file per original dataset, fold-honest | done (regenerated after fix A1) | `model/ailsa_craig/synthetic_ac.py`; files in `data/synthetic/ailsa_craig/` (gitignored; regenerate with the script, seed fixed) |
@@ -22,22 +22,32 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Double independent critique | done; all confirmed fixes applied and affected parts re-run | `docs/ailsa_craig_deviations_log.md` (12-05 rows, identifiability decision, bounds table) |
 | Final metrics sent to the user | 2026-12-05 | |
 
-## Development results, 5-lab sensitivity set (`_scr`; mean per-lab log-RMSE, lower is better)
+## Development results (after the 12-06 fixes and two double critiques)
 
-All exploratory (methods chosen after earlier results were seen); no locked test has been scored.
-- **No method meets the dev effect rule against the best baseline.**
-- Warm start (first 2 points): best = template with CV prior strength 0.389. Best mechanistic: fruit-spread
-  extension 0.687; Gwanpua v2 0.818.
-- Cold start: mean curve (h = 2 d) 0.840. Best mechanistic: tail-shape + mean-curve level 0.815 (4/5 labs, gain
-  3 %, needs 10 %); Gwanpua shape + mean-curve level 0.827; Gwanpua v2 alone 1.161. Strongest predictor overall:
-  "observed-noise bank" 0.765 (a non-mechanistic control; post hoc, a lead only).
-- Synthetic-trained: parameter-sample bank cold 1.010 / warm 0.795 (after fix A1; was 1.654 / 0.957), loses to
-  baselines and to its control; mechanistic-interpolation mean curve cold 0.906 vs its control 0.856.
-- Stage 4 passes vs Gwanpua v2 only: warm 25 % Gwanpua + template blend (fails against its own template, 3/5) and
-  cold residual KRR (provisional, second-order leak; still loses to the mean curve).
-- Calibration (cold, nominal 90 %): Gwanpua v2 covers 72 %, mean curve 89 %.
-- Identifiability: Km_clim not identifiable; theta and Vmax weak; kclim within about 2-3x. Recovery is biased up
-  (11/12 replicates above truth).
+Mean per-lab log-RMSE, lower is better. PRIMARY = 4-lab set (`_x4`); the 5-lab set (`_scr`, adds ITO21 at an assumed
+25 C) is a sensitivity analysis, not a replication. All exploratory (methods chosen after earlier results were seen);
+no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage5_{x4,scr}_decisions.csv`,
+`effect_report_{x4,scr}*.csv`, `dev_sets_combined_*.csv`.
+
+| | 4-lab (primary) | 5-lab (sensitivity) |
+|---|---|---|
+| Warm bar: template, CV prior strength | 0.464 | 0.389 |
+| Warm, best non-leaky candidate (template + 25 % Gwanpua blend) | 0.707 | 0.635 |
+| Warm, best mechanistic (fruit-spread extension) / Gwanpua v2 | 0.740 / 0.829 | 0.687 / 0.818 |
+| Cold bar: functional mean curve (better than kernel mean curve 0.902 / 0.840) | 0.840 | 0.765 |
+| Cold, best candidate (ripe-extension shape + mean-curve level), labs improved | 0.865, 2/4 | 0.751, 2/5 |
+| Same, selection-adjusted (TT2009 / nested re-pick) | 0.974 / 0.956 | 0.812 / 0.837 |
+| Cold, Gwanpua v2 alone / naive (constant) | 1.127 / 0.936 | 1.161 / 0.936 |
+
+- **No method meets the dev effect rule against the bar in either task, in either set** (under the post hoc bars
+  above and under the plan's pre-specified bars: hand-set template, kernel mean curve h = 2 d).
+- Rows with "effect met in both" are only against Gwanpua v2 itself and have no control: cold ripe extension,
+  warm fruit-spread extension. Both fail when MA16 (the only 25 C lab; a temperature transfer for every method)
+  is left out.
+- The "observed-noise bank" is the functional-mean baseline in disguise (identical scores), not a method.
+- Bayesian verdicts are "undetermined" (cannot tell) for every candidate; P(better on a new lab) <= 0.33.
+- Degenerate extensions (own parameter at a bound in >= half the folds, 4-lab): basal, lag.
+- Honest headline: not shown to help; with 4-5 labs, gains below about 10-20 % cannot be detected.
 
 ## How to resume
 
