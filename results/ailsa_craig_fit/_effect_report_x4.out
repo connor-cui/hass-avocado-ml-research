@@ -2,7 +2,6 @@ Task                                                  Model      Role  Candidate
 Cold                                     Mean curve (h=2 d)  baseline           0.902     -0.062           2/4                                      undetermined
 Cold                                       Mean curve h=2 d  baseline           0.902     -0.062           2/4                                      undetermined
 Cold                                                  Naive  baseline           0.936     -0.096           1/4                                      undetermined
-Cold                           Template + 25% Gwanpua blend  baseline           1.311     -0.471           1/4 prior-sensitive (worse/undetermined/undetermined)
 Cold                                               Template  baseline           1.395     -0.555           1/4        prior-sensitive (worse/worse/undetermined)
 Cold                                     Template + stretch  baseline           1.401     -0.561           1/4        prior-sensitive (worse/worse/undetermined)
 Cold                Extension ripe shape + mean-curve level candidate           0.865     -0.025           2/4                                      undetermined
@@ -35,6 +34,7 @@ Cold                             Extension tail (median f0) candidate           
 Cold              Gwanpua original warm prior / median cold candidate           1.291     -0.451           0/4        prior-sensitive (worse/worse/undetermined)
 Cold                                      Gwanpua median f0 candidate           1.291     -0.451           0/4        prior-sensitive (worse/worse/undetermined)
 Cold                            Extension basal (median f0) candidate           1.301     -0.462           0/4        prior-sensitive (worse/worse/undetermined)
+Cold                           Template + 25% Gwanpua blend candidate           1.311     -0.471           1/4 prior-sensitive (worse/undetermined/undetermined)
 Cold                           Gwanpua + bias recalibration candidate           1.371     -0.531           0/4                                             worse
 Cold                          Extension Ea free (median f0) candidate           1.384     -0.544           0/4 prior-sensitive (worse/undetermined/undetermined)
 Cold                     Extension fruit spread (median f0) candidate           1.384     -0.544           0/4        prior-sensitive (worse/worse/undetermined)
@@ -48,7 +48,6 @@ Cold                        Control: KRR lab-block shuffled   control           
 Warm                 Template + stretch (CV prior strength)  baseline           0.465     -0.001           1/4                                        equivalent
 Warm                                   Template (EB priors)  baseline           0.583     -0.120           1/4                                      undetermined
 Warm                   Mean curve h=2 d (CV prior strength)  baseline           0.644     -0.180           0/4                                             worse
-Warm                           Template + 25% Gwanpua blend  baseline           0.707     -0.243           1/4                                      undetermined
 Warm                                               Template  baseline           0.762     -0.298           1/4                                      undetermined
 Warm                              Template (hand-set prior)  baseline           0.762     -0.298           1/4                                      undetermined
 Warm                     Mean curve, functional (flat ends)  baseline           0.864     -0.400           1/4 prior-sensitive (worse/undetermined/undetermined)
@@ -57,6 +56,7 @@ Warm                                     Mean curve (h=2 d)  baseline           
 Warm                                                  Naive  baseline           1.310     -0.846           0/4                                             worse
 Warm                         Gwanpua + linear recalibration candidate           0.546     -0.082           0/4                                      undetermined
 Warm                                 Gwanpua + residual KRR candidate           0.558     -0.094           0/4                                      undetermined
+Warm                           Template + 25% Gwanpua blend candidate           0.707     -0.243           1/4                                      undetermined
 Warm                                         Extension tail candidate           0.710     -0.246           1/4                                      undetermined
 Warm                                    Extension tail (v2) candidate           0.710     -0.246           1/4                                      undetermined
 Warm                                 Extension fruit spread candidate           0.740     -0.276           1/4 prior-sensitive (worse/undetermined/undetermined)
@@ -82,6 +82,6 @@ Warm                           Control: observed-noise bank   control           
 Warm                    Control: template + 25% naive blend   control           0.842     -0.378           1/4 prior-sensitive (worse/undetermined/undetermined)
 Warm                        Control: KRR lab-block shuffled   control           0.888     -0.424           0/4                                             worse
 Warm        Control: mean curve on log-linear interpolation   control           1.140     -0.676           1/4        prior-sensitive (worse/worse/undetermined)
-     Development set Task                   Hardest baseline  Baseline score  Candidates in selection set                      Best raw candidate  Raw score  TT2009 bias  TT2009 adjusted score  Nested re-pick score
-screened_x4_20261205 Warm       Template (CV prior strength)           0.464                           20                          Extension tail      0.710        0.055                  0.765                 0.915
-screened_x4_20261205 Cold Mean curve, functional (flat ends)           0.840                           31 Extension ripe shape + mean-curve level      0.852        0.080                  0.932                 1.009
+     Development set Task                   Hardest baseline  Baseline score  Candidates in selection set  Labs                      Best raw candidate  Raw score  TT2009 bias  TT2009 adjusted score  Nested re-pick score
+screened_x4_20261205 Warm       Template (CV prior strength)           0.464                           14     4            Template + 25% Gwanpua blend      0.707        0.107                  0.814                 1.022
+screened_x4_20261205 Cold Mean curve, functional (flat ends)           0.840                           29     4 Extension ripe shape + mean-curve level      0.865        0.108                  0.974                 1.043

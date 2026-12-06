@@ -155,6 +155,26 @@ class EffectReport(unittest.TestCase):
         self.assertGreater(sel["Nested re-pick score"], sel["Raw score"])
 
 
+class EffectReportFixes20261206(unittest.TestCase):
+    """Found by reading the first 4-lab effect report: lab dropped from selection, blend misread as a baseline,
+    duplicate names counted twice."""
+
+    def test_selection_keeps_all_labs_and_counts_duplicates_once(self):
+        tab = pd.DataFrame({"good": [0.8, 0.8, 0.8, 0.8], "dup": [0.8, 0.8, 0.8, 0.8],
+                            "temp level": [0.1, 0.1, 0.1, np.nan], "bad": [1.0, 1.0, 1.0, 1.0]},
+                           index=list("ABCD"))
+        sel = R.selection(tab, list(tab.columns))
+        self.assertEqual(sel["Labs"], 4)
+        self.assertEqual(sel["Candidates in selection set"], 2)              # "temp level" out, "dup" merged
+        self.assertAlmostEqual(sel["Raw score"], 0.8)
+
+    def test_gwanpua_blend_is_a_candidate(self):
+        self.assertTrue(R.is_candidate("Template + 25% Gwanpua blend"))
+        self.assertFalse(R.is_baseline("Template + 25% Gwanpua blend"))
+        self.assertTrue(R.is_baseline("Template (CV prior strength)"))
+        self.assertTrue(R.is_baseline("Mean curve, functional (flat ends)"))
+
+
 class FunctionalMean(unittest.TestCase):
     def test_lab_equal_weights_and_flat_ends(self):
         mk = lambda sid, lab, t, y: {"id": sid, "lab": lab, "temp": 25.0, "t": np.array(t, float),  # noqa: E731

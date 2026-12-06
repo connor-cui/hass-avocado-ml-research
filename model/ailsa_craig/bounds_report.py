@@ -60,7 +60,7 @@ def main():
     own = out[(out["Extension"] != "") & out.apply(lambda r: r["Parameter"] == F.EXT_PARAM.get(r["Extension"],
                                                     "Ea_clim"), axis=1)]
     deg = own.groupby("Tag")["At bound"].apply(lambda s: (s != "").mean() >= 0.5)
-    out["Extension degenerate (own parameter at bound in >= half the folds)"] = out["Tag"].map(deg).fillna(False)
+    out["Extension degenerate (own parameter at bound in >= half the folds)"] = out["Tag"].map(deg).astype("boolean").fillna(False).astype(bool)
     out.insert(0, "Development set", F.DEV_SET_ID)
     out.to_csv(F.OUT / f"bounds_report{F.RUN_SUFFIX}.csv", index=False)
     hits = out[out["At bound"] != ""]

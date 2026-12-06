@@ -55,12 +55,17 @@ def per_lab_table(kind):
     return pd.DataFrame(t)
 
 
+def _base_family(name):
+    # a name starting with a baseline prefix that blends in Gwanpua is a stage-4 candidate (fixed 2026-12-06)
+    return name.startswith(BASE_PREFIX) and "Gwanpua" not in name
+
+
 def is_baseline(name):
-    return name.startswith(BASE_PREFIX) and "[sensitivity]" not in name and "[prior SD" not in name
+    return _base_family(name) and "[sensitivity]" not in name and "[prior SD" not in name
 
 
 def is_candidate(name):
-    return not (name.startswith(BASE_PREFIX) or name.startswith("Control") or "[sensitivity]" in name)
+    return not (_base_family(name) or name.startswith("Control") or "[sensitivity]" in name)
 
 
 def is_leaky(name):
@@ -108,7 +113,12 @@ def compare(base, cand):
 
 def selection(tab, cands):
     """Tibshirani-Tibshirani bias and nested re-pick for the best of `cands` (per-lab error table)."""
-    E = tab[cands].astype(float).dropna(axis=0, how="any")
+    # candidates missing a lab (e.g. temperature-level methods on a single-temperature fold) leave the selection
+    # set; dropping the lab instead would score every candidate on fewer labs (fixed 2026-12-06)
+    E = tab[cands].astype(float).dropna(axis=1, how="any")
+    # identical per-lab scores under two names (e.g. "Extension tail" and "Extension tail (v2)") are one model:
+    # count it once in the selection set (fixed 2026-12-06; applied here only, so a baseline is never dropped)
+    E = E.loc[:, ~E.round(10).T.duplicated().to_numpy()]
     best = E.mean().idxmin()
     bias = float((E[best] - E.min(axis=1)).mean())
     picks, scores = [], []
@@ -116,7 +126,7 @@ def selection(tab, cands):
         k = E.drop(lab).mean().idxmin()
         picks.append(f"{lab}: {k}")
         scores.append(E.loc[lab, k])
-    return {"Candidates in selection set": len(cands), "Best raw candidate": best, "Raw score": E[best].mean(),
+    return {"Candidates in selection set": E.shape[1], "Labs": E.shape[0], "Best raw candidate": best, "Raw score": E[best].mean(),
             "TT2009 bias": bias, "TT2009 adjusted score": E[best].mean() + bias,
             "Nested re-pick score": float(np.mean(scores)), "Nested picks": "; ".join(picks)}
 
