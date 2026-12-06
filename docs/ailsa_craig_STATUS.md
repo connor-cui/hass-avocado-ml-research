@@ -1,14 +1,14 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-05 15:00 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-05 23:45 EST.
 
 ## Where things stand
 
 | Step | State | Output |
 |---|---|---|
 | Protocol screen and PDF audit | done; ITO21 fails rule X4 as written -> decided 12-05: excluded. PRIMARY set = 9 series / 4 labs (`_x4`); the 5-lab set (`_scr`) is the sensitivity analysis | `docs/ailsa_craig_protocol_screen.md`, deviations log |
-| **4-lab primary run** (all fits, LOLOs, synthetic, stage 4/5, then recovery) | **running**; commits itself after each step | `scripts/ailsa_craig/rerun_x4_20261205.sh`, log `results/ailsa_craig_fit/rerun_x4_20261205.log` |
+| **Both sets re-run after the F_TOL solver fix** (first run crashed in the 4-lab ripe LOLO on solver round-off) | **running**: 4-lab first, then 5-lab; commits itself after each step | `scripts/ailsa_craig/rerun_both_tolfix_20261205.sh`; logs `results/ailsa_craig_fit/rerun_x4_tolfix_20261205.log`, `rerun_scr_tolfix_20261205.log` |
 | Dev decision rule amended (effect criteria; test A = direction in both clusters) | written 12-05 before the rerun; binds after the user's review | `docs/ailsa_craig_fit_plan.md` |
 | Screened rerun: every fit, LOLO, extension and stage-4/5 comparison | done (rc=0) | `results/ailsa_craig_fit/*_scr*`, `stage4_decisions.csv`, `stage5_decisions.csv` |
 | Synthetic data, one file per original dataset, fold-honest | done (regenerated after fix A1) | `model/ailsa_craig/synthetic_ac.py`; files in `data/synthetic/ailsa_craig/` (gitignored; regenerate with the script, seed fixed) |
@@ -38,8 +38,8 @@ All exploratory (methods chosen after earlier results were seen); no locked test
 ## How to resume
 
 1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-05 rows).
-2. If the 4-lab run log lacks `all done`, re-run only the missing steps (commands in the script) with
-   `AC_DEV_SET=screened_x4_20261205`. Then: double critique of the 4-lab run, fix, commit, report both sets.
+2. If a tolfix log lacks `all done`, re-run only the missing steps (commands in the scripts) with the matching
+   `AC_DEV_SET`. Then: double critique of the 4-lab run, fix, commit, report both sets.
    Pending user decision: freeze and hash the test-A protocol before test A is scored.
 3. Still open: hierarchical Bayesian method; nested-fold KRR; fixes 19, 28, 29; paywalled sources MUR93, LIL17,
    YOK09 supplement, LU01.

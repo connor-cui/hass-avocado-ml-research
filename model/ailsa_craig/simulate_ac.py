@@ -26,6 +26,7 @@ EA_VMAX = 0.0        # fixed at 0 in the paper
 PHI0_NMOL = 2.2e-5   # initial efflux nmol kg-1 s-1, Gwanpua 2018 Table 2
 RHO_TOMATO = 1000.0  # kg m-3, measured whole-tomato density (~930-1070)
 RTOL, ATOL = 1e-8, 1e-12
+F_TOL = 100 * RTOL   # allowed solver round-off outside 0 <= f <= 1
 
 
 def arrhenius(kref, ea, temp_k):
@@ -149,7 +150,10 @@ def simulate_efflux(times, vmax, kdiff_ref, kclim_ref, km_clim, f0, temp_c,
         sol_y = y.T
     c_at = np.interp(t_sorted, grid, sol_y[0])
     f_at = np.interp(t_sorted, grid, sol_y[1])
-    if np.any(c_at < -1e-10) or np.any(f_at < -1e-9) or np.any(f_at > 1 + 1e-9):
+    # Fix (2026-12-05): the f bounds were checked to 1e-9, tighter than the solver's own relative error
+    # (RTOL = 1e-8), so f = 1.0000000014 near full ripeness raised an error (4-lab ripe LOLO, GAM20 fold).
+    # F_TOL is 100x RTOL: it still catches real escapes from [0, 1] but not solver round-off.
+    if np.any(c_at < -1e-10) or np.any(f_at < -F_TOL) or np.any(f_at > 1 + F_TOL):
         raise RuntimeError("non-physical trajectory")
     out = np.empty_like(times)
     out[order] = nmol_s_to_ul_h(efflux_nmol(c_at, kdiff, rho), assay_k)
@@ -219,7 +223,7 @@ def simulate_efflux_multi(times, vmax, kdiff_ref, kclim_ref, km_clim, f0s, temp_
             raise RuntimeError(f"ODE solver failed: {info.get('message')}")
     c_at = np.array([np.interp(t_sorted, grid, sol[:, j]) for j in range(n)])
     f_at = np.array([np.interp(t_sorted, grid, sol[:, n + j]) for j in range(n)])
-    if np.any(c_at < -1e-10) or np.any(f_at < -1e-9) or np.any(f_at > 1 + 1e-9):
+    if np.any(c_at < -1e-10) or np.any(f_at < -F_TOL) or np.any(f_at > 1 + F_TOL):   # see simulate_efflux
         raise RuntimeError("non-physical trajectory")
     out = np.empty((n, times.size))
     out[:, order] = nmol_s_to_ul_h(efflux_nmol(c_at, kdiff, rho), temp_k)

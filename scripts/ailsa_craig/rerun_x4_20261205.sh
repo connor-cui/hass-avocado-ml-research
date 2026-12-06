@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Primary 4-lab development set (ITO21 excluded under rule X4), 2026-12-05. AI-written (Claude).
-# Tags end in _x4; the 5-lab _scr results are the sensitivity set and are not touched.
+# Tags end in _x4; the 5-lab _scr results are the sensitivity set. Re-run in full after the F_TOL fix.
 # Commits and pushes results after each step (user request: commit as often as possible without slowing runs).
 cd "D:/Connor's_Drive/Codex_Editing" || exit 1
 export PYTHONDONTWRITEBYTECODE=1 AC_DEV_SET=screened_x4_20261205
 PY=C:/Users/cslha/AppData/Local/Python/pythoncore-3.12-64/python.exe
 R=results/ailsa_craig_fit
-LOG=$R/rerun_x4_20261205.log
+LOG=$R/rerun_x4_tolfix_20261205.log
 note() { echo "$1 $(date)" >> "$LOG"; }
 ckpt() {   # commit only this run's outputs; never fail or block the run
   for i in 1 2 3; do
