@@ -1,0 +1,305 @@
+{
+  "protocol": "protocol_2d_trust_P1_amendment_1.json",
+  "usable_1978": {
+    "EAKS78-20C": true,
+    "EAKS78-25C": true,
+    "EAKS78-30C": true,
+    "EAKS78-35C": true,
+    "EAKS78-40C": true
+  },
+  "series": {
+    "SER-e0617df3d355": {
+      "label": "direct 20C control",
+      "positive": false,
+      "n_readings": 12,
+      "n_prior_ok": 433,
+      "score_1_residual_sd": 0.3158508090120873,
+      "score_1_n_sims_used_of_200": 199,
+      "score_2_knn_percentile": 0.9561200923787528,
+      "score_3_mahalanobis_percentile": 0.9792147806004619,
+      "score_4_psis_khat": 0.8965944155934557,
+      "score_4_n_finite_of_2000": 2000,
+      "baseline_published_residual_sd": 1.644135039248499,
+      "source": "1983"
+    },
+    "SER-ee51f676f1e6": {
+      "label": "2 wk 0C then 20C",
+      "positive": false,
+      "n_readings": 12,
+      "n_prior_ok": 399,
+      "score_1_residual_sd": 0.7074239459841435,
+      "score_1_n_sims_used_of_200": 194,
+      "score_2_knn_percentile": 0.899749373433584,
+      "score_3_mahalanobis_percentile": 0.9373433583959899,
+      "score_4_psis_khat": 0.9233856096276786,
+      "score_4_n_finite_of_2000": 1954,
+      "baseline_published_residual_sd": 0.9109566795092634,
+      "source": "1983"
+    },
+    "SER-b4e9b067f4b1": {
+      "label": "2 wk 10C then 20C",
+      "positive": false,
+      "n_readings": 9,
+      "n_prior_ok": 418,
+      "score_1_residual_sd": 0.3498517312127921,
+      "score_1_n_sims_used_of_200": 198,
+      "score_2_knn_percentile": 0.9282296650717703,
+      "score_3_mahalanobis_percentile": 0.8947368421052632,
+      "score_4_psis_khat": 0.252036228062406,
+      "score_4_n_finite_of_2000": 1998,
+      "baseline_published_residual_sd": 0.7628857830324446,
+      "source": "1983"
+    },
+    "SER-4d6a62b732af": {
+      "label": "4 wk 10C then 20C",
+      "positive": false,
+      "n_readings": 7,
+      "n_prior_ok": 382,
+      "score_1_residual_sd": 0.5167081845109988,
+      "score_1_n_sims_used_of_200": 199,
+      "score_2_knn_percentile": 0.9031413612565445,
+      "score_3_mahalanobis_percentile": 0.9450261780104712,
+      "score_4_psis_khat": 0.25105957150700725,
+      "score_4_n_finite_of_2000": 1989,
+      "baseline_published_residual_sd": 0.5105325639731588,
+      "source": "1983"
+    },
+    "SER-e3ba0b7cae88": {
+      "label": "6 wk 10C then 20C",
+      "positive": false,
+      "n_readings": 5,
+      "n_prior_ok": 380,
+      "score_1_residual_sd": 0.33950193110033955,
+      "score_1_n_sims_used_of_200": 196,
+      "score_2_knn_percentile": 0.8921052631578947,
+      "score_3_mahalanobis_percentile": 0.7684210526315789,
+      "score_4_psis_khat": 0.7455413462080079,
+      "score_4_n_finite_of_2000": 1992,
+      "baseline_published_residual_sd": 0.5860542892686479,
+      "source": "1983"
+    },
+    "SER-30df2ed1da0b": {
+      "label": "4 wk 0C then 20C (chilling-injured)",
+      "positive": true,
+      "n_readings": 12,
+      "n_prior_ok": 360,
+      "score_1_residual_sd": 0.6337889009398336,
+      "score_1_n_sims_used_of_200": 199,
+      "score_2_knn_percentile": 0.8805555555555555,
+      "score_3_mahalanobis_percentile": 0.6222222222222222,
+      "score_4_psis_khat": 0.4685156745045133,
+      "score_4_n_finite_of_2000": 1997,
+      "baseline_published_residual_sd": 2.4696163192606613,
+      "source": "1983"
+    },
+    "SER-651636567a9a": {
+      "label": "6 wk 0C then 20C (chilling-injured)",
+      "positive": true,
+      "n_readings": 12,
+      "n_prior_ok": 362,
+      "score_1_residual_sd": 0.356828558787109,
+      "score_1_n_sims_used_of_200": 200,
+      "score_2_knn_percentile": 0.7099447513812155,
+      "score_3_mahalanobis_percentile": 0.4116022099447514,
+      "score_4_psis_khat": 0.4326763371335967,
+      "score_4_n_finite_of_2000": 1999,
+      "baseline_published_residual_sd": 2.771318420878856,
+      "source": "1983"
+    },
+    "EAKS78-20C": {
+      "label": "Eaks 1978 20 C from harvest",
+      "positive": false,
+      "n_readings": 7,
+      "n_prior_ok": 458,
+      "score_1_residual_sd": 0.7390798949611003,
+      "score_1_n_sims_used_of_200": 200,
+      "score_2_knn_percentile": 0.9694323144104804,
+      "score_3_mahalanobis_percentile": 0.9978165938864629,
+      "score_4_psis_khat": 0.4217287851480859,
+      "score_4_n_finite_of_2000": 2000,
+      "baseline_published_residual_sd": 1.7844779771977621,
+      "source": "1978"
+    },
+    "EAKS78-25C": {
+      "label": "Eaks 1978 25 C from harvest",
+      "positive": false,
+      "n_readings": 7,
+      "n_prior_ok": 450,
+      "score_1_residual_sd": 0.6155899064936403,
+      "score_1_n_sims_used_of_200": 200,
+      "score_2_knn_percentile": 0.9555555555555556,
+      "score_3_mahalanobis_percentile": 0.9955555555555555,
+      "score_4_psis_khat": 0.3291599789396359,
+      "score_4_n_finite_of_2000": 2000,
+      "baseline_published_residual_sd": 1.0275986813693112,
+      "source": "1978"
+    },
+    "EAKS78-30C": {
+      "label": "Eaks 1978 30 C from harvest",
+      "positive": true,
+      "n_readings": 7,
+      "n_prior_ok": 458,
+      "score_1_residual_sd": 0.830929289182351,
+      "score_1_n_sims_used_of_200": 200,
+      "score_2_knn_percentile": 0.9868995633187773,
+      "score_3_mahalanobis_percentile": 1.0,
+      "score_4_psis_khat": 0.63153600662163,
+      "score_4_n_finite_of_2000": 2000,
+      "baseline_published_residual_sd": 1.1837018175258045,
+      "source": "1978"
+    },
+    "EAKS78-35C": {
+      "label": "Eaks 1978 35 C from harvest",
+      "positive": true,
+      "n_readings": 7,
+      "n_prior_ok": 453,
+      "score_1_residual_sd": 0.8296503077364062,
+      "score_1_n_sims_used_of_200": 200,
+      "score_2_knn_percentile": 0.9889624724061811,
+      "score_3_mahalanobis_percentile": 1.0,
+      "score_4_psis_khat": 0.26309789228047215,
+      "score_4_n_finite_of_2000": 1976,
+      "baseline_published_residual_sd": 2.320165026126386,
+      "source": "1978"
+    },
+    "EAKS78-40C": {
+      "label": "Eaks 1978 40 C from harvest",
+      "positive": true,
+      "n_readings": 7,
+      "n_prior_ok": 447,
+      "score_1_residual_sd": 0.6790551800640641,
+      "score_1_n_sims_used_of_200": 200,
+      "score_2_knn_percentile": 0.9977628635346756,
+      "score_3_mahalanobis_percentile": 0.9977628635346756,
+      "score_4_psis_khat": 0.3015188371405854,
+      "score_4_n_finite_of_2000": 1992,
+      "baseline_published_residual_sd": 2.4188355964258927,
+      "source": "1978"
+    }
+  },
+  "primary_set": [
+    "SER-e0617df3d355",
+    "SER-ee51f676f1e6",
+    "SER-b4e9b067f4b1",
+    "SER-4d6a62b732af",
+    "SER-e3ba0b7cae88",
+    "EAKS78-20C",
+    "EAKS78-25C",
+    "EAKS78-30C",
+    "EAKS78-35C",
+    "EAKS78-40C"
+  ],
+  "killed": false,
+  "primary": {
+    "score_1_residual_sd": {
+      "auc": 0.9047619047619048,
+      "exact_permutation_p": 0.03333333333333333,
+      "n_labelings": 120,
+      "verdict": "pass"
+    },
+    "score_2_knn_percentile": {
+      "auc": 1.0,
+      "exact_permutation_p": 0.008333333333333333,
+      "n_labelings": 120,
+      "verdict": "pass"
+    },
+    "score_3_mahalanobis_percentile": {
+      "auc": 0.9523809523809523,
+      "exact_permutation_p": 0.016666666666666666,
+      "n_labelings": 120,
+      "verdict": "pass"
+    },
+    "score_4_psis_khat": {
+      "auc": 0.38095238095238093,
+      "exact_permutation_p": 0.7416666666666667,
+      "n_labelings": 120,
+      "verdict": "unreliable"
+    },
+    "baseline_published_residual_sd": {
+      "auc": 0.9047619047619048,
+      "exact_permutation_p": 0.03333333333333333,
+      "n_labelings": 120,
+      "verdict": "pass"
+    }
+  },
+  "secondary_with_chilled": {
+    "score_1_residual_sd": {
+      "auc": 0.7714285714285715,
+      "exact_permutation_p": 0.07449494949494949,
+      "n_labelings": 792,
+      "verdict": "inconclusive"
+    },
+    "score_2_knn_percentile": {
+      "auc": 0.6,
+      "exact_permutation_p": 0.3194444444444444,
+      "n_labelings": 792,
+      "verdict": "inconclusive"
+    },
+    "score_3_mahalanobis_percentile": {
+      "auc": 0.5714285714285714,
+      "exact_permutation_p": 0.3573232323232323,
+      "n_labelings": 792,
+      "verdict": "unreliable"
+    },
+    "score_4_psis_khat": {
+      "auc": 0.45714285714285713,
+      "exact_permutation_p": 0.6224747474747475,
+      "n_labelings": 792,
+      "verdict": "unreliable"
+    },
+    "baseline_published_residual_sd": {
+      "auc": 0.9428571428571428,
+      "exact_permutation_p": 0.005050505050505051,
+      "n_labelings": 792,
+      "verdict": "pass"
+    }
+  },
+  "sensitivity_40C_text_bound": {
+    "series": {
+      "label": "Eaks 1978 40 C from harvest",
+      "positive": true,
+      "n_readings": 7,
+      "n_prior_ok": 447,
+      "score_1_residual_sd": 0.10120755702485563,
+      "score_1_n_sims_used_of_200": 165,
+      "score_2_knn_percentile": 0.0,
+      "score_3_mahalanobis_percentile": 0.3131991051454139,
+      "score_4_psis_khat": 0.6672357504505018,
+      "score_4_n_finite_of_2000": 1984,
+      "baseline_published_residual_sd": 3.017132092315068,
+      "source": "1978"
+    },
+    "primary": {
+      "score_1_residual_sd": {
+        "auc": 0.6666666666666666,
+        "exact_permutation_p": 0.25833333333333336,
+        "n_labelings": 120,
+        "verdict": "inconclusive"
+      },
+      "score_2_knn_percentile": {
+        "auc": 0.6666666666666666,
+        "exact_permutation_p": 0.25833333333333336,
+        "n_labelings": 120,
+        "verdict": "inconclusive"
+      },
+      "score_3_mahalanobis_percentile": {
+        "auc": 0.6666666666666666,
+        "exact_permutation_p": 0.23333333333333334,
+        "n_labelings": 120,
+        "verdict": "inconclusive"
+      },
+      "score_4_psis_khat": {
+        "auc": 0.47619047619047616,
+        "exact_permutation_p": 0.5833333333333334,
+        "n_labelings": 120,
+        "verdict": "unreliable"
+      },
+      "baseline_published_residual_sd": {
+        "auc": 0.9047619047619048,
+        "exact_permutation_p": 0.03333333333333333,
+        "n_labelings": 120,
+        "verdict": "pass"
+      }
+    }
+  }
+}
