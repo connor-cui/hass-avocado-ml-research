@@ -1,0 +1,1 @@
+{'rmse_all': 0.0544239841401577, 'rmse_realistic': 0.06314993649721146, 'n_test': 5000, 'n_realistic': 2822, 'passes': False, 'reused_saved_weights': False, 'n_bank_ok': 117332}
