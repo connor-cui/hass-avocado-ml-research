@@ -1,0 +1,17 @@
+WARNING: expected input missing, skipped: lolo_cvprior_qss_k15_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_eb_qss_k15_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_level_qss_k15_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_qss_k15_ea_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_qss_k15_basal_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_qss_k15_lag_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_qss_k15_disp_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_qss_k15_tobit_lw_20c_points.csv
+WARNING: expected input missing, skipped: lolo_stretch_20c_points.csv
+WARNING: expected input missing, skipped: lolo_synth_qss_k15_lw_20c_points.csv
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_compare.py", line 158, in <module>
+    main()
+  File "D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\stage5_compare.py", line 126, in main
+    r_ = [S.decide(sc[base_name], sc[k], f"{kind}: {k} vs {base_name}",
+                   ~~^^^^^^^^^^^
+KeyError: 'Template (CV prior strength)'

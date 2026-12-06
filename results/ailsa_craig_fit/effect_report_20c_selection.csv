@@ -1,0 +1,3 @@
+Development set,Task,Hardest baseline,Baseline score,Candidates in selection set,Labs,Best raw candidate,Raw score,TT2009 bias,TT2009 adjusted score,Nested re-pick score,Nested picks
+screened_x4_20C_20261206,Warm,"Mean curve, functional (flat ends)",0.8436666666666667,5,3,Extension ripe,1.0016666666666667,0.13233333333333333,1.1340000000000001,1.1363333333333332,CAN09: Extension ripe; GAM20: Extension ripe; SAL07: Template + 25% Gwanpua blend
+screened_x4_20C_20261206,Cold,"Mean curve, functional (flat ends)",0.88,5,3,Extension tail,1.1606666666666667,0.10000000000000002,1.2606666666666668,1.1963333333333332,CAN09: Extension tail; GAM20: Extension ripe; SAL07: Extension tail

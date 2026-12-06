@@ -1,0 +1,50 @@
+{
+ "Warm": {
+  "nested_blend_weights_on_gwanpua": {
+   "CAN09": 0.5,
+   "GAM20": 1.0,
+   "SAL07": 0.55
+  },
+  "krr_choices": {
+   "CAN09": [
+    4.0,
+    0.3
+   ],
+   "GAM20": [
+    0.5,
+    10.0
+   ],
+   "SAL07": [
+    2.0,
+    30.0
+   ]
+  },
+  "krr_boundary_hits": "3/3",
+  "labs_with_fewer_than_3_scored_points": {
+   "CAN09": 2
+  }
+ },
+ "Cold": {
+  "nested_blend_weights_on_gwanpua": {
+   "CAN09": 0.45,
+   "GAM20": 1.0,
+   "SAL07": 0.5
+  },
+  "krr_choices": {
+   "CAN09": [
+    8.0,
+    1.0
+   ],
+   "GAM20": [
+    8.0,
+    0.3
+   ],
+   "SAL07": [
+    8.0,
+    0.3
+   ]
+  },
+  "krr_boundary_hits": "3/3",
+  "labs_with_fewer_than_3_scored_points": {}
+ }
+}
