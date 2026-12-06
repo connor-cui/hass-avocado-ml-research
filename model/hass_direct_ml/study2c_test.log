@@ -1,1 +1,14 @@
 NPE part done
+{
+ "A_sbc_coverage_ok": true,
+ "B_n_adequate_references": 2,
+ "B_all_adequate_agree": false,
+ "B_ok": false,
+ "success": false,
+ "secondary_rank_chi2_all_below_critical": false,
+ "secondary_gwanpua_ok": [
+  false,
+  false
+ ],
+ "secondary_forecast_better_than_published": "2/5"
+}
