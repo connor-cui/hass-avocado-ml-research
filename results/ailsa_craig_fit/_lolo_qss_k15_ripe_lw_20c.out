@@ -1,0 +1,15 @@
+                               Cold log-RMSE        Warm log-RMSE        Warm k=3 log-RMSE        Cold MAPE %          Warm MAPE %        
+                                        mean median          mean median              mean median        mean   median        mean  median
+Model                                                                                                                                     
+Mechanistic                            1.449  1.083         1.035  0.971             1.425  1.425      79.449   57.751      74.474  57.399
+Mechanistic v2                         1.184  1.038         1.002  0.884             1.381  1.381      76.657   75.238      72.001  49.181
+Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.902  0.814               NaN    NaN         NaN      NaN      56.661  45.708
+Mechanistic v2 [prior SD x2]             NaN    NaN         1.099  1.012               NaN    NaN         NaN      NaN     125.184  61.604
+Naive                                  0.910  1.043         1.132  0.773             1.164  1.164     102.129  103.060      70.062  87.700
+Template (shift+scale)                 1.422  1.363         1.086  1.280             1.311  1.311      70.164   65.037      57.014  70.101
+Template [prior SD x0.5]                 NaN    NaN         1.012  1.203               NaN    NaN         NaN      NaN      58.695  67.208
+Template [prior SD x2]                   NaN    NaN         1.126  1.311               NaN    NaN         NaN      NaN      59.343  70.897
+     lab    Vmax  kclim_ref  Km_clim  p_ripe  kdiff_ref  Ea_clim
+0  CAN09  0.0667     0.8005   0.0020  0.0022     9.9515  59000.0
+1  GAM20  0.1132     0.4077   0.0011  0.0000     9.9515  59000.0
+2  SAL07  0.0509     0.4515   0.0005  0.0026     9.9515  59000.0
