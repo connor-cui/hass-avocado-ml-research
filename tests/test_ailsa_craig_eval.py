@@ -175,6 +175,56 @@ class EffectReportFixes20261206(unittest.TestCase):
         self.assertTrue(R.is_baseline("Mean curve, functional (flat ends)"))
 
 
+class CritiqueAReferenceFallback20261206(unittest.TestCase):
+    """Second critique, reviewer A: with production terms and no P = 0 threshold (loop gain g <= 4) the reference
+    fell back to 0, so raw logit f0 was pooled across temperatures again (ripe GAM20 fold)."""
+
+    def test_no_threshold_with_production_uses_temperature_dependent_gain(self):
+        prob = _prob()
+        sh = dict(SHARED, Vmax=2e-5, p_ripe=1e-3)                      # g < 4 at 20 and 25 C
+        self.assertLess(max(E.loop_gain(sh, 20.0), E.loop_gain(sh, 25.0)), 4.0)
+        self.assertEqual(E.ref_kind(sh, 20.0), "gain")
+        f0_25 = 0.3
+        f0_20 = E.cold_f0(prob, sh, 20.0, E.gap_of(prob, sh, 25.0, f0_25))
+        shift = float(np.log(f0_20 / (1 - f0_20)) - np.log(f0_25 / (1 - f0_25)))
+        self.assertAlmostEqual(shift, np.log(E.loop_gain(sh, 25.0) / E.loop_gain(sh, 20.0)), places=8)
+        self.assertNotAlmostEqual(shift, 0.0, places=3)
+
+    def test_parent_and_valid_threshold_unchanged(self):
+        self.assertEqual(E.ref_kind(SHARED, 20.0), "threshold")
+        self.assertEqual(E.ref_kind(dict(SHARED, p_ripe=1e-3), 20.0), "threshold")
+        sh = dict(SHARED, Vmax=2e-5)                                      # parent, no threshold: old behaviour
+        self.assertEqual(E.ref_kind(sh, 20.0), "none")
+        self.assertEqual(E.logit_ref(None, sh, 20.0), (0.0, False))
+
+
+class CritiqueB20261206(unittest.TestCase):
+    """Second independent critique (evaluation reviewer), 2026-12-06."""
+
+    def test_temperature_transfer_fold_x4(self):
+        if F.DEV_SET_ID == "screened_x4_20261205":
+            self.assertEqual(S.temperature_transfer_folds(), ["MA16"])
+
+    def test_leaky_and_blend_never_print_works(self):
+        dec = pd.DataFrame({"Comparison": ["Cold: Gwanpua + residual KRR vs Gwanpua v2",
+                                           "Warm: Template + 25% Gwanpua blend vs Gwanpua v2",
+                                           "Warm: Extension tail vs Gwanpua v2"],
+                            "Verdict": [S.verdict(True, True)] * 3})
+        out = S.add_caveats(dec)
+        self.assertTrue(out["Verdict"][0].startswith("PROVISIONAL"))
+        self.assertFalse(out["Verdict"][1].startswith("WORKS"))
+        self.assertTrue(out["Verdict"][2].startswith("WORKS"))
+        self.assertIn("second-order leak", out["Caveat"][0])
+
+    def test_new_lab_probability_below_mean_probability_when_heterogeneous(self):
+        d = np.array([0.5, 0.1, 0.45, -0.05])
+        pb, _, _ = R.bayes_probs(d, 0.05, 0.3)
+        nb, nw, tau = R.bayes_new_lab(d, 0.05, 0.3)
+        self.assertLess(nb, pb)
+        self.assertGreater(tau, 0.05)
+        self.assertLess(nb + nw, 1.0)
+
+
 class FunctionalMean(unittest.TestCase):
     def test_lab_equal_weights_and_flat_ends(self):
         mk = lambda sid, lab, t, y: {"id": sid, "lab": lab, "temp": 25.0, "t": np.array(t, float),  # noqa: E731

@@ -15,9 +15,13 @@ Output: results/ailsa_craig_fit/synthetic_recovery{suffix}_{replicates,summary}.
 
 Version 2 (2026-12-06, research review "Ailsa Craig fixes after X4 rerun", mechanistic notes): `--v2` writes
 synthetic_recovery{suffix}_v2_*.csv with (a) no clipping at 0 (log(y + 0.1) is defined for y > -0.1, so the
-noise matches the fit's error model exactly; clipping lifted near-zero points by about sigma/sqrt(2 pi)),
+noise is not clipped; clipping lifted near-zero points by about sigma/sqrt(2 pi)),
 (b) 24 replicates and 24 starts, and (c) one extra start AT the truth, recorded separately, so an optimiser
 failure (truth start reaches a lower cost than the random starts) can be told apart from a real ridge.
+LIMITATION (second critique, reviewer A, 2026-12-06): the synthetic noise is N(0, sigma_fit) only, while the fit's
+likelihood uses sqrt(sigma^2 + sd_dig^2) with each real point's digitisation SD (median 0.036, max 1.555 log
+units). Points with large sd_dig are therefore cleaner than the error model, so recovery is slightly optimistic
+there. Kept for the v2 run in progress so code and outputs match; fix in a v3 if recovery is re-run.
 """
 from __future__ import annotations
 

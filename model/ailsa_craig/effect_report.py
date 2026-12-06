@@ -16,6 +16,9 @@ does not replace the dev effect rule in stage4_ml/stage5_compare; it reports wha
   * selection adjustment for having picked the best of many candidates after seeing the folds: Tibshirani &
     Tibshirani (2009, doi:10.1214/08-AOAS224) bias estimate, and a nested re-pick (for each held-out lab the
     candidate is chosen on the other labs only, then scored on the held-out lab).
+Critique B (2026-12-06) additions: posterior-predictive P(better / worse on a new lab) and the posterior median
+between-lab SD (the mean-gain probabilities overstate what to expect on the next lab); gain without the
+temperature-transfer fold (MA16 in the 4-lab set); a note when the ROPE is below the between-lab SD.
 Leaky candidates (second-order leak: KRR, recalibration, LOLO-chosen blend weight) are reported but kept out of
 the selection set. Inputs: stage4{sfx}_{warm,cold}_per_lab.csv and stage5{sfx}_{warm,cold}_per_lab.csv.
 Outputs: effect_report{sfx}.csv and effect_report{sfx}_selection.csv. Exploratory and descriptive.
@@ -83,6 +86,22 @@ def bayes_probs(d, rope, s0):
     return float(p[MU > rope].sum()), float(p[np.abs(MU) <= rope].sum()), float(p[MU < -rope].sum())
 
 
+def bayes_new_lab(d, rope, s0):
+    """Critique B (2026-12-06): posterior-predictive probabilities for the gain on a NEW lab,
+    d_new ~ N(mu, tau^2) averaged over the joint posterior of (mu, tau); plus the posterior median of tau.
+    The mean-gain probabilities above say nothing about how a method does on the next lab when tau is large."""
+    d = np.asarray(d, float)
+    M, T = np.meshgrid(MU, TAU, indexing="ij")
+    ll = stats.norm.logpdf(d[None, None, :], M[..., None], T[..., None]).sum(-1)
+    lp = ll + stats.norm.logpdf(M, 0, 1) + stats.halfnorm.logpdf(T, scale=s0)
+    w = np.exp(lp - lp.max())
+    w /= w.sum()
+    pb = float((w * stats.norm.sf(rope, M, T)).sum())
+    pw = float((w * stats.norm.cdf(-rope, M, T)).sum())
+    ct = np.cumsum(w.sum(0))
+    return pb, pw, float(TAU[np.searchsorted(ct, 0.5)])
+
+
 def three_way(pb, pe, pw, thr=0.95):
     return "better" if pb >= thr else "equivalent" if pe >= thr else "worse" if pw >= thr else "undetermined"
 
@@ -103,12 +122,21 @@ def compare(base, cand):
         verdicts.append(three_way(pb, pe, pw))
         probs[s0] = (pb, pe, pw)
     pb, pe, pw = probs[0.3]
+    nb, nw, tau_med = bayes_new_lab(d.to_numpy(), rope, 0.3)
+    tt = [lab for lab in S.temperature_transfer_folds() if lab in d.index]
+    no_tt = ({f"Mean gain without {'+'.join(tt)}": d.drop(tt).mean(),
+              f"Labs improved without {'+'.join(tt)}": f"{int((d.drop(tt) > 0).sum())}/{n - len(tt)}"}
+             if tt and n - len(tt) >= 2 else {})
     return {"Labs": n, "Baseline mean": b.mean(), "Candidate mean": c.mean(), "Mean gain": d.mean(),
             "Relative gain": d.mean() / b.mean(), "t 95% CI low": d.mean() - half, "t 95% CI high": d.mean() + half,
             "Labs improved": f"{int((d > 0).sum())}/{n}", "Drop-one-lab gain min": min(drop),
             "Drop-one-lab gain max": max(drop), "ROPE (+/-10 % of baseline)": rope,
             "P(better)": pb, "P(equivalent)": pe, "P(worse)": pw,
-            "Bayesian verdict": verdicts[1] if len(set(verdicts)) == 1 else f"prior-sensitive ({'/'.join(verdicts)})"}
+            "Bayesian verdict": verdicts[1] if len(set(verdicts)) == 1 else f"prior-sensitive ({'/'.join(verdicts)})",
+            "P(better on a new lab)": nb, "P(worse on a new lab)": nw, "Between-lab SD of gain (posterior median)": tau_med,
+            "Note": ("the ROPE is smaller than the between-lab SD, so 'equivalent' is nearly unreachable and "
+                     "'undetermined' means 'cannot tell'; within-lab error is ignored") if tau_med > rope else "",
+            **no_tt}
 
 
 def selection(tab, cands):
@@ -145,6 +173,8 @@ def main():
                  "Leaky (second-order)": is_leaky(c), **compare(tab[hard], tab[c])}
             rows.append(r)
         cands = [c for c in tab.columns if is_candidate(c) and not is_leaky(c)]
+        if S.single_temperature_folds():   # second critique (reviewer A): same exclusion as the stage-4 PRIMARY pool
+            cands = [c for c in cands if not any(x in c for x in S.TEMP_DEPENDENT + ("temperature level",))]
         sel.append({"Task": kind, "Hardest baseline": hard, "Baseline score": tab[hard].mean(),
                     **selection(tab, cands)})
     rep = pd.DataFrame(rows).sort_values(["Task", "Role", "Candidate mean"])

@@ -141,11 +141,7 @@ def main():
         rows += r_ + b_
     dec = pd.DataFrame(rows).drop(columns=["_core", "_effect", "_t_lo", "Bootstrap 95% CI",
                                            "Works (old rule, dev only)", "Test-A direction"])
-    stf = S.single_temperature_folds()        # fix 2026-12-06 (code audit item 4)
-    dec["Caveat"] = ""
-    if stf:
-        dec["Caveat"] = np.where(dec["Comparison"].str.contains("|".join(S.TEMP_DEPENDENT) + "|level, temperature|temperature level"),
-                                 f"uninformative in this set: fold(s) {', '.join(stf)} train on one temperature", "")
+    dec = S.add_caveats(dec)                  # shared caveats and verdict qualifiers (2026-12-06)
     dec.insert(1, "Development set", S.F.DEV_SET_ID)
     dec.to_csv(OUT / f"stage5{S.SFX}_decisions.csv", index=False)
     for kind, tab in tables.items():

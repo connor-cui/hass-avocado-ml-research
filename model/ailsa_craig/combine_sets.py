@@ -38,14 +38,20 @@ def main():
         d = pd.concat([read(f"stage4{sfx}_decisions.csv").assign(Stage="stage4"),
                        read(f"stage5{sfx}_decisions.csv").assign(Stage="stage5")], ignore_index=True)
         dec[sfx] = d.drop_duplicates(["Stage", "Comparison"])
-    m = both(dec, ["Stage", "Comparison"], ["Child mean", "Labs improved", "Effect criteria met", "Verdict"])
+    m = both(dec, ["Stage", "Comparison"], ["Child mean", "Labs improved", "Effect criteria met", "Verdict", "Caveat"])
 
     def label(r):
         x, s = r.get("Verdict [x4]"), r.get("Verdict [scr]")
         if pd.isna(x) or pd.isna(s):
             return "in one set only"
+        # second critique (reviewer A, 2026-12-06): leaky or uninformative rows never count as working
+        cav = f"{r.get('Caveat [x4]', '')} {r.get('Caveat [scr]', '')}"
+        if str(x).startswith("PROVISIONAL") or str(s).startswith("PROVISIONAL") or "second-order leak" in cav:
+            return "provisional: second-order leak (does not count)"
+        if "uninformative in this set" in cav and (str(x).startswith("WORKS") or str(s).startswith("WORKS")):
+            return "uninformative in one set (does not count)"
         if str(x).startswith("WORKS") and str(s).startswith("WORKS"):
-            return "works in both (robust to including ITO21; not a replication)"
+            return "works in both (robust to including ITO21 at an assumed 25 C; not a replication)"
         if r["Effect criteria met [x4]"] is True and r["Effect criteria met [scr]"] is True:
             return "effect met in both; see verdicts"
         if str(x).startswith("WORKS") or str(s).startswith("WORKS"):

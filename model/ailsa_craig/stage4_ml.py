@@ -82,6 +82,22 @@ def single_temperature_folds():
     return [h for h in labs if len({s["temp"] for s in series if s["lab"] != h}) < 2]
 
 
+_TT = None
+
+
+def temperature_transfer_folds():
+    """Held-out labs whose temperature no training lab has (critique B, 2026-12-06). Every method predicts these
+    folds by temperature transfer, so a result carried by them is a temperature result, not a general one.
+    x4: MA16 (the only 25 C lab); scr: none (ITO21 is taken as 25 C, an assumption)."""
+    global _TT
+    if _TT is None:
+        series = F.load_series(F.DEV_SERIES)
+        labs = sorted({s["lab"] for s in series})
+        _TT = [h for h in labs if not ({s["temp"] for s in series if s["lab"] == h}
+                                       & {s["temp"] for s in series if s["lab"] != h})]
+    return _TT
+
+
 # Cold PRIMARY bar (2026-12-06): the better (lower mean) of the kernel mean curve and the functional mean.
 COLD_BARS = ("Mean curve (h=2 d)", "Mean curve, functional (flat ends)")
 TEMP_DEPENDENT = ("Variant Ea free", "Temperature-explicit level", "Ea free")   # name fragments
@@ -300,19 +316,75 @@ def decide(parent: pd.Series, child: pd.Series, name, control: pd.Series | None 
     # interval are reported as descriptive. Significance is tested once, on locked test A.
     need = int(np.ceil(0.75 * n))
     effect = (diff.mean() >= margin) and (n_better >= need) and (worst > -3 * margin)
+    # Critique B (2026-12-06): the same effect criteria with the temperature-transfer fold(s) left out.
+    tt = [lab for lab in temperature_transfer_folds() if lab in diff.index]
+    if tt and n - len(tt) >= 2:
+        d2, p2 = diff.drop(tt), p.drop(tt)
+        m2 = 0.10 * p2.mean()
+        eff2 = bool((d2.mean() >= m2) and ((d2 > 0).sum() >= int(np.ceil(0.75 * len(d2)))) and (d2.min() > -3 * m2))
+        no_tt = {f"Mean improvement without {'+'.join(tt)}": round(d2.mean(), 3),
+                 f"Effect met without {'+'.join(tt)}": eff2}
+    else:
+        no_tt = {}
     core = effect and (beats_control is True)
     return {"Comparison": name, "Parent mean": round(p.mean(), 3), "Child mean": round(c.mean(), 3),
             "Mean improvement": round(diff.mean(), 3), "Required (10%)": round(margin, 3),
             "Bootstrap 95% CI": f"{lo:.3f} to {hi:.3f}",
-            "t7 95% CI": f"{diff.mean() - half:.3f} to {diff.mean() + half:.3f}",
+            "t 95% CI (n-1 df)": f"{diff.mean() - half:.3f} to {diff.mean() + half:.3f}",
             "Sign-flip p": round(sign_flip_p(diff), 4), "Holm p": np.nan,
             "Labs improved": f"{n_better}/{n}", "Labs needed": need, "Worst lab change": round(worst, 3),
             "Control mean": None if control is None else round(control[labs].mean(), 3),
             "Beats control": "no control" if beats_control is None else beats_control,
             "Test-A direction": "pending",
             "Works (old rule, dev only)": bool(core and lo > 0),
-            "Verdict": verdict(effect, beats_control),
+            "Verdict": verdict(effect, beats_control), **no_tt,
             "_core": bool(core), "_effect": bool(effect), "_t_lo": diff.mean() - half}
+
+
+def degenerate_extensions():
+    """Extension names whose own parameter sits at a bound in >= half the LOLO folds (bounds_report.py)."""
+    p = OUT / f"bounds_report{SFX}.csv"
+    if not p.exists():
+        return {}
+    b = pd.read_csv(p)
+    col = "Extension degenerate (own parameter at bound in >= half the folds)"
+    names = {"basal": "basal", "lag": "lag", "ripe": "ripe", "tail": "tail", "ea": "Ea free", "disp": "fruit spread",
+             "tobit": "censored"}
+    out = {}
+    if col in b:
+        for tag in b.loc[b[col].astype(bool), "Tag"].unique():
+            key = tag.replace("qss_k15_", "").split("_lw")[0]
+            out[names.get(key, key)] = tag
+    return out
+
+
+def add_caveats(dec):
+    """Caveat column and verdict qualifiers shared by stage 4 and stage 5 (critique fixes 2026-12-05/06)."""
+    comp = dec["Comparison"].astype(str)
+    cav = [[] for _ in range(len(dec))]
+    verd = dec["Verdict"].astype(str).tolist()
+    stf, tt, deg = single_temperature_folds(), temperature_transfer_folds(), degenerate_extensions()
+    for i, c in enumerate(comp):
+        cand = c.split(": ", 1)[-1].split(" vs ")[0]
+        if any(x in cand for x in LEAKY):
+            cav[i].append("provisional: second-order leak (trained on predictions from fits that saw the held-out lab)")
+            if verd[i].startswith("WORKS"):
+                verd[i] = "PROVISIONAL (effect met, beats control; second-order leak)"
+        if "blend" in cand and "vs Gwanpua v2" in c:
+            cav[i].append("75 % template: see the 'vs its own template' row")
+            if verd[i].startswith("WORKS"):
+                verd[i] = "effect met, beats control vs Gwanpua v2 only (75 % template; not evidence for the mechanism)"
+        if stf and any(x in cand for x in TEMP_DEPENDENT + ("temperature level", "level, temperature")):
+            cav[i].append(f"uninformative in this set: fold(s) {', '.join(stf)} train on one temperature")
+        for frag, tag in deg.items():
+            if f"Extension {frag}" in cand or (frag == "censored" and "ensored" in cand):
+                cav[i].append(f"degenerate: own parameter at a bound in >= half the folds ({tag})")
+        if tt:
+            cav[i].append(f"{'+'.join(tt)} fold is a temperature transfer for every method (see 'Effect met without')")
+    dec = dec.copy()
+    dec["Verdict"] = verd
+    dec["Caveat"] = ["; ".join(x) for x in cav]
+    return dec
 
 
 def finalise(rows, family):
@@ -467,16 +539,7 @@ def main():
     # Critique fix (2026-12-05, reviewer A): KRR trains on other labs' out-of-fold predictions, each made by a
     # fold fit that included the held-out lab (second-order leak, documented above). Until nested folds are
     # run, any KRR verdict is provisional.
-    dec["Caveat"] = np.where(dec["Comparison"].str.contains("KRR"),
-                             "provisional: second-order leak (KRR trained on predictions from fits that saw the "
-                             "held-out lab)", "")
-    dec["Caveat"] = np.where(dec["Comparison"].str.contains("blend vs Gwanpua v2"),
-                             "75 % template: see the 'vs its own template' row", dec["Caveat"])
-    stf = single_temperature_folds()
-    if stf:
-        dec["Caveat"] = np.where(dec["Comparison"].str.contains("|".join(TEMP_DEPENDENT)),
-                                 f"uninformative in this set: fold(s) {', '.join(stf)} train on one temperature",
-                                 dec["Caveat"])
+    dec = add_caveats(dec)
     dec.insert(1, "Development set", F.DEV_SET_ID)
     dec.to_csv(OUT / f"stage4{SFX}_decisions.csv", index=False)
     met = pd.DataFrame(metric_rows)

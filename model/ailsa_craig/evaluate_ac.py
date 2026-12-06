@@ -68,12 +68,52 @@ def _logit_floor(prob, shared, temp_c, eps=0.02):
     return (logit(fs) + eps) if np.isfinite(fs) and 0 < fs < 1 else -8.0
 
 
+_REF_TEMPS = None
+
+
+def _ref_temps():
+    """Temperatures of the development series (the pooling reference must be the same kind at all of them)."""
+    global _REF_TEMPS
+    if _REF_TEMPS is None:
+        _REF_TEMPS = sorted({float(x["temp"]) for x in F.load_series(F.DEV_SERIES)})
+    return _REF_TEMPS
+
+
+def loop_gain(shared, temp_c):
+    """g(T) = Vmax kclim(T) / (kdiff(T) Km): the P = 0 threshold exists iff g > 4 (b_tail = 1), and for small
+    f*_0, f*_0 ~ 1/g, so -log g(T) is the small-threshold form of logit f*_0(T)."""
+    from model.ailsa_craig.simulate_ac import arrhenius, EA_DIFF
+    tk = temp_c + 273.15
+    kd = arrhenius(shared["kdiff_ref"], EA_DIFF, tk)
+    kc = arrhenius(shared["kclim_ref"], shared.get("Ea_clim", F.EA_CLIM_DEFAULT), tk)
+    return float(shared["Vmax"] * kc / (kd * shared["Km_clim"]))
+
+
+def ref_kind(shared, temp_c=None):
+    """'threshold' if logit f*_0 is used, 'gain' if -log g(T) is used, 'none' (parent without a threshold)."""
+    temps = set(_ref_temps()) | ({float(temp_c)} if temp_c is not None else set())
+    valid = all(np.isfinite(f := f_star(None, shared, t, ref=True)) and 0 < f < 1 for t in temps)
+    if valid:
+        return "threshold"
+    return "none" if has_threshold(shared) else "gain"
+
+
 def logit_ref(prob, shared, temp_c):
-    """(logit f*_0(T), valid): the pooling reference (see f_star(ref=True)). If the P = 0 threshold is not in
-    (0, 1) the reference is 0 (raw logit f0), as the earlier code did in that case."""
-    fs = f_star(prob, shared, temp_c, ref=True)
-    ok = bool(np.isfinite(fs) and 0 < fs < 1)
-    return (float(logit(fs)) if ok else 0.0), ok
+    """(reference, valid threshold) for pooling f0 across temperatures.
+    * P = 0 threshold f*_0(T) in (0, 1) at every development temperature: logit f*_0(T) (fix 1, 2026-12-06).
+    * Parent (no production terms) without a valid threshold: 0, as before (such a fruit cannot ripen).
+    * Production terms present and the P = 0 threshold missing at some development temperature: -log g(T)
+      (second critique, reviewer A, 2026-12-06). Falling back to 0 there pooled raw logit f0 across 20 and 25 C
+      again (the ripe GAM20 fold in both sets). The kind is chosen per parameter set, never per temperature, so
+      one fold never mixes the two references."""
+    kind = ref_kind(shared, temp_c)
+    if kind == "threshold":
+        return float(logit(f_star(prob, shared, temp_c, ref=True))), True
+    if kind == "none":
+        fs = f_star(prob, shared, temp_c, ref=True)
+        ok = bool(np.isfinite(fs) and 0 < fs < 1)
+        return (float(logit(fs)) if ok else 0.0), ok
+    return float(-np.log(loop_gain(shared, temp_c))), False
 
 
 def gap_of(prob, shared, temp_c, f0):
@@ -507,7 +547,8 @@ def _lolo_fold(args):
             f0_by[g] = float(np.median(v))
     groups = gap_groups(train, gaps)
     fold_f0 = {ser["id"]: {"f0": float(f0[i]), "gap": gaps[i], "temp": ser["temp"],
-                           "f_star": f_star(prob, shared, ser["temp"], ref=True)} for i, ser in enumerate(train)}
+                           "f_star": f_star(prob, shared, ser["temp"], ref=True),
+                           "Reference": ref_kind(shared, ser["temp"])} for i, ser in enumerate(train)}
     fold_scale = dict(zip(prob.labs, np.exp(s).tolist()))
     tp = fit_template(train)
     train_ids = [s_["id"] for s_ in train]
@@ -646,7 +687,7 @@ def main():
     ap.add_argument("mode", choices=["ident", "profile", "lolo", "plot"])
     ap.add_argument("--workers", type=int, default=5)
     ap.add_argument("--starts", type=int, default=12)
-    ap.add_argument("--tag", default="dev_full")
+    ap.add_argument("--tag", default="dev_full" + F.RUN_SUFFIX)
     a = ap.parse_args()
     # Fix 2026-12-06 (code audit item 6): the tag must carry the development-set suffix, so a run on one set
     # can never overwrite the other set's files.
