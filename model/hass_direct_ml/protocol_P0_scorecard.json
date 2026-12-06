@@ -1,0 +1,20 @@
+{
+  "study": "P0 scorecard (candidate 1 of reports/Hass ML new method combinations.md), applied to Study 3's leave-one-barrel-out (LOBO) forecasts",
+  "date": "2026-12-06",
+  "written_before": "any predictive distribution, interval or score in this protocol was computed. Study 3's point-forecast MAEs (results_study3/lobo.csv) are already known, so every verdict here is POST HOC.",
+  "question": "Does the mechanistic posterior predictive for a new Gwanpua barrel give better-calibrated, sharper uncertainty than a cheap recalibration (split conformal) of a simple model?",
+  "units": "The 10 Gwanpua 2018 barrels in barrels.load() (59 readings). Each barrel is held out in turn; every forecaster sees only the other 9. Scored quantity: log(efflux + 0.01), efflux in nmol/kg/s, at each held-out reading.",
+  "forecasters": {
+    "A1_mech_hier (primary mechanistic)": "Study 3's hierarchical posterior, re-run with study3_hier.gibbs and the same seeds (SEED + h); 300 population draws theta = mu + tau * z simulated with the exact ODE at the held-out barrel; each draw plus Gaussian noise with its own sigma (10 noise replicates per draw). Check: the median of the noise-free draws must reproduce lobo.csv mae_hier_pop to 1e-6. Study 3's sampler did not converge (R-hat up to 1.35); this is reported, not fixed.",
+    "A2_mech_shared_laplace": "Shared-theta least-squares refit on the 9 barrels (study3_hier.shared_refit), Laplace posterior N(MAP, (J'J / s2 + I)^-1) with s2 = residual variance (n - 4 dof) and the N(published, I) prior; 400 draws simulated at the held-out barrel plus N(0, s2) noise.",
+    "A3_gp": "Gaussian process on (day, temperature, log10(chamber gas mol/m3 + 1e-5)), standardised inputs, ARD squared-exponential kernel plus white noise, constant mean; hyperparameters by maximum marginal likelihood (L-BFGS, 3 starts). Gaussian predictive including noise.",
+    "A4_gp_conformal (primary baseline)": "A3's predictive mean with a leave-one-group-out split-conformal interval: for each of the 9 training barrels, fit A3 on the other 8 and pool the absolute residuals on that barrel; the interval half-width at level 1 - alpha is the ceil((1 - alpha)(n + 1))-th smallest pooled residual (n = number of pooled residuals).",
+    "A5_refit_conformal": "Shared-refit point forecast with the same nested leave-one-group-out conformal interval (9 nested refits per fold).",
+    "A6_published_conformal": "Published-parameter point forecast; conformal half-width from the 9 training barrels' absolute residuals (no fitting)."
+  },
+  "scores": "Per reading, averaged over all 59 readings: 90% and 50% interval score (Gneiting & Raftery 2007: width + (2/alpha) x miss distance); coverage at 50% and 90% with Wilson 95% intervals, split into below and above; mean width. For A1-A3 also CRPS (sample/energy form or Gaussian closed form) and log predictive density (exact Gaussian mixture for A1-A2, Gaussian for A3); PIT counts in 5 equal bins. Per-barrel means are reported too.",
+  "primary_comparison": "Mean 90% interval score, A1 minus A4, with a 95% paired cluster bootstrap over barrels (5,000 resamples of the 10 barrels, seed 20261209). A1 better if the upper bound < 0; A4 better if the lower bound > 0; otherwise no difference shown. Raw score differences are reported, not skill ratios.",
+  "caveats_fixed_now": "10 groups: conformal coverage moves in steps of about 1/(n+1) and readings within a barrel are not exchangeable, so marginal reading-level coverage is approximate. Study 1 (firmness UDE) is NOT scored here: it saved no predictive samples and would need ensembles or refits; listed as a follow-up.",
+  "kill": "None (a reporting standard).",
+  "author": "Claude (AI); to be reviewed by the student."
+}
