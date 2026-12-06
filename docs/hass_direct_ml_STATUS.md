@@ -23,7 +23,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 | Train network, SBC, hash and push weights (freeze) | done 6 Dec: SBC criterion A passed; weights sha256 3fa1934f... pushed before any test | `study2c_train.py` -> `results_study2c/` |
 | P1 '2d-trust' protocol (detector positive controls) hashed before the test | done 6 Dec | `protocol_2d_trust_P1.json` |
 | Apply frozen network + exact MCMC reference on Eaks 1983 | done 6 Dec 06:49. **Preregistered verdict: NOT MET.** A passed; B failed: only 2/5 references adequate (control, 2 wk 0 C; needed 3) and both disagree (log kdiff_ref median gap 1.33 and 1.24 > 0.3; all intervals overlap). Secondary: forecast-from-3 beats published 2/5; Gwanpua T02/T05 check fails; kdiff rank chi2 17.9 > 16.92 | `study2c_test.py` -> `results_study2c/test.json`, `mcmc_draws.npz` |
-| Secondary checks (after test) | running (3/5 series done) | `study2c_secondary.py` -> `results_study2c/secondary.json` |
+| Secondary checks (after test) | 5/5 series done; S6 failed-simulation audit running. Bug seen: 6 wk series S4 residual SD = nan (flag silently false) |  `study2c_secondary.py` -> `results_study2c/secondary.json` |
 | Double independent critique, fixes | pending | |
 | README / SUMMARY update, final metrics | pending | |
 
