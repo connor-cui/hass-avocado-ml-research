@@ -1,0 +1,6 @@
+Held-out lab,Gwanpua v2 (fair prior),Gwanpua v2 (fair prior) at grid edge,Template (fair prior),Template (fair prior) at grid edge,Mean curve h=2 d (fair prior),Mean curve h=2 d (fair prior) at grid edge
+CAN09,0.5,False,1.0,False,0.5,False
+GAM20,1.0,False,0.25,False,0.125,False
+ITO21,2.0,False,0.5,False,1.0,False
+MA16,2.0,False,0.0078125,True,0.0078125,True
+SAL07,2.0,False,0.125,False,0.0078125,True

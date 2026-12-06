@@ -1,0 +1,24 @@
+{'Held-out lab': 'CAN09', 'Gwanpua v2 (fair prior)': 0.0078125, 'Gwanpua v2 (fair prior) at grid edge': True, 'Template (fair prior)': 0.25, 'Template (fair prior) at grid edge': False, 'Mean curve h=2 d (fair prior)': 0.0078125, 'Mean curve h=2 d (fair prior) at grid edge': True}
+{'Held-out lab': 'GAM20', 'Gwanpua v2 (fair prior)': 0.0078125, 'Gwanpua v2 (fair prior) at grid edge': True, 'Template (fair prior)': 0.125, 'Template (fair prior) at grid edge': False, 'Mean curve h=2 d (fair prior)': 0.0078125, 'Mean curve h=2 d (fair prior) at grid edge': True}
+{'Held-out lab': 'MA16', 'Gwanpua v2 (fair prior)': 0.0078125, 'Gwanpua v2 (fair prior) at grid edge': True, 'Template (fair prior)': 0.0078125, 'Template (fair prior) at grid edge': True, 'Mean curve h=2 d (fair prior)': 0.0078125, 'Mean curve h=2 d (fair prior) at grid edge': True}
+{'Held-out lab': 'SAL07', 'Gwanpua v2 (fair prior)': 1.0, 'Gwanpua v2 (fair prior) at grid edge': False, 'Template (fair prior)': 0.125, 'Template (fair prior) at grid edge': False, 'Mean curve h=2 d (fair prior)': 0.125, 'Mean curve h=2 d (fair prior) at grid edge': False}
+Task                                  warm k=2  warm k=3
+Gwanpua v2 (fair prior)                  1.024     0.938
+Gwanpua v2 (CV prior strength)           0.900     0.960
+Template (fair prior)                    0.752     0.611
+Template (CV prior strength)             0.464     0.505
+Mean curve h=2 d (fair prior)            0.812     0.833
+Mean curve h=2 d (CV prior strength)     0.643     0.705
+    Task                                                      What  Parent mean  Child mean Labs improved        Verdict                           Bayesian verdict
+warm k=2                      fair vs old prior rule (same method)        0.900       1.024           1/4 effect not met                               undetermined
+warm k=2                      fair vs old prior rule (same method)        0.464       0.752           1/4 effect not met                               undetermined
+warm k=2                      fair vs old prior rule (same method)        0.643       0.812           2/4 effect not met                               undetermined
+warm k=2   Gwanpua v2 vs template, both under the same (fair) rule        0.752       1.024           1/4 effect not met                               undetermined
+warm k=2 Gwanpua v2 vs mean curve, both under the same (fair) rule        0.812       1.024           1/4 effect not met                               undetermined
+warm k=2                Gwanpua v2 (fair) vs hardest warm baseline        0.464       1.024           0/4 effect not met                                      worse
+warm k=3                      fair vs old prior rule (same method)        0.960       0.938           1/3 effect not met                               undetermined
+warm k=3                      fair vs old prior rule (same method)        0.505       0.611           0/3 effect not met                               undetermined
+warm k=3                      fair vs old prior rule (same method)        0.705       0.833           2/3 effect not met                               undetermined
+warm k=3   Gwanpua v2 vs template, both under the same (fair) rule        0.611       0.938           0/3 effect not met prior-sensitive (worse/worse/undetermined)
+warm k=3 Gwanpua v2 vs mean curve, both under the same (fair) rule        0.833       0.938           1/3 effect not met                               undetermined
+warm k=3                Gwanpua v2 (fair) vs hardest warm baseline        0.505       0.938           0/3 effect not met                                      worse
