@@ -1,0 +1,12 @@
+D:\Connor's_Drive\Codex_Editing\model\Hass Avocado ML\step_2\mechanism.py:49: RuntimeWarning: overflow encountered in scalar multiply
+  hue_change = -0.0021 * color * (hue - HUE_FLOOR)
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
+capi_return is NULL
+Call-back cb_f_in_lsoda__user__routines failed.
