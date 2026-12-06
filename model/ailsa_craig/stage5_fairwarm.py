@@ -241,7 +241,9 @@ def report(pts):
         bases = [c for c in tab.columns if c.startswith(("Template", "Mean curve"))]
         hard = min(bases, key=lambda c: tab[c].mean())
         comps = [(OLD[n], n, "fair vs old prior rule (same method)") for n in NAMES]
-        comps += [(hard, NAMES[0], "Gwanpua v2 (fair) vs hardest warm baseline")]
+        comps += [(NAMES[1], NAMES[0], "Gwanpua v2 vs template, both under the same (fair) rule"),
+                  (NAMES[2], NAMES[0], "Gwanpua v2 vs mean curve, both under the same (fair) rule"),
+                  (hard, NAMES[0], "Gwanpua v2 (fair) vs hardest warm baseline")]
         if hard != "Template (CV prior strength)":
             comps += [("Template (CV prior strength)", NAMES[0], "Gwanpua v2 (fair) vs the earlier warm bar")]
         for base, cand, what in comps:
@@ -260,4 +262,7 @@ def report(pts):
 
 
 if __name__ == "__main__":
-    report(run_lolo())
+    if "--report-only" in sys.argv:
+        report(_read(OUT / f"lolo_fairwarm{SFX}_points.csv"))
+    else:
+        report(run_lolo())

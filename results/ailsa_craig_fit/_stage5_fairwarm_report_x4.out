@@ -1,0 +1,20 @@
+Task                                  warm k=2  warm k=3
+Gwanpua v2 (fair prior)                  0.888     0.932
+Gwanpua v2 (CV prior strength)           0.900     0.960
+Template (fair prior)                    0.638     0.739
+Template (CV prior strength)             0.464     0.505
+Mean curve h=2 d (fair prior)            0.751     0.732
+Mean curve h=2 d (CV prior strength)     0.643     0.705
+    Task                                                      What  Parent mean  Child mean Labs improved        Verdict Bayesian verdict
+warm k=2                      fair vs old prior rule (same method)        0.900       0.888           3/4 effect not met     undetermined
+warm k=2                      fair vs old prior rule (same method)        0.464       0.638           1/4 effect not met     undetermined
+warm k=2                      fair vs old prior rule (same method)        0.643       0.751           2/4 effect not met     undetermined
+warm k=2   Gwanpua v2 vs template, both under the same (fair) rule        0.638       0.888           1/4 effect not met     undetermined
+warm k=2 Gwanpua v2 vs mean curve, both under the same (fair) rule        0.751       0.888           1/4 effect not met     undetermined
+warm k=2                Gwanpua v2 (fair) vs hardest warm baseline        0.464       0.888           0/4 effect not met            worse
+warm k=3                      fair vs old prior rule (same method)        0.960       0.932           2/3 effect not met     undetermined
+warm k=3                      fair vs old prior rule (same method)        0.505       0.739           1/3 effect not met     undetermined
+warm k=3                      fair vs old prior rule (same method)        0.705       0.732           2/3 effect not met     undetermined
+warm k=3   Gwanpua v2 vs template, both under the same (fair) rule        0.739       0.932           1/3 effect not met     undetermined
+warm k=3 Gwanpua v2 vs mean curve, both under the same (fair) rule        0.732       0.932           1/3 effect not met     undetermined
+warm k=3                Gwanpua v2 (fair) vs hardest warm baseline        0.505       0.932           0/3 effect not met            worse
