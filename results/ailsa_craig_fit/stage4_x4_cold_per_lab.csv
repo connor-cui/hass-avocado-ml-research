@@ -1,0 +1,5 @@
+Held-out lab,Gwanpua v2 (parent),Gwanpua original warm prior / median cold,Template,Naive,Mean curve (h=1 d) [sensitivity],Mean curve (h=2 d),Mean curve (h=4 d) [sensitivity],Extension ripe,Extension tail,Variant Ea free,Extension basal,Extension lag,Extension fruit spread,Censored likelihood,Template + 25% Gwanpua blend,Control: template + 25% naive blend,"Blend, weight chosen by nested LOLO [sensitivity]",Gwanpua + bias recalibration,Gwanpua + linear recalibration,Gwanpua + residual KRR,Control: KRR lab-block shuffled
+CAN09,1.092,1.191,1.784,1.056,1.046,1.039,1.046,1.121,1.115,1.08,1.756,1.075,1.011,1.068,1.597,1.394,1.092,1.191,0.984,1.036,1.035
+GAM20,0.832,1.598,1.103,0.489,0.569,0.618,0.676,0.976,0.734,1.456,1.625,0.825,0.923,0.796,1.023,0.822,0.832,0.941,0.397,0.809,0.826
+MA16,1.105,1.102,0.682,1.128,0.99,1.056,1.119,1.167,1.146,0.982,1.571,1.107,1.162,1.105,0.779,0.75,1.105,1.681,1.13,1.279,1.541
+SAL07,1.478,1.273,2.011,1.07,0.804,0.896,0.974,1.504,1.473,1.502,2.148,1.454,1.355,1.46,1.845,1.619,1.478,1.671,1.2,1.478,1.481

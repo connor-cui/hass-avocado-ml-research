@@ -1,0 +1,35 @@
+Comparison,Parent mean,Child mean,Mean improvement,Required (10%),Bootstrap 95% CI,t7 95% CI,Sign-flip p,Holm p,Labs improved,Labs needed,Worst lab change,Control mean,Beats control,Test-A direction,"Works (old rule, dev only)",Family size,Smallest achievable adjusted p,Effect criteria met,"Works (repaired rule, dev only)","Works (dev effect rule, 2026-12-05)",Caveat
+Warm: Extension ripe vs Gwanpua v2,0.829,0.924,-0.095,0.083,-0.480 to 0.218,-0.764 to 0.574,0.75,1.0,2/4,3,-0.663,,no control,pending,False,9,1.0,False,False,False,
+Warm: Extension tail vs Gwanpua v2,0.829,0.71,0.119,0.083,0.045 to 0.178,-0.003 to 0.241,0.125,1.0,4/4,3,0.012,,no control,pending,False,9,1.0,True,False,False,
+Warm: Variant Ea free vs Gwanpua v2,0.829,0.998,-0.169,0.083,-0.414 to -0.008,-0.578 to 0.239,0.25,1.0,1/4,3,-0.546,,no control,pending,False,9,1.0,False,False,False,
+Warm: Extension basal vs Gwanpua v2,0.829,0.936,-0.107,0.083,-0.371 to 0.060,-0.522 to 0.308,0.625,1.0,1/4,3,-0.492,,no control,pending,False,9,1.0,False,False,False,
+Warm: Extension lag vs Gwanpua v2,0.829,1.013,-0.184,0.083,-0.541 to -0.000,-0.754 to 0.386,0.25,1.0,1/4,3,-0.721,,no control,pending,False,9,1.0,False,False,False,
+Warm: Extension fruit spread vs Gwanpua v2,0.829,0.74,0.089,0.083,0.004 to 0.173,-0.066 to 0.245,0.25,1.0,3/4,3,-0.031,,no control,pending,False,9,1.0,True,False,False,
+Warm: Censored likelihood vs Gwanpua v2,0.829,0.832,-0.003,0.083,-0.014 to 0.007,-0.025 to 0.018,1.0,1.0,1/4,3,-0.014,,no control,pending,False,9,1.0,False,False,False,
+Warm: Template + 25% Gwanpua blend vs Gwanpua v2,0.829,0.707,0.122,0.083,-0.147 to 0.329,-0.345 to 0.589,0.5,1.0,3/4,3,-0.286,0.842,True,pending,False,9,1.0,False,False,False,75 % template: see the 'vs its own template' row
+Warm: Gwanpua + residual KRR vs Gwanpua v2,0.829,0.558,0.271,0.083,-0.120 to 0.508,-0.364 to 0.907,0.25,1.0,3/4,3,-0.321,0.888,True,pending,False,9,1.0,False,False,False,provisional: second-order leak (KRR trained on predictions from fits that saw the held-out lab)
+Warm: Template + 25% Gwanpua blend vs its own template (fix A4),0.762,0.707,0.055,0.076,0.009 to 0.105,-0.037 to 0.148,0.25,,3/4,3,-0.01,0.842,True,pending,False,1,0.125,False,False,False,
+Warm: residual KRR vs linear recalibration (fix 25),0.546,0.558,-0.012,0.055,-0.087 to 0.105,-0.204 to 0.181,0.875,,1/4,3,-0.093,,no control,pending,False,1,0.125,False,False,False,provisional: second-order leak (KRR trained on predictions from fits that saw the held-out lab)
+"Warm: Gwanpua v2 vs original Gwanpua (fixes 15/16, descriptive)",0.972,0.829,0.143,0.097,-0.075 to 0.485,-0.403 to 0.688,0.75,,2/4,3,-0.112,,no control,pending,False,1,0.125,False,False,False,
+Warm PRIMARY: Gwanpua + residual KRR vs Template (CV prior strength) (candidate chosen post hoc),0.464,0.558,-0.094,0.046,-0.125 to -0.063,-0.155 to -0.033,0.125,,0/4,3,-0.125,,no control,pending,False,1,0.125,False,False,False,provisional: second-order leak (KRR trained on predictions from fits that saw the held-out lab)
+Warm: Gwanpua v2 vs Naive,1.31,0.829,0.481,0.131,0.011 to 0.952,-0.433 to 1.395,0.25,,3/4,3,-0.213,,no control,pending,False,1,0.125,True,False,False,
+Warm: Gwanpua v2 vs Template,0.762,0.829,-0.067,0.076,-0.316 to 0.240,-0.617 to 0.483,0.875,,1/4,3,-0.35,,no control,pending,False,1,0.125,False,False,False,
+Warm: Gwanpua v2 vs Mean curve (h=2 d),1.079,0.829,0.25,0.108,-0.163 to 0.663,-0.569 to 1.068,0.375,,3/4,3,-0.396,,no control,pending,False,1,0.125,False,False,False,
+Warm: Gwanpua v2 vs Template (CV prior strength),0.464,0.829,-0.365,0.046,-0.571 to 0.006,-0.962 to 0.231,0.25,,1/4,3,-0.58,,no control,pending,False,1,0.125,False,False,False,
+Warm: Gwanpua v2 vs Mean curve h=2 d (CV prior strength),0.643,0.829,-0.186,0.064,-0.398 to 0.154,-0.722 to 0.351,0.375,,1/4,3,-0.43,,no control,pending,False,1,0.125,False,False,False,
+Cold: Extension ripe vs Gwanpua v2,1.127,1.192,-0.066,0.113,-0.115 to -0.028,-0.153 to 0.022,0.125,1.0,0/4,3,-0.144,,no control,pending,False,9,1.0,False,False,False,
+Cold: Extension tail vs Gwanpua v2,1.127,1.117,0.01,0.113,-0.032 to 0.068,-0.089 to 0.109,0.875,1.0,2/4,3,-0.041,,no control,pending,False,9,1.0,False,False,False,
+Cold: Variant Ea free vs Gwanpua v2,1.127,1.255,-0.128,0.113,-0.465 to 0.086,-0.664 to 0.407,0.75,1.0,2/4,3,-0.624,,no control,pending,False,9,1.0,False,False,False,
+Cold: Extension basal vs Gwanpua v2,1.127,1.775,-0.649,0.113,-0.761 to -0.517,-0.863 to -0.434,0.125,1.0,0/4,3,-0.793,,no control,pending,False,9,1.0,False,False,False,
+Cold: Extension lag vs Gwanpua v2,1.127,1.115,0.011,0.113,0.003 to 0.020,-0.006 to 0.029,0.25,1.0,3/4,3,-0.002,,no control,pending,False,9,1.0,False,False,False,
+Cold: Extension fruit spread vs Gwanpua v2,1.127,1.113,0.014,0.113,-0.074 to 0.101,-0.151 to 0.179,0.875,1.0,2/4,3,-0.09,,no control,pending,False,9,1.0,False,False,False,
+Cold: Censored likelihood vs Gwanpua v2,1.127,1.107,0.019,0.113,0.006 to 0.031,-0.005 to 0.043,0.25,1.0,3/4,3,0.0,,no control,pending,False,9,1.0,False,False,False,
+Cold: Template + 25% Gwanpua blend vs Gwanpua v2,1.127,1.311,-0.184,0.113,-0.436 to 0.153,-0.764 to 0.395,0.375,1.0,1/4,3,-0.505,1.146,False,pending,False,9,1.0,False,False,False,75 % template: see the 'vs its own template' row
+Cold: Gwanpua + residual KRR vs Gwanpua v2,1.127,1.15,-0.024,0.113,-0.125 to 0.042,-0.187 to 0.139,0.875,1.0,2/4,3,-0.174,1.221,True,pending,False,9,1.0,False,False,False,provisional: second-order leak (KRR trained on predictions from fits that saw the held-out lab)
+Cold: Template + 25% Gwanpua blend vs its own template (fix A4),1.395,1.311,0.084,0.14,-0.031 to 0.177,-0.121 to 0.290,0.375,,3/4,3,-0.096,1.146,False,pending,False,1,0.125,False,False,False,
+Cold: residual KRR vs linear recalibration (fix 25),0.927,1.15,-0.223,0.093,-0.347 to -0.101,-0.472 to 0.026,0.125,,0/4,3,-0.413,,no control,pending,False,1,0.125,False,False,False,provisional: second-order leak (KRR trained on predictions from fits that saw the held-out lab)
+"Cold: Gwanpua v2 vs original Gwanpua (fixes 15/16, descriptive)",1.291,1.127,0.165,0.129,-0.128 to 0.574,-0.504 to 0.833,0.75,,2/4,3,-0.204,,no control,pending,False,1,0.125,False,False,False,
+Cold PRIMARY: Censored likelihood vs Mean curve (h=2 d) (candidate chosen post hoc),0.902,1.107,-0.205,0.09,-0.436 to -0.039,-0.601 to 0.190,0.125,,0/4,3,-0.565,,no control,pending,False,1,0.125,False,False,False,
+Cold: Gwanpua v2 vs Naive,0.936,1.127,-0.191,0.094,-0.375 to -0.006,-0.534 to 0.153,0.25,,1/4,3,-0.407,,no control,pending,False,1,0.125,False,False,False,
+Cold: Gwanpua v2 vs Template,1.395,1.127,0.269,0.14,-0.183 to 0.613,-0.515 to 1.053,0.375,,3/4,3,-0.422,,no control,pending,False,1,0.125,False,False,False,
+Cold: Gwanpua v2 vs Mean curve (h=2 d),0.902,1.127,-0.224,0.09,-0.450 to -0.051,-0.623 to 0.174,0.125,,0/4,3,-0.582,,no control,pending,False,1,0.125,False,False,False,

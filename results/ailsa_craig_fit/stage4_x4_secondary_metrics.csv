@@ -1,0 +1,43 @@
+Task,Model,"Primary (per-lab, series RMSE)",Points pooled per lab,Series-weighted,c = 0.01,c = 0.03,c = 0.3,c = 1,Warm k=3 (score points 4+),Cold CRPS (log),50% coverage,90% coverage
+Warm,Gwanpua v2 (parent),0.829,0.876,0.816,0.883,0.869,0.749,0.596,0.956,,,
+Warm,Gwanpua original warm prior / median cold,0.972,1.119,1.003,1.172,1.086,0.839,0.649,1.16,,,
+Warm,Template,0.762,0.865,0.64,0.794,0.786,0.707,0.579,0.611,,,
+Warm,Naive,1.31,1.429,1.21,1.518,1.43,1.157,0.9,1.279,,,
+Warm,Mean curve (h=1 d) [sensitivity],0.668,0.719,0.645,0.704,0.694,0.617,0.51,0.774,,,
+Warm,Mean curve (h=2 d),1.079,1.141,1.003,1.149,1.13,0.981,0.786,1.202,,,
+Warm,Mean curve (h=4 d) [sensitivity],1.284,1.359,1.217,1.397,1.363,1.152,0.909,1.386,,,
+Warm,Extension ripe,0.924,1.012,0.945,1.001,0.979,0.83,0.663,1.042,,,
+Warm,Extension tail,0.71,0.737,0.69,0.748,0.739,0.649,0.525,0.796,,,
+Warm,Variant Ea free,0.998,1.074,1.038,1.124,1.085,0.867,0.663,1.165,,,
+Warm,Extension basal,0.936,1.001,0.955,0.999,0.983,0.838,0.653,1.245,,,
+Warm,Extension lag,1.013,1.084,1.061,1.095,1.074,0.898,0.694,1.11,,,
+Warm,Extension fruit spread,0.74,0.798,0.71,0.783,0.772,0.672,0.537,0.892,,,
+Warm,Censored likelihood,0.832,0.878,0.816,0.885,0.872,0.753,0.601,0.95,,,
+Warm,Template (CV prior strength),0.464,0.507,0.436,0.475,0.472,0.442,0.384,0.505,,,
+Warm,Mean curve h=2 d (CV prior strength),0.643,0.672,0.601,0.662,0.658,0.61,0.527,0.705,,,
+Warm,Template + 25% Gwanpua blend,0.707,0.781,0.603,0.736,0.729,0.657,0.54,,,,
+Warm,Control: template + 25% naive blend,0.842,0.95,0.72,0.882,0.872,0.775,0.628,,,,
+Warm,Gwanpua + bias recalibration,0.796,0.809,0.822,0.824,0.817,0.747,0.64,,,,
+Warm,Gwanpua + linear recalibration,0.546,0.57,0.495,0.564,0.56,0.515,0.444,,,,
+Warm,Gwanpua + residual KRR,0.558,0.608,0.537,0.575,0.571,0.528,0.456,,,,
+Warm,Control: KRR lab-block shuffled,0.888,0.937,0.874,0.922,0.914,0.83,0.706,,,,
+Cold,Gwanpua v2 (parent),1.127,1.214,1.052,1.236,1.196,1.012,0.802,,0.74,0.427,0.747
+Cold,Gwanpua original warm prior / median cold,1.291,1.367,1.306,1.473,1.406,1.133,0.886,,0.838,0.253,0.693
+Cold,Template,1.395,1.443,1.215,1.738,1.604,1.147,0.828,,0.917,0.333,0.64
+Cold,Naive,0.936,0.971,0.893,1.033,0.995,0.848,0.685,,0.566,0.587,0.92
+Cold,Mean curve (h=1 d) [sensitivity],0.852,0.953,0.841,0.944,0.908,0.769,0.618,,0.535,0.68,0.893
+Cold,Mean curve (h=2 d),0.902,0.963,0.888,0.998,0.96,0.814,0.653,,0.544,0.587,0.893
+Cold,Mean curve (h=4 d) [sensitivity],0.954,0.995,0.939,1.051,1.014,0.863,0.695,,0.559,0.573,0.92
+Cold,Extension ripe,1.192,1.299,1.131,1.288,1.252,1.094,0.898,,0.795,0.24,0.547
+Cold,Extension tail,1.117,1.203,1.038,1.221,1.183,1.009,0.806,,0.742,0.347,0.747
+Cold,Variant Ea free,1.255,1.339,1.219,1.423,1.364,1.092,0.832,,0.819,0.413,0.667
+Cold,Extension basal,1.775,1.855,1.694,1.956,1.897,1.564,1.19,,1.088,0.32,0.707
+Cold,Extension lag,1.115,1.196,1.044,1.232,1.189,0.995,0.777,,0.704,0.56,0.8
+Cold,Extension fruit spread,1.113,1.227,1.07,1.221,1.182,1.0,0.793,,0.741,0.44,0.693
+Cold,Censored likelihood,1.107,1.196,1.033,1.215,1.175,0.997,0.792,,0.732,0.413,0.747
+Cold,Template + 25% Gwanpua blend,1.311,1.354,1.16,1.512,1.445,1.112,0.821,,,,
+Cold,Control: template + 25% naive blend,1.146,1.185,1.014,1.293,1.242,0.994,0.75,,,,
+Cold,Gwanpua + bias recalibration,1.371,1.45,1.324,1.489,1.448,1.24,0.998,,,,
+Cold,Gwanpua + linear recalibration,0.927,0.999,0.861,1.021,0.984,0.842,0.682,,,,
+Cold,Gwanpua + residual KRR,1.15,1.254,1.09,1.266,1.224,1.031,0.813,,,,
+Cold,Control: KRR lab-block shuffled,1.221,1.309,1.184,1.318,1.282,1.122,0.928,,,,

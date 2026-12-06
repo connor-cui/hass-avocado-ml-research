@@ -1,0 +1,10 @@
+CAN09 done
+GAM20 done
+MA16 done
+SAL07 done
+Model
+Control: mean curve on log-linear interpolation       75
+Control: observed-noise bank                          75
+Synthetic: mean curve on mechanistic interpolation    75
+Synthetic: parameter-sample bank                      75
+dtype: int64

@@ -1,0 +1,7 @@
+Model,Mean |peak-day error| (t25 d),Mean log peak ratio
+Mean curve (h=1 d) [sensitivity],1.532,-0.257
+Mean curve (h=2 d),1.618,-0.449
+Mean curve (h=4 d) [sensitivity],3.109,-0.626
+Mechanistic,2.576,0.085
+Mechanistic v2,1.945,-0.16
+Template (shift+scale),2.423,-0.211
