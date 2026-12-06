@@ -8,7 +8,11 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
 
 Literature review and method plan requested by the user (deep research). Part 1 (audit) done: `reports/Hass ML methods audit.md` (24-item action list). Brief written with instant-prompt (`docs/hass_method_search_brief.md`). Pass 2 done: `reports/Hass ML new method combinations.md` (20 merged candidates, top-10, protocols P0-P7; P1 must be hashed before `study2c_test.py` runs).
 
-## Current task: Study 2c (design-conditioned neural posterior estimator, out-of-study test)
+## Study 2c (design-conditioned NPE, out-of-study test): FINISHED 6 Dec, NOT MET
+
+Next candidates (from `reports/Hass ML new method combinations.md`, awaiting the student's choice): P0 scorecard + conformal baseline; independent sampler for the 2c control reference; censored zero readings; digitise Eaks 1978 for the P1 quantitative test.
+
+### Study 2c record
 
 Protocol `protocol_2c.json`, hash in `prerun_hashes_2c.json`, pushed 2 Dec 22:06 (`75641d9`) before any
 simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never used in this folder.
@@ -26,7 +30,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 | Secondary checks (after test) | done 6 Dec. S6: 17,670 failed sims = 156 work cap + 17,514 negative/non-finite output. Bug: 6 wk series S4 residual SD = nan (flag silently false); fix pending critique | `results_study2c/secondary.json` |
 | P1 case study (detector vs 2 chilling-injured series; 2 positives, min p 1/21, no claim) | done 6 Dec: AUC NPE residual SD 0.70 (p 0.29), kNN percentile 0.00, published-parameter residual SD 1.00 (p 0.048) | `study2d_trust_P1_case.py` -> `results_study2c/p1_case_study.json` |
 | Double independent critique, fixes | done 6 Dec: verdict NOT MET confirmed by both reviewers. Post-hoc corrections (stuck walkers, NaN-safe S4/forecasts, leak-free C2ST with floor, trust radius, binomial z, sigma pile-up, failed NPE draws) in `study2c_posthoc.py` -> `results_study2c/posthoc_corrections.json`. With stuck walkers removed: still 2/5 adequate, both disagree (kdiff gap 1.34, 1.25); only the control is inside the trust radius | |
-| README / SUMMARY update, final metrics | pending | |
+| README / SUMMARY update, final metrics | done 6 Dec | |
 
 ## How to resume
 

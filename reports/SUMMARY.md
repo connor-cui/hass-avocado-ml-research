@@ -33,10 +33,17 @@ This is the one-page entry point. Every analysis below was planned in advance, v
    - Observed 10 °C ÷ 20 °C colour-change ratio: 2.94 [2.73, 3.10], inside the frozen interval 2.71–6.65.
    - A one-day shift of the time origin falsifies it (2.55). The dataset paper does not define day 0, so this is not a clean confirmation.
 
-7. **ML placed directly inside the Gwanpua model: amortised simulation-based inference works (exploratory).**
+7. **ML placed directly inside the Gwanpua model: amortised simulation-based inference works on simulations and on the barrels it was built around, but failed on an unseen study (Study 2c).**
    - Report: [`model/hass_direct_ml`](../model/hass_direct_ml/README.md). Each study was preregistered and hashed, and the outcomes are reported whatever they were.
    - **Study 2b (met).** A bounded mixture-density neural posterior estimator returns the Gwanpua ethylene parameters for a Hass barrel in 8 ms, against 14–17 minutes for exact MCMC. It is calibrated on 1,000 held-out simulations, with the coverage and rank tests passing. Its medians fall within 0.25 of exact MCMC on the two barrels checked.
      - It is a follow-up designed after the Gaussian version (Study 2) failed its check.
+   - **Study 2c (not met, 6 Dec).** A design-conditioned version was frozen and applied to Eaks 1983 Hass, which it had never seen.
+     - Calibration on 2,000 simulations passed.
+     - Only 2 of 5 exact-MCMC references were adequate (3 needed).
+     - On both, the network's log kdiff_ref median was about 1.3 off, against a limit of 0.3.
+     - Forecasts from the first 4 readings were worse than the published parameters on 4 of 4 series.
+     - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
+     - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
    - **Study 1 (met, as non-inferiority).** A neural softening-rate term inside the Gwanpua firmness equation reaches 80.4 Hz cross-validated error on Cranfield fruit. That matches black-box ML (GP 78.8) and beats the mechanism (93.9). It is the best model on Chile (143.1).
      - It fails on an unseen ethylene treatment (226.7).
      - Its symbolic law is not identifiable.

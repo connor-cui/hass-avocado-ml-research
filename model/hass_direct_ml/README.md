@@ -1,4 +1,4 @@
-# Direct ML inside the Gwanpua 2018 Hass model: three preregistered studies
+# Direct ML inside the Gwanpua 2018 Hass model: preregistered studies
 
 Status (2 Dec 2026): **exploratory**. Every dataset here was analysed earlier in this project, so a "success"
 means the method works on these data, not that it is confirmed. Confirmation needs unseen data.
@@ -13,6 +13,7 @@ before Study 3's emulator was saved. It also holds a resource-only deviation.
 | 1 | **Universal differential equation (UDE)**: a small neural network replaces only the softening-rate term, fed by the published model's own states; then symbolic regression (SINDy/STLSQ) turns it back into an equation | **Met** (non-inferiority) | 80.4 Hz CV error: matches black-box ML (GP 78.8) and beats the mechanism (93.9 refit, 105.6 published). Fails on an unseen ethylene treatment (226.7 Hz). |
 | 2 | **Neural posterior estimation (simulation-based inference)**: a network trained on 120,000 model runs returns the parameter posterior for a barrel in about 1 ms | **Not met** (see erratum 1: the check could not be evaluated) | Calibration on simulations passes; agreement with exact MCMC failed, but the MCMC reference never converged. |
 | 2b | **Bounded mixture-density NPE** (follow-up, preregistered before training) | **Met** | Calibrated on 1,000 simulations (coverage and rank tests pass); all medians within 0.25 of exact MCMC on T02/T05; 8 ms per posterior. |
+| 2c | **Design-conditioned mixture NPE, frozen and applied to an unseen study** (Eaks 1983 Hass, 5 series) | **Not met** | Calibrated on 2,000 simulations (A passed). Only 2/5 exact-MCMC references adequate (3 needed), and on both the network's log kdiff_ref median is about 1.3 off (limit 0.3). |
 | 3 | **Neural emulator + hierarchical Bayes**: a network stands in for the ODE so a barrel-level hierarchical model can be sampled; leave-one-barrel-out forecasts | **Not met** | 0.138 vs 0.132 nmol/kg/s for a simple shared refit; better on 4 of 10 barrels. Emulator itself is accurate (RMSE 0.038 log-units). |
 
 ## Study 1: UDE for firmness (Cranfield LDV, Spain 300 fruit, 18 °C)
@@ -121,6 +122,90 @@ before Study 3's emulator was saved. It also holds a resource-only deviation.
   makes batch-by-batch or sensor-stream recalibration practical.
 - **Real-data use.** Results for every barrel are in `results_study2b/results.json`.
 
+### Study 2c: design-conditioned NPE on an unseen study (preregistered, NOT MET)
+
+AI-written code (Claude). Everything below is in `results_study2c/`.
+
+- **Preregistration and freeze.**
+  - `protocol_2c.json` was hashed and pushed on 2 Dec (`75641d9`), before any simulation.
+  - Amendments 1 (secondary checks S1–S6) and 2 (trust-radius rule) were hashed before training. The P1 detector
+    protocol was hashed before the test.
+  - Two simulator deviations were logged before training (`deviations_2c.json`): a resumable chunk cache and a
+    solver work cap.
+  - Weights were frozen (sha256 `3fa1934f…`) and pushed in `c4f5601` before the network saw any Eaks series.
+- **Design.**
+  - The barrel one-hot of 2b is replaced by a 30-number design vector: chamber-gas history, temperature and
+    pre-storage.
+  - The bank holds 250,000 simulations, of which 232,330 were ok. The 17,670 failures are 156 work-cap hits and
+    17,514 negative or non-finite outputs.
+  - The test is 5 eligible Eaks 1983 series. The reference is an exact-ODE stretch-move MCMC: 4 ensembles × 16
+    walkers × 10,000 steps.
+
+| Preregistered check | Result |
+|---|---|
+| A: SBC coverage on 2,000 held-out simulations within ±5 points | **Passed** (95% intervals 92.4–93.8%) |
+| B: ≥ 3 of 5 references adequate, and every adequate one agrees (medians within 0.3, 90% intervals overlap) | **Failed**: 2/5 adequate (control; 2 wk 0 °C), both disagree. log kdiff_ref gap 1.33 / 1.24, logit fclim0 gap 0.81 / 0.92 |
+| Secondary: rank chi-square < 16.92 | Failed for log kdiff_ref (17.9) |
+| Secondary: Gwanpua T02/T05, same 0.3 rule | Failed on both (T02 kdiff gap 2.06; T05 0.31) |
+| Secondary: forecast from first 3 readings beats published parameters | 2/5; from 4 readings (amendment 1) 0/4 |
+
+- **Double independent critique (6 Dec).** Two reviewer agents read the code and outputs. They were not given
+  my conclusions. Both confirmed that NOT MET is robust: B fails on the reference count alone, and a perfect
+  network would also fail. They found number-changing problems in the secondary checks, which
+  `study2c_posthoc.py` corrects (`posthoc_corrections.json`; post hoc, verdict unchanged):
+  1. **Stuck MCMC walkers.** The control has 8 of 64 walkers stuck 60–200 nats below the best; 2 wk 0 °C has 2
+     of 64. With them removed:
+     - adequacy is unchanged (2/5);
+     - both series still disagree (kdiff gaps 1.34 and 1.25);
+     - the control's apparent "NPE intervals are 3–5× too narrow" disappears (width ratios 0.8–1.5).
+     
+     The control reference is still not converged: walker R-hat is 2.2 for kdiff after cleaning. It is
+     "median-adequate, not converged".
+  2. **The S4(b) residual SD was NaN** for 6 wk 10 °C, and NaN reads as "no misfit". Failed or negative
+     simulations are now dropped and counted. The flag sits on its threshold for 4 wk 10 °C (0.52 in
+     `secondary.json`, 0.48 with a different 200-draw subsample).
+  3. **C2ST leaked duplicate rows** and had no floor. With deduplication, standardisation inside each fold and
+     a reference half-vs-half floor:
+
+     | | Accuracy |
+     |---|---|
+     | NPE vs reference | 0.81–0.95 |
+     | Floor | 0.53–0.65 |
+
+     The NPE posterior is distinguishable from the reference on every series.
+  4. **Trust radius (amendment 2) was never computed.** Only the direct 20 °C control is inside it
+     (6,227 neighbours). The others have 103–199 (rule ≥ 200). The one series inside the radius is a clear
+     failure.
+  5. **Criterion A hides overconfidence.** All four 95% coverages are below nominal (binomial z −2.6 to −5.3
+     at n = 2,000). The ±5-point tolerance is about 10 standard errors wide. S2 at about 400 draws per design
+     has almost no power.
+  6. **Misfit signal not reported.** The reference noise σ piles up at its 0.5 prior bound for 2 wk 0 °C
+     (median 0.47) and 4 wk 10 °C (median 0.44).
+  7. **The kNN OOD score is useless here.** In the P1 case study (`p1_case_study.json`; 2 chilling-injured
+     positives, smallest possible p = 1/21, case study only), the AUCs are:
+
+     | Detector | AUC | p |
+     |---|---|---|
+     | kNN percentile | 0.00 | |
+     | NPE residual SD | 0.70 | 0.29 |
+     | Published-parameter residual SD (no ML) | 1.00 | 0.048 |
+
+     Never cite "not OOD" as support.
+- **Honest verdict.** On the series that could be checked, the amortised network did **not** reproduce the
+  exact posterior for a new lab, assay and design.
+  - It is pulled toward the prior centre exactly where the data push log kdiff_ref and logit fclim0 into the
+    prior tail. This is partly driven by exact-zero readings logged at log 0.01, which both methods treat as
+    exact rather than censored.
+  - Passing SBC on simulations (criterion A) did not imply accuracy on a real series. This is the study's
+    main lesson.
+  - Eaks 1983 is now spent as test data.
+- **Not tested, needed next.**
+  - An independent sampler for the control reference (parallel tempering, or NPE-proposal importance sampling
+    with PSIS k̂).
+  - Censored treatment of zero readings.
+  - An exact-MCMC forecast comparator from the same first k readings, which isolates the amortisation error.
+  - Fresh out-of-study data (Eaks 1978 digitised; P1 quantitative test).
+
 ## Study 3: emulator + hierarchical Bayes, leave-one-barrel-out
 
 - **What it does technically.**
@@ -188,11 +273,13 @@ before Study 3's emulator was saved. It also holds a resource-only deviation.
     0.25 of exact MCMC, and about 100,000× faster (8 ms vs 14-17 min).
   - It is still exploratory: the design followed Study 2's failure, the reference covers 2 barrels, and every
     barrel was analysed before.
-  - The next real test is to apply the frozen network to a Hass ethylene series it has never seen.
+  - **That real test was then run (Study 2c, not met).** Applied frozen to Eaks 1983, the design-conditioned
+    version missed the exact posterior by about 1.3 on log kdiff_ref on both series with an adequate reference.
+    Simulation calibration did not transfer to a new lab and assay.
 - **Hierarchical pooling (Study 3) did not help.**
 
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
 `results_study*/` hold the outputs, and `*.log` hold the run logs.
