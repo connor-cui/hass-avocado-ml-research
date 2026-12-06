@@ -59,7 +59,7 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 | Item | State | Where |
 |---|---|---|
 | Test-A draft: 4-lab set primary everywhere, 5-lab as a labelled sensitivity row, current baselines listed | fixed (08f3056); still a DRAFT until you freeze and hash it | `docs/ailsa_craig_testA_protocol_DRAFT.md` |
-| Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets, plus ablation (1ea16ef); critique B applied, critique A pending | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
+| Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets, plus ablation (1ea16ef); both critiques applied; v2 run (6cdde16) | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
 | Synthetic recovery v3 (noise includes each point's digitisation SD) | running, both sets (~1 h) | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
 | 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | running: full fit, LOLO parent/ripe/tail, stage 5 warm, stage 4/5, effect report | `scripts/ailsa_craig/run_20c_20261206.sh`, `run_20c_20261206.log` |
 
@@ -72,6 +72,7 @@ Gwanpua against the template, compared like with like:
 | One common empirical rule, lambda by inner LOLO (`stage5_fairwarm`) | 0.888 / 0.877 | 0.638 / 0.691 | 1/4, 1/5 |
 | Empirical-Bayes priors (stage 5, 12-04) | 0.796 / 0.809 | 0.583 / 0.533 | 1/4 (4-lab) |
 | One common empirical rule, lambda fixed at 1 (ablation) | 0.832 / 0.869 | 0.808 / 1.002 | near tie / ahead at k = 2 only |
+| Common rule v2 (critique A: robust median/MAD priors, Gwanpua level centred at 0, same starts and bounds, lambda grid to 1/128) | 1.024 / 0.919 | 0.752 / 0.904 | 1/4, 2/5 (k = 3: 0/3, 2/4) |
 
 - Gwanpua's two wins under the common rule (MA16, ITO21) are labs where the common-rule template broke down
   (1.06, 1.50), not labs where Gwanpua did well. With lambda fixed at 1, the template is overconfident at k = 2
@@ -87,6 +88,13 @@ Gwanpua against the template, compared like with like:
   (5-lab) fold-method pairs; Gwanpua inner folds reuse the outer kinetics (favours Gwanpua). Intervals include zero
   ("undetermined"). Reading: Gwanpua is not shown to help in warm start under any of the prior rules tried; under
   an untuned common rule it is close to the template at k = 2 only.
+- Critique A (code/leakage): no finding reverses the direction. It showed the common rule is not neutral: the
+  template and mean-curve per-series values are unregularised fits (CAN09-RRH template peak -4.9 d from 3 points)
+  while Gwanpua's are shrunk by its priors; v1's inner Gwanpua level centre leaned against the inner held-out lab.
+  v2 fixes these and makes every method worse (lambda at the new lower edge in 6/12 and 4/15 fold-method pairs).
+  So with 3-5 labs no single common prior rule settles fairness, and the Gwanpua-template gap depends on the rule
+  (from about 0.36 to near zero in the 5-lab set). Gwanpua is never better than the best warm baseline under any
+  of the six rules tried. `stage5_fairwarm*` stays exploratory and is not a frozen model.
 If a run stopped: re-run only the missing steps of its script (each step logs rc= and commits).
 
 ## How to resume
