@@ -45,6 +45,9 @@ This is the one-page entry point. Every analysis below was planned in advance, v
      - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
      - A post-hoc recheck with importance sampling confirmed the MCMC reference on 2 wk 0 °C and found no mode the sampler had missed. The network's error there (1.26) is real.
      - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
+   - **Study 3m (6 Dec).** The paper's own barrel mass balance (Eq. 14) was added so mechanistic forecasts make their own barrel gas.
+     - Consistently trained mechanistic forecasters then reach parity with a conformal GP: 4.55 vs 4.36 on the 90% interval score, with no difference shown.
+     - They do not beat it.
    - **Study 3i (6 Dec).** Forecasts were re-scored without the leak, driving each held-out barrel by its inlet gas.
      - No mechanistic probabilistic forecaster beat a conformal GP.
      - The mechanistic forecasts were also handicapped by fitting on outlet gas and forecasting on inlet gas, so a fair test needs Gwanpua's headspace mass balance.

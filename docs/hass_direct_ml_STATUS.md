@@ -18,10 +18,10 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 - **Study 3i (leak-free forecasts).** F1 (mechanistic) vs F4 (conformal GP): no difference (+0.75 IS90, t95 −0.93 to 2.42). F1/F2/F5 are handicapped by a train-outlet / forecast-inlet mismatch. Laplace predictives are overconfident even when consistent. Study 3's MAEs are replays.
 - **P1b (shared-parameter Eaks 1978).** Preregistered failure rule not met (30 C in scope; 35/40 C UNCLEAR at 1.46×B). The rule was too lax: 35/40 C forecasts show a day-1 peak 17×/53× too high (wrong direction). The earlier wording 'does not transfer 20->25 C' was wrong (single-temperature fits only).
 
-Now (6 Dec): **Study 3m**. Candidate (a) is running detached. `protocol_study3m.json` was hashed at `c372f64`. Verification passed (`b6d98dd`). `study3m.py` writes to `results_study3m/` and resumes from fold files. Next: double critique.
+**Study 3m** is done (6 Dec) and was double-critiqued. With Eq. 14, consistent mechanistic forecasters reach parity with the conformal GP (refit + conformal 4.55 vs 4.36; t95 −1.10 to 1.59) but do not beat it. F1m is unchanged (4.96): its posterior is mismatched and unconverged. Next best step: retrain the Study 3 emulator on mass-balance designs and sample with NUTS, for a fully consistent and converged hierarchical forecaster (audit item Study 3b).
 
 Next candidates:
-- **(a)** Gwanpua Eq. 14 headspace mass balance as a consistent forecast mode for F1 (the fair mechanism-vs-ML test).
+- **(a)** done as Study 3m.
 - **(b)** Learned temperature-response correction (UDE-style), tested on fresh high-T data.
 - **(c)** Longer run for the 2c control reference.
 - **(d)** Olivares 2022 as fresh data.

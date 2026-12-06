@@ -337,6 +337,54 @@ AI-written (Claude).
   cited as support for real-data validity.
   - Next fix: a shared-parameter (multi-temperature) misfit test, and scoring the day-0 reading at its true time.
 
+## Study 3m: leak-free forecasts with the paper's barrel mass balance (6 Dec 2026, post hoc on the data)
+
+AI-written (Claude).
+- **Setup.** Protocol `protocol_study3m.json` was hashed and pushed (`c372f64`) before any simulation. One
+  deviation (verification flow 1e4, for solver stiffness) is in `deviations_study3m.json`. The code is `study3m.py`,
+  with output in `results_study3m/`.
+  - Gwanpua 2018 Eq. 14 is coupled to the unchanged eight-state model, with the paper's constants: V 0.0095 m³,
+    n 20, Vfruit 1.7e-4 m³, FR 0.14 m³/d (validation 35 mL/min). So each barrel's gas is produced by the model
+    from its supply, and no outlet measurement is used for the held-out barrel.
+  - **Verification.** The fast-flow limit equals the constant-inlet model (1.4e-5). With published parameters, the
+    simulated barrel gas matches the 5 measured outlet traces to 0.26–0.66 log units, running 1.1–1.7× high. The
+    other 5 barrels have only assumed traces, so they are not a validation.
+
+| Forecaster | IS90 (3m) | change vs 3i | 90% coverage |
+|---|---|---|---|
+| F1m hierarchical (Study 3 posterior, mass-balance forecast) | 4.96 | +0.02 | 0.90 |
+| F2m shared refit + Laplace (consistent) | 5.45 | −1.36 | 0.81 |
+| F4 GP + LOGO-CV conformal (unchanged) | 4.36 | 0 | 0.95 |
+| F5m shared refit + CV conformal (consistent) | 4.55 | −0.97 | 0.88 |
+| F6m published parameters + CV conformal | 4.24 | −0.01 | 0.92 |
+
+- **Primary result (F1m − F4, barrel t-interval): +0.67 [−0.61, 1.96], no difference shown.**
+  - It is underpowered and leans toward the GP, which is better on 6 of 10 barrels (Wilcoxon p = 0.38).
+- **Post hoc tests** (`results_study3m/posthoc.json`):
+
+  | Comparison | Difference | t95 | Barrels better than F4 |
+  |---|---|---|---|
+  | F5m − F4 | +0.24 | [−1.10, 1.59] | 5/10 |
+  | F6m − F4 | −0.06 | [−1.17, 1.05] | 6/10 |
+
+  F6m's parameters were calibrated on 8 of the 10 scored barrels, so it is not a leak-free forecaster.
+- **Double independent critique** (two reviewers; the first pair stalled and was re-run).
+  - No code bug. Eq. 14 is implemented correctly (sign, units, flows, supply conversion). There is no new leak, and
+    the conformal residuals are in the same regime as the forecast. F3/F4 equal Study 3i exactly, and no fold cache
+    was reused.
+  - **F1m is a hybrid.** Its posterior is Study 3's emulator posterior, fitted under measured-outlet forcing, so the
+    mass balance changed only its forecast step (+0.02).
+  - Its under-prediction (PIT [7, 4, 3, 16, 29]; medians 2–3 log units low on T01, T04, T10 and T11) comes from
+    population draws that never trigger the climacteric and from a non-converged sampler (R-hat 1.11–1.35). It does
+    not come from the gas boundary condition.
+  - A fully consistent F1 needs an emulator retrained on mass-balance designs, with a converged sampler such as NUTS.
+- **Verdict.**
+  - With the paper's own mass balance, the consistently trained mechanistic forecasters reach parity with a
+    conformal GP but do not beat it.
+  - The mechanism's raw Laplace uncertainty is still overconfident without conformal wrapping. The hierarchical
+    forecaster says nothing yet about mechanism versus ML, because its posterior is both mismatched and unconverged.
+  - This is post hoc, with 10 barrels from one study.
+
 ## Study 3i: leak-free leave-one-barrel-out forecasts (6 Dec 2026, post hoc on the data)
 
 AI-written (Claude).
@@ -437,6 +485,9 @@ AI-written (Claude).
 
 ## Bottom line
 
+- **Study 3m (6 Dec).** With the paper's Eq. 14 barrel mass balance, consistent mechanistic forecasters (refit +
+  conformal 4.55) reach parity with a conformal GP (4.36) but do not beat it. The hierarchical forecaster stays
+  mismatched and unconverged.
 - **Study 3i and P1b (6 Dec).**
   - Study 3's leave-one-barrel-out numbers are replays. Leak-free, no mechanistic probabilistic forecaster beats a
     conformal GP, and Laplace predictives are overconfident.
@@ -466,5 +517,5 @@ AI-written (Claude).
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
 `results_study*/` hold the outputs, and `*.log` hold the run logs.
