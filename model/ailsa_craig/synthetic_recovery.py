@@ -22,6 +22,10 @@ LIMITATION (second critique, reviewer A, 2026-12-06): the synthetic noise is N(0
 likelihood uses sqrt(sigma^2 + sd_dig^2) with each real point's digitisation SD (median 0.036, max 1.555 log
 units). Points with large sd_dig are therefore cleaner than the error model, so recovery is slightly optimistic
 there. Kept for the v2 run in progress so code and outputs match; fix in a v3 if recovery is re-run.
+
+Version 3 (2026-12-06): `--v3` is v2 with the noise matching the fit's error model, N(0, sqrt(sigma^2 + sd_dig^2))
+per point (sd_dig = that real point's digitisation SD, kept with the series), and the recovery study only (the
+noise_5 / noise_10 studies use the real data and are unchanged from v2). Outputs synthetic_recovery{suffix}_v3_*.
 """
 from __future__ import annotations
 
@@ -40,9 +44,10 @@ from model.ailsa_craig import fit_ac as F  # noqa: E402
 from model.ailsa_craig import evaluate_ac as E  # noqa: E402
 
 TAG = "qss_k15_lw" + F.RUN_SUFFIX
-V2 = "--v2" in sys.argv
+V3 = "--v3" in sys.argv
+V2 = "--v2" in sys.argv or V3
 N_REC, N_NOISE, STARTS, WORKERS = (24, 6, 24, 3) if V2 else (12, 6, 12, 3)
-VSFX = F.RUN_SUFFIX + ("_v2" if V2 else "")
+VSFX = F.RUN_SUFFIX + ("_v3" if V3 else "_v2" if V2 else "")
 C = F.C_LOG
 
 
@@ -76,7 +81,8 @@ def main():
         syn = []
         for i, ser in enumerate(real):
             m = prob0.predict(sh_t, f0_t[i], s_t[prob0.lab_idx[i]], ser)
-            y = np.exp(np.log(m + C) + rng.normal(0, sig, len(m))) - C
+            sd = np.sqrt(sig ** 2 + np.asarray(ser["sd_dig"]) ** 2) if V3 else sig
+            y = np.exp(np.log(m + C) + rng.normal(0, 1, len(m)) * sd) - C
             syn.append({**ser, "y": y if V2 else np.clip(y, 0, None)})
         p = make_problem(syn, sig, o)
         best = F.multistart(p, STARTS, WORKERS, seed=7000 + rep)[0]
@@ -88,7 +94,7 @@ def main():
         rows.append(row)
         pd.DataFrame(rows).to_csv(out, index=False)
         print("recovery", rep, flush=True)
-    for study, sd in (("noise_5", 0.05), ("noise_10", 0.10)):
+    for study, sd in (() if V3 else (("noise_5", 0.05), ("noise_10", 0.10))):
         for rep in range(N_NOISE):
             syn = [{**ser, "y": np.clip(ser["y"] * (1 + rng.normal(0, sd, len(ser["y"]))), 0, None)} for ser in real]
             p = make_problem(syn, 0.3, o)

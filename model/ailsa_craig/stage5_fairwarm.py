@@ -160,6 +160,11 @@ class FairMethods:
         return np.exp(self.m(t - q[0]) + q[1]) - C
 
 
+def _read(path):
+    S.require(path)
+    return pd.read_csv(path)
+
+
 def lab_err(series, preds, start=2):
     per = {}
     for s, yh in zip(series, preds):
@@ -172,9 +177,9 @@ def lab_err(series, preds, start=2):
 
 def run_lolo():
     meta = json.loads((OUT / f"fit_{TAG}.json").read_text())
-    fp = pd.read_csv(S.require(OUT / f"lolo_{TAG}_fold_parameters.csv")).set_index("Held-out lab")
-    ff = pd.read_csv(S.require(OUT / f"lolo_{TAG}_fold_f0.csv"))
-    fs = pd.read_csv(S.require(OUT / f"lolo_{TAG}_fold_lab_scales.csv"))
+    fp = _read(OUT / f"lolo_{TAG}_fold_parameters.csv").set_index("Held-out lab")
+    ff = _read(OUT / f"lolo_{TAG}_fold_f0.csv")
+    fs = _read(OUT / f"lolo_{TAG}_fold_lab_scales.csv")
     series = F.load_series(F.DEV_SERIES)
     pts, chosen, pri = [], [], []
     for held in sorted(fp.index):
@@ -221,7 +226,7 @@ def run_lolo():
 
 
 def report(pts):
-    old = pd.read_csv(S.require(OUT / f"lolo_cvprior_{TAG}_points.csv"))
+    old = _read(OUT / f"lolo_cvprior_{TAG}_points.csv")
     tabs = {}
     for kind, col, start in (("warm k=2", "Warm pred", 2), ("warm k=3", "Warm3 pred", 3)):
         t = {}
