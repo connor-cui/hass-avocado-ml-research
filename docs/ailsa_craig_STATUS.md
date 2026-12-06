@@ -1,7 +1,7 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-06 (morning) EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-06 (afternoon) EST.
 
 ## Where things stand
 
@@ -33,11 +33,11 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 |---|---|---|
 | Warm bar: template, CV prior strength | 0.464 | 0.389 |
 | Warm, best non-leaky candidate (template + 25 % Gwanpua blend) | 0.707 | 0.635 |
-| Warm, best mechanistic (fruit-spread extension) / Gwanpua v2 | 0.740 / 0.829 | 0.687 / 0.818 |
+| Warm, best mechanistic (fruit-spread extension) / Gwanpua v2 (parent prior) | 0.740 / 0.829 | 0.687 / 0.818 |
 | Cold bar: functional mean curve (better than kernel mean curve 0.902 / 0.840) | 0.840 | 0.765 |
 | Cold, best candidate (ripe-extension shape + mean-curve level), labs improved | 0.865, 2/4 | 0.751, 2/5 |
 | Same, selection-adjusted (TT2009 / nested re-pick) | 0.974 / 0.956 | 0.812 / 0.837 |
-| Cold, Gwanpua v2 alone / naive (constant) | 1.127 / 0.936 | 1.161 / 0.936 |
+| Cold, Gwanpua v2 alone / naive (constant) | 1.127 / 0.936 | 1.161 / 0.878 |
 
 - **No method meets the dev effect rule against the bar in either task, in either set** (under the post hoc bars
   above and under the plan's pre-specified bars: hand-set template, kernel mean curve h = 2 d).
@@ -59,21 +59,41 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 | Item | State | Where |
 |---|---|---|
 | Test-A draft: 4-lab set primary everywhere, 5-lab as a labelled sensitivity row, current baselines listed | fixed (08f3056); still a DRAFT until you freeze and hash it | `docs/ailsa_craig_testA_protocol_DRAFT.md` |
-| Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets (d456d70); double critique pending | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
+| Fair warm prior (audit item 7): one prior rule for Gwanpua, template and mean curve | done, both sets, plus ablation (1ea16ef); critique B applied, critique A pending | `model/ailsa_craig/stage5_fairwarm.py`, `stage5_fairwarm_{x4,scr}_*.csv` |
 | Synthetic recovery v3 (noise includes each point's digitisation SD) | running, both sets (~1 h) | `scripts/ailsa_craig/run_recovery_v3_20261206.sh`, `synthetic_recovery_{x4,scr}_v3_*` |
 | 20 C-only sensitivity set (`_20c`: SAL07, GAM20, CAN09) | running: full fit, LOLO parent/ripe/tail, stage 5 warm, stage 4/5, effect report | `scripts/ailsa_craig/run_20c_20261206.sh`, `run_20c_20261206.log` |
 
-Fair-prior result so far (warm k = 2, mean per-lab log-RMSE, 4-lab / 5-lab): Gwanpua v2 0.888 / 0.877 (old rule
-0.900 / 0.882); template 0.638 / 0.691 (old 0.464 / 0.389); mean curve 0.751 / 0.704 (old 0.643 / 0.573). Under the
-same rule Gwanpua still loses to the template (better in 1/4 and 1/5 labs). The old hand-set priors helped the
-baselines, not Gwanpua, so the warm bar (template, old CV prior, 0.464) stays and the conclusion is unchanged.
+Fair-prior result (warm k = 2, mean per-lab log-RMSE, 4-lab / 5-lab; exploratory, post hoc; critique B applied).
+Gwanpua against the template, compared like with like:
+
+| Prior rule | Gwanpua v2 | Template | Gwanpua better in |
+|---|---|---|---|
+| Each method's best prior (Gwanpua parent prior; template CV prior strength, the warm bar) | 0.829 / 0.818 | 0.464 / 0.389 | 0/4, 0/5 |
+| One common empirical rule, lambda by inner LOLO (`stage5_fairwarm`) | 0.888 / 0.877 | 0.638 / 0.691 | 1/4, 1/5 |
+| Empirical-Bayes priors (stage 5, 12-04) | 0.796 / 0.809 | 0.583 / 0.533 | 1/4 (4-lab) |
+| One common empirical rule, lambda fixed at 1 (ablation) | 0.832 / 0.869 | 0.808 / 1.002 | near tie / ahead at k = 2 only |
+
+- Gwanpua's two wins under the common rule (MA16, ITO21) are labs where the common-rule template broke down
+  (1.06, 1.50), not labs where Gwanpua did well. With lambda fixed at 1, the template is overconfident at k = 2
+  (ITO21 2.18) but wins clearly at k = 3 (0.731 / 0.562 vs Gwanpua 0.928 / 0.914).
+- Ablation (`stage5_fairwarm_ablation`, template, one ingredient at a time from the CV bar): no single ingredient
+  explains the drop. 4-lab: empirical SDs 0.566 and lab-weighted fit 0.588 hurt, almost all at MA16 (all training
+  labs at 20 C); empirical centres 0.434 and own residual SD 0.419 help slightly. 5-lab: empirical centres hurt (0.614).
+  The CV bar reproduces exactly (0.464 / 0.389).
+- The warm bar stays the template with CV prior strength (named 12-04, the strongest baseline; switching to a
+  weaker variant would be the forking path). It is the best of five template variants, so it is optimistic and
+  not selection-adjusted.
+- Limits: 4 labs (3 at k = 3); MA16 is a temperature transfer; lambda at a grid edge in 4/12 (4-lab) and 2/15
+  (5-lab) fold-method pairs; Gwanpua inner folds reuse the outer kinetics (favours Gwanpua). Intervals include zero
+  ("undetermined"). Reading: Gwanpua is not shown to help in warm start under any of the prior rules tried; under
+  an untuned common rule it is close to the template at k = 2 only.
 If a run stopped: re-run only the missing steps of its script (each step logs rc= and commits).
 
 ## How to resume
 
-1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-05 rows).
+1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-06 rows) and its every-variant table.
 2. If a `rerun_fixes_20261206_*` log lacks a step (or `_both` lacks `all done`), re-run only the missing steps (commands in `scripts/ailsa_craig/rerun_fixes_20261206.sh`) with the matching `AC_DEV_SET`. Older: if a tolfix log lacks `all done`, re-run only the missing steps (commands in the scripts) with the matching
    `AC_DEV_SET`. Then: double critique of the 4-lab run, fix, commit, report both sets.
    Pending user decision: freeze and hash the test-A protocol before test A is scored.
-3. Still open: warm-prior fairness (needs a parent LOLO rerun); reparameterisation (r, H, f*, time to peak); hierarchical Laplace/EB model; hierarchical synthetic generator; test-A draft says 5 labs in section 1 and 4 in section 2 (fix before freezing); hierarchical Bayesian method; nested-fold KRR (pair-out fits); fixes 19, 28, 29; paywalled sources MUR93, LIL17,
+3. Still open: fair-prior run done (exploratory; inner folds not refitted); reparameterisation (r, H, f*, time to peak); hierarchical Laplace/EB model; hierarchical synthetic generator; hierarchical Bayesian method; nested-fold KRR (pair-out fits); fixes 19, 28, 29; paywalled sources MUR93, LIL17,
    YOK09 supplement, LU01.
