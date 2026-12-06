@@ -13,7 +13,7 @@ Extension ripe (v2)                                   0.797
 Gwanpua v2 (EB priors)                                0.809
 Extension censored likelihood (v2)                    0.814
 Gwanpua v2 (parent)                                   0.818
-Extension lag (v2)                                    0.830
+Extension lag (v2)                                    0.837
 Mean curve h=2 d (EB priors)                          0.850
 Gwanpua v2 (CV prior strength)                        0.882
 Extension basal (v2)                                  0.889
@@ -43,7 +43,7 @@ Mechanistic + temperature level                           1.012
 Extension ripe (median f0)                                1.106
 Gwanpua v2 (parent)                                       1.161
 Extension fruit spread (median f0)                        1.175
-Extension lag (median f0)                                 1.199
+Extension lag (median f0)                                 1.197
 Extension censored likelihood (median f0)                 1.206
 Gwanpua median f0                                         1.208
 Template + stretch                                        1.229
@@ -60,7 +60,7 @@ Gwanpua, stage covariate                                  1.451
                                Warm: Extension tail (v2) vs Template (CV prior strength)                        candidate        0.389       0.791           1/5            -0.750       0.1250    no control                False                                False                NaN
                             Warm: Extension Ea free (v2) vs Template (CV prior strength)                        candidate        0.389       0.917           1/5            -1.228       0.1250    no control                False                                False                NaN
                               Warm: Extension basal (v2) vs Template (CV prior strength)                        candidate        0.389       0.889           1/5            -1.207       0.1250    no control                False                                False                NaN
-                                Warm: Extension lag (v2) vs Template (CV prior strength)                        candidate        0.389       0.830           1/5            -0.811       0.1250    no control                False                                False                NaN
+                                Warm: Extension lag (v2) vs Template (CV prior strength)                        candidate        0.389       0.837           1/5            -0.846       0.1250    no control                False                                False                NaN
                        Warm: Extension fruit spread (v2) vs Template (CV prior strength)                        candidate        0.389       0.687           1/5            -0.515       0.1250    no control                False                                False                NaN
                 Warm: Extension censored likelihood (v2) vs Template (CV prior strength)                        candidate        0.389       0.814           1/5            -0.754       0.1250    no control                False                                False                NaN
 Warm: Synthetic: mean curve on mechanistic interpolation vs Template (CV prior strength)                        candidate        0.389       1.214           0/5            -1.635       0.0625         False                False                                False                NaN
@@ -85,8 +85,8 @@ Warm: Synthetic: mean curve on mechanistic interpolation vs Template (CV prior s
                     Cold: Extension Ea free shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.907           4/5            -0.761       1.0000         False                False                                False              0.622
                                    Cold: Extension basal (median f0) vs Mean curve h=2 d                        candidate        0.840       1.311           0/5            -0.698       0.0625    no control                False                                False              0.659
                       Cold: Extension basal shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.915           3/5            -0.419       0.7500         False                False                                False              0.659
-                                     Cold: Extension lag (median f0) vs Mean curve h=2 d                        candidate        0.840       1.199           0/5            -0.746       0.0625    no control                False                                False              0.529
-                        Cold: Extension lag shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.829           4/5            -0.446       0.9375          True                False                                False              0.529
+                                     Cold: Extension lag (median f0) vs Mean curve h=2 d                        candidate        0.840       1.197           0/5            -0.746       0.0625    no control                False                                False              0.530
+                        Cold: Extension lag shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.829           4/5            -0.446       0.9375          True                False                                False              0.530
                             Cold: Extension fruit spread (median f0) vs Mean curve h=2 d                        candidate        0.840       1.175           0/5            -0.771       0.0625    no control                False                                False              0.569
                Cold: Extension fruit spread shape + mean-curve level vs Mean curve h=2 d                        candidate        0.840       0.859           4/5            -0.551       1.0000         False                False                                False              0.569
                      Cold: Extension censored likelihood (median f0) vs Mean curve h=2 d                        candidate        0.840       1.206           0/5            -0.717       0.0625    no control                False                                False              0.523
