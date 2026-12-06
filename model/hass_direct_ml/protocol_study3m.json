@@ -1,0 +1,20 @@
+{
+  "study": "Study 3m: leak-free leave-one-barrel-out forecasts with the paper's own barrel mass balance (Gwanpua 2018 Eq. 14)",
+  "date": "2026-12-06",
+  "written_before": "any Study 3m simulation. Barrel outcomes, Study 3/P0/3i scores and their critiques are known, so this is POST HOC with respect to the data; the forecasting mode and scoring are fixed here.",
+  "why": "Study 3i critique (both reviewers): mechanistic forecasters were fitted with measured outlet gas but forecast with the inlet, a handicap the GP never faced; a fair mechanism-vs-ML comparison needs a forecast mode in which the model produces its own barrel gas. Gwanpua 2018 supplies one: Eq. 14, which the paper used to simulate barrel ethylene (Fig. 5).",
+  "mass_balance (Eq. 14, coupled to the unchanged eight-state model)": "dC/dt = (FR/V)(C_supply - C) + (n Vfruit / V) kdiff (G - C), where C is the barrel (outlet) concentration and G the fruit's internal ethylene (mol/m3), time in days. Constants from the paper: V = 0.0095 m3, n = 20, Vfruit = 1.7e-4 m3; FR = 0.14 m3/d for calibration barrels (100 mL/min); 30-40 mL/min for validation barrels T10/T11, taken as 35 mL/min = 0.0504 m3/d (sensitivity 30 and 40). C_supply = nominal supply (air < 0.05 uL/L = 0; 1; 10; 0.06 uL/L) converted at the barrel temperature and 101,325 Pa; C(0) = C_supply. The fruit sees chamber gas C; measured efflux is Eq. 4 as before. No parameter of Eq. 14 is fitted.",
+  "verification_before_scoring": "(1) With FR -> 1e6 m3/d the mass balance must reproduce the constant-inlet simulation to relative 1e-4. (2) Diagnostic, not tuned on: RMS of log(simulated outlet + 1e-6) - log(measured outlet + 1e-6) per barrel with the published parameters, reported.",
+  "forecasters (all leak-free; the held-out barrel always uses only its supply, flow and temperature)": {
+    "F1m_mech_hier (primary mechanistic)": "Study 3's hierarchical posterior for the 9 training barrels (unchanged, same seeds; its likelihood uses their measured outlet, which is observed data), 300 population draws simulated with the mass balance at the held-out barrel, plus per-draw sigma noise (10 replicates). The train-on-outlet / forecast-with-mass-balance difference is small only if verification (2) is good; it is reported.",
+    "F2m_laplace": "Shared refit and one-step Laplace with the mass balance for training and forecast (consistent).",
+    "F5m_refit_cvconformal": "Shared refit with the mass balance (training and nested residuals) + LOGO-CV conformal.",
+    "F6m_published_cvconformal": "Published parameters with the mass balance + LOGO-CV conformal (residuals of the training barrels under the mass balance).",
+    "F4_gp_cvconformal (primary baseline)": "Unchanged from Study 3i (GP on day, temperature, log10 supply; consistent; recomputed, must equal 3i)."
+  },
+  "primary_comparison": "F1m minus F4 on the 90% interval score: barrel-weighted mean of the 10 per-barrel differences with a t-interval (9 df). F1m better if the upper 95% bound < 0; F4 better if the lower bound > 0; else no difference shown. Also: sign test, Wilcoxon, reading-weighted bootstrap.",
+  "secondary": "All scorecard measures for every forecaster; change versus Study 3i (inlet-as-chamber) per forecaster; F1m PIT; flow sensitivity for T10/T11.",
+  "caveats_fixed_now": "Published parameters were calibrated on T01-T09 (F6m and every prior carry information from 8 of the 10 barrels). Study 3's sampler did not converge (R-hat up to 1.35). Validation flow uncertain (30-40 mL/min). 10 barrels, one study, three temperatures.",
+  "kill": "Verification (1) fails.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
