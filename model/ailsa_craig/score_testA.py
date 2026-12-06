@@ -36,7 +36,20 @@ Implementation choices where the protocol is not explicit (fixed here, before sc
      of BAR12, CHY24-30H, GAR24 series scores; Huazhong = WAN14). A cluster "points the same way as development" if
      the sign of diff equals the development sign (a zero difference does not). Development directions are those
      in protocol section 5 (plus the pre-specified bars: Gwanpua was worse than the hand-set template, warm, and
-     than the kernel mean curve h = 2 d, cold).
+     than the kernel mean curve h = 2 d, cold). The 5-lab row uses the same signs; they were checked to hold on the
+     5-lab development summaries (cold Gwanpua 1.161 vs naive 0.878; warm 0.818 vs 1.302).
+  8. The frozen rule compares cold test-A shape scores with development directions on absolute log-RMSE (protocol
+     section 5). Development directions on the shape score itself differ for some comparisons (Gwanpua was better
+     than naive on development shape score), so verdicts.csv also carries a "development direction (shape score)"
+     column and the development shape scores; the frozen "Result" column is unchanged by it.
+Review fixes (independent review of this script, 2026-12-06, before hashing): the worker refuses to read test A
+without the one-time token written into the lock by the guarded run; fit JSONs, the data folder and the LOLO point
+files are verified against the freeze commit; the hashes file, protocol and code must be committed and pushed and
+the freeze commit an ancestor of HEAD (protocol step 1 "check out the frozen commit" is applied as "check out the
+script's commit, which descends from 04cc251, and verify the frozen files' hashes"); a second run is refused if
+scored/ holds any file or is tracked; test-A metadata (IDs, times, point counts; no ethylene values) is checked
+before the lock is taken; the lock is committed at once; missing or non-finite scores give "Not evaluable"; cold
+CRPS uses the development predictive definitions; naive peak metrics are NaN; observed values are not clipped.
 """
 from __future__ import annotations
 
@@ -44,6 +57,7 @@ import sys
 sys.path.insert(0, r"D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages")
 
 import hashlib
+import secrets
 import json
 import os
 import re
@@ -62,6 +76,14 @@ PROTOCOL = "docs/ailsa_craig_testA_protocol_FROZEN_20261206.md"
 FREEZE_COMMIT = "04cc2514636f217fc137240079440480497ea30f"
 PROTOCOL_SHA = "b1d1002701a09b2bc176e9f0c28f238ed785c46acf89131c64816ccc9014d2f9"
 HASHES = ROOT / "docs" / "ailsa_craig_protocol_hashes.md"
+FROZEN_FITS = ["results/ailsa_craig_fit/fit_qss_k15_lw_x4.json", "results/ailsa_craig_fit/fit_qss_k15_lw_x4_best_x.json",
+               "results/ailsa_craig_fit/fit_qss_k15_lw_scr.json", "results/ailsa_craig_fit/fit_qss_k15_lw_scr_best_x.json"]
+FROZEN_PATHS = ["data/experimental/ailsa_craig/"] + [f"results/ailsa_craig_fit/{f}" for f in (
+    "lolo_qss_k15_lw_x4_points.csv", "lolo_qss_k15_lw_scr_points.csv", "lolo_funcmean_x4_points.csv",
+    "lolo_funcmean_scr_points.csv", "lolo_meancurve_x4_points.csv", "lolo_meancurve_scr_points.csv")]
+EXPECTED_TIMES = {"BAR12-F4B-AC": list(range(1, 11)), "CHY24-F1F-30H": [0, 5, 10, 15], "GAR24-F4B-C": [1, 2, 3, 4],
+                  "WAN14-F5B-AC": [0, 3, 6, 9, 12, 15], "CHY24-F1F-20H": [0, 5, 10, 15], "CHY24-F1F-15H": [0, 5, 10, 15]}
+TOKEN_ENV = "AC_TESTA_TOKEN"
 FROZEN_CODE = ["model/ailsa_craig/fit_ac.py", "model/ailsa_craig/evaluate_ac.py", "model/ailsa_craig/simulate_ac.py",
                "model/ailsa_craig/baseline_meancurve.py", "model/ailsa_craig/baseline_funcmean.py"]
 SELF = "model/ailsa_craig/score_testA.py"
@@ -109,32 +131,75 @@ def recorded_hashes():
     return out
 
 
+def _git(*args, check=True):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=check)
+
+
+def check_metadata():
+    """Test-A IDs, times and point counts from the metadata columns only (ethylene values are not read)."""
+    from model.ailsa_craig import fit_ac as F
+    d = pd.read_csv(F.DATA, encoding="utf-8-sig", usecols=["Dataset ID", "Time (days)"])
+    for sid, times in EXPECTED_TIMES.items():
+        t = sorted(d.loc[d["Dataset ID"] == sid, "Time (days)"].astype(float).tolist())
+        if t != [float(x) for x in times]:
+            raise SystemExit(f"{sid}: times {t} differ from the protocol table {times}")
+
+
 def check_guards():
     blob = subprocess.run(["git", "show", f"{FREEZE_COMMIT}:{PROTOCOL}"], cwd=ROOT, capture_output=True, check=True).stdout
     if sha_lf(blob) != PROTOCOL_SHA:
         raise SystemExit("frozen protocol hash does not match")
     if sha_lf((ROOT / PROTOCOL).read_bytes()) != PROTOCOL_SHA:
         raise SystemExit("working copy of the frozen protocol differs from the frozen file")
+    if _git("merge-base", "--is-ancestor", FREEZE_COMMIT, "HEAD", check=False).returncode != 0:
+        raise SystemExit("the freeze commit is not an ancestor of HEAD")
+    if _git("diff", "--quiet", "HEAD", "--", "docs/ailsa_craig_protocol_hashes.md", PROTOCOL, "model/ailsa_craig/",
+            check=False).returncode != 0:
+        raise SystemExit("hashes file, protocol or model code has uncommitted changes")
+    if _git("merge-base", "--is-ancestor", "HEAD", "origin/ailsa-craig-tomato", check=False).returncode != 0:
+        raise SystemExit("HEAD is not pushed to origin/ailsa-craig-tomato (protocol step 0)")
     rec = recorded_hashes()
-    for p in FROZEN_CODE + [SELF]:
+    for p in FROZEN_CODE + FROZEN_FITS + [SELF]:
         h = sha_lf((ROOT / p).read_bytes())
         if h not in rec.get(p, set()):
             raise SystemExit(f"{p}: SHA-256 {h} is not recorded in {HASHES.name}; refusing to score")
-    lock = OUTROOT / "scored" / "SCORED.lock"
-    lock.parent.mkdir(parents=True, exist_ok=True)
+    if _git("diff", "--quiet", FREEZE_COMMIT, "--", *FROZEN_PATHS, check=False).returncode != 0:
+        raise SystemExit("data folder or LOLO point files differ from the freeze commit")
+    check_metadata()
+    scored = OUTROOT / "scored"
+    if (scored.exists() and any(scored.iterdir())) or _git("ls-files", str(scored.relative_to(ROOT))).stdout.strip():
+        raise SystemExit(f"{scored} already holds files or is tracked: test A is scored once")
+    scored.mkdir(parents=True, exist_ok=True)
+    lock = scored / "SCORED.lock"
     try:
         fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
     except FileExistsError:
         raise SystemExit(f"test A was already scored ({lock}); it is scored once")
-    head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    head = _git("rev-parse", "HEAD").stdout.strip()
+    token = secrets.token_hex(16)
     os.write(fd, json.dumps({"started": datetime.now().isoformat(timespec="seconds"), "git_head": head,
-                             "script_sha256": sha_lf((ROOT / SELF).read_bytes())}).encode())
+                             "script_sha256": sha_lf((ROOT / SELF).read_bytes()), "token": token}).encode())
     os.close(fd)
-    return head
+    rel = str(lock.relative_to(ROOT))
+    _git("add", "--", rel)
+    _git("-c", "user.name=David Cui", "-c", "user.email=connor-cui@users.noreply.github.com", "commit", "-q",
+         "-m", "Ailsa Craig test A: scoring started, lock taken (automatic)",
+         "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", "--", rel)
+    subprocess.run(["git", "push", "-q", "origin", "ailsa-craig-tomato"], cwd=ROOT,
+                   env=dict(os.environ, GIT_TERMINAL_PROMPT="0"), check=False)
+    return head, token
+
+
+def check_token():
+    lock = OUTROOT / "scored" / "SCORED.lock"
+    if not lock.exists() or json.loads(lock.read_text()).get("token") != os.environ.get(TOKEN_ENV):
+        raise SystemExit("score-mode worker refused: run score_testA.py --score-test-a (guards and lock)")
 
 
 # ------------------------------------------------------------------ worker: one development set
 def worker(mode, out_dir):
+    if mode != "dry":
+        check_token()
     from model.ailsa_craig import fit_ac as F
     from model.ailsa_craig import evaluate_ac as E
     from model.ailsa_craig import baseline_meancurve as MC
@@ -149,14 +214,15 @@ def worker(mode, out_dir):
     if meta.get("options_only"):
         raise SystemExit(f"fit_{tag}.json is not a full fit")
     prob = E.problem_from_meta(dev, meta)
-    shared, f0, _ = prob.unpack(E.load_best(tag))
+    shared, f0, s_lab = prob.unpack(E.load_best(tag))
     gaps = [E.gap_of(prob, shared, s["temp"], f0[i]) for i, s in enumerate(dev)]
     groups = E.gap_groups(dev, gaps)
     tp = E.fit_template(dev)
     dev_ids = [s["id"] for s in dev]
     km = MC.build_curve(dev, MC.PRIMARY_H)
     fm = FM.build_functional(dev, "flat")
-    pooled = float(np.mean(np.concatenate([np.log(s["y"] + C) for s in dev])))
+    pooled_v = np.concatenate([np.log(s["y"] + C) for s in dev])
+    pooled = float(np.mean(pooled_v))
 
     # CV prior strength: leave-one-lab-out over the development labs (k = 2), template and kernel mean curve
     def lolo_lambda(kind):
@@ -213,8 +279,12 @@ def worker(mode, out_dir):
     COLD = [GW, "Mean curve, functional (flat ends)", "Mean curve (h=2 d)", "Template (hand-set prior)", "Naive"]
     WARM = [GW, "Template (CV prior strength)", "Template (hand-set prior)", "Mean curve h=2 d (CV prior strength)",
             "Naive"]
-    # reported-only predictive SDs (development, lab-weighted cold residual RMS at the series' own temperatures)
+    # reported-only predictive SDs, as in development (evaluate_ac._lolo_fold, baseline_meancurve/funcmean):
+    # Gwanpua v2 = mixture over gaps with SD sqrt(sigma^2 + mean s^2); naive = SD of pooled log values;
+    # template and mean curves = lab-weighted cold residual RMS on the development series
     sd_cold = {n: E.labw_rms(dev, [np.exp(cold_log(n, s)) - C for s in dev]) for n in COLD}
+    sd_cold[GW] = float(np.sqrt(prob.sigma ** 2 + np.mean(s_lab ** 2)))
+    sd_cold["Naive"] = float(np.std(pooled_v))
 
     if mode == "dry":
         targets = [dict(s, cluster=f"dev:{s['lab']}") for s in dev]
@@ -224,7 +294,7 @@ def worker(mode, out_dir):
     rows, preds = [], []
     for ser in targets:
         y, n = ser["y"], len(ser["y"])
-        z = lg(y)
+        z = np.log(y + C)                                            # observed values are not clipped
         sers = [dict(ser, temp=float(T)) for T in T_GRID]          # dry run uses the same grid (code check)
         tt = np.linspace(0, float(ser["t"].max()) + 2.0, 300)
         for name in COLD:
@@ -232,11 +302,18 @@ def worker(mode, out_dir):
             zc = W_GRID @ comps
             shape = float(np.sqrt(np.mean(((z - z.mean()) - (zc - zc.mean())) ** 2)))
             absr = float(np.sqrt(np.mean((z - zc) ** 2)))
-            sds = np.full(len(T_GRID), sd_cold[name])
-            crps = float(np.mean([E.crps_pit(z[j], comps[:, j], sds, W_GRID)[0] for j in range(n)]))
+            if name == GW:                                               # mixture over gap x temperature
+                gv, gw = E.pick_group(groups, ser["id"])
+                mus = np.concatenate([lg(E.mech_cold_components(prob, shared, gv, s_)) for s_ in sers])
+                wts = np.concatenate([wT * gw for wT in W_GRID])
+            else:
+                mus, wts = comps, W_GRID
+            sds = np.full(len(wts), sd_cold[name])
+            crps = float(np.mean([E.crps_pit(z[j], mus[:, j], sds, wts)[0] for j in range(n)]))
             dense = np.array([cold_log(name, dict(s, t=tt)) for s in sers])
             dz = W_GRID @ dense
-            pk = E.peak_metrics(dict(ser, temp=ASSUMED_T), lambda u: np.exp(np.interp(u, tt, dz)) - C, tt)
+            pk = (E.peak_metrics(dict(ser, temp=ASSUMED_T), lambda u: np.exp(np.interp(u, tt, dz)) - C, tt)
+                  if name != "Naive" else {"Peak-day error (t25 d)": np.nan, "Log peak ratio": np.nan})
             rows.append({"Series": ser["id"], "Cluster": ser["cluster"], "Task": "cold", "Model": name,
                          "Shape score": shape, "Absolute log-RMSE": absr, "CRPS (reported only)": crps,
                          "Peak-day error t25 d (reported only)": pk["Peak-day error (t25 d)"],
@@ -285,16 +362,19 @@ def dev_shape_scores(sfx):
 
 # ------------------------------------------------------------------ aggregation and verdicts
 def aggregate(out_dir, mode):
-    lines, verdicts, clusters = [], [], []
+    lines, verdicts, clusters, dev_shape_all = [], [], [], []
     for set_id, sfx, label in SETS:
         sc = pd.read_csv(out_dir / f"series_scores{sfx}.csv")
+        dss = dev_shape_scores(sfx)
+        dev_shape_all.append({"Set": label, **dss})
         metric = {"cold": "Shape score", "warm": "Warm log-RMSE (points 3+)"}
         for task in ("cold", "warm"):
             d = sc[sc["Task"] == task]
             for cl, g in d.groupby("Cluster"):
                 for m, gm in g.groupby("Model"):
+                    v = gm[metric[task]]
                     clusters.append({"Set": label, "Task": task, "Cluster": cl, "Model": m,
-                                     "Primary score": gm[metric[task]].mean(), "Series": len(gm)})
+                                     "Primary score": v.mean() if np.isfinite(v).all() else np.nan, "Series": len(gm)})
             if mode == "score":
                 b = d[d["Series"] == "BAR12-F4B-AC"]
                 for _, r in b.iterrows():
@@ -305,21 +385,26 @@ def aggregate(out_dir, mode):
             c for c in ct["Cluster"].unique() if c.startswith("dev:"))
         for task, comp, dev_sign, role in COMPARISONS:
             row = {"Set": label, "Task": task, "Comparison": f"{GW} vs {comp}", "Role": role,
-                   "Development direction": "Gwanpua worse" if dev_sign > 0 else "Gwanpua better"}
-            same = 0
+                   "Development direction (frozen rule)": "Gwanpua worse" if dev_sign > 0 else "Gwanpua better"}
+            if task == "cold":
+                ds = dss.get(GW, np.nan) - dss.get(comp, np.nan)
+                row["Development shape-score diff (Gwanpua - comparator)"] = round(ds, 4)
+                row["Development direction (shape score, reported beside)"] = (
+                    "Gwanpua worse" if ds > 0 else "Gwanpua better" if ds < 0 else "tie or n/a")
+            same, evaluable = 0, True
             for cl in main_cl:
                 q = ct[(ct["Task"] == task) & (ct["Cluster"] == cl)].set_index("Model")["Primary score"]
-                if GW not in q or comp not in q:
-                    row[f"{cl}: diff"] = np.nan
+                diff = float(q[GW] - q[comp]) if (GW in q and comp in q) else np.nan
+                row[f"{cl}: diff (Gwanpua - comparator)"] = round(diff, 4) if np.isfinite(diff) else np.nan
+                if not np.isfinite(diff):
+                    evaluable = False
                     continue
-                diff = float(q[GW] - q[comp])
-                row[f"{cl}: diff (Gwanpua - comparator)"] = round(diff, 4)
                 same += int(np.sign(diff) == dev_sign)
             if mode == "score":
-                row["Result"] = {2: "Consistent with development", 1: "Mixed", 0: "Not consistent"}[same]
+                row["Result"] = ({2: "Consistent with development", 1: "Mixed", 0: "Not consistent"}[same]
+                                 if evaluable else "Not evaluable")
             verdicts.append(row)
-        if mode == "score":
-            lines.append(f"{label}: development shape scores (cold, LOLO): {json.dumps(dev_shape_scores(sfx))}")
+    pd.DataFrame(dev_shape_all).to_csv(out_dir / "development_shape_scores.csv", index=False)
     pd.DataFrame(clusters).to_csv(out_dir / "cluster_scores.csv", index=False)
     pd.DataFrame(verdicts).to_csv(out_dir / "verdicts.csv", index=False)
     with pd.option_context("display.width", 250, "display.max_columns", 30):
@@ -330,9 +415,9 @@ def aggregate(out_dir, mode):
 
 def run(mode):
     out_dir = OUTROOT / ("dryrun_dev" if mode == "dry" else "scored")
-    head = check_guards() if mode == "score" else "dry run"
+    head, token = check_guards() if mode == "score" else ("dry run", "")
     for set_id, sfx, label in SETS:
-        env = dict(os.environ, AC_DEV_SET=set_id, PYTHONDONTWRITEBYTECODE="1")
+        env = dict(os.environ, AC_DEV_SET=set_id, PYTHONDONTWRITEBYTECODE="1", **{TOKEN_ENV: token})
         r = subprocess.run([sys.executable, "-I", str(ROOT / SELF), "--worker", mode, str(out_dir)], env=env, cwd=ROOT)
         if r.returncode != 0:
             raise SystemExit(f"worker for {set_id} failed (rc={r.returncode}); the lock stays, do not re-run "
@@ -340,7 +425,9 @@ def run(mode):
     aggregate(out_dir, mode)
     (out_dir / "run_info.json").write_text(json.dumps(
         {"mode": mode, "finished": datetime.now().isoformat(timespec="seconds"), "git_head": head,
-         "protocol": PROTOCOL, "protocol_sha256": PROTOCOL_SHA, "freeze_commit": FREEZE_COMMIT}, indent=1))
+         "protocol": PROTOCOL, "protocol_sha256": PROTOCOL_SHA, "freeze_commit": FREEZE_COMMIT,
+         "python": sys.version, "numpy": np.__version__, "pandas": pd.__version__,
+         "scipy": __import__("scipy").__version__}, indent=1))
 
 
 if __name__ == "__main__":
