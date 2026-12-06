@@ -45,6 +45,11 @@ This is the one-page entry point. Every analysis below was planned in advance, v
      - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
      - A post-hoc recheck with importance sampling confirmed the MCMC reference on 2 wk 0 °C and found no mode the sampler had missed. The network's error there (1.26) is real.
      - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
+   - **Study 3i (6 Dec).** Forecasts were re-scored without the leak, driving each held-out barrel by its inlet gas.
+     - No mechanistic probabilistic forecaster beat a conformal GP.
+     - The mechanistic forecasts were also handicapped by fitting on outlet gas and forecasting on inlet gas, so a fair test needs Gwanpua's headspace mass balance.
+   - **P1b (6 Dec).** A shared-parameter fit at 20–25 °C forecasts a large day-1 climacteric at 35–40 °C (17–53× too high) where Eaks 1978 saw suppression.
+     - The preregistered rule was too lax to flag it.
    - **P0 scorecard (6 Dec, post hoc).** No difference between Study 3's mechanistic predictive and a conformal GP.
      - Critique showed the leave-one-barrel-out numbers are measured-input replays. Each barrel's own outlet gas was an input, which flattered every forecaster by about 0.8 interval-score units.
    - **P1 detector test on digitised Eaks 1978 (6 Dec).** The preregistered pass (AUC 0.905) did not survive critique.

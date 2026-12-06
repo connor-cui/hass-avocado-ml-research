@@ -14,7 +14,15 @@ Done 6 Dec (student said do both):
 - **P0 scorecard.** No difference between the mechanistic predictive and the conformal GP (IS90 −0.02, CI −0.60 to 0.41). After critique it is uninformative and is a measured-input replay; inlet-only forecasters score about 4.3 vs 3.3–3.6.
 - **P1 Eaks 1978 detector test.** The preregistered pass (AUC 0.905) collapsed after critique. Network scores are at chance once the day-0 artefact is removed; only the published-parameter misfit works (0.86).
 
-Now (6 Dec, student: 'do what's best'): (1) Study 3i honest inlet-driven forecasts (`protocol_study3i.json` hashed `3621458`; `study3i.py` running detached -> `results_study3i/`, resumable; no emulator retraining needed). (2) P1b shared-parameter Eaks 1978 test DONE (`a7cf801`): high-T failure not supported (30 C in scope, 35/40 C unclear); a shared fit does not even transfer 20->25 C. Next: double critique of both.
+Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc corrections committed:
+- **Study 3i (leak-free forecasts).** F1 (mechanistic) vs F4 (conformal GP): no difference (+0.75 IS90, t95 −0.93 to 2.42). F1/F2/F5 are handicapped by a train-outlet / forecast-inlet mismatch. Laplace predictives are overconfident even when consistent. Study 3's MAEs are replays.
+- **P1b (shared-parameter Eaks 1978).** Preregistered failure rule not met (30 C in scope; 35/40 C UNCLEAR at 1.46×B). The rule was too lax: 35/40 C forecasts show a day-1 peak 17×/53× too high (wrong direction). The earlier wording 'does not transfer 20->25 C' was wrong (single-temperature fits only).
+
+Next candidates:
+- **(a)** Gwanpua Eq. 14 headspace mass balance as a consistent forecast mode for F1 (the fair mechanism-vs-ML test).
+- **(b)** Learned temperature-response correction (UDE-style), tested on fresh high-T data.
+- **(c)** Longer run for the 2c control reference.
+- **(d)** Olivares 2022 as fresh data.
 - shared-parameter multi-temperature misfit test on Eaks 1978;
 - retrain the Study 3 emulator for inlet-only forecasts;
 - longer or tempered run for the 2c control reference;

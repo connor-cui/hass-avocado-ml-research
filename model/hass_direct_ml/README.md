@@ -337,6 +337,74 @@ AI-written (Claude).
   cited as support for real-data validity.
   - Next fix: a shared-parameter (multi-temperature) misfit test, and scoring the day-0 reading at its true time.
 
+## Study 3i: leak-free leave-one-barrel-out forecasts (6 Dec 2026, post hoc on the data)
+
+AI-written (Claude).
+- **Setup.** Protocol `protocol_study3i.json` was hashed and pushed (`3621458`) before any computation. The code is
+  `study3i.py`, with output in `results_study3i/`.
+  - The held-out barrel is driven by its constant nominal inlet gas instead of its measured outlet.
+  - Training barrels keep their measured outlet.
+  - Study 3's sampler was re-run with the same seeds and reproduces its MAEs to 6e-17.
+
+| Forecaster | IS90 forecast | IS90 replay (P0) | 90% coverage | CRPS |
+|---|---|---|---|---|
+| F1 hierarchical mechanistic (Study 3) | 4.94 | 3.57 | 0.86 | 1.08 |
+| F2 shared refit, Laplace | 6.82 | 3.46 | 0.69 | 0.73 |
+| F3 GP, raw (inlet feature) | 5.02 | 3.90 | 0.81 | 0.58 |
+| F4 GP + LOGO-CV conformal | 4.36 | 3.59 | 0.95 | n/a |
+| F5 shared refit + CV conformal | 5.53 | 3.32 | 0.86 | n/a |
+| F6 published parameters + CV conformal | 4.25 | 3.50 | 0.90 | n/a |
+
+- **Primary result (F1 − F4 on IS90, barrel t-interval): +0.75 [−0.93, 2.42], no difference shown.**
+  - Sign test p = 0.75; Wilcoxon p = 0.85.
+  - The result is driven by T02 and T11. The 95% half-width of 1.67 is not a minimum detectable effect, which is
+    about 2.3.
+- **Double independent critique** (`posthoc_3i_p1b.py` → `results_study3i/posthoc.json`, post hoc):
+  - **F1, F2 and F5 are handicapped.** They are fitted on measured outlet but forecast at the inlet, a mismatch the
+    GP and published parameters never face.
+    - F1 under-predicts: PIT [7, 4, 3, 12, 33], with a median bias of −2 to −3.3 log units on the low-inlet barrels.
+    - For the refit, the 2.21 replay-to-forecast change splits into a true leak of 1.06 (A5i − A5) and a
+      mismatch handicap of 1.15 (F5 − A5i).
+    - The table's "replay" column therefore mixes leak and handicap. It is not the leak alone.
+  - **Laplace mechanistic predictives are badly overconfident even when consistent.** An inlet-trained F2 scores
+    IS90 10.6 with 54% coverage. The same refit wrapped in conformal intervals scores 4.38. Without a discrepancy
+    term, the mechanism's own uncertainty is not usable.
+  - **Day-0 outlet as the inlet** (the nominal inlet differs from the delivered gas by up to 40%): F4 scores 4.39 and
+    F6 4.61. The conclusions do not change.
+  - **Verdict.** Study 3's leave-one-barrel-out numbers (MAE 0.138 vs 0.132) are replays and must not be quoted as
+    forecast accuracy; its "not met" verdict stands.
+    - Honestly scored, no mechanistic probabilistic forecaster beats a conformal GP or published-parameter conformal.
+    - This is not yet a fair test of mechanism against ML: F1 needs a consistent forecast mode, either Gwanpua's
+      Eq. 14 headspace mass balance or an emulator retrained on inlet designs. That is the next step.
+
+## P1b: shared-parameter misfit test on Eaks 1978 (6 Dec 2026, post hoc on the data)
+
+AI-written (Claude).
+- **Setup.** Protocol `protocol_P1b_shared.json` was hashed and pushed (`7c072fa`) before any fit. The code is
+  `p1b_shared.py`, with output in `results_study2c/p1b_shared.json`.
+  - One parameter set is fitted at 20 + 25 °C (day 0 dropped), then 30/35/40 °C are forecast with the published
+    Arrhenius dependence.
+- **Preregistered result: failure rule NOT met.**
+  - Benchmark B is the larger single-temperature leave-one-out RMS, 1.83.
+  - Forecast RMS: 30 °C 0.86 (in scope), 35 °C 2.67 (unclear), 40 °C 2.66 (unclear); the rule needs > 3.65.
+  - The result is the same for digitisation A or B alone, the 40 °C text value, and day 0 kept.
+- **Double independent critique** (`results_study2c/p1b_posthoc.json`, post hoc):
+  - **The rule was too lax to ever fire.** A peaked curve passing through the data's range caps the RMS near 3.3–3.6,
+    and B came from overfit single-temperature fits (4 parameters on 6 points).
+  - **The 35/40 °C forecasts are wrong in direction.** They peak on day 1, 17× and 53× above the observed peak, where
+    Eaks found suppression (residuals +4.5 and +5.2 log units on day 1).
+  - **Alternative rules (post hoc):** 2 × the joint in-sample RMS flags 35 and 40 °C; 2 × each temperature's own
+    refit RMS flags all three.
+  - **Correction of my earlier wording.** "A shared fit does not even transfer 20 → 25 °C" was wrong. The joint
+    20 + 25 °C fit reconciles them (in-sample RMS 0.70 and 0.64); the weak benchmark reflects single-temperature
+    identifiability and one-day peak shifts.
+  - The day-0 reading (~600× the model's fixed initial efflux) and between-day peaks were dropped, which hides an
+    initial-state mismatch.
+- **Verdict.** The formal test is uninformative. The residuals show that the Arrhenius-only mechanism predicts an
+  early, large climacteric at 35–40 °C where the fruit showed suppression. That is the scope limit an ML correction
+  (for example, a learned temperature term) would have to fix, and it is the one this data can motivate but not
+  confirm (one lab, 6 readings per series, digitised).
+
 ## Errata (independent adversarial review, 2 Dec 2026)
 
 1. **Study 2: the verdict is "not evaluable", not evidence the NPE is wrong.** The preregistered MCMC started
@@ -369,6 +437,11 @@ AI-written (Claude).
 
 ## Bottom line
 
+- **Study 3i and P1b (6 Dec).**
+  - Study 3's leave-one-barrel-out numbers are replays. Leak-free, no mechanistic probabilistic forecaster beats a
+    conformal GP, and Laplace predictives are overconfident.
+  - The Arrhenius-only mechanism forecasts a large early climacteric at 35–40 °C where Eaks 1978 found suppression,
+    but the preregistered rule was too lax to flag it.
 - **6 Dec additions.**
   - P0 found no difference between the mechanistic predictive and a conformal GP. It also showed that Study 3's
     leave-one-barrel-out results are measured-input replays.
@@ -393,5 +466,5 @@ AI-written (Claude).
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
 `results_study*/` hold the outputs, and `*.log` hold the run logs.
