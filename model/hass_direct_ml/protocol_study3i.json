@@ -1,0 +1,22 @@
+{
+  "study": "Study 3i: honest-forecast rescoring of Study 3 and the P0 scorecard (held-out barrel driven by its nominal inlet gas, not its measured outlet)",
+  "date": "2026-12-06",
+  "written_before": "any Study 3i forecast was computed. The barrels' outcomes, Study 3's point MAEs, the P0 replay scores and the inlet-only-everywhere variant in results_P0/posthoc.json are already known, so this is POST HOC with respect to the data; the forecasting rule and scoring are fixed here.",
+  "why": "The P0 critique (reviewer B, verified) showed that every P0/Study 3 forecaster was given the held-out barrel's MEASURED OUTLET gas, which the fruit partly produces; the chamber_ethylene README says these histories are for measured-input replay only. Study 3's leave-one-barrel-out results are therefore replays, not forecasts.",
+  "forecast_rule": "Training barrels are used with their measured outlet histories (observed data, legitimately available when fitting). The held-out barrel is predicted with its chamber gas set to its constant nominal inlet from day 0: air (< 0.05 uL/L) = 0, 1 uL/L, 10 uL/L, validation 0.06 uL/L, converted to mol/m3 at the barrel temperature and 101,325 Pa. No emulator retraining: Study 3's emulator only enters the training-barrel likelihood, where the measured outlet is legitimate.",
+  "known_approximation": "Using the inlet as the chamber concentration ignores the fruit's own accumulation in the headspace (Gwanpua 2018 Eq. 14 mass balance is not implemented, because flow, free volume and fruit mass are uncertain for the validation barrels). It applies equally to every mechanistic forecaster and is reported, not fixed.",
+  "units": "The same 10 barrels and 59 readings as P0; scored quantity log(efflux + 0.01), efflux in nmol/kg/s.",
+  "forecasters": {
+    "F1_mech_hier (primary mechanistic)": "Study 3's hierarchical posterior re-run with study3_hier.gibbs and the same seeds (SEED + h); 300 population draws theta = mu + tau z, simulated with the exact ODE at the held-out barrel's inlet design; each plus Gaussian noise with its own sigma (10 replicates).",
+    "F2_mech_shared_laplace": "study3_hier.shared_refit on the 9 training barrels (outlet), one-step Laplace as in P0 A2, 400 draws simulated at the inlet design plus N(0, s2) noise.",
+    "F3_gp": "GP as in P0 A3 but on (day, temperature, log10(nominal inlet mol/m3 + 1e-5)) for every barrel (the inlet is known in advance for training and held-out barrels alike).",
+    "F4_gp_cvconformal (primary baseline)": "F3 mean with a leave-one-group-out CV (jackknife) conformal interval: residuals of 8-barrel GPs on each training barrel, pooled; half-width = ceil((1 - alpha)(n + 1))-th smallest. (Named correctly this time: it is CV/jackknife conformal, not split conformal, and has no finite-sample guarantee.)",
+    "F5_refit_cvconformal": "Shared refit (training outlet) predicted at the inlet design; nested residuals from 8-barrel refits (outlet) predicting each training barrel at its inlet design.",
+    "F6_published_cvconformal": "Published parameters at the inlet design; residuals of the 9 training barrels predicted at their inlet designs."
+  },
+  "primary_comparison": "F1 minus F4 on the 90% interval score, using the barrel-weighted mean of the 10 per-barrel mean differences with a t-interval (9 df). F1 better if the upper 95% bound < 0; F4 better if the lower bound > 0; otherwise no difference shown. Also reported: sign test over barrels, the reading-weighted mean with the paired cluster bootstrap (as P0), and the smallest difference the t-interval could detect.",
+  "secondary": "All P0 scores (IS50/IS90, coverage with Wilson intervals split below/above, widths, CRPS, log predictive density, PIT counts) for F1-F6; the per-forecaster leak size = Study 3i score minus the matching P0 replay score.",
+  "caveats_fixed_now": "Published parameters were calibrated by Gwanpua on T01-T09, so F6 and every prior centred on them carry information from 8 of the 10 scored barrels. Study 3's sampler did not converge (R-hat up to 1.35). Ten barrels from one study at three temperatures.",
+  "kill": "None (rescoring).",
+  "author": "Claude (AI); to be reviewed by the student."
+}
