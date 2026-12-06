@@ -58,8 +58,7 @@ def main():
                                                        for k in (0, 1, 2, 3)))})
         for ser in test:
             gap = b0 + b1 * SCORE[ser["id"]]
-            lf = E._logit_floor(prob, shared, ser["temp"], eps=0.0)
-            f0 = float(expit(lf + max(gap, 0.05))) if lf > -8 else float(expit(gap))
+            f0 = E.cold_f0(prob, shared, ser["temp"], gap)        # fix 2026-12-06: same reference as the fold gaps
             cold = prob.predict(shared, f0, 0.0, ser)
             for j in range(len(ser["y"])):
                 pts.append({"Held-out lab": held, "Series": ser["id"], "Model": "Gwanpua, stage covariate",

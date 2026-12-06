@@ -412,6 +412,10 @@ def main():
     ap.add_argument("--censor", action="store_true", help="left-censored likelihood for non-detects (fix 24)")
     ap.add_argument("--tag", default="dev_full")
     a = ap.parse_args()
+    # Fix 2026-12-06 (code audit item 6): the tag must carry the development-set suffix, so a run on one set
+    # can never overwrite the other set's files.
+    if not a.tag.endswith(RUN_SUFFIX):
+        raise SystemExit(f"--tag {a.tag!r} must end with {RUN_SUFFIX!r} for development set {DEV_SET_ID}")
     OUT.mkdir(parents=True, exist_ok=True)
     series = load_series(DEV_SERIES)
     fixed = {}

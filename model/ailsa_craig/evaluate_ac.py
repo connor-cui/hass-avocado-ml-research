@@ -41,13 +41,21 @@ STAGE = {"YOK09-F5-WT-no1MCP": "MG", "SAL07-F2A-WT": "MG", "GAM20-F2A-MG": "MG",
          "BAR12-F4B-AC": "MG", "CHY24-F1F-30H": "BR+", "GAR24-F4B-C": "BR+", "WAN14-F5B-AC": "BR+"}
 
 
-def f_star(prob, shared, temp_c):
+def has_threshold(shared):
+    """True when the model has a hard take-off threshold (no constant production term)."""
+    return not (shared.get("p_ripe", 0.0) > 0 or shared.get("p_basal", 0.0) > 0)
+
+
+def f_star(prob, shared, temp_c, ref=False):
     """Take-off threshold f*(T) for the fitted shared parameters at temperature temp_c (P = 0).
     Critique fix (2026-12-04, reviewer B): with constant production (p_ripe > 0 or p_basal > 0) there is no
     hard threshold (every f0 > 0 ripens eventually; see tests), so nan is returned and callers use the
-    no-threshold branch (f0 parameterised directly on the logit scale)."""
+    no-threshold branch (f0 parameterised directly on the logit scale).
+    Fix 2026-12-06 (code audit item 1): ref=True returns the P = 0 threshold f*_0(T) of the same kinetics even
+    when production terms are present. It is the temperature-dependent REFERENCE for pooling f0 across
+    temperatures (bug fix 1); without it the ripe and basal variants pooled raw logit f0 across 20 and 25 C."""
     from model.ailsa_craig.simulate_ac import arrhenius, EA_DIFF, take_off_threshold
-    if shared.get("p_ripe", 0.0) > 0 or shared.get("p_basal", 0.0) > 0:
+    if not ref and not has_threshold(shared):
         return float("nan")
     tk = temp_c + 273.15
     kd = arrhenius(shared["kdiff_ref"], EA_DIFF, tk)
@@ -58,6 +66,35 @@ def f_star(prob, shared, temp_c):
 def _logit_floor(prob, shared, temp_c, eps=0.02):
     fs = f_star(prob, shared, temp_c)
     return (logit(fs) + eps) if np.isfinite(fs) and 0 < fs < 1 else -8.0
+
+
+def logit_ref(prob, shared, temp_c):
+    """(logit f*_0(T), valid): the pooling reference (see f_star(ref=True)). If the P = 0 threshold is not in
+    (0, 1) the reference is 0 (raw logit f0), as the earlier code did in that case."""
+    fs = f_star(prob, shared, temp_c, ref=True)
+    ok = bool(np.isfinite(fs) and 0 < fs < 1)
+    return (float(logit(fs)) if ok else 0.0), ok
+
+
+def gap_of(prob, shared, temp_c, f0):
+    """Pooling coordinate of a fitted f0: logit f0 - logit f*_0(T) (fix 2026-12-06: same reference in every branch)."""
+    return float(logit(f0) - logit_ref(prob, shared, temp_c)[0])
+
+
+def cold_f0(prob, shared, temp_c, gap, floor=0.05):
+    """f0 for a pooled gap at the held-out temperature. The 0.05 floor applies only when a hard threshold exists
+    (with production terms a sub-reference f0 still ripens, so negative gaps are kept)."""
+    lf, ok = logit_ref(prob, shared, temp_c)
+    g = max(gap, floor) if (ok and has_threshold(shared)) else gap
+    return float(expit(lf + g))
+
+
+def warm_gap_bounds(prob, shared, temp_c):
+    """(reference logit, lower gap bound, upper gap bound) for warm starts on the gap scale. With a threshold the
+    gap stays >= 0.02 (fix 5); without one f0 may go down to expit(-8)."""
+    lf, ok = logit_ref(prob, shared, temp_c)
+    g_lo = 0.02 if (ok and has_threshold(shared)) else -8.0 - lf
+    return lf, g_lo, max(6.0 - lf, 0.1)
 
 
 def load_best(tag="dev_full"):
@@ -312,9 +349,7 @@ def mech_cold(prob, shared, gap_by_stage, ser):
     """Bug fix 1 (2026-12-02): pool the distance above the take-off threshold, not raw f0.
     f0 = expit(logit f*(T_held) + median gap for the stage), with the gap kept >= 0.05 (above f*)."""
     gap = gap_by_stage.get(STAGE.get(ser["id"]), gap_by_stage["all"])
-    lf = _logit_floor(prob, shared, ser["temp"], eps=0.0)
-    f0 = float(expit(lf + max(gap, 0.05))) if lf > -8 else float(expit(gap))
-    return prob.predict(shared, f0, 0.0, ser)
+    return prob.predict(shared, cold_f0(prob, shared, ser["temp"], gap), 0.0, ser)
 
 
 def templ_warm(tp, ser, k_fit=2, sd_mult=1.0):
@@ -368,12 +403,9 @@ def mech_warm_emp(prob, shared, ser, mu, sd, k_fit=2, sd_mult=1.0):
     both prior SDs (sensitivity x0.5 / x2)."""
     t, y = ser["t"], ser["y"]
     yf = y[:k_fit]
-    lf = _logit_floor(prob, shared, ser["temp"], eps=0.0)
-    # Critique fix (2026-12-04): with no threshold the "gap" is logit f0 itself and may be negative;
-    # the old code set lf = 0 and kept the 0.02 lower bound, which forced f0 >= 0.5.
-    g_lo = 0.02 if lf > -8 else -8.0
-    lf = lf if lf > -8 else 0.0
-    g_hi = max(6.0 - lf, 0.1)
+    # Critique fix (2026-12-04): with no threshold the gap may be negative (the old 0.02 bound forced f0 >= 0.5).
+    # Fix 2026-12-06: the gap is measured from the P = 0 reference f*_0(T) in every branch, as in the fold gaps.
+    lf, g_lo, g_hi = warm_gap_bounds(prob, shared, ser["temp"])
 
     def res(q):
         try:
@@ -393,11 +425,9 @@ def mech_warm_emp(prob, shared, ser, mu, sd, k_fit=2, sd_mult=1.0):
 
 def mech_cold_components(prob, shared, gv, ser, times=None):
     """Fix 16: one cold prediction per training gap in the series' stage group (gap kept >= 0.05)."""
-    lf = _logit_floor(prob, shared, ser["temp"], eps=0.0)
     out = []
     for g in gv:
-        f0 = float(expit(lf + max(g, 0.05))) if lf > -8 else float(expit(g))
-        out.append(prob.predict(shared, f0, 0.0, ser, times=times))
+        out.append(prob.predict(shared, cold_f0(prob, shared, ser["temp"], g), 0.0, ser, times=times))
     return np.array(out)                          # (n_gaps, n_times)
 
 
@@ -469,8 +499,7 @@ def _lolo_fold(args):
     # Bug fix 1: per-stage median of logit(f0) - logit(f*(T)) at each training series' temperature.
     gaps = []
     for i, ser in enumerate(train):
-        fs = f_star(prob, shared, ser["temp"])
-        gaps.append(float(logit(f0[i]) - logit(fs)) if np.isfinite(fs) and 0 < fs < 1 else float(logit(f0[i])))
+        gaps.append(gap_of(prob, shared, ser["temp"], f0[i]))      # fix 2026-12-06: P = 0 reference in every branch
     f0_by = {"all": float(np.median(gaps))}
     for g in {"MG", "lateMG", "BR+"}:
         v = [gaps[i] for i, ser in enumerate(train) if STAGE.get(ser["id"]) == g]
@@ -478,7 +507,7 @@ def _lolo_fold(args):
             f0_by[g] = float(np.median(v))
     groups = gap_groups(train, gaps)
     fold_f0 = {ser["id"]: {"f0": float(f0[i]), "gap": gaps[i], "temp": ser["temp"],
-                           "f_star": f_star(prob, shared, ser["temp"])} for i, ser in enumerate(train)}
+                           "f_star": f_star(prob, shared, ser["temp"], ref=True)} for i, ser in enumerate(train)}
     fold_scale = dict(zip(prob.labs, np.exp(s).tolist()))
     tp = fit_template(train)
     train_ids = [s_["id"] for s_ in train]
@@ -619,6 +648,10 @@ def main():
     ap.add_argument("--starts", type=int, default=12)
     ap.add_argument("--tag", default="dev_full")
     a = ap.parse_args()
+    # Fix 2026-12-06 (code audit item 6): the tag must carry the development-set suffix, so a run on one set
+    # can never overwrite the other set's files.
+    if not a.tag.endswith(F.RUN_SUFFIX):
+        raise SystemExit(f"--tag {a.tag!r} must end with {F.RUN_SUFFIX!r} for development set {F.DEV_SET_ID}")
     if a.mode == "ident":
         ident(a.tag)
     elif a.mode == "profile":

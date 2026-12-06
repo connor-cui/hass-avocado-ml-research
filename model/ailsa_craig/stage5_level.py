@@ -35,8 +35,13 @@ def main():
     for held in sorted(pts["Held-out lab"].unique()):
         f = fs[fs["Held-out lab"] == held]
         x = np.array([lab_t[l] for l in f["Lab"]]); y = np.log(f["Scale"].to_numpy())
-        b1, b0 = np.polyfit(x, y, 1)
-        lvl = float(np.exp(b0 + b1 * lab_t[held]))
+        if len(set(x)) < 2:
+            # Fix 2026-12-06 (code audit item 4): one training temperature, so no slope can be estimated
+            # (polyfit was rank-deficient). The fold is left unpredicted (NaN), not filled with a fake level.
+            b1, lvl = np.nan, np.nan
+        else:
+            b1, b0 = np.polyfit(x, y, 1)
+            lvl = float(np.exp(b0 + b1 * lab_t[held]))
         coefs.append({"Held-out lab": held, "Slope per C": b1, "Scale applied": lvl})
         for model in ["Mechanistic", "Mechanistic v2"]:
             d = pts[(pts["Held-out lab"] == held) & (pts["Model"] == model)].copy()

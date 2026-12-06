@@ -114,12 +114,9 @@ def meancurve_warm_eb(m, gsh, glv, sres, ser, k_fit):
 def mech_warm_eb(prob, shared, ser, mu_g, sd_g, sd_s, k_fit):
     """As evaluate_ac.mech_warm_emp, but the lab-scale prior SD is the fold's between-lab SD (sd_s)."""
     t, y = ser["t"], ser["y"]
-    lf = E._logit_floor(prob, shared, ser["temp"], eps=0.0)
-    # Critique fix (2026-12-05, reviewer A): with no take-off threshold the 0.02 gap floor would force f0 >= 0.5;
-    # use the full logit range instead, as evaluate_ac.mech_warm_emp does.
-    g_lo = 0.02 if lf > -8 else -8.0
-    lf = lf if lf > -8 else 0.0
-    g_hi = max(6.0 - lf, 0.1)
+    # Critique fix (2026-12-05, reviewer A) and fix 2026-12-06: same gap reference and bounds as
+    # evaluate_ac.mech_warm_emp (P = 0 reference f*_0(T); no 0.02 floor without a hard threshold).
+    lf, g_lo, g_hi = E.warm_gap_bounds(prob, shared, ser["temp"])
 
     def res(q):
         try:

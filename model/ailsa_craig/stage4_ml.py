@@ -52,9 +52,48 @@ KRR_LS = (0.5, 1.0, 2.0, 4.0, 8.0)
 KRR_LAM = (0.3, 1.0, 3.0, 10.0, 30.0)
 
 
+def require(path):
+    """Fix 2026-12-06 (code audit item 5): an expected input that is missing used to be skipped silently, which
+    also changed the Holm family. Now it raises, unless AC_ALLOW_MISSING=1 (then a warning is printed)."""
+    import os
+    path = Path(path)
+    if path.exists():
+        return True
+    if os.environ.get("AC_ALLOW_MISSING") == "1":
+        print(f"WARNING: expected input missing, skipped: {path.name}", flush=True)
+        return False
+    raise FileNotFoundError(f"expected input missing: {path} (set AC_ALLOW_MISSING=1 to skip it knowingly)")
+
+
 def load_points(tag):
     p = pd.read_csv(OUT / f"lolo_{tag}_points.csv")
+    extra = set(p["Series"]) - set(F.DEV_SERIES)
+    if extra:                                  # fix 2026-12-06: never mix another development set's outputs
+        raise ValueError(f"lolo_{tag}_points.csv has series outside {F.DEV_SET_ID}: {sorted(extra)}")
     return p
+
+
+def single_temperature_folds():
+    """Held-out labs whose training labs all share one temperature (fix 2026-12-06, code audit item 4). In those
+    folds Ea and kclim_ref are collinear and a temperature-level regression has no slope, so temperature-dependent
+    variants carry no information there. x4: MA16 (the only 25 C lab)."""
+    series = F.load_series(F.DEV_SERIES)
+    labs = sorted({s["lab"] for s in series})
+    return [h for h in labs if len({s["temp"] for s in series if s["lab"] != h}) < 2]
+
+
+TEMP_DEPENDENT = ("Variant Ea free", "Temperature-explicit level", "Ea free")   # name fragments
+LEAKY = ("KRR", "recalibration", "nested LOLO", "LOLO-chosen")                 # second-order leak (not nested)
+
+
+def verdict(effect, beats_control):
+    """Fix 2026-12-06 (code audit item 2): the plan requires a control, but most rows have none, so the old
+    True/False column was False by construction. State which part failed."""
+    if not effect:
+        return "effect not met"
+    if beats_control is None:
+        return "effect met; no control available (cannot 'work' under the plan)"
+    return "WORKS (effect met, beats control)" if beats_control else "effect met; fails its control"
 
 
 def _err(d, col, c=C):
@@ -270,6 +309,7 @@ def decide(parent: pd.Series, child: pd.Series, name, control: pd.Series | None 
             "Beats control": "no control" if beats_control is None else beats_control,
             "Test-A direction": "pending",
             "Works (old rule, dev only)": bool(core and lo > 0),
+            "Verdict": verdict(effect, beats_control),
             "_core": bool(core), "_effect": bool(effect), "_t_lo": diff.mean() - half}
 
 
@@ -311,7 +351,7 @@ def main():
                       ("Extension lag", "qss_k15_lag_lw" + SFX), ("Extension fruit spread", "qss_k15_disp_lw" + SFX),
                       ("Censored likelihood", "qss_k15_tobit_lw" + SFX)]:
         f = OUT / f"lolo_{tag}_points.csv"
-        if f.exists():
+        if require(f):
             e = load_points(tag)
             exts[name] = e[e["Model"] == PARENT].copy()
     all_rows, extra, metric_rows = [], {}, []
@@ -323,7 +363,7 @@ def main():
                   **{m: by[m] for m in sorted(mc_all["Model"].unique())}, **exts}
         if w_:
             cvp = OUT / f"lolo_cvprior_{TAG}_points.csv"
-            if cvp.exists():          # critique fix (2026-12-04): fair, CV-tuned warm baselines
+            if require(cvp):          # critique fix (2026-12-04): fair, CV-tuned warm baselines
                 d = pd.read_csv(cvp)
                 for m in ["Template (CV prior strength)", "Mean curve h=2 d (CV prior strength)"]:
                     if m in set(d["Model"]):
@@ -334,7 +374,7 @@ def main():
         frames[f"Template + {int(BLEND_W * 100)}% Gwanpua blend"] = fixed_blend(mech, tmpl, kind)
         frames[f"Control: template + {int(BLEND_W * 100)}% naive blend"] = fixed_blend(naive, tmpl, kind)
         st, wts = stack(mech, tmpl, kind)
-        frames["Blend, weight chosen by nested LOLO [sensitivity]"] = st
+        frames["Blend, LOLO-chosen weight (second-order leak) [sensitivity]"] = st
         frames["Gwanpua + bias recalibration"] = recalibrate(mech, kind, "bias")
         frames["Gwanpua + linear recalibration"] = recalibrate(mech, kind, "linear")
         kr, ch = krr(mech, kind)
@@ -399,9 +439,15 @@ def main():
         # Critique fix (2026-12-04): the warm comparator is the template with CV-chosen prior strength (fairer).
         best_base = "Template (CV prior strength)" if (w_ and "Template (CV prior strength)" in sc) else (
             "Template" if w_ else "Mean curve (h=2 d)")
-        cands = ["Gwanpua v2 (parent)"] + additions
+        # Fix 2026-12-06 (code audit items 2-4): leaky methods (KRR: second-order leak) and temperature-dependent
+        # variants in a set with single-temperature folds cannot be the PRIMARY candidate; the candidate's own
+        # control (if any) is passed, so the PRIMARY verdict is no longer False by construction.
+        st_folds = single_temperature_folds()
+        cands = ["Gwanpua v2 (parent)"] + [a for a in additions if not any(x in a for x in LEAKY)
+                                           and not (st_folds and any(x in a for x in TEMP_DEPENDENT))]
         best = min(cands, key=lambda k: sc[k].mean())
-        rows.append(decide(sc[best_base], sc[best], f"{kind} PRIMARY: {best} vs {best_base} (candidate chosen post hoc)"))
+        rows.append(decide(sc[best_base], sc[best], f"{kind} PRIMARY: {best} vs {best_base} (candidate chosen post hoc)",
+                           control=controls.get(best)))
         for b in ["Naive", "Template", "Mean curve (h=2 d)", "Template (CV prior strength)",
                   "Mean curve h=2 d (CV prior strength)"]:
             if b in sc:
@@ -416,6 +462,12 @@ def main():
                              "held-out lab)", "")
     dec["Caveat"] = np.where(dec["Comparison"].str.contains("blend vs Gwanpua v2"),
                              "75 % template: see the 'vs its own template' row", dec["Caveat"])
+    stf = single_temperature_folds()
+    if stf:
+        dec["Caveat"] = np.where(dec["Comparison"].str.contains("|".join(TEMP_DEPENDENT)),
+                                 f"uninformative in this set: fold(s) {', '.join(stf)} train on one temperature",
+                                 dec["Caveat"])
+    dec.insert(1, "Development set", F.DEV_SET_ID)
     dec.to_csv(OUT / f"stage4{SFX}_decisions.csv", index=False)
     met = pd.DataFrame(metric_rows)
     met.round(3).to_csv(OUT / f"stage4{SFX}_secondary_metrics.csv", index=False)

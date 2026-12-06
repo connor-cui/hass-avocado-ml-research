@@ -198,9 +198,6 @@ class CritiqueFixes20261204(unittest.TestCase):
             self.assertEqual(r < 1e-3, small)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class ToleranceFix20261205(unittest.TestCase):
     """AI-written test (Claude, 2026-12-05): f may exceed 1 by solver round-off near full ripeness."""
@@ -211,3 +208,7 @@ class ToleranceFix20261205(unittest.TestCase):
                             4.698113979456422, 0.0018072912611299726, 0.1436527224859239, 25.0,
                             c0_mode="qss", p_ripe=0.008237459249823215)
         self.assertTrue(np.all(np.isfinite(y)) and np.all(y >= 0))
+
+
+if __name__ == "__main__":
+    unittest.main()
