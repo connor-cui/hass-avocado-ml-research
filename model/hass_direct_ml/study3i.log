@@ -1,0 +1,41 @@
+fold 2 done (mae check 0.250350, inlet draws 300)
+fold 0 done (mae check 0.106278, inlet draws 300)
+fold 1 done (mae check 0.564620, inlet draws 300)
+fold 4 done (mae check 0.031803, inlet draws 300)
+fold 3 done (mae check 0.047715, inlet draws 300)
+fold 5 done (mae check 0.109108, inlet draws 300)
+fold 6 done (mae check 0.010391, inlet draws 300)
+fold 7 done (mae check 0.066994, inlet draws 300)
+fold 8 done (mae check 0.094770, inlet draws 300)
+fold 9 done (mae check 0.095834, inlet draws 300)
+{
+ "barrel_weighted_diff_F1_minus_F4_is90": 0.7451213879127195,
+ "t95": [
+  -0.9257993729488697,
+  2.416042148774309
+ ],
+ "verdict": "no difference shown",
+ "detectable_difference_t95_half_width": 1.6709207608615892,
+ "per_barrel_diff": {
+  "GWA18-T01": -0.692,
+  "GWA18-T02": 5.146,
+  "GWA18-T03": 0.261,
+  "GWA18-T04": 0.807,
+  "GWA18-T05": -1.629,
+  "GWA18-T06": -0.82,
+  "GWA18-T08": -1.408,
+  "GWA18-T09": 0.625,
+  "GWA18-T10": 0.587,
+  "GWA18-T11": 4.575
+ },
+ "barrels_F1_better": 4,
+ "sign_test_p": 0.75390625,
+ "reading_weighted_bootstrap": {
+  "diff_A1_minus_A4_is90": 0.5778813841751581,
+  "boot95": [
+   -0.5365010724443678,
+   2.06933551817607
+  ],
+  "verdict": "no difference shown"
+ }
+}
