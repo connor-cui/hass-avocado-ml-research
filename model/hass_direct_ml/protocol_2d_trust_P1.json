@@ -1,0 +1,18 @@
+{
+  "study": "2d-trust (P1 in reports/Hass ML new method combinations.md, candidates 5 + 2)",
+  "date": "2026-12-06",
+  "written_before": "study2c_test.py has been run, i.e. before any network has been applied to any Eaks 1983 series. The 2c network was still training.",
+  "question": "Do the misspecification/OOD scores fixed in amendment 1 (S4) flag known out-of-scope series, so that an 'in-distribution' result on the eligible series means something?",
+  "positives (known out-of-scope)": ["SER-30df2ed1da0b (Eaks 1983, 4 wk 0 C then 20 C, chilling-injured)", "SER-651636567a9a (Eaks 1983, 6 wk 0 C then 20 C, chilling-injured)"],
+  "negatives (eligible, as in protocol_2c.json)": ["SER-e0617df3d355", "SER-ee51f676f1e6", "SER-b4e9b067f4b1", "SER-4d6a62b732af", "SER-e3ba0b7cae88"],
+  "scores (fixed now, no tuning)": {
+    "score_1": "S4(b) posterior-predictive residual SD of log(efflux + 0.01), frozen 2c network, 200 draws (amendment 1 definition).",
+    "score_2": "S4(a) prior-predictive kNN percentile at the exact design (amendment 1 definition).",
+    "baseline_detector": "residual SD of the published-parameter simulation (no network), same readings."
+  },
+  "analysis": "Rank all 7 series by each score. Report AUC (positives vs negatives) and the exact permutation p-value over the C(7,2) = 21 labelings.",
+  "status_on_eaks_1983": "CASE STUDY ONLY. The pre-specified minimum for a quantitative claim is >= 3 positives and >= 3 negatives; Eaks 1983 has 2 positives, the smallest attainable p is 1/21 = 0.048, and time at 0 C is confounded with injury. No claim that the detector 'works' or 'fails' may rest on Eaks 1983 alone.",
+  "quantitative_test (later)": "Requires fresh positives, e.g. digitised Eaks 1978 Hass at 30-40 C (ethylene near zero at 40 C). Primary: AUC >= 0.8 with exact permutation p; AUC < 0.6 => detector declared unreliable and no in-distribution result may be cited as support for real-data validity. Kill: fewer than 3 + 3 usable series. The density-model (sbi logprob / MMD), PSIS ladder and RNPE parts are to be specified in an amendment hashed BEFORE any fresh series is digitised or scored.",
+  "runs_after": "study2c_test.py and study2c_secondary.py; never changes the 2c verdict.",
+  "author": "Claude (AI), from the pass-2 report; to be reviewed by the student."
+}
