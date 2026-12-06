@@ -1,14 +1,17 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-05 23:45 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-06 (morning) EST.
 
 ## Where things stand
 
 | Step | State | Output |
 |---|---|---|
 | Protocol screen and PDF audit | done; ITO21 fails rule X4 as written -> decided 12-05: excluded. PRIMARY set = 9 series / 4 labs (`_x4`); the 5-lab set (`_scr`) is the sensitivity analysis | `docs/ailsa_craig_protocol_screen.md`, deviations log |
-| **Both sets re-run after the F_TOL solver fix** (first run crashed in the 4-lab ripe LOLO on solver round-off) | **running**: 4-lab first, then 5-lab; commits itself after each step | `scripts/ailsa_craig/rerun_both_tolfix_20261205.sh`; logs `results/ailsa_craig_fit/rerun_x4_tolfix_20261205.log`, `rerun_scr_tolfix_20261205.log` |
+| Both sets re-run after the F_TOL solver fix | done: every step rc=0 in both logs (the wrapper's exit 1 came from a no-overwrite guard on an options stub and a stray `tail`; no results affected) | `rerun_x4_tolfix_20261205.log`, `rerun_scr_tolfix_20261205.log` |
+| Research review of fixes (deep research, 4 notes) | done 12-06 | `reports/Ailsa Craig fixes after X4 rerun.md` |
+| **Review fixes implemented** (bug-1 gap reference in ripe/basal, tail round-off, verdicts naming effect/control, leak and single-temperature guards, functional-mean baseline, effect report with Bayesian verdict and selection adjustment, bounds report, both-set combiner, recovery v2) | done, 32 tests pass; branch `ailsa-craig-fixes-20261206` merged (f5b4dc2) | deviations log 12-06 row |
+| **Fixes rerun, both sets** (LOLO ripe/basal/tail, stage 5, functional mean, stage 4/5, effect + bounds reports, combiner, then recovery v2) | **running**; commits itself after each step | `scripts/ailsa_craig/rerun_fixes_20261206.sh`; logs `results/ailsa_craig_fit/rerun_fixes_20261206_{x4,scr,both}.log` |
 | Dev decision rule amended (effect criteria; test A = direction in both clusters) | written 12-05 before the rerun; binds after the user's review | `docs/ailsa_craig_fit_plan.md` |
 | Screened rerun: every fit, LOLO, extension and stage-4/5 comparison | done (rc=0) | `results/ailsa_craig_fit/*_scr*`, `stage4_decisions.csv`, `stage5_decisions.csv` |
 | Synthetic data, one file per original dataset, fold-honest | done (regenerated after fix A1) | `model/ailsa_craig/synthetic_ac.py`; files in `data/synthetic/ailsa_craig/` (gitignored; regenerate with the script, seed fixed) |
@@ -38,8 +41,8 @@ All exploratory (methods chosen after earlier results were seen); no locked test
 ## How to resume
 
 1. Read this file, then `docs/ailsa_craig_deviations_log.md` (12-05 rows).
-2. If a tolfix log lacks `all done`, re-run only the missing steps (commands in the scripts) with the matching
+2. If a `rerun_fixes_20261206_*` log lacks a step (or `_both` lacks `all done`), re-run only the missing steps (commands in `scripts/ailsa_craig/rerun_fixes_20261206.sh`) with the matching `AC_DEV_SET`. Older: if a tolfix log lacks `all done`, re-run only the missing steps (commands in the scripts) with the matching
    `AC_DEV_SET`. Then: double critique of the 4-lab run, fix, commit, report both sets.
    Pending user decision: freeze and hash the test-A protocol before test A is scored.
-3. Still open: hierarchical Bayesian method; nested-fold KRR; fixes 19, 28, 29; paywalled sources MUR93, LIL17,
+3. Still open: warm-prior fairness (needs a parent LOLO rerun); reparameterisation (r, H, f*, time to peak); hierarchical Laplace/EB model; hierarchical synthetic generator; test-A draft says 5 labs in section 1 and 4 in section 2 (fix before freezing); hierarchical Bayesian method; nested-fold KRR (pair-out fits); fixes 19, 28, 29; paywalled sources MUR93, LIL17,
    YOK09 supplement, LU01.
