@@ -11,7 +11,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Both sets re-run after the F_TOL solver fix | done: every step rc=0 in both logs (the wrapper's exit 1 came from a no-overwrite guard on an options stub and a stray `tail`; no results affected) | `rerun_x4_tolfix_20261205.log`, `rerun_scr_tolfix_20261205.log` |
 | Research review of fixes (deep research, 4 notes) | done 12-06 | `reports/Ailsa Craig fixes after X4 rerun.md` |
 | **Review fixes implemented** (bug-1 gap reference in ripe/basal, tail round-off, verdicts naming effect/control, leak and single-temperature guards, functional-mean baseline, effect report with Bayesian verdict and selection adjustment, bounds report, both-set combiner, recovery v2) | done, 32 tests pass; branch `ailsa-craig-fixes-20261206` merged (f5b4dc2) | deviations log 12-06 row |
-| Fixes rerun, both sets (LOLO ripe/basal/tail, stage 5, functional mean, stage 4/5, effect + bounds reports, combiner) | main results done 04:58 (all rc=0). Follow-up fixes 05:00-05:15: effect report kept all labs in the selection set, blend counted as a candidate, duplicates counted once; cold bar in stage 4/5 = better of kernel and functional mean curves (ed03a76, 4ab398d). **Synthetic recovery v2 still running** (both sets, about 1.5-3 h) | `rerun_fixes_20261206_{x4,scr,both}.log`, `effect_report_{x4,scr}*.csv`, `dev_sets_combined_*.csv`, `bounds_report_{x4,scr}.csv` |
+| Fixes rerun, both sets (LOLO ripe/basal/tail, stage 5, functional mean, stage 4/5, effect + bounds reports, combiner) | main results done 04:58 (all rc=0). Follow-up fixes 05:00-05:15: effect report kept all labs in the selection set, blend counted as a candidate, duplicates counted once; cold bar in stage 4/5 = better of kernel and functional mean curves (ed03a76, 4ab398d). synthetic recovery v2 done 06:16 (both sets) | `rerun_fixes_20261206_{x4,scr,both}.log`, `effect_report_{x4,scr}*.csv`, `dev_sets_combined_*.csv`, `bounds_report_{x4,scr}.csv` |
 | Second double independent critique (code/leakage + evaluation) | done 12-06; all confirmed fixes applied, ripe LOLO and reports re-run (4ec148e, 60d88d1) | deviations log 12-06 rows |
 | Dev decision rule amended (effect criteria; test A = direction in both clusters) | written 12-05 before the rerun; binds after the user's review | `docs/ailsa_craig_fit_plan.md` |
 | Screened rerun: every fit, LOLO, extension and stage-4/5 comparison | done (rc=0) | `results/ailsa_craig_fit/*_scr*`, `stage4_decisions.csv`, `stage5_decisions.csv` |
@@ -47,6 +47,11 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
 - The "observed-noise bank" is the functional-mean baseline in disguise (identical scores), not a method.
 - Bayesian verdicts are "undetermined" (cannot tell) for every candidate; P(better on a new lab) <= 0.33.
 - Degenerate extensions (own parameter at a bound in >= half the folds, 4-lab): basal, lag.
+- Synthetic recovery v2 (no clipping, 24 replicates x 24 starts, plus a start at the truth): the upward bias
+  stays (4-lab: Km_clim above truth 24/24, median x1.36; kclim_ref 22/24, x1.14; Vmax 21/24, x1.09; 5-lab similar).
+  The truth start never found a lower optimum (0/48), so the bias is the likelihood ridge, not clipping or the
+  optimiser. With 5 %/10 % measurement noise on the real data, all parameters stay within 25 % (6/6). Limitation:
+  synthetic noise omits the digitisation SD (slightly optimistic).
 - Honest headline: not shown to help; with 4-5 labs, gains below about 10-20 % cannot be detected.
 
 ## How to resume
