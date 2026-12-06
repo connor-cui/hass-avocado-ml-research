@@ -10,7 +10,7 @@ Literature review and method plan requested by the user (deep research). Part 1 
 
 ## Study 2c (design-conditioned NPE, out-of-study test): FINISHED 6 Dec, NOT MET
 
-Next candidates (from `reports/Hass ML new method combinations.md`, awaiting the student's choice): P0 scorecard + conformal baseline; independent sampler for the 2c control reference; censored zero readings; digitise Eaks 1978 for the P1 quantitative test.
+Now running (6 Dec, student said do both): (1) P0 scorecard on Study 3 LOBO (`protocol_P0_scorecard.json` hashed `e7f93e7`; `p0_scorecard.py` running detached -> `results_P0/scorecard.json`; reruns reproduce Study 3 MAEs). (2) P1 quantitative detector test on Eaks 1978 (`protocol_2d_trust_P1_amendment_1.json` hashed `3f4d7d3` before digitising; digitisation A committed `855fd09`, independent digitisation B running; scoring script `study2d_trust_P1_quant.py` committed `4279cef`). Resume: if a step's output is missing, rerun it (p0_scorecard.py resumes from results_P0/fold_XX.npz).
 
 ### Study 2c record
 
