@@ -89,7 +89,7 @@ def verify():
     bars = B.load()
     res = dict(check1_fast_flow_equals_constant_inlet={}, check2_outlet_rms_log_published={})
     for b in bars:
-        fast = dict(mb_bar(b), FR=1e6)
+        fast = dict(mb_bar(b), FR=1e4)      # deviation 1: 1e6 stalls the stiff solver
         e1 = mb_simulate(B.PUBLISHED_THETA, fast)
         e2 = B.simulate(B.PUBLISHED_THETA, PH.inlet_bar(b))
         res["check1_fast_flow_equals_constant_inlet"][b["barrel"]] = float(np.max(np.abs(e1 - e2) / np.maximum(np.abs(e2), 1e-12)))

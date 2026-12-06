@@ -1,0 +1,13 @@
+{
+  "study": "3m",
+  "note": "protocol_study3m.json stays as hashed; deviations recorded here before the step they affect.",
+  "deviations": [
+    {
+      "date": "2026-12-06",
+      "kind": "verification setting",
+      "what": "Verification (1) uses FR = 1e4 m3/d instead of 1e6.",
+      "why": "At 1e6 the barrel equation's time constant (about 1e-8 d) made LSODA stall for more than 10 minutes on the first barrel. At 1e4 (time constant about 1e-6 d, still more than 1,000 times faster than any fruit process) one simulation takes 0.02 s, and on T02 it already matches the constant-inlet simulation to 4 decimals.",
+      "effect_on_results": "None on any forecast; check (1) is a code-correctness test. No verification number had been produced when this was changed."
+    }
+  ]
+}
