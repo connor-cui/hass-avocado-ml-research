@@ -1,0 +1,25 @@
+Held-out lab,Variant,Lambda
+CAN09,CV template (bar),0.125
+CAN09,(a) empirical centres,0.125
+CAN09,(b) empirical SDs,0.5
+CAN09,(c) own residual SD,0.125
+CAN09,(d) lab-weighted fit,0.125
+CAN09,(all) fair template,0.5
+GAM20,CV template (bar),0.125
+GAM20,(a) empirical centres,0.125
+GAM20,(b) empirical SDs,0.25
+GAM20,(c) own residual SD,0.0625
+GAM20,(d) lab-weighted fit,0.125
+GAM20,(all) fair template,0.125
+MA16,CV template (bar),0.5
+MA16,(a) empirical centres,0.5
+MA16,(b) empirical SDs,4.0
+MA16,(c) own residual SD,0.25
+MA16,(d) lab-weighted fit,0.5
+MA16,(all) fair template,1.0
+SAL07,CV template (bar),0.125
+SAL07,(a) empirical centres,0.0625
+SAL07,(b) empirical SDs,0.125
+SAL07,(c) own residual SD,0.0625
+SAL07,(d) lab-weighted fit,0.0625
+SAL07,(all) fair template,0.0625

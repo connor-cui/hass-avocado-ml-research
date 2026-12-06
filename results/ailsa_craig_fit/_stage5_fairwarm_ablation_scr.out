@@ -1,0 +1,26 @@
+CAN09 done
+GAM20 done
+ITO21 done
+MA16 done
+SAL07 done
+Task                                    warm k=2                             warm k=3                     
+Held-out lab                               CAN09  GAM20  ITO21   MA16  SAL07    GAM20  ITO21   MA16  SAL07
+CV template (bar)                          0.361  0.397  0.163  0.331  0.694    0.399  0.075  0.327  0.700
+(a) empirical centres                      0.299  0.373  1.369  0.399  0.627    0.390  1.266  0.319  0.589
+(b) empirical SDs                          0.251  0.388  0.151  0.379  0.690    0.429  0.095  0.371  0.684
+(c) own residual SD                        0.425  0.420  0.146  0.279  0.691    0.408  0.104  0.247  0.702
+(d) lab-weighted fit                       0.344  0.481  0.146  0.590  0.725    0.482  0.085  0.609  0.671
+(all) fair template                        0.144  0.525  1.496  0.397  0.893    0.548  1.366  0.336  0.726
+Gwanpua v2 (fair prior, lambda 1)          0.512  1.012  0.573  0.995  1.255    1.019  0.661  0.987  0.989
+Template (fair prior, lambda 1)            0.304  0.742  2.178  0.903  0.881    0.597  0.319  0.897  0.434
+Mean curve h=2 d (fair prior, lambda 1)    0.342  0.511  1.318  1.331  1.709    0.577  0.585  1.233  1.461
+Task                                     warm k=2  warm k=3
+CV template (bar)                           0.389     0.375
+(a) empirical centres                       0.614     0.641
+(b) empirical SDs                           0.372     0.395
+(c) own residual SD                         0.392     0.365
+(d) lab-weighted fit                        0.457     0.462
+(all) fair template                         0.691     0.744
+Gwanpua v2 (fair prior, lambda 1)           0.869     0.914
+Template (fair prior, lambda 1)             1.002     0.562
+Mean curve h=2 d (fair prior, lambda 1)     1.042     0.964
