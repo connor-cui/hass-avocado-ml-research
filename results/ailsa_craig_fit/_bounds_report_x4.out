@@ -1,0 +1,11 @@
+D:\Connor's_Drive\Codex_Editing\model\ailsa_craig\bounds_report.py:63: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  out["Extension degenerate (own parameter at bound in >= half the folds)"] = out["Tag"].map(deg).fillna(False)
+                Tag Held-out lab Parameter        Value At bound
+qss_k15_basal_lw_x4        CAN09   p_basal 1.002461e-08    lower
+qss_k15_basal_lw_x4        GAM20   p_basal 1.001542e-08    lower
+   qss_k15_ea_lw_x4        GAM20   Ea_clim 2.000000e+04    lower
+  qss_k15_lag_lw_x4        CAN09     k_lag 4.997279e+01    upper
+  qss_k15_lag_lw_x4        GAM20     k_lag 4.999989e+01    upper
+ qss_k15_ripe_lw_x4        GAM20 kclim_ref 1.999380e+01    upper
+
+degenerate extensions: ['qss_k15_basal_lw_x4', 'qss_k15_lag_lw_x4']

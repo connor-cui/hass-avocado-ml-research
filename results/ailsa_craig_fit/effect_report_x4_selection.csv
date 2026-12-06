@@ -1,0 +1,3 @@
+Development set,Task,Hardest baseline,Baseline score,Candidates in selection set,Best raw candidate,Raw score,TT2009 bias,TT2009 adjusted score,Nested re-pick score,Nested picks
+screened_x4_20261205,Warm,Template (CV prior strength),0.46375,20,Extension tail,0.71,0.05499999999999999,0.7649999999999999,0.915,CAN09: Extension tail; GAM20: Extension tail; MA16: Extension ripe; SAL07: Extension tail
+screened_x4_20261205,Cold,"Mean curve, functional (flat ends)",0.83975,31,Extension ripe shape + mean-curve level,0.852,0.0803333333333333,0.9323333333333332,1.0086666666666666,CAN09: Extension ripe shape + mean-curve level; GAM20: Extension fruit spread shape + mean-curve level; SAL07: Extension ripe shape + mean-curve level

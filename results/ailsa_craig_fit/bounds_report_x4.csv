@@ -1,0 +1,121 @@
+Development set,Tag,Extension,Held-out lab,Parameter,Value,At bound,Extension degenerate (own parameter at bound in >= half the folds)
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,CAN09,Vmax,0.1038115493295523,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,CAN09,kclim_ref,0.2079834267471914,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,CAN09,Km_clim,0.0005443283794282,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,CAN09,p_basal,1.0024607719938124e-08,lower,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,GAM20,Vmax,0.1004299635026545,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,GAM20,kclim_ref,0.2590708019804624,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,GAM20,Km_clim,0.000523461061007,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,GAM20,p_basal,1.0015422031482474e-08,lower,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,MA16,Vmax,0.1323168460552595,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,MA16,kclim_ref,1.174070484408872,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,MA16,Km_clim,0.006688488134773,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,MA16,p_basal,0.0006029143498307,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,SAL07,Vmax,0.1094355069986826,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,SAL07,kclim_ref,0.1940029676352294,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,SAL07,Km_clim,0.0005038361530782,,True
+screened_x4_20261205,qss_k15_basal_lw_x4,basal,SAL07,p_basal,1.3046620812400255e-08,,True
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,CAN09,Vmax,0.1158113029406548,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,CAN09,kclim_ref,0.2811150203952018,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,CAN09,Km_clim,0.0009046565709704,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,CAN09,s_disp,0.0698212695893992,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,GAM20,Vmax,0.1090152022014562,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,GAM20,kclim_ref,0.3000133521489257,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,GAM20,Km_clim,0.0007387899537488,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,GAM20,s_disp,0.0520517613606856,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,MA16,Vmax,0.1775264679478506,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,MA16,kclim_ref,0.344304294605824,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,MA16,Km_clim,0.0019058191200764,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,MA16,s_disp,0.0854293249889874,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,SAL07,Vmax,0.1178260993564606,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,SAL07,kclim_ref,0.2504864301977042,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,SAL07,Km_clim,0.0007682472595325,,False
+screened_x4_20261205,qss_k15_disp_lw_x4,disp,SAL07,s_disp,0.0839756220646927,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,CAN09,Vmax,0.1050471806315083,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,CAN09,kclim_ref,0.2328444228946351,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,CAN09,Km_clim,0.0005697293110471,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,CAN09,Ea_clim,52863.088999412925,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,GAM20,Vmax,0.09472163610545,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,GAM20,kclim_ref,0.616652572105997,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,GAM20,Km_clim,0.0007115801224409,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,GAM20,Ea_clim,20000.00125566976,lower,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,MA16,Vmax,0.1573015943403353,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,MA16,kclim_ref,0.2908033657702044,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,MA16,Km_clim,0.0008027568395575,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,MA16,Ea_clim,33588.870341425885,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,SAL07,Vmax,0.1082287668881009,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,SAL07,kclim_ref,0.1676581703493474,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,SAL07,Km_clim,0.0004733633219788,,False
+screened_x4_20261205,qss_k15_ea_lw_x4,Ea free,SAL07,Ea_clim,66751.26139413023,,False
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,CAN09,Vmax,0.1022466305796475,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,CAN09,kclim_ref,0.2034028585374099,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,CAN09,Km_clim,0.0005086318965858,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,CAN09,k_lag,49.972788764243525,upper,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,GAM20,Vmax,0.0988571130563732,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,GAM20,kclim_ref,0.2572898008659298,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,GAM20,Km_clim,0.0004968740217038,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,GAM20,k_lag,49.99989431748752,upper,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,MA16,Vmax,0.076986027170092,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,MA16,kclim_ref,0.7985570861535312,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,MA16,Km_clim,0.001296860030223,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,MA16,k_lag,0.1723852596093658,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,SAL07,Vmax,0.1004349684896077,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,SAL07,kclim_ref,0.176039755919041,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,SAL07,Km_clim,0.000341425377507,,True
+screened_x4_20261205,qss_k15_lag_lw_x4,lag,SAL07,k_lag,45.935917745592896,,True
+screened_x4_20261205,qss_k15_lw_x4,,CAN09,Vmax,0.103812633309533,,False
+screened_x4_20261205,qss_k15_lw_x4,,CAN09,kclim_ref,0.2079897637366283,,False
+screened_x4_20261205,qss_k15_lw_x4,,CAN09,Km_clim,0.0005443649491112,,False
+screened_x4_20261205,qss_k15_lw_x4,,GAM20,Vmax,0.1004418959418859,,False
+screened_x4_20261205,qss_k15_lw_x4,,GAM20,kclim_ref,0.2590881521829103,,False
+screened_x4_20261205,qss_k15_lw_x4,,GAM20,Km_clim,0.0005236860537723,,False
+screened_x4_20261205,qss_k15_lw_x4,,MA16,Vmax,0.1573034350205641,,False
+screened_x4_20261205,qss_k15_lw_x4,,MA16,kclim_ref,0.2000699568267356,,False
+screened_x4_20261205,qss_k15_lw_x4,,MA16,Km_clim,0.0008027242587339,,False
+screened_x4_20261205,qss_k15_lw_x4,,SAL07,Vmax,0.1085473416284884,,False
+screened_x4_20261205,qss_k15_lw_x4,,SAL07,kclim_ref,0.1933087407142013,,False
+screened_x4_20261205,qss_k15_lw_x4,,SAL07,Km_clim,0.0004931452018943,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,CAN09,Vmax,0.0531556748432258,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,CAN09,kclim_ref,0.3635138941028761,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,CAN09,Km_clim,0.0005183117591523,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,CAN09,p_ripe,0.0021776550375093,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,GAM20,Vmax,0.004065983174211,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,GAM20,kclim_ref,19.993800492041945,upper,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,GAM20,Km_clim,0.0088323139531275,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,GAM20,p_ripe,0.0080726105800168,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,MA16,Vmax,0.0619239796832634,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,MA16,kclim_ref,0.5294741325411966,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,MA16,Km_clim,0.0009035347897543,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,MA16,p_ripe,0.0025477963810173,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,SAL07,Vmax,0.0520524810704485,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,SAL07,kclim_ref,0.3020967205496241,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,SAL07,Km_clim,0.0003191995962637,,False
+screened_x4_20261205,qss_k15_ripe_lw_x4,ripe,SAL07,p_ripe,0.0023250536815266,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,CAN09,Vmax,0.120159932388095,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,CAN09,kclim_ref,0.2640892975358536,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,CAN09,Km_clim,0.0006242508964649,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,CAN09,b_tail,1.5131020147402694,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,GAM20,Vmax,0.1088067372461224,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,GAM20,kclim_ref,0.2915790207979017,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,GAM20,Km_clim,0.0005632546008828,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,GAM20,b_tail,1.261655042523104,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,MA16,Vmax,0.2096338295385306,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,MA16,kclim_ref,0.3034662392990089,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,MA16,Km_clim,0.0011581212172522,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,MA16,b_tail,1.874352783545455,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,SAL07,Vmax,0.1345487704630599,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,SAL07,kclim_ref,0.2654791336333512,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,SAL07,Km_clim,0.0005539149609677,,False
+screened_x4_20261205,qss_k15_tail_lw_x4,tail,SAL07,b_tail,1.8538353094763784,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,CAN09,Vmax,0.1049423529002375,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,CAN09,kclim_ref,0.2055691554606059,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,CAN09,Km_clim,0.0005454747133403,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,GAM20,Vmax,0.1014002591750907,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,GAM20,kclim_ref,0.2535288844900009,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,GAM20,Km_clim,0.0005113741353306,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,MA16,Vmax,0.1573034350205641,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,MA16,kclim_ref,0.2000699568267356,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,MA16,Km_clim,0.0008027242587339,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,SAL07,Vmax,0.110809704173494,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,SAL07,kclim_ref,0.1906944834528943,,False
+screened_x4_20261205,qss_k15_tobit_lw_x4,,SAL07,Km_clim,0.0005012448750991,,False
