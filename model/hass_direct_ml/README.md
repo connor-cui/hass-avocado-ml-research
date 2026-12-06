@@ -260,6 +260,83 @@ AI-written code (Claude). Everything below is in `results_study2c/`.
   numbers are approximate. The direction of the verdict is unlikely to change. The 2-reading forecast for
   T02 rests on a degenerate importance sample (ESS 1.4).
 
+## P0 scorecard on Study 3's leave-one-barrel-out predictions (6 Dec 2026, post hoc)
+
+AI-written (Claude).
+- **Setup.** Protocol `protocol_P0_scorecard.json` was hashed and pushed (`e7f93e7`) before any computation. The
+  code is `p0_scorecard.py`, with output in `results_P0/scorecard.json`.
+  - Six forecasters were scored on all 59 readings with proper scores.
+  - Re-running Study 3's sampler with the same seeds reproduced its saved MAEs to 6e-17.
+
+| Forecaster (90% interval score, lower is better) | IS90 | 90% coverage | CRPS |
+|---|---|---|---|
+| A1 hierarchical mechanistic predictive (Study 3) | 3.57 | 0.93 | 0.44 |
+| A2 shared refit, one-step Laplace | 3.46 | 0.86 | 0.44 |
+| A3 GP, raw | 3.90 | 0.81 | 0.43 |
+| A4 GP + leave-one-group-out CV conformal | 3.59 | 0.95 | n/a |
+| A5 shared refit + CV conformal | 3.32 | 0.92 | n/a |
+| A6 published parameters + CV conformal | 3.50 | 0.92 | n/a |
+
+- **Primary result (A1 − A4 on IS90): −0.02, 95% cluster bootstrap −0.60 to 0.41, no difference shown.**
+- **Double independent critique: the computation is faithful, but the result is uninformative.**
+  (`p0_posthoc.py` → `results_P0/posthoc.json`, post hoc)
+  - **Per barrel:** A4 wins 6 of 10 barrels (sign test p = 0.75). The near-zero mean is driven by T06. A t-interval
+    on the 10 barrel differences has half-width 0.67, so differences under about 0.6 units (about 17%) could not be
+    detected, and no equivalence can be claimed.
+  - **A1 is miscalibrated.** It reaches 93% coverage only with intervals about 3.3 log units wide, its PIT is
+    lopsided ([12, 8, 11, 23, 5]), and its sampler never converged (R-hat 1.11–1.35).
+  - **It is a replay, not a forecast (reviewer B, verified).** Every forecaster was fed the held-out barrel's own
+    measured outlet gas, which the fruit partly produces. The chamber-ethylene README warns the histories are for
+    measured-input replay only. With chamber gas set to the nominal inlet (a true forecast input), the rerunnable
+    forecasters score:
+
+    | Forecaster | IS90, inlet only | IS90, outlet replay |
+    |---|---|---|
+    | GP + conformal | 4.36 | 3.59 |
+    | Refit + conformal | 4.38 | 3.32 |
+    | Published + conformal | 4.25 | 3.50 |
+
+    The leak was worth about 0.8 IS units. A1 cannot be re-scored inlet-only without retraining Study 3's emulator.
+  - **Smaller points:** A6 is partly in-sample (Gwanpua calibrated on T01–T09), and the published values centre
+    every prior. "Split conformal" in the protocol is really leave-one-group-out CV (jackknife) conformal, which has
+    no finite-sample guarantee.
+- **Verdict.** There is no evidence that the mechanistic posterior predictive is better calibrated than a cheap
+  conformal GP. Study 3's leave-one-barrel-out numbers, and these, are measured-input replays rather than forecasts.
+
+## P1 detector test on Eaks 1978 (6 Dec 2026)
+
+AI-written (Claude).
+- **Setup.**
+  - Protocol `protocol_2d_trust_P1_amendment_1.json` was hashed and pushed (`3f4d7d3`) before any 1978 value was
+    digitised.
+  - Two independent digitisations of Figs. 1–2 (`data_eaks1978/`) agree to a mean of 1.5 and at most 9.2 µL/kg/h.
+  - Positives: 30/35/40 °C (published high-temperature inhibition). Negatives: 20/25 °C plus the 5 eligible Eaks
+    1983 series. Code `study2d_trust_P1_quant.py`, output `results_study2c/p1_quantitative.json`.
+- **Preregistered result: PASS.**
+  - Primary score_1 (network posterior-predictive residual SD) AUC 0.905, exact p = 0.033.
+  - kNN 1.00, Mahalanobis 0.95, PSIS k̂ 0.38 (unreliable).
+  - The no-network published-parameter misfit also scored 0.905.
+- **Double independent critique: the pass does not survive.** (`study2d_trust_P1_posthoc.py` →
+  `results_study2c/p1_posthoc.json`, post hoc)
+  1. **The day-0 artefact (reviewer B, verified).**
+     - The model's efflux at day 0 is fixed by its initial state, 2.2e-5 nmol/kg/s for every parameter set. So the
+       ~8 h reading that the amendment maps to day 0 can never be fitted, and only the 1978 series have one.
+     - With it dropped, the network-based scores fall to chance or below: AUC 0.48 / 0.52 / 0.00 / 0.29. This holds
+       for digitisation A or B alone, and with 40 °C at the text's < 0.1 µL/kg/h value (0.29 / 0.19 / 0.00 / 0.38).
+     - The published-parameter misfit stays at 0.86.
+  2. **Source confound.** Even as preregistered, the scores separated 1978 from 1983 among the negatives about as
+     well as positives from negatives (AUC 0.9–1.0). Within 1978 alone, the smallest attainable p is 0.1.
+  3. **The 40 °C markers are resolution-limited.** At the text value, score_1 for 40 °C is 0.10, the best fit of
+     any series. A per-series refit absorbs a temperature-dependence failure, so only shared-parameter scores can
+     see it.
+  4. **Positives are exactly the series outside the network's 4–25 °C training range.** Holm-adjusted primary
+     p-values are 0.04–0.10.
+- **Verdict.** The network-based misspecification scores do not detect the known out-of-scope series once a
+  scoring artefact is removed. The only detector that worked throughout, both here and in the 1983 case study, is
+  the plain published-parameter misfit, which has no ML in it. No "in-distribution" result from scores 1–4 may be
+  cited as support for real-data validity.
+  - Next fix: a shared-parameter (multi-temperature) misfit test, and scoring the day-0 reading at its true time.
+
 ## Errata (independent adversarial review, 2 Dec 2026)
 
 1. **Study 2: the verdict is "not evaluable", not evidence the NPE is wrong.** The preregistered MCMC started
@@ -292,6 +369,12 @@ AI-written code (Claude). Everything below is in `results_study2c/`.
 
 ## Bottom line
 
+- **6 Dec additions.**
+  - P0 found no difference between the mechanistic predictive and a conformal GP. It also showed that Study 3's
+    leave-one-barrel-out results are measured-input replays.
+  - P1's preregistered pass collapsed after critique: the network-based detectors are at chance once the day-0
+    artefact is removed.
+
 - **One method worked as specified (Study 1).** A neural rate term inside the mechanistic softening equation
   reaches black-box accuracy while keeping the mechanism, and is the best model on the external Chile
   orchard. Its symbolic law is not interpretable, and it does not generalise to an unseen ethylene
@@ -310,5 +393,5 @@ AI-written code (Claude). Everything below is in `results_study2c/`.
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py` and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
 `results_study*/` hold the outputs, and `*.log` hold the run logs.

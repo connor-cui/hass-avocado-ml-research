@@ -45,6 +45,11 @@ This is the one-page entry point. Every analysis below was planned in advance, v
      - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
      - A post-hoc recheck with importance sampling confirmed the MCMC reference on 2 wk 0 °C and found no mode the sampler had missed. The network's error there (1.26) is real.
      - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
+   - **P0 scorecard (6 Dec, post hoc).** No difference between Study 3's mechanistic predictive and a conformal GP.
+     - Critique showed the leave-one-barrel-out numbers are measured-input replays. Each barrel's own outlet gas was an input, which flattered every forecaster by about 0.8 interval-score units.
+   - **P1 detector test on digitised Eaks 1978 (6 Dec).** The preregistered pass (AUC 0.905) did not survive critique.
+     - Once a day-0 scoring artefact is removed, the network-based misspecification scores are at chance.
+     - Only the plain published-parameter misfit, with no ML, flags the high-temperature series.
    - **Study 1 (met, as non-inferiority).** A neural softening-rate term inside the Gwanpua firmness equation reaches 80.4 Hz cross-validated error on Cranfield fruit. That matches black-box ML (GP 78.8) and beats the mechanism (93.9). It is the best model on Chile (143.1).
      - It fails on an unseen ethylene treatment (226.7).
      - Its symbolic law is not identifiable.

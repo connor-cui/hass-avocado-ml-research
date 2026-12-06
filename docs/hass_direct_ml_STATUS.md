@@ -10,7 +10,15 @@ Literature review and method plan requested by the user (deep research). Part 1 
 
 ## Study 2c (design-conditioned NPE, out-of-study test): FINISHED 6 Dec, NOT MET
 
-Now running (6 Dec, student said do both): (1) P0 scorecard on Study 3 LOBO (`protocol_P0_scorecard.json` hashed `e7f93e7`; `p0_scorecard.py` running detached -> `results_P0/scorecard.json`; reruns reproduce Study 3 MAEs). (2) P1 quantitative detector test on Eaks 1978 (`protocol_2d_trust_P1_amendment_1.json` hashed `3f4d7d3` before digitising; digitisation A committed `855fd09`, independent digitisation B running; scoring script `study2d_trust_P1_quant.py` committed `4279cef`). Resume: if a step's output is missing, rerun it (p0_scorecard.py resumes from results_P0/fold_XX.npz).
+Done 6 Dec (student said do both):
+- **P0 scorecard.** No difference between the mechanistic predictive and the conformal GP (IS90 −0.02, CI −0.60 to 0.41). After critique it is uninformative and is a measured-input replay; inlet-only forecasters score about 4.3 vs 3.3–3.6.
+- **P1 Eaks 1978 detector test.** The preregistered pass (AUC 0.905) collapsed after critique. Network scores are at chance once the day-0 artefact is removed; only the published-parameter misfit works (0.86).
+
+Next candidates (student's choice):
+- shared-parameter multi-temperature misfit test on Eaks 1978;
+- retrain the Study 3 emulator for inlet-only forecasts;
+- longer or tempered run for the 2c control reference;
+- Olivares 2022 as fresh out-of-study data.
 
 ### Study 2c record
 
