@@ -341,17 +341,21 @@ def template(t, mu, a, sr, sf, b):
     return a * (b + (1 - b) * np.exp(-0.5 * z ** 2))
 
 
-def fit_template(train):
-    """Shared shape (sr, sf, b) + per-series (mu, log a), on log(y + C), 25 C-equivalent days (Q10 2)."""
+def fit_template(train, lab_weighted=False):
+    """Shared shape (sr, sf, b) + per-series (mu, log a), on log(y + C), 25 C-equivalent days (Q10 2).
+    lab_weighted (2026-12-06, code-audit item 7; default off = unchanged): each lab gets equal total weight,
+    as in the lab-weighted mechanistic fit and the mean curve (used by stage5_fairwarm only)."""
     ser = [(s["t"] * 2 ** ((s["temp"] - 25) / 10), s["y"]) for s in train]
     n = len(ser)
+    labs = [s["lab"] for s in train]
+    wl = [1.0 / np.sqrt(labs.count(lab)) if lab_weighted else 1.0 for lab in labs]
 
     def res(q):
         sr, sf, b = np.exp(q[0]), np.exp(q[1]), expit(q[2])
         out = []
         for i, (t, y) in enumerate(ser):
             yh = template(t, q[3 + i], np.exp(q[3 + n + i]), sr, sf, b)
-            out.append((np.log(y + C) - np.log(yh + C)) / np.sqrt(len(t)))
+            out.append(wl[i] * (np.log(y + C) - np.log(yh + C)) / np.sqrt(len(t)))
         return np.concatenate(out)
     q0 = np.r_[np.log(2.0), np.log(4.0), logit(0.1), [t[np.argmax(y)] for t, y in ser],
                [np.log(max(y.max(), 0.1)) for _, y in ser]]
