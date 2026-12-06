@@ -103,3 +103,4 @@ Fit `qss_k15_lw_scr` (10 series, 5 labs, kdiff fixed at 15 d-1 at 25 C): 51/100 
 ## Development (LOLO) scores of every variant tried
 
 Filled in from `results/ailsa_craig_fit/` after the 2026-12-04 re-run; see the next section.
+| 2026-12-06 | Follow-up fixes after reading the first rerun outputs (AI, Claude): (a) effect_report selection set dropped a lab whenever any candidate lacked it (temperature-level methods on MA16) -> candidates with a missing lab now leave the selection set; (b) 'Template + 25 % Gwanpua blend' was classed as a baseline by name -> candidate; (c) identical models under two names counted twice in the selection set -> once; (d) stage 4 PRIMARY and stage 5 cold comparisons still used the kernel mean curve as the bar although the functional mean (added post hoc the same day) is better in both sets -> the bar is the better of the two. Repairs of reporting code; (d) makes the comparison harder. No verdict changed. |
