@@ -2,9 +2,9 @@
                                         mean median          mean median              mean median        mean  median        mean  median
 Model                                                                                                                                    
 Mechanistic                            1.030  1.005         0.916  0.883             1.055  0.749      92.452  65.186      58.186  62.394
-Mechanistic v2                         0.952  0.940         0.895  0.876             1.032  0.812      80.167  53.363      59.436  62.978
-Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.793  0.933               NaN    NaN         NaN     NaN      61.227  59.321
-Mechanistic v2 [prior SD x2]             NaN    NaN         1.022  0.899               NaN    NaN         NaN     NaN      63.432  70.663
+Mechanistic v2                         0.961  0.958         0.895  0.877             1.001  0.719      83.188  53.363      59.444  62.978
+Mechanistic v2 [prior SD x0.5]           NaN    NaN         0.792  0.932               NaN    NaN         NaN     NaN      61.122  59.321
+Mechanistic v2 [prior SD x2]             NaN    NaN         1.022  0.900               NaN    NaN         NaN     NaN      63.457  70.663
 Naive                                  0.936  1.063         1.310  1.309             1.279  1.510      80.637  82.793      71.832  82.422
 Template (shift+scale)                 1.395  1.444         0.762  0.646             0.611  0.663      76.860  75.891      44.534  42.505
 Template [prior SD x0.5]                 NaN    NaN         0.471  0.438               NaN    NaN         NaN     NaN      34.671  33.288

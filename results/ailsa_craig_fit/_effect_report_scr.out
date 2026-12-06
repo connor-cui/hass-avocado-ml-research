@@ -15,7 +15,7 @@ Cold        Extension fruit spread shape + mean-curve level candidate           
 Cold                         Gwanpua + linear recalibration candidate           0.883     -0.118           2/5                                      undetermined
 Cold     Synthetic: mean curve on mechanistic interpolation candidate           0.906     -0.141           0/5                                      undetermined
 Cold             Extension Ea free shape + mean-curve level candidate           0.907     -0.142           3/5                                      undetermined
-Cold                                         Extension ripe candidate           0.946     -0.181           2/5                                      undetermined
+Cold                                         Extension ripe candidate           0.952     -0.187           2/5                                      undetermined
 Cold                             Extension ripe (median f0) candidate           0.958     -0.193           1/5                                      undetermined
 Cold                     Mechanistic v2 + temperature level candidate           0.981     -0.216           0/5                                      undetermined
 Cold                                 Gwanpua + residual KRR candidate           0.994     -0.229           0/5 prior-sensitive (worse/undetermined/undetermined)
@@ -59,8 +59,8 @@ Warm                                 Gwanpua + residual KRR candidate           
 Warm                           Template + 25% Gwanpua blend candidate           0.635     -0.246           1/5                                      undetermined
 Warm                                 Extension fruit spread candidate           0.688     -0.298           1/5        prior-sensitive (worse/worse/undetermined)
 Warm                            Extension fruit spread (v2) candidate           0.688     -0.298           1/5        prior-sensitive (worse/worse/undetermined)
-Warm                                         Extension ripe candidate           0.789     -0.400           1/5        prior-sensitive (worse/worse/undetermined)
-Warm                                    Extension ripe (v2) candidate           0.789     -0.400           1/5        prior-sensitive (worse/worse/undetermined)
+Warm                                         Extension ripe candidate           0.782     -0.392           1/5        prior-sensitive (worse/worse/undetermined)
+Warm                                    Extension ripe (v2) candidate           0.782     -0.392           1/5        prior-sensitive (worse/worse/undetermined)
 Warm                                         Extension tail candidate           0.791     -0.402           1/5                                             worse
 Warm                                    Extension tail (v2) candidate           0.791     -0.402           1/5                                             worse
 Warm                       Synthetic: parameter-sample bank candidate           0.795     -0.406           0/5                                             worse
@@ -83,5 +83,5 @@ Warm                    Control: template + 25% naive blend   control           
 Warm                        Control: KRR lab-block shuffled   control           0.898     -0.509           1/5                                             worse
 Warm        Control: mean curve on log-linear interpolation   control           1.102     -0.713           1/5                                             worse
   Development set Task                   Hardest baseline  Baseline score  Candidates in selection set  Labs                      Best raw candidate  Raw score  TT2009 bias  TT2009 adjusted score  Nested re-pick score
-screened_20261205 Warm       Template (CV prior strength)           0.389                           14     5            Template + 25% Gwanpua blend      0.635        0.073                  0.708                 0.635
+screened_20261205 Warm       Template (CV prior strength)           0.389                           14     5            Template + 25% Gwanpua blend      0.635        0.075                  0.709                 0.635
 screened_20261205 Cold Mean curve, functional (flat ends)           0.765                           30     5 Extension ripe shape + mean-curve level      0.751        0.061                  0.812                 0.837

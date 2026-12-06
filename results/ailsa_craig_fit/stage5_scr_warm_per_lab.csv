@@ -1,6 +1,6 @@
 Held-out lab,Template (hand-set prior),Gwanpua v2 (parent),Gwanpua v2 (CV prior strength),Template (CV prior strength),Mean curve h=2 d (CV prior strength),Gwanpua v2 (EB priors),Template (EB priors),Mean curve h=2 d (EB priors),Extension ripe (v2),Extension tail (v2),Extension Ea free (v2),Extension basal (v2),Extension lag (v2),Extension fruit spread (v2),Extension censored likelihood (v2),"Mean curve, functional (flat ends)","Mean curve, functional (covering series only) [sensitivity]",Template + stretch (CV prior strength),Synthetic: mean curve on mechanistic interpolation,Control: mean curve on log-linear interpolation,Synthetic: parameter-sample bank,Control: observed-noise bank
 CAN09,0.112,0.181,0.569,0.361,0.512,0.209,0.367,0.273,0.238,0.168,0.181,0.181,0.181,0.235,0.195,0.011,0.126,0.36,0.386,0.302,0.373,0.16
-GAM20,0.652,1.036,1.024,0.397,0.55,0.96,0.626,0.598,0.686,0.935,1.625,1.036,1.041,0.728,1.016,0.622,0.61,0.437,0.779,0.669,1.157,0.612
+GAM20,0.652,1.036,1.024,0.397,0.55,0.96,0.626,0.598,0.65,0.935,1.625,1.036,1.041,0.728,1.016,0.622,0.61,0.437,0.779,0.669,1.157,0.612
 ITO21,0.46,0.548,0.571,0.163,0.159,0.566,0.125,0.503,0.538,0.675,0.436,0.548,0.524,0.469,0.535,0.217,0.428,0.16,0.986,0.844,0.23,0.707
 MA16,0.736,1.085,0.995,0.331,0.673,1.075,0.592,1.231,1.384,1.08,1.139,1.558,1.177,0.797,1.085,1.276,1.005,0.341,1.965,1.778,0.907,0.864
 SAL07,1.518,1.238,1.252,0.694,0.973,1.234,0.954,1.645,1.098,1.096,1.202,1.237,1.262,1.209,1.238,1.273,0.865,0.694,1.956,1.916,1.307,1.253
