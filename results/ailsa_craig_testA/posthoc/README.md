@@ -43,3 +43,13 @@ exploratory, one variant) scores 0.496 on the 4-lab development shape score, bet
 functional mean 0.534 (5-lab: 0.490 vs 0.573 and 0.465). So the mean-curve weakness is partly fixable without a
 mechanism, and test B should include this aligned baseline, frozen before any test-B data are seen. Its idea was
 prompted by looking at test-A results, so it must never be scored on test A.
+
+## Figure (added 2026-12-07, post hoc display only)
+
+`testA_observed_vs_predicted_x4.png` (4-lab primary) and `_scr.png` (5-lab sensitivity), made by
+`model/ailsa_craig/posthoc_testA_figure.py` from the frozen data file and the saved frozen predictions; no score is
+computed. Black dots are measured (digitised) points; lines join each model's predictions at the measured days.
+Top row cold start, bottom row warm start. What it shows, in plain terms: on the three breaker-start series and
+WAN14 the Gwanpua curve follows the late fall in ethylene that the averaged baselines miss; on BAR12 (the only full
+rise from mature green) every cold prediction, Gwanpua included, is far below the measured peak, and Gwanpua's warm
+start rises too late.
