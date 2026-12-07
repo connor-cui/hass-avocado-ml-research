@@ -108,6 +108,14 @@ Fit `qss_k15_lw_scr` (10 series, 5 labs, kdiff fixed at 15 d-1 at 25 C): 51/100 
   mean those quantities are identified. The bootstrap is 30 resamples of 5 labs (with repeats), so its
   percentiles are crude.
 
+Update (2026-12-07, records only): the recovery figures above are from synthetic recovery v1 (12 replicates).
+The later recovery v3 (12-06; 24 replicates, noise includes each point's digitisation SD) on the 4-lab primary
+fit gives: Km_clim median ratio x1.36, 24/24 above truth, 6/24 within 25 %; theta at 25 C x1.25, 23/24 above, 12/24
+within 25 %; kclim_ref x1.14, 21/24 above, 18/24 within 25 %; Vmax x1.10, 21/24 above, 22/24 within 25 %
+(`results/ailsa_craig_fit/synthetic_recovery_x4_v3_summary.csv`). The decision is unchanged: Km_clim is not
+identifiable and is reported only as a derived value given kdiff; every shared parameter is biased upward by
+roughly 10-36 % at the real design.
+
 ## Extension parameters at bounds in the screened LOLO folds (critique B-F6)
 
 | Extension | Parameter | Folds at or near a bound | Meaning |

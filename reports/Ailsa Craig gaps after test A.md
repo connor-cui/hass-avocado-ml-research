@@ -209,3 +209,16 @@ The second lesson is that the project's bottleneck is now the supply of independ
 | Roberts et al. 2017; Wenger & Olden 2012; Klemeš 1986; Hrachowitz et al. 2013 (record checked in one note); Gupta et al. 2014; Asseng et al. 2013; Wallach et al. 2021 | Prior knowledge (except Hrachowitz record) | Not re-checked |
 | Bernacchi et al. 2001; Tijskens & Polderdijk 1996; Fishman & Génard 1998; Gutenkunst et al. 2007; Transtrum & Qiu 2014; DAISY; SIAN | Prior knowledge | Not re-checked |
 | Kennedy & O'Hagan 2001; Raissi et al. 2019; Chen et al. 2018 (neural ODEs) | Prior knowledge | Not re-checked |
+
+## Erratum and updates (2026-12-07)
+
+Added after the research-grade assessment (`reports/Ailsa Craig research grade assessment.md`); the text above is left
+as written on 2026-12-06.
+- Gap 2: the deviation row now exists (deviations log, 12-06 "metric mismatch" row).
+- Gap 10: the project `.venv` was rebuilt on 2026-12-06 (Python 3.12.10, `pip check` clean); `statsmodels` and
+  Bayesian libraries are still not installed.
+- Title and opening wording ("favour", "won"): with 2 clusters the test can show a direction only (smallest exact
+  p = 0.25); read "won" as "had the lower cold shape score in both clusters". The BAR12 full-rise series went the
+  other way.
+- Gap 7: the recovery bias quoted (x1.36, 24/24) is the v3 figure and is current.
+

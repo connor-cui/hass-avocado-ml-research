@@ -23,7 +23,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Final metrics sent to the user | 2026-12-05 | |
 | Post-test-A deep research (6 literature notes + report) | done 12-06 | `reports/Ailsa Craig gaps after test A.md` |
 | Metric-mismatch deviation logged (verdict unchanged) | done 12-06 | deviations log |
-| POST HOC decomposition of the test-A cold result (saved scores only) | done 12-06: win is in the 3 breaker-start series (Gwanpua shape skill 0.63 vs <= 0.15 for mean curves); not better peak timing but the size of the rise and fall; functional mean worse than flat on test A | `results/ailsa_craig_testA/posthoc/` |
+| POST HOC decomposition of the test-A cold result (saved scores only) | done 12-06: Gwanpua's better cold shape scores come from the 3 breaker-start series (Gwanpua shape skill 0.63 vs <= 0.15 for mean curves); not better peak timing but the size of the rise and fall; functional mean worse than flat on test A | `results/ailsa_craig_testA/posthoc/` |
 | Exploratory dev-only aligned mean curve (candidate cold baseline for test B) | done 12-06: dev shape 0.496 (4-lab; Gwanpua 0.581, functional mean 0.534) / 0.490 (5-lab; 0.573, 0.465). Must never be scored on test A | `model/ailsa_craig/baseline_aligned.py`, `aligned_meancurve_{x4,scr}_shape.csv` |
 | Avocado-to-tomato parameter table (kept / refitted / per batch) | done 12-06 | `docs/ailsa_craig_parameter_transfer_table.md` |
 | `.venv` rebuilt (user OK in chat: "Yes, rebuild it") | done 12-06: old broken env kept as `.venv_broken_codex_20261206/` (gitignored, not deleted); new env on Python 3.12.10 from `requirements.txt`, `pip check` clean, `setup.ps1 -CheckOnly` passes (fixed a PowerShell 5.1 quoting bug in its import check). Syntax check passes; the post hoc script reproduces its outputs byte for byte. Unit tests: 10 failures + 4 errors, all pre-existing (the same tests fail with the old packages, which gave 22 + 4) except `test_environments_retained_at_original_paths`, which checks the old `.venv/pyvenv.cfg` bytes and fails by design after a rebuild. `statsmodels` not installed (not in requirements) | `scripts/setup.ps1` |
@@ -47,7 +47,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 
 Mean per-lab log-RMSE, lower is better. PRIMARY = 4-lab set (`_x4`); the 5-lab set (`_scr`, adds ITO21 at an assumed
 25 C) is a sensitivity analysis, not a replication. All exploratory (methods chosen after earlier results were seen);
-no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage5_{x4,scr}_decisions.csv`,
+no locked test had been scored when these were produced (test A was scored later, on 12-06). Sources: `stage4_{x4,scr}_decisions.csv`, `stage5_{x4,scr}_decisions.csv`,
 `effect_report_{x4,scr}*.csv`, `dev_sets_combined_*.csv`.
 
 | | 4-lab (primary) | 5-lab (sensitivity) |
