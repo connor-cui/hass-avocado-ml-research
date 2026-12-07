@@ -1,0 +1,44 @@
+# Study 3c PRE-HASH smoke test (7 Dec 2026). Not used by any rule. AI-written (Claude).
+# One DEV synthetic data set (synthetic(3, 0): tag 3, run 0, true sigma 0.331), one chain each, 300 warm-up + 100 sampling, delta 0.8.
+# This DEV set has therefore been seen; disclose in the protocol.
+
+## toy Gaussian 10-D (4 chains, 400/600)
+gauss mean err 0.0266417902824624 var rel 0.10016718895994603 leap [6.8, 6.6, 6.5, 6.8] acc [0.91, 0.88, 0.87, 0.9] 2 s
+
+## noncentred
+it 25 depth 10 n 1023 eps 0.004415 acc 0.99
+it 50 depth 10 n 1023 eps 0.0008762 acc 0.06
+it 75 depth 10 n 1023 eps 0.003413 acc 1.00
+it 100 depth 10 n 1023 eps 0.01504 acc 0.98
+it 125 depth 10 n 1023 eps 0.002085 acc 0.07
+it 150 depth 10 n 1023 eps 0.02551 acc 0.96
+it 175 depth 10 n 1023 eps 0.01094 acc 1.00
+it 200 depth 10 n 1023 eps 0.01678 acc 0.98
+it 225 depth 10 n 1023 eps 0.02118 acc 1.00
+it 250 depth 10 n 1023 eps 0.03848 acc 1.00
+it 275 depth 10 n 1023 eps 0.005014 acc 0.47
+it 300 depth 10 n 1023 eps 0.005173 acc 0.99
+it 325 depth 10 n 1023 eps 0.005173 acc 1.00
+it 350 depth 10 n 1023 eps 0.005173 acc 1.00
+it 375 depth 10 n 1023 eps 0.005173 acc 0.99
+it 400 depth 10 n 1023 eps 0.005173 acc 0.96
+noncentred time 1976 s leap 1023.0 acc 0.84 eps 0.005173186443237613 maxdepth 1.0 div 0
+
+## centred
+it 25 depth 10 n 1023 eps 0.006624 acc 1.00
+it 50 depth 8 n 511 eps 0.002131 acc 0.28
+it 75 depth 10 n 1023 eps 0.003666 acc 0.99
+it 100 depth 10 n 1023 eps 0.1289 acc 0.88
+it 125 depth 10 n 1023 eps 0.03953 acc 0.93
+it 150 depth 10 n 1023 eps 0.427 acc 1.00
+it 175 depth 10 n 1023 eps 0.005979 acc 0.05
+it 200 depth 10 n 1023 eps 0.036 acc 0.98
+it 225 depth 10 n 1023 eps 0.03009 acc 0.75
+it 250 depth 10 n 1023 eps 0.1145 acc 0.47
+it 275 depth 7 n 127 eps 0.09424 acc 1.00
+it 300 depth 7 n 255 eps 0.04612 acc 0.87
+it 325 depth 7 n 127 eps 0.04612 acc 0.99
+it 350 depth 8 n 383 eps 0.04612 acc 0.99
+it 375 depth 7 n 127 eps 0.04612 acc 0.96
+it 400 depth 6 n 127 eps 0.04612 acc 0.91
+centred time 1285 s leap 679.0 acc 0.82 eps 0.0461176542927353 maxdepth 0.5625 div 0
