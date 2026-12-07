@@ -1,0 +1,188 @@
+{
+  "all_match": true,
+  "files": [
+    {
+      "hash_file": "prerun_hashes.json",
+      "file": "protocol_as_hashed.json",
+      "stamped": "2026-12-02T18:49:31.008164+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2b.json",
+      "file": "protocol_2b.json",
+      "stamped": "2026-12-02T23:38:07.837623+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c.json",
+      "file": "protocol_2c.json",
+      "stamped": "2026-12-03T03:06:41.352634+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c.json",
+      "file": "design_sim.py",
+      "stamped": "2026-12-03T03:06:41.352634+00:00",
+      "match": false,
+      "missing": false,
+      "superseded_by": "prerun_hashes_2c_amendment_1.json"
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "protocol_2c_amendment_1.json",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "study2c_secondary.py",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "study2c_test.py",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "study2c_train.py",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "design_sim.py",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "simbank_2c.py",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_1.json",
+      "file": "deviations_2c.json",
+      "stamped": "2026-12-06T08:54:31.958642+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_2.json",
+      "file": "protocol_2c_amendment_2.json",
+      "stamped": "2026-12-06T09:14:28.293670+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_2.json",
+      "file": "protocol_2c_amendment_1.json",
+      "stamped": "2026-12-06T09:14:28.293670+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_2.json",
+      "file": "study2c_train.py",
+      "stamped": "2026-12-06T09:14:28.293670+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_2.json",
+      "file": "study2c_test.py",
+      "stamped": "2026-12-06T09:14:28.293670+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_2.json",
+      "file": "study2c_secondary.py",
+      "stamped": "2026-12-06T09:14:28.293670+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_amendment_2.json",
+      "file": "artifacts/simbank_2c.npz",
+      "stamped": "2026-12-06T09:14:28.293670+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2c_recheck.json",
+      "file": "protocol_2c_recheck.json",
+      "stamped": "2026-12-06T17:28:26",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2d_trust_P1.json",
+      "file": "protocol_2d_trust_P1.json",
+      "stamped": "2026-12-06T09:27:55.788885+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_2d_trust_P1_amendment_1.json",
+      "file": "protocol_2d_trust_P1_amendment_1.json",
+      "stamped": "2026-12-06T18:08:47+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_P0.json",
+      "file": "protocol_P0_scorecard.json",
+      "stamped": "2026-12-06T18:03:26+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_P1b.json",
+      "file": "protocol_P1b_shared.json",
+      "stamped": "2026-12-06T19:33:23+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_study3b.json",
+      "file": "protocol_study3b.json",
+      "stamped": "2026-12-06T23:43:33+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_study3b_amendment_1.json",
+      "file": "protocol_study3b_amendment_1.json",
+      "stamped": "2026-12-06T23:51:48+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_study3i.json",
+      "file": "protocol_study3i.json",
+      "stamped": "2026-12-06T19:31:25+00:00",
+      "match": true,
+      "missing": false
+    },
+    {
+      "hash_file": "prerun_hashes_study3m.json",
+      "file": "protocol_study3m.json",
+      "stamped": "2026-12-06T20:47:21+00:00",
+      "match": true,
+      "missing": false
+    }
+  ]
+}
