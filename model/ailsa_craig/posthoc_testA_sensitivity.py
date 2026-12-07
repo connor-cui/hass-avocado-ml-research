@@ -149,6 +149,8 @@ def main():
         raise SystemExit("reproduction check failed; stopping (nothing written)")
 
     # registered (observed) direction per comparison and cluster, from the saved verdicts
+    if "--combos" in sys.argv:
+        return combos(sfx, label, sers, pc, pw)
     ver = pd.read_csv(SCORED / "verdicts.csv")
     ver = ver[ver["Set"] == label]
     reg = {}
@@ -236,6 +238,60 @@ def cluster_diffs_task(scores, task):
             out[(tk, comp, cl)] = (np.mean([scores[(s, tk, GW)] for s in ids])
                                    - np.mean([scores[(s, tk, comp)] for s in ids]))
     return out
+
+
+POSTHOC = "POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)"
+
+
+def combos(sfx, label, sers, pc, pw):
+    """Repair 12-07 (critique H1-H3; logged before running). Each series gets its own grid temperature: all
+    13^3 combinations for the 3 BTI series x 13 for WAN14 (Huazhong). For each registered comparison: share of
+    combinations in which both clusters keep the registered (observed) direction, worst and best cluster
+    differences, and a magnitude companion: share in which both clusters keep it by more than 10 % of the
+    comparator's cluster score. Can only weaken the registered result; there are still 2 clusters."""
+    C = F.C_LOG
+    T = S.T_GRID
+    ver = pd.read_csv(SCORED / "verdicts.csv")
+    ver = ver[ver["Set"] == label]
+    # per-series score at each temperature: (task, model, sid) -> array over T
+    sc = {}
+    for sid, s in sers.items():
+        z = np.log(s["y"] + C)
+        for m in COLD:
+            sc[("cold", m, sid)] = np.array([shape(z, pc[(sid, m)][i]) for i in range(len(T))])
+        for m in WARM:
+            sc[("warm", m, sid)] = np.array([warm_err(z, pw[(sid, m)][i]) for i in range(len(T))])
+    bti = [x for x in S.HEADLINE if S.CLUSTER[x] == "BTI network"]
+    hz = [x for x in S.HEADLINE if S.CLUSTER[x] == "Huazhong"]
+    rows = []
+    for task, comp, _, _ in S.COMPARISONS:
+        r = ver[ver["Comparison"] == f"{GW} vs {comp}"].iloc[0]
+        sign = {cl: np.sign(r[f"{cl}: diff (Gwanpua - comparator)"]) for cl in ("BTI network", "Huazhong")}
+        # BTI: mean over its series of per-series scores, each at its own temperature
+        g = np.array(np.meshgrid(*[sc[(task, GW, x)] for x in bti], indexing="ij")).mean(0).ravel()
+        c = np.array(np.meshgrid(*[sc[(task, comp, x)] for x in bti], indexing="ij")).mean(0).ravel()
+        d_b = g - c
+        big_b = np.abs(d_b) > 0.10 * c
+        g_h, c_h = sc[(task, GW, hz[0])], sc[(task, comp, hz[0])]
+        d_h = g_h - c_h
+        big_h = np.abs(d_h) > 0.10 * c_h
+        keep_b, keep_h = np.sign(d_b) == sign["BTI network"], np.sign(d_h) == sign["Huazhong"]
+        both = np.outer(keep_b, keep_h)
+        both_big = np.outer(keep_b & big_b, keep_h & big_h)
+        rows.append({"Set": label, "Task": task, "Comparison": f"{GW} vs {comp}",
+                     "Registered direction (BTI, Huazhong)": " / ".join(
+                         "Gwanpua lower" if sign[cl] < 0 else "Gwanpua higher" for cl in ("BTI network", "Huazhong")),
+                     "Combinations": both.size,
+                     "Share keeping registered direction in both clusters": float(both.mean()),
+                     "Share keeping it by > 10 % of the comparator in both": float(both_big.mean()),
+                     "BTI diff range": f"{d_b.min():.3f} to {d_b.max():.3f}",
+                     "Huazhong diff range": f"{d_h.min():.3f} to {d_h.max():.3f}",
+                     "Class (pre-set)": "robust" if both.all() else "conditional" if both.any() else "none",
+                     "Status": POSTHOC})
+    out = pd.DataFrame(rows)
+    out.to_csv(OUT / f"sensitivity_temperature_combos{sfx}.csv", index=False)
+    with pd.option_context("display.width", 260, "display.max_columns", 20):
+        print(out.drop(columns=["Status"]).to_string(index=False))
 
 
 if __name__ == "__main__":

@@ -53,3 +53,40 @@ Top row cold start, bottom row warm start. What it shows, in plain terms: on the
 WAN14 the Gwanpua curve follows the late fall in ethylene that the averaged baselines miss; on BAR12 (the only full
 rise from mature green) every cold prediction, Gwanpua included, is far below the measured peak, and Gwanpua's warm
 start rises too late.
+
+## Sensitivity to the assumed temperature and to digitisation (added 2026-12-07; POST HOC, after double critique)
+
+`model/ailsa_craig/posthoc_testA_sensitivity.py` rebuilt the frozen models (reproducing the saved frozen predictions
+to 4e-16 / 2e-16) and re-evaluated the registered comparisons. **It can only weaken the registered result, never
+strengthen it: there are still 2 clusters, and the verdict in `docs/ailsa_craig_testA_RESULT_20261206.md` is
+unchanged.** Every output CSV carries a Status column saying so. Quote the class and share, not the per-temperature
+numbers, as results.
+
+"Registered direction" = the sign of each cluster difference observed in the scored run. "Robust" = kept in both
+clusters in every case; "conditional" = kept in some cases only. For a comparison whose registered verdict was
+"mixed", "conditional" means the mixed pattern itself depends on temperature (it is not a statement that Gwanpua's
+advantage is conditional).
+
+Per-series independent temperatures (each of the 4 headline series at its own grid temperature, 19-25 C; 28,561
+combinations; `sensitivity_temperature_combos_{x4,scr}.csv`):
+
+| Comparison | 4-lab: share keeping direction (by > 10 %) | 5-lab: share keeping direction (by > 10 %) |
+|---|---|---|
+| Cold vs functional mean | 1.00 (1.00) robust | 1.00 (1.00) robust |
+| Cold vs naive | 1.00 (1.00) robust | 1.00 (0.92) robust |
+| Cold vs kernel mean h = 2 d | 0.92 (0.85) conditional: Huazhong flips only when WAN14 is assumed at 25 C | 1.00 (1.00) robust |
+| Warm vs naive | 1.00 (1.00) robust | 1.00 (1.00) robust |
+| Warm vs template, CV prior (registered: mixed 4-lab / consistent 5-lab) | 0.73 (0.62) conditional | 0.75 (0.35) conditional |
+| Warm vs template, hand-set prior | 0.57 (0.44) conditional | 0.36 (0.08) conditional |
+
+Digitisation (`sensitivity_digitisation_{x4,scr}.csv`): perturbing the digitised points by k x their per-point
+digitisation SD keeps every cold direction in at least 98.5 % of draws at k = 2, but the warm comparisons with the
+templates keep the BTI direction in only 42-86 %. These shares describe the variation expected from re-digitising
+(data that already contain digitisation error, perturbed again); they are not probabilities that the true direction
+matches the registered one. Time-axis error and correlated axis-calibration error are not modelled; 50 warm draws give
+a standard error of about 0.07 on a share.
+
+Plain reading: the cold-start shape advantage over the functional mean curve and the flat forecast does not depend on
+the assumed temperatures or on digitisation noise; the advantage over the kernel mean curve holds except when the
+Huazhong series is assumed to be at 25 C (4-lab fit); the warm-start comparisons with the templates change with the
+assumed temperatures and with digitisation noise.

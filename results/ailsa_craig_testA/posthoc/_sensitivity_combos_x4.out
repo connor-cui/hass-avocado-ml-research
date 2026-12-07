@@ -1,0 +1,16 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+4-lab (primary): reproduction max |diff| vs saved predictions = 4.44e-16
+            Set Task                                       Comparison Registered direction (BTI, Huazhong)  Combinations  Share keeping registered direction in both clusters  Share keeping it by > 10 % of the comparator in both   BTI diff range Huazhong diff range Class (pre-set)
+4-lab (primary) warm       Gwanpua v2 vs Template (CV prior strength)       Gwanpua higher / Gwanpua lower         28561                                             0.729316                                              0.623928  -0.138 to 1.103     -0.250 to 0.177     conditional
+4-lab (primary) warm                              Gwanpua v2 vs Naive        Gwanpua lower / Gwanpua lower         28561                                             1.000000                                              1.000000 -1.248 to -0.331    -0.601 to -0.303          robust
+4-lab (primary) warm          Gwanpua v2 vs Template (hand-set prior)       Gwanpua higher / Gwanpua lower         28561                                             0.568853                                              0.438710  -0.538 to 0.927     -0.300 to 0.145     conditional
+4-lab (primary) cold Gwanpua v2 vs Mean curve, functional (flat ends)        Gwanpua lower / Gwanpua lower         28561                                             1.000000                                              1.000000 -0.504 to -0.300    -0.571 to -0.210          robust
+4-lab (primary) cold                              Gwanpua v2 vs Naive        Gwanpua lower / Gwanpua lower         28561                                             1.000000                                              1.000000 -0.455 to -0.293    -0.561 to -0.242          robust
+4-lab (primary) cold                 Gwanpua v2 vs Mean curve (h=2 d)        Gwanpua lower / Gwanpua lower         28561                                             0.923077                                              0.846154 -0.368 to -0.187     -0.409 to 0.033     conditional
