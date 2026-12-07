@@ -49,8 +49,11 @@ def build(sfx):
     C = F.C_LOG
     for sid, st in S.STAGE_TEST.items():
         E.STAGE.setdefault(sid, st)
+        assert E.STAGE[sid] == st, sid                 # parity with the frozen worker (critique A, 12-07)
     dev = F.load_series(F.DEV_SERIES)
     meta = json.loads((F.OUT / f"fit_qss_k15_lw{sfx}.json").read_text())
+    if meta.get("options_only"):                       # parity with the frozen worker (critique A, 12-07)
+        raise SystemExit(f"fit_qss_k15_lw{sfx}.json is not a full fit")
     prob = E.problem_from_meta(dev, meta)
     shared, f0, _ = prob.unpack(E.load_best(f"qss_k15_lw{sfx}"))
     gaps = [E.gap_of(prob, shared, s["temp"], f0[i]) for i, s in enumerate(dev)]
