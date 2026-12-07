@@ -27,7 +27,8 @@ pre-registered, once-only test with 2 clusters, so it gives a direction, not a s
 > AI data checkers re-measured the test-A points before the protocol was frozen.
 >
 > **Qualifiers.** The advantage comes from the 3 breaker-start series; BAR12 (the only full rise from mature green)
-> went the other way. Warm start (first 2 points known) was mixed against the best warm baseline. On development
+> went the other way, and on the 2 secondary early-harvest series (reported beside, not in the verdict) the kernel
+> mean curve had the lower cold shape score (4-lab: 0.240 vs Gwanpua 0.547). Warm start (first 2 points known) was mixed against the best warm baseline. On development
 > (leave-one-lab-out), the model was not shown to help: on the development shape score it was worse than the
 > functional mean curve and the exploratory aligned mean curve. Test temperatures were not reported and were
 > assumed (19-25 C). Km_clim is not identifiable; parameter values are conditional on the transferred avocado
