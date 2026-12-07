@@ -18,7 +18,7 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 - **Study 3i (leak-free forecasts).** F1 (mechanistic) vs F4 (conformal GP): no difference (+0.75 IS90, t95 −0.93 to 2.42). F1/F2/F5 are handicapped by a train-outlet / forecast-inlet mismatch. Laplace predictives are overconfident even when consistent. Study 3's MAEs are replays.
 - **P1b (shared-parameter Eaks 1978).** Preregistered failure rule not met (30 C in scope; 35/40 C UNCLEAR at 1.46×B). The rule was too lax: 35/40 C forecasts show a day-1 peak 17×/53× too high (wrong direction). The earlier wording 'does not transfer 20->25 C' was wrong (single-temperature fits only).
 
-**Study 3m** is done (6 Dec) and was double-critiqued. With Eq. 14, consistent mechanistic forecasters reach parity with the conformal GP (refit + conformal 4.55 vs 4.36; t95 −1.10 to 1.59) but do not beat it. F1m is unchanged (4.96): its posterior is mismatched and unconverged. Next best step: retrain the Study 3 emulator on mass-balance designs and sample with NUTS, for a fully consistent and converged hierarchical forecaster (audit item Study 3b).
+**Study 3m** is done (6 Dec) and was double-critiqued. With Eq. 14, consistent mechanistic forecasters show no difference from the GP (refit 4.55 vs 4.36; t95 −1.10 to 1.59). This is INCONCLUSIVE, not parity: the TOST bound is ±31% (`results_equivalence/tost.json`). F1m is unchanged (4.96): its posterior is mismatched and unconverged. Next best step: retrain the Study 3 emulator on mass-balance designs and sample with NUTS, for a fully consistent and converged hierarchical forecaster (audit item Study 3b).
 
 **Study 3b** STOPPED (7 Dec) under its preregistered kill rule.
 - The protocol was hashed at `8a18f66`, and the bank is built (117,332 runs).
@@ -29,14 +29,19 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 
 **Research-grade review (7 Dec)**, in `reports/Hass ML research grade review.md`, notes under `research_notes/Hass ML research grade review/`. Verdict: an honest exploratory project, not yet research-grade.
 - **Process: partly.** Computation: NOT (every sampler, diagnostic and score is home-made). Evaluation: partly. Methods coverage: partly. Claims: partly.
-- **Minimum path** (no new data): gap ranks 1 (done), 5-10 and 12.
-  - a programme ledger plus "exploratory" declaration;
-  - a prior-knowledge annex per protocol;
-  - TOST/margins, with 3m relabelled "inconclusive (+/-30%)";
-  - rename the "conformal" intervals and use barrel-level jackknife+;
-  - an AI-disclosure Methods paragraph, a rename to "AI adversarial audit" and one human reviewer;
-  - a reproduction package;
-  - relabel Study 1.
+- **Minimum path** (no new data). Done 7 Dec:
+  - rank 1: the study3c bug fix (`a52ab23`);
+  - rank 12 and wording: Study 1 relabelled, "AI adversarial audit", recalibrated intervals, inconclusive (`4cf746e`);
+  - rank 7: post hoc TOST and MDE; every mechanistic-vs-GP comparison is inconclusive (`ec64232`);
+  - ranks 5 and 6: programme ledger plus a retrospective prior-knowledge annex in `docs/hass_direct_ml_ledger.md`, with all results declared exploratory (`d962fee`);
+  - rank 10: reproduction package, i.e. `requirements_direct_ml.txt`, `verify_hashes.py` (all stamps OK; `design_sim.py` was disclosed and re-stamped) and `REPRODUCE.md` with a compute log (`f47ec82`);
+  - rank 9, record part: `docs/hass_direct_ml_AI_contributions.md`.
+- **Left for the student/humans:**
+  - write the Methods AI disclosure and conclusions;
+  - a human re-run and methods review;
+  - a blind hand-digitised Eaks subset;
+  - a Zenodo/OSF archive (outward-facing: the student's call).
+- **Left for AI (optional):** rank 8 (barrel-level jackknife+ intervals), ranks 13-17.
 - **Study 3c is only worth running after:**
   - an established sampler (Pyro/NumPyro/Stan; needs the student's OK to install);
   - an identifiability check;
