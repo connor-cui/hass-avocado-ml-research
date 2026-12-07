@@ -184,3 +184,11 @@ Now: a descriptive, pre-registered, consistent-direction result in 2 independent
 ### Gaps
 - Whether published Ailsa Craig ethylene series exist in enough independent labs to reach 8-10 is outside this note's scope (other researchers cover data availability).
 - No literature benchmark exists for "how many labs" for mechanistic postharvest-model validation; all lab counts here are own calculations under stated distributional assumptions.
+
+## Erratum (added 2026-12-07 by the coordinator, after the report writer's check)
+
+The cluster-level t(1) example above (p = 0.042, 95 % CI -0.69 to -0.06) used rounded inputs and a comparator chosen
+after seeing the results, and called the functional mean the "worst baseline" although the protocol names it the best
+development baseline. Recomputed from the saved `results/ailsa_craig_testA/scored/cluster_scores.csv` (post hoc,
+illustrative only): kernel mean p = 0.055, functional mean 0.068, naive 0.081, hand-set template 0.117; every
+95 % interval includes zero. Do not cite 0.042. The test-A verdict used the 4 headline series, not 6.
