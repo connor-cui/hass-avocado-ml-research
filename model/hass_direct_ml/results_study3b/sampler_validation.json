@@ -1,0 +1,728 @@
+{
+  "n_converged_of_20": 1,
+  "coverage90_mu": 0.8375,
+  "coverage90_logtau_logsigma": 0.9,
+  "PASS": false,
+  "runs": [
+    {
+      "run": 0,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0173660469353496,
+        "min_bulk_ess": 215.09015744473953,
+        "frac_theta_beyond_3": 0.0013541666666666667
+      },
+      "info": {
+        "divergences": 16,
+        "divergence_frac": 0.002,
+        "mean_accept": 0.9271443508546194,
+        "mean_leapfrog": 62.4725,
+        "step_size": [
+          0.016841461019752015,
+          0.015915315235549364,
+          0.016213962440163737,
+          0.016159233153275013
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "cover_logtau": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 1,
+      "converged": false,
+      "diag": {
+        "max_rhat": 2.4587787771178466,
+        "min_bulk_ess": 4.850778420454838,
+        "frac_theta_beyond_3": 0.021670138888888888
+      },
+      "info": {
+        "divergences": 9,
+        "divergence_frac": 0.001125,
+        "mean_accept": 0.914484780991917,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.003540942607138961,
+          0.007086768590681162,
+          0.003117018221807771,
+          0.002271667339065652
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "cover_logsig": [
+        false
+      ]
+    },
+    {
+      "run": 2,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0101480254934243,
+        "min_bulk_ess": 704.0656327761304,
+        "frac_theta_beyond_3": 0.0008611111111111111
+      },
+      "info": {
+        "divergences": 52,
+        "divergence_frac": 0.0065,
+        "mean_accept": 0.9282834783101618,
+        "mean_leapfrog": 61.5655,
+        "step_size": [
+          0.017542346534019773,
+          0.02090812444968405,
+          0.016182483601278157,
+          0.018491217512253345
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 3,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0169128077096197,
+        "min_bulk_ess": 349.6355906686276,
+        "frac_theta_beyond_3": 0.0014444444444444444
+      },
+      "info": {
+        "divergences": 1,
+        "divergence_frac": 0.000125,
+        "mean_accept": 0.9283025947752429,
+        "mean_leapfrog": 63.831,
+        "step_size": [
+          0.013145243490813925,
+          0.014827012638882675,
+          0.011276474316125582,
+          0.013108987587562423
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 4,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0275639319091343,
+        "min_bulk_ess": 166.11909219102725,
+        "frac_theta_beyond_3": 0.0006284722222222222
+      },
+      "info": {
+        "divergences": 0,
+        "divergence_frac": 0.0,
+        "mean_accept": 0.9496825564100385,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.013392097360900789,
+          0.014278693292751634,
+          0.0099915479298181,
+          0.0049243845121696665
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 5,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.3532872788423014,
+        "min_bulk_ess": 9.655938264235903,
+        "frac_theta_beyond_3": 0.004520833333333333
+      },
+      "info": {
+        "divergences": 45,
+        "divergence_frac": 0.005625,
+        "mean_accept": 0.9136098173298417,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.005010210284257086,
+          0.0021841371778778458,
+          0.006012840832774726,
+          0.004237241387783371
+        ]
+      },
+      "cover_mu": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 6,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.5340572433854567,
+        "min_bulk_ess": 7.218951903143414,
+        "frac_theta_beyond_3": 0.004013888888888889
+      },
+      "info": {
+        "divergences": 22,
+        "divergence_frac": 0.00275,
+        "mean_accept": 0.9358463159080216,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.008766786538499764,
+          0.009250808988689766,
+          0.007813996599779018,
+          0.015406551059325093
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 7,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0726308652115883,
+        "min_bulk_ess": 44.6240197031355,
+        "frac_theta_beyond_3": 0.00378125
+      },
+      "info": {
+        "divergences": 27,
+        "divergence_frac": 0.003375,
+        "mean_accept": 0.9376257156217565,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.00657890301947957,
+          0.0068841297909867875,
+          0.007617795818391903,
+          0.007964491706822209
+        ]
+      },
+      "cover_mu": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 8,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.162123065350463,
+        "min_bulk_ess": 22.44840975209509,
+        "frac_theta_beyond_3": 0.0003541666666666667
+      },
+      "info": {
+        "divergences": 9,
+        "divergence_frac": 0.001125,
+        "mean_accept": 0.9197316434840375,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.0047348127336454575,
+          0.003954605811369802,
+          0.003932192915575475,
+          0.005175713535468311
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 9,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.7638984018119415,
+        "min_bulk_ess": 6.048254086273453,
+        "frac_theta_beyond_3": 0.01184375
+      },
+      "info": {
+        "divergences": 0,
+        "divergence_frac": 0.0,
+        "mean_accept": 0.9431943573199733,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.005703112048310706,
+          0.008580787209105155,
+          0.009391457155743577,
+          0.00363540902248129
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        false
+      ]
+    },
+    {
+      "run": 10,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0149031459708633,
+        "min_bulk_ess": 405.8533924172803,
+        "frac_theta_beyond_3": 0.0020798611111111113
+      },
+      "info": {
+        "divergences": 2,
+        "divergence_frac": 0.00025,
+        "mean_accept": 0.9388670605635595,
+        "mean_leapfrog": 61.4035,
+        "step_size": [
+          0.018646957279536004,
+          0.018513104857992152,
+          0.0133930203151287,
+          0.017835269627019857
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "cover_logsig": [
+        false
+      ]
+    },
+    {
+      "run": 11,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.5202096179916285,
+        "min_bulk_ess": 7.184800793131843,
+        "frac_theta_beyond_3": 0.0037256944444444442
+      },
+      "info": {
+        "divergences": 1,
+        "divergence_frac": 0.000125,
+        "mean_accept": 0.9495383184640673,
+        "mean_leapfrog": 63.3345,
+        "step_size": [
+          0.013656836724348018,
+          0.014639230273472775,
+          0.01728937625994399,
+          0.026782461804612318
+        ]
+      },
+      "cover_mu": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 12,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.5346526326106156,
+        "min_bulk_ess": 7.1499443694094404,
+        "frac_theta_beyond_3": 0.004111111111111111
+      },
+      "info": {
+        "divergences": 0,
+        "divergence_frac": 0.0,
+        "mean_accept": 0.9465297427810732,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.010551792115132701,
+          0.0081210060646422,
+          0.012144633052623258,
+          0.013207305153831565
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 13,
+      "converged": true,
+      "diag": {
+        "max_rhat": 1.0037803817462647,
+        "min_bulk_ess": 1121.8355679376255,
+        "frac_theta_beyond_3": 0.0017048611111111112
+      },
+      "info": {
+        "divergences": 5,
+        "divergence_frac": 0.000625,
+        "mean_accept": 0.9430580788202401,
+        "mean_leapfrog": 61.3425,
+        "step_size": [
+          0.015455960524223312,
+          0.020050000954360426,
+          0.021869806095173933,
+          0.01757689902338193
+        ]
+      },
+      "cover_mu": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 14,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0312225045439405,
+        "min_bulk_ess": 202.92489636180534,
+        "frac_theta_beyond_3": 0.001236111111111111
+      },
+      "info": {
+        "divergences": 10,
+        "divergence_frac": 0.00125,
+        "mean_accept": 0.9248514387869601,
+        "mean_leapfrog": 61.9275,
+        "step_size": [
+          0.020632728471033653,
+          0.013978147730286465,
+          0.016754017603713558,
+          0.016982309910370853
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 15,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.5310366111529454,
+        "min_bulk_ess": 7.248887984737144,
+        "frac_theta_beyond_3": 0.004097222222222223
+      },
+      "info": {
+        "divergences": 2,
+        "divergence_frac": 0.00025,
+        "mean_accept": 0.9352645463796668,
+        "mean_leapfrog": 63.839,
+        "step_size": [
+          0.013920971092153763,
+          0.010321374396607476,
+          0.012990574768346952,
+          0.015184224939241332
+        ]
+      },
+      "cover_mu": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 16,
+      "converged": false,
+      "diag": {
+        "max_rhat": 2.264645925219592,
+        "min_bulk_ess": 5.066003470180236,
+        "frac_theta_beyond_3": 0.026444444444444444
+      },
+      "info": {
+        "divergences": 1,
+        "divergence_frac": 0.000125,
+        "mean_accept": 0.9189857712624288,
+        "mean_leapfrog": 64.0,
+        "step_size": [
+          0.002750135636002962,
+          0.00807996103356498,
+          0.006712810367045738,
+          0.005389116788879342
+        ]
+      },
+      "cover_mu": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 17,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0137472603305697,
+        "min_bulk_ess": 472.77932881102123,
+        "frac_theta_beyond_3": 0.002375
+      },
+      "info": {
+        "divergences": 5,
+        "divergence_frac": 0.000625,
+        "mean_accept": 0.9345708475864888,
+        "mean_leapfrog": 62.2195,
+        "step_size": [
+          0.016555415314259067,
+          0.01696783929374158,
+          0.01540971624663515,
+          0.019346210697068694
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 18,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.5369492207056397,
+        "min_bulk_ess": 7.082858961680124,
+        "frac_theta_beyond_3": 0.0058090277777777775
+      },
+      "info": {
+        "divergences": 0,
+        "divergence_frac": 0.0,
+        "mean_accept": 0.9557016192062167,
+        "mean_leapfrog": 62.3185,
+        "step_size": [
+          0.016327970562438777,
+          0.005092332544906466,
+          0.01690302045314138,
+          0.01947746600884901
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    },
+    {
+      "run": 19,
+      "converged": false,
+      "diag": {
+        "max_rhat": 1.0114508007365426,
+        "min_bulk_ess": 297.0833622147,
+        "frac_theta_beyond_3": 0.0030694444444444445
+      },
+      "info": {
+        "divergences": 0,
+        "divergence_frac": 0.0,
+        "mean_accept": 0.9310661725309001,
+        "mean_leapfrog": 60.285,
+        "step_size": [
+          0.023294408416085818,
+          0.015749836190145004,
+          0.018999618231707392,
+          0.020195787440740985
+        ]
+      },
+      "cover_mu": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "cover_logtau": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "cover_logsig": [
+        true
+      ]
+    }
+  ]
+}
