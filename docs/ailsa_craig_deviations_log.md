@@ -116,6 +116,26 @@ within 25 %; kclim_ref x1.14, 21/24 above, 18/24 within 25 %; Vmax x1.10, 21/24 
 identifiable and is reported only as a derived value given kdiff; every shared parameter is biased upward by
 roughly 10-36 % at the real design.
 
+## Identifiability, 4-lab primary fit (added 2026-12-07 from saved outputs; nothing re-run)
+
+Fit `qss_k15_lw_x4` (9 series, 4 labs, kdiff fixed at 15 d-1 at 25 C). Sources:
+`results/ailsa_craig_fit/profile_qss_k15_lw_x4_summary.csv`, `identifiability_qss_k15_lw_x4_collinearity*.csv`,
+`bootstrap_qss_k15_lw_x4_summary.csv`, `synthetic_recovery_x4_v3_summary.csv`.
+- **Km_clim: not identifiable**, as in the 5-lab fit: the profile has no lower 95 % limit (upper 2.1e-3); recovery
+  x1.36, 24/24 above truth, 6/24 within 25 %.
+- **Vmax: weakly identified**: profile 0.065-1.20 mol m-3 (about 20-fold, upper end near the bound); recovery x1.10.
+- **kclim_ref: identified within a factor of about 2-4**: profile 0.118-0.498 d-1; recovery x1.14.
+- **Collinearity** (index above about 10-15 signals trouble): shared kinetics alone 16.9 for all three, 15.5 for
+  Vmax + Km_clim; with the lab scales 911 for Vmax + kclim_ref + Km_clim and 905 for Vmax + Km_clim, but only
+  about 1.5 for any single shared parameter with the scales. So the problem is the Vmax-Km_clim trade-off together
+  with lab amplitude, not any one parameter. theta = kdiff Km/Vmax (25 C) is the combination the data constrain
+  best (bootstrap 0.069-0.185; recovery x1.25).
+- Decision unchanged: report Vmax, kclim_ref and Km_clim only as conditional on the fixed transferred terms, and
+  report theta and kclim at 25 C as the constrained quantities. A reparameterisation into curve features (time to
+  peak, peak height, width, take-off threshold) and a structural identifiability check are still open (research-
+  grade report task (a)7); the Sobol analysis (12-07) shows the fixed kdiff controls whether the model takes off
+  at all, which is why kdiff could not be freed.
+
 ## Extension parameters at bounds in the screened LOLO folds (critique B-F6)
 
 | Extension | Parameter | Folds at or near a bound | Meaning |
