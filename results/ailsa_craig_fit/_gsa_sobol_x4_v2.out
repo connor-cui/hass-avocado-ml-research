@@ -1,0 +1,58 @@
+fit qss_k15_lw_x4: shared={'Vmax': 0.11540657827914821, 'kclim_ref': 0.21205546490195623, 'Km_clim': 0.0005791912782048908, 'kdiff_ref': 9.951453295824564, 'Ea_clim': 59000.0}; f0 median=0.17238 of [0.2321, 0.1687, 0.187, 0.1898, 0.1171, 0.1442, 0.1538, 0.1724, 0.3922]
+v2: median gap=0.2470 of [0.502, 0.104, 0.229, 0.247, 0.053, 0.292, 0.367, 0.13, 1.26] (floor 0.05)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\scipy\stats\_resampling.py:147: RuntimeWarning: invalid value encountered in divide
+  a_hat = 1/6 * sum(nums) / sum(dens)**(3/2)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\scipy\_lib\_util.py:440: DegenerateDataWarning: The BCa confidence interval cannot be calculated. This problem is known to occur when the distribution is degenerate or the statistic is np.min.
+  return fun(*args, **kwargs)
+n=1024, model runs=7168, 175.4 s; status counts {'peaked': 6146, 'no_threshold': 979, 'no_takeoff': 43}
+share no threshold: 0.1366; share no take-off: 0.0060; share rising at 30 d: 0.0000
+              qoi  logged_spec     input  first_order  first_lo95  first_hi95  total_order  total_lo95  total_hi95                                                        ci_note
+   time_to_peak_d         True   Ea_clim        0.027       0.008       0.056        0.131       0.099       0.182                                                               
+   time_to_peak_d         True   Ea_diff       -0.001      -0.020       0.023        0.059       0.035       0.092                                                               
+   time_to_peak_d         True kdiff_25C        0.429       0.337       0.520        0.706       0.641       0.773                                                               
+   time_to_peak_d         True phi0_mult        0.000         NaN         NaN        0.000         NaN         NaN CI undefined: index (near) constant across bootstrap resamples
+   time_to_peak_d         True    temp_c        0.297       0.236       0.366        0.556       0.481       0.642                                                               
+      peak_efflux         True   Ea_clim        0.010      -0.004       0.023        0.024       0.021       0.028                                                               
+      peak_efflux         True   Ea_diff        0.002      -0.002       0.005        0.002       0.001       0.002                                                               
+      peak_efflux         True kdiff_25C        0.559       0.498       0.622        0.608       0.555       0.661                                                               
+      peak_efflux         True phi0_mult        0.000         NaN         NaN        0.000         NaN         NaN CI undefined: index (near) constant across bootstrap resamples
+      peak_efflux         True    temp_c        0.368       0.315       0.427        0.421       0.384       0.462                                                               
+      takeoff_day         True   Ea_clim        0.020       0.003       0.052        0.149       0.108       0.208                                                               
+      takeoff_day         True   Ea_diff        0.002      -0.022       0.029        0.074       0.046       0.113                                                               
+      takeoff_day         True kdiff_25C        0.520       0.423       0.621        0.904       0.822       0.982                                                               
+      takeoff_day         True phi0_mult        0.000         NaN         NaN        0.000         NaN         NaN CI undefined: index (near) constant across bootstrap resamples
+      takeoff_day         True    temp_c        0.118       0.063       0.182        0.475       0.402       0.559                                                               
+log10_peak_efflux        False   Ea_clim        0.013      -0.012       0.046        0.174       0.128       0.237                                                               
+log10_peak_efflux        False   Ea_diff       -0.004      -0.027       0.017        0.074       0.046       0.112                                                               
+log10_peak_efflux        False kdiff_25C        0.520       0.424       0.621        0.923       0.834       1.007                                                               
+log10_peak_efflux        False phi0_mult        0.000         NaN         NaN        0.000         NaN         NaN CI undefined: index (near) constant across bootstrap resamples
+log10_peak_efflux        False    temp_c        0.103       0.043       0.168        0.465       0.385       0.545                                                               
+         took_off        False   Ea_clim        0.018       0.002       0.053        0.143       0.104       0.200                                                               
+         took_off        False   Ea_diff        0.001      -0.023       0.028        0.072       0.044       0.109                                                               
+         took_off        False kdiff_25C        0.550       0.450       0.646        0.924       0.840       1.006                                                               
+         took_off        False phi0_mult        0.000         NaN         NaN        0.000         NaN         NaN CI undefined: index (near) constant across bootstrap resamples
+         took_off        False    temp_c        0.096       0.040       0.159        0.446       0.377       0.525                                                               
+ baseline_temp_c     input  setting   value  time_to_peak_d  peak_efflux  takeoff_day  log10_peak_efflux  took_off       status  d_time_to_peak_d  d_peak_efflux  d_takeoff_day
+            20.0  baseline baseline     NaN            8.87       6.9646         1.62             0.8429       1.0       peaked               NaN            NaN            NaN
+            20.0   Ea_clim      low 40000.0            7.82       9.0026         1.55             0.9544       1.0       peaked             -1.05         2.0380          -0.07
+            20.0   Ea_clim     high 80000.0           10.29       5.0008         1.70             0.6990       1.0       peaked              1.42        -1.9638           0.08
+            20.0   Ea_diff      low 10000.0            8.87       6.4771         1.55             0.8114       1.0       peaked              0.00        -0.4875          -0.07
+            20.0   Ea_diff     high 30000.0            8.89       7.5207         1.70             0.8763       1.0       peaked              0.02         0.5561           0.08
+            20.0 kdiff_25C      low     5.0           10.37      12.0159         3.32             1.0798       1.0       peaked              1.50         5.0514           1.70
+            20.0 kdiff_25C     high    40.0           30.00       0.0000        30.00          -300.0000       0.0 no_threshold             21.13        -6.9646          28.38
+            20.0 phi0_mult      low     0.1            8.87       6.9646         1.62             0.8429       1.0       peaked              0.00         0.0000           0.00
+            20.0 phi0_mult     high    10.0            8.87       6.9646         1.62             0.8429       1.0       peaked              0.00         0.0000           0.00
+            20.0    temp_c      low    15.0           13.82       2.8736         2.07             0.4584       1.0       peaked              4.95        -4.0910           0.45
+            20.0    temp_c     high    27.0            5.20      16.9050         1.19             1.2280       1.0       peaked             -3.67         9.9404          -0.43
+            25.0  baseline baseline     NaN            6.01      13.4302         1.29             1.1281       1.0       peaked               NaN            NaN            NaN
+            25.0   Ea_clim      low 40000.0            6.01      13.4302         1.29             1.1281       1.0       peaked              0.00         0.0000           0.00
+            25.0   Ea_clim     high 80000.0            6.01      13.4302         1.29             1.1281       1.0       peaked              0.00         0.0000           0.00
+            25.0   Ea_diff      low 10000.0            6.01      13.4302         1.29             1.1281       1.0       peaked              0.00         0.0000           0.00
+            25.0   Ea_diff     high 30000.0            6.01      13.4302         1.29             1.1281       1.0       peaked              0.00         0.0000           0.00
+            25.0 kdiff_25C      low     5.0            7.34      19.2241         2.62             1.2838       1.0       peaked              1.33         5.7939           1.33
+            25.0 kdiff_25C     high    40.0           30.00       0.0000        30.00          -300.0000       0.0 no_threshold             23.99       -13.4302          28.71
+            25.0 phi0_mult      low     0.1            6.01      13.4302         1.29             1.1281       1.0       peaked              0.00         0.0000           0.00
+            25.0 phi0_mult     high    10.0            6.01      13.4302         1.29             1.1281       1.0       peaked              0.00         0.0000           0.00
+            25.0    temp_c      low    15.0           13.82       2.8736         2.07             0.4584       1.0       peaked              7.81       -10.5566           0.78
+            25.0    temp_c     high    27.0            5.20      16.9050         1.19             1.2280       1.0       peaked             -0.81         3.4749          -0.10
+wrote gsa_sobol_x4_v2_indices.csv, _oat.csv, .png

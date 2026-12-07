@@ -34,6 +34,15 @@ temperatures; judgment call, temperature is not a fitted parameter).
 
 Outputs: results/ailsa_craig_fit/gsa_sobol_x4_indices.csv, gsa_sobol_x4_oat.csv, gsa_sobol_x4.png.
 Run: python -I model/ailsa_craig/gsa_sobol.py [--n-exp 10]   (AC_DEV_SET defaults to screened_x4_20261205)
+
+v2 (2026-12-07, repair after the double critique, logged before running; run with --v2; outputs *_v2_*):
+  * f0 from the median fitted gap above the take-off threshold at each draw's temperature,
+    f0 = expit(logit f*(T) + max(gap, 0.05)) as in evaluate_ac.cold_f0 (critique G1); a draw that has no
+    threshold (the loop can never start at that temperature) is counted as "no_threshold".
+  * kclim anchored at 25 C like kdiff: kclim at 25 C held at the fit's value, kclim_ref recomputed for each
+    Ea_clim draw (G2).
+  * take-off day = first day efflux exceeds day-0 + 10 % of (peak - day-0) (G4).
+  * Reading: all other fitted parameters stay at the kdiff = 15 fit, so indices describe the fixed fit (G3).
 """
 from __future__ import annotations
 
@@ -75,10 +84,40 @@ QLAB = {"time_to_peak_d": "Time to peak (d)", "peak_efflux": "Peak efflux (uL/kg
         "takeoff_day": "Take-off day (d)"}
 
 
+V2 = "--v2" in sys.argv
+GAP_FLOOR = 0.05
+
+
 def load_fit():
     prob, x = E.prob_from_fit(TAG)
     shared, f0, _ = prob.unpack(x)
     return shared, float(np.median(f0)), f0
+
+
+def load_gap():
+    """Median fitted gap (logit f0 - logit f*(T)) over the development series of the primary fit (v2)."""
+    prob, x = E.prob_from_fit(TAG)
+    shared, f0, _ = prob.unpack(x)
+    gaps = [E.gap_of(prob, shared, s["temp"], f0[i]) for i, s in enumerate(prob.series)]
+    return float(np.median(gaps)), gaps
+
+
+def f0_v2(shared, gap, ea_clim, ea_diff, kd25, temp_c):
+    """v2 starting state: fixed gap above this draw's take-off threshold (nan if no threshold exists)."""
+    tk = temp_c + 273.15
+    kdiff_t = S.arrhenius(kdiff_ref_from_25c(kd25, ea_diff), ea_diff, tk)
+    kclim_t = S.arrhenius(kclim_ref_from_25c(shared, ea_clim), ea_clim, tk)
+    fs = S.take_off_threshold(shared["Vmax"], kdiff_t, kclim_t, shared["Km_clim"])
+    if not np.isfinite(fs):
+        return float("nan")
+    lf = np.log(fs / (1 - fs)) + max(gap, GAP_FLOOR)
+    return float(1.0 / (1.0 + np.exp(-lf)))
+
+
+def kclim_ref_from_25c(shared, ea_clim):
+    """v2: kclim_ref at 283 K that keeps the fit's kclim at 25 C for this draw's Ea_clim."""
+    k25 = S.arrhenius(shared["kclim_ref"], S.EA_CLIM, 298.15)
+    return k25 / S.arrhenius(1.0, ea_clim, 298.15)
 
 
 def kdiff_ref_from_25c(kd25, ea_diff):
@@ -88,7 +127,14 @@ def kdiff_ref_from_25c(kd25, ea_diff):
 
 def qois(shared, f0, ea_clim, ea_diff, kd25, phi0_mult, temp_c):
     """Returns (time to peak, peak, take-off day, log10 peak, took_off 0/1, status)."""
-    y = S.simulate_efflux(GRID, shared["Vmax"], kdiff_ref_from_25c(kd25, ea_diff), shared["kclim_ref"],
+    if V2:
+        f0 = f0_v2(shared, f0, ea_clim, ea_diff, kd25, temp_c)      # here the f0 argument carries the gap
+        kc_ref = kclim_ref_from_25c(shared, ea_clim)
+        if not np.isfinite(f0):
+            return T_CAP, 0.0, T_CAP, np.log10(1e-300), 0.0, "no_threshold"
+    else:
+        kc_ref = shared["kclim_ref"]
+    y = S.simulate_efflux(GRID, shared["Vmax"], kdiff_ref_from_25c(kd25, ea_diff), kc_ref,
                           shared["Km_clim"], f0, temp_c, phi0=S.PHI0_NMOL * phi0_mult, ea_diff=ea_diff,
                           ea_clim=ea_clim, c0_mode="qss")
     i = int(np.argmax(y))
@@ -96,7 +142,7 @@ def qois(shared, f0, ea_clim, ea_diff, kd25, phi0_mult, temp_c):
     if i == 0:                                  # only declines: no climacteric peak within 30 d
         return T_CAP, peak, T_CAP, np.log10(max(peak, 1e-300)), 0.0, "no_takeoff"
     tp = float(GRID[i])
-    above = np.nonzero(y > 0.1 * peak)[0]
+    above = np.nonzero(y > (y[0] + 0.1 * (peak - y[0])) if V2 else y > 0.1 * peak)[0]
     to = float(GRID[above[0]])
     status = "rising_at_30d" if i == GRID.size - 1 else "peaked"
     return tp, peak, to, np.log10(peak), 1.0, status
@@ -190,7 +236,7 @@ def figure(tab, path):
             ax.spines[s].set_visible(False)
     axes[0].set_ylabel("Sobol index")
     axes[0].legend(frameon=False, fontsize=8.5)
-    fig.suptitle("Ailsa Craig model: global sensitivity of the simulated efflux curve (development only, "
+    fig.suptitle(("v2: " if V2 else "v1: ") + "Ailsa Craig model: global sensitivity of the simulated efflux curve (development only, "
                  "no data scored; bars = 95 % bootstrap CI)", fontsize=9.5)
     fig.tight_layout()
     fig.savefig(path, dpi=150)
@@ -201,17 +247,22 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--n-exp", type=int, default=10)
     ap.add_argument("--probe", action="store_true", help="runtime check only; writes nothing")
+    ap.add_argument("--v2", action="store_true", help="repaired design (see docstring)")
     a = ap.parse_args()
     n = 2 ** a.n_exp
     shared, f0, f0_all = load_fit()
     print(f"fit {TAG}: shared={shared}; f0 median={f0:.5f} of {np.round(f0_all, 4).tolist()}")
+    if V2:
+        f0, gaps = load_gap()                    # v2: the "f0" slot carries the median gap
+        print(f"v2: median gap={f0:.4f} of {np.round(gaps, 3).tolist()} (floor {GAP_FLOOR})")
     t0 = time.time()
     res, boot, draws = run_sobol(shared, f0, n)
     secs = time.time() - t0
     tab = indices_table(res, boot, n)
     counts = draws.status.value_counts().to_dict()
     print(f"n={n}, model runs={len(draws)}, {secs:.1f} s; status counts {counts}")
-    print(f"share no take-off: {(draws.status == 'no_takeoff').mean():.4f}; "
+    print(f"share no threshold: {(draws.status == 'no_threshold').mean():.4f}; "
+          f"share no take-off: {(draws.status == 'no_takeoff').mean():.4f}; "
           f"share rising at 30 d: {(draws.status == 'rising_at_30d').mean():.4f}")
     pd.set_option("display.width", 200)
     print(tab.drop(columns=["n_base", "n_model_runs", "seed"]).round(3).to_string(index=False))
@@ -220,13 +271,16 @@ def main():
     oat = oat_table(shared, f0)
     print(oat.round(4).to_string(index=False))
     tab["share_no_takeoff"] = (draws.status == "no_takeoff").mean()
+    tab["share_no_threshold"] = (draws.status == "no_threshold").mean()
+    tab["version"] = "v2 (gap fixed, kclim anchored at 25 C, take-off above day-0)" if V2 else "v1 (as first logged)"
     tab["share_rising_at_30d"] = (draws.status == "rising_at_30d").mean()
     tab["f0_median"] = f0
     tab["runtime_s"] = round(secs, 1)
-    tab.to_csv(OUT / "gsa_sobol_x4_indices.csv", index=False)
-    oat.to_csv(OUT / "gsa_sobol_x4_oat.csv", index=False)
-    figure(tab, OUT / "gsa_sobol_x4.png")
-    print("wrote gsa_sobol_x4_indices.csv, gsa_sobol_x4_oat.csv, gsa_sobol_x4.png")
+    v = "_v2" if V2 else ""
+    tab.to_csv(OUT / f"gsa_sobol_x4{v}_indices.csv", index=False)
+    oat.to_csv(OUT / f"gsa_sobol_x4{v}_oat.csv", index=False)
+    figure(tab, OUT / f"gsa_sobol_x4{v}.png")
+    print(f"wrote gsa_sobol_x4{v}_indices.csv, _oat.csv, .png")
 
 
 if __name__ == "__main__":
