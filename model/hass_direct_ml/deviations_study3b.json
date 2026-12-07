@@ -1,0 +1,12 @@
+{
+  "study": "3b",
+  "date": "2026-12-07",
+  "written_after": "the sampler validation result (04ea2bb) and two independent reviews (results_study3b/review_A.md, review_B.md). None of these changes the verdict.",
+  "deviations": [
+    {"id": 1, "what": "Emulator v1 failed the preregistered accuracy rule ('Kill if it fails'); amendment 1 (hashed 06b09d0 before training) allowed one larger emulator, which passed. This REVERSED a preregistered kill and is disclosed as such."},
+    {"id": 2, "what": "Synthetic truths in validation were clipped at published +/-3 (study3b.py _val_one, np.clip) instead of drawn from the barrier-truncated model. 0-5 clipped values per run; the only converged run had the most clipping, so it does not explain the failure."},
+    {"id": 3, "what": "The protocol's re-run-once rule (3,000/4,000 iterations) was not applied to failed validation runs. The protocol is ambiguous (the rule sits under 'required per fold'). Even if every near-miss run passed on a re-run, at most about 10-11 of 20 would converge (18 needed)."},
+    {"id": 4, "what": "Not a code change but a property of the sampler as written: the 64-step trajectory cap bound in nearly every iteration (mean 60-64 steps), so the preregistered jittered integration time 0.75-2.25 was not realised (about 0.15-1.5); trajectory length used the median step size across chains; acceptance 0.91-0.96 against target 0.8."}
+  ],
+  "author": "Claude (AI); to be reviewed by the student."
+}
