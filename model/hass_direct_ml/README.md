@@ -385,6 +385,42 @@ AI-written (Claude).
     forecaster says nothing yet about mechanism versus ML, because its posterior is both mismatched and unconverged.
   - This is post hoc, with 10 barrels from one study.
 
+## Study 3b: consistent emulator + validated HMC for the hierarchical forecaster (6-7 Dec 2026, STOPPED at its gate)
+
+Preregistered in `protocol_study3b.json` (sha256 77b17aaa..., commit `8a18f66`) before any Study 3b simulation,
+training or sampling. It is post hoc with respect to the barrel data. Aim: make Study 3's hierarchical forecaster
+consistent (an emulator trained on the Eq. 14 mass balance, so no measured outlet gas is used) and converged
+(a hand-written adaptive HMC that must first pass a validation on simulated data).
+
+**Verdict: FAILED at the sampler-validation gate. No real barrel was analysed, so Study 3b gives no answer to
+either primary question.**
+
+- **Emulator.** v1 failed its accuracy rule (realistic-curve RMSE 0.0631 > 0.05; `results_study3b/emulator.json`).
+  Amendment 1 (`protocol_study3b_amendment_1.json`, hashed `06b09d0` before training) allowed exactly one larger
+  emulator, judged on simulations only. v2 passed (0.0168). **Deviation:** this reversed a preregistered kill.
+- **Sampler validation.** 20 synthetic data sets drawn from the model at fold 0's designs. **1 of 20** met the
+  convergence rule (R-hat < 1.01, bulk ESS >= 400, divergences < 1%); 18 were required
+  (`results_study3b/sampler_validation.json`). Every failure fails on R-hat; divergences never exceeded 0.65%.
+  - 8 runs were near misses (R-hat 1.010-1.031).
+  - 5 runs had one chain fully separated from the other three (R-hat about 1.53, ESS about 7).
+  - The worst runs (R-hat up to 2.46, ESS 5) had the smallest step sizes and pressed against the +/-3 barrier.
+  - The 64-step trajectory cap was hit in almost every iteration, so the planned jittered integration time was
+    never realised.
+- **Coverage** fell inside its bands (mu 0.84 = 67/80; log tau/log sigma 0.90 = 90/100), but it is **not**
+  evidence of calibration: 19 of 20 runs were unconverged, and a sampler that returned the prior would also cover.
+- **Gate.** `study3b.py lobo` refused to run ("sampler validation failed: kill (protocol)").
+- **Reviews.** Two independent reviews (`results_study3b/review_A.md`, `review_B.md`) found no bug in the HMC, the
+  log density or the diagnostics. Review A tested the diagnostics on known chains, and the "one chain apart"
+  signature matches the real runs. Four deviations, none verdict-changing, are logged in `deviations_study3b.json`:
+  the reversed emulator kill, clipped synthetic truths, the unapplied re-run clause (it could add at most about
+  10 runs), and the binding step cap.
+
+**What this means.** This model, sampled by this diagonal-metric HMC with a 64-step cap, does not reliably converge
+even on its own simulated data. It says nothing about whether hierarchical pooling helps forecasting, and it does
+not show that hierarchical Bayes is infeasible here, because no mature sampler (NUTS with a deeper tree, or a dense
+metric) was tried. Study 3's hierarchical result stays invalid (leaky and unconverged). Any further attempt must be
+a new, separately preregistered study, and Study 3b stays FAILED whatever it finds.
+
 ## Study 3i: leak-free leave-one-barrel-out forecasts (6 Dec 2026, post hoc on the data)
 
 AI-written (Claude).
@@ -485,6 +521,8 @@ AI-written (Claude).
 
 ## Bottom line
 
+- **Study 3b (7 Dec, FAILED at its gate).** The consistent hierarchical forecaster could not be validated: only 1 of 20
+  synthetic runs converged with the hand-written HMC, so no real barrel was analysed and the pooling question stays open.
 - **Study 3m (6 Dec).** With the paper's Eq. 14 barrel mass balance, consistent mechanistic forecasters (refit +
   conformal 4.55) reach parity with a conformal GP (4.36) but do not beat it. The hierarchical forecaster stays
   mismatched and unconverged.
@@ -512,10 +550,11 @@ AI-written (Claude).
   - **That real test was then run (Study 2c, not met).** Applied frozen to Eaks 1983, the design-conditioned
     version missed the exact posterior by about 1.3 on log kdiff_ref on both series with an adequate reference.
     Simulation calibration did not transfer to a new lab and assay.
-- **Hierarchical pooling (Study 3) did not help.**
+- **Hierarchical pooling is still untested.** Study 3 appeared not to help, but its sampler never converged and its
+  emulator used measured outlet gas; the repair (Study 3b) failed its own sampler validation.
 
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3b `simbank_3b.py`, `study3b.py` (+ `protocol_study3b*.json`, `prerun_hashes_study3b*.json`, `deviations_study3b.json`, `results_study3b/`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
 `results_study*/` hold the outputs, and `*.log` hold the run logs.

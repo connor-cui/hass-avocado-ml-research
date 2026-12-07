@@ -45,6 +45,9 @@ This is the one-page entry point. Every analysis below was planned in advance, v
      - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
      - A post-hoc recheck with importance sampling confirmed the MCMC reference on 2 wk 0 °C and found no mode the sampler had missed. The network's error there (1.26) is real.
      - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
+   - **Study 3b (7 Dec, failed at its gate).** A consistent emulator passed (after one disclosed amendment), but the hand-written HMC converged on only 1 of 20 simulated data sets (18 needed).
+     - Under the protocol no real barrel was analysed, so whether hierarchical pooling helps is still open.
+     - Two independent reviews found no code bug; the failure is computational (a 64-step trajectory cap, separated chains).
    - **Study 3m (6 Dec).** The paper's own barrel mass balance (Eq. 14) was added so mechanistic forecasts make their own barrel gas.
      - Consistently trained mechanistic forecasters then reach parity with a conformal GP: 4.55 vs 4.36 on the 90% interval score, with no difference shown.
      - They do not beat it.

@@ -24,7 +24,8 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 - The protocol was hashed at `8a18f66`, and the bank is built (117,332 runs).
 - Emulator v1 FAILED its simulation-only accuracy rule (0.063 > 0.05) at `7f4a8e1`. Amendment 1 (`06b09d0`) allowed one larger emulator; v2 PASSED (0.017, `3d4e8e7`).
 - The sampler validation FAILED: 1 of 20 synthetic runs met R-hat < 1.01 and ESS >= 400 (>= 18 needed). Commit `04ea2bb`.
-- The gate stopped LOBO, so no real barrel was sampled. Two independent reviews of the kill are running; the write-up follows.
+- The gate stopped LOBO, so no real barrel was sampled. Two independent reviews (`results_study3b/review_A.md`, `review_B.md`) found no bug; four non-verdict-changing deviations are logged in `deviations_study3b.json`. Written up in README and SUMMARY.
+- Possible next step (not started; needs the student's go-ahead): a separately preregistered Study 3c with a stronger sampler (deeper trajectories or NUTS, dense metric), truncated synthetic truths and saved per-chain diagnostics. Study 3b stays FAILED regardless.
 
 Next candidates:
 - **(a)** done as Study 3m.
