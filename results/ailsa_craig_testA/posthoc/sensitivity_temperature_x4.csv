@@ -1,0 +1,157 @@
+Set,Temperature (C),Task,Comparison,Cluster,Diff (Gwanpua - comparator),Registered direction kept
+4-lab (primary),19.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2369395667104761,True
+4-lab (primary),19.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.2500453235179101,True
+4-lab (primary),19.0,warm,Gwanpua v2 vs Naive,BTI network,-0.9002474616681744,True
+4-lab (primary),19.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.3032603819727342,True
+4-lab (primary),19.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.01936144530504047,True
+4-lab (primary),19.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.29987457861302014,True
+4-lab (primary),19.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.29976888716972416,True
+4-lab (primary),19.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.3978057513778258,True
+4-lab (primary),19.0,cold,Gwanpua v2 vs Naive,BTI network,-0.29313776280152004,True
+4-lab (primary),19.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.3328229092503904,True
+4-lab (primary),19.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.22415828295165008,True
+4-lab (primary),19.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3040163072784696,True
+4-lab (primary),19.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.1924476051936591,True
+4-lab (primary),19.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.2306817680955573,True
+4-lab (primary),19.5,warm,Gwanpua v2 vs Naive,BTI network,-0.9628605746120099,True
+4-lab (primary),19.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.32483386538400016,True
+4-lab (primary),19.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,-0.03310085084748371,False
+4-lab (primary),19.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.27301204145962377,True
+4-lab (primary),19.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3303239912845142,True
+4-lab (primary),19.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4356122134325714,True
+4-lab (primary),19.5,cold,Gwanpua v2 vs Naive,BTI network,-0.31969105136401843,True
+4-lab (primary),19.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.3811688468153338,True
+4-lab (primary),19.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.24456794127510129,True
+4-lab (primary),19.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3305902070804958,True
+4-lab (primary),20.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.20062718430593462,True
+4-lab (primary),20.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.2141181837543248,True
+4-lab (primary),20.0,warm,Gwanpua v2 vs Naive,BTI network,-0.9733362445338439,True
+4-lab (primary),20.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.3516967612354883,True
+4-lab (primary),20.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,-0.033315516162476966,False
+4-lab (primary),20.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.25088404710643164,True
+4-lab (primary),20.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.361614878800703,True
+4-lab (primary),20.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.47416587181942477,True
+4-lab (primary),20.0,cold,Gwanpua v2 vs Naive,BTI network,-0.34649721860393823,True
+4-lab (primary),20.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.43046870525046893,True
+4-lab (primary),20.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.26548118818387256,True
+4-lab (primary),20.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.35752993947455675,True
+4-lab (primary),20.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.24833234621589384,True
+4-lab (primary),20.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.19977938101404924,True
+4-lab (primary),20.5,warm,Gwanpua v2 vs Naive,BTI network,-0.9448981807135252,True
+4-lab (primary),20.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.38331103122244803,True
+4-lab (primary),20.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.00560729350301814,True
+4-lab (primary),20.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.23285743595675712,True
+4-lab (primary),20.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.38944369271816914,True
+4-lab (primary),20.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5131563437423646,True
+4-lab (primary),20.5,cold,Gwanpua v2 vs Naive,BTI network,-0.3728541884251524,True
+4-lab (primary),20.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.4781422324822385,True
+4-lab (primary),20.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.28631117530966677,True
+4-lab (primary),20.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3824586819943475,True
+4-lab (primary),21.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.30388163304353333,True
+4-lab (primary),21.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.18676156398211397,True
+4-lab (primary),21.0,warm,Gwanpua v2 vs Naive,BTI network,-0.9092541821860446,True
+4-lab (primary),21.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.4188003053711006,True
+4-lab (primary),21.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.05213877796878674,True
+4-lab (primary),21.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.2179561926857153,True
+4-lab (primary),21.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4169879680978966,True
+4-lab (primary),21.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5484202710888492,True
+4-lab (primary),21.0,cold,Gwanpua v2 vs Naive,BTI network,-0.39775503224251796,True
+4-lab (primary),21.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5200741606721664,True
+4-lab (primary),21.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.306181863835321,True
+4-lab (primary),21.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.4014995767064946,True
+4-lab (primary),21.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.36215901658267735,True
+4-lab (primary),21.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.17322340641627654,True
+4-lab (primary),21.5,warm,Gwanpua v2 vs Naive,BTI network,-0.8715913067916256,True
+4-lab (primary),21.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.45686210680640316,True
+4-lab (primary),21.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.10102238219866966,True
+4-lab (primary),21.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.20402620333029908,True
+4-lab (primary),21.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4417018971318708,True
+4-lab (primary),21.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5700511468834093,True
+4-lab (primary),21.5,cold,Gwanpua v2 vs Naive,BTI network,-0.4197703822904486,True
+4-lab (primary),21.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.550195627584241,True
+4-lab (primary),21.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.3238004126776757,True
+4-lab (primary),21.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.40884510964610427,True
+4-lab (primary),22.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.42168246930723985,True
+4-lab (primary),22.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.15640360738506298,True
+4-lab (primary),22.0,warm,Gwanpua v2 vs Naive,BTI network,-0.8335405164918958,True
+4-lab (primary),22.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.4956653200812623,True
+4-lab (primary),22.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.15028409750805194,True
+4-lab (primary),22.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.18717507109525944,True
+4-lab (primary),22.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4627254799190534,True
+4-lab (primary),22.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5707439198514399,True
+4-lab (primary),22.0,cold,Gwanpua v2 vs Naive,BTI network,-0.43698880201583606,True
+4-lab (primary),22.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5613106194042965,True
+4-lab (primary),22.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.3373839569775145,True
+4-lab (primary),22.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.39756891095679076,True
+4-lab (primary),22.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.48164225401317373,True
+4-lab (primary),22.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.13389752437687508,True
+4-lab (primary),22.5,warm,Gwanpua v2 vs Naive,BTI network,-0.7960900429114731,True
+4-lab (primary),22.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.5327612055978386,True
+4-lab (primary),22.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.19876238996241624,True
+4-lab (primary),22.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.16471611658424812,True
+4-lab (primary),22.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4769963600270258,True
+4-lab (primary),22.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5471376149271927,True
+4-lab (primary),22.5,cold,Gwanpua v2 vs Naive,BTI network,-0.44725970165567536,True
+4-lab (primary),22.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.5484770720713725,True
+4-lab (primary),22.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.3448892220874425,True
+4-lab (primary),22.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.36299578864013865,True
+4-lab (primary),23.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5413844119267488,True
+4-lab (primary),23.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.10250077949588543,True
+4-lab (primary),23.0,warm,Gwanpua v2 vs Naive,BTI network,-0.7600152119557881,True
+4-lab (primary),23.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.5650667567035277,True
+4-lab (primary),23.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.24540990170161536,True
+4-lab (primary),23.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.13344814695864038,True
+4-lab (primary),23.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4845229264461454,True
+4-lab (primary),23.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5049654872643099,True
+4-lab (primary),23.0,cold,Gwanpua v2 vs Naive,BTI network,-0.4489796549199511,True
+4-lab (primary),23.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5124559017823895,True
+4-lab (primary),23.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.3447895811764872,True
+4-lab (primary),23.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3061467143209639,True
+4-lab (primary),23.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.6003910268282586,True
+4-lab (primary),23.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.05858949990089635,True
+4-lab (primary),23.5,warm,Gwanpua v2 vs Naive,BTI network,-0.7259310414499125,True
+4-lab (primary),23.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.5890108031227642,True
+4-lab (primary),23.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.28939298782909406,True
+4-lab (primary),23.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.08974606959015452,True
+4-lab (primary),23.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4826999770012978,True
+4-lab (primary),23.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.44361266221520224,True
+4-lab (primary),23.5,cold,Gwanpua v2 vs Naive,BTI network,-0.4419407495616236,True
+4-lab (primary),23.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.4584939886124809,True
+4-lab (primary),23.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.33692006264230806,True
+4-lab (primary),23.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.23252281560662502,True
+4-lab (primary),24.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.6581207114959255,True
+4-lab (primary),24.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.00132828464591761,False
+4-lab (primary),24.0,warm,Gwanpua v2 vs Naive,BTI network,-0.6942605547755387,True
+4-lab (primary),24.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.6010343483085907,True
+4-lab (primary),24.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.32971364765428324,True
+4-lab (primary),24.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.030107374181932545,True
+4-lab (primary),24.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.47354685746000835,True
+4-lab (primary),24.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.3703557119695094,True
+4-lab (primary),24.0,cold,Gwanpua v2 vs Naive,BTI network,-0.42721707485466953,True
+4-lab (primary),24.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.3925396361550711,True
+4-lab (primary),24.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.3223658417289432,True
+4-lab (primary),24.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.14832093342462788,True
+4-lab (primary),24.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.7137855707613021,True
+4-lab (primary),24.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.07973213005167146,False
+4-lab (primary),24.5,warm,Gwanpua v2 vs Naive,BTI network,-0.665190497579891,True
+4-lab (primary),24.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.5983776609302848,True
+4-lab (primary),24.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.3646946742032309,True
+4-lab (primary),24.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.04797834158470515,False
+4-lab (primary),24.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4585669455932886,True
+4-lab (primary),24.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.29171116661577257,True
+4-lab (primary),24.5,cold,Gwanpua v2 vs Naive,BTI network,-0.40627744567481616,True
+4-lab (primary),24.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.319297574633315,True
+4-lab (primary),24.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.30258001965915104,True
+4-lab (primary),24.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.05848250684806944,True
+4-lab (primary),25.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.7504924679158953,True
+4-lab (primary),25.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.17710106582674345,False
+4-lab (primary),25.0,warm,Gwanpua v2 vs Naive,BTI network,-0.6386507295040078,True
+4-lab (primary),25.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.5798847650534082,True
+4-lab (primary),25.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.39001280178636144,True
+4-lab (primary),25.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.14506774808976508,False
+4-lab (primary),25.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4366134233666644,True
+4-lab (primary),25.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.20986016204490143,True
+4-lab (primary),25.0,cold,Gwanpua v2 vs Naive,BTI network,-0.38035138748699804,True
+4-lab (primary),25.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.24213134207365272,True
+4-lab (primary),25.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2787549279084732,True
+4-lab (primary),25.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,0.03341690263824926,False

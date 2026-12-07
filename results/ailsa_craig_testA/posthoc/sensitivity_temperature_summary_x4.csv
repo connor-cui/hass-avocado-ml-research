@@ -1,0 +1,7 @@
+Set,Task,Comparison,"Registered direction (BTI, Huazhong)",Grid temperatures where both clusters keep it,Class (pre-set),Diff range BTI,Diff range Huazhong
+4-lab (primary),warm,Gwanpua v2 vs Template (CV prior strength),Gwanpua higher / Gwanpua lower,10/13,conditional,0.192 to 0.750,-0.250 to 0.177
+4-lab (primary),warm,Gwanpua v2 vs Naive,Gwanpua lower / Gwanpua lower,13/13,robust,-0.973 to -0.639,-0.601 to -0.303
+4-lab (primary),warm,Gwanpua v2 vs Template (hand-set prior),Gwanpua higher / Gwanpua lower,9/13,conditional,-0.033 to 0.390,-0.300 to 0.145
+4-lab (primary),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Gwanpua lower / Gwanpua lower,13/13,robust,-0.485 to -0.300,-0.571 to -0.210
+4-lab (primary),cold,Gwanpua v2 vs Naive,Gwanpua lower / Gwanpua lower,13/13,robust,-0.449 to -0.293,-0.561 to -0.242
+4-lab (primary),cold,Gwanpua v2 vs Mean curve (h=2 d),Gwanpua lower / Gwanpua lower,12/13,conditional,-0.345 to -0.224,-0.409 to 0.033

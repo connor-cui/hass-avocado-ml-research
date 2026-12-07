@@ -1,0 +1,37 @@
+Set,Task,Comparison,Cluster,Noise multiple k (x sd_dig),Draws,Share keeping registered direction
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,0,1,1.0
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,0,1,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,BTI network,0,1,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,Huazhong,0,1,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,0,1,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,0,1,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0,1,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0,1,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,BTI network,0,1,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,Huazhong,0,1,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0,1,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0,1,1.0
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,1,200,1.0
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,1,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,BTI network,1,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,Huazhong,1,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,1,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,1,200,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),BTI network,1,50,0.76
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,1,50,0.98
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,BTI network,1,50,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,Huazhong,1,50,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),BTI network,1,50,0.42
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,1,50,0.74
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,2,200,1.0
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,2,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,BTI network,2,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,Huazhong,2,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,2,200,1.0
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,2,200,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),BTI network,2,50,0.58
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,2,50,0.7
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,BTI network,2,50,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,Huazhong,2,50,1.0
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),BTI network,2,50,0.44
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,2,50,0.68
