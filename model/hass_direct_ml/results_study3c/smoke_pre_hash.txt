@@ -42,3 +42,9 @@ it 350 depth 8 n 383 eps 0.04612 acc 0.99
 it 375 depth 7 n 127 eps 0.04612 acc 0.96
 it 400 depth 6 n 127 eps 0.04612 acc 0.91
 centred time 1285 s leap 679.0 acc 0.82 eps 0.0461176542927353 maxdepth 0.5625 div 0
+
+## ERRATUM (7 Dec 2026, found by the research-grade review's report writer)
+A progress-print patch had moved `lps.append` / `infos.append` inside the S3C_PROGRESS block in study3c.nuts_chain,
+so the summary lines above ("time ... leap ... maxdepth ... div") averaged only the every-25th-iteration checkpoints
+(warm-up and sampling mixed), and in non-progress runs divergences would always have counted 0. The per-checkpoint
+"it ..." lines are correct. Fixed in study3c.py before any hashed Study 3c run.

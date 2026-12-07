@@ -249,10 +249,10 @@ def nuts_chain(grad1, D, q0, warm, samp, delta, seed):
                 S.eps = math.exp(da["xbar"])
         else:
             draws.append(q.copy())
-        if os.environ.get("S3C_PROGRESS") and (it + 1) % 25 == 0:
-            print(f"it {it + 1} depth {info['depth']} n {info['n']} eps {S.eps:.4g} acc {info['accept']:.2f}", flush=True)
             lps.append(lp)
             infos.append(info)
+        if os.environ.get("S3C_PROGRESS") and (it + 1) % 25 == 0:
+            print(f"it {it + 1} depth {info['depth']} n {info['n']} eps {S.eps:.4g} acc {info['accept']:.2f}", flush=True)
     return dict(draws=np.array(draws), lp=np.array(lps), eps=S.eps,
                 n_div=int(sum(i["div"] for i in infos)), accept=float(np.mean([i["accept"] for i in infos])),
                 mean_leapfrog=float(np.mean([i["n"] for i in infos])),
