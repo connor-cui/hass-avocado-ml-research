@@ -29,6 +29,20 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | `.venv` rebuilt (user OK in chat: "Yes, rebuild it") | done 12-06: old broken env kept as `.venv_broken_codex_20261206/` (gitignored, not deleted); new env on Python 3.12.10 from `requirements.txt`, `pip check` clean, `setup.ps1 -CheckOnly` passes (fixed a PowerShell 5.1 quoting bug in its import check). Syntax check passes; the post hoc script reproduces its outputs byte for byte. Unit tests: 10 failures + 4 errors, all pre-existing (the same tests fail with the old packages, which gave 22 + 4) except `test_environments_retained_at_original_paths`, which checks the old `.venv/pyvenv.cfg` bytes and fails by design after a rebuild. `statsmodels` not installed (not in requirements) | `scripts/setup.ps1` |
 | NEXT (from the report; need user OK where noted) | identifiability reparameterisation; hierarchical shift-and-scale model; write and hash test-B rules before re-screening the already-digitised labs; own two-temperature jar experiment; author emails stay drafts | report section (a)-(b) |
 
+## Unit tests (checked 2026-12-07, rebuilt `.venv`)
+
+- Ailsa Craig tests: `python -m unittest tests.test_ailsa_craig_eval tests.test_ailsa_craig_simulator` -> 39 tests, OK
+  (14.6 s).
+- Whole suite (`tests/test_*.py`): 10 failures + 4 errors, none in the Ailsa Craig files and none importing
+  Ailsa Craig code. They concern the older cherry-tomato organisation: moves ledger bytes (`test_organization`:
+  notebooks registered, moves preserve bytes x4 subtests), layout (`test_project_layout`: image manifest paths,
+  `.venv` kept at original path — fails by design after the rebuild, notebook-subdirectory imports, self-contained
+  method notebooks; errors: detector on original images and reference PDFs, which need the external OneDrive and
+  Downloads originals), `test_editor_entrypoints` (scientific AST hash; package imports silent and direct-generator
+  errors only under load), `test_scientific_audit` (detector on real inputs, external images) and
+  `test_wt_image_integration` (old models/detectors/workbooks unchanged). Same tests fail with the old packages.
+- Code map and re-run order for the Ailsa Craig work: `model/ailsa_craig/README.md`.
+
 ## Development results (after the 12-06 fixes and two double critiques)
 
 Mean per-lab log-RMSE, lower is better. PRIMARY = 4-lab set (`_x4`); the 5-lab set (`_scr`, adds ITO21 at an assumed
