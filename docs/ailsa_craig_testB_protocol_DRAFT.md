@@ -37,10 +37,14 @@ report if they are not.
 - **Gwanpua v2:** the primary fit's specification (QSS start, kdiff 15 d-1 at 25 C, lab-weighted, start-stage
   pooling of f0), refitted on the 6 labs.
 - **Cold baselines (fixed by name):** naive (pooled mean); kernel mean curve h = 2 d; functional mean curve (flat
-  ends); **at most one** shape-aware baseline chosen on development only before freezing **[decide]**: the
-  peak-aligned mean curve (`baseline_aligned.py`) or the SITAR-type model (`baseline_sitar.py`), whichever the
-  student selects after the double critique, by a rule stated at freeze. The hand-set template is reported only as
-  "exposed to test A" (its form was chosen with test-A curves in view).
+  ends); **at most one** shape-aware baseline **[decide]**. Recommended after the 12-07 double critique: freeze
+  the SITAR-type size-and-shift model (`baseline_sitar.py`, df = 5) on prior grounds (the published,
+  likelihood-based method; no argmax peak picking), with **one stage rule shared by every model**, written and
+  hashed before any 6-lab number is computed. Development evidence (exploratory, 4-5 labs, 12-07): with no stage
+  information it met the project's effect criteria against Gwanpua in both sets (0.441 vs 0.581; 0.384 vs 0.573),
+  while stage-informed variants did not; so the no-stage rule is the candidate, and the choice must not be
+  reopened after 6-lab results are seen. The hand-set template is reported only as "exposed to test A" (its form
+  was chosen with test-A curves in view).
 - **Warm baselines:** template with CV prior strength, kernel mean curve with CV prior strength, naive (mean of the
   first 2 points). CV strengths chosen by leave-one-lab-out over the 6 training labs.
 

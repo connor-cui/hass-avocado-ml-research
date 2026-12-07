@@ -1,157 +1,157 @@
-Set,Temperature (C),Task,Comparison,Cluster,Diff (Gwanpua - comparator),Registered direction kept
-5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.330948204054446,True
-5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.0625639019304729,False
-5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Naive,BTI network,-0.7937137567423702,True
-5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.16376938853115042,True
-5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.1385331049575007,True
-5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.16369065607417976,True
-5-lab (sensitivity),19.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.1746090016382178,True
-5-lab (sensitivity),19.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.18891019036974477,True
-5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Naive,BTI network,-0.17041573202540283,True
-5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.06855048476874681,True
-5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.11495582488294565,True
-5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.09018120890096681,True
-5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.28590569593224513,True
-5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.03736998245841727,False
-5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Naive,BTI network,-0.8590891557342066,True
-5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.18127103734803818,True
-5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.08523054679662001,True
-5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.12737087368622957,True
-5-lab (sensitivity),19.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.19870494553843787,True
-5-lab (sensitivity),19.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.2148183312402543,True
-5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Naive,BTI network,-0.1896595760375389,True
-5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.10567862565471153,True
-5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1274672001224707,True
-5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.10665462689852412,True
-5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.24315288545739788,True
-5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.01501697783175926,False
-5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Naive,BTI network,-0.9226458337106761,True
-5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.20446255661192914,True
-5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.03396627955377962,True
-5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.09579956833282388,True
-5-lab (sensitivity),20.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.22440483995716187,True
-5-lab (sensitivity),20.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.2452549728963901,True
-5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Naive,BTI network,-0.2098994795520932,True
-5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.14755120067143024,True
-5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.14102827602631995,True
-5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.12683785792300306,True
-5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.20973243705450562,True
-5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.004670705548180942,True
-5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Naive,BTI network,-0.977533220036031,True
-5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.23323901521424695,True
-5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,-0.008419805101984479,False
-5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.06879299174693876,True
-5-lab (sensitivity),20.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.2490695789982904,True
-5-lab (sensitivity),20.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.28206471332995964,True
-5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Naive,BTI network,-0.23088997919683352,True
-5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.19389612106143406,True
-5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.15554788836992528,True
-5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.15068706905055362,True
-5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2069783751700629,True
-5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.02199127081998009,True
-5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Naive,BTI network,-1.0025174247029132,True
-5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.26735618562286145,True
-5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,-0.020681061388043154,False
-5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.04602167664629331,True
-5-lab (sensitivity),21.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.27493964192727316,True
-5-lab (sensitivity),21.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.32437503237028675,True
-5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Naive,BTI network,-0.25229762136655465,True
-5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.2441934270875774,True
-5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.17086890282823375,True
-5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.17795544875225044,True
-5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2481741786040379,True
-5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.037496076415501234,True
-5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Naive,BTI network,-0.9843779348821624,True
-5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.3062931887696031,True
-5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.01064317586807173,True
-5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.026881315626787416,True
-5-lab (sensitivity),21.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.30018896360018454,True
-5-lab (sensitivity),21.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.36829568005202196,True
-5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Naive,BTI network,-0.2736835019746463,True
-5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.29757974094579553,True
-5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.18673137014250263,True
-5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.20807313636582292,True
-5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.3040562585037653,True
-5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.052314870304011274,True
-5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Naive,BTI network,-0.9523724594573906,True
-5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.3492474486383048,True
-5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.05620835798123747,True
-5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.010451743117235734,True
-5-lab (sensitivity),22.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.32578199008137787,True
-5-lab (sensitivity),22.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4122355112760038,True
-5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Naive,BTI network,-0.2944813790968813,True
-5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.3526925728817256,True
-5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.20272940832467012,True
-5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.2399704456568742,True
-5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.3643839105629113,True
-5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.06914479532481788,True
-5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Naive,BTI network,-0.9167965649608313,True
-5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.3950076650694001,True
-5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.10540789823691477,True
-5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.006473140199422134,False
-5-lab (sensitivity),22.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.35038441679145615,True
-5-lab (sensitivity),22.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4554008968733032,True
-5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Naive,BTI network,-0.31397159192013135,True
-5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.40741135603846934,True
-5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2182691905440547,True
-5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.27181133698597426,True
-5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.426808545530358,True
-5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.08904862705751582,True
-5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Naive,BTI network,-0.880256925371318,True
-5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.4418615364654762,True
-5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.15530789091588293,True
-5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.026435173138843027,False
-5-lab (sensitivity),23.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3744492007195992,True
-5-lab (sensitivity),23.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4987751912950122,True
-5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Naive,BTI network,-0.33125562628979366,True
-5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.4584510482758936,True
-5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.23253728929880568,True
-5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.30059335961567474,True
-5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.49002821110735006,True
-5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.11431353223722895,True
-5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Naive,BTI network,-0.8440113205899383,True
-5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.4874776262419147,True
-5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.20417281988319236,True
-5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.05175089580556802,False
-5-lab (sensitivity),23.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3947203627417517,True
-5-lab (sensitivity),23.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5329313220271,True
-5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Naive,BTI network,-0.3452464611918642,True
-5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.5008692790444069,True
-5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.24449429633249276,True
-5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.32166477623990297,True
-5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5527357163636217,True
-5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.14771804717480697,True
-5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Naive,BTI network,-0.8089327607427805,True
-5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.528834800177357,True
-5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.25023854815538427,True
-5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.08526237094607914,False
-5-lab (sensitivity),24.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4108063120768768,True
-5-lab (sensitivity),24.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5518275495863052,True
-5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Naive,BTI network,-0.35470584073502764,True
-5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5280097105491148,True
-5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.25292110560866754,True
-5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3286682833826689,True
-5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5965682307964213,True
-5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.19229025892911034,True
-5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Naive,BTI network,-0.7756888739866634,True
-5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.5622939575011396,True
-5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.2895082178481867,True
-5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.13013645884824154,False
-5-lab (sensitivity),24.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4214916846156419,True
-5-lab (sensitivity),24.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5502443385311252,True
-5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Naive,BTI network,-0.35837180799864976,True
-5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.5332021835092986,True
-5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2565563337617933,True
-5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3152259674645651,True
-5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5835441111641919,True
-5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.2505784345171083,True
-5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Naive,BTI network,-0.7447432411036699,True
-5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.5839655460590119,True
-5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.3056885484362316,True
-5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.18923910205300776,False
-5-lab (sensitivity),25.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.423845299554685,True
-5-lab (sensitivity),25.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5243594269347092,True
-5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Naive,BTI network,-0.3551938914108488,True
-5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5135466621341278,True
-5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.25433819363171506,True
-5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.2786983580656887,True
+Set,Temperature (C),Task,Comparison,Cluster,Diff (Gwanpua - comparator),Registered direction kept,Status
+5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.330948204054446,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.0625639019304729,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Naive,BTI network,-0.7937137567423702,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.1637693885311504,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.1385331049575007,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.1636906560741797,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.1746090016382178,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.1889101903697447,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Naive,BTI network,-0.1704157320254028,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.0685504847687468,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1149558248829456,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.0901812089009668,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2859056959322451,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.0373699824584172,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Naive,BTI network,-0.8590891557342066,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.1812710373480381,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.08523054679662,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.1273708736862295,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.1987049455384378,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.2148183312402543,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Naive,BTI network,-0.1896595760375389,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.1056786256547115,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1274672001224707,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),19.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.1066546268985241,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2431528854573978,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,-0.0150169778317592,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Naive,BTI network,-0.922645833710676,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.2044625566119291,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.0339662795537796,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.0957995683328238,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.2244048399571618,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.2452549728963901,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Naive,BTI network,-0.2098994795520932,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.1475512006714302,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1410282760263199,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.126837857923003,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2097324370545056,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.0046707055481809,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Naive,BTI network,-0.977533220036031,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.2332390152142469,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,-0.0084198051019844,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.0687929917469387,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.2490695789982904,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.2820647133299596,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Naive,BTI network,-0.2308899791968335,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.193896121061434,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1555478883699252,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),20.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.1506870690505536,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2069783751700629,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.02199127081998,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Naive,BTI network,-1.0025174247029132,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.2673561856228614,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,-0.0206810613880431,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.0460216766462933,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.2749396419272731,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.3243750323702867,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Naive,BTI network,-0.2522976213665546,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.2441934270875774,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1708689028282337,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.1779554487522504,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.2481741786040379,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.0374960764155012,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Naive,BTI network,-0.9843779348821624,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.3062931887696031,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.0106431758680717,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.0268813156267874,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3001889636001845,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.3682956800520219,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Naive,BTI network,-0.2736835019746463,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.2975797409457955,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.1867313701425026,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),21.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.2080731363658229,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.3040562585037653,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.0523148703040112,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Naive,BTI network,-0.9523724594573906,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.3492474486383048,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.0562083579812374,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,-0.0104517431172357,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3257819900813778,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4122355112760038,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Naive,BTI network,-0.2944813790968813,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.3526925728817256,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2027294083246701,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.2399704456568742,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.3643839105629113,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.0691447953248178,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Naive,BTI network,-0.9167965649608312,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.3950076650694001,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.1054078982369147,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.0064731401994221,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3503844167914561,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4554008968733032,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Naive,BTI network,-0.3139715919201313,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.4074113560384693,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2182691905440547,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),22.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.2718113369859742,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.426808545530358,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.0890486270575158,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Naive,BTI network,-0.880256925371318,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.4418615364654762,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.1553078909158829,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.026435173138843,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3744492007195992,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.4987751912950122,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Naive,BTI network,-0.3312556262897936,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.4584510482758936,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2325372892988056,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3005933596156747,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.49002821110735,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.1143135322372289,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Naive,BTI network,-0.8440113205899383,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.4874776262419147,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.2041728198831923,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.051750895805568,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.3947203627417517,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5329313220271,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Naive,BTI network,-0.3452464611918642,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.5008692790444069,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2444942963324927,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),23.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3216647762399029,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5527357163636217,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.1477180471748069,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Naive,BTI network,-0.8089327607427805,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.528834800177357,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.2502385481553842,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.0852623709460791,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4108063120768768,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5518275495863052,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Naive,BTI network,-0.3547058407350276,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5280097105491148,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2529211056086675,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3286682833826689,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5965682307964213,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.1922902589291103,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Naive,BTI network,-0.7756888739866634,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Naive,Huazhong,-0.5622939575011396,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.2895082178481867,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.1301364588482415,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.4214916846156419,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5502443385311252,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Naive,BTI network,-0.3583718079986497,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Naive,Huazhong,-0.5332021835092986,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.2565563337617933,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),24.5,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.3152259674645651,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (CV prior strength),BTI network,0.5835441111641919,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (CV prior strength),Huazhong,0.2505784345171083,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Naive,BTI network,-0.7447432411036699,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Naive,Huazhong,-0.5839655460590119,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (hand-set prior),BTI network,0.3056885484362316,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,warm,Gwanpua v2 vs Template (hand-set prior),Huazhong,0.1892391020530077,False,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",BTI network,-0.423845299554685,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Huazhong,-0.5243594269347092,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Naive,BTI network,-0.3551938914108488,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Naive,Huazhong,-0.5135466621341278,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Mean curve (h=2 d),BTI network,-0.254338193631715,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),25.0,cold,Gwanpua v2 vs Mean curve (h=2 d),Huazhong,-0.2786983580656887,True,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)

@@ -30,7 +30,8 @@ pre-registered, once-only test with 2 clusters, so it gives a direction, not a s
 > went the other way, and on the 2 secondary early-harvest series (reported beside, not in the verdict) the kernel
 > mean curve had the lower cold shape score (4-lab: 0.240 vs Gwanpua 0.547). Warm start (first 2 points known) was mixed against the best warm baseline. On development
 > (leave-one-lab-out), the model was not shown to help: on the development shape score it was worse than the
-> functional mean curve and the exploratory aligned mean curve. Test temperatures were not reported and were
+> functional mean curve and the exploratory aligned mean curve, and a standard SITAR-type curve with no stage
+> information was better in 3 of 4 (4 of 5) labs (0.441 vs 0.581; exploratory). Test temperatures were not reported and were
 > assumed (19-25 C). Km_clim is not identifiable; parameter values are conditional on the transferred avocado
 > terms.
 >
@@ -66,6 +67,10 @@ with every result.
 | Evaluate | `evaluate_ac.py` | Identifiability (`ident`), profile likelihood (`profile`), LOLO (`lolo`) |
 | Baselines | `baseline_meancurve.py`, `baseline_funcmean.py`, `stage5_*.py`, `stage4_ml.py` | Mean curves, template, ML and synthetic-trained controls |
 | Exploratory baseline | `baseline_aligned.py` | Peak-aligned mean curve (development only; never scored on test A) |
+| Exploratory baseline | `baseline_sitar.py` | SITAR-type shape-invariant curve, size and shift only (Cole et al. 2010 structure, SciPy Laplace fit; development only). `--stage-rule gwanpua|nostage` = repaired variants |
+| Comparison | `compare_shape_baselines.py` | Decision rule for every shape-aware baseline against Gwanpua (saved outputs only) |
+| Sensitivity | `gsa_sobol.py` (`--v2` = repaired) | Sobol global sensitivity of the fixed 4-lab fit to the transferred terms and temperature |
+| Post hoc | `posthoc_testA_sensitivity.py` (`--combos`), `posthoc_testA_dotplot.py`, `figure_lolo_dev.py` | Test-A temperature/digitisation sensitivity, dot plot, development LOLO figure |
 | Comparisons | `stage5_compare.py`, `effect_report.py`, `bounds_report.py`, `combine_sets.py`, `variants_table.py` | Decision tables, effect sizes with intervals, both-set summary |
 | Synthetic | `synthetic_ac.py`, `synthetic_recovery.py` | Fold-honest synthetic series and parameter recovery |
 | Test A | `score_testA.py` | Guarded, once-only scorer (lock file exists; a second run is refused) |

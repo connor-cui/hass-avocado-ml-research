@@ -24,7 +24,7 @@ re-scores), **D** descriptive. Scores: lower is better; cold = shape score, warm
 | Refitted shared kinetics (4-lab) | Vmax 0.115 mol m-3 (profile 0.065-1.20); kclim_ref 0.212 d-1 (0.118-0.498); Km_clim 5.8e-4 (no lower limit) | `docs/ailsa_craig_parameter_transfer_table.md`; `results/ailsa_craig_fit/profile_qss_k15_lw_x4_summary.csv` | Profile likelihood; lab bootstrap | E |
 | Parameters biased upward at the real design | x1.10-1.36; Km_clim 24/24 above truth | `results/ailsa_craig_fit/synthetic_recovery_x4_v3_summary.csv` | Synthetic recovery v3, 24 replicates | D |
 | Km_clim not identifiable | no lower profile limit | same profile file; deviations log identifiability decision | — | D |
-| Transferred kdiff dominates the model's behaviour | Sobol total index 0.87 (time to peak), 0.55 (peak), 0.94 (take-off); 39 % of draws never take off over the logged ranges | `results/ailsa_craig_fit/gsa_sobol_x4_indices.csv`, `gsa_sobol_x4.png` | `scipy.stats.sobol_indices`, n = 2^10, bootstrap CIs | E (descriptive) |
+| With the other fitted parameters held at the kdiff = 15 fit, the assumed kdiff and temperature dominate the simulated curve; Ea_clim matters little once anchored at 25 C; phi0 has no effect (v2, after critique) | total index kdiff 0.71 / 0.61 / 0.90, temperature 0.56 / 0.42 / 0.48 (time to peak / peak / take-off); Ea_clim <= 0.15; 13.7 % of draws have no take-off threshold | `results/ailsa_craig_fit/gsa_sobol_x4_v2_indices.csv`, `gsa_sobol_x4_v2.png` (v1 kept, superseded: f0 fixed, Ea_clim anchored at 283 K) | `scipy.stats.sobol_indices`, n = 2^10, bootstrap CIs; double critique | E (descriptive; conditional on the fit) |
 
 ## 3. Development (leave-one-lab-out)
 
@@ -34,6 +34,8 @@ re-scores), **D** descriptive. Scores: lower is better; cold = shape score, warm
 | Best development cold baseline (functional mean) | 0.534 / 0.465 | same | E |
 | Kernel mean curve h = 2 d | 0.604 / 0.569 | same | E |
 | Aligned mean curve (exploratory, dev only) | 0.496 / 0.490 | `results/ailsa_craig_fit/aligned_meancurve_{x4,scr}_shape.csv` | E |
+| SITAR-type size-and-shift curve, df 5: v1 / Gwanpua stage rule / no stage | 0.519 / 0.502 / 0.441 (4-lab); 0.498 / 0.524 / 0.384 (5-lab) | `results/ailsa_craig_fit/shape_baselines_compared_{x4,scr}.csv` | E (after double critique) |
+| Only the no-stage SITAR-type curve meets the effect criteria vs Gwanpua in both sets (3/4, 4/5 labs; sign-flip p 0.375, 0.125) | — | same | E |
 | So: on development, Gwanpua was not shown to help on cold shape | — | `docs/ailsa_craig_STATUS.md` development table | E |
 
 ## 4. Test A (scored once, 2026-12-06)

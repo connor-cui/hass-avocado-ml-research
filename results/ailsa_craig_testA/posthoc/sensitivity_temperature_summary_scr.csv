@@ -1,7 +1,7 @@
-Set,Task,Comparison,"Registered direction (BTI, Huazhong)",Grid temperatures where both clusters keep it,Class (pre-set),Diff range BTI,Diff range Huazhong
-5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),Gwanpua higher / Gwanpua higher,10/13,conditional,0.207 to 0.597,-0.063 to 0.251
-5-lab (sensitivity),warm,Gwanpua v2 vs Naive,Gwanpua lower / Gwanpua lower,13/13,robust,-1.003 to -0.745,-0.584 to -0.164
-5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),Gwanpua higher / Gwanpua lower,5/13,conditional,-0.021 to 0.306,-0.164 to 0.189
-5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Gwanpua lower / Gwanpua lower,13/13,robust,-0.424 to -0.175,-0.552 to -0.189
-5-lab (sensitivity),cold,Gwanpua v2 vs Naive,Gwanpua lower / Gwanpua lower,13/13,robust,-0.358 to -0.170,-0.533 to -0.069
-5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),Gwanpua lower / Gwanpua lower,13/13,robust,-0.257 to -0.115,-0.329 to -0.090
+Set,Task,Comparison,"Registered direction (BTI, Huazhong)",Grid temperatures where both clusters keep it,Class (pre-set),Diff range BTI,Diff range Huazhong,Status
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (CV prior strength),Gwanpua higher / Gwanpua higher,10/13,conditional,0.207 to 0.597,-0.063 to 0.251,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),warm,Gwanpua v2 vs Naive,Gwanpua lower / Gwanpua lower,13/13,robust,-1.003 to -0.745,-0.584 to -0.164,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),warm,Gwanpua v2 vs Template (hand-set prior),Gwanpua higher / Gwanpua lower,5/13,conditional,-0.021 to 0.306,-0.164 to 0.189,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),cold,"Gwanpua v2 vs Mean curve, functional (flat ends)",Gwanpua lower / Gwanpua lower,13/13,robust,-0.424 to -0.175,-0.552 to -0.189,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),cold,Gwanpua v2 vs Naive,Gwanpua lower / Gwanpua lower,13/13,robust,-0.358 to -0.170,-0.533 to -0.069,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
+5-lab (sensitivity),cold,Gwanpua v2 vs Mean curve (h=2 d),Gwanpua lower / Gwanpua lower,13/13,robust,-0.257 to -0.115,-0.329 to -0.090,POST HOC sensitivity; registered verdict unchanged (docs/ailsa_craig_testA_RESULT_20261206.md)
