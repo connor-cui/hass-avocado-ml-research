@@ -1,0 +1,7 @@
+epoch 0 0.25152653455734253
+epoch 25 0.0017387305852025747
+epoch 50 0.0011747324606403708
+epoch 75 0.00029004475800320506
+epoch 100 0.00011113395885331556
+epoch 125 7.143258699215949e-05
+{'rmse_all': 0.014234829694032669, 'rmse_realistic': 0.016815779730677605, 'n_test': 5000, 'n_realistic': 2822, 'passes': True, 'reused_saved_weights': False, 'n_bank_ok': 117332, 'amendment': 'protocol_study3b_amendment_1.json'}

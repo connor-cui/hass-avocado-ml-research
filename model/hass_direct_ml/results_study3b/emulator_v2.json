@@ -1,0 +1,10 @@
+{
+  "rmse_all": 0.014234829694032669,
+  "rmse_realistic": 0.016815779730677605,
+  "n_test": 5000,
+  "n_realistic": 2822,
+  "passes": true,
+  "reused_saved_weights": false,
+  "n_bank_ok": 117332,
+  "amendment": "protocol_study3b_amendment_1.json"
+}
