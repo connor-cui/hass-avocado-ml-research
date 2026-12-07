@@ -427,6 +427,25 @@ not show that hierarchical Bayes is infeasible here, because no mature sampler (
 metric) was tried. Study 3's hierarchical result stays invalid (leaky and unconverged). Any further attempt must be
 a new, separately preregistered study, and Study 3b stays FAILED whatever it finds.
 
+## Equivalence: what 10 barrels can and cannot say (7 Dec 2026, post hoc)
+
+`posthoc_equivalence.py` → `results_equivalence/tost.json`. It reads saved scorecards only. No equivalence margin was
+ever preregistered, so nothing is labelled "equivalent". For each barrel-paired comparison it gives the smallest
+margin at which a TOST would have declared equivalence, the minimum detectable effect, and an exact sign-flip p-value.
+
+| Comparison (90% interval score, row − GP) | Mean diff | TOST 90% CI | Smallest margin (share of GP score) | MDE (80% power) | Barrels needed for a ±10% / 20% / 30% margin |
+|---|---|---|---|---|---|
+| 3m F1m hierarchical − F4 | +0.67 | −0.37 to 1.71 | 1.71 (39%) | 1.78 | 145 / 37 / 17 |
+| 3m F5m shared refit − F4 | +0.24 | −0.85 to 1.34 | 1.34 (31%) | 1.87 | 160 / 40 / 18 |
+| 3m F6m published − F4 | −0.06 | −0.96 to 0.84 | 0.96 (22%) | 1.55 | 109 / 28 / 13 |
+| 3i F1 hierarchical − F4 | +0.75 | −0.61 to 2.10 | 2.10 (48%) | 2.32 | 246 / 62 / 28 |
+| 3i F5 shared refit − F4 | +1.58 | −0.52 to 3.67 | 3.67 (84%) | 3.60 | 590 / 148 / 66 |
+
+All five are **inconclusive**, not "parity". The honest statement is: with 10 barrels, the mechanistic and GP
+forecasters cannot be told apart, and differences of about 20-50% of the GP's score cannot be ruled out. Any future
+comparison (Study 3c included) must preregister its margin and report TOST and MDE. The P0 replay rows are in the JSON
+for completeness; they are leaky.
+
 ## Study 3i: leak-free leave-one-barrel-out forecasts (6 Dec 2026, post hoc on the data)
 
 AI-written (Claude).
@@ -562,5 +581,5 @@ AI-written (Claude).
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3b `simbank_3b.py`, `study3b.py` (+ `protocol_study3b*.json`, `prerun_hashes_study3b*.json`, `deviations_study3b.json`, `results_study3b/`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py` and `posthoc_mcmc.py`;
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3b `simbank_3b.py`, `study3b.py` (+ `protocol_study3b*.json`, `prerun_hashes_study3b*.json`, `deviations_study3b.json`, `results_study3b/`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py`, `posthoc_mcmc.py` and `posthoc_equivalence.py` (+ `results_equivalence/`);
 `results_study*/` hold the outputs, and `*.log` hold the run logs.

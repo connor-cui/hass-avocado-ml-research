@@ -1,0 +1,257 @@
+{
+  "note": "POST HOC (7 Dec 2026). No equivalence margin was preregistered, so no comparison is labelled 'equivalent'; 'smallest_equivalence_margin' is the margin a TOST at alpha 0.05 would have needed. Interval scores (90%) on log(efflux + 0.01), lower is better; differences are row minus GP. P0 rows are measured-outlet replays (leaky), kept only for comparison.",
+  "comparisons": {
+    "3m: F1m (hierarchical) - F4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": 0.6732000000000001,
+      "sd_diff": 1.7917935024872582,
+      "t95": [
+        -0.608571856109296,
+        1.9549718561092964
+      ],
+      "tost_ci90": [
+        -0.36546902120139946,
+        1.7118690212013998
+      ],
+      "smallest_equivalence_margin": 1.7118690212013998,
+      "margin_as_fraction_of_comparator": 0.3923896084344531,
+      "comparator_mean_is90": 4.362676748834851,
+      "mde_80pct_power": 1.7823216072568278,
+      "signflip_p_exact": 0.28125,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 145,
+        "20%": 37,
+        "30%": 17
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        -0.372,
+        4.522,
+        0.468,
+        0.948,
+        -1.514,
+        -0.669,
+        -1.154,
+        0.904,
+        1.377,
+        2.222
+      ]
+    },
+    "3m: F5m (shared refit) - F4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": 0.2441434351718616,
+      "sd_diff": 1.8846643158327903,
+      "t95": [
+        -1.1040641986289148,
+        1.5923510689726381
+      ],
+      "tost_ci90": [
+        -0.8483610512557926,
+        1.336647921599516
+      ],
+      "smallest_equivalence_margin": 1.336647921599516,
+      "margin_as_fraction_of_comparator": 0.306382525809756,
+      "comparator_mean_is90": 4.362676748834851,
+      "mde_80pct_power": 1.8747014808747893,
+      "signflip_p_exact": 0.861328125,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 160,
+        "20%": 40,
+        "30%": 18
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        -0.863,
+        5.205,
+        0.351,
+        0.424,
+        -1.719,
+        -0.274,
+        -0.719,
+        -0.753,
+        0.342,
+        0.446
+      ]
+    },
+    "3m: F6m (published) - F4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": -0.06280896545033716,
+      "sd_diff": 1.5532425328876986,
+      "t95": [
+        -1.1739317380263736,
+        1.0483138071256992
+      ],
+      "tost_ci90": [
+        -0.9631944725321284,
+        0.837576541631454
+      ],
+      "smallest_equivalence_margin": 0.9631944725321284,
+      "margin_as_fraction_of_comparator": 0.22078061886876466,
+      "comparator_mean_is90": 4.362676748834851,
+      "mde_80pct_power": 1.5450316812920553,
+      "signflip_p_exact": 0.919921875,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 109,
+        "20%": 28,
+        "30%": 13
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        -1.595,
+        -0.087,
+        0.304,
+        0.507,
+        -1.735,
+        -0.332,
+        -0.8,
+        -0.746,
+        3.812,
+        0.043
+      ]
+    },
+    "3i: F1 (hierarchical) - F4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": 0.7452000000000001,
+      "sd_diff": 2.335728380327359,
+      "t95": [
+        -0.9256794273801361,
+        2.4160794273801365
+      ],
+      "tost_ci90": [
+        -0.6087778480161112,
+        2.0991778480161116
+      ],
+      "smallest_equivalence_margin": 2.0991778480161116,
+      "margin_as_fraction_of_comparator": 0.4811674045244685,
+      "comparator_mean_is90": 4.362676748834851,
+      "mde_80pct_power": 2.323381101204797,
+      "signflip_p_exact": 0.39453125,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 246,
+        "20%": 62,
+        "30%": 28
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        -0.692,
+        5.146,
+        0.261,
+        0.807,
+        -1.629,
+        -0.82,
+        -1.408,
+        0.625,
+        0.587,
+        4.575
+      ]
+    },
+    "3i: F5 (shared refit) - F4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": 1.576109628395622,
+      "sd_diff": 3.62028341898069,
+      "t95": [
+        -1.0136851170072934,
+        4.165904373798537
+      ],
+      "tost_ci90": [
+        -0.5225006355910171,
+        3.674719892382261
+      ],
+      "smallest_equivalence_margin": 3.674719892382261,
+      "margin_as_fraction_of_comparator": 0.8423085421957234,
+      "comparator_mean_is90": 4.362676748834851,
+      "mde_80pct_power": 3.6011456415518457,
+      "signflip_p_exact": 0.189453125,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 590,
+        "20%": 148,
+        "30%": 66
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        -1.37,
+        0.213,
+        0.593,
+        2.54,
+        -0.478,
+        -0.085,
+        0.53,
+        -0.724,
+        3.576,
+        10.966
+      ]
+    },
+    "P0 (leaky replay): A1 (hierarchical) - A4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": -0.06730000000000005,
+      "sd_diff": 0.9326605968351451,
+      "t95": [
+        -0.7344851988892279,
+        0.5998851988892279
+      ],
+      "tost_ci90": [
+        -0.6079458210073581,
+        0.473345821007358
+      ],
+      "smallest_equivalence_margin": 0.6079458210073581,
+      "margin_as_fraction_of_comparator": 0.16916009537918134,
+      "comparator_mean_is90": 3.5939080055767008,
+      "mde_80pct_power": 0.9277303057907192,
+      "signflip_p_exact": 0.869140625,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 58,
+        "20%": 15,
+        "30%": 7
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        0.454,
+        1.019,
+        0.16,
+        0.693,
+        -0.248,
+        -2.313,
+        -0.55,
+        0.184,
+        0.396,
+        -0.468
+      ]
+    },
+    "P0 (leaky replay): A5 (shared refit) - A4 (GP)": {
+      "n_barrels": 10,
+      "mean_diff": -0.3112084024291474,
+      "sd_diff": 0.908885390305668,
+      "t95": [
+        -0.9613858431362148,
+        0.33896903827792
+      ],
+      "tost_ci90": [
+        -0.8380721830057561,
+        0.21565537814746139
+      ],
+      "smallest_equivalence_margin": 0.8380721830057561,
+      "margin_as_fraction_of_comparator": 0.2331924416833463,
+      "comparator_mean_is90": 3.5939080055767008,
+      "mde_80pct_power": 0.9040807813027365,
+      "signflip_p_exact": 0.322265625,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 55,
+        "20%": 14,
+        "30%": 7
+      },
+      "label": "inconclusive",
+      "per_barrel": [
+        0.348,
+        1.498,
+        -0.436,
+        0.183,
+        -0.567,
+        -2.049,
+        -0.352,
+        -0.792,
+        -0.25,
+        -0.695
+      ]
+    }
+  }
+}
