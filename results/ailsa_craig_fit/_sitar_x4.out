@@ -1,0 +1,68 @@
+Held-out lab       Series  Stage  df  Predicted shift b_bar (d)  Shift group size  n points  Shape score  Abs log-RMSE  Fold s_a  Fold s_b (d)  Fold s  Fold neg loglik  Fold starts agreeing  Fold converged
+       CAN09 CAN09-T1-MGH     MG   5                      1.062                 3         3        0.175         0.913     0.253         0.972   0.317           35.537                     4            True
+       CAN09 CAN09-T1-RRH    BR+   5                     -0.065                 2         3        0.600         1.968     0.253         0.972   0.317           35.537                     4            True
+       GAM20 GAM20-F2A-MG     MG   5                      0.813                 3         9        0.495         0.890     0.177         1.588   0.256           19.214                     4            True
+       GAM20 GAM20-F2B-BR    BR+   5                     -2.954                 1         9        0.395         0.530     0.177         1.588   0.256           19.214                     4            True
+       GAM20 GAM20-F2C-EO    BR+   5                     -2.954                 1         9        0.347         0.473     0.177         1.588   0.256           19.214                     4            True
+        MA16  MA16-F1-MG1     MG   5                      0.445                 3        12        0.867         1.190     0.250         1.516   0.259           19.779                     4            True
+        MA16 MA16-AF1-MG2 lateMG   5                     -0.295                 6        10        0.359         0.377     0.250         1.516   0.259           19.779                     4            True
+        MA16 MA16-AF1-MG3 lateMG   5                     -0.295                 6        10        0.337         0.399     0.250         1.516   0.259           19.779                     4            True
+       SAL07 SAL07-F2A-WT     MG   5                      2.070                 3        10        0.755         1.333     0.310         1.915   0.253           26.368                     4            True
+       CAN09 CAN09-T1-MGH     MG   4                      1.485                 3         3        0.205         0.941     0.257         1.093   0.323           37.017                     4            True
+       CAN09 CAN09-T1-RRH    BR+   4                      0.151                 2         3        0.600         1.772     0.257         1.093   0.323           37.017                     4            True
+       GAM20 GAM20-F2A-MG     MG   4                      0.384                 3         9        0.510         0.868     0.156         1.759   0.262           20.403                     4            True
+       GAM20 GAM20-F2B-BR    BR+   4                     -3.439                 1         9        0.353         0.430     0.156         1.759   0.262           20.403                     4            True
+       GAM20 GAM20-F2C-EO    BR+   4                     -3.439                 1         9        0.288         0.359     0.156         1.759   0.262           20.403                     4            True
+        MA16  MA16-F1-MG1     MG   4                      1.583                 3        12        0.860         1.182     0.284         1.568   0.261           20.360                     4            True
+        MA16 MA16-AF1-MG2 lateMG   4                      0.824                 6        10        0.325         0.341     0.284         1.568   0.261           20.360                     4            True
+        MA16 MA16-AF1-MG3 lateMG   4                      0.824                 6        10        0.289         0.352     0.284         1.568   0.261           20.360                     4            True
+       SAL07 SAL07-F2A-WT     MG   4                      1.943                 3        10        0.753         1.338     0.313         1.903   0.257           26.691                     4            True
+       CAN09 CAN09-T1-MGH     MG   6                      0.581                 3         3        0.096         0.976     0.250         1.106   0.308           34.835                     4            True
+       CAN09 CAN09-T1-RRH    BR+   6                     -0.530                 2         3        0.617         2.117     0.250         1.106   0.308           34.835                     4            True
+       GAM20 GAM20-F2A-MG     MG   6                      1.152                 3         9        0.468         0.949     0.213         1.541   0.250           18.669                     4            True
+       GAM20 GAM20-F2B-BR    BR+   6                     -2.476                 1         9        0.574         0.853     0.213         1.541   0.250           18.669                     4            True
+       GAM20 GAM20-F2C-EO    BR+   6                     -2.476                 1         9        0.557         0.819     0.213         1.541   0.250           18.669                     4            True
+        MA16  MA16-F1-MG1     MG   6                      0.049                 3        12        0.865         1.220     0.246         1.688   0.251           19.195                     1            True
+        MA16 MA16-AF1-MG2 lateMG   6                     -0.690                 6        10        0.401         0.412     0.246         1.688   0.251           19.195                     1            True
+        MA16 MA16-AF1-MG3 lateMG   6                     -0.690                 6        10        0.380         0.426     0.246         1.688   0.251           19.195                     1            True
+       SAL07 SAL07-F2A-WT     MG   6                      2.278                 3        10        0.721         1.307     0.327         2.015   0.254           26.060                     4            True
+
+DEV SET screened_x4_20261205 (4 labs, 9 series)
+SITAR df=5 (PRIMARY): development shape score = 0.519; abs log-RMSE = 1.015   per lab shape: {'CAN09': 0.387, 'GAM20': 0.412, 'MA16': 0.521, 'SAL07': 0.755}   per lab abs: {'CAN09': 1.441, 'GAM20': 0.631, 'MA16': 0.655, 'SAL07': 1.333}
+SITAR df=4 (sensitivity): development shape score = 0.508; abs log-RMSE = 0.968   per lab shape: {'CAN09': 0.402, 'GAM20': 0.384, 'MA16': 0.491, 'SAL07': 0.753}   per lab abs: {'CAN09': 1.357, 'GAM20': 0.553, 'MA16': 0.625, 'SAL07': 1.338}
+SITAR df=6 (sensitivity): development shape score = 0.540; abs log-RMSE = 1.103   per lab shape: {'CAN09': 0.357, 'GAM20': 0.533, 'MA16': 0.549, 'SAL07': 0.721}   per lab abs: {'CAN09': 1.547, 'GAM20': 0.874, 'MA16': 0.686, 'SAL07': 1.307}
+
+Development shape score by held-out lab (lower is better):
+                SITAR df=5  SITAR df=4  SITAR df=6  Gwanpua v2  Mean curve, functional (flat ends)  Mean curve (h=2 d)  Aligned mean curve (h=2 d)
+CAN09                0.387       0.402       0.357       0.257                               0.314               0.248                       0.218
+GAM20                0.412       0.384       0.533       0.705                               0.412               0.400                       0.361
+MA16                 0.521       0.491       0.549       0.646                               0.784               0.937                       0.849
+SAL07                0.755       0.753       0.721       0.716                               0.626               0.831                       0.556
+MEAN over labs       0.519       0.508       0.540       0.581                               0.534               0.604                       0.496
+
+Absolute log-RMSE by held-out lab (lower is better):
+                SITAR df=5  SITAR df=4  SITAR df=6  Gwanpua v2  Mean curve, functional (flat ends)  Mean curve (h=2 d)  Aligned mean curve (h=2 d)
+CAN09                1.441       1.357       1.547       1.092                               1.056               1.039                       0.865
+GAM20                0.631       0.553       0.874       0.832                               0.634               0.618                       0.615
+MA16                 0.655       0.625       0.686       1.105                               0.920               1.056                       0.965
+SAL07                1.333       1.338       1.307       1.478                               0.749               0.896                       1.237
+MEAN over labs       1.015       0.968       1.103       1.127                               0.840               0.902                       0.920
+
+SITAR df=5 minus Gwanpua v2, shape score per lab: {'CAN09': 0.131, 'GAM20': -0.292, 'MA16': -0.125, 'SAL07': 0.039}
+Labs where SITAR df=5 is better than Gwanpua v2 (shape): 2 of 4
+
+Sanity check 1: in-sample fit on all development series
+  df=5: s_a=0.257, s_b=1.471 d, s=0.284, local maxima of h in knot range=1, peak t25=4.19 d, h range=3.06 log units, starts agreeing=4/4, converged=True
+        conditional-mode shifts b_i (d): {'SAL07-F2A-WT': np.float64(-0.15), 'GAM20-F2A-MG': np.float64(2.03), 'GAM20-F2B-BR': np.float64(0.33), 'GAM20-F2C-EO': np.float64(0.08), 'MA16-F1-MG1': np.float64(2.51), 'MA16-AF1-MG2': np.float64(0.06), 'MA16-AF1-MG3': np.float64(-0.44), 'CAN09-T1-MGH': np.float64(0.39), 'CAN09-T1-RRH': np.float64(-3.0)}
+  df=4: s_a=0.281, s_b=1.688 d, s=0.284, local maxima of h in knot range=1, peak t25=3.22 d, h range=2.23 log units, starts agreeing=4/4, converged=True
+        conditional-mode shifts b_i (d): {'SAL07-F2A-WT': np.float64(0.73), 'GAM20-F2A-MG': np.float64(2.87), 'GAM20-F2B-BR': np.float64(0.99), 'GAM20-F2C-EO': np.float64(0.77), 'MA16-F1-MG1': np.float64(3.28), 'MA16-AF1-MG2': np.float64(0.87), 'MA16-AF1-MG3': np.float64(0.4), 'CAN09-T1-MGH': np.float64(1.18), 'CAN09-T1-RRH': np.float64(-2.14)}
+  df=6: s_a=0.262, s_b=1.495 d, s=0.276, local maxima of h in knot range=1, peak t25=4.36 d, h range=3.27 log units, starts agreeing=4/4, converged=True
+        conditional-mode shifts b_i (d): {'SAL07-F2A-WT': np.float64(-0.56), 'GAM20-F2A-MG': np.float64(1.66), 'GAM20-F2B-BR': np.float64(0.01), 'GAM20-F2C-EO': np.float64(-0.19), 'MA16-F1-MG1': np.float64(2.24), 'MA16-AF1-MG2': np.float64(-0.41), 'MA16-AF1-MG3': np.float64(-0.9), 'CAN09-T1-MGH': np.float64(0.1), 'CAN09-T1-RRH': np.float64(-3.16)}
+  knots (df=5): [-0.51, 2.0, 4.15, 6.15, 9.0, 13.24]
+
+Sanity check 2: simulated data from a known curve on the real design
+  truth: {'s_a': 0.4, 's_b': 1.5, 's': 0.2}, true peak t25 = 4.19 d
+  real design: 12 replicates; s_b median 1.31 (IQR 1.23-1.61); s_a median 0.34; s median 0.178; curve RMSE median 0.137; peak t25 median 4.26; converged 12/12
+  design x4 (4x series, 4x pseudo-labs): 3 replicates; s_b median 1.55 (IQR 1.50-1.64); s_a median 0.44; s median 0.192; curve RMSE median 0.096; peak t25 median 4.21; converged 1/3
+
+Runtime: LOLO 90 s, total 169 s
