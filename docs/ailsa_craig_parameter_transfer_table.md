@@ -17,7 +17,7 @@ QSS start, kdiff fixed at 15 d-1 at 25 C, lab-weighted). Equations: Gwanpua 2018
 | Initial efflux phi0 (gas seed) | Sets starting C when no other rule applies | Gwanpua 2018 Table 2, 2.2e-5 nmol kg-1 s-1 | **Kept**, but the start is the larger of the phi0 value and the quasi-steady-state value (`c0_mode = qss`) | 2.2e-5 nmol kg-1 s-1 | Modelling choice for tomato; a positive seed remains an assumption (AGENTS.md) |
 | Fruit density rho | Unit conversion | 1194.1 kg m-3 (frozen core) | **Replaced** by a tomato value | 1000 kg m-3 | Tomato-specific input (measured whole-fruit range about 930-1070) |
 | kdiff (gas exchange rate) | Loss of internal ethylene | Avocado value in Table 2 | **Fixed from tomato considerations**, not fitted | 15 d-1 at 25 C (kdiff_ref 9.95 d-1 at 283 K); 10 and 25 d-1 as sensitivities | Trades off with Km_clim when exchange is fast; fixed for identifiability (deviations log, identifiability decision 2026-12-05) |
-| Vmax | Ethylene produced per unit switch | Avocado value in Table 2 | **Refitted once** for Ailsa Craig, shared across labs | 0.115 mol m-3 d-1 (Ea 0) | Report as conditional on the fixed terms |
+| Vmax | Ethylene produced per unit switch | Avocado value in Table 2 | **Refitted once** for Ailsa Craig, shared across labs | 0.115 mol m-3 (Ea 0) | Report as conditional on the fixed terms. Unit corrected 12-07: Eq. 2 is dC/dt = Vmax df/dt + ..., and df/dt is in d-1, so Vmax is in mol m-3 (a yield), as the fit plan says; the paper's Table 2 and the `simulate_ac.py` docstring print mol m-3 d-1. Values unaffected |
 | kclim_ref | Speed of the switch | Avocado value in Table 2 | **Refitted once**, shared | 0.212 d-1 at 283 K | Conditional on Ea_clim = 59 kJ/mol |
 | Km_clim | Ethylene level for half-speed switching | 0.016 mol m-3 (frozen core) | **Refitted once**, shared | 5.8e-4 mol m-3 (about 28 times smaller) | **Not practically identifiable**: synthetic recovery puts it about x1.36 above truth in 24/24 replicates. Treat as a derived value, not a tomato estimate |
 | f_clim,0 (initial climacteric fraction) | Ripening stage at time zero | Per batch in the avocado work | **Per series** (batch-specific), weak prior N(logit 0.24, 2.5^2); pooled by start-stage group for prediction (v2) | 0.12-0.39 by series | Same idea as Hertog's biological age and Tijskens' biological shift factor; confounded with unknown temperature and harvest stage |
@@ -35,3 +35,21 @@ QSS start, kdiff fixed at 15 d-1 at 25 C, lab-weighted). Equations: Gwanpua 2018
   literature (mango: shared kinetics, refitted starting state per batch).
 - The test-A cold result supports the split only as a direction (2 clusters). It does not validate any single
   parameter value, and Km_clim in particular should not be reported as a tomato estimate.
+
+## Uncertainty on the refitted shared parameters (added 2026-12-07)
+
+Copied from saved files; nothing re-run. Profile intervals: `results/ailsa_craig_fit/profile_qss_k15_lw_x4_summary.csv`
+(95 % profile likelihood). Bootstrap: `bootstrap_qss_k15_lw_x4_summary.csv` (resampling the 4 labs with
+replacement, so the percentiles are crude). Both are conditional on the fixed terms above (Ea values, kdiff,
+density, gas seed).
+
+| Parameter | Best | 95 % profile interval | Lab-bootstrap 2.5-97.5 % | Reading |
+|---|---|---|---|---|
+| Vmax (mol m-3) | 0.115 | 0.065 to 1.20 (upper end near a bound) | 0.091 to 0.160 | Weakly identified: profile spans about 20-fold |
+| kclim_ref (d-1, 283 K) | 0.212 | 0.118 to 0.498 | 0.181 to 0.464 | Identified within a factor of about 2-4 |
+| kclim at 25 C (d-1) | 0.758 | — | 0.648 to 1.66 | Derived from kclim_ref and Ea_clim = 59 kJ/mol |
+| Km_clim (mol m-3) | 5.8e-4 | no lower limit to 2.1e-3 | 4.5e-4 to 1.4e-3 | Not identifiable (no lower profile limit); do not report as a tomato estimate |
+| theta = kdiff Km/Vmax at 25 C | 0.075 | — | 0.069 to 0.185 | The combination the data constrain best |
+
+The narrow bootstrap ranges next to the wide profile ranges show that the bootstrap, with only 4 labs, understates
+the uncertainty. The profile intervals are the ones to quote.

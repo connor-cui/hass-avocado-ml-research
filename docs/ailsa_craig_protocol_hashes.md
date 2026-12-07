@@ -55,3 +55,28 @@ Scoring command (run once; it takes and commits a lock before reading test A):
 
     python -I model/ailsa_craig/score_testA.py --score-test-a
 
+
+## Late record, added 2026-12-07 (after test A was scored): data hash and prior-exposure disclosure
+
+AI-written (Claude), after the research-grade audit. Nothing above is edited; this section only adds.
+
+- **Data file hash, recorded late.** The plan (`docs/ailsa_craig_fit_plan.md`, Stage 1 step 4) said the hash of
+  `Ailsa_Craig_Integrated.csv` would be recorded at freezing. It was not. Computed now with
+  `git show <commit>:data/experimental/ailsa_craig/Ailsa_Craig_Integrated.csv | sha256sum`; the committed file is
+  identical at every relevant commit, and its last change is 6f3bacb (2026-12-05, before the freeze):
+
+| Commit | Role | SHA-256 of `data/experimental/ailsa_craig/Ailsa_Craig_Integrated.csv` |
+|---|---|---|
+| 04cc251 | protocol freeze | `3b281c28ad0454093451156a048207e1ef7b1badd68634e0c350f9ac215c5703` |
+| 1fd0935 | HEAD when scored | `3b281c28ad0454093451156a048207e1ef7b1badd68634e0c350f9ac215c5703` |
+| a2c8d00 | scored outputs saved | `3b281c28ad0454093451156a048207e1ef7b1badd68634e0c350f9ac215c5703` |
+
+  Because the hash was recorded after scoring, it shows the data did not change; it is not a pre-registered
+  commitment. The scoring script separately checked the data folder against 04cc251 before scoring.
+- **Prior exposure, corrected disclosure.** The lines above say test-A ethylene values had not been opened by the AI.
+  That is true for the sessions that wrote the protocol and the scoring script and fitted the models. It is not
+  true of the project as a whole: the test-A curves were digitised by AI agents, and on 2026-12-05 AI auditor
+  sub-agents re-measured every extracted point, test-A series included, against the source figures
+  (`docs/ailsa_craig_protocol_screen.md`, "Result (2026-12-05)"). The values were therefore seen during data
+  checking, before the freeze, though not used in model choice. A reader should weigh test A as pre-registered
+  with disclosed prior exposure of the data checkers (Weston et al. 2019, doi:10.1177/2515245919848684).

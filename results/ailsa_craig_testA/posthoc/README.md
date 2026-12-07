@@ -1,4 +1,4 @@
-# POST HOC: why Gwanpua won test-A cold start (2026-12-06)
+# POST HOC: where Gwanpua's better test-A cold-start shape scores came from (2026-12-06; title reworded 2026-12-07)
 
 AI-run and AI-written (Claude). **Post hoc**, logged in `docs/ailsa_craig_deviations_log.md` before running.
 `model/ailsa_craig/posthoc_testA_decompose.py` read only the saved scored outputs; nothing was refitted, and the

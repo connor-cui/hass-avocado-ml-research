@@ -1,7 +1,7 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-06 (evening) EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-07 EST.
 
 ## Where things stand
 
@@ -10,7 +10,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Protocol screen and PDF audit | done; ITO21 fails rule X4 as written -> decided 12-05: excluded. PRIMARY set = 9 series / 4 labs (`_x4`); the 5-lab set (`_scr`) is the sensitivity analysis | `docs/ailsa_craig_protocol_screen.md`, deviations log |
 | Both sets re-run after the F_TOL solver fix | done: every step rc=0 in both logs (the wrapper's exit 1 came from a no-overwrite guard on an options stub and a stray `tail`; no results affected) | `rerun_x4_tolfix_20261205.log`, `rerun_scr_tolfix_20261205.log` |
 | Research review of fixes (deep research, 4 notes) | done 12-06 | `reports/Ailsa Craig fixes after X4 rerun.md` |
-| **Review fixes implemented** (bug-1 gap reference in ripe/basal, tail round-off, verdicts naming effect/control, leak and single-temperature guards, functional-mean baseline, effect report with Bayesian verdict and selection adjustment, bounds report, both-set combiner, recovery v2) | done, 32 tests pass; branch `ailsa-craig-fixes-20261206` merged (f5b4dc2) | deviations log 12-06 row |
+| **Review fixes implemented** (bug-1 gap reference in ripe/basal, tail round-off, verdicts naming effect/control, leak and single-temperature guards, functional-mean baseline, effect report with Bayesian verdict and selection adjustment, bounds report, both-set combiner, recovery v2) | done, 39 Ailsa Craig tests pass (corrected 12-07 from "32"; 21 in `test_ailsa_craig_eval.py`, 18 in `test_ailsa_craig_simulator.py`); branch `ailsa-craig-fixes-20261206` merged (f5b4dc2) | deviations log 12-06 row |
 | Fixes rerun, both sets (LOLO ripe/basal/tail, stage 5, functional mean, stage 4/5, effect + bounds reports, combiner) | main results done 04:58 (all rc=0). Follow-up fixes 05:00-05:15: effect report kept all labs in the selection set, blend counted as a candidate, duplicates counted once; cold bar in stage 4/5 = better of kernel and functional mean curves (ed03a76, 4ab398d). synthetic recovery v2 done 06:16 (both sets) | `rerun_fixes_20261206_{x4,scr,both}.log`, `effect_report_{x4,scr}*.csv`, `dev_sets_combined_*.csv`, `bounds_report_{x4,scr}.csv` |
 | Second double independent critique (code/leakage + evaluation) | done 12-06; all confirmed fixes applied, ripe LOLO and reports re-run (4ec148e, 60d88d1) | deviations log 12-06 rows |
 | Dev decision rule amended (effect criteria; test A = direction in both clusters) | written 12-05 before the rerun; binds after the user's review | `docs/ailsa_craig_fit_plan.md` |
@@ -23,7 +23,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Final metrics sent to the user | 2026-12-05 | |
 | Post-test-A deep research (6 literature notes + report) | done 12-06 | `reports/Ailsa Craig gaps after test A.md` |
 | Metric-mismatch deviation logged (verdict unchanged) | done 12-06 | deviations log |
-| POST HOC decomposition of the test-A cold win (saved scores only) | done 12-06: win is in the 3 breaker-start series (Gwanpua shape skill 0.63 vs <= 0.15 for mean curves); not better peak timing but the size of the rise and fall; functional mean worse than flat on test A | `results/ailsa_craig_testA/posthoc/` |
+| POST HOC decomposition of the test-A cold result (saved scores only) | done 12-06: win is in the 3 breaker-start series (Gwanpua shape skill 0.63 vs <= 0.15 for mean curves); not better peak timing but the size of the rise and fall; functional mean worse than flat on test A | `results/ailsa_craig_testA/posthoc/` |
 | Exploratory dev-only aligned mean curve (candidate cold baseline for test B) | done 12-06: dev shape 0.496 (4-lab; Gwanpua 0.581, functional mean 0.534) / 0.490 (5-lab; 0.573, 0.465). Must never be scored on test A | `model/ailsa_craig/baseline_aligned.py`, `aligned_meancurve_{x4,scr}_shape.csv` |
 | Avocado-to-tomato parameter table (kept / refitted / per batch) | done 12-06 | `docs/ailsa_craig_parameter_transfer_table.md` |
 | `.venv` rebuilt (user OK in chat: "Yes, rebuild it") | done 12-06: old broken env kept as `.venv_broken_codex_20261206/` (gitignored, not deleted); new env on Python 3.12.10 from `requirements.txt`, `pip check` clean, `setup.ps1 -CheckOnly` passes (fixed a PowerShell 5.1 quoting bug in its import check). Syntax check passes; the post hoc script reproduces its outputs byte for byte. Unit tests: 10 failures + 4 errors, all pre-existing (the same tests fail with the old packages, which gave 22 + 4) except `test_environments_retained_at_original_paths`, which checks the old `.venv/pyvenv.cfg` bytes and fails by design after a rebuild. `statsmodels` not installed (not in requirements) | `scripts/setup.ps1` |
@@ -64,7 +64,7 @@ no locked test has been scored. Sources: `stage4_{x4,scr}_decisions.csv`, `stage
   against every baseline (opposite of development on absolute error); warm start mixed against the template.
   A direction, not a demonstrated effect.
 
-## In progress (2026-12-06, afternoon)
+## Earlier progress notes (2026-12-06, afternoon; items below are finished)
 
 | Item | State | Where |
 |---|---|---|
