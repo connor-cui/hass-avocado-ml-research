@@ -25,7 +25,23 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 - Emulator v1 FAILED its simulation-only accuracy rule (0.063 > 0.05) at `7f4a8e1`. Amendment 1 (`06b09d0`) allowed one larger emulator; v2 PASSED (0.017, `3d4e8e7`).
 - The sampler validation FAILED: 1 of 20 synthetic runs met R-hat < 1.01 and ESS >= 400 (>= 18 needed). Commit `04ea2bb`.
 - The gate stopped LOBO, so no real barrel was sampled. Two independent reviews (`results_study3b/review_A.md`, `review_B.md`) found no bug; four non-verdict-changing deviations are logged in `deviations_study3b.json`. Written up in README and SUMMARY.
-- Possible next step (not started; needs the student's go-ahead): a separately preregistered Study 3c with a stronger sampler (deeper trajectories or NUTS, dense metric), truncated synthetic truths and saved per-chain diagnostics. Study 3b stays FAILED regardless.
+- Study 3c is DRAFTED, NOT HASHED (`study3c.py`, `protocol_study3c.json`): a hand-written Stan-style NUTS. The pre-hash smoke test (`results_study3c/smoke_pre_hash.txt`, one DEV set) showed the centred form at depth 6-7 after warm-up and the non-centred form stuck at depth 10. A divergence-counting bug was found by the review and fixed (`a52ab23`).
+
+**Research-grade review (7 Dec)**, in `reports/Hass ML research grade review.md`, notes under `research_notes/Hass ML research grade review/`. Verdict: an honest exploratory project, not yet research-grade.
+- **Process: partly.** Computation: NOT (every sampler, diagnostic and score is home-made). Evaluation: partly. Methods coverage: partly. Claims: partly.
+- **Minimum path** (no new data): gap ranks 1 (done), 5-10 and 12.
+  - a programme ledger plus "exploratory" declaration;
+  - a prior-knowledge annex per protocol;
+  - TOST/margins, with 3m relabelled "inconclusive (+/-30%)";
+  - rename the "conformal" intervals and use barrel-level jackknife+;
+  - an AI-disclosure Methods paragraph, a rename to "AI adversarial audit" and one human reviewer;
+  - a reproduction package;
+  - relabel Study 1.
+- **Study 3c is only worth running after:**
+  - an established sampler (Pyro/NumPyro/Stan; needs the student's OK to install);
+  - an identifiability check;
+  - emulator error in the likelihood plus exact-ODE validation data;
+  - the centred form first.
 
 Next candidates:
 - **(a)** done as Study 3m.
