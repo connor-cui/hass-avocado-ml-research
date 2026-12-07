@@ -16,6 +16,37 @@ external test (test A, 2 independent clusters) was scored once on 2026-12-06:
 `docs/ailsa_craig_testA_RESULT_20261206.md`. Evidence grade: development results are exploratory; test A is a
 pre-registered, once-only test with 2 clusters, so it gives a direction, not a significance test.
 
+## Claim box (AI draft, 2026-12-07; awaiting the student's approval)
+
+> **Claim.** In a pre-registered, once-only external test on 2 independent lab clusters, the transferred Gwanpua
+> model had a lower cold-start curve-shape error than every pre-specified baseline in both clusters (4-lab primary
+> fit; 5-lab sensitivity fit the same direction).
+>
+> **Evidence grade.** Hypothesis-generating: one pre-registered first test, direction only. With 2 clusters the
+> smallest attainable exact sign-flip p is 0.25, so no significance claim is possible. Prior exposure is disclosed:
+> AI data checkers re-measured the test-A points before the protocol was frozen.
+>
+> **Qualifiers.** The advantage comes from the 3 breaker-start series; BAR12 (the only full rise from mature green)
+> went the other way. Warm start (first 2 points known) was mixed against the best warm baseline. On development
+> (leave-one-lab-out), the model was not shown to help: on the development shape score it was worse than the
+> functional mean curve and the exploratory aligned mean curve. Test temperatures were not reported and were
+> assumed (19-25 C). Km_clim is not identifiable; parameter values are conditional on the transferred avocado
+> terms.
+>
+> **Not claimed.** That the model generalises to new labs, is significantly better, or gives tomato parameter
+> estimates.
+
+## Context of use (AI draft, 2026-12-07)
+
+Question: can the structure of an avocado ethylene model, refitted once for tomato, forecast the *shape* of an
+Ailsa Craig tomato's postharvest climacteric ethylene curve from a known start stage (cold start) or from its
+first two measurements (warm start)? Domain: detached Ailsa Craig fruit, mature green to breaker+ at the time
+origin, constant 20-25 C storage (development data; the model's temperature terms are avocado values and are
+untested for tomato outside this range). Use capacity: a research comparison of model structures, not a decision
+tool for storage or trade. Influence on any decision: none; the result informs which baselines and data test B
+needs. Consequence of being wrong: a misleading research claim, which is why the evidence grade above is stated
+with every result.
+
 ## Data
 
 - `data/experimental/ailsa_craig/Ailsa_Craig_Integrated.csv`: every digitised point with source DOI, figure, units,
