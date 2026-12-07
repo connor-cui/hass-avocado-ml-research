@@ -43,10 +43,30 @@ def build_aligned(train, h=H):
     return MC.build_curve(shifted, h)
 
 
+STAGE_RULE = "v1"
+
+
+def wmedian(v, w):
+    o = np.argsort(v)
+    v, w = np.asarray(v, float)[o], np.asarray(w, float)[o]
+    c = np.cumsum(w) / w.sum()
+    i = int(np.searchsorted(c, 0.5))
+    return float(v[i]) if not np.isclose(c[i], 0.5) else float((v[i] + v[i + 1]) / 2)
+
+
 def tp_hat(train, sid):
+    """v1: median peak day of the same start-stage group (any size), else of all training series.
+    Repair 12-07 (critique F1), rules shared with baseline_sitar.stage_pool: 'gwanpua' = the group only with
+    >= 3 training series from >= 2 labs, lab-weighted median, else all training series lab-weighted;
+    'nostage' = all training series, lab-weighted median."""
     g = E.STAGE.get(sid)
-    days = [peak_day(s) for s in train if g is not None and E.STAGE.get(s["id"]) == g]
-    return float(np.median(days if days else [peak_day(s) for s in train]))
+    if STAGE_RULE == "v1":
+        days = [peak_day(s) for s in train if g is not None and E.STAGE.get(s["id"]) == g]
+        return float(np.median(days if days else [peak_day(s) for s in train]))
+    grp = [s for s in train if g is not None and E.STAGE.get(s["id"]) == g]
+    sel = grp if (STAGE_RULE == "gwanpua" and len(grp) >= 3 and len({s["lab"] for s in grp}) >= 2) else train
+    labs = [s["lab"] for s in sel]
+    return wmedian([peak_day(s) for s in sel], [1.0 / labs.count(lab) for lab in labs])
 
 
 def shape(y, pred):
@@ -55,6 +75,9 @@ def shape(y, pred):
 
 
 def main():
+    global STAGE_RULE
+    if "--stage-rule" in sys.argv:
+        STAGE_RULE = sys.argv[sys.argv.index("--stage-rule") + 1]
     series = F.load_series(F.DEV_SERIES)
     labs = sorted({s["lab"] for s in series})
     pts, per = [], []
@@ -70,7 +93,7 @@ def main():
             pts += [{"Held-out lab": held, "Series": ser["id"], "Model": "Aligned mean curve (h=2 d)", "Index": j,
                      "t": float(ser["t"][j]), "Temp": ser["temp"], "y": float(ser["y"][j]),
                      "Cold pred": float(cold[j])} for j in range(len(ser["y"]))]
-    sfx = F.RUN_SUFFIX
+    sfx = F.RUN_SUFFIX + {"v1": "", "gwanpua": "_stagerule", "nostage": "_nostage"}[STAGE_RULE]
     pd.DataFrame(pts).to_csv(F.OUT / f"aligned_meancurve{sfx}_points.csv", index=False)
     per = pd.DataFrame(per)
     per.to_csv(F.OUT / f"aligned_meancurve{sfx}_shape.csv", index=False)

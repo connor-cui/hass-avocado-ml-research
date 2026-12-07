@@ -292,6 +292,29 @@ def peak_info(fit):
     return nmax, float(g[int(np.argmax(hz))]), float(hz.max() - hz.min())
 
 
+def stage_pool(train, sid, rule):
+    """Training series whose shifts set the held-out series' shift, and their weights.
+    v1 (first logged run): same start-stage group, any size, equal weights; else all training series.
+    gwanpua (repair 12-07, critique F1): evaluate_ac.gap_groups rule: the group only with >= 3 training series
+    from >= 2 labs, lab-equal weights; else all training series, lab-equal weights.
+    nostage (repair 12-07, sensitivity): all training series, lab-equal weights."""
+    g = E.STAGE.get(sid)
+    grp = [s for s in train if g is not None and E.STAGE.get(s["id"]) == g]
+    if rule == "v1":
+        sel = grp if grp else train
+        return sel, np.ones(len(sel)) / len(sel)
+    if rule == "gwanpua" and len(grp) >= 3 and len({s["lab"] for s in grp}) >= 2:
+        sel = grp
+    else:
+        sel = train
+    labs = [s["lab"] for s in sel]
+    w = np.array([1.0 / labs.count(lab) for lab in labs])
+    return sel, w / w.sum()
+
+
+STAGE_RULE = "v1"
+
+
 def lolo(series, labs, df):
     pts, per = [], []
     name = f"SITAR (df={df})" + ("" if df == PRIMARY_DF else " [sensitivity]")
@@ -299,13 +322,13 @@ def lolo(series, labs, df):
         train = [s for s in series if s["lab"] != held]
         fit = fit_sitar(train, df)
         for ser in [s for s in series if s["lab"] == held]:
-            g = E.STAGE.get(ser["id"])
-            grp = [fit["b"][s["id"]] for s in train if g is not None and E.STAGE.get(s["id"]) == g]
-            bbar = float(np.mean(grp if grp else list(fit["b"].values())))
+            sel, w = stage_pool(train, ser["id"], STAGE_RULE)
+            grp = sel
+            bbar = float(np.sum(w * np.array([fit["b"][s["id"]] for s in sel])))
             cold = np.exp(fit["h"](MC.t25(ser) - bbar)) - C
             per.append({"Held-out lab": held, "Series": ser["id"], "Stage": E.STAGE.get(ser["id"], "?"), "df": df,
                         "Primary": df == PRIMARY_DF, "Predicted shift b_bar (d)": bbar,
-                        "Shift group size": len(grp) if grp else len(train), "n points": len(ser["y"]),
+                        "Shift group size": len(grp), "Stage rule": STAGE_RULE, "n points": len(ser["y"]),
                         "Shape score": shape(ser["y"], cold) if len(ser["y"]) > 1 else np.nan,
                         "Abs log-RMSE": abs_logrmse(ser["y"], cold),
                         "Fold s_a": fit["s_a"], "Fold s_b (d)": fit["s_b"], "Fold s": fit["s"],
@@ -387,7 +410,28 @@ def simulation_check(series, fit_true, n_rep=12, big_mult=4, n_big=3):
 
 
 # ------------------------------------------------------------------ main
+def main_stage_rule(rule):
+    """Repair run (12-07, critique F1): primary df only, one stage rule; writes *_{rule}_* files."""
+    global STAGE_RULE
+    STAGE_RULE = rule
+    series = F.load_series(F.DEV_SERIES)
+    labs = sorted({s["lab"] for s in series})
+    sfx = F.RUN_SUFFIX
+    p, q = lolo(series, labs, PRIMARY_DF)
+    tag = {"gwanpua": "stagerule", "nostage": "nostage"}[rule]
+    pd.DataFrame(p).to_csv(F.OUT / f"sitar_baseline{sfx}_{tag}_points.csv", index=False)
+    q = pd.DataFrame(q)
+    q.to_csv(F.OUT / f"sitar_baseline{sfx}_{tag}_shape.csv", index=False)
+    ls, la = lab_means(q, "Shape score"), lab_means(q, "Abs log-RMSE")
+    print(q[["Held-out lab", "Series", "Stage", "Shift group size", "Predicted shift b_bar (d)", "Shape score"]]
+          .round(3).to_string(index=False))
+    print(f"SITAR-type df={PRIMARY_DF}, stage rule {rule} ({F.DEV_SET_ID}): shape {ls.mean():.3f} "
+          f"per lab {ls.round(3).to_dict()}; abs {la.mean():.3f}")
+
+
 def main():
+    if "--stage-rule" in sys.argv:
+        return main_stage_rule(sys.argv[sys.argv.index("--stage-rule") + 1])
     t0 = time.time()
     series = F.load_series(F.DEV_SERIES)
     labs = sorted({s["lab"] for s in series})

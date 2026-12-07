@@ -1,0 +1,12 @@
+Held-out lab       Series  Stage  Shift group size  Predicted shift b_bar (d)  Shape score
+       CAN09 CAN09-T1-MGH     MG                 8                      0.137        0.104
+       CAN09 CAN09-T1-RRH    BR+                 8                      0.137        0.598
+       GAM20 GAM20-F2A-MG     MG                 7                     -0.310        0.637
+       GAM20 GAM20-F2B-BR    BR+                 7                     -0.310        0.280
+       GAM20 GAM20-F2C-EO    BR+                 7                     -0.310        0.161
+       ITO21 ITO21-F3C-WT    BR+                 9                      0.018        0.252
+        MA16  MA16-F1-MG1     MG                 7                      0.148        1.127
+        MA16 MA16-AF1-MG2 lateMG                 7                      0.148        0.329
+        MA16 MA16-AF1-MG3 lateMG                 7                      0.148        0.296
+       SAL07 SAL07-F2A-WT     MG                 9                      0.267        0.372
+SITAR-type df=5, stage rule nostage (screened_20261205): shape 0.384 per lab {'CAN09': 0.351, 'GAM20': 0.359, 'ITO21': 0.252, 'MA16': 0.584, 'SAL07': 0.372}; abs 0.731

@@ -1,0 +1,7 @@
+Set,Baseline,Lab-mean shape,Gwanpua v2,Gain vs Gwanpua,Labs better,Worst lab diff,Harm limit (3 x margin),Sign-flip p,Effect criteria met vs Gwanpua,Per-lab diff
+_scr,"SITAR-type df5, v1 stage rule",0.498,0.573,0.131,2/5 (need 4),0.103,0.172,0.5,False,"{'CAN09': 0.103, 'GAM20': -0.31, 'ITO21': 0.006, 'MA16': -0.2, 'SAL07': 0.025}"
+_scr,"SITAR-type df5, Gwanpua stage rule (repair primary)",0.524,0.573,0.087,2/5 (need 4),0.16,0.172,0.625,False,"{'CAN09': 0.106, 'GAM20': -0.339, 'ITO21': 0.16, 'MA16': -0.202, 'SAL07': 0.025}"
+_scr,"SITAR-type df5, no stage (repair sensitivity)",0.384,0.573,0.331,4/5 (need 4),0.084,0.172,0.125,True,"{'CAN09': 0.084, 'GAM20': -0.288, 'ITO21': -0.296, 'MA16': -0.111, 'SAL07': -0.339}"
+_scr,"Aligned mean curve, v1 stage rule",0.49,0.573,0.146,4/5 (need 4),0.126,0.172,0.25,True,"{'CAN09': -0.036, 'GAM20': -0.26, 'ITO21': -0.153, 'MA16': 0.126, 'SAL07': -0.095}"
+_scr,"Aligned mean curve, Gwanpua stage rule",0.536,0.573,0.065,3/5 (need 4),0.126,0.172,0.5625,False,"{'CAN09': -0.036, 'GAM20': -0.209, 'ITO21': 0.028, 'MA16': 0.126, 'SAL07': -0.095}"
+_scr,"Aligned mean curve, no stage",0.515,0.573,0.102,4/5 (need 4),0.126,0.172,0.3125,True,"{'CAN09': -0.019, 'GAM20': -0.209, 'ITO21': -0.153, 'MA16': 0.126, 'SAL07': -0.038}"
