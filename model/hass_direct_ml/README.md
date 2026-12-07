@@ -3,6 +3,12 @@
 Status (2 Dec 2026): **exploratory**. Every dataset here was analysed earlier in this project, so a "success"
 means the method works on these data, not that it is confirmed. Confirmation needs unseen data.
 
+Wording conventions (7 Dec 2026, after `reports/Hass ML research grade review.md`):
+- **Verdicts.** **Met**; **not met** (a valid test, with the effect too small or in the wrong direction); **not evaluable** (the reference or the test itself was invalid).
+- **"Double independent critique" / "independent review"** below means an **AI adversarial audit**: two Claude subagents read the code and outputs. They are the same model family as the code author, so this is not independent peer review. No human has yet re-run the code.
+- **"Conformal" / "CV conformal" intervals** below are **leave-one-barrel-out recalibrated intervals** (the plain jackknife/CV form). They pool readings, not barrels, and carry **no finite-sample coverage guarantee**. With 9 calibration barrels, coverage conditional on the calibration set is roughly Beta(9, 1) (SD about 0.09).
+- **"No difference shown"** is **not parity or equivalence**. See `results_equivalence/tost.json` for the equivalence bounds the 10 barrels can support.
+
 Protocol: `protocol_as_hashed.json` (SHA-256 `2686967c…`, stamped 2026-12-02 18:49 UTC in
 `prerun_hashes.json`, before any model in this folder was fitted). `protocol.json` holds the same text plus
 clarifications. Those were committed to GitHub in `943ebd0` at 14:46 local time, before Study 2 trained and
@@ -10,9 +16,9 @@ before Study 3's emulator was saved. It also holds a resource-only deviation.
 
 | # | Method (where ML goes in the model) | Preregistered verdict | One-line result |
 |---|---|---|---|
-| 1 | **Universal differential equation (UDE)**: a small neural network replaces only the softening-rate term, fed by the published model's own states; then symbolic regression (SINDy/STLSQ) turns it back into an equation | **Met** (non-inferiority) | 80.4 Hz CV error: matches black-box ML (GP 78.8) and beats the mechanism (93.9 refit, 105.6 published). Fails on an unseen ethylene treatment (226.7 Hz). |
-| 2 | **Neural posterior estimation (simulation-based inference)**: a network trained on 120,000 model runs returns the parameter posterior for a barrel in about 1 ms | **Not met** (see erratum 1: the check could not be evaluated) | Calibration on simulations passes; agreement with exact MCMC failed, but the MCMC reference never converged. |
-| 2b | **Bounded mixture-density NPE** (follow-up, preregistered before training) | **Met** | Calibrated on 1,000 simulations (coverage and rank tests pass); all medians within 0.25 of exact MCMC on T02/T05; 8 ms per posterior. |
+| 1 | **Universal differential equation (UDE)**: a small neural network replaces only the softening-rate term, fed by the published model's own states; then symbolic regression (SINDy/STLSQ) turns it back into an equation | **Conditions 1-2 met on the point rule; condition 3 not validly evaluable** (erratum 3; the nested version failed in 1 of 5 folds). Relabelled 7 Dec (pass-1 audit item 1). | 80.4 Hz CV error: matches black-box ML (GP 78.8) and beats the mechanism (93.9 refit, 105.6 published). Fails on an unseen ethylene treatment (226.7 Hz). |
+| 2 | **Neural posterior estimation (simulation-based inference)**: a network trained on 120,000 model runs returns the parameter posterior for a barrel in about 1 ms | **Not evaluable** (erratum 1: the MCMC reference never converged, so the agreement check could not be evaluated) | Calibration on simulations passes; agreement with exact MCMC failed, but the MCMC reference never converged. |
+| 2b | **Bounded mixture-density NPE** (second attempt after Study 2 failed; preregistered before training) | **Met** (second attempt) | Calibrated on 1,000 simulations (coverage and rank tests pass); all medians within 0.25 of exact MCMC on T02/T05; 8 ms per posterior. |
 | 2c | **Design-conditioned mixture NPE, frozen and applied to an unseen study** (Eaks 1983 Hass, 5 series) | **Not met** | Calibrated on 2,000 simulations (A passed). Only 2/5 exact-MCMC references adequate (3 needed), and on both the network's log kdiff_ref median is about 1.3 off (limit 0.3). |
 | 3 | **Neural emulator + hierarchical Bayes**: a network stands in for the ODE so a barrel-level hierarchical model can be sampled; leave-one-barrel-out forecasts | **Not met** | 0.138 vs 0.132 nmol/kg/s for a simple shared refit; better on 4 of 10 barrels. Emulator itself is accurate (RMSE 0.038 log-units). |
 

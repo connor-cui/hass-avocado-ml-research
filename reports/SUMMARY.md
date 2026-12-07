@@ -1,6 +1,6 @@
 # Hass avocado ML research: summary (2 Dec 2026, updated after the direct-ML studies)
 
-This is the one-page entry point. Every analysis below was planned in advance, validated on groups kept apart from training, and independently reviewed. Corrections from review are applied, and each report keeps its errata. Tomato work from earlier in the project is in `model/ml_calibration/` and is outside the current Hass focus.
+This is the one-page entry point. Every analysis below was planned in advance and validated on groups kept apart from training. Each was then audited by two AI agents (an AI adversarial audit, not independent human review). Corrections from review are applied, and each report keeps its errata. Tomato work from earlier in the project is in `model/ml_calibration/` and is outside the current Hass focus.
 
 ## What we can claim
 
@@ -42,14 +42,14 @@ This is the one-page entry point. Every analysis below was planned in advance, v
      - Only 2 of 5 exact-MCMC references were adequate (3 needed).
      - On both, the network's log kdiff_ref median was about 1.3 off, against a limit of 0.3.
      - Forecasts from the first 4 readings were worse than the published parameters on 4 of 4 series.
-     - Two independent critiques confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
+     - An AI adversarial audit (two AI agents) confirmed the verdict. Post-hoc corrections, such as removing stuck MCMC walkers, do not change it.
      - A post-hoc recheck with importance sampling confirmed the MCMC reference on 2 wk 0 °C and found no mode the sampler had missed. The network's error there (1.26) is real.
      - Lesson: passing calibration on simulations did not carry over to a new lab and assay.
    - **Study 3b (7 Dec, failed at its gate).** A consistent emulator passed (after one disclosed amendment), but the hand-written HMC converged on only 1 of 20 simulated data sets (18 needed).
      - Under the protocol no real barrel was analysed, so whether hierarchical pooling helps is still open.
-     - Two independent reviews found no code bug; the failure is computational (a 64-step trajectory cap, separated chains).
+     - An AI adversarial audit (two AI agents) found no code bug; the failure is computational (a 64-step trajectory cap, separated chains).
    - **Study 3m (6 Dec).** The paper's own barrel mass balance (Eq. 14) was added so mechanistic forecasts make their own barrel gas.
-     - Consistently trained mechanistic forecasters then reach parity with a conformal GP: 4.55 vs 4.36 on the 90% interval score, with no difference shown.
+     - Consistently trained mechanistic forecasters then show no difference from a GP with leave-one-barrel-out recalibrated intervals: 4.55 vs 4.36 on the 90% interval score. This is inconclusive, not parity: 10 barrels cannot rule out differences of roughly ±30% (`results_equivalence/tost.json`).
      - They do not beat it.
    - **Study 3i (6 Dec).** Forecasts were re-scored without the leak, driving each held-out barrel by its inlet gas.
      - No mechanistic probabilistic forecaster beat a conformal GP.
@@ -61,7 +61,7 @@ This is the one-page entry point. Every analysis below was planned in advance, v
    - **P1 detector test on digitised Eaks 1978 (6 Dec).** The preregistered pass (AUC 0.905) did not survive critique.
      - Once a day-0 scoring artefact is removed, the network-based misspecification scores are at chance.
      - Only the plain published-parameter misfit, with no ML, flags the high-temperature series.
-   - **Study 1 (met, as non-inferiority).** A neural softening-rate term inside the Gwanpua firmness equation reaches 80.4 Hz cross-validated error on Cranfield fruit. That matches black-box ML (GP 78.8) and beats the mechanism (93.9). It is the best model on Chile (143.1).
+   - **Study 1 (conditions 1–2 met on the point rule; the symbolic-law condition not validly evaluable).** A neural softening-rate term inside the Gwanpua firmness equation reaches 80.4 Hz cross-validated error on Cranfield fruit. That matches black-box ML (GP 78.8) and beats the mechanism (93.9). It is the best model on Chile (143.1).
      - It fails on an unseen ethylene treatment (226.7).
      - Its symbolic law is not identifiable.
    - **Study 3 (not met).** A neural emulator plus hierarchical Bayes did not beat one shared refit across held-out barrels (0.138 vs 0.132 nmol/kg/s).
@@ -98,6 +98,8 @@ This is the one-page entry point. Every analysis below was planned in advance, v
 
 ## Status
 
-**Methods: research-grade.** Preregistration with hashes, grouped validation, independent adversarial review, errata, tests and environment records.
+**Methods: not yet research-grade** (see `reports/Hass ML research grade review.md`).
+- **Strengths:** preregistration with hashes, grouped validation, an AI adversarial audit, errata, and reporting of every result.
+- **Gaps:** home-made samplers and diagnostics; no human reviewer yet; equivalence not testable with 10 barrels; no reproduction package yet.
 
 **Evidence: exploratory beyond one harvest per question.** No external Hass result is confirmatory yet.
