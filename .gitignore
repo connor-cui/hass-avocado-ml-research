@@ -56,3 +56,6 @@ data/experimental/**/*.pdf
 data/experimental/**/*.docx
 data/experimental/**/*.doc
 *.pdf
+
+# Sealed external-test digitisations for the cultivar arms (2026-12-08): never committed; only hashes are
+sealed/
