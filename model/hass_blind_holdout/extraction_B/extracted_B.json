@@ -1,0 +1,66 @@
+{
+  "_meta": {
+    "digitiser": "B (Claude subagent), independent of A; extraction_A/, extracted*.json of others, score*.py and frozen_grid* were not opened",
+    "date": "2026-12-08",
+    "tools": "pypdf 7.2.0 (system Python 3.15, appended to sys.path) + Pillow/numpy from project .venv (read-only use, nothing installed). Page images and scripts' outputs under extraction_B/pages/. Full details in extraction_B/digitisation_log.md"
+  },
+  "D1": {
+    "source_object": "Figures 1, 3 and 5 (pressure vs days; Figs 1-6 are a single embedded image on pdf page 2) plus Results text (pdf pages 2-3). Line-style legends: Fig 2 (6-15 C, shared with Fig 1), Fig 3 (18-27 C), Fig 5 (30-39 C). Table 1 lists the 12 temperatures (relative humidity only).",
+    "method": "mixed: transcribed from Results text for 6, 9, 21, 24, 27 C (rule a); digitised from Figs 1, 3, 5 for 12, 15, 18, 30, 33, 36, 39 C (rule b)",
+    "days_to_ripe": {
+      "6": null,
+      "9": 32,
+      "12": 23.71,
+      "15": 15.77,
+      "18": 11.89,
+      "21": 10,
+      "24": 10,
+      "27": 10,
+      "30": 11.89,
+      "33": 11.89,
+      "36": null,
+      "39": null
+    },
+    "days_to_ripe_digitised_all": {
+      "6": null,
+      "9": 31.68,
+      "12": 23.71,
+      "15": 15.77,
+      "18": 11.89,
+      "21": 9.89,
+      "24": 9.86,
+      "27": 9.86,
+      "30": 11.89,
+      "33": 11.89,
+      "36": null,
+      "39": null
+    },
+    "digitised_bracket_if_floor_marker_read_as_5g_or_10g": {
+      "9": [31.07, 32.0],
+      "12": [23.15, 24.0],
+      "15": [15.3, 16.0],
+      "18": [11.6, 12.0],
+      "21": [9.61, 10.0],
+      "24": [9.52, 10.0],
+      "27": [9.52, 10.0],
+      "30": [11.03, 12.0],
+      "33": [11.03, 12.0]
+    },
+    "text_statements_transcribed": {
+      "6": "did not ripen within the time limits of the experiment (32 days) -> null",
+      "9": "all 8 fruits of the sample tested after 32 days were ripe enough to eat; only 1 of 8 ripe at the 28-day sampling -> 32",
+      "21_24_27": "at 21 C and for temperatures up to and including 27 C, the time required for all fruit in the sample to ripen was 10 days -> 10",
+      "30_33": "average pressures fell faster but ripening was irregular; even after 10 days not every fruit was soft enough to eat (no number of days stated) -> digitised",
+      "33_and_above": "flesh seriously darkened at 33 C and above"
+    },
+    "printed_temperatures": ["6 C (42.8 F)", "9 C (48.2 F)", "12 C (53.6 F)", "15 C (59.0 F)", "18 C (64.4 F)", "21 C (69.8 F)", "24 C (75.2 F)", "27 C (80.6 F)", "30 C (86.0 F)", "33 C (91.4 F)", "36 C (96.8 F)", "39 C (102.2 F)"],
+    "notes": "Temperatures are printed in C (with F in the figure legends), so keys are the printed C values. Pressure axis is 'hundreds of grams', 0-6, linear; 10 g = 0.1 unit = about 2.8 px in the only available image (687x734 px for all six panels). Rule b: first crossing of 10 g by linear interpolation in time of ln(pressure) between the last marker above 10 g and the first marker at/below 10 g. JUDGEMENT CALL (critical): every 'ripe' marker in Figs 1, 3 and 5 rests on the x-axis line; measured centres are 6.5-10.3 g (fig 1), 7.0-8.8 g (fig 3), 9.6 g (fig 5), i.e. within one pixel (~3.5 g) of the 10 g threshold. I used the mean of the axis-resting marker values per panel (8.2 g fig 1, 8.4 g fig 3, 9.6 g fig 5) as the floor value, with zero = the measured centre of the x-axis line near the markers (tick-regression intercepts differ by 0.1-0.6 px). Because the floor is close to 10 g, each crossing lies just before the first floor sample day; the bracket for floor = 5 g .. 10 g is given above. 36 and 39 C: sampled only to day 12; lowest means 0.95 and 2.6 hundred g at day 12 (both never <= 10 g) -> null; which of the two non-softening curves is 36 vs 39 could not be resolved from line styles at this resolution (does not affect the result). 30 and 33 C: both curves reach the same markers at day 10 (20.8 g) and day 12 (axis-resting, 9.6 g); 33 C has 17.3 g at day 8 (if its day-10 marker is not shared, 33 C = 11.71 d). 21/24/27 C: day-8 markers are 179 g (one curve) and 90 g (marker that appears to hold two overlapping circles); curve identity among 21/24/27 is uncertain, but all three reach the floor at day 10 and the crossing is 9.86-9.89 d whichever assignment is used. Text cross-checks: 9 C 1/8 ripe at 28 d and 8/8 at 32 d (digitised 31.68); 21-27 C 10 d (digitised 9.86-9.89); 30-33 C not all ripe at 10 d (digitised 11.89). Primary 'days_to_ripe' applies rule (a) per temperature where the text gives a number; 'days_to_ripe_digitised_all' applies rule (b) uniformly. Note that the text values use an 'all fruit in the sample ripe' criterion and the sampling day, whereas rule (b) uses the lot mean pressure."
+  },
+  "D2": {
+    "source_object": "Table 2 (pdf page 4, journal p. 308): shelf life (days), 'Hass' fruit stored at 6 C for 10 days then ripened at various temperatures, 1991 data",
+    "method": "transcribed",
+    "days_to_ripe": {"15": 15.8, "20": 9.2, "25": 8.6, "30": 9.8},
+    "printed_with_letters": {"15": "15.8a", "20": "9.2bc", "25": "8.6c", "30": "9.8b", "ANOVA": "P<0.001"},
+    "notes": "Read from the scanned page image (full resolution crop) and matched to the PDF text layer. Shelf life = mean days at the ripening temperature for fruit to reach 'fully ripe' (usually 1-2 days after optimum eating firmness), so the 10-day 6 C hold is not included. 30 C did not ripen normally: Results text says fruit ripened at 30 C 'became rubbery in texture and failed to soften normally'; Table 2 still prints 9.8 days, with 100% uneven ripening (vs 77% at 25 C, 1% at 20 C, 0% at 15 C). 25 C softened at the same rate as 20 C per the text; all fruit ripened at 25 and 30 C were commercially unacceptable. 1990 (Table 1) and 1992 (Table 3) experiments ignored as instructed."
+  }
+}
