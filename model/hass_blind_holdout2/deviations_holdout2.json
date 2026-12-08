@@ -1,0 +1,16 @@
+{
+  "study": "Blind holdout 2",
+  "date": "2026-12-08",
+  "written_before": "scoring",
+  "deviations": [
+    {
+      "id": 1,
+      "what": "The protocol expected up to 6 batches (2 seasons x 3 harvests). In the source, the 2014 table (4.1) prints exactly the same values as the 2015 table (4.2); text quotes and appendix ANOVAs show the seasons really differed, so one season's table is missing. Both digitisers found this independently. Scored as 3 batches (early, mid, late), season label uncertain. Decided before scoring.",
+      "effect": "n = 3 batches; with ceil(0.75 n) = 3, every primary rule needs all 3 batches to agree."
+    },
+    {
+      "id": 2,
+      "what": "Digitiser A initially stopped for download permission; the main session downloaded the thesis under the student's in-chat permission for downloads to D: (8 Dec). No effect on data."
+    }
+  ]
+}

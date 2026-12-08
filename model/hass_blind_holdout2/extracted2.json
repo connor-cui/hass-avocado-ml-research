@@ -1,0 +1,48 @@
+{
+  "_merge": "Nthai 2017 Tables 4.1 (2014) and 4.2 (2015) are identical in the source (both digitisers, independently); only 3 distinct harvest batches exist (season label uncertain). Scored as 3 batches. Values transcribed from printed ripening-% tables (no graph reading); A and B identical.",
+  "last_day": 8,
+  "batches": {
+    "early": {
+      "16": {
+        "A": 7.048,
+        "B": 7.0477
+      },
+      "21": {
+        "A": 4.0,
+        "B": 4.0
+      },
+      "25": {
+        "A": 3.493,
+        "B": 3.4925
+      }
+    },
+    "mid": {
+      "16": {
+        "A": 4.919,
+        "B": 4.9189
+      },
+      "21": {
+        "A": 3.267,
+        "B": 3.267
+      },
+      "25": {
+        "A": 2.425,
+        "B": 2.4247
+      }
+    },
+    "late": {
+      "16": {
+        "A": 4.919,
+        "B": 4.9189
+      },
+      "21": {
+        "A": 5.87,
+        "B": 5.8696
+      },
+      "25": {
+        "A": 3.429,
+        "B": 3.4286
+      }
+    }
+  }
+}
