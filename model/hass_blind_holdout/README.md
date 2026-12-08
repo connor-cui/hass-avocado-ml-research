@@ -109,6 +109,9 @@ Holding calibration fixed and adding the shape lowers the error. Changing calibr
 factor. So the edge on these four points comes from the mechanism's shape, not its calibration data. Whether that
 shape is real for Hass rests on the same fragile points (reference-day uncertainty, n = 4).
 
+## Figures
+`figures/figure_1-3.png` (and `.pdf`), with captions in `figures/captions.md`. They are drawn by `make_figures.py` in plain black, in the student's CFP paper format, using the shared style in `model/plot_style.py`.
+
 ## Files
 | File | What it is |
 |---|---|
