@@ -1,0 +1,4 @@
+D1 primary n 4 inside 3 HA PASS | beats blind 3 | mean err phys/blind/Q10 0.077/0.387/0.141 HB PASS
+D1 extended n 6 inside 4 HA MIXED | beats blind 4 | mean err phys/blind/Q10 0.116/0.451/0.217 HB FAIL
+D1 high_temperature_check n 2 inside 0 HA FALSIFIED | beats blind 0 | mean err phys/blind/Q10 0.584/0.163/0.891 HB FAIL
+D2 D2 n 3 inside 1 HA FALSIFIED | beats blind 1 | mean err phys/blind/Q10 0.272/0.224/0.410 HB FAIL
