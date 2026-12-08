@@ -6,6 +6,13 @@ their findings; a third reviewer read v2 cold as the Momotaro session, and v3 ap
 its own git worktree, with `{CULTIVAR}`, `{SLUG}` (branch and doc names), `{PKG}` (Python package name),
 `{INVENTORY_NOTE}`, `{TAG}` and the `<cultivar_specifics>` block filled in. Filled blocks are at the end.
 
+
+**Launch note (2026-12-08, after the tag):** at the student's request each arm keeps everything it creates in
+its own folder under a new top-level `cultivar_models/` folder: `cultivar_models/micro-tom/` and
+`cultivar_models/momotaro/` (code as packages `micro_tom` / `momotaro` inside them, plus `data/`, `results/`,
+`tests/`, `docs/` and a README). The sessions were started as `micro-tom` and `momotaro` with this override in their
+first message; the sealed folders stay at `sealed/<slug>/` in the main folder.
+
 <!-- BRIEF START -->
 You are running one cultivar's arm of a high-school student's research project: transferring the Gwanpua, Qian & East
 (2018) avocado ethylene model to tomato cultivar **{CULTIVAR}**, from data discovery to a research-grade end product.
