@@ -91,7 +91,7 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 - Two AI audits: the process is verified and the code correct. Reworded headline is in the README.
 - **Hardest baseline: DONE (post hoc, audited).** The factor matched or modestly beat Arrhenius rules fitted on Xavier (0.077 vs 0.125), through its levelling-off shape. The edge is fragile (it ties if the 21 C reference is 9 d) and is confounded with calibration source.
 - **Open:**
-  - fit an Arrhenius rule on Gwanpua's published 5-20 C firmness times (structure vs calibration data);
+  - (closed: the matched-slope check, which uses the same Gwanpua calibration without the levelling-off, separates structure from calibration; see the README);
   - the student hand-checks a few digitised points;
   - the student writes the headline in their own words (audited wording is in `model/hass_blind_holdout/README.md`).
 

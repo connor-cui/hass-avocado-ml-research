@@ -97,8 +97,17 @@ on an independent harvest. In a post hoc check it matched or slightly beat tempe
 training fruit. But this edge is small and fragile, and above about 20 °C the mechanism, like every rule tested,
 over-predicted how much faster the fruit ripens.
 
-**Open:** fit an Arrhenius rule on Gwanpua's own published 5-20 °C firmness times, to separate the model's structure
-from its calibration data.
+**Structure vs calibration (post hoc inference from the matched-slope check).**
+
+| Rule | Calibration | Shape | Mean log error |
+|---|---|---|---|
+| MATCHED-SLOPE | the mechanism's own (Gwanpua) 10/20 ratio | straight line, no levelling off | 0.141 |
+| FACTOR | the same | with levelling off | 0.077 |
+| FIT-T3 | Xavier | straight line | 0.125 |
+
+Holding calibration fixed and adding the shape lowers the error. Changing calibration to Xavier does not favour the
+factor. So the edge on these four points comes from the mechanism's shape, not its calibration data. Whether that
+shape is real for Hass rests on the same fragile points (reference-day uncertainty, n = 4).
 
 ## Files
 | File | What it is |
