@@ -619,6 +619,29 @@ sigma 0.3.
   exactly that parameter (about 1.3 off). It also fits the earlier Jacobian check, where its column was about 20×
   smaller than the others. Both links are interpretation, not tests.
 
+### Study 3c v2: batch-age hierarchy with an established sampler (`protocol_study3c_v2.json`, `study3c2.py`) — FAILED at phase 0
+
+**Verdict: STOPPED at its phase-0 self-test. No real barrel was sampled, so there is no hierarchical posterior, no
+tau_f estimate and no primary result.**
+
+- **How the model was chosen.** The model 3c-D's rules chose (35 dimensions) was infeasible on this laptop. In a
+  synthetic timing pilot, Pyro NUTS hit the maximum tree depth on every iteration (11.7 s per iteration), and the
+  multistart found a flat ridge (`results_study3c2/pilot_3cD_model.log`).
+- **The substitute.** The protocol therefore preregistered the batch-age hierarchy instead: logit fclim0 per barrel,
+  the other rates shared. It used Pyro NUTS (an established library), emulator variance in the likelihood and multistart
+  initialisation. This is a disclosed post hoc substitution made for computational reasons. It departs from the 3c-D
+  rules, which kept V_max and kclim per barrel (`deviations_study3c_v2.json`).
+- **Phase-0 self-test result.** Pyro passed the 45-dimensional Gaussian (R-hat 1.004, ESS 5,227) but failed the banana
+  target: R-hat 1.021 and bulk ESS 255, against limits of < 1.01 and ≥ 400. Its moments were accurate. The validation
+  and leave-one-barrel-out gates then refused to run.
+- **AI audit** (`results_study3c2/audit_phase0.md`). The failure is genuine and computed correctly. The root cause is
+  a **design error of ours**: the iteration budget was cut to 1,000/1,000 without checking that the ESS rule could be
+  met on a curved target. It is not a code bug, and it does not show that Pyro is unreliable. The attempt limit allows
+  no further variant under this protocol.
+- **What this means.** Three hierarchical attempts have now failed at computation or gates (3, 3b, 3c v2), and the
+  drafted 3c was never run. Whether pooling helps is still untested. Any new attempt must be the student's decision
+  and a new, separately labelled study, with the self-test budget checked against its rule before hashing.
+
 ### Checks run the same day (no new claims)
 - **`crosscheck_arviz.py` → `results_equivalence/arviz_crosscheck.json`.** The home-made rank R-hat and bulk ESS match
   ArviZ 1.3.0 to machine precision on 100 parameters (0 verdict disagreements). The classic split R-hat matches to
