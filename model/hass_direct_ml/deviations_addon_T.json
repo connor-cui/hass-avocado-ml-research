@@ -1,0 +1,18 @@
+{
+  "study": "Add-on T",
+  "date": "2026-12-08",
+  "deviations": [
+    {"id": 1, "kind": "provenance",
+     "what": "Only protocol_addon_T.json was hashed (ddbd4db). addon_T.py was written after the hash and committed (5433fd3) only after a smoke test that displayed the held-out scores of all arms on the 35 C fold (results_addon_T_smoke_note.md). No code change after that look is evident (the file time precedes the smoke note; the protocol fixes starts, bounds, priors and rules), but it cannot be proven.",
+     "effect": "Cannot have produced a positive claim: the look favoured M2 and both primary rules still failed.",
+     "found_by": "AI audit B (results_addon_audit/audit_B_interpretation.md)",
+     "fix_for_future": "Hash code with the protocol; smoke-test on synthetic or training-only data, or suppress held-out scores."},
+    {"id": 2, "kind": "unstated implementation choices",
+     "what": "M3's g values are bounded at +/-10 and B3's GP hyperparameters are bounded; neither is in the protocol; no fit reached the bounds. B1/B2 clamp rather than extrapolate in day.",
+     "effect": "None found.", "found_by": "AI audit A"},
+    {"id": 3, "kind": "wording erratum",
+     "what": "The result commit 3740707 says the inactivation term 'fixes the 40 C direction (peak 14x->0)'. That is misleading: the term overcorrects at 40 C (predicted peak about 1e-4 of observed, about 10^4x too low). Corrected in the README write-up; commits are not rewritten.",
+     "found_by": "AI audit B"}
+  ],
+  "author": "Claude (AI)"
+}
