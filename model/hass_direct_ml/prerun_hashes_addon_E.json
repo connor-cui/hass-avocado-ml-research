@@ -1,0 +1,6 @@
+{
+  "protocol_addon_E.json": "b2b5cf144dcb2561d3d4ef960a1f8df6648c4f91c5186fdda92a02c3423b679f",
+  "addon_E.py": "28ea7f8b04bed9da072cbd9fc1c511c0e0c2a7591f52ddfb682d7ffbb5965d1b",
+  "stamped_utc": "2026-12-08T09:24:20+00:00",
+  "note": "Protocol and code hashed before any Add-on E fit or score (no smoke test on real data); AI-written (Claude)."
+}

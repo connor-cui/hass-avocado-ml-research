@@ -1,0 +1,20 @@
+{
+  "study": "Add-on E: update one batch-level parameter (logit fclim0, 'biological age') from a barrel's first readings, then forecast the rest (leave-one-barrel-out, Gwanpua 2018 barrels, Eq. 14 mass balance)",
+  "date": "2026-12-08",
+  "written_before": "any Add-on E fit or score. The barrel outcomes and all earlier studies (including Study 3m's shared refits and the failed Study 3c v2 gate) are known, so this is POST HOC with respect to the data. Rules are fixed here.",
+  "why": "Pass-2 idea 10 and pass-4 add-on 1 (biological shift factor; research_notes/Hass small ML addons and fixes/small_hybrid_insertions.md C5, past_works_future_work.md W2): batch age varies between barrels, and it can be learned cheaply from a batch's own first readings with no sampler. Gwanpua 2018 names batch-level fclim0 as future work.",
+  "data": "The 10 GWA18 barrels (barrels.load), log(efflux + 0.01), Eq. 14 mass-balance simulator (study3m.mb_simulate / sim_log, mid flow for T10/T11 as in Study 3m).",
+  "per_fold": "Held-out barrel h. Shared theta = study3m.refit_mb(the 9 other barrels, seed=h) (exactly Study 3m's shared refit). The held-out barrel's readings are split into the first k (by day) and the REST; only the REST is scored.",
+  "arms": {
+    "E0 (no update)": "Shared theta: forecast of the REST.",
+    "E1 (batch-age update)": "Shared theta with only logit fclim0 re-estimated from the first k readings by least squares plus a prior penalty ((fclim0 - shared fclim0) / 1.0)^2 / 2 with sigma 0.3 for the readings (objective SSR/(2*0.3^2) + penalty); bounds published +/- 3; starts at the shared value and +/-1. Forecast of the REST.",
+    "E2 (level shift, no mechanism change)": "Shared-theta forecast of the REST plus the mean log residual (observed minus shared prediction) of the first k readings.",
+    "E3 (scale update of V_max, comparison mechanism arm)": "As E1 but re-estimating log V_max instead of fclim0 (same penalty form)."
+  },
+  "k": "Primary k = 2. Sensitivities k = 1 and k = 3 (barrels whose REST would have fewer than 2 readings are dropped from that sensitivity and the count reported).",
+  "score": "Per barrel: RMS of log(efflux + 0.01) over the REST, and MAE in nmol/kg/s over the REST.",
+  "primary": "E1 vs E0 on per-barrel RMS-log (k = 2). MET if the mean over the 10 barrels is lower by >= 10% of E0's mean AND E1 is lower in >= 7 of 10 barrels. Reported with the barrel-paired t-interval and exact sign-flip p (no power claim).",
+  "secondary": "E1 vs E2 (does changing the mechanism's batch state beat a plain level shift?), E1 vs E3 (fclim0 vs V_max as the batch parameter), MAE versions, k = 1 and k = 3, fitted fclim0 shifts (size and direction) per barrel and their relation to temperature.",
+  "caveats_fixed_now": "Post hoc on known data; 10 barrels, one study; the REST has only 2-5 readings per barrel; the first readings are early, near-baseline values; equal-weight barrels; no confirmatory claim.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
