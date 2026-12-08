@@ -446,6 +446,26 @@ forecasters cannot be told apart, and differences of about 20-50% of the GP's sc
 comparison (Study 3c included) must preregister its margin and report TOST and MDE. The P0 replay rows are in the JSON
 for completeness; they are leaky.
 
+**Barrel-level bands (7 Dec, post hoc; `posthoc_barrel_intervals.py` → `results_equivalence/barrel_intervals.json`).**
+Study 3m's reading-pooled intervals were rebuilt so that the barrel is the exchangeable unit. Each calibration barrel
+contributes one score (its worst reading), and the 90% band is the largest of the 9. There is no refitting, and this is
+a jackknife-style construction with no finite-sample guarantee.
+
+| Forecaster | Barrels fully inside the 90% band | Mean band width | 90% interval score (barrel bands / old pooled) |
+|---|---|---|---|
+| F4 GP | 9/10 | 5.23 | 5.30 / 4.36 |
+| F5m shared refit | 9/10 | 4.45 | 4.47 / 4.55 |
+| F6m published | 9/10 | 5.56 | 5.84 / 4.24 |
+
+- **Comparisons are not interpretable.** The apparent F5m − F4 gain (−0.83) is an artefact. In every fold the band is
+  set by the worst reading of one of T01, T02, T04 or T10. Folds share 8 of their 9 calibration barrels, so the 10
+  barrel differences are not independent.
+- **The earlier table is affected too, more mildly.** The same dependence applies to the barrel-paired t/TOST
+  intervals above for the recalibrated forecasters (F4, F5m, F6m), because their widths also come from shared
+  calibration barrels. Treat those intervals as optimistic.
+- **What this shows.** Honest curve-level bands with 9 barrels are wide: about ±2.2-2.8 log units, against a typical
+  reading of about −2 to 0.
+
 ## Study 3i: leak-free leave-one-barrel-out forecasts (6 Dec 2026, post hoc on the data)
 
 AI-written (Claude).
@@ -581,5 +601,5 @@ AI-written (Claude).
 ## Files
 
 `protocol*.json`, `prerun_hashes.json`, `barrels.py` (data + exact ODE), `simbank.py` (120,000 runs),
-`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3b `simbank_3b.py`, `study3b.py` (+ `protocol_study3b*.json`, `prerun_hashes_study3b*.json`, `deviations_study3b.json`, `results_study3b/`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py`, `posthoc_mcmc.py` and `posthoc_equivalence.py` (+ `results_equivalence/`);
+`study1_ude.py`, `study2_npe.py`, `study2b_mdn.py` (+ `protocol_2b*.json`, `prerun_hashes_2b.json`), `design_sim.py`, `simbank_2c.py`, `study2c_train.py`, `study2c_test.py`, `study2c_secondary.py` (+ `protocol_2c*.json`, `deviations_2c.json`, `prerun_hashes_2c*.json`), post-hoc `study2c_posthoc.py`, Study 3m `study3m.py` (+ `protocol_study3m.json`, `deviations_study3m.json`), Study 3b `simbank_3b.py`, `study3b.py` (+ `protocol_study3b*.json`, `prerun_hashes_study3b*.json`, `deviations_study3b.json`, `results_study3b/`), Study 3i `study3i.py` (+ `protocol_study3i.json`), P1b `p1b_shared.py` (+ `protocol_P1b_shared.json`), post-hoc `posthoc_3i_p1b.py`, P0 `p0_scorecard.py` and `p0_posthoc.py` (+ `protocol_P0_scorecard.json`), P1 quantitative `study2d_trust_P1_quant.py` and `study2d_trust_P1_posthoc.py` (+ `protocol_2d_trust_P1_amendment_1.json`, `data_eaks1978/`), and `study2c_recheck.py` (+ `protocol_2c_recheck.json`), P1 `study2d_trust_P1_case.py` (+ `protocol_2d_trust_P1.json`), `study3_hier.py`, post-hoc `study1_nested_law.py`, `posthoc_mcmc.py` and `posthoc_equivalence.py`, `posthoc_barrel_intervals.py`, `verify_hashes.py` (+ `results_equivalence/`), 3c-D `diag3c.py` (+ `protocol_3c_diagnostics.json`);
 `results_study*/` hold the outputs, and `*.log` hold the run logs.

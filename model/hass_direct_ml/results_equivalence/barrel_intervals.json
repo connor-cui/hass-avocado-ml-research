@@ -1,0 +1,387 @@
+{
+  "note": "POST HOC re-scoring of saved Study 3m nested residuals with barrel-level 90% bands (barrel = exchangeable unit; jackknife-style; no finite-sample guarantee claimed). Coverage here is CURVE-level (all readings of a barrel inside).",
+  "warning": "Do not read the comparisons as results: see why_not_interpretable. Chosen after seeing the data (post hoc scoring rule), so any apparent win is also a forking-path result.",
+  "alpha": 0.1,
+  "n_calibration_barrels": 9,
+  "forecasters": {
+    "F4": {
+      "curve_coverage": 0.9,
+      "curves_inside": 9,
+      "reading_coverage_mean_of_barrels": 0.9857142857142858,
+      "mean_width": 5.231734250696045,
+      "is90_barrel_mean": 5.296701003332059,
+      "old_reading_pooled_is90": 4.362676748834851,
+      "old_reading_pooled_coverage90": 0.9491525423728814,
+      "per_barrel": [
+        {
+          "barrel": "GWA18-T01",
+          "q": 2.436786988910707,
+          "band_set_by": "GWA18-T02",
+          "curve_inside": false,
+          "reading_cov": 0.8571428571428571,
+          "width": 4.873573977821414,
+          "is90": 5.523241504181564
+        },
+        {
+          "barrel": "GWA18-T02",
+          "q": 2.736639133039173,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.473278266078346,
+          "is90": 5.473278266078346
+        },
+        {
+          "barrel": "GWA18-T03",
+          "q": 2.2685484159215776,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.537096831843155,
+          "is90": 4.537096831843155
+        },
+        {
+          "barrel": "GWA18-T04",
+          "q": 2.756037870213346,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.512075740426692,
+          "is90": 5.512075740426692
+        },
+        {
+          "barrel": "GWA18-T05",
+          "q": 2.4968570536478696,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.993714107295739,
+          "is90": 4.993714107295738
+        },
+        {
+          "barrel": "GWA18-T06",
+          "q": 2.8054296003399655,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.610859200679931,
+          "is90": 5.610859200679931
+        },
+        {
+          "barrel": "GWA18-T08",
+          "q": 2.6404558373359945,
+          "band_set_by": "GWA18-T02",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.280911674671989,
+          "is90": 5.28091167467199
+        },
+        {
+          "barrel": "GWA18-T09",
+          "q": 2.6639933157297664,
+          "band_set_by": "GWA18-T02",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.327986631459533,
+          "is90": 5.327986631459532
+        },
+        {
+          "barrel": "GWA18-T10",
+          "q": 2.803348986775333,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.606697973550666,
+          "is90": 5.606697973550666
+        },
+        {
+          "barrel": "GWA18-T11",
+          "q": 2.5505740515664876,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.101148103132975,
+          "is90": 5.101148103132974
+        }
+      ]
+    },
+    "F5m": {
+      "curve_coverage": 0.9,
+      "curves_inside": 9,
+      "reading_coverage_mean_of_barrels": 0.9833333333333334,
+      "mean_width": 4.450435290179295,
+      "is90_barrel_mean": 4.4700746743909345,
+      "old_reading_pooled_is90": 4.5537296188941205,
+      "old_reading_pooled_coverage90": 0.8813559322033898,
+      "per_barrel": [
+        {
+          "barrel": "GWA18-T01",
+          "q": 2.2683694203423195,
+          "band_set_by": "GWA18-T02",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.536738840684639,
+          "is90": 4.536738840684639
+        },
+        {
+          "barrel": "GWA18-T02",
+          "q": 2.295630104117585,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.59126020823517,
+          "is90": 4.59126020823517
+        },
+        {
+          "barrel": "GWA18-T03",
+          "q": 2.1592653332162177,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.318530666432435,
+          "is90": 4.318530666432436
+        },
+        {
+          "barrel": "GWA18-T04",
+          "q": 2.239223815693233,
+          "band_set_by": "GWA18-T02",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.478447631386466,
+          "is90": 4.478447631386466
+        },
+        {
+          "barrel": "GWA18-T05",
+          "q": 2.3537714896747266,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.707542979349453,
+          "is90": 4.707542979349454
+        },
+        {
+          "barrel": "GWA18-T06",
+          "q": 2.14224206859972,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.28448413719944,
+          "is90": 4.28448413719944
+        },
+        {
+          "barrel": "GWA18-T08",
+          "q": 2.282472138779956,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.564944277559912,
+          "is90": 4.564944277559911
+        },
+        {
+          "barrel": "GWA18-T09",
+          "q": 2.2965100888022043,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.593020177604409,
+          "is90": 4.593020177604409
+        },
+        {
+          "barrel": "GWA18-T10",
+          "q": 1.9801432166031279,
+          "band_set_by": "GWA18-T02",
+          "curve_inside": false,
+          "reading_cov": 0.8333333333333334,
+          "width": 3.9602864332062557,
+          "is90": 4.156680275322647
+        },
+        {
+          "barrel": "GWA18-T11",
+          "q": 2.234548775067388,
+          "band_set_by": "GWA18-T04",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 4.469097550134776,
+          "is90": 4.469097550134776
+        }
+      ]
+    },
+    "F6m": {
+      "curve_coverage": 0.9,
+      "curves_inside": 9,
+      "reading_coverage_mean_of_barrels": 0.9833333333333334,
+      "mean_width": 5.555733047431934,
+      "is90_barrel_mean": 5.841146205849118,
+      "old_reading_pooled_is90": 4.2411443751237545,
+      "old_reading_pooled_coverage90": 0.9152542372881356,
+      "per_barrel": [
+        {
+          "barrel": "GWA18-T01",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.7269809424822435
+        },
+        {
+          "barrel": "GWA18-T02",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.7269809424822435
+        },
+        {
+          "barrel": "GWA18-T03",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.7269809424822435
+        },
+        {
+          "barrel": "GWA18-T04",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.726980942482244
+        },
+        {
+          "barrel": "GWA18-T05",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.7269809424822435
+        },
+        {
+          "barrel": "GWA18-T06",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.726980942482244
+        },
+        {
+          "barrel": "GWA18-T08",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.7269809424822435
+        },
+        {
+          "barrel": "GWA18-T09",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.7269809424822435
+        },
+        {
+          "barrel": "GWA18-T10",
+          "q": 2.0072509959895712,
+          "band_set_by": "GWA18-T01",
+          "curve_inside": false,
+          "reading_cov": 0.8333333333333334,
+          "width": 4.0145019919791425,
+          "is90": 6.86863357615098
+        },
+        {
+          "barrel": "GWA18-T11",
+          "q": 2.863490471241122,
+          "band_set_by": "GWA18-T10",
+          "curve_inside": true,
+          "reading_cov": 1.0,
+          "width": 5.726980942482244,
+          "is90": 5.726980942482244
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "F5m - F4": {
+      "n_barrels": 10,
+      "mean_diff": -0.8266263289411242,
+      "sd_diff": 0.39863373207803393,
+      "t95": [
+        -1.1117917221430513,
+        -0.5414609357391971
+      ],
+      "tost_ci90": [
+        -1.0577068121221356,
+        -0.5955458457601128
+      ],
+      "smallest_equivalence_margin": 1.0577068121221356,
+      "margin_as_fraction_of_comparator": 0.19969162153135533,
+      "comparator_mean_is90": 5.296701003332059,
+      "mde_80pct_power": 0.39652644854323077,
+      "signflip_p_exact": 0.001953125,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 5,
+        "20%": 2,
+        "30%": 1
+      },
+      "label": "NOT INTERPRETABLE (fold dependence)",
+      "per_barrel": [
+        -0.987,
+        -0.882,
+        -0.219,
+        -1.034,
+        -0.286,
+        -1.326,
+        -0.716,
+        -0.735,
+        -1.45,
+        -0.632
+      ],
+      "why_not_interpretable": "The band half-width in every fold is the worst reading of one calibration barrel (GWA18-T01, GWA18-T02, GWA18-T04, GWA18-T10); folds share 8 of 9 calibration barrels, so the 10 per-barrel differences are not independent and the t/TOST intervals above are far too narrow. The difference mostly reflects one or two barrels' worst readings."
+    },
+    "F6m - F4": {
+      "n_barrels": 10,
+      "mean_diff": 0.5444452025170586,
+      "sd_diff": 0.40786223630755064,
+      "t95": [
+        0.252678135082604,
+        0.8362122699515133
+      ],
+      "tost_ci90": [
+        0.308015128860404,
+        0.7808752761737132
+      ],
+      "smallest_equivalence_margin": 0.7808752761737132,
+      "margin_as_fraction_of_comparator": 0.1474267238574499,
+      "comparator_mean_is90": 5.296701003332059,
+      "mde_80pct_power": 0.4057061684540891,
+      "signflip_p_exact": 0.001953125,
+      "barrels_needed_for_equivalence_margin": {
+        "10%": 6,
+        "20%": 2,
+        "30%": 1
+      },
+      "label": "NOT INTERPRETABLE (fold dependence)",
+      "per_barrel": [
+        0.204,
+        0.254,
+        1.19,
+        0.215,
+        0.733,
+        0.116,
+        0.446,
+        0.399,
+        1.262,
+        0.626
+      ],
+      "why_not_interpretable": "The band half-width in every fold is the worst reading of one calibration barrel (GWA18-T01, GWA18-T02, GWA18-T10); folds share 8 of 9 calibration barrels, so the 10 per-barrel differences are not independent and the t/TOST intervals above are far too narrow. The difference mostly reflects one or two barrels' worst readings."
+    }
+  }
+}
