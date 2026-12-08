@@ -1,7 +1,7 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-07 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-08 EST.
 
 ## Where things stand
 
@@ -37,6 +37,8 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
 | Post hoc test-A sensitivity (temperature incl. 28,561 per-series combinations; digitisation) | cold vs functional mean and naive robust; vs kernel mean robust except WAN14 at 25 C (4-lab); warm vs templates temperature- and noise-dependent; verdict unchanged | `results/ailsa_craig_testA/posthoc/README.md` |
 | Test-B protocol | DRAFT only, decisions marked [decide] | `docs/ailsa_craig_testB_protocol_DRAFT.md` |
 | Source licences | 28/48 CC BY; 55 tracked figure images not CC BY, keep out of any public release | `data/experimental/ailsa_craig/source_licences*.{csv,md}` |
+| 12-08 push toward research grade (user: "do what's best for attaining research grade overall") | done, double-critiqued, repaired: Gwanpua no-stage fairness check (0.636 / 0.532); test-B FREEZE CANDIDATE v3; identifiability (Vmax-Km_clim scale symmetry, theta weak, f* best constrained); manuscript scaffold (prose left to the student); release/review drafts and default-deny release manifest (978 files, 143 need a personal-data scrub) | `docs/ailsa_craig_testB_protocol_DRAFT.md`, `docs/ailsa_craig_manuscript_SCAFFOLD.md`, `docs/ailsa_craig_release_and_review_DRAFTS.md`, deviations log 12-08 rows |
+| WAITING ON THE STUDENT | approve the claim box wording; approve/freeze test-B candidate v3 (then OSF secondary-data registration before re-screening); choose licences (MIT + CC BY 4.0 recommended); approve the expert-review email (draft, AI disclosed); personal-data scrub and a parent's decision before any public DOI; installs (R sitar/saemix, structural identifiability tool) each need an OK | — |
 | NEXT (from the report; need user OK where noted) | identifiability reparameterisation; hierarchical shift-and-scale model; write and hash test-B rules before re-screening the already-digitised labs; own two-temperature jar experiment; author emails stay drafts | report section (a)-(b) |
 
 ## Unit tests (checked 2026-12-07, rebuilt `.venv`)
