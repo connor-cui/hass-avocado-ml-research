@@ -1,0 +1,968 @@
+{
+  "mean": {
+    "rows": [
+      {
+        "batch": "early",
+        "usable": true,
+        "d21": 4.0,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.21008015151092874,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.239067688384181,
+            "inside": true
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.2198546543741657
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.1193148164984074
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.5664282446541382
+          },
+          "observed": 1.7619625
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.05459064365342917,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.1356049695714314,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.14165390265254668
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.21128846729250855
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.1356049695714314
+          },
+          "observed": 0.8731875
+        }
+      },
+      {
+        "batch": "mid",
+        "usable": true,
+        "d21": 3.267,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.05287486733178434,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.08186240420503647,
+            "inside": true
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.06264937019502123
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.03789046768073694
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.40922296047499374
+          },
+          "observed": 1.5056473829201102
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.10790685258786983,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.2981024658127305,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.020843593588752492
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.04879097105120945
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.2981024658127305
+          },
+          "observed": 0.7422252831343741
+        }
+      },
+      {
+        "batch": "late",
+        "usable": true,
+        "d21": 5.8698,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.5330735617585838,
+            "inside": false
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.5040860248853315,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.523299058895347
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.6238388967711049
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.17672546861537433
+          },
+          "observed": 0.8380098129408157
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.347414602747265,
+            "inside": false
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.5376102159721257,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.26035134374814756
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.19071677910818566
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.5376102159721257
+          },
+          "observed": 0.584142560223517
+        }
+      }
+    ],
+    "n_usable": 3,
+    "P1_capped_vs_original_25C": {
+      "n": 3,
+      "n_uncensored": 3,
+      "n_censored": 0,
+      "mean_err": {
+        "CAPPED": 0.32377255045209585,
+        "ORIGINAL": 0.16997069966285464
+      },
+      "wins": 0,
+      "losses": 3,
+      "verdict": "ORIGINAL BETTER"
+    },
+    "P2_original_vs_blind_16C": {
+      "n": 3,
+      "n_uncensored": 3,
+      "n_censored": 0,
+      "mean_err": {
+        "ORIGINAL": 0.2653428602004323,
+        "BLIND": 0.38412555791483544
+      },
+      "wins": 2,
+      "losses": 1,
+      "verdict": "NO CLEAR DIFFERENCE"
+    },
+    "secondary": {
+      "coverage": {
+        "ORIGINAL@16": {
+          "inside": 2,
+          "n": 3
+        },
+        "CAPPED@16": {
+          "inside": 2,
+          "n": 3
+        },
+        "ORIGINAL@25": {
+          "inside": 2,
+          "n": 3
+        },
+        "CAPPED@25": {
+          "inside": 0,
+          "n": 3
+        }
+      },
+      "original_vs_q10_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.2653428602004323,
+          "Q10=2": 0.26860102782151135
+        },
+        "wins": 2,
+        "losses": 1,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "original_vs_fit_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.2653428602004323,
+          "FIT-T3": 0.2603480603167498
+        },
+        "wins": 1,
+        "losses": 2,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "capped_vs_original_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "CAPPED": 0.2750053724915163,
+          "ORIGINAL": 0.2653428602004323
+        },
+        "wins": 1,
+        "losses": 2,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "capped_vs_blind_25C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "CAPPED": 0.32377255045209585,
+          "BLIND": 0.32377255045209585
+        },
+        "wins": 0,
+        "losses": 0,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "original_vs_blind_25C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.16997069966285464,
+          "BLIND": 0.32377255045209585
+        },
+        "wins": 3,
+        "losses": 0,
+        "verdict": "ORIGINAL BETTER"
+      }
+    }
+  },
+  "A": {
+    "rows": [
+      {
+        "batch": "early",
+        "usable": true,
+        "d21": 4.0,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.2101014343707783,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.23908897124403053,
+            "inside": true
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.2198759372340152
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.11933609935825701
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.5664495275139878
+          },
+          "observed": 1.762
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.05466221792966488,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.13553339529519573,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.14172547692878232
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.2113600415687442
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.13553339529519573
+          },
+          "observed": 0.87325
+        }
+      },
+      {
+        "batch": "mid",
+        "usable": true,
+        "d21": 3.267,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.052885032051060085,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.0818725689243124,
+            "inside": true
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.06265953491429697
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.03788030296146112
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.4092331251942696
+          },
+          "observed": 1.5056626874808692
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.10784499500462601,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.29804060822948664,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.02078173600550861
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.04885282863445329
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.29804060822948664
+          },
+          "observed": 0.7422711968166513
+        }
+      },
+      {
+        "batch": "late",
+        "usable": true,
+        "d21": 5.87,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.5330974691700118,
+            "inside": false
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.5041099322967595,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.523322966306775
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.6238628041825331
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.17674937602680238
+          },
+          "observed": 0.8379897785349233
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.3473903471343612,
+            "inside": false
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.5375859603592218,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.2603270881352438
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.19069252349528187
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.5375859603592218
+          },
+          "observed": 0.5841567291311754
+        }
+      }
+    ],
+    "n_usable": 3,
+    "P1_capped_vs_original_25C": {
+      "n": 3,
+      "n_uncensored": 3,
+      "n_censored": 0,
+      "mean_err": {
+        "CAPPED": 0.32371998796130136,
+        "ORIGINAL": 0.16996585335621736
+      },
+      "wins": 0,
+      "losses": 3,
+      "verdict": "ORIGINAL BETTER"
+    },
+    "P2_original_vs_blind_16C": {
+      "n": 3,
+      "n_uncensored": 3,
+      "n_censored": 0,
+      "mean_err": {
+        "ORIGINAL": 0.26536131186395,
+        "BLIND": 0.38414400957835326
+      },
+      "wins": 2,
+      "losses": 1,
+      "verdict": "NO CLEAR DIFFERENCE"
+    },
+    "secondary": {
+      "coverage": {
+        "ORIGINAL@16": {
+          "inside": 2,
+          "n": 3
+        },
+        "CAPPED@16": {
+          "inside": 2,
+          "n": 3
+        },
+        "ORIGINAL@25": {
+          "inside": 2,
+          "n": 3
+        },
+        "CAPPED@25": {
+          "inside": 0,
+          "n": 3
+        }
+      },
+      "original_vs_q10_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.26536131186395,
+          "Q10=2": 0.268619479485029
+        },
+        "wins": 2,
+        "losses": 1,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "original_vs_fit_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.26536131186395,
+          "FIT-T3": 0.2603597355007504
+        },
+        "wins": 1,
+        "losses": 2,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "capped_vs_original_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "CAPPED": 0.2750238241550342,
+          "ORIGINAL": 0.26536131186395
+        },
+        "wins": 1,
+        "losses": 2,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "capped_vs_blind_25C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "CAPPED": 0.32371998796130136,
+          "BLIND": 0.32371998796130136
+        },
+        "wins": 0,
+        "losses": 0,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "original_vs_blind_25C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.16996585335621736,
+          "BLIND": 0.32371998796130136
+        },
+        "wins": 3,
+        "losses": 0,
+        "verdict": "ORIGINAL BETTER"
+      }
+    }
+  },
+  "B": {
+    "rows": [
+      {
+        "batch": "early",
+        "usable": true,
+        "d21": 4.0,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.21005886819810943,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.23904640507136155,
+            "inside": true
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.21983337106134612
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.11929353318558804
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.5664069613413187
+          },
+          "observed": 1.761925
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.05451906425394976,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.13567654897091075,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.14158232325306735
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.2112168878930292
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.13567654897091075
+          },
+          "observed": 0.873125
+        }
+      },
+      {
+        "batch": "mid",
+        "usable": true,
+        "d21": 3.267,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.05286470250918582,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.08185223938243799,
+            "inside": true
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.06263920537242251
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.03790063250333558
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.40921279565239516
+          },
+          "observed": 1.505632078359351
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.10796871399771123,
+            "inside": true
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.2981643272225718,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.020905454998593795
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.04872910964136808
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.2981643272225718
+          },
+          "observed": 0.7421793694520967
+        }
+      },
+      {
+        "batch": "late",
+        "usable": true,
+        "d21": 5.8696,
+        "T16": {
+          "ORIGINAL": {
+            "central": 1.4281045751633987,
+            "interval90": [
+              1.0,
+              2.060782317549882
+            ],
+            "err": 0.5330496532895287,
+            "inside": false
+          },
+          "CAPPED": {
+            "central": 1.3873015873015875,
+            "interval90": [
+              1.0,
+              1.945137329968087
+            ],
+            "err": 0.5040621164162765,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 1.414213562373095,
+            "err": 0.5232751504262917
+          },
+          "FIT-T3": {
+            "central": 1.5637916672317296,
+            "err": 0.6238149883020501
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.17670156014631921
+          },
+          "observed": 0.8380298487120076
+        },
+        "T25": {
+          "ORIGINAL": {
+            "central": 0.826797385620915,
+            "interval90": [
+              0.6477408448015507,
+              1.0
+            ],
+            "err": 0.3474388606015433,
+            "inside": false
+          },
+          "CAPPED": {
+            "central": 1.0,
+            "interval90": [
+              1.0,
+              1.0
+            ],
+            "err": 0.5376344738264038,
+            "inside": false
+          },
+          "Q10=2": {
+            "central": 0.7578582832551991,
+            "err": 0.2603756016024258
+          },
+          "FIT-T3": {
+            "central": 0.7068806516633904,
+            "err": 0.19074103696246392
+          },
+          "BLIND": {
+            "central": 1.0,
+            "err": 0.5376344738264038
+          },
+          "observed": 0.5841283903502794
+        }
+      }
+    ],
+    "n_usable": 3,
+    "P1_capped_vs_original_25C": {
+      "n": 3,
+      "n_uncensored": 3,
+      "n_censored": 0,
+      "mean_err": {
+        "CAPPED": 0.32382511667329544,
+        "ORIGINAL": 0.1699755462844014
+      },
+      "wins": 0,
+      "losses": 3,
+      "verdict": "ORIGINAL BETTER"
+    },
+    "P2_original_vs_blind_16C": {
+      "n": 3,
+      "n_uncensored": 3,
+      "n_censored": 0,
+      "mean_err": {
+        "ORIGINAL": 0.2653244079989413,
+        "BLIND": 0.38410710571334433
+      },
+      "wins": 2,
+      "losses": 1,
+      "verdict": "NO CLEAR DIFFERENCE"
+    },
+    "secondary": {
+      "coverage": {
+        "ORIGINAL@16": {
+          "inside": 2,
+          "n": 3
+        },
+        "CAPPED@16": {
+          "inside": 2,
+          "n": 3
+        },
+        "ORIGINAL@25": {
+          "inside": 2,
+          "n": 3
+        },
+        "CAPPED@25": {
+          "inside": 0,
+          "n": 3
+        }
+      },
+      "original_vs_q10_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.2653244079989413,
+          "Q10=2": 0.26858257562002014
+        },
+        "wins": 2,
+        "losses": 1,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "original_vs_fit_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.2653244079989413,
+          "FIT-T3": 0.2603363846636579
+        },
+        "wins": 1,
+        "losses": 2,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "capped_vs_original_16C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "CAPPED": 0.27498692029002536,
+          "ORIGINAL": 0.2653244079989413
+        },
+        "wins": 1,
+        "losses": 2,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "capped_vs_blind_25C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "CAPPED": 0.32382511667329544,
+          "BLIND": 0.32382511667329544
+        },
+        "wins": 0,
+        "losses": 0,
+        "verdict": "NO CLEAR DIFFERENCE"
+      },
+      "original_vs_blind_25C": {
+        "n": 3,
+        "n_uncensored": 3,
+        "n_censored": 0,
+        "mean_err": {
+          "ORIGINAL": 0.1699755462844014,
+          "BLIND": 0.32382511667329544
+        },
+        "wins": 3,
+        "losses": 0,
+        "verdict": "ORIGINAL BETTER"
+      }
+    }
+  }
+}
