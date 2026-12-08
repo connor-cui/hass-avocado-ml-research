@@ -1,0 +1,11 @@
+{
+  "study": "Blind holdout 2",
+  "date": "2026-12-08",
+  "written_after": "scoring and AI audit B; adds to deviations_holdout2.json (which was written before scoring and is kept unchanged).",
+  "notes": [
+    {"id": 3, "what": "In the source, the late-harvest 16 C ripening-% series (0, 0, 33, 70, 100) is identical to the mid-harvest 16 C series, a probable second copying error (the thesis text also cites a late 16 C day-8 firmness not matching the table). The late batch was kept as preregistered; a post hoc sensitivity without it gives ORIGINAL 2/2 wins at 16 C vs temperature-blind."},
+    {"id": 4, "what": "The late 21 C reference reached only 53% at its last sampled day (6), so its 50% crossing (5.87 d) is nearly right-censored."},
+    {"id": 5, "what": "Design limitation of P1: T_cap (20.5 C) is below the 21 C reference, so CAPPED predicted exactly 1.0 for 25/21 with a degenerate interval [1, 1]; P1 was effectively ORIGINAL vs temperature-blind."}
+  ],
+  "author": "Claude (AI)"
+}
