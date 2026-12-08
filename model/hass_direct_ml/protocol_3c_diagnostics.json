@@ -1,0 +1,23 @@
+{
+  "study": "3c-D: identifiability and geometry diagnostics before Study 3c (synthetic data only)",
+  "date": "2026-12-07",
+  "written_before": "any computation in this protocol. The only facts used: per-barrel designs (temperature, sampling days, supply, flow), the published theta, the exact mass-balance simulator (study3m.mb_simulate, about 7 ms per run, timed before writing), and the Study 3b v2 emulator accuracy (0.0168). NO real efflux value is used anywhere in this protocol.",
+  "why": "reports/Hass ML research grade review.md gap 3 (and both Study 3b audits): non-convergence was treated as a sampler problem without checking whether the model is identifiable at the barrel level. Each barrel has only 4-7 readings for 4 parameters.",
+  "status": "Diagnostic, not a claim. Its outputs fix design choices for Study 3c before 3c's protocol is hashed. AI-written (Claude).",
+  "D1_profiles": {
+    "data": "For each of the 10 barrel designs: synthetic log(efflux + 0.01) = exact mass-balance simulation at a truth theta* plus N(0, sigma^2) noise. Truths: (a) published theta; (b), (c) published + N(0, 0.5^2 I) with seeds [20261214, 1] and [20261214, 2] (moderate between-barrel spread). sigma in {0.1, 0.3, 0.6} (log units, bracketing plausible noise without using real residuals). One noise draw per (design, truth, sigma), seed [20261214, design, truth, sigma index].",
+    "method": "Per-barrel profile likelihood for each of the 4 parameters: a grid of 13 values spanning published +/- 3; at each grid value, least squares over the other 3 parameters (bounds published +/- 3, 3 starts: the truth and two N(0, 0.5^2) perturbations, max_nfev 200). Profile log-likelihood = -SSR / (2 sigma^2). 95% interval = values within chi2_1(0.95)/2 = 1.92 of the maximum, with linear interpolation between grid points.",
+    "classification": "IDENTIFIED if the 95% interval closes on both sides inside +/- 3; PARTIAL if open on one side; NOT IDENTIFIED if open on both sides.",
+    "also": "Pooled profile (all 9 training designs of fold 0, one shared theta) for the same truths and sigmas: is the shared/population-level theta identified?"
+  },
+  "D2_multistart": "For each (design, truth (a), sigma 0.3): 20 least-squares starts drawn from N(published, I) clipped at +/- 3. Local optima are DISTINCT if their thetas differ by > 0.5 in any coordinate; a design is MULTIMODAL if >= 2 distinct optima lie within 1.92 SSR/(2 sigma^2) of the best.",
+  "D3_prior_and_noise": "(i) From artifacts/simbank_3b.npz (prior draws under the mass balance): the fraction of prior-predictive curves with peak efflux 0.01-2 nmol/kg/s (the emulator's 'realistic' set). (ii) The probability under sigma ~ HalfNormal(0.5) that sigma < 0.0168 (the emulator RMSE) and < 0.05: analytic.",
+  "decision_rules_for_3c (fixed now)": {
+    "R1": "A parameter NOT IDENTIFIED or PARTIAL at the barrel level in >= 6 of 10 designs at sigma = 0.3 under truth (a) is made SHARED across barrels in Study 3c (no barrel-level deviation). The others stay hierarchical.",
+    "R2": "Hierarchical parameters IDENTIFIED in >= 6 of 10 designs at sigma = 0.3 use the CENTRED form; the others use the NON-CENTRED form (mixed parameterisation, Papaspiliopoulos et al. 2007).",
+    "R3": "If >= 3 of 10 designs are MULTIMODAL (D2), Study 3c must initialise chains from distinct multistart optima and report per-chain mean log density; R-hat failures are then reported with that context.",
+    "R4": "If D3(ii) P(sigma < 0.05) > 0.05, Study 3c adds the emulator variance to the likelihood (sigma_total^2 = sigma^2 + 0.0168^2) and generates part of its validation data with the exact ODE.",
+    "R5": "If no parameter is identified at the barrel level in any design at sigma = 0.3, the hierarchical model is not worth sampling: Study 3c is replaced by a report of this diagnostic."
+  },
+  "author": "Claude (AI); to be reviewed by the student."
+}
