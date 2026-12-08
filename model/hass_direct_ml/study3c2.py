@@ -269,3 +269,112 @@ def converged(d):
 
 if __name__ == "__main__":
     pass
+
+
+# --------------------------------------------------------------------------------------------- batch-age model (v2 primary)
+class BatchAge:
+    """Literature-backed add-on #1 (biological-age / batch shift factor; research_notes/Hass small ML addons and fixes):
+    log V_max, log kdiff_ref, log kclim_ref SHARED; logit fclim0 per barrel, NON-CENTRED.
+    q = [mu(4), log tau_f, log sigma, z(S)]  (D = 6 + S).  Same likelihood (with emulator variance) and barrier."""
+
+    def __init__(self, em, obs):
+        self.P = S3B.Posterior(em, obs)
+        self.S = self.P.S
+        self.D = 6 + self.S
+
+    def theta(self, q):
+        S = self.S
+        mu, z = q[:, :4], q[:, 6:6 + S]
+        thF = mu[:, 3:4] + torch.exp(q[:, 4:5]) * z
+        return torch.cat([mu[:, None, :3].expand(-1, S, 3), thF[:, :, None]], -1)
+
+    def logp(self, q):
+        P, S = self.P, self.S
+        C = q.shape[0]
+        mu, ltau, lsig, z = q[:, :4], q[:, 4], q[:, 5], q[:, 6:]
+        th = self.theta(q)
+        p = P.em(th.reshape(-1, 4), P.onehot.repeat(C, 1)).reshape(C, S, NG)
+        var = torch.exp(2 * lsig) + EM_VAR
+        ll = -0.5 * (((P.y - p) ** 2) * P.mask).sum((1, 2)) / var - 0.5 * P.n * torch.log(var)
+        barrier = -0.5 * ((torch.relu(torch.abs(th - PUB) - 3.0) / 0.05) ** 2).sum((1, 2))
+        prior = (-0.5 * ((mu - PUB) ** 2).sum(1) - 0.5 * torch.exp(2 * ltau) + ltau
+                 - 0.5 * (torch.exp(lsig) / 0.5) ** 2 + lsig - 0.5 * (z ** 2).sum(1))
+        return ll + barrier + prior
+
+    def common(self, Q):
+        q = torch.as_tensor(Q, dtype=torch.float64)
+        return dict(mu=q[:, :4].numpy(), ltau=q[:, 4:5].numpy(), lsig=q[:, 5].numpy(), theta=self.theta(q).numpy())
+
+    def init_random(self, rng):
+        q = np.zeros(self.D)
+        q[:4] = PUB_NP + 0.7 * rng.standard_normal(4)
+        q[4] = math.log(0.5)
+        q[5] = math.log(0.3)
+        q[6:] = rng.standard_normal(self.S)
+        return q
+
+
+def multistart_ba(m, seed, n_starts=12, keep=CHAINS):
+    """Rule R3 for the batch-age model: posterior modes (non-centred, proper) from n_starts random starts; keep the best
+    `keep` distinct ones (theta_b differing by > 0.5 somewhere), jittering the best if fewer exist."""
+    rng = np.random.default_rng(seed)
+    sols = []
+    for k in range(n_starts):
+        qt = torch.tensor(m.init_random(rng), dtype=torch.float64, requires_grad=True)
+        opt = torch.optim.LBFGS([qt], lr=0.5, max_iter=300, line_search_fn="strong_wolfe")
+
+        def closure():
+            opt.zero_grad()
+            loss = -m.logp(qt[None])[0]
+            loss.backward()
+            return loss
+        try:
+            opt.step(closure)
+        except Exception:
+            continue
+        with torch.no_grad():
+            lp = float(m.logp(qt[None])[0])
+        if math.isfinite(lp):
+            sols.append((lp, qt.detach().numpy().copy()))
+    sols.sort(key=lambda t: -t[0])
+    chosen = []
+    for lp, q in sols:
+        th = m.theta(torch.as_tensor(q[None]))[0].numpy()
+        if all(np.max(np.abs(th - m.theta(torch.as_tensor(c[None]))[0].numpy())) > 0.5 for c in chosen):
+            chosen.append(q)
+        if len(chosen) == keep:
+            break
+    n_distinct = len(chosen)
+    while len(chosen) < keep:
+        chosen.append(sols[0][1] + 0.05 * rng.standard_normal(m.D))
+    return chosen, dict(n_finite=len(sols), n_distinct=n_distinct, best_logp=[float(s[0]) for s in sols[:keep]])
+
+
+def synthetic_ba(r, em, exact, tag):
+    """Truth from the batch-age model by rejection on exp(barrier); data from the emulator or the exact ODE."""
+    import study3m as S3M
+    rng = np.random.default_rng([SEED, tag, r])
+    train = list(range(1, NB))
+    bars = B.load()
+    S = len(train)
+    for tries in range(1, 100001):
+        mu = PUB_NP + rng.standard_normal(4)
+        tau = abs(rng.standard_normal())
+        sig = abs(0.5 * rng.standard_normal())
+        z = rng.standard_normal(S)
+        th = np.column_stack([np.tile(mu[:3], (S, 1)), mu[3] + tau * z])
+        if rng.random() < math.exp(-0.5 * float(((np.maximum(np.abs(th - PUB_NP) - 3, 0) / 0.05) ** 2).sum())):
+            break
+    obs = []
+    for s, i in enumerate(train):
+        idx = np.rint(bars[i]["days"]).astype(int)
+        if exact:
+            v = S3M.sim_log(th[s], S3M.mb_bar(bars[i]))
+            if v is None:
+                return None, None
+        else:
+            with torch.no_grad():
+                v = em(torch.as_tensor(th[s][None], dtype=torch.float64),
+                       torch.as_tensor(np.eye(NB)[[i]], dtype=torch.float64)).numpy()[0][idx]
+        obs.append((i, bars[i]["days"], v + sig * rng.standard_normal(len(idx))))
+    return obs, dict(mu=mu, tau=tau, sig=sig, theta=th, tries=tries)
