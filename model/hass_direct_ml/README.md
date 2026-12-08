@@ -671,6 +671,12 @@ tau_f estimate and no primary result.**
   3e-6. The home-made PSIS k-hat matches ArviZ within 0.003 and known Pareto truth within 0.02. Note that ArviZ 1.x
   `psislw` takes the negated log ratio.
 - **`results_equivalence/fd_jacobian_check.md`.** The suspected finite-difference Jacobian bug is not present.
+- **`speed_check.py` → `results_equivalence/speed_check.json`** (pass-4 add-on 5; designs and prior draws only, no outcome
+  data; 300 solves).
+  - The current LSODA settings are already accurate: max error 2.8e-5 log units against a Radau rtol 1e-10 reference,
+    about 600× below the emulator error.
+  - Removing `max_step` gains only 5%, and BDF is 5× slower.
+  - Real speed-ups would need compiled code (numba) or batching barrels into one solve. These were not done.
 - **`results_equivalence/pyro_timing_check.md`.** Pyro NUTS runs on this laptop with the existing emulator, at 1-11 s
   per iteration.
 - **Environment.** `pyro-ppl` and `arviz` were installed add-only (student-approved); see `requirements_direct_ml_ppl.txt`.

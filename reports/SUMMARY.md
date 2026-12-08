@@ -48,6 +48,9 @@ This is the one-page entry point. Every analysis below was planned in advance an
    - **Small add-ons (8 Dec, post hoc, AI-audited).**
      - A 2-parameter high-temperature switch-off on ethylene production, and a GP-learned correction of the same term, did NOT meet their rule on Eaks 1978 (leave-one-temperature-out). The model lacks heat suppression, but the data do not identify its form.
      - A fixed 50/50 blend of the GP and mechanistic forecasts is non-inferior to the GP (it did not hurt). Superiority was not shown, and the gain was largely expected by convexity.
+     - Learning batch age from a barrel's first readings (Add-on E) did not meet its rule (6% better, 6/10 barrels).
+     - The batch-age hierarchy with an established sampler (Study 3c v2) failed its own sampler self-test because of an iteration-budget design error. No real barrel was sampled.
+     - An identifiability check showed that kdiff_ref cannot be pinned down from a single barrel. This explains part of the repeated hierarchical failures.
    - **Study 3b (7 Dec, failed at its gate).** A consistent emulator passed (after one disclosed amendment), but the hand-written HMC converged on only 1 of 20 simulated data sets (18 needed).
      - Under the protocol no real barrel was analysed, so whether hierarchical pooling helps is still open.
      - An AI adversarial audit (two AI agents) found no code bug; the failure is computational (a 64-step trajectory cap, separated chains).

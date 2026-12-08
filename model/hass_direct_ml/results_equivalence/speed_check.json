@@ -1,0 +1,40 @@
+{
+  "note": "No outcome data used. Error = max |log(efflux+0.01)| difference vs Radau rtol 1e-10, max_step 0.05.",
+  "n_cases": 300,
+  "current (LSODA, max_step 0.25)": {
+    "ms_per_solve": 12.862236333312467,
+    "mean_nfev": 420.9,
+    "max_abs_err_log": 2.817181720193851e-05,
+    "p99_abs_err_log": 5.2938616344855e-06,
+    "failures": 0,
+    "speedup_vs_current": 1.0,
+    "accuracy_ok_vs_emulator_rmse": true
+  },
+  "LSODA, no max_step": {
+    "ms_per_solve": 12.268029999977443,
+    "mean_nfev": 414.73333333333335,
+    "max_abs_err_log": 2.817181720193851e-05,
+    "p99_abs_err_log": 5.2938616344855e-06,
+    "failures": 0,
+    "speedup_vs_current": 1.0484353505278448,
+    "accuracy_ok_vs_emulator_rmse": true
+  },
+  "BDF, no max_step": {
+    "ms_per_solve": 66.48504266660893,
+    "mean_nfev": 387.85,
+    "max_abs_err_log": 0.00015306546607085636,
+    "p99_abs_err_log": 2.027102169653265e-05,
+    "failures": 0,
+    "speedup_vs_current": 0.1934606013236767,
+    "accuracy_ok_vs_emulator_rmse": true
+  },
+  "LSODA, max_step 1.0": {
+    "ms_per_solve": 13.065608333272394,
+    "mean_nfev": 414.17333333333335,
+    "max_abs_err_log": 2.817181720193851e-05,
+    "p99_abs_err_log": 5.2938616344855e-06,
+    "failures": 0,
+    "speedup_vs_current": 0.9844345556079446,
+    "accuracy_ok_vs_emulator_rmse": true
+  }
+}

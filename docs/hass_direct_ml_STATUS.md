@@ -64,11 +64,25 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
   - Deviation: the code was not hashed before a smoke look.
 - **Add-on Blend:** non-inferior to the GP (−0.28; upper bound +0.19 < 0.5), not superior; largely expected by convexity.
 - **Both add-ons** were double AI-audited (`results_addon_audit/`).
-- **3c-D identifiability diagnostic** (synthetic only, hashed `d597010`): the first run crashed (deviation 1, fixed); the re-run is finishing. Its preset rules decide Study 3c's design: which parameters are shared, centred or non-centred, and whether emulator variance is added.
-- **Next:**
-  - apply the 3c-D rules;
-  - Study 3c amended to a Pyro NUTS run with the reduced model, emulator variance and exact-ODE validation data;
-  - then the per-barrel fclim0 add-on.
+- **3c-D identifiability diagnostic** (synthetic only): kdiff_ref is not identifiable per barrel; single-barrel fits have flat ridges in 7 of 10 designs; the pooled fits are well posed.
+- **Study 3c v2** (batch-age hierarchy, Pyro NUTS, hashed `0f35017`): FAILED at phase 0.
+  - The Pyro self-test failed on the banana target (R-hat 1.021, ESS 255) because of our iteration-budget design error.
+  - The 3c-D rule model was infeasible (maximum tree depth every iteration).
+  - The attempt limit is reached; audited.
+- **Add-on E** (learn batch age from the first readings): NOT MET (6%, 6/10 barrels, p = 0.5); audited.
+- **Speed check:** current solver settings are already near-optimal (no outcome data used).
+- **Overall picture of the small add-ons.** None improved forecasts beyond noise on these 10 barrels plus Eaks 1978. The only "met" rule is the blend's non-inferiority, which was expected by convexity.
+- **New method findings:**
+  - kdiff_ref is unidentifiable per barrel, which explains why hierarchies failed;
+  - the model lacks high-temperature suppression, though the data cannot identify its form;
+  - home-made diagnostics now match ArviZ.
+- **Left for the student:**
+  - write the Methods AI disclosure and conclusions;
+  - a human re-run and review;
+  - hand-digitise some Eaks points;
+  - decide whether to attempt a new, separately labelled hierarchical study (larger iteration budget; the self-test budget checked against its rule before hashing);
+  - an untouched holdout (Castellanos 2016 or Eaks 1980), opened only after hashing;
+  - archiving on Zenodo through an adult account.
 
 Next candidates:
 - **(a)** done as Study 3m.
