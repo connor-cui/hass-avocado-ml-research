@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-12-08T22:13:15.364511+00:00",
+  "tag": "D2",
+  "temps_C": [
+    15.0,
+    20.0,
+    25.0,
+    30.0
+  ],
+  "hold": {
+    "T_C": 6.0,
+    "days": 10.0
+  },
+  "keys": [
+    "hue_half_day",
+    "firmness_half_day",
+    "firmness_below_15N_day"
+  ],
+  "n_draws": 400,
+  "seed": 20261208,
+  "model_sha256": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+  "note": "Per-draw milestone DAYS (from transfer for D2), frozen BEFORE any D1/D2 result was opened.",
+  "npz_sha256": "0a04a96a93ba265a4d7f4918e370ad138e34884b908a9ec47fab347270abcbe3",
+  "failed_draw_temp_cells": {
+    "c0.0": 25,
+    "c0.1": 0
+  }
+}
