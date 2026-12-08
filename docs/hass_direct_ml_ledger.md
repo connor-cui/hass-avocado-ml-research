@@ -61,3 +61,5 @@ Times are local (UTC-5), from the first commit on `main`. "Seen before writing" 
 | `protocol_study3c.json` (draft) | as above | + 3b, smoke test on one DEV set | Knew everything above | **To add before hashing:** equivalence margin, TOST, MDE | Stop rules at self-test, dev and validation gates |
 
 **From now on:** each new protocol carries these five fields itself, filled in before hashing.
+
+**8 Dec 2026, student's decision.** The hierarchical-pooling line is closed. No new hierarchical study will be run, because it is not needed for the main project's methods. No further looks at the GWA18 barrel outcomes are planned in this folder.

@@ -71,6 +71,7 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
   - The attempt limit is reached; audited.
 - **Add-on E** (learn batch age from the first readings): NOT MET (6%, 6/10 barrels, p = 0.5); audited.
 - **Speed check:** current solver settings are already near-optimal (no outcome data used).
+- **Hierarchical line CLOSED (8 Dec, student's decision).** No further hierarchical study. It is not needed for the main project: kdiff_ref is unidentifiable per barrel, and 10 barrels cannot detect differences below about 20-50%. Studies 3, 3b and 3c v2 stay reported as failed, and pooling stays untested.
 - **Overall picture of the small add-ons.** None improved forecasts beyond noise on these 10 barrels plus Eaks 1978. The only "met" rule is the blend's non-inferiority, which was expected by convexity.
 - **New method findings:**
   - kdiff_ref is unidentifiable per barrel, which explains why hierarchies failed;
@@ -80,7 +81,6 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
   - write the Methods AI disclosure and conclusions;
   - a human re-run and review;
   - hand-digitise some Eaks points;
-  - decide whether to attempt a new, separately labelled hierarchical study (larger iteration budget; the self-test budget checked against its rule before hashing);
   - an untouched holdout (Castellanos 2016 or Eaks 1980), opened only after hashing;
   - archiving on Zenodo through an adult account.
 
