@@ -1,0 +1,11 @@
+{
+  "amendment": 1,
+  "to": "protocol_blind_holdout.json (hash c962ee8d..., commit 27df6f4)",
+  "date": "2026-12-08",
+  "written_before": "any D1 or D2 RESULT was opened. Written after the blind Methods extraction (blind_design.json, blind_design_notes.md).",
+  "reason": "D1's Methods give only '12 constant temperatures covering 6-39 C'; the exact list appears only in its results figures, so predictions cannot be frozen at the exact temperatures without seeing results.",
+  "change_1": "D1 predictions are frozen on a grid of 6.0-39.0 C in 0.5 C steps (freeze_grid.py D1), saving every Monte Carlo draw's milestone days (400 draws x 2 chamber assumptions, same seed and parameter distribution as before). At scoring, each draw's days are linearly interpolated in temperature to the reported temperatures; ratios are computed per draw for the actual reference; interval = union over chambers of the 5-95% quantiles; central = chamber-0.0 central run interpolated the same way (score_holdout_v2.py). D2 is frozen the same way at exactly 15/20/25/30 C after 10 d at 6 C (freeze_grid.py D2). If a D1 temperature was reported in Fahrenheit, it is converted to Celsius with 2 decimals before interpolation.",
+  "change_2": "The D1 reference is the reported temperature closest to 20 C (ties to the lower), as before. Everything else (milestones, scored sets, HA/HB/HC rules, A/B digitisation) is unchanged.",
+  "exposures_logged": "D1: during caption search, context-free fragments of results/summary lines were printed ('32 days', 'At 30 ', 'rapidly', '4 and 6', 'and 10 '); no temperature-day pairs were readable. D2: web-search summaries said fruit ripened at 30 C 'failed to ripen properly' and that disorders were higher at 25 than 20 C. 30 C is already in the declared high-temperature region; D2 HA/HB are secondary.",
+  "author": "Claude (AI); to be reviewed by the student."
+}

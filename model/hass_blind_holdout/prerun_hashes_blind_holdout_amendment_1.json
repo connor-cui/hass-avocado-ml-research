@@ -1,0 +1,8 @@
+{
+  "protocol_blind_holdout_amendment_1.json": "a55e6641ea99d89a616649c9d1f9b61d5d64449057542e1398a6ff711fbb9d33",
+  "freeze_grid.py": "a4d1d8d6f167bbe43dcadfc4376d7291dac069a09d5cb29ce4eaebc35fec0e4d",
+  "score_holdout_v2.py": "349a377ad875c46d9fbbf6ec0074e052d9911a392c48b90e5b919576829bdea9",
+  "blind_design.json": "6c4c0ac0ccca60c3a5c49c8813446fe54e854ad25c9d62ed46d7896023e64816",
+  "stamped_utc": "2026-12-08T22:12:30+00:00",
+  "note": "Amendment 1 hashed before any D1/D2 result was opened; AI-written (Claude)."
+}

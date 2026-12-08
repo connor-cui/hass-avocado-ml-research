@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "purpose": "Blind design extraction for the preregistered Hass holdout test. Study DESIGN only, from Methods text; no results read on purpose.",
+    "extracted_on": "2026-12-08",
+    "extractor": "Claude (AI subagent), blind",
+    "local_pdf_copies_outside_repo": {
+      "D1": {"path": "D:/holdout_sources/D1_Erickson_Yamashita_1964.pdf", "sha256": "df05ac515f59ed753e4128b34b689fb3e2c7aceace8b8c34de6a77bc45ead828", "pages": 3},
+      "D2": {"path": "D:/holdout_sources/D2_Hopkirk_1994.pdf", "sha256": "010341be637854c05bbd416828f125d3bf06b4f45a0bf098a37033f021f20e02", "pages": 7}
+    },
+    "text_extraction_tool": "System Python 3.15.2 with pypdf, run in isolated mode (-I). The project .venv has no pypdf installed; nothing was installed into it.",
+    "line_refs": "pN LM = pypdf page N (1-based), extracted text line M (0-based)."
+  },
+  "D1": {
+    "citation": "Erickson, L.C. & Yamashita, T. (1964). Effect of temperature on the ripening of Hass avocados. California Avocado Society 1964 Yearbook 48: 92-95.",
+    "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_48_1964/CAS_1964_PG_92-95.pdf",
+    "temperatures_C": "temperature list only in results; not read. Methods give only: 12 constant temperatures covering the range from 6 C (42.8 F) to 39 C (102.2 F).",
+    "temperature_count": 12,
+    "temperature_range_C": [6, 39],
+    "constant_temperature": true,
+    "harvest": "\"Mature Hass avocados were picked on July 24\" (year and orchard location not stated in Methods; not inferred).",
+    "fruit_per_temperature": "\"Eight lots of eight fruits each were stored at each temperature\" = 64 fruit per temperature (8 lots x 8 fruit).",
+    "sampling": "Destructive serial sampling: \"At intervals, a lot of fruit was sacrificed at each temperature to determine the progress in ripening.\" All fruit weighed at start; pressure tests on the flesh of one lot for an initial value. Sampling interval not stated in Methods.",
+    "ripeness_definition": "\"Generally, a pressure as low as 10 grams or less was required before the fruit was ripe enough to eat.\"",
+    "firmness_method": "\"Pressures were determined in grams for the force required to sink a plunger with a diameter of 1.143 mm (0.045 inch) into the flesh of a small cylinder of the fruit (skin removed).\"",
+    "other_measurements_in_methods": "Fruit weight at start (weight loss presumably later; not read).",
+    "where_results_are": "RESULTS heading at p1 L26 (text continues on pdf pages 2-3); SUMMARY heading at p3 L12. No figure or table captions exist in the PDF text layer (figures appear to be images); none were viewed.",
+    "sections_opened": [
+      "p1 L0-L25: journal line, title, authors, 2-paragraph introduction, PROCEDURE section (full text printed)",
+      "Automated heading scan of all 3 pages (only short heading-like lines printed: AVOCADOS, PROCEDURE, RESULTS, SUMMARY)",
+      "Line-length + first-7-character peek at p1 L26-L29, p2 L0-L8, p3 L0-L11 to look for captions (see exposure_log)"
+    ],
+    "exposure_log": "No result values read. Caption search printed the first 7 characters of each later line, which exposed these fragments only: 'The res', 'Relativ', 'tempera' (p1 L27-29); 'At the ', 'experim', '32 days', 'The tim', 'tempera' (p2); 'an incl', 'At 30\u00b0 ', 'rapidly', 'after 1', 'was acc', 'darkene', 'The los', '4 and 6', 'the dif', 'began t', 'and 10 ' (p3). The fragments '32 days', 'At 30\u00b0 ... rapidly', '4 and 6' and 'and 10 ' are context-free but do come from Results/Summary text. Web-search result summaries shown while locating the paper mentioned unrelated later work (Arpaia 2016 ASHS abstract on short high-temperature exposure; a 2018 study summarized by UC ANR recommending 20 C ripening and below 25 C after harvest); no D1 findings were shown."
+  },
+  "D2": {
+    "citation": "Hopkirk, G., White, A., Beever, D.J. & Forbes, S.K. (1994). Influence of postharvest temperatures and the rate of fruit ripening on internal postharvest rots and disorders of New Zealand 'Hass' avocado fruit. New Zealand Journal of Crop and Horticultural Science 22: 305-311. doi:10.1080/01140671.1994.9513839",
+    "url": "https://www.avocadosource.com/Journals/NZJCHS/NZJCHS_1994_22_305-311_Hopkirk.pdf",
+    "temperatures_C": [15, 20, 25, 30],
+    "constant_temperature": true,
+    "constant_temperature_note": "Two-stage: constant 6 C hold for 10 days, then constant ripening temperature. Not a single constant temperature from harvest.",
+    "hold": {"T_C": 6, "days": 10},
+    "ripening_temperatures_C": [15, 20, 25, 30],
+    "experiment_used": "Methods subsection 'Ripening temperature': \"In 1991, fruit were held at 6\u00b0C for 10 days before ripening at 15, 20, 25, or 30\u00b0C. Three replicates of 22 fruit were used.\"",
+    "harvest": "\"Export-quality avocado (Persea americana) fruit 'Hass', were harvested from mature trees commercially grown in the Bay of Plenty, New Zealand, dipped in prochloraz (250 ppm a.i., 1 min), size graded, and packed in pocket packs in single layer trays.\" 1991 season; harvest date / time of season for this experiment not stated in Methods.",
+    "fruit_per_temperature": "3 replicates x 22 fruit = 66 fruit per ripening temperature (reading 'Three replicates of 22 fruit' as per temperature treatment).",
+    "sampling": "Non-destructive daily assessment until ripe: \"During ripening, fruit was assessed daily by gentle hand-squeezing by one trained assessor, to gauge the state of ripeness.\" Each fruit cut and evaluated when judged fully ripe. \"Shelf life was the mean time (at the ripening temperature) for all fruit within a treatment to reach the fully ripe stage.\"",
+    "ripeness_definition": "\"When each individual fruit was judged to be \\\"fully ripe\\\" (usually 1-2 days after optimum eating firmness), it was cut into quarters longitudinally ...\" Shelf life = \"the mean time (at the ripening temperature) for all fruit within a treatment to reach the fully ripe stage.\"",
+    "ripeness_definition_note": "Endpoint is 'fully ripe', stated as usually 1-2 days AFTER optimum eating firmness; shelf life is timed at the ripening temperature (wording implies the 10-day 6 C hold is excluded).",
+    "firmness_method": "Subjective: gentle hand-squeezing by one trained assessor, daily. No instrumental firmness measurement stated.",
+    "other_experiments_in_methods_not_used": "1990 storage at 0, 2, 4, 6, 10 C for 2-5 weeks then 20 C; 1991 storage at 2, 4, 6 C for 3 weeks then 20 C (three times in season); 1992 storage x ripening interaction (6, 15, 20, 25 C for 10 days, then 15/18/20/25 C); 1992 and 1994 rate-of-rot studies (6 C for 1 week then 20 C); 1992 experiment of 8 replicates of 20 fruit at 6 C for 1 week then 20 C, plus 160 ethylene-treated fruit (100 ppm at 20 C for 24 h).",
+    "where_results_are": "RESULTS heading at p3 L6 (journal page 307). Heading scan shows Results/Discussion subsections 'Storage', 'Ripening', 'Uneven', 'Internal', 'Vascular' and ANOVA labels (pages 3-5); DISCUSSION at p5 L32. Figure/table captions were not read.",
+    "sections_opened": [
+      "p1 L0-L14: journal line, title, authors, affiliation (abstract at p1 L15-L46 NOT printed; introduction NOT printed)",
+      "p2 L32-L99 and p3 L1-L5: full METHODS section (p3 L0 is the running head), stopping at RESULTS (p3 L6)",
+      "Automated heading scan of all 7 pages (only short heading-like lines printed)",
+      "Line-length + first-7-character peek at p2 L28-L99 and p3 L0-L6 to locate the Methods boundary (p2 L28-L31 are end of introduction: fragments 'investi', \"'Hass' \", 'Fruit w', 'of qual')"
+    ],
+    "exposure_log": "No Results/Discussion/abstract text was read from the PDF. However, web-search result summaries returned while locating the paper paraphrased the abstract: fruit ripened at 30 C failed to ripen properly; disorders at 25 C were higher than at 20 C; the earliest-ripening fruit had the fewest disorders and later-ripening fruit had more rots and internal browning; fruit held at 4 or 6 C before ripening at 20 C had fewer rots; disorders increased with storage length; a secondary citation said storage for 2 or 3 weeks reduced stem-end and body rots. No days-to-ripe, shelf-life, firmness or ethylene numbers were seen. The 'fruit failed to ripen properly at 30 C' statement is qualitatively relevant to a ripening-time test and should be treated as known by the extractor."
+  }
+}
