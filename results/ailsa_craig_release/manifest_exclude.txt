@@ -1,0 +1,143 @@
+data/experimental/ailsa_craig/digitised/BAR05_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/BOD16_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/CHY24_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/CHY25_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/CIG22_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/DON13_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/ELS16_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/GAR24_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/LU01_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/LUE10_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/MA16_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/NIU25_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/QIN16_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/THO99_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/WAN14_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/WAN17_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/XIE14_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/XU25_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/digitised/YOK09_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/ADA21/fpls-12-647035-g003.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ADA21/fpls-12-647035-g003_frontiers.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ADA21/fpls-12-647035-g005.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/APR25/kiaf291f2.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/BAR05/pp1380267f02.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/BAR12/PP_197483_gs_f4.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/BOD16/fpls-07-01714-g0007.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CHH22/ijms-23-10788-g001.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/CHH22/ijms-23-10788-g001_PMC.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/CHU20/12870_2020_2489_Fig8_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/CHU20/12870_2020_2489_Fig8_HTML_full.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/CHY24/uhae199f1.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CHY25/CHY25_Fig2_articlePDF_obj85.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CHY25/CHY25_SIFigS18_sappPDF_obj96.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CHY25/CHY25_SIFigS20_sappPDF_obj102.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CHY25/pnas.2405894122fig02.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CHY25/pnas.2405894122fig03.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/CIG22/uhab042f2.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/DON13/pp_224436_f5.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/DON14/pone.0095559.g006.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ELS16/12870_2016_746_Fig4_HTML.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/ELS16/12870_2016_746_Fig4_HTML_springer.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/GAM20/agronomy-10-01669-g001.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/GAM20/agronomy-10-01669-g002.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/GAO18/41438_2018_111_Fig5_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/GAO18/41438_2018_111_Fig5_HTML_springer.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/GAO20/eraa131f0003.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/GAR24/41598_2024_71792_Fig4_HTML.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/GAR24/41598_2024_71792_Fig4_HTML_full.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/GUO17/41598_2017_8512_Fig4_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/HU20/41438_2020_383_Fig5_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/HU20/41438_2020_383_Fig5_HTML_full.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ITO21/pone.0249575.g003.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ITO21/pone.0249575.g003_large.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/KIL13/PP_212191_f1.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/KIL17/erx28801.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/LI20/NPH-226-460-g001.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/LI20/NPH-226-460-g002.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/LI23/uhac236f3.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/LIS18/PP_PP2017RA01449DR1_f5.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/LIU16/srep31806-f2.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/LU01/01-0069f4.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/LU01/01-0069f6.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/LUE10/LUE10_Fig1AB_viewer_zoom.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/MA16/MA16_Fig1_PMC.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/MA16/MA16_Fig2_PMC.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/MCQ20/PBI-18-2210-g003.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/NIU25/pnas.2422798122fig03.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/QIN16/PP_PP201601269DR1_f1.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/QIN16/PP_PP201601269DR1_f6.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/SAL07/pp1441012f02.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/SHI18/41467_2017_2782_Fig5_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/THO99/pp0695582003.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/VRE09/tpc2103041f06.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN14/exbotj_eru137_f0005.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/WAN17/13059_2017_1178_Fig2_HTML.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/WAN17/13059_2017_1178_Fig2_HTML_springer.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/WAN19/41438_2018_93_Fig2_HTML.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN19B/41598_2018_38170_Fig3_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN19B/41598_2018_38170_Fig3_HTML_springer.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN21A/41438_2021_523_Fig5_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN21A/41438_2021_523_Fig5_HTML_full.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN21B/43897_2021_11_Fig2_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WAN21B/43897_2021_11_Fig2_HTML_full.png	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WU26/koag144f1.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/WU26/koag144f2.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/XIE14/srep04367-f2.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/XIE14/srep04367-f3.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/XU25/PBI-23-911-g002.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/XU25/PBI-23-911-g007.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/YIN18/fpls-09-00938-g006.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/YOK09/jexboterp185f05_ht.jpg	publisher figure, source not CC BY
+data/experimental/ailsa_craig/source_figures/ZHA18/41598_2018_21672_Fig6_HTML.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ZHA18B/ery11606.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/source_figures/ZHO24/uhae234f3.jpg	publisher figure crop; include only if its source is CC BY (check by hand)
+data/experimental/ailsa_craig/verification/pass2/CHY24_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/verification/pass2/GAR24_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/verification/pass2/MA16_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/verification/pass2/WAN14_overlay.png	publisher figure, source not CC BY
+data/experimental/ailsa_craig/verification/pass2/YOK09_overlay.png	publisher figure, source not CC BY
+results/ailsa_craig_fit/pre_bugfix/fit_dev_full.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_dev_full_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_dev_full_series.png	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k10.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k10_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_ea.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_ea_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_ripe.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_ripe_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_series.png	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_tail.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k15_tail_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k25.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/fit_qss_k25_best_x.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/identifiability_collinearity.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/identifiability_qss_k15_collinearity.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/identifiability_qss_k15_sensitivity_correlation.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/identifiability_sensitivity_correlation.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ea_fold_parameters.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ea_predictions_scores.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ea_summary.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_fold_parameters.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_points.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_predictions_scores.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ripe_fold_parameters.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ripe_points.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ripe_predictions_scores.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_ripe_summary.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_summary.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_tail_fold_parameters.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_tail_points.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_tail_predictions_scores.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/lolo_qss_k15_tail_summary.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/profile_qss_k15_ea_likelihood.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/profile_qss_k15_ea_summary.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/profile_qss_k15_likelihood.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/profile_qss_k15_summary.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/stage4_audit.md	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/stage4_cold_per_lab.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/stage4_decisions.csv	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/stage4_details.json	out of scope / PDF / superseded
+results/ailsa_craig_fit/pre_bugfix/stage4_warm_per_lab.csv	out of scope / PDF / superseded
