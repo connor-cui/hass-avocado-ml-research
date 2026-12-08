@@ -1,0 +1,2 @@
+D:\Connor's_Drive\Codex_Editing\model\hass_direct_ml\addon_T.py:119: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  lm = float(gp_K([T], train_T) @ np.linalg.solve(K, x[4:]))

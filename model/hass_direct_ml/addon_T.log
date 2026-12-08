@@ -1,0 +1,5 @@
+primary {'M0': 1.522, 'M2': 1.399, 'M3': 2.063, 'B1': 1.12, 'B2': 1.208, 'B3': 0.951} A: False B: False
+sens_digitisation_A {'M0': 1.471, 'M2': 1.39, 'M3': 1.462, 'B1': 1.173, 'B2': 1.203, 'B3': 0.942} A: False B: False
+sens_digitisation_B {'M0': 1.585, 'M2': 1.414, 'M3': 1.761, 'B1': 1.124, 'B2': 1.289, 'B3': 1.023} A: False B: False
+sens_40C_text_bound {'M0': 1.951, 'M2': 0.981, 'M3': 1.243, 'B1': 1.411, 'B2': 1.057, 'B3': 1.221} A: True B: False
+sens_day0_kept {'M0': 1.54, 'M2': 1.348, 'M3': 1.862, 'B1': 1.061, 'B2': 1.157, 'B3': 0.901} A: False B: False
