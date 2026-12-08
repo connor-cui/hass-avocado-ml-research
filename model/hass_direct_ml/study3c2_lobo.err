@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Connor's_Drive\Codex_Editing\model\hass_direct_ml\study3c2.py", line 628, in <module>
+    {"selftest": selftest, "validate": validate, "lobo": lobo}[sys.argv[1]]()
+  File "D:\Connor's_Drive\Codex_Editing\model\hass_direct_ml\study3c2.py", line 576, in lobo
+    if not json.loads((OUT / "sampler_validation.json").read_text(encoding="utf-8"))["PASS"]:
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\cslha\AppData\Local\Python\pythoncore-3.12-64\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: "D:\\Connor's_Drive\\Codex_Editing\\model\\hass_direct_ml\\results_study3c2\\sampler_validation.json"
