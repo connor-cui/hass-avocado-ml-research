@@ -61,3 +61,12 @@ doi:10.1016/j.postharvbio.2004.05.014): a per-batch shift of ripening state with
 
 The narrow bootstrap ranges next to the wide profile ranges show that the bootstrap, with only 4 labs, understates
 the uncertainty. The profile intervals are the ones to quote.
+
+## Which quantities the data constrain (added 2026-12-08)
+
+`model/ailsa_craig/identifiability_features.py` (saved fit and bootstrap only): at the best fit the data Jacobian has
+one direction with eigenvalue 0 (to 5 decimals): Vmax and Km_clim scaled up or down together. So Vmax and Km_clim
+are not separately identifiable; only their ratio, through theta = kdiff Km/Vmax at 25 C (0.075), is. The take-off
+threshold f* at 25 C (0.112; bootstrap 0.094-0.128) is the most tightly constrained quantity. Report theta, f* and
+kclim at 25 C; quote Vmax and Km_clim only as a pair conditional on kdiff = 15 d-1.
+

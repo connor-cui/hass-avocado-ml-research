@@ -1,0 +1,21 @@
+eigenvalues: [0.0, 3e-05, 0.00333, 0.32351, 0.62049, 0.67404, 0.69267, 1.0, 1.0, 1.0, 1.00248, 1.11445, 1.3282, 1.33543, 1.60994, 4.29543]
+condition number 5.18e+06
+           Parameter  Sloppiest direction loading  2nd sloppiest loading
+            log Vmax                        0.710                 -0.498
+         log Km_clim                        0.701                  0.499
+     log scale CAN09                       -0.037                  0.047
+     log scale GAM20                       -0.037                  0.046
+      log scale MA16                       -0.036                  0.036
+     log scale SAL07                       -0.030                  0.038
+       log kclim_ref                        0.012                  0.368
+logit f0 MA16-F1-MG1                        0.007                  0.469
+                  Quantity          Kind  Best fit  Bootstrap 2.5 %  Bootstrap 97.5 %  Spread ratio 97.5/2.5 Bootstrap min eigenvalue range Bootstrap condition number range
+                      Vmax raw parameter    0.1154           0.0908            0.1597                 1.7589              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+                 kclim_ref raw parameter    0.2121           0.1812            0.4636                 2.5589              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+                   Km_clim raw parameter    0.0006           0.0005            0.0014                 3.1366              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+     Time to peak 20 C (d) curve feature    8.8600           4.3545           10.3430                 2.3752              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+Peak efflux 20 C (uL/kg/h) curve feature    6.9646           5.2741           13.1011                 2.4840              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+     Time to peak 25 C (d) curve feature    6.0200           2.9345            6.9590                 2.3714              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+Peak efflux 25 C (uL/kg/h) curve feature   13.4302          10.5642           26.8112                 2.5379              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+Take-off threshold f* 25 C curve feature    0.1118           0.0938            0.1280                 1.3652              5.10e-09-3.96e-06                1.09e+06-8.32e+08
+                theta 25 C curve feature    0.0753           0.0687            0.1847                 2.6900              5.10e-09-3.96e-06                1.09e+06-8.32e+08
