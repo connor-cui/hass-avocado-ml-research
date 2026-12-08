@@ -48,6 +48,28 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
   - emulator error in the likelihood plus exact-ODE validation data;
   - the centred form first.
 
+**8 Dec (student: more deep research, small ML add-ons, fix research grade; installs allowed on D:, no deleting):**
+- **Pass-4 research.** `reports/Hass small ML addons and fixes.md`, brief `docs/hass_small_ml_addon_brief.md`. Top add-ons:
+  1. a per-barrel fclim0 (batch age) hierarchy;
+  2. a high-temperature switch-off term;
+  3. emulator error in the likelihood;
+  4. a 50/50 GP + mechanism blend;
+  5. speed work.
+- **Installed add-only** into `.venv_dl`, with the cache on `D:\pip_cache`: pyro-ppl 1.9.2 and arviz 1.3.0. Earlier pins are unchanged (`requirements_direct_ml_ppl.txt`).
+- **ArviZ cross-check.** The home-made R-hat, ESS and PSIS agree with ArviZ.
+- **Jacobian check.** The suspected finite-difference bug is not present.
+- **Pyro.** NUTS runs on this laptop (1-11 s per iteration).
+- **Add-on T** (`e9308f0` README): NOT MET.
+  - The inactivation term is 8% better but is an overfitting trade-off; the GP-learned correction is worse.
+  - Deviation: the code was not hashed before a smoke look.
+- **Add-on Blend:** non-inferior to the GP (−0.28; upper bound +0.19 < 0.5), not superior; largely expected by convexity.
+- **Both add-ons** were double AI-audited (`results_addon_audit/`).
+- **3c-D identifiability diagnostic** (synthetic only, hashed `d597010`): the first run crashed (deviation 1, fixed); the re-run is finishing. Its preset rules decide Study 3c's design: which parameters are shared, centred or non-centred, and whether emulator variance is added.
+- **Next:**
+  - apply the 3c-D rules;
+  - Study 3c amended to a Pyro NUTS run with the reduced model, emulator variance and exact-ODE validation data;
+  - then the per-barrel fclim0 add-on.
+
 Next candidates:
 - **(a)** done as Study 3m.
 - **(b)** Learned temperature-response correction (UDE-style), tested on fresh high-T data.
