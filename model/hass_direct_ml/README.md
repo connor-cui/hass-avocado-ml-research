@@ -591,6 +591,34 @@ hashed, with the code, before computing.
 - **What this means.** On these 10 barrels, adding the mechanism to the GP did not hurt the GP's interval forecasts.
   Testing whether it helps needs new barrels scored after the blend is frozen.
 
+### 3c-D: identifiability diagnostic before Study 3c (`protocol_3c_diagnostics.json`, `diag3c.py` → `results_3c_diagnostics/diagnostics.json`; synthetic data only)
+
+This used profile likelihoods per barrel design and pooled over the 9 training designs, with 3 truths and noise
+levels 0.1, 0.3 and 0.6. It also ran 20-start multistart fits per design and a prior-predictive check. One crash (a
+negative seed) was fixed and logged (`deviations_3c_diagnostics.json`). The preregistered rules use truth (a) at
+sigma 0.3.
+
+| Parameter | Identified from one barrel (of 10 designs) | Rule outcome for Study 3c |
+|---|---|---|
+| log V_max | 6 (4 partial) | hierarchical, centred |
+| log kdiff_ref | **1** (8 partial, 1 not) | **shared across barrels** (R1) |
+| log kclim_ref | 8 (2 partial) | hierarchical, centred |
+| logit fclim0 | 5 (2 partial, 3 not) | hierarchical, non-centred |
+
+- **Pooled fits.** With all 9 designs pooled, every parameter is identified at every noise level and truth: the
+  population level is well posed.
+- **Multistart.** In 7 of 10 designs a single barrel's fit has two or more distinct near-best optima, up to 12.
+  These are mostly flat ridges, a likely cause of Study 3b's chains settling in different places. Study 3c must start
+  its chains from distinct multistart optima (R3).
+- **Prior predictive and noise.** 56% of prior-predictive curves have realistic peaks. P(sigma < 0.05) = 0.08 under
+  the noise prior, so the emulator error (0.0168) is not negligible. The emulator variance goes into the likelihood,
+  and part of the validation uses the exact ODE (R4).
+- **Identifiability depends on the truth.** Under truth (b), kdiff_ref is identified in 8 of 10 designs. The rules
+  use truth (a), as preregistered.
+- **Link to earlier studies.** That kdiff_ref is barely identifiable from one barrel fits Study 2c's large miss on
+  exactly that parameter (about 1.3 off). It also fits the earlier Jacobian check, where its column was about 20×
+  smaller than the others. Both links are interpretation, not tests.
+
 ### Checks run the same day (no new claims)
 - **`crosscheck_arviz.py` → `results_equivalence/arviz_crosscheck.json`.** The home-made rank R-hat and bulk ESS match
   ArviZ 1.3.0 to machine precision on 100 parameters (0 verdict disagreements). The classic split R-hat matches to

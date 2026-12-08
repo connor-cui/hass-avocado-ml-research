@@ -1,0 +1,52 @@
+{
+ "decisions": {
+  "barrel_level_counts_truth_a_sigma_0p3": {
+   "log Vmax": {
+    "IDENTIFIED": 6,
+    "PARTIAL": 4,
+    "NOT_IDENTIFIED": 0
+   },
+   "log kdiff_ref": {
+    "IDENTIFIED": 1,
+    "PARTIAL": 8,
+    "NOT_IDENTIFIED": 1
+   },
+   "log kclim_ref": {
+    "IDENTIFIED": 8,
+    "PARTIAL": 2,
+    "NOT_IDENTIFIED": 0
+   },
+   "logit fclim0": {
+    "IDENTIFIED": 5,
+    "PARTIAL": 2,
+    "NOT_IDENTIFIED": 3
+   }
+  },
+  "R1_shared_parameters": [
+   "log kdiff_ref"
+  ],
+  "R2_centred": [
+   "log Vmax",
+   "log kclim_ref"
+  ],
+  "R2_noncentred": [
+   "logit fclim0"
+  ],
+  "R3_multimodal_designs": 7,
+  "R3_multistart_init_required": true,
+  "R4_add_emulator_variance_and_exact_ode_validation": true,
+  "R5_hierarchy_not_worth_sampling": false
+ },
+ "D3": {
+  "n_prior_runs_ok": 117332,
+  "n_prior_runs_total": 120000,
+  "frac_realistic_peak_0p01_to_2": 0.5634183342992534,
+  "peak_quantiles_5_50_95": [
+   1.3145333463391447e-05,
+   0.1366046032788571,
+   3.749881978869943
+  ],
+  "p_sigma_below_emulator_rmse_0p0168": 0.026803877730473546,
+  "p_sigma_below_0p05": 0.07965567455405798
+ }
+}
