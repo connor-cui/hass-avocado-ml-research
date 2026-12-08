@@ -1,8 +1,8 @@
-# Session brief: research-grade Gwanpua transfer for one more tomato cultivar (v2, 2026-12-08)
+# Session brief: research-grade Gwanpua transfer for one more tomato cultivar (v3 final, 2026-12-08)
 
 AI-written (Claude) with the prompting skill, from `reports/Next two tomato cultivars pipeline.md` and its notes.
-v1 (bdaaf9b) was reviewed by two independent reviewers (a cold read and a methods check); v2 applies their
-confirmed findings. The text between the BRIEF markers is sent as the first message of a new Claude Code session in
+v1 (bdaaf9b) was reviewed by two independent reviewers (a cold read and a methods check); v2 (e5f8b54) applied
+their findings; a third reviewer read v2 cold as the Momotaro session, and v3 applies that review. The text between the BRIEF markers is sent as the first message of a new Claude Code session in
 its own git worktree, with `{CULTIVAR}`, `{SLUG}` (branch and doc names), `{PKG}` (Python package name),
 `{INVENTORY_NOTE}`, `{TAG}` and the `<cultivar_specifics>` block filled in. Filled blocks are at the end.
 
@@ -29,7 +29,9 @@ Read these first, in this order:
    prior exposure, see `<data_rules>`).
 3. `model/ailsa_craig/README.md`, `docs/ailsa_craig_STATUS.md`, `docs/ailsa_craig_testB_protocol_DRAFT.md`,
    `docs/ailsa_craig_evidence_pack.md`, and the 12-07 and 12-08 rows of `docs/ailsa_craig_deviations_log.md`.
-4. The model source: `papers/ethylene_modeling/Gwanpua_2018_Hass_Ethylene_Model.pdf` (Eqs. 1-4, 11, Table 2).
+4. The model source, read only, by absolute path (it is not tracked, so it is not in your worktree):
+   `D:\Connor's_Drive\Codex_Editing\papers\ethylene_modeling\Gwanpua_2018_Hass_Ethylene_Model.pdf` (Eqs. 1-4, 11,
+   Table 2).
 5. `AGENTS.md` and `C:\Users\cslha\.claude\CLAUDE.md`. Where this brief differs from AGENTS.md (interpreter, commit
    policy, ethylene-only target), this brief applies; AGENTS.md's HSV hue values and five-state notebook describe the
    original cherry-tomato model, not this arm.
@@ -51,11 +53,13 @@ modelled only if the protocol names it as a secondary analysis.
    not evaluable) to the wording allowed. Ask the student to write the hypothesis sentence in their own words. Stop
    for approval; record its SHA-256 before Phase 1.
 1. **Inventory, metadata only.** Extend the starting inventory with a documented search (databases, terms, dates).
-   One row per dataset: DOI (checked on Crossref), figure, lab cluster, temperature, start stage, number of points,
-   units and unit basis (fresh or dry weight), enclosure, colour metric, access, licence. Nobody opens a result curve
-   in this phase: text, methods and captions only. Any check that needs a figure from a possible test cluster (point
-   count, air control, units, day 0) is done by a separate subagent told to report metadata only, never values or
-   curve shapes. Deduplicate against the sources of prior exposure listed in `<data_rules>` and record, per series,
+   One row per dataset: DOI checked on Crossref (or, where none exists, the publisher or repository record such as
+   HUSCAP, J-STAGE, KoreaScience or AGRIS, labelled "no DOI"), figure, lab cluster, temperature, start stage, number of points,
+   units and unit basis (fresh or dry weight), enclosure, colour metric, access, licence. For any paper that could
+   hold a test cluster you read nothing yourself, abstract included: a metadata-only subagent reports bibliographic
+   and design facts (point count, air control, units, day 0, stage, temperature), never values, curve shapes or
+   outcomes. For development candidates, read methods and captions only. Where the inventory note tells you to read
+   a paper, this rule wins. Deduplicate against the sources of prior exposure listed in `<data_rules>` and record, per series,
    what any session has read, digitised or seen.
 2. **Protocol** (`docs/{SLUG}_protocol_DRAFT.md`), written before any ethylene value of this cultivar is digitised or
    viewed. It fixes: the cultivar definition (on breeding or seed-source grounds; a stricter definition as a
@@ -69,7 +73,8 @@ modelled only if the protocol names it as a secondary analysis.
    lab worse by more than 3x the 10 % margin, exact sign-flip reported; stated for this cultivar's metric and
    comparator); the development/test split rule; the full external-test analysis (fixed-sequence order of hypotheses,
    margins from development data only, power at G = 6 and 8, the temperature-grid robustness rule, a fixed scoring
-   date with no early stop, "not evaluable" if fewer than 3 test clusters exist on that date, the betting e-value
+   date with no early stop, "descriptive only" (scored once, reported, no confirmatory verdict) if fewer than 3
+   test clusters exist on that date, the betting e-value
    E = product of (1 + 0.5 s_j)); and the sensitivity families with ranges and seeds (temperature grid, digitisation
    at 0, 1 and 2 x sd_dig, kdiff 10/15/25, parent source, Student-t likelihood with nu = 4). Then ask a fresh
    subagent, given only the protocol and the inventory, to list the series it would include; it must match yours.
@@ -81,7 +86,10 @@ modelled only if the protocol names it as a secondary analysis.
 4. **Digitisation.** Development clusters in the worktree (`data/experimental/{PKG}/`). Test clusters go to the
    sealed folder `D:\Connor's_Drive\Codex_Editing\sealed\{SLUG}\` (git-ignored, outside your worktree): two separate
    subagents digitise each test figure and a third compares them; all three report only file path, row count,
-   SHA-256 and agreement statistics. You never read that folder (no Read, cat, head, diff or show on it); only its
+   SHA-256 and agreement statistics. Those subagents fetch test-paper PDFs straight into the sealed folder, do axis
+   calibration and unit harmonisation by the protocol's rules, and, where the two passes disagree beyond tolerance,
+   a fourth subagent re-digitises the disputed points and the comparator applies the tolerance rule; you receive only
+   pass/fail counts, hashes and agreement statistics. You never read that folder (no Read, cat, head, diff or show on it); only its
    hashes and metadata are committed. Double digitisation with logged agreement, axis calibration, tolerance and unit
    harmonisation for every series. The loader raises an error on any series ID in `docs/{SLUG}_test_clusters.md`
    unless the scoring lock exists, and a test proves it.
@@ -100,9 +108,10 @@ modelled only if the protocol names it as a secondary analysis.
    that favours a baseline is not a reason to stop: continue to Phase 8 with the Phase 0 wording.
 8. **External test.** Write the scorer from the frozen protocol alone (as `model/ailsa_craig/score_testA.py` does:
    hash checks, one-time token, lock file, refuses a second run), have it reviewed independently, hash it, and run a
-   development-only dry run. Then check that a cross-cultivar pooling protocol
-   (`docs/cross_cultivar_pooling_protocol_FROZEN_<date>.md`) exists with its hash recorded; if it does not, stop and
-   tell the student. **Stop for one approval that covers scoring;** then score once.
+   development-only dry run. Then check, read only, that
+   `D:\Connor's_Drive\Codex_Editing\docs\cross_cultivar_pooling_protocol_FROZEN_<date>.md` exists in the main
+   folder and that its SHA-256 matches the one the student gives you. The coordinating session writes that file;
+   you never write, edit or commit it. If it is missing, stop and tell the student. **Stop for one approval that covers scoring;** then score once.
 9. **Post hoc and sensitivity**, each logged in `docs/{SLUG}_deviations_log.md` before it runs, using the families
    fixed in the protocol (as `posthoc_testA_sensitivity.py` and `gsa_sobol.py --v2` do for Ailsa Craig). Never
    re-score the verdict.
@@ -130,8 +139,10 @@ modelled only if the protocol names it as a secondary analysis.
   fully; clusters without one count for the test only under the pre-specified temperature-grid robustness rule.
   Go/no-go: with fewer than 3 qualifying clusters, or fewer than 2 development or fewer than 2 test clusters under the
   split rule, stop after Phase 2 and report the honest options (single-lab calibration study labelled as such,
-  waiting for more data, or dropping the cultivar). With fewer than 3 test clusters on the scoring date the result is
-  descriptive only, and the Phase 0 page says so.
+  waiting for more data, or dropping the cultivar). At a no-go, hash and commit the draft protocol and inventory as
+  they stand, so a later restart cannot be re-planned around data seen since. With fewer than 3 test clusters on the
+  scoring date the result is descriptive only (scored once, reported, no confirmatory verdict), and the Phase 0 page
+  says so. A cultivar block may override these counts only where it says so explicitly.
 - Prior exposure (Weston et al. 2019): a series counts as seen if it appears in
   `data/experimental/Ethylene_Integrated_536_With_Hue.xlsx`, `data/experimental/ailsa_craig/`,
   `data/metadata/artifact_catalog.json`, `git log --all -- data/`, or if a research note states its outcome. Seen
@@ -192,7 +203,7 @@ session can see exactly where work stopped.
 - Before running any new method or analysis, add a row to `docs/{SLUG}_deviations_log.md` labelling it pre-planned,
   pre-planned adaptation, repair, post hoc or exploratory. After scoring, every test-data analysis is post hoc and
   never re-scores the verdict.
-- Verify every citation by DOI on Crossref; label AI-written code and documents; never backdate anything.
+- Verify every citation by DOI on Crossref (or the publisher or repository record where no DOI exists); label AI-written code and documents; never backdate anything.
 - Say "pre-specified, hash-frozen (private-repository timestamp)" rather than "pre-registered" unless the protocol
   has been deposited on an independent registry; offer the student an OSF deposit at each freeze.
 - ISEF standard (not entered; used as a quality bar): the student writes the hypothesis, research plan, abstract,
@@ -215,6 +226,8 @@ cultivars, pooling, own experiments) go into STATUS as proposals, not into this 
 <!-- BRIEF END -->
 
 ## Cultivar blocks
+
+`{TAG}` for both arms = `cultivar-pipeline-v1` (created by the coordinating session at the commit that adds this v3).
 
 ### Micro-Tom: `{SLUG}` = `micro-tom`, `{PKG}` = `micro_tom`, `{INVENTORY_NOTE}` = `micro_tom_inventory.md`
 
@@ -255,17 +268,27 @@ probably the same experiment as 2020; cultivar not stated there). Two probable e
 (Suparlan, Himoto & Itoh 2001, 15/20 C, no DOI; cultivar, air control and point count known only from a search
 summary) and Korea (Choi & Bae 2007, 'Supermomotaro', 20 C, no DOI; point count and harvest stage unverified).
 Two possible: Okayama (cultivar unverified), Seoul Tech (Park et al. 2016).
+Already exposed: the inventory note states Choi & Bae's qualitative outcome (ethylene "rose sharply after 2 days"),
+so Korea is partly exposed and cannot be a primary test; decide in the protocol, by rule, whether a partly exposed
+cluster may enter a labelled secondary test. The note's advice to read the Hokkaido and Korea papers before freezing
+is overridden by the metadata-only rule.
 Go/no-go first: Momotaro reaches 3 qualifying clusters only if the protocol's cultivar definition, fixed on breeding
 grounds before any test figure is seen, accepts the Momotaro series ('Super Momotaro', 'Momotaro York'), AND the
 Hokkaido paper has an air-control series of >= 4 points, AND Choi & Bae has >= 4 points from mature green (checked
-by a metadata-only subagent). Report the strict 'Momotaro' set as a sensitivity. If the go condition fails, stop
-after Phase 2 with the honest options.
-Single-lab development: with one development lab, development is calibration only (within-lab experiment folds are not
-independent); the decision rule applies only to external clusters, and any fitted activation energy is a single-lab
-estimate unless an external lab reproduces it.
+by a metadata-only subagent). Because Korea is partly exposed, at least one of Okayama or Seoul Tech must also be
+confirmed as a Momotaro-series test cluster by metadata before freezing; otherwise there is one primary test cluster
+and the go condition fails. Report the strict 'Momotaro' set as a sensitivity. If the go condition fails, stop after
+Phase 2 with the honest options.
+Override of <data_rules> for this arm: one development cluster is allowed. Development is calibration only: no
+leave-one-lab-out, no tuning and no development-based decision rule (within-lab experiment folds are not
+independent). Comparator margins are fixed in the protocol before any data, taken from the Ailsa Craig frozen
+margins. The decision rule applies to external clusters only. With at most 2 test clusters the result is
+descriptive only (scored once, no confirmatory verdict), and the Phase 0 claim page says so. Any fitted activation
+energy is a single-lab estimate unless an external lab reproduces it.
 Special value: the only multi-temperature series among the third-cultivar candidates (15/20/25 C and 12-25 C), which
 could replace the borrowed avocado activation energies.
 Transfer issues: the Japanese series report cumulative ethylene and CIELAB a* or a*/b*; fit interval increments
-(differenced cumulative values) against the integrated model output, or model the autocorrelation; 5 C showed no
+(differenced cumulative values) against the integrated model output, or model the autocorrelation; the protocol
+picks one as primary and the other as a named sensitivity; 5 C showed no
 ethylene burst (a stress test, not a fit target).
 ```
