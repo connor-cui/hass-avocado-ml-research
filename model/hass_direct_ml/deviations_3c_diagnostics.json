@@ -1,0 +1,10 @@
+{
+  "study": "3c-D diagnostics",
+  "date": "2026-12-08",
+  "deviations": [
+    {"id": 1, "kind": "coding error (crash), no result produced",
+     "what": "The first full run of diag3c.py crashed: pooled-profile jobs carry design index -1 and numpy rejects a negative seed in default_rng([SEED, 99, d, t, si, k]). Nothing was written (results_3c_diagnostics/diagnostics.json did not exist). Fixed by using 10 in place of -1 for pooled jobs only; barrel-level seeds are unchanged. Re-run in full.",
+     "effect": "None on rules or data; the protocol fixes the starts as 'the truth and two N(0, 0.5^2) perturbations', not their seeds."}
+  ],
+  "author": "Claude (AI)"
+}

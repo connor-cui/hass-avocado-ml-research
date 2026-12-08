@@ -111,7 +111,7 @@ def profile_job(job):
         return dict(job=job, failed=True)
     bars = [designs()[i] for i in ds]
     resid = make_resid(bars, ys)
-    rng = np.random.default_rng([SEED, 99, d, t, si, k])
+    rng = np.random.default_rng([SEED, 99, d if d >= 0 else 10, t, si, k])   # d = -1 marks pooled jobs (deviation 1)
     starts = [th0] + [np.clip(th0 + 0.5 * rng.standard_normal(4), LO, HI) for _ in range(2)]
     vals = PUB[k] + GRID
     ll = np.full(len(vals), np.nan)
