@@ -1,0 +1,7 @@
+{
+  "protocol_blind_holdout.json": "c962ee8d051dee86080caed70549f48d8fb55811c9d24f55e57fa2381c79b032",
+  "freeze_holdout.py": "50d7f34b00e9813cc21b94c638ac010aa514a5872cd4a4157e12313eaf72e865",
+  "score_holdout.py": "325dafecdec84b85af5b06e1a251293e2c01c71484a28810620834b31d9ddbe2",
+  "stamped_utc": "2026-12-08T22:08:09+00:00",
+  "note": "Hashed before any result of D1/D2 was seen and before the blind Methods extraction; AI-written (Claude)."
+}

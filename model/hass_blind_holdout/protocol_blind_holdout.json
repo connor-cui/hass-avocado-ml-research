@@ -1,0 +1,34 @@
+{
+  "study": "Blind holdout test of the headline temperature factor: do frozen Gwanpua (2018) predictions of ripening-time ratios between temperatures hold on untouched Hass data sets, and beat temperature-blind and textbook-Q10 forecasts?",
+  "date": "2026-12-08",
+  "written_before": "any result of the target data sets was seen by anyone in the project. Known: titles, citations and METHODS-level design from a blind screen (research_notes/Hass blind holdout screen/candidates.md, which logs every section opened and every accidental exposure; Sibeko 2024 and Sibuyi 2018 were excluded because results were seen). The frozen model and its Monte Carlo scheme are unchanged from model/hass_independent_harvest/freeze_predictions.py (regression-checked: identical outputs).",
+  "headline_claim_tested": "One temperature factor from the published mechanism, fixed BEFORE testing, carries Hass ripening-time forecasts to storage temperatures the model was never fitted on, which a temperature-blind forecast cannot do (reports/SUMMARY.md item 1; docs/project_goal_notes_2026-12-03.md).",
+  "datasets": {
+    "D1 (primary)": "Erickson & Yamashita 1964, California Avocado Society Yearbook 48:92-95 (avocadosource.com open copy): one harvest, fruit held at constant temperatures (about 12 levels, 6-39 C), firmness by plunger; eating-ripe defined in its Methods (about 10 g or less).",
+    "D2 (secondary)": "Hopkirk et al. 1994, New Zealand Journal of Crop and Horticultural Science 22:305, doi 10.1080/01140671.1994.9513839 (avocadosource open copy): 1991 experiment, 10 d at 6 C, then ripening at 15, 20, 25 or 30 C; days to ripe by daily hand assessment. The 1992 holding x ripening matrix is NOT used (not needed; fixed now)."
+  },
+  "procedure": [
+    "1. Hash and push this protocol plus freeze_holdout.py.",
+    "2. A blind extractor (AI agent) reads ONLY the Methods of D1 and D2 and records the exact temperature list, hold conditions, ripeness definition, sampling days and fruit numbers in blind_design.json; it must not read Results, figures or tables. Commit.",
+    "3. Run freeze_holdout.freeze for D1 (constant temperatures, reference = the D1 temperature closest to 20 C, ties to the lower) and D2 (hold 10 d at 6 C, reference 20 C), n_draws 400, seeds fixed in the code. Commit the frozen files and their SHA-256 BEFORE step 4.",
+    "4. Only then open the Results. Two independent AI digitisations/transcriptions (A and B) of days to eating-ripe per temperature; if only firmness curves are given, days to ripe = first crossing of the Methods' eating-ripe threshold by linear interpolation in time between sampled points (log scale for firmness). Temperatures where the threshold is never reached are recorded as 'did not ripen'. The mean of A and B is used; A-only and B-only are sensitivities. Commit the extracted values before scoring.",
+    "5. Score once with score_holdout.py (written and hashed before step 4)."
+  ],
+  "prediction": "For each temperature T: frozen ratio r_pred(T) = model milestone days at T / at the reference. PRIMARY milestone: firmness_below_15N_day (end of softening, matching 'eating-ripe'). Sensitivity: firmness_half_day. Interval: the UNION of the two chamber assumptions' Monte Carlo 90% intervals. Central value: chamber 0.0 uL/L central run.",
+  "observable": "r_obs(T) = observed days to ripe at T / at the reference temperature (D2: days from transfer).",
+  "scored_sets": {
+    "primary": "D1 temperatures in [10, 25] C, excluding the reference (the model was calibrated at 5-20 C; up to 25 C is moderate extrapolation).",
+    "extended": "D1 temperatures in [5, 30) C.",
+    "high_temperature_check": "D1 temperatures >= 30 C are reported separately and NOT counted as a test: the model has no high-temperature suppression (P1b, Add-on T), so it is expected to fail there; this is a declared limitation, recorded before seeing the data.",
+    "D2": "15, 25 and 30 C relative to 20 C (30 C reported but flagged as in the high-temperature region)."
+  },
+  "hypotheses": {
+    "HA (calibration of the frozen factor)": "PASS if at least ceil(0.75 n) of the n primary D1 temperatures have r_obs inside the frozen interval; FALSIFIED if fewer than half do; otherwise MIXED.",
+    "HB (headline: frozen factor beats a temperature-blind forecast)": "Per primary temperature, error_phys = |ln r_obs - ln r_pred_central|, error_blind = |ln r_obs| (a temperature-blind forecast predicts the reference's ripening time at every temperature, ratio 1). PASS if error_phys < error_blind at >= ceil(0.75 n) temperatures AND the mean error_phys < mean error_blind.",
+    "HC (secondary: beats the textbook Q10 = 2 rule)": "error_Q10 = |ln r_obs - (T_ref - T)/10 * ln 2|. Reported as mean errors and per-temperature wins; no pass/fail.",
+    "D2": "HA and HB computed the same way on the D2 temperatures (secondary; 3 temperatures, so descriptive)."
+  },
+  "kill_and_scope": "If a data set's Results do not allow days to ripe to be defined at >= 3 temperatures (D1) or the reference (D2), it is reported as unusable; no substitute data set is added under this protocol. Tolerant numerical check (gas >= -2e-11 = solver tolerance) is used because the original strict check rejects every run at >= 23 C for roundoff only; outputs are identical to the original wherever it runs (checked 6-20 C).",
+  "caveats_fixed_now": "Old data (1964, 1991) from single harvests in California and New Zealand; firmness methods differ from Gwanpua's, so only ratios are compared, and the milestone mapping (eating-ripe <-> firmness below 15 N) is an assumption (half-firmness reported as sensitivity); AI digitisation not yet hand-checked by the student; the Monte Carlo interval ignores parameter correlations (as in the original freeze).",
+  "author": "Claude (AI); to be reviewed by the student."
+}
