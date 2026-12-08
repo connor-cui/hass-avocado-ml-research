@@ -1,0 +1,27 @@
+{
+  "study": "Add-on T: a small learned or mechanistic correction to ONE part of the Gwanpua model (the temperature response of ethylene production, V_max), tested leave-one-temperature-out on Eaks 1978",
+  "date": "2026-12-08",
+  "written_before": "any Add-on T fit or score. The Eaks 1978 Hass series (20/25/30/35/40 C, digitised by AI agents A and B) were already used in P1 and P1b (shared Arrhenius-only fits forecast day-1 peaks 17-53x too high at 35-40 C). So this is POST HOC with respect to the data; the arms, scores and decision rules are fixed here.",
+  "why": "Research pass 4 (research_notes/Hass small ML addons and fixes/: small_hybrid_insertions.md C1/C3, past_works_future_work.md W1): V_max of ethylene production has no temperature term in the model; Eaks 1978 and Yu, Adams & Yang 1980 show ethylene production collapses above about 30 C while the fruit still responds to ethylene. No published fruit-ethylene ODE with a high-temperature term or an ML correction of the ethylene temperature response was found (searches in those notes).",
+  "data": "p1b_shared.series() exactly as in P1b: 5 series, day 0 dropped, ethylene in uL/kg/h converted to nmol/kg/s, scored as log(efflux + 0.01) (B.OFFSET).",
+  "plug_in_point": "theta[0] = log V_max is shifted per series by log m(T): log V_max(T) = log V_max + log m(T). Nothing else in the ODE changes; m(T) = 1 recovers the published model.",
+  "arms": {
+    "M0 (mechanism, baseline)": "Arrhenius only (m = 1): shared theta (4 parameters) fitted by least squares on the 4 training temperatures (p1b_shared.fit settings: 8 starts, bounds published +/- 3, max_nfev 300).",
+    "M2 (mechanistic add-on, 2 parameters)": "Daniel-Danson inactivation-equilibrium active fraction: log m(T) = -log(1 + exp(dH/R * (1/Teq - 1/T))), T in K, Teq in [293.15, 318.15] K, dH in [20, 2000] kJ/mol (fitted as log dH). Fitted jointly with theta (6 parameters), 8 starts for theta x 3 starts for (Teq, dH) = (300, 200), (305, 500), (310, 1000).",
+    "M3 (small ML add-on: GP-learned correction)": "log m(T) is a Gaussian-process function of temperature with a zero-mean squared-exponential prior, amplitude 2.0 (log units) and length scale 7 C (fixed here, not tuned). Fitted jointly with theta by penalised least squares: SSR / sigma^2 + g' K^-1 g over g = log m at the 4 training temperatures, sigma fixed at 0.3. The held-out value is the GP conditional mean k*' K^-1 g. Same starts as M0, g starts at 0.",
+    "B1 (no mechanism)": "Nearest training temperature: the held-out curve is predicted by the observed log curve of the nearest training temperature (ties: the lower temperature), linearly interpolated in day.",
+    "B2 (no mechanism)": "Per-day linear interpolation/extrapolation in temperature of the observed log curves of the two nearest training temperatures (curves interpolated to the held-out series' days).",
+    "B3 (pure ML)": "Gaussian-process regression on (temperature, day) -> log efflux over the 4 training series, squared-exponential ARD kernel plus noise, hyperparameters by maximum marginal likelihood (scipy, 5 restarts)."
+  },
+  "folds": "5 folds, each holding out one temperature. Folds 20 C and 40 C are extrapolation; 25, 30, 35 C are interpolation.",
+  "score": "Held-out RMS of log(efflux + 0.01) over the held-out series' readings (as p1b_shared.rms).",
+  "primary": {
+    "A (does the mechanistic add-on help the mechanism?)": "M2 mean held-out RMS over the 5 folds <= 0.8 x M0's AND M2 lower than M0 in >= 4 of 5 folds.",
+    "B (does the ML add-on help the mechanism?)": "Same rule for M3 vs M0.",
+    "C (is the improved mechanism competitive with no-mechanism baselines?)": "Descriptive: the better of M2/M3 vs the best of B1-B3 by mean held-out RMS and folds won. No test (5 folds)."
+  },
+  "secondary": "Interpolation folds and extrapolation folds separately; predicted/observed peak ratio at 35 and 40 C; fitted Teq and dH (M2) and m(20 C) (should be >= 0.9 so low-temperature behaviour is unchanged); sensitivities: digitisation A only, B only, 40 C text bound (P1b), day 0 kept.",
+  "kill": "An arm whose fit gives non-finite predictions in >= 2 folds is reported as FAILED for that analysis.",
+  "caveats_fixed_now": "Five temperatures from one study, each a single series of 6-7 readings; AI-digitised data not yet hand-checked; Eaks 1978 already seen; no power for any test, so gains are descriptive estimates. A rule met here is exploratory evidence for one study, not validation; a confirmatory test needs a different high-temperature Hass data set opened only after hashing.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
