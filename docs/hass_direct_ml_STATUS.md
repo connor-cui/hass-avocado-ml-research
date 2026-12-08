@@ -89,7 +89,11 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
 - D2 (Hopkirk 1994): falsified at 25 C, where the model over-predicts the speed-up above about 20 C.
 - 30 C and above: declared limitation, confirmed.
 - Two AI audits: the process is verified and the code correct. Reworded headline is in the README.
-- **Next (open):** the hardest baseline, a Q10/Arrhenius rule or temperature-aware ML fitted only on the project's own 5-20 C training data, scored on the same frozen extraction. Also: the student hand-checks a few digitised points.
+- **Hardest baseline: DONE (post hoc, audited).** The factor matched or modestly beat Arrhenius rules fitted on Xavier (0.077 vs 0.125), through its levelling-off shape. The edge is fragile (it ties if the 21 C reference is 9 d) and is confounded with calibration source.
+- **Open:**
+  - fit an Arrhenius rule on Gwanpua's published 5-20 C firmness times (structure vs calibration data);
+  - the student hand-checks a few digitised points;
+  - the student writes the headline in their own words (audited wording is in `model/hass_blind_holdout/README.md`).
 
 Next candidates:
 - **(a)** done as Study 3m.

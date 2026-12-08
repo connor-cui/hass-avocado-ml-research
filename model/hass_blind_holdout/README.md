@@ -60,6 +60,46 @@ how much more slowly Hass avocados ripen at 9-18 °C than at about 20 °C, in a 
 harvest. A temperature-blind forecast cannot do this. The factor over-predicted ripening speed above about 20 °C, and
 a simple Q10 rule did nearly as well on the cold side.
 
+## Hardest baseline: mechanism factor vs temperature rules fitted on the project's own training fruit (post hoc)
+
+The comparison was preregistered before computing (`protocol_hardest_baseline.json`, `bea13b9`), but it is post hoc
+because the holdout had already been scored. Arrhenius rules had their activation energy fitted on Xavier 2024
+(10 vs 20 °C ripening medians: FIT-T3 ratio 2.5, FIT-T5 2.33, slope 2.07), and were scored on the same locked
+extraction (`hardest_baseline.py` → `results/hardest_baseline.json`; audits `results/hardest_baseline_audit_*.md`).
+
+| D1 primary (12-24 °C vs 21 °C) | Mean log error |
+|---|---|
+| Mechanism factor (frozen) | 0.077 |
+| Arrhenius fitted on Xavier T3 | 0.125 |
+| Best possible single-Ea Arrhenius, fitted on D1 itself (oracle) | 0.117 |
+| Arrhenius with the factor's own 10/20 ratio | 0.141 |
+| Q10 = 2 | 0.141 |
+| Temperature-blind | 0.387 |
+
+**Post hoc checks** (`posthoc_baseline_checks.py`):
+- **The edge comes from shape.** The factor's response levels off at warmer temperatures, which no single-Ea rule can
+  do, even one fitted on the test data.
+- **The edge is fragile.**
+  - At 12 °C the two are effectively tied, and on the extended set the fitted rule wins at 9 °C.
+  - With the half-firmness milestone there is no clear difference.
+  - The 21 °C reference is only known to lie between days 8 and 10. At 9 d the factor and the fitted rule tie (0.142
+    vs 0.143), and at 8 d the factor loses.
+  - On D2 the factor shows no clear difference from the fitted rules and loses to the temperature-blind forecast.
+  - Calibration source (firmness vs a visual index) is confounded with "mechanism".
+
+**Honest claim (audit B):** the mechanism matched or modestly beat temperature rules fitted to the project's own
+training fruit, through its levelling-off shape. This edge is small and within the reference-day uncertainty. It is
+not evidence that the mechanism outperforms a fitted rule.
+
+**Headline for the whole temperature claim (audit B):** A temperature factor taken unchanged from a published
+ripening mechanism predicted how much more slowly Hass avocados ripen at 9-18 °C than at about 20 °C, in a blind test
+on an independent harvest. In a post hoc check it matched or slightly beat temperature rules fitted to our own
+training fruit. But this edge is small and fragile, and above about 20 °C the mechanism, like every rule tested,
+over-predicted how much faster the fruit ripens.
+
+**Open:** fit an Arrhenius rule on Gwanpua's own published 5-20 °C firmness times, to separate the model's structure
+from its calibration data.
+
 ## Files
 | File | What it is |
 |---|---|
