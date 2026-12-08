@@ -1,0 +1,6 @@
+{
+  "protocol_hardest_baseline.json": "a4f34c426df84c7aa2922c8497d1d43ecdb4bec3ca4d18b57620589a8663309c",
+  "hardest_baseline.py": "b82262b90b5f0df68e158b8d808da13b6a857f2b87e0bc1e8634c94e602817b1",
+  "stamped_utc": "2026-12-08T22:46:59+00:00",
+  "note": "Hashed before any fitted-baseline value was computed; AI-written (Claude)."
+}

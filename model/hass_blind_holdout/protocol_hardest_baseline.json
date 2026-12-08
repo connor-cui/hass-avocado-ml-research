@@ -1,0 +1,19 @@
+{
+  "study": "Hardest baseline for the headline: does the mechanism-derived temperature factor beat a temperature rule FITTED on the project's own training harvest?",
+  "date": "2026-12-08",
+  "written_before": "any fitted-baseline value is computed. The blind holdout extraction (extracted.json, 973d160) and its scores (61c5da6) are KNOWN, so this is POST HOC with respect to D1/D2. The baselines are fully determined by the Xavier 2024 training harvest through the fixed rules below; nothing is tuned on D1/D2. The Xavier paper's slope ratio (2.07) was known before.",
+  "why": "Both blind-holdout audits: a temperature-blind forecast is the weakest baseline and Q10 = 2 nearly matches the factor; the open question is whether the MECHANISM adds anything over a temperature rule fitted on the project's own data (research-grade review gap 14; goal notes: the headline needs the hardest baseline).",
+  "form": "All rules use the same Arrhenius form as the frozen factor: ratio(T, Tref) = exp((Ea/R) (1/T - 1/Tref)), T in K, R = 8.314. Only Ea differs.",
+  "rules": {
+    "FACTOR (the headline)": "The frozen mechanism prediction already scored (score_holdout_v2.py, chamber-0.0 central, milestone firmness <= 15 N).",
+    "FIT-T3 (primary hardest baseline)": "Ea such that the 10 C / 20 C ratio equals the Xavier 2024 Kaplan-Meier median T3 (first day at ripeness stage >= 3) at T10 divided by that at T20, using all fruit (no eligibility window), via model/hass_thermal_time/run.py fruit_table() and km_median().",
+    "FIT-T5 (sensitivity)": "Same with T5 (stage 5, end of shelf life).",
+    "FIT-SLOPE (sensitivity)": "Same with the dataset paper's days-per-stage slope ratio 4.390 / 2.116 (known before).",
+    "Q10=2 and BLIND": "As already reported (for reference)."
+  },
+  "scoring": "On the locked extraction (extracted.json: mean of digitisers A and B), sets as preregistered (D1 primary 12/15/18/24 C vs 21 C; D1 extended 9-27 C; D2 15/25/30 C vs 20 C): per-temperature |ln r_obs - ln r_rule| and the mean.",
+  "decision (FACTOR vs FIT-T3, D1 primary)": "FACTOR BETTER if its mean log error is lower AND it has the lower error at >= ceil(0.75 n) = 3 of 4 temperatures; FIT-T3 BETTER if the reverse holds; otherwise NO CLEAR DIFFERENCE. With n = 4 this is descriptive, not a significance test.",
+  "secondary": "The same comparison for FIT-T5 and FIT-SLOPE, the extended set, D2, digitiser A-only and B-only, and the half-firmness milestone for FACTOR; the fitted Ea values and implied 10/20 C ratios next to the factor's 2.79 (central) frozen ratio.",
+  "caveats_fixed_now": "Post hoc on scored data; n = 4 primary temperatures from one 1964 harvest; the Xavier harvest uses a visual ripeness index, not firmness; one parameter per rule; AI digitisation.",
+  "author": "Claude (AI); to be reviewed by the student."
+}
