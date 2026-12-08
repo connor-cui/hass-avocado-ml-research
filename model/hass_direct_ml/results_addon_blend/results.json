@@ -1,0 +1,129 @@
+{
+  "protocol": "protocol_addon_blend.json",
+  "reproduction": {
+    "F4": 4.362676748834851,
+    "F5m": 4.5537296188941205,
+    "ok": true
+  },
+  "barrel_mean_is90": {
+    "F4": 4.292474197882418,
+    "F5m": 4.53661763305428,
+    "blend": 4.009784501496931
+  },
+  "reading_mean_is90": {
+    "F4": 4.362676748834851,
+    "F5m": 4.5537296188941205,
+    "blend": 4.039717170893176
+  },
+  "reading_cov90": {
+    "F4": 0.9491525423728814,
+    "F5m": 0.8813559322033898,
+    "blend": 0.9152542372881356
+  },
+  "barrel_mean_wis": {
+    "F4": 0.5132202260409291,
+    "F5m": 0.47066270597302573,
+    "blend": 0.45490258693960045
+  },
+  "primary_blend_vs_F4_is90": {
+    "mean_diff": -0.28268969638548747,
+    "one_sided95_upper": 0.18533058571599265,
+    "t95": [
+      -0.8602511846371813,
+      0.2948717918662064
+    ],
+    "non_inferior_margin_0p5": true,
+    "superior": false,
+    "signflip_p_noninferiority": 0.0029296875,
+    "signflip_p_equal": 0.322265625,
+    "barrels_better": 6,
+    "per_barrel": [
+      -1.1743,
+      0.824,
+      0.1754,
+      -0.1259,
+      -2.0476,
+      -0.1368,
+      -0.3594,
+      -0.3764,
+      0.1712,
+      0.2229
+    ]
+  },
+  "secondary_blend_vs_F5m_is90": {
+    "mean_diff": -0.526833131557349,
+    "one_sided95_upper": 0.2773617471625436,
+    "t95": [
+      -1.5192516415251305,
+      0.46558537841043235
+    ],
+    "non_inferior_margin_0p5": true,
+    "superior": false,
+    "signflip_p_noninferiority": 0.0009765625,
+    "signflip_p_equal": 0.189453125,
+    "barrels_better": 7,
+    "per_barrel": [
+      -0.3118,
+      -4.3806,
+      -0.1754,
+      -0.5503,
+      -0.3287,
+      0.1368,
+      0.3594,
+      0.3764,
+      -0.1712,
+      -0.2229
+    ]
+  },
+  "secondary_blend_vs_F4_wis": {
+    "mean_diff": -0.058317639101328686,
+    "one_sided95_upper": -0.023685563256684125,
+    "t95": [
+      -0.1010554306693903,
+      -0.015579847533267084
+    ],
+    "non_inferior_margin_0p5": true,
+    "superior": true,
+    "signflip_p_noninferiority": 0.0009765625,
+    "signflip_p_equal": 0.01953125,
+    "barrels_better": 9,
+    "per_barrel": [
+      -0.1014,
+      0.079,
+      -0.0952,
+      -0.0294,
+      -0.1324,
+      -0.0955,
+      -0.0547,
+      -0.014,
+      -0.0624,
+      -0.0772
+    ]
+  },
+  "secondary_F5m_vs_F4_wis": {
+    "mean_diff": -0.04255752006790332,
+    "one_sided95_upper": 0.06014088217417321,
+    "t95": [
+      -0.16929271576000737,
+      0.08417767562420071
+    ],
+    "non_inferior_margin_0p5": true,
+    "superior": false,
+    "signflip_p_noninferiority": 0.0009765625,
+    "signflip_p_equal": 0.455078125,
+    "barrels_better": 8,
+    "per_barrel": [
+      -0.1669,
+      0.2114,
+      -0.1593,
+      0.3247,
+      -0.2237,
+      -0.1478,
+      -0.0672,
+      -0.0003,
+      -0.0703,
+      -0.1261
+    ]
+  },
+  "caveat": "Folds share 8 of 9 calibration barrels: barrel-level intervals are optimistic. Post hoc; exploratory."
+}
