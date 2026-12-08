@@ -68,6 +68,23 @@ def main():
                          "Harm limit (3 x margin)": round(3 * margin, 3), "Sign-flip p": sign_flip(diff),
                          "Effect criteria met vs Gwanpua": meets,
                          "Per-lab diff": {k_: round(v, 3) for k_, v in diff.items()}})
+        # Like-for-like (critique 12-08): no-stage SITAR-type vs Gwanpua with no stage information, both from saved
+        # development outputs (gwanpua_stage_rule_check.py); and Gwanpua no-stage vs Gwanpua registered.
+        gns = pd.read_csv(R / f"gwanpua_stage_rule_check{sfx}.csv").groupby("Held-out lab")["Shape, no stage"].mean()
+        sit = pd.read_csv(R / f"sitar_baseline{sfx}_nostage_shape.csv").groupby("Held-out lab")["Shape score"].mean()
+        for name, cand, ref, refname in (("SITAR-type df5, no stage", sit, gns, "Gwanpua v2, no stage"),
+                                         ("Gwanpua v2, no stage", gns, gw, "Gwanpua v2 (registered pooling)")):
+            cand, ref = cand.reindex(gw.index), ref.reindex(gw.index)
+            diff = cand - ref
+            margin = 0.10 * ref.mean()
+            gain = 1 - cand.mean() / ref.mean()
+            k = int((diff < 0).sum()); need = int(np.ceil(0.75 * len(diff))); worst = float(diff.max())
+            rows.append({"Set": sfx, "Baseline": f"{name} [vs {refname}]", "Lab-mean shape": round(cand.mean(), 3),
+                         "Gwanpua v2": round(ref.mean(), 3), "Gain vs Gwanpua": round(gain, 3),
+                         "Labs better": f"{k}/{len(diff)} (need {need})", "Worst lab diff": round(worst, 3),
+                         "Harm limit (3 x margin)": round(3 * margin, 3), "Sign-flip p": sign_flip(diff),
+                         "Effect criteria met vs Gwanpua": gain >= 0.10 and k >= need and worst <= 3 * margin,
+                         "Per-lab diff": {k_: round(v, 3) for k_, v in diff.items()}})
         out = pd.DataFrame(rows)
         out.to_csv(R / f"shape_baselines_compared{sfx}.csv", index=False)
         with pd.option_context("display.width", 260, "display.max_columns", 20, "display.max_colwidth", 80):

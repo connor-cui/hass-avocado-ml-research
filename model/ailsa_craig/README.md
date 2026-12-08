@@ -11,23 +11,25 @@ All code in this folder is AI-written (Claude) unless a file says otherwise.
 The Gwanpua, Qian & East (2018) avocado ethylene model (doi:10.1016/j.postharvbio.2017.10.002; Eqs. 1, 2, 4, 11:
 climacteric fraction f and internal ethylene C) is transferred to Ailsa Craig tomato. It is fitted to ethylene
 curves digitised from published papers. Development uses leave-one-lab-out (LOLO) cross-validation on 4 labs
-(primary set `_x4`, 9 series) and 5 labs (sensitivity set `_scr`, adds ITO21 at an assumed 25 C). A pre-registered
+(primary set `_x4`, 9 series) and 5 labs (sensitivity set `_scr`, adds ITO21 at an assumed 25 C). A pre-specified,
 external test (test A, 2 independent clusters) was scored once on 2026-12-06:
 `docs/ailsa_craig_testA_RESULT_20261206.md`. Evidence grade: development results are exploratory; test A is a
-pre-registered, once-only test with 2 clusters, so it gives a direction, not a significance test.
+hash-frozen, once-only test with 2 clusters, so it gives a direction, not a significance test.
 
 ## Claim box (AI draft, 2026-12-07; awaiting the student's approval)
 
-> **Claim.** In a pre-registered, once-only external test on 2 independent lab clusters, the transferred Gwanpua
+> **Claim.** In a pre-specified, hash-frozen, once-only external test on 2 independent lab clusters, the transferred Gwanpua
 > model had a lower cold-start curve-shape error than every pre-specified baseline in both clusters (4-lab primary
 > fit; 5-lab sensitivity fit the same direction).
 >
-> **Evidence grade.** Hypothesis-generating: one pre-registered first test, direction only. With 2 clusters the
+> **Evidence grade.** Hypothesis-generating: one pre-specified first test (frozen by hash in a private repository; no
+> independent registry yet), direction only. With 2 clusters the
 > smallest attainable exact sign-flip p is 0.25, so no significance claim is possible. Prior exposure is disclosed:
 > AI data checkers re-measured the test-A points before the protocol was frozen.
 >
-> **Qualifiers.** The advantage comes from the 3 breaker-start series; BAR12 (the only full rise from mature green)
-> went the other way, and on the 2 secondary early-harvest series (reported beside, not in the verdict) the kernel
+> **Qualifiers.** The advantage was largest in the 3 breaker-start series; on BAR12 (the only full rise from mature
+> green) Gwanpua still beat every registered baseline but lost to the hand-set template (exposed to test A), and every
+> cold forecast missed BAR12's peak height; and on the 2 secondary early-harvest series (reported beside, not in the verdict) the kernel
 > mean curve had the lower cold shape score (4-lab: 0.240 vs Gwanpua 0.547). Warm start (first 2 points known) was mixed against the best warm baseline. On development
 > (leave-one-lab-out), the model was not shown to help: on the development shape score it was worse than the
 > functional mean curve and the exploratory aligned mean curve, and a standard SITAR-type curve with no stage

@@ -1,0 +1,144 @@
+Files in the include list that contain a name, username or email (scrub before any release):
+data/experimental/ailsa_craig/EXTRACTION_SPEC.md	Connor, cslha
+model/ailsa_craig/README.md	cslha
+model/ailsa_craig/baseline_aligned.py	Connor
+model/ailsa_craig/baseline_funcmean.py	Connor
+model/ailsa_craig/baseline_meancurve.py	Connor
+model/ailsa_craig/baseline_sitar.py	Connor
+model/ailsa_craig/bounds_report.py	Connor
+model/ailsa_craig/combine_sets.py	Connor
+model/ailsa_craig/compare_shape_baselines.py	Connor
+model/ailsa_craig/effect_report.py	Connor
+model/ailsa_craig/evaluate_ac.py	Connor
+model/ailsa_craig/figure_lolo_dev.py	Connor
+model/ailsa_craig/fit_ac.py	Connor
+model/ailsa_craig/gsa_sobol.py	Connor
+model/ailsa_craig/gwanpua_stage_rule_check.py	Connor
+model/ailsa_craig/identifiability_features.py	Connor
+model/ailsa_craig/peak_timing_check.py	Connor
+model/ailsa_craig/posthoc_testA_decompose.py	Connor
+model/ailsa_craig/posthoc_testA_dotplot.py	Connor
+model/ailsa_craig/posthoc_testA_figure.py	Connor
+model/ailsa_craig/posthoc_testA_sensitivity.py	Connor
+model/ailsa_craig/score_testA.py	@users.noreply, Connor, David Cui, connor, noreply@
+model/ailsa_craig/stage4_ml.py	Connor
+model/ailsa_craig/stage5_compare.py	Connor
+model/ailsa_craig/stage5_cv.py	Connor
+model/ailsa_craig/stage5_eb.py	Connor
+model/ailsa_craig/stage5_fairwarm.py	Connor
+model/ailsa_craig/stage5_fairwarm_ablation.py	Connor
+model/ailsa_craig/stage5_level.py	Connor
+model/ailsa_craig/stage5_stage.py	Connor
+model/ailsa_craig/stage5_stretch.py	Connor
+model/ailsa_craig/stage5_synth.py	Connor
+model/ailsa_craig/synthetic_ac.py	Connor
+model/ailsa_craig/synthetic_recovery.py	Connor
+model/ailsa_craig/variants_table.py	Connor
+research_notes/Ailsa Craig fixes after X4 rerun/evaluation_design.md	Connor, cslha
+research_notes/Ailsa Craig fixes after X4 rerun/mechanistic_identifiability.md	cslha
+research_notes/Ailsa Craig fixes after X4 rerun/synthetic_and_ml.md	Connor
+research_notes/Ailsa Craig gaps after test A/few_cluster_validation.md	cslha
+research_notes/Ailsa Craig research grade assessment/internal_audit.md	Connor
+results/ailsa_craig_fit/_gsa_sobol_x4_v2.out	Connor
+results/ailsa_craig_fit/_ident_lw.out	Connor
+results/ailsa_craig_fit/_lolo_qss_k15_tail_lw.out	Connor
+results/ailsa_craig_fit/_stage5_compare_20c.out	Connor
+results/ailsa_craig_fit/_stage5_cv_20c.out	Connor
+results/ailsa_craig_fit/_stage5_eb_20c.out	Connor
+results/ailsa_craig_fit/_stage5_fairwarm_20c.out	Connor
+results/ailsa_craig_testA/logs/scoring_run_20261206.log	Connor
+results/ailsa_craig_testA/posthoc/_sensitivity_combos_scr.out	Connor
+results/ailsa_craig_testA/posthoc/_sensitivity_combos_x4.out	Connor
+results/ailsa_craig_testA/posthoc/_sensitivity_scr.out	Connor
+results/ailsa_craig_testA/posthoc/_sensitivity_x4.out	Connor
+scripts/ailsa_craig/ADA21_digitise.py	Connor, cslha
+scripts/ailsa_craig/BAR05_digitise.py	Connor
+scripts/ailsa_craig/BAR12_digitise.py	Connor
+scripts/ailsa_craig/BOD16_digitise.py	Connor
+scripts/ailsa_craig/CAN09_digitise.py	Connor
+scripts/ailsa_craig/CHH22_digitise.py	Connor
+scripts/ailsa_craig/CHU20_digitise.py	Connor, cslha
+scripts/ailsa_craig/CHY24_digitise.py	Connor
+scripts/ailsa_craig/CHY25_digitise.py	Connor
+scripts/ailsa_craig/CIG22_digitise.py	Connor
+scripts/ailsa_craig/DON13_digitise.py	Connor
+scripts/ailsa_craig/DON14_digitise.py	Connor
+scripts/ailsa_craig/ELS16_digitise.py	Connor
+scripts/ailsa_craig/GAM20_digitise.py	Connor
+scripts/ailsa_craig/GAO18_digitise.py	Connor
+scripts/ailsa_craig/GAO20_digitise.py	Connor
+scripts/ailsa_craig/GAR24_digitise.py	Connor, cslha
+scripts/ailsa_craig/GUO17_digitise.py	Connor
+scripts/ailsa_craig/HU20_digitise.py	Connor, cslha
+scripts/ailsa_craig/ITO21_digitise.py	Connor, cslha
+scripts/ailsa_craig/KIL13_digitise.py	Connor
+scripts/ailsa_craig/KIL17_digitise.py	Connor
+scripts/ailsa_craig/LI20_digitise.py	Connor
+scripts/ailsa_craig/LIS18_digitise.py	Connor
+scripts/ailsa_craig/LIU16_digitise.py	Connor
+scripts/ailsa_craig/LU01_digitise.py	Connor
+scripts/ailsa_craig/LUE10_digitise.py	Connor
+scripts/ailsa_craig/MA16_digitise.py	Connor, cslha
+scripts/ailsa_craig/MCQ20_digitise.py	Connor, cslha
+scripts/ailsa_craig/NIU25_digitise.py	Connor, cslha
+scripts/ailsa_craig/QIN16_digitise.py	Connor
+scripts/ailsa_craig/SAL07_digitise.py	Connor, cslha
+scripts/ailsa_craig/SHI18_digitise.py	Connor
+scripts/ailsa_craig/THO99_digitise.py	Connor
+scripts/ailsa_craig/VRE09_digitise.py	Connor
+scripts/ailsa_craig/WAN14_digitise.py	Connor
+scripts/ailsa_craig/WAN17_digitise.py	Connor
+scripts/ailsa_craig/WAN19_digitise.py	Connor
+scripts/ailsa_craig/WAN21A_digitise.py	Connor, cslha
+scripts/ailsa_craig/WAN21B_digitise.py	Connor, cslha
+scripts/ailsa_craig/WU26_digitise.py	Connor, cslha
+scripts/ailsa_craig/XIE14_digitise.py	Connor
+scripts/ailsa_craig/XU25_digitise.py	Connor, cslha
+scripts/ailsa_craig/YIN18_digitise.py	Connor
+scripts/ailsa_craig/YOK09_digitise.py	Connor
+scripts/ailsa_craig/ZHA18B_digitise.py	Connor
+scripts/ailsa_craig/ZHA18_digitise.py	Connor
+scripts/ailsa_craig/ZHO24_digitise.py	Connor, cslha
+scripts/ailsa_craig/ac1519_common.py	Connor
+scripts/ailsa_craig/ac_digitise_utils.py	Connor
+scripts/ailsa_craig/ac_new_common.py	Connor
+scripts/ailsa_craig/analyse_resemblance.py	Connor, cslha
+scripts/ailsa_craig/audit_20261205_corrections.py	Connor
+scripts/ailsa_craig/critique_fixes_20261205.sh	Connor, cslha
+scripts/ailsa_craig/release_manifest.py	@gmail, Connor, David Cui, cslha, noreply@
+scripts/ailsa_craig/rerun_both_tolfix_20261205.sh	Connor
+scripts/ailsa_craig/rerun_critique2_20261206.sh	@users.noreply, Connor, David Cui, connor, cslha, noreply@
+scripts/ailsa_craig/rerun_fixes_20261206.sh	@users.noreply, Connor, David Cui, connor, cslha, noreply@
+scripts/ailsa_craig/rerun_scr_tolfix_20261205.sh	@users.noreply, Connor, David Cui, connor, cslha, noreply@
+scripts/ailsa_craig/rerun_screened_20261205.sh	Connor, cslha
+scripts/ailsa_craig/rerun_screened_20261205_resume.sh	Connor, cslha
+scripts/ailsa_craig/rerun_x4_20261205.sh	@users.noreply, Connor, David Cui, connor, cslha, noreply@
+scripts/ailsa_craig/run_20c_20261206.sh	@users.noreply, Connor, David Cui, connor, cslha, noreply@
+scripts/ailsa_craig/run_all.sh	Connor, cslha
+scripts/ailsa_craig/run_fairwarm_20261206.sh	Connor, cslha
+scripts/ailsa_craig/run_fairwarm_v2_20261206.sh	Connor, cslha
+scripts/ailsa_craig/run_recovery_v3_20261206.sh	@users.noreply, Connor, David Cui, connor, cslha, noreply@
+scripts/ailsa_craig/verification/BAR12_pass2.py	Connor
+scripts/ailsa_craig/verification/CAN09_pass2.py	Connor
+scripts/ailsa_craig/verification/CHY24_pass2.py	Connor
+scripts/ailsa_craig/verification/GAM20_pass2.py	Connor
+scripts/ailsa_craig/verification/GAR24_pass2.py	Connor
+scripts/ailsa_craig/verification/ITO21_pass2.py	Connor
+scripts/ailsa_craig/verification/LI20_pass2.py	Connor
+scripts/ailsa_craig/verification/MA16_pass2.py	Connor
+scripts/ailsa_craig/verification/SAL07_pass2.py	Connor
+scripts/ailsa_craig/verification/WAN14_pass2.py	Connor
+scripts/ailsa_craig/verification/WU26_pass2.py	Connor
+scripts/ailsa_craig/verification/YOK09_pass2.py	Connor
+scripts/ailsa_craig/verification/annotate_pass2_bug12.py	Connor
+scripts/ailsa_craig/verification/apply_stage1_corrections.py	Connor
+scripts/ailsa_craig/verification/axes_probe.py	Connor
+scripts/ailsa_craig/verification/band_cols.py	Connor
+scripts/ailsa_craig/verification/bar12_axes.py	Connor
+scripts/ailsa_craig/verification/caps_probe.py	Connor
+scripts/ailsa_craig/verification/col_runs.py	Connor
+scripts/ailsa_craig/verification/common.py	Connor
+scripts/ailsa_craig/verification/compare_pass1_pass2.py	Connor
+scripts/ailsa_craig/verification/label_centres.py	Connor
+scripts/ailsa_craig/verification/pix_dump.py	Connor
+scripts/ailsa_craig/verification/zoom.py	Connor

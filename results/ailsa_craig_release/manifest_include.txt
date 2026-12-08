@@ -41,7 +41,6 @@ data/experimental/ailsa_craig/digitised/KIL17_overlay.png
 data/experimental/ailsa_craig/digitised/LI20.csv
 data/experimental/ailsa_craig/digitised/LI20_S4_overlay.png
 data/experimental/ailsa_craig/digitised/LI20_overlay.png
-data/experimental/ailsa_craig/digitised/LIS18_overlay.png
 data/experimental/ailsa_craig/digitised/LIU16.csv
 data/experimental/ailsa_craig/digitised/LIU16_overlay.png
 data/experimental/ailsa_craig/digitised/LU01.csv
@@ -133,11 +132,6 @@ data/experimental/ailsa_craig/reviews/YOK09S.md
 data/experimental/ailsa_craig/reviews/ZHA18.md
 data/experimental/ailsa_craig/reviews/ZHA18B.md
 data/experimental/ailsa_craig/reviews/ZHO24.md
-data/experimental/ailsa_craig/source_figures/CAN09/CAN09_PMC2705034_article.html
-data/experimental/ailsa_craig/source_figures/CAN09/CAN09_PMC2705034_efetch.xml
-data/experimental/ailsa_craig/source_figures/CHH22/ijms-23-10788-s001.zip
-data/experimental/ailsa_craig/source_figures/CHY25/pnas.2405894122.sd09.xlsx
-data/experimental/ailsa_craig/source_figures/CHY25/pnas.2405894122.sd10.xlsx
 data/experimental/ailsa_craig/source_licences.csv
 data/experimental/ailsa_craig/source_licences_README.md
 data/experimental/ailsa_craig/verification/pass1_vs_pass2.csv
@@ -188,6 +182,7 @@ docs/ailsa_craig_manuscript_SCAFFOLD.md
 docs/ailsa_craig_parameter_transfer_table.md
 docs/ailsa_craig_protocol_hashes.md
 docs/ailsa_craig_protocol_screen.md
+docs/ailsa_craig_release_and_review_DRAFTS.md
 docs/ailsa_craig_testA_RESULT_20261206.md
 docs/ailsa_craig_testA_protocol_DRAFT.md
 docs/ailsa_craig_testA_protocol_FROZEN_20261206.md
@@ -874,7 +869,6 @@ results/ailsa_craig_testA/posthoc/sensitivity_temperature_x4.csv
 results/ailsa_craig_testA/posthoc/testA_cluster_differences.png
 results/ailsa_craig_testA/posthoc/testA_observed_vs_predicted_scr.png
 results/ailsa_craig_testA/posthoc/testA_observed_vs_predicted_x4.png
-results/ailsa_craig_testA/scored/SCORED.lock
 results/ailsa_craig_testA/scored/cluster_scores.csv
 results/ailsa_craig_testA/scored/development_shape_scores.csv
 results/ailsa_craig_testA/scored/predictions_scr.csv
@@ -939,6 +933,7 @@ scripts/ailsa_craig/ac_new_common.py
 scripts/ailsa_craig/analyse_resemblance.py
 scripts/ailsa_craig/audit_20261205_corrections.py
 scripts/ailsa_craig/critique_fixes_20261205.sh
+scripts/ailsa_craig/release_manifest.py
 scripts/ailsa_craig/rerun_both_tolfix_20261205.sh
 scripts/ailsa_craig/rerun_critique2_20261206.sh
 scripts/ailsa_craig/rerun_fixes_20261206.sh

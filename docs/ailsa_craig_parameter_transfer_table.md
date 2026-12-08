@@ -49,7 +49,7 @@ density, gas seed).
 | kclim_ref (d-1, 283 K) | 0.212 | 0.118 to 0.498 | 0.181 to 0.464 | x1.14; 21/24; 18/24 | Identified within a factor of about 2-4 |
 | kclim at 25 C (d-1) | 0.758 | — | 0.648 to 1.66 | x1.14; 21/24; 18/24 | Derived from kclim_ref and Ea_clim = 59 kJ/mol |
 | Km_clim (mol m-3) | 5.8e-4 | no lower limit to 2.1e-3 | 4.5e-4 to 1.4e-3 | x1.36; 24/24; 6/24 | Not identifiable (no lower profile limit); do not report as a tomato estimate |
-| theta = kdiff Km/Vmax at 25 C | 0.075 | — | 0.069 to 0.185 | x1.25; 23/24; 12/24 | The combination the data constrain best |
+| theta = kdiff Km/Vmax at 25 C | 0.075 | — | 0.069 to 0.185 | x1.25; 23/24; 12/24 | Weakly constrained (widest bootstrap spread); trades off with kclim_ref and mature-green f0 (corrected 12-08) |
 
 Recovery v3 (`results/ailsa_craig_fit/synthetic_recovery_x4_v3_summary.csv`): 24 synthetic data sets generated from
 the primary fit at the real design, with residual and digitisation noise, each refitted. Every shared parameter
@@ -62,11 +62,8 @@ doi:10.1016/j.postharvbio.2004.05.014): a per-batch shift of ripening state with
 The narrow bootstrap ranges next to the wide profile ranges show that the bootstrap, with only 4 labs, understates
 the uncertainty. The profile intervals are the ones to quote.
 
-## Which quantities the data constrain (added 2026-12-08)
+## Which quantities the data constrain (added 2026-12-08; corrected after critique the same day)
 
-`model/ailsa_craig/identifiability_features.py` (saved fit and bootstrap only): at the best fit the data Jacobian has
-one direction with eigenvalue 0 (to 5 decimals): Vmax and Km_clim scaled up or down together. So Vmax and Km_clim
-are not separately identifiable; only their ratio, through theta = kdiff Km/Vmax at 25 C (0.075), is. The take-off
-threshold f* at 25 C (0.112; bootstrap 0.094-0.128) is the most tightly constrained quantity. Report theta, f* and
-kclim at 25 C; quote Vmax and Km_clim only as a pair conditional on kdiff = 15 d-1.
-
+`model/ailsa_craig/identifiability_features.py` (saved fit and bootstrap only). The joint scale of Vmax and Km_clim is not identifiable from the data: scaling internal ethylene, Vmax and Km_clim by the same factor leaves the switch term C/(Km + C) unchanged and multiplies the efflux by that factor, which the lab scales absorb exactly (data residuals identical at x1.5 and x3); only the convention that lab log-scales sum to zero (and the gas-seed floor, inactive at the fit) fixes it. Their ratio, theta = kdiff Km/Vmax, is only weakly constrained (widest bootstrap spread, ratio 2.69) and trades off with kclim_ref and the mature-green starting states. The take-off threshold f* at 25 C is the best-constrained quantity (bootstrap 0.094-0.128, ratio 1.37). Report f* and kclim at
+25 C as the constrained quantities; give theta with its wide interval; quote Vmax and Km_clim only as a pair,
+conditional on kdiff = 15 d-1 and the lab-scale convention.

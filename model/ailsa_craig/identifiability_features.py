@@ -77,7 +77,20 @@ def main():
     slop = pd.DataFrame({"Parameter": nm, "Sloppiest direction loading": vec[:, 0], "2nd sloppiest loading": vec[:, 1]})
     slop.to_csv(OUT / "identifiability_features_x4_sloppy.csv", index=False)
     print("eigenvalues:", np.round(ev, 5).tolist())
-    print(f"condition number {ev.max() / ev.min():.3g}")
+    print(f"condition number {ev.max() / ev.min():.3g}; excluding the structural zero direction "
+          f"{ev.max() / ev[1]:.3g}")
+    # Critique A (12-08): the zero direction is an exact symmetry (C, Vmax, Km_clim x lambda; lab scales / lambda);
+    # check it directly on the data rows and on the penalised objective.
+    n = sum(len(s_["t"]) for s_ in p.series)
+    k = len(p.free_shared)
+    for lam in (1.5, 3.0):
+        xs = x.copy()
+        xs[p.free_shared.index("Vmax")] += np.log(lam)
+        xs[p.free_shared.index("Km_clim")] += np.log(lam)
+        xs[k + p.ns:] -= np.log(lam)
+        print(f"scale symmetry x{lam}: data SSR {np.sum(p.residuals(x)[:n] ** 2):.6f} -> "
+              f"{np.sum(p.residuals(xs)[:n] ** 2):.6f}; full objective {np.sum(p.residuals(x) ** 2):.3f} -> "
+              f"{np.sum(p.residuals(xs) ** 2):.3f}")
     print(slop.reindex(slop["Sloppiest direction loading"].abs().sort_values(ascending=False).index).head(8)
           .round(3).to_string(index=False))
 
@@ -90,21 +103,23 @@ def main():
         sh = dict(shared, **{n: float(r[n]) for n in p.free_shared})
         xb = x.copy()
         xb[:k] = np.log([sh[n] for n in p.free_shared])
-        e = np.linalg.eigvalsh(jacobian(p, xb).T @ jacobian(p, xb))
-        mins.append((e.min(), e.max() / e.min()))
+        Jb = jacobian(p, xb)                     # critique A (12-08): one Jacobian per resample
+        e = np.linalg.eigvalsh(Jb.T @ Jb)
+        mins.append((e[1], e.max() / e[1]))       # e[0] is the structural zero (scale symmetry); report the next
         rows.append({**{n: sh[n] for n in p.free_shared}, **features(p, sh, gap)})
     best = {**{n: shared[n] for n in p.free_shared}, **features(p, shared, gap)}
     b = pd.DataFrame(rows)
     feat = []
     for c in b.columns:
         lo, hi = np.nanpercentile(b[c], [2.5, 97.5])
-        feat.append({"Quantity": c, "Kind": "raw parameter" if c in p.free_shared else "curve feature",
+        feat.append({"Quantity": c, "Kind": ("raw parameter" if c in p.free_shared else
+                                             "parameter combination" if c.startswith("theta") else "curve feature"),
                      "Best fit": best[c], "Bootstrap 2.5 %": lo, "Bootstrap 97.5 %": hi,
                      "Spread ratio 97.5/2.5": hi / lo if lo > 0 else np.nan})
     fdf = pd.DataFrame(feat)
     fdf["Median gap used"] = gap
-    fdf["Bootstrap min eigenvalue range"] = f"{min(m[0] for m in mins):.2e}-{max(m[0] for m in mins):.2e}"
-    fdf["Bootstrap condition number range"] = f"{min(m[1] for m in mins):.3g}-{max(m[1] for m in mins):.3g}"
+    fdf["Bootstrap 2nd-smallest eigenvalue range"] = f"{min(m[0] for m in mins):.2e}-{max(m[0] for m in mins):.2e}"
+    fdf["Bootstrap condition number range (excl. structural zero)"] = f"{min(m[1] for m in mins):.3g}-{max(m[1] for m in mins):.3g}"
     fdf.to_csv(OUT / "identifiability_features_x4_features.csv", index=False)
     with pd.option_context("display.width", 220):
         print(fdf.drop(columns=["Median gap used"]).round(4).to_string(index=False))
