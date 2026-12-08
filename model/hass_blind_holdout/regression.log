@@ -1,0 +1,210 @@
+{
+  "frozen_utc": "2026-12-08T21:47:23.115276+00:00",
+  "tag": "regression_xavier",
+  "reference_T_C": 20.0,
+  "temperatures_C": [
+    10.0,
+    18.7,
+    20.0
+  ],
+  "model": "model/Hass Avocado ML/step_2/mechanism.py via model/hass_independent_harvest/freeze_predictions.run",
+  "model_sha256": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+  "note": "Frozen BEFORE the target data were opened. Ratios = milestone time at T / milestone time at the reference.",
+  "central": {
+    "chamber_0.0_uL_L": {
+      "T10": {
+        "hue_half_day": 17.82,
+        "firmness_half_day": 17.46,
+        "firmness_below_15N_day": 22.46
+      },
+      "T18.7": {
+        "hue_half_day": 5.58,
+        "firmness_half_day": 6.08,
+        "firmness_below_15N_day": 8.84
+      },
+      "T20": {
+        "hue_half_day": 5.1,
+        "firmness_half_day": 5.38,
+        "firmness_below_15N_day": 8.04
+      },
+      "ratio_to_ref": {
+        "T10": {
+          "hue_half_day": 3.494117647058824,
+          "firmness_half_day": 3.2453531598513012,
+          "firmness_below_15N_day": 2.793532338308458
+        },
+        "T18.7": {
+          "hue_half_day": 1.0941176470588236,
+          "firmness_half_day": 1.1301115241635689,
+          "firmness_below_15N_day": 1.099502487562189
+        },
+        "T20": {
+          "hue_half_day": 1.0,
+          "firmness_half_day": 1.0,
+          "firmness_below_15N_day": 1.0
+        }
+      }
+    },
+    "chamber_0.1_uL_L": {
+      "T10": {
+        "hue_half_day": 14.7,
+        "firmness_half_day": 14.18,
+        "firmness_below_15N_day": 19.16
+      },
+      "T18.7": {
+        "hue_half_day": 5.08,
+        "firmness_half_day": 5.54,
+        "firmness_below_15N_day": 8.299999999999999
+      },
+      "T20": {
+        "hue_half_day": 4.699999999999999,
+        "firmness_half_day": 4.9399999999999995,
+        "firmness_below_15N_day": 7.6
+      },
+      "ratio_to_ref": {
+        "T10": {
+          "hue_half_day": 3.1276595744680855,
+          "firmness_half_day": 2.8704453441295548,
+          "firmness_below_15N_day": 2.5210526315789474
+        },
+        "T18.7": {
+          "hue_half_day": 1.0808510638297875,
+          "firmness_half_day": 1.1214574898785425,
+          "firmness_below_15N_day": 1.0921052631578947
+        },
+        "T20": {
+          "hue_half_day": 1.0,
+          "firmness_half_day": 1.0,
+          "firmness_below_15N_day": 1.0
+        }
+      }
+    }
+  },
+  "monte_carlo": {
+    "chamber_0.0_uL_L": {
+      "T10": {
+        "hue_half_day": {
+          "n": 311,
+          "median": 3.3536121673003803,
+          "q05": 2.7149234440246572,
+          "q95": 6.653018247009996
+        },
+        "firmness_half_day": {
+          "n": 308,
+          "median": 3.0049020658323338,
+          "q05": 2.3606147965794246,
+          "q95": 5.989247736243324
+        },
+        "firmness_below_15N_day": {
+          "n": 304,
+          "median": 2.6332554517133957,
+          "q05": 2.1264905593407355,
+          "q95": 4.599981427546324
+        }
+      },
+      "T18.7": {
+        "hue_half_day": {
+          "n": 357,
+          "median": 1.0952380952380951,
+          "q05": 1.0692043588595312,
+          "q95": 1.182835289265494
+        },
+        "firmness_half_day": {
+          "n": 356,
+          "median": 1.1274652535134715,
+          "q05": 1.1044676413721186,
+          "q95": 1.205376766091052
+        },
+        "firmness_below_15N_day": {
+          "n": 356,
+          "median": 1.1028001792114694,
+          "q05": 1.080350959635932,
+          "q95": 1.1728667626568932
+        }
+      },
+      "T20": {
+        "hue_half_day": {
+          "n": 357,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0
+        },
+        "firmness_half_day": {
+          "n": 357,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0
+        },
+        "firmness_below_15N_day": {
+          "n": 356,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0
+        }
+      }
+    },
+    "chamber_0.1_uL_L": {
+      "T10": {
+        "hue_half_day": {
+          "n": 400,
+          "median": 3.1518341307814994,
+          "q05": 2.7148632218844986,
+          "q95": 6.592572766811643
+        },
+        "firmness_half_day": {
+          "n": 399,
+          "median": 2.8836477987421385,
+          "q05": 2.316627536474929,
+          "q95": 6.423649113363836
+        },
+        "firmness_below_15N_day": {
+          "n": 378,
+          "median": 2.518218007259103,
+          "q05": 2.0795309603262884,
+          "q95": 4.983359829623846
+        }
+      },
+      "T18.7": {
+        "hue_half_day": {
+          "n": 400,
+          "median": 1.081896551724138,
+          "q05": 1.061875561545373,
+          "q95": 1.1282763532763531
+        },
+        "firmness_half_day": {
+          "n": 400,
+          "median": 1.1205357142857144,
+          "q05": 1.1013794433504536,
+          "q95": 1.172102064896755
+        },
+        "firmness_below_15N_day": {
+          "n": 400,
+          "median": 1.0945623342175066,
+          "q05": 1.0780759082782205,
+          "q95": 1.1507562803687712
+        }
+      },
+      "T20": {
+        "hue_half_day": {
+          "n": 400,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0
+        },
+        "firmness_half_day": {
+          "n": 400,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0
+        },
+        "firmness_below_15N_day": {
+          "n": 400,
+          "median": 1.0,
+          "q05": 1.0,
+          "q95": 1.0
+        }
+      }
+    }
+  }
+}
+sha256 d2767f2c6a49d5ebf0f0514ebd5fb8e64cdb75f326c6fa5092662b25ca9fa05c
