@@ -1,0 +1,12 @@
+{
+  "study": "Study 3c v2",
+  "date": "2026-12-08",
+  "written_after": "the phase-0 failure and its AI audit (results_study3c2/audit_phase0.md). None changes the verdict (FAILED at phase 0).",
+  "deviations": [
+    {"id": 1, "kind": "design error", "what": "Iterations were set to 1,000 warm-up + 1,000 sampling (the earlier draft used 1,500/2,000) without checking that the phase-0 rule (bulk ESS >= 400) is attainable on the banana target at that budget. This is the main cause of the failure."},
+    {"id": 2, "kind": "provenance wording", "what": "The hashed study3c2.py docstring says the model was 'chosen by the preregistered 3c-D rules'. The protocol's model is BatchAge, a disclosed post hoc substitution made for computational reasons. It departs from 3c-D R1/R2/R5 (which kept V_max and kclim per barrel and shared only kdiff_ref). The hashed file is not edited; this entry corrects it."},
+    {"id": 3, "kind": "missing artifact (now added)", "what": "The batch-age timing pilot quoted in the protocol was not saved before hashing. Its log and script are now in results_study3c2/pilot_batchage.log and pilot_batchage_script.py, together with the 3c-D model pilot (pilot_3cD_model.log)."}
+  ],
+  "status": "Study 3c v2: FAILED at phase 0 (self-test). Attempt limit reached; no further sampler or model variant under this protocol. Any new hierarchical attempt must be the student's explicit decision and a new, separately labelled study.",
+  "author": "Claude (AI)"
+}
