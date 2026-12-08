@@ -95,6 +95,16 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
   - the student hand-checks a few digitised points;
   - the student writes the headline in their own words (audited wording is in `model/hass_blind_holdout/README.md`).
 
+**Blind holdout 2 (Nthai 2017): DONE (8 Dec)**, in `model/hass_blind_holdout2/README.md`.
+- The warm-side cap (T_cap 20.5 C, development-fitted) is REFUTED and retired.
+- The cold replication did not pass (2/3).
+- The factor ties Q10 / fitted Arrhenius on this data.
+- Headline revised: better than temperature-blind, no better than simple rules, and the warm side unresolved.
+- Source had copying errors: duplicated season table and a duplicated 16 C row.
+- Open:
+  - a holdout with daily sampling at 20-25 C and no long cold storage (no candidate in hand);
+  - the student's hand check of the source tables.
+
 Next candidates:
 - **(a)** done as Study 3m.
 - **(b)** Learned temperature-response correction (UDE-style), tested on fresh high-T data.

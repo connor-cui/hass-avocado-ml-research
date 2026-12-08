@@ -16,6 +16,11 @@ This is the one-page entry point. Every analysis below was planned in advance an
      - Above about 20 °C the factor over-predicts the speed-up (Hopkirk 1994 at 25 °C), and it fails at 30 °C and above, as declared in advance.
      - Scope: these temperatures lie within the model's 5-20 °C calibration range, and the data are one harvest, AI-digitised.
      - Hardest baseline (post hoc): the factor matched or modestly beat Arrhenius rules fitted on the project's own training fruit (mean log error 0.077 vs 0.125). Its edge comes from the mechanism's levelling-off shape, but it is within the reference-day uncertainty: there is a tie if the 21 °C reference is 9 d instead of about 10 d.
+   - **Blind holdout 2 (8 Dec; [`model/hass_blind_holdout2`](../model/hass_blind_holdout2/README.md)).** The test used Nthai 2017: 3 batches ripened at 16, 21 and 25 °C after 28 d at 5.5 °C.
+     - A warm-side "cap" fitted on the first holdout was refuted: the original factor beat it in 3/3 batches at 25 °C.
+     - The cold-side replication did not pass (2/3 batches).
+     - On this data the factor ties simple Q10 / fitted Arrhenius rules.
+     - **Current headline:** the frozen mechanism factor predicts Hass ripening-time changes between about 9 and 25 °C clearly better than a temperature-blind forecast, but no better than a simple Q10 or fitted Arrhenius rule. Its behaviour above 20 °C is unresolved because the data sets disagree.
 2. **Within one batch, Hass ripening timing is very regular.**
    - Report: [`model/hass_multistate`](../model/hass_multistate/README.md).
    - End of shelf life varies by a coefficient of variation of only 6–13% between fruit.
