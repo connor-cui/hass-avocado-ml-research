@@ -1,0 +1,10 @@
+{
+  "study": "Add-on E",
+  "date": "2026-12-08",
+  "deviations": [
+    {"id": 1, "what": "Starts (shared value +/- 1) are clipped into the bounds (active for T01). Not stated in the protocol; harmless.", "found_by": "AI audit A"},
+    {"id": 2, "what": "Protocol penalty wording says 'fclim0'; the code (correctly, as the arm title says) penalises logit fclim0.", "found_by": "AI audit A"},
+    {"id": 3, "what": "The secondary 'relation of fclim0 shifts to temperature' was not computed by the script; it is described post hoc in the audit (no pattern).", "found_by": "AI audits A and B"}
+  ],
+  "author": "Claude (AI)"
+}

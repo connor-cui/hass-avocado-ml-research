@@ -619,6 +619,29 @@ sigma 0.3.
   exactly that parameter (about 1.3 off). It also fits the earlier Jacobian check, where its column was about 20×
   smaller than the others. Both links are interpretation, not tests.
 
+### Add-on E: learn batch age from a barrel's first readings (`protocol_addon_E.json`, `addon_E.py` → `results_addon_E/results.json`)
+
+**Verdict: primary NOT MET.**
+
+Add-on E asked whether one batch-level parameter, the initial climacteric fraction fclim0 ("biological age"), could be
+learned from a barrel's first readings to improve forecasts of the rest. It was preregistered with hashes, but after
+the barrel data were known.
+
+- **Primary result.** With 10 leave-one-barrel-out folds and 2 early readings, the update lowered mean log-scale error
+  by 6% (0.757 → 0.709; better in 6 of 10 barrels; 95% CI −0.20 to +0.10; p = 0.50). That is short of the preset
+  10% and 7-of-10 rule, and almost all of the gain came from one barrel (T09).
+- **Sensitivities.** With 1 or 3 early readings, and on the natural scale (MAE), the update was no better than no
+  update, or worse.
+- **The fitted shifts.** For some barrels the fclim0 shift changed sign with the number of readings. The shifts
+  showed no relation to storage temperature, and they mirrored an equally good alternative update of V_max. The early,
+  near-baseline readings therefore do not separate "batch age" from other causes of a level difference.
+- **The secondary comparison.** The update beat a plain level shift (p = 0.02). But that level shift was worse than
+  making no adjustment, it was one of several secondaries, and it did not hold with a single reading. It shows that an
+  unregularised offset is harmful, not that the mechanism adds information.
+- **What this means.** The result is negative for this add-on. It does not rule out batch-age effects that later or
+  more informative readings might reveal. Audits: `results_addon_audit/addonE_audit_*.md`; minor deviations in
+  `deviations_addon_E.json`.
+
 ### Study 3c v2: batch-age hierarchy with an established sampler (`protocol_study3c_v2.json`, `study3c2.py`) — FAILED at phase 0
 
 **Verdict: STOPPED at its phase-0 self-test. No real barrel was sampled, so there is no hierarchical posterior, no
