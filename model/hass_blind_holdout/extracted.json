@@ -1,0 +1,78 @@
+{
+  "_merge": "A = extraction_A days_to_ripe (rule b everywhere); B = extraction_B days_to_ripe_digitised_all (rule b everywhere). Rule (b) used for BOTH because the paper has no per-temperature days-to-ripe table; its text statements are sampling-day observations ('all fruit ripe by day 10'), not measured days to ripe. B's mixed set (text values for 9, 21, 24, 27 C) is a sensitivity (extracted_sens_Btext.json). Decided before any scoring.",
+  "D1": {
+    "reference_T_C": 21.0,
+    "days_to_ripe": {
+      "6": {
+        "A": null,
+        "B": null
+      },
+      "9": {
+        "A": 31.35,
+        "B": 31.68
+      },
+      "12": {
+        "A": 24.97,
+        "B": 23.71
+      },
+      "15": {
+        "A": 15.92,
+        "B": 15.77
+      },
+      "18": {
+        "A": 11.8,
+        "B": 11.89
+      },
+      "21": {
+        "A": 9.94,
+        "B": 9.89
+      },
+      "24": {
+        "A": 9.93,
+        "B": 9.86
+      },
+      "27": {
+        "A": 9.92,
+        "B": 9.86
+      },
+      "30": {
+        "A": 11.46,
+        "B": 11.89
+      },
+      "33": {
+        "A": 11.46,
+        "B": 11.89
+      },
+      "36": {
+        "A": null,
+        "B": null
+      },
+      "39": {
+        "A": null,
+        "B": null
+      }
+    }
+  },
+  "D2": {
+    "reference_T_C": 20.0,
+    "days_to_ripe": {
+      "15": {
+        "A": 15.8,
+        "B": 15.8
+      },
+      "20": {
+        "A": 9.2,
+        "B": 9.2
+      },
+      "25": {
+        "A": 8.6,
+        "B": 8.6
+      },
+      "30": {
+        "A": 9.8,
+        "B": 9.8
+      }
+    },
+    "note": "30 C did not ripen normally (rubbery, 100% uneven); printed value used, flagged high-temperature region."
+  }
+}
