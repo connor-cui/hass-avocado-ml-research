@@ -1,0 +1,382 @@
+{
+ "source_objects": "Nthai ZM (2017) MSc dissertation, Univ. Limpopo, hdl:10386/3955 (PDF sha256 a74115221411f2ccc277a2cc003255f2178749a842fa0bc4a7c032effce4a00f, 55 pp). Table 4.2 (PDF p.27, printed p.16), 'Ripening %' column, 2015 season: early/mid/late harvest x 25/21/16 C x ripening days 0,2,4,6,8. Table 4.1 (PDF p.26, printed p.15), 2014 season, transcribed but NOT used for 'batches' (see notes). Cross-checks: Results text pp.12-14, Discussion p.22, Appendices 9-12 (ANOVA, PDF pp.51-54). Figures 4.1/4.2 are fruit photographs only and Figure 4.3 is chilling injury; no figure gives ripening %.",
+ "method": "Ripening % is tabulated directly (Methods 3.3.3: ripening % = ripe fruit / fruit evaluated x 100, ripe = 25 Sinclair units). Values transcribed from the PDF text layer (Word-generated PDF; tables are text, not images) by pypdf; no figure digitising needed. '*' cells (experiment terminated) are omitted. Days to 50% ripe = first day ripening % reaches 50%, by linear interpolation between adjacent sampled days (compute_B.py). Day 0 = start of ripening after 28 d at 5.5 C.",
+ "batches": {
+  "2015_early": {
+   "25": 3.4925,
+   "21": 4.0,
+   "16": 7.0477
+  },
+  "2015_mid": {
+   "25": 2.4247,
+   "21": 3.267,
+   "16": 4.9189
+  },
+  "2015_late": {
+   "25": 3.4286,
+   "21": 5.8696,
+   "16": 4.9189
+  },
+  "2014_early": {
+   "16": null,
+   "21": null,
+   "25": null
+  },
+  "2014_mid": {
+   "16": null,
+   "21": null,
+   "25": null
+  },
+  "2014_late": {
+   "16": null,
+   "21": null,
+   "25": null
+  }
+ },
+ "batches_2014_as_printed_suspect_duplicate": {
+  "2014_early": {
+   "25": 3.4925,
+   "21": 4.0,
+   "16": 7.0477
+  },
+  "2014_mid": {
+   "25": 2.4247,
+   "21": 3.267,
+   "16": 4.9189
+  },
+  "2014_late": {
+   "25": 3.4286,
+   "21": 5.8696,
+   "16": 4.9189
+  }
+ },
+ "ripening_percent_points": {
+  "2015_early|25": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    67.0
+   ]
+  ],
+  "2015_early|21": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    7.0
+   ],
+   [
+    4,
+    50.0
+   ],
+   [
+    6,
+    100.0
+   ]
+  ],
+  "2015_early|16": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    3.0
+   ],
+   [
+    6,
+    13.33
+   ],
+   [
+    8,
+    83.33
+   ]
+  ],
+  "2015_mid|25": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    37.33
+   ],
+   [
+    4,
+    97.0
+   ]
+  ],
+  "2015_mid|21": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    3.33
+   ],
+   [
+    4,
+    77.0
+   ],
+   [
+    6,
+    100.0
+   ]
+  ],
+  "2015_mid|16": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    33.0
+   ],
+   [
+    6,
+    70.0
+   ],
+   [
+    8,
+    100.0
+   ]
+  ],
+  "2015_late|25": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    70.0
+   ]
+  ],
+  "2015_late|21": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    7.0
+   ],
+   [
+    6,
+    53.0
+   ]
+  ],
+  "2015_late|16": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    33.0
+   ],
+   [
+    6,
+    70.0
+   ],
+   [
+    8,
+    100.0
+   ]
+  ]
+ },
+ "ripening_percent_points_2014_as_printed_suspect_duplicate": {
+  "2014_early|25": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    67.0
+   ]
+  ],
+  "2014_early|21": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    7.0
+   ],
+   [
+    4,
+    50.0
+   ],
+   [
+    6,
+    100.0
+   ]
+  ],
+  "2014_early|16": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    3.0
+   ],
+   [
+    6,
+    13.33
+   ],
+   [
+    8,
+    83.33
+   ]
+  ],
+  "2014_mid|25": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    37.33
+   ],
+   [
+    4,
+    97.0
+   ]
+  ],
+  "2014_mid|21": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    3.33
+   ],
+   [
+    4,
+    77.0
+   ],
+   [
+    6,
+    100.0
+   ]
+  ],
+  "2014_mid|16": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    33.0
+   ],
+   [
+    6,
+    70.0
+   ],
+   [
+    8,
+    100.0
+   ]
+  ],
+  "2014_late|25": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    70.0
+   ]
+  ],
+  "2014_late|21": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    7.0
+   ],
+   [
+    6,
+    53.0
+   ]
+  ],
+  "2014_late|16": [
+   [
+    0,
+    0.0
+   ],
+   [
+    2,
+    0.0
+   ],
+   [
+    4,
+    33.0
+   ],
+   [
+    6,
+    70.0
+   ],
+   [
+    8,
+    100.0
+   ]
+  ]
+ },
+ "notes": "SEVERE SOURCE PROBLEM: every data row of Table 4.1 (2014) is character-identical to Table 4.2 (2015) - all 45 rows, all eight variables incl. ripening % and firmness; only the footnote C* P-value differs (0.809 vs 0.815). Evidence that the printed numbers are the 2015 data and the real 2014 table is missing: (a) 2014-specific values quoted in the Results text are absent from Table 4.1: firmness 14.76+-0.13 (mid, 21 C, day 6; table shows 24.30), firmness 27.06+-1.01 (late, 16 C, day 8; table 24.16), C* 18.12+-0.57 (late, 25 C, day 4; table 10.12), h 111.85+-1.01 (late, 25 C, day 4; table 100.13); (b) 2015-specific values quoted in the text do appear: firmness 25.00+-0.13 (early 25 C d4), 18.06+-0.49 (late 25 C d4), h 75.00+-0.59 (late 16 C; text says day 6, table day 8); (c) the 2014 and 2015 ripening-% ANOVAs (Appendices 11, 12) have different treatment sums of squares (harvest 15418.0 vs 15986.9, temperature 6766.8 vs 9570.6, days 124881.4 vs 141592.8), so the two seasons' data cannot have been identical. 2014 batches are therefore null; the as-printed 2014 values (identical to 2015) are kept in separate keys only so nothing is hidden. Do not count them as independent batches. Other remarks: early 21 C reaches exactly 50.00% on day 4 (value 4.0, no interpolation). 25 C runs were terminated after day 4 although early/late were only 67%/70% ripe; 21 C after day 6. Firmness column is labelled '(N)' but Methods say Sinclair units (SU); not used here. Footnote says each value is a mean of 30 fruit +- SE, while Methods say three replicates. Text says fruit were fully ripe within 4/6/8 days at 25/21/16 C irrespective of season and harvest time. No raster pages needed checking: tables are text objects, image XObjects exist only on PDF pp.20-21 (method photos) and 28-29 (fruit-colour photos)."
+}
