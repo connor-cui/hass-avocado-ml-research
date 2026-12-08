@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-12-08T23:12:45.979100+00:00",
+  "temps_C": [
+    16.0,
+    21.0,
+    25.0
+  ],
+  "hold": {
+    "T_C": 5.5,
+    "days": 28.0
+  },
+  "T_cap_C": 20.5,
+  "keys": [
+    "hue_half_day",
+    "firmness_half_day",
+    "firmness_below_15N_day"
+  ],
+  "n_draws": 400,
+  "npz_sha256": "c1171a1e143d9a728ee6144f68adc0659897d5403c9d7a3a2e5b5849d31e5c70",
+  "central_ratio_to_21": {
+    "ORIGINAL": {
+      "T16": 1.4281045751633987,
+      "T21": 1.0,
+      "T25": 0.826797385620915
+    },
+    "CAPPED": {
+      "T16": 1.3873015873015875,
+      "T21": 1.0,
+      "T25": 1.0
+    }
+  },
+  "note": "Frozen BEFORE any Nthai 2017 result was opened."
+}
