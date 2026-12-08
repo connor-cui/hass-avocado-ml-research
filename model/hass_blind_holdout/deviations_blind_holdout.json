@@ -1,0 +1,13 @@
+{
+  "study": "Blind holdout test of the headline temperature factor",
+  "date": "2026-12-08",
+  "written_after": "scoring and two AI audits (results/audit_A_procedure_code.md, results/audit_B_interpretation.md). None changes a verdict.",
+  "deviations": [
+    {"id": 1, "what": "freeze_holdout._solve keeps mechanism.simulate's gas/ripening/firmness/hue checks (gas tolerant to -2e-11) but omits its enzyme-conservation checks; the protocol said 'otherwise mechanism.simulate's checks'. 48-run spot check at 22-27 C: 0 violations."},
+    {"id": 2, "what": "freeze_grid uses the same 400 parameter draws for both chamber assumptions (the original freeze used a continuing stream). Same distribution; no bias."},
+    {"id": 3, "what": "score_holdout_v2 drops non-finite draws (failed runs, or 15 N not reached within 80 d) per temperature without saying so; at 9-15 C this understates the upper tail of the interval (lower bounds unchanged). Every verdict is identical if failures are treated as 'did not ripen'."},
+    {"id": 4, "what": "Exposures during blind steps (logged in candidates.md, blind_design_notes.md and Amendment 1): context-free D1 fragments; a D2 search summary about 30 C fruit failing to ripen normally. Predictions were mechanical and fixed before any exposure; judged minor by audit B."}
+  ],
+  "verdict_notes": "Report D1 primary HA as 'PASS (marginal)': 18 C clears its lower bound by 0.013, within digitisation resolution; HA is MIXED with the half-firmness milestone. HB PASS is robust. The 21-27 C 'plateau' in D1 is a sampling artefact (all ripened between the day-8 and day-10 samples); D2 at 25 C (daily assessment) is the evidence of over-predicted speed-up above ~20 C. The high-temperature set (30-33 C) is a declared limitation, confirmed, not a counted falsification.",
+  "author": "Claude (AI)"
+}
