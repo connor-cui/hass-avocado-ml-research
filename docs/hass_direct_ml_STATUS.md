@@ -84,13 +84,12 @@ Done 6 Dec (student: 'do what's best'), both double-critiqued, post-hoc correcti
   - an untouched holdout (Castellanos 2016 or Eaks 1980), opened only after hashing;
   - archiving on Zenodo through an adult account.
 
-**Blind holdout test of the headline temperature factor (started 8 Dec, student: "Yes, start it").**
-- A blind screen of untouched Hass datasets with ripening at two or more temperatures is running. It reads Methods only, never results. Notes: `research_notes/Hass blind holdout screen/`.
-- Plan:
-  1. choose a candidate;
-  2. freeze the model's predictions at its temperatures (`model/hass_independent_harvest/freeze_predictions.py` machinery);
-  3. hash and push the protocol;
-  4. only then open and digitise (twice), and score once.
+**Blind holdout test of the headline temperature factor: DONE (8 Dec)**, in `model/hass_blind_holdout/README.md`.
+- D1 (Erickson & Yamashita 1964) primary: HA PASS (marginal, 3/4) and HB PASS (beats temperature-blind; mean log error 0.077 vs 0.387; Q10 = 2 gives 0.141).
+- D2 (Hopkirk 1994): falsified at 25 C, where the model over-predicts the speed-up above about 20 C.
+- 30 C and above: declared limitation, confirmed.
+- Two AI audits: the process is verified and the code correct. Reworded headline is in the README.
+- **Next (open):** the hardest baseline, a Q10/Arrhenius rule or temperature-aware ML fitted only on the project's own 5-20 C training data, scored on the same frozen extraction. Also: the student hand-checks a few digitised points.
 
 Next candidates:
 - **(a)** done as Study 3m.

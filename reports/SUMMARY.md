@@ -10,6 +10,11 @@ This is the one-page entry point. Every analysis below was planned in advance an
    - Temperature-blind ML forecast the end of shelf life at 10 °C 11.7 days too early.
    - Scaling by the temperature factor from Gwanpua's frozen firmness-pathway prediction (2.6–2.8× between 10 and 20 °C) removed 70–90% of that error. The hue-pathway factor did not.
    - Gwanpua's frozen 10/20 °C prediction was not falsified on this independent harvest (secondary test).
+   - **Blind holdout (8 Dec, preregistered, double AI-audited; [`model/hass_blind_holdout`](../model/hass_blind_holdout/README.md)).** On data nobody in the project had seen (Erickson & Yamashita 1964), the frozen factor predicted how much more slowly Hass ripens at 9-18 °C than at about 21 °C.
+     - 3 of 4 primary temperatures fell inside the frozen 90% interval (marginal pass).
+     - Mean log error was 0.08, against 0.39 for a temperature-blind forecast and 0.14 for a textbook Q10 = 2 rule.
+     - Above about 20 °C the factor over-predicts the speed-up (Hopkirk 1994 at 25 °C), and it fails at 30 °C and above, as declared in advance.
+     - Scope: these temperatures lie within the model's 5-20 °C calibration range, and the data are one harvest, AI-digitised. The hardest baseline (a temperature rule fitted on the project's own 5-20 °C data) is still open.
 2. **Within one batch, Hass ripening timing is very regular.**
    - Report: [`model/hass_multistate`](../model/hass_multistate/README.md).
    - End of shelf life varies by a coefficient of variation of only 6–13% between fruit.
