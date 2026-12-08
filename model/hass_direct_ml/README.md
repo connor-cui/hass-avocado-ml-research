@@ -534,6 +534,73 @@ AI-written (Claude).
   (for example, a learned temperature term) would have to fix, and it is the one this data can motivate but not
   confirm (one lab, 6 readings per series, digitised).
 
+## Small add-ons to one part of the model (8 Dec 2026, post hoc on the data)
+
+Pass-4 research (`reports/Hass small ML addons and fixes.md`) ranked small machine-learning (ML) and computer-science
+add-ons that change only one part of the model. Two were run. Each has a hashed protocol, a double AI adversarial
+audit (`results_addon_audit/`) and a deviations log.
+
+### Add-on T: temperature response of ethylene production (`protocol_addon_T.json`, `addon_T.py` → `results_addon_T/results.json`)
+
+**Verdict: rule A (2-parameter inactivation term) NOT MET; rule B (GP-learned correction) NOT MET.**
+
+The design was fixed before fitting but after the Eaks (1978) series had already been seen. Two corrections to the
+temperature response of ethylene production were tested leave-one-temperature-out on five digitised series (20-40 °C).
+
+- **Rule.** Neither correction met the preregistered rule: a mean held-out error at least 20% below the Arrhenius-only
+  model, better in at least 4 of 5 folds.
+- **Inactivation term (M2).** It lowered mean error by 8% (1.40 vs 1.52; 4 of 5 folds), but:
+  - it made the 30 °C forecast about 3× worse (0.41 → 1.18);
+  - its fitted threshold moved between 25 and 35 °C across folds;
+  - it lowered production at 20 °C in 3 of 5 folds, failing the preregistered check m(20 °C) ≥ 0.9;
+  - it overcorrected at 40 °C. The predicted peak was about 10⁴× too low instead of 14× too high. **The commit message
+    calling this a "fix" (3740707) was misleading**; see `deviations_addon_T.json`.
+- **GP-learned correction (M3).** It was worse than no correction (1.36×). Its mean, fitted from only four
+  temperatures, is confounded with log V_max.
+- **Baselines.** Simple no-mechanism baselines beat every mechanistic variant: a GP over (temperature, day) at 0.95,
+  and even copying the nearest temperature's curve at 1.12.
+- **The only "met".** The inactivation term met the rule only when the 40 °C series was replaced by the paper's
+  "no production" statement. That is a sensitivity analysis, and its 40 °C score is largely a floor artefact.
+- **What this means.** The data show that the model lacks high-temperature suppression of ethylene production. They
+  do not identify its form.
+- **Deviation.** The code was not hashed before a smoke test that showed one fold's scores. This could not have
+  produced a positive result.
+
+### Add-on Blend: fixed 50/50 forecast combination (`protocol_addon_blend.json`, `addon_blend.py` → `results_addon_blend/results.json`)
+
+**Verdict: non-inferiority to the GP MET (margin 0.5); superiority NOT shown.**
+
+The scores of the GP forecaster (F4) and the mechanistic refit (F5m) were already known. The 50/50 average of their
+interval bounds and a non-inferiority margin of 0.5 interval-score units (about 11% of the GP's score) were fixed and
+hashed, with the code, before computing.
+
+| Forecaster | Barrel-mean IS90 | Reading-level 90% coverage | Barrel-mean WIS |
+|---|---|---|---|
+| F4 GP | 4.29 | 0.949 | 0.513 |
+| F5m mechanistic refit | 4.54 | 0.881 | 0.471 |
+| Blend 50/50 | 4.01 | 0.915 | 0.455 |
+
+- **Primary result.** Across 10 leave-one-barrel-out barrels, the blend's 90% interval score was 0.28 lower than the
+  GP's. The one-sided 95% upper bound was +0.19 and the exact sign-flip p = 0.003, so the margin was met.
+- **Superiority.** Not shown (two-sided 95% CI −0.86 to +0.29); the blend is better in 6 of 10 barrels.
+- **Why this was expected rather than discovered.** Averaging two interval forecasts cannot score worse than the
+  average of their scores. The gain came mainly from two barrels where one component missed badly. Part of it is
+  narrower intervals.
+- **Caveats.** Barrel-level intervals are optimistic, because the folds share 8 of 9 calibration barrels. The blend's
+  lower weighted interval score (WIS) is a secondary, largely algebraic result, not evidence of superiority.
+- **What this means.** On these 10 barrels, adding the mechanism to the GP did not hurt the GP's interval forecasts.
+  Testing whether it helps needs new barrels scored after the blend is frozen.
+
+### Checks run the same day (no new claims)
+- **`crosscheck_arviz.py` → `results_equivalence/arviz_crosscheck.json`.** The home-made rank R-hat and bulk ESS match
+  ArviZ 1.3.0 to machine precision on 100 parameters (0 verdict disagreements). The classic split R-hat matches to
+  3e-6. The home-made PSIS k-hat matches ArviZ within 0.003 and known Pareto truth within 0.02. Note that ArviZ 1.x
+  `psislw` takes the negated log ratio.
+- **`results_equivalence/fd_jacobian_check.md`.** The suspected finite-difference Jacobian bug is not present.
+- **`results_equivalence/pyro_timing_check.md`.** Pyro NUTS runs on this laptop with the existing emulator, at 1-11 s
+  per iteration.
+- **Environment.** `pyro-ppl` and `arviz` were installed add-only (student-approved); see `requirements_direct_ml_ppl.txt`.
+
 ## Errata (independent adversarial review, 2 Dec 2026)
 
 1. **Study 2: the verdict is "not evaluable", not evidence the NPE is wrong.** The preregistered MCMC started

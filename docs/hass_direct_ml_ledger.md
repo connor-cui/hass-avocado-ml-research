@@ -37,8 +37,11 @@ Times are local (UTC-5), from the first commit on `main`. "Seen before writing" 
 | 12 | Study 3b consistent emulator + HMC | `protocol_study3b.json`, `8a18f66` 6 Dec 18:43; amendment 1 at 18:51 | `results_study3b`, `7f4a8e1` 6 Dec 18:51 | Synthetic only (gate failed; no real barrel scored) | Studies 3, 3i and 3m | Failed at the gate |
 | 13 | Study 3c NUTS | `protocol_study3c.json` DRAFT, `716403d` 7 Dec 04:31, **not hashed** | `results_study3c`, `1f658c8` (pre-hash smoke test only) | One DEV synthetic set (smoke) | Everything above | Not started |
 | 14 | Equivalence (post hoc) | none (post hoc) | `results_equivalence`, `ec64232` 7 Dec 10:16 | Saved scorecards of 3m, 3i, P0 | Everything above | All inconclusive |
+| 15 | 3c-D identifiability diagnostics | `protocol_3c_diagnostics.json`, `d597010` 7 Dec | `results_3c_diagnostics` (running) | Synthetic only (no real efflux) | Everything above | Diagnostic |
+| 16 | Add-on T (V_max temperature response) | `protocol_addon_T.json`, `ddbd4db` 8 Dec (code NOT hashed; deviation 1) | `results_addon_T`, `3740707` 8 Dec | Eaks 1978 (digitised), LOTO | Eaks 1978 (P1, P1b); a smoke look at one fold after the hash | Rules A and B not met |
+| 17 | Add-on Blend (F4 + F5m 50/50) | `protocol_addon_blend.json` plus code, `8dbe9b3` 8 Dec | `results_addon_blend`, `7e10eb2` 8 Dec | Saved Study 3m folds (GWA18 LOBO) | Component scores known (Study 3m, equivalence) | Non-inferior (post hoc); not superior |
 
-**Count of looks at the GWA18 barrel outcomes in this folder:** at least 7 scored analyses (Studies 2, 2b, 3, P0, 3i, 3m, plus the equivalence re-analysis), on top of earlier project phases.
+**Count of looks at the GWA18 barrel outcomes in this folder:** at least 9 scored analyses (Studies 2, 2b, 3, P0, 3i, 3m, the equivalence and barrel-band re-analyses, and Add-on Blend), on top of earlier project phases.
 
 ## Prior-knowledge annex (van den Akker et al. 2021, Q8 / Q17 / Q18), retrospective
 
