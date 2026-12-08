@@ -1,0 +1,12 @@
+{
+  "study": "Add-on Blend: equal-weight forecast combination (quantile averaging) of the GP forecaster F4 and the consistent mechanistic refit F5m, Study 3m leave-one-barrel-out",
+  "date": "2026-12-08",
+  "written_before": "any blend is computed. The component scores are known (Study 3m: F4 IS90 4.36, F5m 4.55; results_equivalence/tost.json), so this is POST HOC with respect to the data. The weight (0.5) is FIXED, not learned, as the forecast-combination literature recommends for tiny samples (research_notes/Hass small ML addons and fixes/forecast_combination.md).",
+  "inputs": "Only results_study3m/fold_XX.npz (gp_m, refit_pt, res4, res5, y). No refitting.",
+  "reproduction_check": "First rebuild F4 (gp_m +/- conformal_q(res4, alpha)) and F5m (refit_pt +/- conformal_q(res5, alpha)) exactly as p0_scorecard.score_all and reproduce Study 3m's reading-weighted IS90 (4.36 and 4.55 to 1e-6 relative) and per-barrel IS90. If not reproduced: STOP and report.",
+  "blend": "For every level alpha: lower = 0.5 (lower_F4 + lower_F5m), upper = 0.5 (upper_F4 + upper_F5m); median = 0.5 (gp_m + refit_pt). Because the interval score is convex in its bounds, the blend's score is at most the average of the two components' scores at every reading.",
+  "primary": "Barrel-level (equal barrel weight) mean of IS90(blend) - IS90(F4) over the 10 barrels. NON-INFERIORITY is shown if the one-sided 95% upper bound (mean + t(0.95, 9) * SE) is < +0.5 IS units (about 11% of F4's score). Superiority (secondary, ordered after non-inferiority) if the two-sided 95% t-interval upper bound is < 0. Exact sign-flip p-values (all 1,024 patterns) are reported for both, for H0: diff >= 0.5 and H0: diff = 0.",
+  "secondary": "The same comparisons against F5m; weighted interval score (WIS) over alpha in {0.02, 0.05, 0.1, 0.2, ..., 0.9} plus the median absolute error (Bracher et al. 2021), for F4, F5m and the blend; reading-weighted IS90 and 90% coverage.",
+  "caveats_fixed_now": "Post hoc on known component scores; 10 barrels from one study; folds share 8 of 9 calibration barrels, so the barrel-level t/sign-flip intervals are optimistic (README, barrel-level bands section). The intervals are leave-one-barrel-out recalibrated intervals with no finite-sample guarantee. A met rule is exploratory evidence that a fixed equal-weight blend is not worse than the GP, not a validated improvement.",
+  "author": "Claude (AI); to be reviewed by the student."
+}

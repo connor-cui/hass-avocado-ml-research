@@ -1,0 +1,6 @@
+{
+  "protocol_addon_blend.json": "d48c43d032bec2b318e8f0b4769b2cce8ed3c19a2b15f4e8ecd88eaa20925d12",
+  "addon_blend.py": "e05b49d619db1ff9947b968e57c792e5d564545c9447d538e384676bf8323752",
+  "stamped_utc": "2026-12-08T07:05:04+00:00",
+  "note": "Protocol and code hashed before any blend was computed; AI-written (Claude)."
+}
