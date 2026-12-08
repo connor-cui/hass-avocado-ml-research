@@ -127,8 +127,8 @@ secondary or descriptive.
 
 Home-grown Ailsa Craig, harvested at USDA Breakers (7 CFR 51.1860); two logged constant temperatures
 **15 and 25 C [recommended 12-08]** (15 C is above tomato's chilling range and is where the borrowed avocado
-activation energy matters most: in the Sobol analysis the fixed fit does not ripen at 15 C at its baseline
-settings, so the experiment can falsify the temperature transfer; 20 and 25 C would only repeat the existing
+activation energy matters most: in the Sobol v2 analysis temperature is the second-largest driver of the
+simulated time to peak (total index 0.56), so a 15 C series can falsify the temperature transfer; 20 and 25 C would only repeat the existing
 data's range; the model's 15 C and 25 C cold forecasts are frozen before harvest); at least 3
 jars of 3-5 fruit per temperature plus an empty-jar blank; 1-2 h seals, daily readings for 14-21 days (every 12 h
 near the peak); GC-FID through a university partner or a borrowed, span-gas-calibrated analyser. Its design,
