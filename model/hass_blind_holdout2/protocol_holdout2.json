@@ -1,0 +1,24 @@
+{
+  "study": "Blind holdout 2: does the warm-side cap improve the frozen temperature factor on untouched Hass data (Nthai 2017), and does the cold-side result replicate?",
+  "date": "2026-12-08",
+  "written_before": "any result of Nthai 2017 was seen by anyone in the project. Known: its design from the Methods-only blind screen (research_notes/Hass blind holdout screen/candidates.md: ripening at 16, 21 and 25 C after 28 d at 5.5 C; seasons 2014 and 2015 x harvests May/June/July = 6 batches; ripening days 0, 2, 4, 6, 8; ripe = Sinclair IQ firmness <= 25 units; ripening % = fraction of fruit ripe; 3 replicates of 30-fruit cartons). Exposure: one search snippet with a qualitative skin-COLOUR result (late harvest at 25 C); nothing on firmness or ripening time. The same group's Sibeko 2024 and Sibuyi 2018 were partly seen by the screener (qualitative); they are different years and are not used.",
+  "models (both frozen before data are opened)": {
+    "ORIGINAL": "The frozen Gwanpua, Qian & East (2018) mechanism, as in model/hass_blind_holdout (freeze_holdout.run_tol).",
+    "CAPPED": "The same, with every Arrhenius rate during ripening evaluated at min(T, 20.5 C). T_cap = 20.5 C was fitted on the already-seen D1 and D2 holdout data (dev_warm_cap.json, commit f212a13). The 5.5 C hold is unaffected."
+  },
+  "prediction": "Two-phase runs: 28 d at 5.5 C, then ripening at 16, 21 or 25 C. Milestone: days from transfer to firmness <= 15 N (firmness_below_15N_day; matches 'ripe' = Sinclair <= 25 units). Ratios relative to 21 C. Central = chamber-0.0 central run; 90% interval = union over both chamber assumptions of 5-95% Monte Carlo quantiles (400 draws, same parameter distribution and seed scheme as freeze_grid.py). Frozen by freeze_holdout2.py and committed before step 4.",
+  "observable": "Per batch (season x harvest) and temperature: days to 50% ripe = the first day the ripening % reaches 50%, by linear interpolation between sampled days (0, 2, 4, 6, 8). If 50% is not reached by the last sampled day the value is right-censored ('> last day'). r_obs = days(T) / days(21 C) within a batch. If the 21 C batch value is censored, that batch is unusable for ratios.",
+  "procedure": [
+    "1. Hash and push this protocol, freeze_holdout2.py and score_holdout2.py.",
+    "2. Freeze predictions for both models; commit and push before opening the results.",
+    "3. Two independent AI digitisers (A, B) extract the ripening % by day for each temperature and batch (or days-to-ripe if tabulated) from the thesis; each computes days to 50% ripe by the rule above. Mean of A and B; A-only and B-only are sensitivities. Commit before scoring.",
+    "4. Score once."
+  ],
+  "primary": {
+    "P1 (does the warm-side cap help?)": "Over batches with uncensored 21 and 25 C values: error_m = |ln r_obs(25/21) - ln r_m(25/21)| for m in {ORIGINAL, CAPPED}. CAPPED BETTER if its mean error is lower AND it wins >= ceil(0.75 n) batches; ORIGINAL BETTER if the reverse; else NO CLEAR DIFFERENCE.",
+    "P2 (cold-side replication of the headline)": "Over batches with uncensored 16 and 21 C values: ORIGINAL vs temperature-blind (ratio 1): PASS if ORIGINAL's mean |log error| is lower AND it wins >= ceil(0.75 n) batches. If 16 C is censored (> 8 d) in a batch, that batch counts as a win for ORIGINAL when its central r(16/21) is >= the censored lower bound 8 / d(21) and as a loss otherwise; for the blind forecast, r = 1 is always below such a bound and counts as a loss."
+  },
+  "secondary": "Interval coverage (fraction of r_obs inside each model's frozen 90% interval) at 16 and 25 C; CAPPED vs ORIGINAL at 16 C (the cap should not change the cold side much); Q10 = 2 and the Xavier-fitted Arrhenius rule (FIT-T3) as further baselines; per-season and per-harvest breakdown; A-only and B-only.",
+  "caveats_fixed_now": "Post hoc for the project; the cap was fitted on 8 seen points dominated by D1's 21-27 C values, which the earlier audit called a sampling artefact; Nthai sampled only every 2 days to day 8 and after cold storage (cold storage changes ripening; both models include the hold); Sinclair units vs newtons (ratios only); one farm and lab, two seasons; AI digitisation.",
+  "author": "Claude (AI); to be reviewed by the student."
+}

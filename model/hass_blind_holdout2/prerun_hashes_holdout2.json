@@ -1,0 +1,7 @@
+{
+  "protocol_holdout2.json": "13b46e741265f127f52010efc8d2411da70916a4f4205f0823812196461b9a7f",
+  "freeze_holdout2.py": "aa03aee0d1364a0ddd6d38b0da3ae1a418810487307a6e82b0d5f899755279d5",
+  "score_holdout2.py": "1f68c392c7dcb22536ab7462e165f338fb46941885bd195dee7d660dd188c458",
+  "stamped_utc": "2026-12-08T23:12:10+00:00",
+  "note": "Hashed before any Nthai 2017 result was seen; AI-written (Claude)."
+}
