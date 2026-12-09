@@ -1,0 +1,63 @@
+database,query_string,date,hits_total,hits_screened,notes
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 エチレン,2026-12-08,206,206,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",モモタロウ エチレン,2026-12-08,3,3,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Momotaro ethylene,2026-12-08,40,40,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 トマト エチレン,2026-12-08,175,175,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 追熟,2026-12-08,50,50,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 貯蔵,2026-12-08,172,172,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 収穫後,2026-12-08,180,180,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Momotaro tomato storage,2026-12-08,53,53,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Momotaro ripening,2026-12-08,68,68,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",ハウス桃太郎 エチレン,2026-12-08,55,55,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎ヨーク エチレン,2026-12-08,11,11,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎8 エチレン,2026-12-08,22,22,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎ファイト エチレン,2026-12-08,9,9,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎はるか エチレン,2026-12-08,9,9,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 1-MCP,2026-12-08,11,11,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Momotaro 1-methylcyclopropene,2026-12-08,2,2,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",House Momotaro ethylene,2026-12-08,11,11,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 呼吸 エチレン,2026-12-08,65,65,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 クライマクテリック,2026-12-08,7,7,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Momotaro climacteric,2026-12-08,6,6,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Momotaro postharvest,2026-12-08,37,37,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 成熟 エチレン,2026-12-08,87,87,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",Super Momotaro ethylene,2026-12-08,?,1,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+"J-STAGE (search API service=3, all fields incl. full text, fuzzy)",桃太郎 鮮度保持,2026-12-08,24,24,titles screened; tomato+postharvest titles opened; many non-tomato hits (polyethylene etc.)
+J-STAGE (pooled),union of 24 queries above,2026-12-08,~620 unique,~45 title-screened as tomato postharvest; 24 PDFs/landing pages opened,"new candidates A2-001..A2-005; known A1,A2,A3,B2; excluded Maezawa 1993, Thammawong 2012 re-found; 5 new excluded rows (no ethylene). Crossref 404 for JaLC DOIs (jsam1937, seisan); one PDF (bbb.70.1227) 403 inaccessible"
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 エチレン,2026-12-08,4,4,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",モモタロウ エチレン,2026-12-08,0,0,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",Momotaro ethylene,2026-12-08,9,9,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 追熟,2026-12-08,4,4,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 トマト 貯蔵,2026-12-08,2,2,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 トマト 収穫後,2026-12-08,2,2,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",ハウス桃太郎 エチレン,2026-12-08,1,1,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 呼吸,2026-12-08,5,5,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 成熟 トマト,2026-12-08,13,13,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 1-MCP,2026-12-08,0,0,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",Momotaro tomato ripening,2026-12-08,22,22,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",Momotaro tomato storage,2026-12-08,14,14,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",Momotaro postharvest,2026-12-08,7,7,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",Momotaro respiration,2026-12-08,2,2,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 鮮度,2026-12-08,0,0,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 クライマクテリック,2026-12-08,0,0,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎ヨーク,2026-12-08,24,24,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎ファイト,2026-12-08,8,8,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎8 トマト,2026-12-08,22,22,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 ACC,2026-12-08,0,0,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",Momotaro ACC synthase,2026-12-08,1,1,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",桃太郎 エチレン 紀要,2026-12-08,0,0,all titles screened
+"CiNii Research (OpenSearch API /all, keyword)",トマト 桃太郎 エチレン生成,2026-12-08,3,3,all titles screened
+CiNii Research (OpenSearch /dissertations),トマト エチレン,2026-12-08,12,12,cultivar not in thesis metadata; full texts not checked (gap); none shows Momotaro in metadata
+CiNii Research (OpenSearch /dissertations),tomato ethylene,2026-12-08,6,6,overlaps above; cultivar not in metadata
+CiNii Research (OpenSearch /dissertations),桃太郎,2026-12-08,11,11,none tomato-related
+CiNii Research (OpenSearch /dissertations),Momotaro,2026-12-08,3,3,none tomato-related
+CiNii Research (record pages cir.nii.ac.jp/crid/...),(record and .json fetch),2026-12-08,,,"returned HTTP 202 with empty body (bot check); inaccessible, not bypassed; OpenSearch API used instead"
+Okayama Univ repository (ousar.lib.okayama-u.ac.jp) via CiNii,record 11130,2026-12-08,1,1,connection failed (no response); AgriKnowledge copy used; scanned PDF without text layer
+CiNii Research (pooled),union of 27 queries,2026-12-08,~140 unique,~140,"new: A2-011 (possible), A2-012 (unclear); excluded A2-013, A2-014; re-found A1, A2, A3, D1, A2-005, Maezawa 1993. Most other hits agronomy/breeding/trade magazines (no ethylene)"
+"CiNii Research (OpenSearch, dataSourceType=IRDB)",Momotaro tomato,2026-12-08,73,73,repository-indexed records; no new ethylene candidate beyond A2-011
+"CiNii Research (OpenSearch, dataSourceType=IRDB)",桃太郎 トマト,2026-12-08,82,82,agronomy/breeding/pathology; no new ethylene candidate
+"CiNii Research (OpenSearch, dataSourceType=IRDB)",Momotaro ethylene,2026-12-08,4,4,"A1, A2-011, A2 (known), A2-005"
+CiNii Research (OpenSearch),Suparlan tomato,2026-12-08,6,6,Hokkaido cluster (B1/B2 group): 5 related records logged as A2-015 onward (one probable = B1); one = A2-006
+CiNii Research (OpenSearch),tomato ethylene Hokkaido,2026-12-08,1,1,not Momotaro-related (transgenic conference abstract)
+HUSCAP (eprints.lib.hokudai.ac.jp),Momotaro; 桃太郎; tomato ethylene; トマト エチレン,2026-12-08,,0,old DSpace search URL returns 404; new JS search could not be queried by URL (parameter unknown); HUSCAP reached only via CiNii IRDB records; gap
+AGRIS (FAO) agris.fao.org,"Momotaro ethylene (search page, API path, legacy searchIndex.do)",2026-12-08,,0,inaccessible: Cloudflare bot challenge (HTTP 403); not bypassed; no AGRIS results; gap
