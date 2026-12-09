@@ -1,0 +1,6 @@
+tag,source,query,run_utc,records
+S1,Europe PMC REST (lite),"(""Micro-Tom"" OR ""MicroTom"" OR ""Micro Tom"") AND ethylene AND (fruit OR ripening) AND (postharvest OR ""post-harvest"" OR storage OR stored OR ""after harvest"" OR detached OR harvested) AND PUB_YEAR:[1995 TO 2026]",2026-12-09T02:14:05+00:00,467
+S2,Europe PMC REST (lite),"TITLE_ABS:(""Micro-Tom"" OR ""MicroTom"" OR ""Micro Tom"") AND TITLE_ABS:(ethylene OR ripening) AND PUB_YEAR:[1995 TO 2026]",2026-12-09T02:14:24+00:00,101
+S3a,OpenAlex API,Micro-Tom ethylene,2026-12-09T02:14:26+00:00,FAILED: HTTP Error 401: Unauthorized
+S3b,OpenAlex API,MicroTom ethylene ripening,2026-12-09T02:20:04+00:00,FAILED: HTTP Error 401: Unauthorized
+S4,Crossref REST (top 200 by relevance),Micro-Tom tomato ethylene postharvest storage ripening,2026-12-09T02:25:56+00:00,200
