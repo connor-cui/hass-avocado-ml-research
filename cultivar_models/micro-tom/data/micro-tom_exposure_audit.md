@@ -1,0 +1,51 @@
+# Micro-Tom arm: prior-exposure audit (Phase 1, search protocol section 5)
+
+AI-written (Claude), 2026-12-08. Produced by a metadata-only subagent that searched `data/experimental/` (including
+the integrated workbook dump and `ailsa_craig/`), `data/metadata/*.json`, `git log --all`, `research_notes/`,
+`reports/` and `docs/` of the worktree at tag `cultivar-pipeline-v1` + this arm's commits. It reports where each paper
+appears, whether its Micro-Tom series was digitised, whether a figure image is stored, whether any note states an
+outcome of the Micro-Tom series (yes/no only, never the content) and whether a session recorded viewing the figure.
+The subagent itself unavoidably saw some values and outcome text; it reported none. The main session also saw
+values of MT-01, MT-02 and MT-12 during its own workbook check (deviations log, 2026-12-08 incident row).
+
+Abbreviations: INV = `research_notes/Next two tomato cultivars pipeline/micro_tom_inventory.md`; MTN =
+`research_notes/Tomato cultivar ethylene datasets/micro_tom.md`; RIV = `research_notes/Tomato dataset usability
+audit/rival_cultivars.md` (its lines 4-5 say figure axes were read by viewing PMC figure images); WB = the old
+integrated workbook; MAIN-IMG = git-ignored `data/images/wt_research/source_figures/` in the main checkout.
+
+| ID | Paper | Micro-Tom WT series digitised | Image stored | Outcome stated in a note | Figure viewed by a session | Exposure class |
+|---|---|---|---|---|---|---|
+| MT-01 | Mitalo 2023 | yes (WB, Fig 1D 20 C control; other arms pixel-read in `WT_synthetic_data_Claude/`) | MAIN-IMG | (seen) | yes (RIV:66) | **Seen** |
+| MT-02 | Tobaruela 2021 | yes, Fig 1C (WB); Fig 6 not digitised | MAIN-IMG (Fig 1) | (seen) | yes (RIV:80) | **Seen** (Fig 6 series: same paper, figure viewed) |
+| MT-03 | Cruz 2018 | no | no | — | yes (RIV:86) | Figure viewed (USP, development-only anyway) |
+| MT-04 | Bianchetti 2017 | no | no | — | yes (RIV:108) | Figure viewed (USP) |
+| MT-05 | Tobaruela 2024 | no | no | no | no | Not opened |
+| MT-06 | Su 2015 (Toulouse) | no | no | **yes** (RIV:94-95) | yes (RIV:94) | **Partly exposed** |
+| MT-07 | Hao 2015 (Toulouse) | no | no | **yes** (RIV:81, 101, 104; INV:180) | yes (RIV:101) | **Partly exposed** |
+| MT-08 | Chen 2019 (Toulouse) | no | no | no | no | Not exposed |
+| MT-09 | Chen 2020 (Toulouse) | no | no | no | no | Not exposed |
+| MT-10 | Chirinos 2023 (Toulouse) | no | no | no | no | Not exposed |
+| MT-11 | He 2025 (Sichuan/Toulouse) | no | no | no | no | Not exposed |
+| MT-12 | Huang 2022 (SUSTech) | yes (WB, WT + Nr + slein2-1) | no (text only) | yes (RIV:119) | yes | **Seen** |
+| MT-13 | Feng 2023 (Tianjin) | no | no | **yes** (MTN:153; RIV:112) | no | **Partly exposed** |
+| MT-14 | Alegre 2020 (La Plata) | no | no | no | PDF opened, axis unit read (MTN:165) | Not exposed (design only) |
+| MT-15 | Muller 2013 (Rosario) | no | no | **yes**, abstract level (MTN:175; RIV:123) | no | **Partly exposed** |
+| MT-16 | Zhou 2024 (UC Davis) | no (ZHO24 in `ailsa_craig/` is a different paper, uhae234) | no | **yes, 12.5 C arm only** (INV:46, 82, 173; pipeline report:54; brief:245) | no (INV:86) | 12.5 C arm partly exposed; 20 C arm not exposed (claim page rule) |
+| MT-17 | Ustun 2025 (Akdeniz) | no | no | no | no record of the figure; `ac_better_sources.md:123` records the full text as read by an earlier session, without mentioning the figure | Not exposed (full text read earlier; no outcome recorded) |
+| MT-18 | Shiriaev 2023 (Pisa) | no | no | no | no | Not exposed |
+| MT-19 | Kumaran 2025 (Volcani) | no | no | no (a report lists it among the "best time courses", a design label) | no | Not exposed |
+| MT-20 | Albornoz 2024 (UC Davis) | no | no | no | no | Not exposed (chilling; out of domain) |
+| MT-21 | Ezquerro 2023 (Valencia) | no | no | **yes** (INV:51) | no | **Partly exposed** |
+| — | Ustun 2023 (doi:10.1002/jsfa.12129, Akdeniz group) | 5 Turkish cultivars only; Micro-Tom not among its 12 cultivars | no | n/a | no (closed access) | Not a Micro-Tom paper; Akdeniz cluster has prior project contact |
+| — | APR25 = Aprilyanto 2025 (doi:10.1093/plphys/kiaf291) | WT digitised in WB, but the WT is **Moneyberg** (nor in Ailsa Craig), not Micro-Tom | yes | n/a | yes | Not Micro-Tom |
+| — | Luengwilai 2012 | no (LUE10 in `ailsa_craig/` is a different 2010 paper) | no | no | no | Not opened |
+| — | Mubarok 2016 | no | no | no | no | Not opened |
+
+## Consequences for the split (to be applied by rule in the protocol)
+
+- **Seen or partly exposed clusters cannot hold a primary test:** USP (MT-02/03/04), Tsukuba (MT-01), Toulouse
+  (MT-06, MT-07 partly exposed), SUSTech (MT-12), Tianjin (MT-13), Rosario (MT-15), Valencia (MT-21).
+- **Clusters with no recorded exposure of a Micro-Tom series:** UC Davis (20 C arm), Akdeniz, Pisa, Volcani, and any
+  new cluster found by the Phase 1 search.
+- The brief's Micro-Tom block placed Toulouse in development; this audit gives a design-independent reason: its
+  series have stated outcomes in a project note.

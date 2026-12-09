@@ -110,7 +110,12 @@ def main() -> None:
             + [(t, "Crossref REST (top 200 by relevance)", q, crossref) for t, q in CROSSREF_Q.items()])
     for tag, src, q, fn in jobs:
         when = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-        rows = fn(tag, q)
+        try:
+            rows = fn(tag, q)
+        except Exception as exc:                       # best effort: record the failure as a search gap
+            log.append({"tag": tag, "source": src, "query": q, "run_utc": when, "records": f"FAILED: {exc}"})
+            print(f"{tag}: FAILED ({exc})")
+            continue
         with open(os.path.join(OUT, f"{tag}.csv"), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS)
             w.writeheader()
