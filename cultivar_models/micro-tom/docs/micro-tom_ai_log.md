@@ -10,6 +10,7 @@ and verified source lists only.
 | Date | File | Written by | How checked |
 |---|---|---|---|
 | 2026-12-08 | `docs/micro-tom_context_and_claims.md` | AI draft; hypothesis sentence left blank for the student | Wording rules taken from the brief and the Ailsa Craig evidence ladder; DOIs cited (Gwanpua 2018, Cole 2010, Weston 2019, Su 2015) resolved on Crossref 2026-12-08 with matching title/authors/year; student approval pending |
+| 2026-12-08 | `docs/micro-tom_context_and_claims.md` v2 and v2.1 | AI revisions | Two independent AI reviews of v1 (methods/statistics, cold read); every finding addressed and logged; both re-checked v2 (verdict: research-grade for Phase 0 after small edits); v2.1 applied those edits. Approved by the student's delegation, not by a human reviewer |
 | 2026-12-08 | `docs/micro-tom_STATUS.md`, `_protocol_hashes.md`, `_deviations_log.md`, this file, `README.md` | AI | Records; hash recomputed from the committed blob |
 
 ## Prompts that started this arm
@@ -18,6 +19,7 @@ and verified source lists only.
   adjustments; stop at the Phase 0 claim page.
 - Student (2026-12-08): "continue from where you left off and remember to commit the newest versions to github
   repeatedly so that you will remember where you left off from."
+- Student (2026-12-08): "you can refine it, look over it and then approve only if tis research level for that phase" (delegated, conditional approval of the claim page).
 
 ## Code provenance
 

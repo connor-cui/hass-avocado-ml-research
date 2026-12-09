@@ -15,20 +15,21 @@ from GitHub. Last update: 2026-12-08.
 
 | Phase | State | Output |
 |---|---|---|
-| 0. Claim page | **DRAFT written, WAITING for the student's approval** and the student's own hypothesis sentence | `docs/micro-tom_context_and_claims.md` (draft SHA-256 `f91ae082...e77cef5`, see `docs/micro-tom_protocol_hashes.md`) |
-| 1. Inventory (metadata only) | not started; starts only after the claim page is approved and its hash recorded | — |
+| 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
+| 1. Inventory (metadata only) | NEXT: may start (claim page approved and hashed) | — |
 | 2. Protocol | not started | — |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
 
 ## Waiting on the student
 
-1. Approve the claim page (or ask for changes).
-2. Write the hypothesis sentence in your own words in section 1 of the claim page (or tell the AI the sentence to
-   paste in verbatim).
+1. Write the hypothesis sentence in your own words (or tell the AI the exact sentence to paste in). It goes in by a
+   hashed addendum before the protocol freeze and before any Micro-Tom value is digitised; ideally before Phase 1 ends.
+2. Optional: read the approved claim page; you can still ask for changes, which would be logged as an addendum.
 
 ## Important findings so far
 
+- UC Davis 20 C settled as not exposed; 12.5 C partly exposed (secondary only).
 - Su et al. 2015 (Toulouse) has one USP author (E. Purgatto). Whether that merges the Toulouse and USP clusters must
   be decided by a written rule in the protocol before any Micro-Tom value is viewed. Go/no-go still holds on the
   starting inventory either way.
@@ -36,8 +37,8 @@ from GitHub. Last update: 2026-12-08.
 ## How to resume
 
 1. Read this file, then `docs/micro-tom_deviations_log.md` and the brief.
-2. If the claim page is approved: record its SHA-256 in `docs/micro-tom_protocol_hashes.md` (approved row), commit,
-   then start Phase 1 with metadata-only subagents for any paper that could hold a test cluster.
+2. Claim page approved and hashed: start Phase 1 (documented search; metadata-only subagents for any paper that
+   could hold a test cluster; development candidates: methods and captions only).
 
 ## Proposals outside this arm (not this arm's work)
 
