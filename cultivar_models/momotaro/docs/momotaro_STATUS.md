@@ -16,8 +16,8 @@ GitHub. Last update: 2026-12-08.
 
 | Phase | State | Output |
 |---|---|---|
-| 0. Claim page | revision 2 written; **independent AI review running**. The student delegated approval ("approve only if it's research level for that phase"); the hypothesis is the student's, in `docs/momotaro_hypothesis_STUDENT.md`, due before the Phase 3 freeze | `docs/momotaro_context_and_claims.md` |
-| 1. Inventory, metadata only | not started (starts only after the Phase 0 hash is recorded) | |
+| 0. Claim page | **APPROVED 12-08** (revision 4, SHA-256 f1eea4d5...dedf789), by the AI under the student's conditional delegation after two independent AI reviews. Hypothesis: the student's, in `docs/momotaro_hypothesis_STUDENT.md`, due before reading the Phase 1 inventory | `docs/momotaro_context_and_claims.md` |
+| 1. Inventory, metadata only | next | |
 | 2. Protocol, go/no-go | not started; the go/no-go is expected to bind here | |
 | 3. Test lock-away and freeze | not started | |
 | 4-10 | not started | |
@@ -28,8 +28,9 @@ None. No Momotaro ethylene value has been digitised or viewed by this arm.
 
 ## What waits on the student
 
-1. Write the hypothesis in your own words in `docs/momotaro_hypothesis_STUDENT.md` (needed before the protocol is
-   frozen in Phase 3; the AI does not write it).
+1. Write the hypothesis in your own words in `docs/momotaro_hypothesis_STUDENT.md` **before reading the Phase 1
+   inventory** (the AI does not write it).
+2. Optional: read the approved claim page yourself; any change now needs a logged deviation.
 
 ## How to resume
 
