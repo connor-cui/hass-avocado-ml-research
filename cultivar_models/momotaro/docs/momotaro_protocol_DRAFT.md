@@ -174,6 +174,42 @@ Temperature grid (as above); digitisation at 0, 1 and 2 x sd_dig; kdiff 10 / 15 
 Craig vs avocado); Student-t nu = 4; cumulative AR(1) observation model; SITAR df 4 / 6; quality weights all 1;
 cultivar sets strict 'Momotaro', "unverified Momotaro-named" and "pink Momotaro"; flags F1-F5 dropped.
 
-## 12. Series list and go/no-go
+## 12. Series list and go/no-go (metadata only, 2026-12-08)
 
-(Filled from `data/inventory/` when the Phase 1 checks finish; see below.)
+Sources: `data/inventory/momotaro_screening.csv`, `momotaro_clusters.csv`, `design_D1-D3.csv`,
+`verify_hokkaido_korea.csv`, `pointcounts.csv`. Point counts are counts of plotted or tabulated sampling times; no
+value was reported or viewed by this session.
+
+**Development (cluster DEV), qualifying series:** A1 (25 C, mature green, individual-fruit traces of about 21-22
+points; two traces uncounted), A3 (15, 20 and 25 C, mature green, 15-19 points each). A2, A7 and B2-C17 do not
+supply series; A4-A6 and the other NFRI records were not accessible.
+
+**Possible test clusters:**
+
+| Cluster | Best series (design only) | Points | Cultivar | Status |
+|---|---|---|---|---|
+| HOK Hokkaido | air control at 15 and 20 C (B1) | 0 plotted or tabulated (ethylene in text only; two independent checks) | Momotaro | fails qualification; dissertation (print only) unchecked |
+| KOR Korea (partly exposed) | C1 untreated control, 20 C, mature green | unclear (full text not found by any route); 2003 abstract: 0 | Supermomotaro | not shown; never a primary test |
+| SNT Seoul Tech | E1 untreated control, 20 C, breaker | unclear (paywalled) | Dotaerang (outside the primary group) | not confirmed |
+| OKA Okayama | none readable | unclear (paywalled or scanned) | unclear | not confirmed |
+| GIF Gifu | A2-005 untreated control, 20 C, turning start (breaker rule) | 12 (low-confidence count) | Momotaro (Japanese institution) | qualifies by metadata |
+| MIE Mie | A2-003 normal atmosphere, 25 C, mature green | 14 | 桃太郎 | qualifies by metadata |
+
+Sensitivity-only series (cultivars outside the primary group): KOR B1-01 (Dotaerang, breaker, 4 then 20 C and 20 C,
+7 and 6 points); NAS A1-002 (Dotaerang, mature green, 23 C, 4 points).
+
+**Go/no-go (claim page section 4, applied literally):**
+
+| Condition | Result |
+|---|---|
+| (0) development cluster has a qualifying mature-green series | **met** (A1, A3) |
+| (1) cultivar definition accepts the Momotaro-series rows | **met** on breeding grounds plus the Japanese-institution seed-source rule (section 1, disclosed as written after Phase 1 metadata) |
+| (2) Hokkaido has an air-control series of at least 4 points | **not met**: 0 plotted or tabulated points in every accessible record |
+| (3) Choi & Bae have at least 4 points from mature green | **not shown**: full text unavailable; the 2003 version has no ethylene figure or table |
+| (4) a further cluster counts toward G | **met**: Gifu and Mie, both found by the documented Phase 1 search |
+
+**Decision: NO-GO (outcome N1).** Conditions (2) and (3) fail, and the claim page keeps (3) even when (4) gives two
+primary clusters. Under the general rule (development plus at least 2 test clusters) the count would be met (DEV,
+GIF, MIE; G = 2, descriptive only), but the Momotaro block requires conditions (2) and (3) explicitly. The no-go needs
+the student's approval. This draft and the inventory are hashed and committed as they stand, so any restart cannot be
+re-planned around data seen since.

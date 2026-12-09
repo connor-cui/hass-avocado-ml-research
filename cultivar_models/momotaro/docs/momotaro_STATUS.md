@@ -17,8 +17,8 @@ GitHub. Last update: 2026-12-08.
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED 12-08** (revision 4, SHA-256 f1eea4d5...dedf789), by the AI under the student's conditional delegation after two independent AI reviews. Hypothesis: the student's, in `docs/momotaro_hypothesis_STUDENT.md`, due before reading the Phase 1 inventory | `docs/momotaro_context_and_claims.md` |
-| 1. Inventory, metadata only | **in progress**: search protocol committed; membership adopted; four database searches done (raw outputs in `data/inventory/`); design checks running | `docs/momotaro_search_protocol.md` |
-| 2. Protocol, go/no-go | not started; the go/no-go is expected to bind here | |
+| 1. Inventory, metadata only | **done 12-08** (searches, design checks, independent recheck, point counts; hashed) | `docs/momotaro_inventory.md`, `data/inventory/` |
+| 2. Protocol, go/no-go | **NO-GO 12-08, awaiting the student's approval**: conditions (2) Hokkaido and (3) Korea fail; draft and inventory hashed as they stand | `docs/momotaro_protocol_DRAFT.md` section 12 |
 | 3. Test lock-away and freeze | not started | |
 | 4-10 | not started | |
 
@@ -28,9 +28,12 @@ None. No Momotaro ethylene value has been digitised or viewed by this arm.
 
 ## What waits on the student
 
-1. Write the hypothesis in your own words in `docs/momotaro_hypothesis_STUDENT.md` **before reading the Phase 1
+1. **Approve or reject the no-go** and choose an option: (a) single-lab calibration study labelled as such, (b) wait
+   for more data (for example library copies of the Hokkaido dissertation and Choi & Bae 2007), (c) drop the cultivar,
+   or a logged deviation amending conditions (2)-(3) (see the protocol draft section 12). Nothing is fitted until then.
+2. Write the hypothesis in your own words in `docs/momotaro_hypothesis_STUDENT.md` **before reading the Phase 1
    inventory** (the AI does not write it).
-2. Optional: read the approved claim page yourself; any change now needs a logged deviation.
+3. Optional: read the approved claim page yourself; any change now needs a logged deviation.
 
 ## How to resume
 

@@ -1,0 +1,45 @@
+rec_id,cluster_id,stage_reached,decision,reason_code,reason
+A1,DEV,methods and captions,include (development),,"Momotaro, MG, 25 C, untreated, about 19 sampling days by design (Fig. 2)"
+A2,DEV,methods and captions,exclude for time series,X5,Momotaro stage comparison is not a time series; time course only inside a model
+A3,DEV,methods and captions,include (development),,"Momotaro, MG, 15/20/25 C, untreated, daily sampling (Fig. 3); points to count at digitisation"
+A4,DEV,metadata (paywalled),not assessable,ACCESS,ScienceDirect; probable duplicate of A5
+A5,DEV,abstract page (paywalled),not assessable,ACCESS,"ISHS purchase; 5/15/25 C per abstract page"
+A6,DEV,abstract page (paywalled),not assessable,ACCESS,ISHS purchase
+A7,DEV,methods and captions,exclude,X5,Momotaro York; colour only; no ethylene
+B2-C17,DEV,abstract page,exclude,CULTIVAR,KEK-1
+B2-C01;B2-C05;B2-C06;B2-C07;B2-C14,DEV,metadata,not assessable,ACCESS,no open full text found
+B1;A2-015,HOK,methods and captions (two independent checks),exclude for test,N-POINTS,air control at 15 and 20 C has ethylene in text only; 0 plotted or tabulated points
+B2;A2-006,HOK,methods and captions,exclude for test,N-POINTS,same experiment as B1; no ethylene figure
+A2-016,HOK,methods and captions,exclude,X2/N-POINTS,"package headspace only; recheck gives cultivar 'Maru'"
+A2-018,HOK,metadata (paywalled),not assessable,ACCESS,Wiley
+A2-019,HOK,methods and captions,exclude,X5,no ethylene measured
+A2-017,HOK,catalogue record,not assessable,ACCESS,dissertation print only (NDL)
+A2-008,HOK,abstract,exclude,X5,no ethylene
+C1;B1-07;B2-K07,KOR,AGRIS abstract,not assessable (partly exposed),ACCESS,"Supermomotaro; untreated control 20 C MG per abstract; full text not found by any route"
+B1-02,KOR,scanned abstract viewed,exclude for test,N-POINTS,"Korean Society of Food Preservation 2003 abstract; ethylene in text only; 0 points"
+B1-01;A1-004,KOR,methods and captions,sensitivity only,CULTIVAR,"Dotaerang (unverified Momotaro-named); breaker; 4 then 20 C (7 points) and 20 C (6 points); partly exposed cluster"
+B2-C10,KOR,metadata (paywalled),not assessable,ACCESS,Elsevier
+E1;B1-06,SNT,metadata (paywalled),not assessable; sensitivity only if read,ACCESS/CULTIVAR,"Dotaerang; breaker; 20 C; untreated control named"
+D1,OKA,metadata (paywalled),not assessable,ACCESS,ScienceDirect
+A2-011,OKA,catalogue (scanned PDF),not assessable,ACCESS,image-only PDF
+B2-C03,OKA,English summary and captions,exclude,X5,no ethylene series
+B2-C22,OKA,captions,exclude,CULTIVAR,TVR-2
+B2-C12,OKA,metadata,not assessable,ACCESS,ASHS site blocked
+B2-C13,OKA,metadata,exclude,X5,excised tissue
+A2-001;B2-C23,GIF,English abstract and captions,exclude,X5,respiration only; no ethylene figure
+A2-002,GIF,fragments,not assessable,ACCESS,Japanese text not extractable
+A2-005;B2-C08,GIF,methods and captions,possible test,,"Momotaro; untreated control 20 C; turning start; Fig. 2; point count pending"
+A2-009,GIF,abstract,exclude,X5,colour only
+A2-003,MIE,English abstract and captions,possible test,,"normal atmosphere 25 C; immature start; Fig. 5(b); cultivar and points pending"
+A2-004,MIE,English abstract and captions,possible test,,"normal atmosphere 25 C MG series; cultivar and points pending"
+A1-001;A2-012,HAY,metadata,not assessable,ACCESS,publisher refused fetch
+A1-003,HAY,catalogue (scanned PDF),not assessable,ACCESS,image-only PDF
+B1-03,YON,methods and table,exclude,CULTIVAR,Plum Dandy (Michigan)
+B2-C15;B2-C16,YON,metadata,exclude,CULTIVAR,cherry tomato not Momotaro; packaging
+A1-002,NAS,methods and table,sensitivity only,CULTIVAR,"Dotaerang; MG; 23 C; 4 points (Table 1)"
+B2-C09,NAS,metadata,not assessable,ACCESS,ScienceDirect 403
+B1-08;B2-C11,DCU,KCI preview,not assessable,ACCESS/CULTIVAR,cultivar not stated
+B2-C18;B2-C19;B2-C20;B2-C21,KNU,abstracts,exclude,CULTIVAR,TY Megaton / Yureka / Unicorn
+B1-05,GKU,abstract,exclude,X2/ACCESS,Dotaerang; no untreated postharvest series confirmed; paywalled
+A2-007;A2-010;A2-013;A2-014;B1-04;B1-09;B1-10;B1-11,OTH,abstract,exclude,X5/X1,no ethylene or on-vine only (search agents)
+B2-C02;B2-C04;A1-010,OTH,metadata,not assessable,ACCESS,paywalled or not found
