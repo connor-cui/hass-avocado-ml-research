@@ -1,0 +1,136 @@
+"""Phase 1 merge, de-duplication and programmatic design screen (AI-written, Claude, 2026-12-08).
+
+Implements section 3 of `docs/micro-tom_search_protocol.md`:
+1. merge the raw search CSVs (S1-S4, S6), de-duplicate by DOI, PMID, or normalised title + year;
+2. for records with open full text in Europe PMC, fetch the XML IN MEMORY ONLY (never saved, never printed) and
+   compute yes/no DESIGN flags from keyword patterns; no text, number or sentence leaves this function;
+3. write `data/micro-tom_screening.csv` with one row per unique record, its sources, flags and a provisional
+   screening route. Final decisions (record screen reasons, subagent design screen) are added later.
+
+Flags (design facts only):
+  f_microtom  - "Micro-Tom" / "MicroTom" / "Micro Tom" appears in the text
+  f_ethylene  - an ethylene measurement method or unit appears (gas chromatograph, GC-FID, ETD-300, photoacoustic,
+                laser detector, "ethylene production", nL/µL ... h-1)
+  f_postharv  - postharvest design wording (after harvest, days of storage, stored at, postharvest, detached,
+                DAH, shelf life)
+  f_mg        - harvest at mature green or breaker is mentioned
+Route: "design_screen" if f_microtom and f_ethylene and f_postharv; "exclude_no_design" if full text was read and a
+flag is missing; "title_screen" if no open full text.
+"""
+from __future__ import annotations
+
+import csv
+import glob
+import os
+import re
+import sys
+import time
+import urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+RAW = os.path.join(ROOT, "results", "inventory", "raw")
+OUT = os.path.join(ROOT, "data", "micro-tom_screening.csv")
+UA = {"User-Agent": "research-inventory-script/1.0"}
+
+PATS = {
+    "f_microtom": re.compile(r"micro[\s\-]?tom", re.I),
+    "f_ethylene": re.compile(r"gas chromatograph|GC[\s\-]?FID|ETD[\s\-]?300|photoacoustic|laser[\s\-]based|"
+                             r"ethylene (?:production|emission|evolution)|C2H4|[nµu]L\s*(?:C2H4\s*)?(?:g|kg)", re.I),
+    "f_postharv": re.compile(r"after harvest|days? of storage|stored at|post[\s\-]?harvest|detached|\bDAH\b|"
+                             r"shelf[\s\-]life|storage at", re.I),
+    "f_mg": re.compile(r"mature[\s\-]green|\bMG\b|breaker", re.I),
+}
+
+# Starting-inventory DOIs (micro_tom_inventory.md rows MT-01..MT-21) so every known row is traced in the flow.
+START = {
+    "10.3389/fpls.2023.1227349": "MT-01", "10.3389/fpls.2021.765897": "MT-02", "10.3389/fpls.2018.01370": "MT-03",
+    "10.1038/s41598-017-08448-2": "MT-04", "10.1111/ijfs.16971": "MT-05", "10.1186/s12870-015-0495-4": "MT-06",
+    "10.1371/journal.pgen.1005649": "MT-07", "10.3389/fpls.2019.01054": "MT-08", "10.1038/s41438-020-0239-y": "MT-09",
+    "10.1093/plphys/kiac464": "MT-10", "10.1073/pnas.2503732122": "MT-11", "10.1093/plcell/koac146": "MT-12",
+    "10.1093/hr/uhad019": "MT-13", "10.1007/s00425-020-03345-x": "MT-14", "10.1071/fp12272": "MT-15",
+    "10.1093/hr/uhae095": "MT-16", "10.1007/s13580-025-00740-9": "MT-17", "10.1021/acs.jafc.3c02031": "MT-18",
+    "10.1111/nph.70127": "MT-19", "10.3389/fpls.2024.1429321": "MT-20", "10.1093/plphys/kiad425": "MT-21",
+}
+
+
+def norm_title(t: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())[:120]
+
+
+def merge() -> list[dict]:
+    recs: dict[str, dict] = {}
+    alias: dict[str, str] = {}
+    for path in sorted(glob.glob(os.path.join(RAW, "*.csv"))):
+        for r in csv.DictReader(open(path, encoding="utf-8")):
+            keys = [k for k in (("doi:" + r["doi"].lower()) if r["doi"] else "",
+                                ("pmid:" + r["pmid"]) if r["pmid"] else "",
+                                ("t:" + norm_title(r["title"]) + str(r["year"])) if r["title"] else "") if k]
+            hit = next((alias[k] for k in keys if k in alias), None)
+            if hit is None:
+                hit = keys[0] if keys else f"row{len(recs)}"
+                recs[hit] = {**r, "sources": r["source_query"]}
+            else:
+                rec = recs[hit]
+                if r["source_query"] not in rec["sources"].split(";"):
+                    rec["sources"] += ";" + r["source_query"]
+                for f in ("doi", "pmid", "pmcid", "openalex", "journal", "authors"):
+                    if not rec.get(f) and r.get(f):
+                        rec[f] = r[f]
+            for k in keys:
+                alias[k] = hit
+    return list(recs.values())
+
+
+def flags_for(pmcid: str) -> dict | None:
+    url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
+    for k in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                txt = r.read().decode("utf-8", "replace")
+            break
+        except Exception:
+            if k == 3:
+                return None
+            time.sleep(4 * (k + 1))
+    txt = re.sub(r"<ref-list.*?</ref-list>", " ", txt, flags=re.S)        # ignore reference lists
+    out = {f: bool(p.search(txt)) for f, p in PATS.items()}
+    del txt                                                               # nothing is kept
+    return out
+
+
+def main() -> None:
+    recs = merge()
+    n = 0
+    for r in recs:
+        r["start_id"] = START.get(r.get("doi", "").lower(), "")
+        fl = flags_for(r["pmcid"]) if r.get("pmcid") else None
+        r["fulltext_read_by_script"] = "yes" if fl else "no"
+        for f in PATS:
+            r[f] = "" if fl is None else ("yes" if fl[f] else "no")
+        if fl is None:
+            r["route"] = "title_screen"
+        elif fl["f_microtom"] and fl["f_ethylene"] and fl["f_postharv"]:
+            r["route"] = "design_screen"
+        else:
+            r["route"] = "exclude_no_design"
+        n += 1
+        if n % 50 == 0:
+            print(f"{n} records flagged", flush=True)
+    for r in recs:                                     # starting-inventory rows always go to the design screen
+        if r["start_id"]:
+            r["route"] = "design_screen"
+    cols = ["start_id", "doi", "pmid", "pmcid", "openalex", "title", "authors", "journal", "year", "type",
+            "open_access", "sources", "fulltext_read_by_script", *PATS, "route"]
+    with open(OUT, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(sorted(recs, key=lambda x: (x["route"], str(x.get("year")))))
+    from collections import Counter
+    print("unique records:", len(recs), dict(Counter(r["route"] for r in recs)))
+    print("starting-inventory rows found by the search:", sorted(r["start_id"] for r in recs if r["start_id"]))
+    sys.stdout.flush()
+
+
+if __name__ == "__main__":
+    main()
