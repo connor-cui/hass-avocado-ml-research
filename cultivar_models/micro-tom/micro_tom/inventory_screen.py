@@ -16,6 +16,11 @@ Flags (design facts only):
   f_mg        - harvest at mature green or breaker is mentioned
 Route: "design_screen" if f_microtom and f_ethylene and f_postharv; "exclude_no_design" if full text was read and a
 flag is missing; "title_screen" if no open full text.
+
+Record-screen title rule (R1, added 2026-12-08 before any snowball record was screened): records found ONLY by
+snowballing (S6) or Crossref (S4) go on only if the title names tomato (tomato, lycopersicum, Micro-Tom); otherwise
+route "exclude_R1_title". S1/S2 records (whose query already requires Micro-Tom and ethylene) are not title-filtered.
+For records with a PMID but no PMCID, the PMCID is looked up in Europe PMC before flagging.
 """
 from __future__ import annotations
 
@@ -82,6 +87,20 @@ def merge() -> list[dict]:
     return list(recs.values())
 
 
+TITLE_R1 = re.compile(r"tomato|lycopersic|micro[\s\-]?tom", re.I)
+
+
+def pmcid_for(pmid: str) -> str:
+    url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:" + pmid +
+           "%20AND%20SRC:MED&format=json&resultType=lite")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            res = __import__("json").load(r).get("resultList", {}).get("result", [])
+        return next((x.get("pmcid", "") for x in res if x.get("pmcid")), "")
+    except Exception:
+        return ""
+
+
 def flags_for(pmcid: str) -> dict | None:
     url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
     for k in range(4):
@@ -104,6 +123,15 @@ def main() -> None:
     n = 0
     for r in recs:
         r["start_id"] = START.get(r.get("doi", "").lower(), "")
+        srcs = set(t.split(":")[0] for t in r["sources"].split(";"))
+        if not r["start_id"] and not (srcs & {"S1", "S2"}) and not TITLE_R1.search(r.get("title") or ""):
+            r["fulltext_read_by_script"] = "no"
+            r["route"] = "exclude_R1_title"
+            for f in PATS:
+                r[f] = ""
+            continue
+        if not r.get("pmcid") and r.get("pmid"):
+            r["pmcid"] = pmcid_for(r["pmid"])
         fl = flags_for(r["pmcid"]) if r.get("pmcid") else None
         r["fulltext_read_by_script"] = "yes" if fl else "no"
         for f in PATS:

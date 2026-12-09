@@ -14,7 +14,8 @@ import os
 import sys
 import urllib.parse
 
-from inventory_search import FIELDS, OUT, get_json   # same folder; run from cultivar_models/micro-tom/micro_tom
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # -I does not add the script folder
+from inventory_search import FIELDS, OUT, get_json  # noqa: E402
 
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 
