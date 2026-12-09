@@ -1,144 +1,227 @@
 # Micro-Tom arm: context of use and claim page (Phase 0)
 
-**Status: DRAFT, awaiting the student's approval.** AI-drafted (Claude, 2026-12-08) from the session brief v3
-(`docs/cultivar_session_brief.md`, tag `cultivar-pipeline-v1`), the report `reports/Next two tomato cultivars pipeline.md`
-and its notes. It binds nothing until the student approves it in chat. Its SHA-256 is then recorded in
-`micro-tom_protocol_hashes.md` before Phase 1 (the inventory) starts. After approval, the file is changed only by a
-dated, logged addendum (`micro-tom_deviations_log.md`); the approved bytes stay identifiable by their hash.
+**Version v2, 2026-12-08.** AI-drafted (Claude) from the session brief v3 (`docs/cultivar_session_brief.md`, tag
+`cultivar-pipeline-v1`), the report `reports/Next two tomato cultivars pipeline.md` and its notes. v1 (commit d6b559e)
+was reviewed by two independent AI reviewers (methods/statistics; cold read). v2 applies their findings (see
+`micro-tom_deviations_log.md`). Approval status and SHA-256 are recorded in `micro-tom_protocol_hashes.md`. After
+approval this file changes only by a dated, logged addendum.
 
-This page is written **before** the documented data search and before any Micro-Tom ethylene value has been digitised
-or viewed in this arm. What was already known when it was written is listed in section 6.
+Written **before** the documented data search. No Micro-Tom ethylene curve has been viewed or digitised in this arm.
+Some statements about candidate papers (including two rough peak days for development series and one qualitative test
+outcome) were already known; they are all listed in section 7.
+
+## 0. In plain words
+
+We take the avocado ethylene model, refit only its fruit-specific numbers on a few Micro-Tom labs, and ask whether it
+predicts the ethylene curve of Micro-Tom fruit from **other labs it never saw** better than a standard curve-fitting
+method given the same information. Only about 2 such outside labs are expected, so the result will be a careful
+description, not a statistical proof. The table in section 6 fixes, now, the words we are allowed to use for every
+possible result.
+
+Glossary: **lab cluster** = one independent research group (papers sharing a PI or institute count as one); **G** =
+number of external (test) lab clusters; **cold start** = forecast from harvest stage and storage temperature alone;
+**SITAR-type curve** = a standard empirical model in which every curve has the same shape, shifted in time and size
+(Cole, Donaldson & Ben-Shlomo 2010, doi:10.1093/ije/dyq115); **sign-flip test** = exact test asking how often a result
+this good would arise if each lab's win or loss were a coin toss; **e-value** = a betting score of evidence that stays
+valid when labs are added later; **theta, f\*** = the model's identifiable combinations (Phase 5); **prior exposure**
+= knowing something about data before the rules for it are fixed (Weston et al. 2019, doi:10.1177/2515245919848684).
 
 ## 1. The question
 
-Can the Gwanpua, Qian & East (2018) avocado ethylene model structure (doi:10.1016/j.postharvbio.2017.10.002; Eqs. 1,
-2, 4 and 11: climacteric fraction and internal ethylene), with only its fruit-specific parameters refitted for
-Micro-Tom, forecast the **shape of the postharvest ethylene curve** of detached wild-type Micro-Tom fruit **in labs it
-never saw**, better than the strongest standard empirical curve model (a SITAR-type size-and-shift curve; Cole,
-Donaldson & Ben-Shlomo 2010, doi:10.1093/ije/dyq115) given the same information?
+Can the ethylene part of the Gwanpua, Qian & East (2018) avocado model (doi:10.1016/j.postharvbio.2017.10.002; Eqs. 1,
+2, 4 and Arrhenius Eq. 11: climacteric fraction and internal ethylene, with the measured production rate computed from
+internal ethylene by the diffusion-efflux term, as in `model/ailsa_craig/simulate_ac.py`), refitted for Micro-Tom only
+in its fruit-specific parameters, **forecast the shape of the postharvest ethylene production curve of detached
+Micro-Tom fruit in external labs it never saw, from harvest stage and storage temperature alone (cold start), better
+than the pre-specified SITAR-type curve given the same information?**
 
-The target is **ethylene only**, as for Ailsa Craig. Colour is recorded in the inventory and modelled only if the
-protocol names it as a secondary analysis.
+- **Why only these equations:** the target is ethylene only, as for Ailsa Craig. The enzyme and hue states (and Eq. 3)
+  belong to the colour half and are not used; this is a choice of output, not a change to the model's architecture.
+- **The task (primary): cold start.** For each test series, every model receives the harvest (start) stage and the
+  storage temperature, and nothing measured in that test lab. The whole rate-versus-time curve is forecast, then
+  scored. No test-lab measurement enters any fit before scoring.
+- **The score (primary): scale-free curve shape.** Each series' mean log level is removed before scoring (as in the
+  Ailsa Craig shape score), so per-lab units and fresh- versus dry-weight basis cannot affect the primary score. The
+  exact formula is fixed in the protocol (Phase 2) and is also the development score.
+- **The comparator (primary): the SITAR-type curve,** adapted to peaked curves (a common curve on the log scale,
+  shifted in time and size), fitted on development labs only. At forecast time its shift and size come from the same
+  stage-and-temperature rule as the mechanistic model, with no test-lab data. The naive (flat) curve and a peak-aligned
+  mean curve are reported beside it, never as the verdict comparator.
+- **Secondary task (only if the protocol includes it):** warm start (first two points of a series known), tested only
+  after the primary hypothesis passes (fixed sequence), against a comparator and margin named in the protocol.
+- **What a win can be credited to:** the **transferred model package**: the structure plus its borrowed terms
+  (activation energies, kdiff), its parent parameters (Ailsa Craig refit or avocado, chosen in the protocol), its
+  start-stage rule and its scale handling. A win does not isolate the climacteric mechanism. The protocol adds a
+  like-for-like contrast (both models without stage information) as a descriptive secondary result.
 
-**Hypothesis (the student writes this sentence, in their own words):**
+**Hypothesis (written by the student, in the student's own words):**
 
 > _(to be written by the student; one falsifiable sentence naming what is compared, on which labs, and what result
-> would count against it)_
+> would count against it. It must be added by a logged, hashed addendum before the protocol is frozen (Phase 3), and
+> it cannot change sections 1-6.)_
 
 ## 2. What the answer is used for (context of use)
 
-- **Use:** a research comparison of model structures: does a structure built for avocado carry across to a second
-  tomato cultivar? Not a storage or trade decision tool.
+- **Use:** a research comparison of model packages: does a package built on an avocado structure, refitted once,
+  carry across to a second tomato cultivar? Not a storage or trade decision tool.
 - **Influence on any decision:** none outside the project. The result is one input to the cross-cultivar pooled
-  analysis (`docs/cross_cultivar_pooling_protocol_DRAFT.md`, written and frozen by the coordinating session), which has
-  its own claim box.
-- **Cost of being wrong:** a misleading research claim. That is why section 5 fixes the wording for every outcome now.
+  analysis (`docs/cross_cultivar_pooling_protocol_DRAFT.md`, frozen by the coordinating session), which has its own
+  claim box. A useful answer either way: a loss maps where the transfer breaks.
+- **Cost of being wrong:** a misleading research claim, so section 6 fixes the wording for every outcome now.
 
 ## 3. Domain (where any claim applies)
 
-| Dimension | Primary domain | Secondary / outside |
+| Dimension | Primary domain | Labelled, or outside |
 |---|---|---|
-| Fruit | Detached, wild-type, untreated (or mock/water/buffer control) Micro-Tom fruit; cultivar confirmed under the protocol's definition | Transgenic lines, treated fruit, on-vine stage series (each point a different fruit picked on the plant) |
-| Start stage at time 0 | Mature green (MG) | Breaker-start or stage-axis series, handled by a rule in the protocol |
-| Temperature | Constant storage at a **stated** 20-26 C (the stated temperatures of the known candidate series) | 12.5 C (UC Davis arm): a temperature-extrapolation check, partly exposed, secondary. "Room temperature"/unstated: only under the protocol's temperature-grid robustness rule. Chilling or step-temperature arms (5 C, 2.5 C, 5 then 20 C): excluded |
-| Output | Ethylene production rate over storage time | Colour (CIELAB hue or a*), cumulative ethylene: not modelled unless the protocol names them |
+| Fruit | Detached, non-transgenic Micro-Tom fruit, cultivar confirmed under the protocol's definition, untreated. Eligible controls: untreated air controls, including the 21 % O2 control arm of a controlled-atmosphere experiment and the untreated arm of a 1-MCP experiment | Mock-, water- or buffer-injected controls are eligible but quality-labelled (possible wound ethylene), with a named sensitivity set that leaves them out. Transgenic lines, treated fruit and on-vine stage series are outside |
+| Start stage | Mature green (MG), using each paper's own MG definition (a*/b* ratio, days after anthesis or visual); harvest-maturity spread is a known source of between-lab timing differences | Breaker-start or stage-axis series: handled by a rule in the protocol |
+| Temperature | Constant **storage** temperature, stated, 20-26 C (the assay temperature does not define the domain) | 12.5 C (UC Davis): an extrapolation check, partly exposed, secondary; 12.5 C is close to the chilling range commonly cited for MG tomato (source to be verified in Phase 2), so a missing peak may reflect chilling physiology, not only slower rates. Unstated ("room temperature"): only under the protocol's temperature-grid robustness rule. Chilling or step-temperature arms (5 C, 2.5 C, 5 then 20 C): excluded |
+| Output | Ethylene production rate over storage time | Colour and cumulative ethylene: not modelled unless the protocol names them |
 
-The model's temperature terms are borrowed (avocado or Ailsa Craig refit, chosen in the protocol), so any claim
-outside 20-26 C is labelled an extrapolation.
+The model's temperature terms are borrowed, so any result outside 20-26 C is labelled an extrapolation.
 
-## 4. Target number of external labs and the claim ceiling
+## 4. Target number of external labs and the claim ceiling (one-sided tests throughout)
 
-- **Target:** at least 6 independent external lab clusters (the level at which an exact sign-flip test can reach
-  p < 0.05; smallest attainable p = 2^-G), ideally 8.
-- **Realistic for Micro-Tom alone:** 2 to 4. The starting inventory suggests UC Davis and Akdeniz as clean test
-  clusters (G = 2); ARO Volcani and Pisa (temperature unstated) could raise this to G = 4 only if the protocol admits
-  them, by rule, before the freeze.
-- **Claim ceiling for this arm on its own: descriptive or estimation only, never a significance claim.**
-  - G = 2: smallest attainable exact one-sided p = 0.25. G = 3: 0.125. G = 4: 0.0625. G = 5: 0.031 (still reported as
-    estimation, as in the Ailsa Craig test-B draft).
-  - **With fewer than 3 test clusters on the scoring date the result is descriptive only**: scored once, every lab
-    reported, no confirmatory verdict. This is the expected case (G = 2) unless the protocol admits Volcani and Pisa.
-- Stronger inference can come only from the pre-declared cross-cultivar pooled analysis, which has its own claim box
-  and evidence grade; this arm does not make that claim.
+- **Target: at least 6 external lab clusters, ideally 8.** Reasons: it is the project's decision threshold (Ailsa
+  Craig test-B draft); power of the exact sign-flip test at one-sided alpha 0.05 is 0.64 at G = 6 and 0.79 at G = 8 for
+  an effect of 1 between-lab SD; and G = 6 leaves room for one non-win. (A p below 0.05 first becomes attainable at
+  G = 5, and only if every lab is a win: smallest attainable one-sided p = 2^-G, so 0.25 at G = 2, 0.125 at G = 3,
+  0.0625 at G = 4, 0.031 at G = 5.)
+- **Realistic for Micro-Tom alone: 2 to 4.** The starting inventory suggests UC Davis and Akdeniz as clean test
+  clusters (G = 2). ARO Volcani and Pisa (temperature unstated; Volcani's genetic background unconfirmed) could raise
+  this to 4 only if the protocol admits them, by rule, before the freeze.
+- **Claim ceiling.** For the expected G <= 5: description (G < 3) or estimation (G = 3-5), never a significance claim.
+  If G >= 6 on the scoring date, the G >= 6 rows of section 6 apply. **With fewer than 3 test clusters on the scoring
+  date the result is descriptive only** (scored once, every lab reported, no confirmatory verdict). The brief governs
+  here; the research notes and the Ailsa Craig test-B draft call this case "not evaluable".
+- Stronger inference can come only from the pre-declared cross-cultivar pooled analysis, which this arm does not
+  claim.
 
-## 5. Every outcome and the wording it allows
+## 5. Definitions used by the outcome table (exact numbers fixed in the protocol)
 
-Definitions (exact scores, comparator, margins and decision rule are fixed in the protocol, Phase 2, before any value
-is seen; this table fixes only the wording):
+- **Lab difference** d_j = (model score) - (comparator score) for lab j, the mean over the lab's series; lower scores
+  are better, so d_j < 0 favours the model.
+- **Per-lab category:** win if d_j < -margin; loss if d_j > +margin; tie otherwise. The margin is fixed in the
+  protocol from development data only. A lab whose sign changes anywhere on the temperature grid (unstated
+  temperatures) counts as a tie, as in the Ailsa Craig rule.
+- **Model failure:** if the mechanistic model gives no forecast for a lab (fit failure, or a parameter at a bound the
+  protocol says invalidates the fit), the lab is a **loss**, with a substitute d_j fixed in the protocol that cannot be
+  a win (for example, the model is given the worse of the naive and comparator scores). Results are reported with and
+  without that lab. If the comparator cannot be fitted, the protocol's named fallback comparator is used and reported.
+- **Not evaluable:** a test cluster is not evaluable **only** for design or eligibility facts (for example, the fruit
+  turn out to be treated, or no figure or data can be obtained), never for fit, residuals, unit plausibility or
+  digitisation disagreement. Disagreement between digitisation passes goes to a further re-digitisation pass, then to
+  a quality label, weight and named sensitivity set, never to exclusion. The list of evaluable clusters, and so G, is
+  committed before the scoring run. Where values exist for an excluded cluster, results with it included are also
+  reported.
+- **Verdict sets:** the protocol lists, before the freeze, exactly which sensitivity sets must agree with the primary
+  set (from the brief's families: temperature grid, digitisation 0/1/2 x sd_dig, kdiff 10/15/25, parent source,
+  Student-t likelihood). "Agree" means the same row of section 6 and the same per-lab categories. If they disagree, the
+  wording is "depends on [named choice]", with both results shown.
+- **Interval:** a 90 % two-sided t interval for the mean of d_j (df = G - 1), matching one-sided alpha 0.05. The
+  smallest effect detectable with 80 % power at the realised G is computed from the development between-lab SD, as
+  the protocol fixes.
+- **E-value:** E = product over test clusters of (1 + 0.5 s_j), s_j = +1 win, -1 loss, 0 tie; reported with every
+  test. Its largest possible value is 1.5^G (2.25 at G = 2, 5.06 at G = 4), far below the 20 that corresponds to the
+  0.05 level, so it is never a claim on its own.
+- **Author-supplied data** (for example Akdeniz, "available on request"): whether such data or the digitised figure
+  is primary is fixed in the protocol before any request is drafted; requests stay drafts until the student approves.
 
-- **Win (per lab):** the transferred model's primary score is better than the primary comparator's by the protocol's
-  margin. **Loss:** the comparator is better by the margin. **Tie/null:** neither.
-- A lab where the mechanistic model gives no forecast (fit failure, parameter at a bound that the protocol says
-  invalidates it) counts as a **loss** for the model. A lab where the comparator cannot be fitted uses the protocol's
-  named fallback comparator, and this is reported.
-- **Not evaluable:** a test cluster whose data fail the protocol's digitisation or eligibility rules (decided on
-  design facts and digitisation agreement, never on fit) does not count; it is listed with the reason.
+## 6. Every outcome and the wording it allows
 
-### 5a. External test (scored once, on the protocol's fixed date)
+### 6a. External test, primary hypothesis (cold start), scored once on the protocol's fixed date
 
 | Outcome | Allowed wording | Not allowed |
 |---|---|---|
-| **G < 3, model better in every test lab** | "In a pre-specified, hash-frozen (private-repository timestamp), once-only external test on G independent labs, the transferred model had lower [score] than the pre-specified comparator in all G labs. With G labs this is descriptive; no significance test is possible (smallest attainable p = 2^-G)." | "outperforms", "validated", "generalises to Micro-Tom", "significant", "confirms" |
-| **G < 3, mixed** | "The transferred model was better in k of G labs and worse in G - k; descriptive only." | Any summary direction |
-| **G < 3, model worse in every test lab** | "In all G held-out labs the pre-specified comparator had lower [score] than the transferred model; descriptive only." | Explaining it away; dropping a lab; re-scoring with another metric |
-| **G = 3-5, model better on average** | "Across G independent held-out labs, the mean difference was [d] (95 % t interval [a, b]); the result is consistent with an advantage of the transferred model, but G labs are too few for a decisive test." Bayesian summary reported beside it | "significant", "shown", "proven" |
-| **G = 3-5, null or interval spanning zero** | "Not shown to differ from the comparator; with G labs, differences smaller than about [detectable effect] cannot be detected." | "No difference exists" |
-| **G = 3-5, comparator better on average** | "Not consistent with an advantage of the transferred model; the comparator was better on average ([d], [a, b])." | — |
-| **G >= 6 (not expected for this arm alone), primary test passes** | "The transferred model forecast [task] better than the pre-specified comparator in a pre-specified, hash-frozen external test of G labs (exact sign-flip p = [p])." | "the mechanism is validated", "proven", "works for tomato" |
-| **No-go at Phase 2** (fewer than 3 qualifying clusters, or fewer than 2 development or 2 test clusters under the split rule) | "Micro-Tom could not be evaluated under the pre-specified rules: [counts]. Options: a single-lab calibration study labelled as such, waiting for more data, or dropping the cultivar." The draft protocol and inventory are hashed and committed as they stand | Re-planning the split around data seen since |
-| **Scoring date reached with 0 evaluable test clusters** | "Not evaluable: no test cluster met the pre-specified data rules on [date]." | — |
+| **G = 1** | "In the single external lab, the transferred model package had [win/tie/loss] against the pre-specified comparator (d = [value]). One lab; descriptive only." | Any general direction |
+| **G = 2: wins in every lab** | "In a pre-specified, hash-frozen (private-repository timestamp), once-only external test on 2 independent labs, the transferred model package won in both against the pre-specified comparator (d = [values]). With 2 labs no outcome can reach p < 0.05 (smallest attainable p = 0.25); descriptive only." | "outperforms", "validated", "generalises", "significant", "confirms" |
+| **G = 2: any other mix** | "[k] wins, [m] ties, [l] losses against the pre-specified comparator (d = [values]); descriptive only." | Any summary direction |
+| **G = 2: losses in every lab** | "In both external labs the pre-specified comparator beat the transferred model package (d = [values]); descriptive only." | Explaining it away; dropping a lab; re-scoring with another metric |
+| **G = 3-5: 90 % interval entirely below 0** | "Across G independent external labs, the mean difference was [d] (90 % interval [a, b]); [k] wins, [m] ties, [l] losses. This is consistent with an advantage of the transferred model package, but G labs are too few for a decisive test." | "significant", "shown", "proven" |
+| **G = 3-5: 90 % interval includes 0** | "Not shown to differ from the comparator (mean [d], favouring [model/comparator]; 90 % interval [a, b]); with G labs, differences smaller than about [detectable effect] cannot be detected." | "No difference exists"; "trend towards" |
+| **G = 3-5: 90 % interval entirely above 0** | "The comparator was better on average (mean [d], 90 % interval [a, b]); not consistent with an advantage of the transferred model package." | — |
+| **G >= 6: sign-flip test passes (one-sided p <= 0.05)** | "The transferred model package forecast cold-start curve shape better than the pre-specified comparator in a pre-specified, hash-frozen external test of G labs (exact sign-flip p = [p])." | "the mechanism is validated", "proven", "works for tomato" |
+| **G >= 6: test fails, mean favours the model** | "Not shown to be better than the comparator (exact sign-flip p = [p]; mean [d], 90 % interval [a, b])." | "nearly significant", "trend" |
+| **G >= 6: comparator better on average** | "The comparator was better on average in a pre-specified external test of G labs (mean [d], 90 % interval [a, b])." | — |
 
-Every outcome is reported with **every lab's difference**, both sensitivity sets named in the protocol, and the
-development result, whatever they show. A verdict counts only if it is the same in the primary and sensitivity sets;
-otherwise the wording is "depends on [named choice]".
+For G = 3-5 a Bayesian normal-normal summary (prior fixed in the protocol) is reported in every row with fixed wording
+("posterior probability that the model package is better on average: [P]") and never changes which row applies. For
+G = 0, see 6c.
 
-### 5b. Development (leave-one-lab-out on development labs, already-seen data)
+### 6b. Secondary hypothesis (warm start), only if the protocol includes it
 
 | Outcome | Allowed wording |
 |---|---|
-| Model meets the protocol's development decision rule | "Exploratory, development only: on leave-one-lab-out over [n] development labs (data already seen in earlier project work), the transferred model met the pre-specified decision rule against [comparator]." |
-| Comparator better, or rule not met | "On development, the transferred model was not shown to help." **The arm continues to the external test anyway, with this page's wording** (as the brief requires). |
-| Fewer than 4 development clusters | Fixed priors, no tuning, no inner cross-validation; any development result is "exploratory, [n]-lab". |
+| Primary hypothesis did not pass (including every G < 6 case) | "Warm start: not tested in the fixed sequence; reported descriptively ([counts], d = [values])." |
+| Primary passed; warm non-inferiority passes | "The transferred model package was not worse than [comparator] by more than the pre-specified margin [D] (p = [p])." |
+| Primary passed; warm non-inferiority fails | "Warm start: non-inferiority to [comparator] not shown (p = [p])." |
 
-### 5c. Secondary results (never part of the verdict)
+### 6c. Outcomes that stop or limit the arm
+
+| Outcome | Allowed wording |
+|---|---|
+| **No-go at Phase 2** (fewer than 3 qualifying clusters, or fewer than 2 development or 2 test clusters under the split rule) | "Micro-Tom could not be evaluated under the pre-specified rules: [counts]. Options: a single-lab calibration study labelled as such, waiting for more data, or dropping the cultivar." The draft protocol and inventory are hashed and committed as they stand; no re-planning around data seen since |
+| **No identifiable transfer at Phase 5** (no fit without a parameter at a bound, or no identifiable fit on development data) | "Under the pre-specified parameterisation the model could not be transferred to Micro-Tom development data: [reason]." The external test is still scored with the protocol's pre-specified fallback (for example, parent parameters as fixed priors), labelled as such |
+| **G = 0 on the scoring date** | "Not evaluable: no test cluster met the pre-specified design rules on [date]." |
+| **Arm stopped before scoring** (pooling protocol not frozen, the other arm's freeze never confirmed, or the student stops it) | "Not scored; no external result exists. Development results only, labelled exploratory." |
+
+### 6d. Development (leave-one-lab-out on development labs, some already seen in earlier project work)
+
+| Outcome | Allowed wording |
+|---|---|
+| Model meets the protocol's development decision rule in the primary and verdict sets | "Exploratory, development only: on leave-one-lab-out over [n] development labs, the transferred model package met the pre-specified decision rule against [comparator]." |
+| Rule not met, or comparator better | "On development, the transferred model package was not shown to help." **The arm continues to the external test anyway, with this page's wording** (brief, Phase 7) |
+| Fewer than 4 development clusters | Fixed priors, no tuning, no inner cross-validation; any development result is "exploratory, [n]-lab" |
+| A fold fails or is degenerate (for example only one training lab per fold) | The fold is reported as failed, with its reason; development results are given over the remaining folds and labelled incomplete; the external test still runs |
+
+### 6e. Secondary results (never part of the verdict)
 
 | Result | Allowed wording |
 |---|---|
-| UC Davis 12.5 C arm | "Partly exposed: the source paper reports no obvious climacteric peak at 12.5 C, and this was known before the test. The frozen model [did / did not] reproduce a peak-free curve at 12.5 C." Never called a confirmed prediction |
-| Volcani and Pisa, if not admitted to the test by the protocol | "Secondary robustness check under an assumed temperature grid; reported separately, not counted." |
+| UC Davis 12.5 C arm | "Partly exposed: the source paper reports no obvious climacteric peak at 12.5 C, known before the test; 12.5 C is near the chilling range. The frozen model [did / did not] forecast a peak-free curve over the observed 14 days ('peak-free' defined numerically in the protocol)." Never called a confirmed prediction |
+| Volcani and Pisa, if not admitted to the test | "Secondary robustness check under an assumed temperature grid; reported separately, not counted." |
+| Like-for-like contrast (both models without stage information) | "Descriptive: [result]; shows whether any difference comes from the stage rule or the model structure." |
 | Anything after scoring | "POST HOC; verdict unchanged." |
-| Parameter values | "Conditional on the transferred terms (activation energies, kdiff, lab-scale convention); identifiable combinations only (theta = kdiff Km/Vmax, kclim at 25 C, take-off threshold f*)." |
+| Parameter values | "Conditional on the transferred terms (activation energies, kdiff, lab-scale convention); only identifiable combinations reported (theta = kdiff Km/Vmax, kclim at 25 C, take-off threshold f*)." |
 
-### 5d. Never claimed by this arm
+### 6f. Never claimed by this arm
 
-That the model generalises to all tomatoes or to other cultivars; that it is significantly better from this arm alone;
-that Micro-Tom parameters describe wild-type tomato (Micro-Tom carries the dwarf brassinosteroid mutation, a reason to
+That the climacteric mechanism itself is validated (a win belongs to the whole package); that the model generalises
+to all tomatoes or to other cultivars; that it is significantly better from this arm alone; that Micro-Tom parameters
+describe standard (non-dwarf) tomato cultivars (Micro-Tom carries the dwarf brassinosteroid mutation, a reason to
 refit, not transfer, the climacteric-trigger terms); that the result was "pre-registered" (say "pre-specified,
 hash-frozen (private-repository timestamp)" unless the protocol is deposited on an independent registry).
 
-## 6. What was already known when this page was written (prior exposure)
+## 7. What was already known when this page was written (prior exposure)
 
-Listed so the protocol can classify every series (Weston et al. 2019, doi:10.1177/2515245919848684). Full
-per-series audit in Phase 1.
+What was read, and by whom. The protocol classifies every series; Phase 1 checks every series against the four
+sources the brief names (`data/experimental/Ethylene_Integrated_536_With_Hue.xlsx`, `data/experimental/ailsa_craig/`,
+`data/metadata/artifact_catalog.json`, `git log --all -- data/`) and any research note that states an outcome.
 
-- Mitalo et al. 2023 (Tsukuba/Okayama) and Tobaruela et al. 2021 Fig 1C (USP) are in the old integrated cherry-tomato
-  workbook, so **USP and Tsukuba are development-only**.
-- The inventory note states that the **UC Davis 12.5 C fruit showed no obvious climacteric peak** over 14 days, so
-  that arm is partly exposed and cannot be a primary test.
-- The inventory note states rough peak timings for two development series (Hao 2015 about day 5 after MG; Mitalo about
-  day 14 at 20 C). Development only, so no test exposure.
-- The Ailsa Craig test-B draft lists Micro-Tom as a comparable-cultivar arm; whether any Micro-Tom series was digitised
-  during Ailsa Craig work is checked in Phase 1.
-- **Open cluster question found while writing this page** (author lists from Crossref only, no values): Su et al. 2015
-  (Toulouse, doi:10.1186/s12870-015-0495-4) has one USP author, E. Purgatto, who is also a senior author of the USP
-  papers. The brief's rule merges clusters on a shared PI or institute, or at least 2 shared authors. Whether one
-  shared senior author merges Toulouse into USP must be fixed **by a written rule in the protocol** before any
-  Micro-Tom value is viewed. If merged, development has 2 clusters (USP+Toulouse, Tsukuba); the go/no-go counts still
-  hold on the starting inventory (4 qualifying clusters).
-- Mitalo 2023 co-author Y. Kubo (Okayama) also appears on an Okayama lead in the Momotaro inventory: a cross-cultivar
-  lab, to be recorded.
+| Item | Read by | What is known | Proposed classification (binding only in the protocol) |
+|---|---|---|---|
+| Mitalo 2023 (Tsukuba/Okayama), Tobaruela 2021 Fig 1C (USP) | Earlier sessions (old integrated workbook) | Values digitised | Seen: development only |
+| Hao 2015 (Toulouse), Mitalo 2023 | Inventory session (AI, 2026-12-08) | Rough peak days: about day 5 after MG (Hao), about day 14 at 20 C (Mitalo) | Development only; no test exposure |
+| Tobaruela 2021 Fig 6 (USP) | Inventory session | Magnitude "about 100x below other Micro-Tom sets" (unit flag) | Development only |
+| La Plata (Steelheart/Alegre) | Earlier note | Wild-type ripening time 14.0 +/- 0.5 d | Grade C, outside the fit domain |
+| **UC Davis, Zhou 2024** | Inventory session read the full text (Methods, Fig 4 legend, Results text) | 12.5 C: "no obvious climacteric peak" over 14 d (while colour developed). By contrast, the 20 C arm implies a climacteric peak occurred, with no timing, height or shape known | 12.5 C arm: **partly exposed**, secondary only. 20 C arm: proposed **not exposed** under a rule the protocol must state: knowledge that does not distinguish the compared models (both forecast a peak for MG fruit at 20 C) is not a known test outcome. If the protocol does not adopt that rule, UC Davis 20 C is labelled partly exposed |
+| Akdeniz, Ustun 2025 | Inventory session read the Springer article page and the Crossref abstract | Design facts only are in the note (20 C, 21 % O2 control, days 5-20, units, n). Whether the page text states anything about the Micro-Tom control's ethylene is unknown and will not be checked by re-reading it | Recorded as possible exposure; Phase 1 asks a metadata-only subagent to report, without values or shapes, whether the abstract or page states a Micro-Tom control outcome |
+| Pisa (Shiriaev 2023), Volcani (Kumaran 2025) | Inventory session read the full texts | Design facts (time points, n, enclosure, unstated temperature); Volcani's background unconfirmed | Recorded; any outcome statement found later is logged |
+| This session (AI, 2026-12-08) | Read the report, the inventory note and the Ailsa Craig documents; Crossref author lists only | Everything above; no figures or values | — |
 
-## 7. Evidence grades used in every later file
+**Cluster rules the protocol must write before any value is viewed** (decided on these definitions, never on what
+they do to the counts):
+
+- **Shared PI:** define "PI" operationally (for example, last or corresponding author). Su et al. 2015 (Toulouse,
+  doi:10.1186/s12870-015-0495-4) has one USP author, E. Purgatto, a senior author of the USP papers. If merged,
+  development has 2 clusters (USP+Toulouse, Tsukuba) and leave-one-lab-out has one training lab per fold (see 6d); the
+  go/no-go counts still hold on the starting inventory (4 qualifying clusters).
+- **Shared germplasm:** define as the same seed lot, plants or growth chamber, not the same stock centre (many labs
+  use TGRC or NBRP Micro-Tom seed).
+- **Cross-cultivar labs:** Mitalo 2023 co-author Y. Kubo (Okayama) also appears on an Okayama lead in the Momotaro
+  inventory; recorded, as the brief requires.
+
+## 8. Evidence grades used in every later file
 
 **D** descriptive; **E** exploratory (chosen after seeing development results); **P** pre-specified, hash-frozen,
 once-only external test (private-repository timestamp); **PH** post hoc (logged before running, never re-scores the
