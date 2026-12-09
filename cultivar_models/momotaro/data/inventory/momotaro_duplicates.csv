@@ -1,0 +1,20 @@
+group_id,rec_ids,kind,basis
+DUP01,B1;A2-015,same record,same paper found twice (Suparlan Himoto Itoh 2001)
+DUP02,B2;A2-006,same record,same paper found twice (Suparlan et al. 2000 conference)
+DUP03,B1;B2,same experiment,D1 design check: same work (conference version and full paper)
+DUP04,A2-016;A2-018,probable same experiment,conference abstract and full paper on hot water treatment plus MA (D1)
+DUP05,A2-017;B1;A2-016;A2-018,compilation,dissertation probably compiles the group's papers (D1; not read)
+DUP06,C1;B1-07;B2-K07,same record,known record C1 found in three searches
+DUP07,C1;B1-02,same experiment (probable),2003 conference version of C1 (D2)
+DUP08,E1;B1-06,same record,known record E1
+DUP09,B1-01;A1-004,same record,same KJFP 2020 paper in two searches
+DUP10,B1-08;B2-C11,same record,Heo and Choi 2006
+DUP11,A1-002;B2-C09,possibly related,same institute and topic (sound waves); B2-C09 not read
+DUP12,A2-001;B2-C23,same record,Nakano et al. 1999
+DUP13,A2-001;A2-002,possibly related,A2-002 may be a preliminary report (D1)
+DUP14,A2-005;B2-C08,same record,Nguyen et al. 2006
+DUP15,A2-003;A2-004,companion papers,Part 1 and Part 2 of one study; series not shared unless the methods say so
+DUP16,A1-001;A2-012,same record,Maneerat Hayata 2003
+DUP17,A4;A5,probable same experiment,identical author list and model (D3); not confirmed from methods
+DUP18,A1;A2,not the same fruit,different growers and years (D3)
+DUP19,A4;A6;A7;B2-K01;B2-K02;B2-K03,same record (B2-K rows),known records found in snowballing
