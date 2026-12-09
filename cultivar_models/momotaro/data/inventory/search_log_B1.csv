@@ -1,0 +1,40 @@
+database,query_string,date,hits_total,hits_screened,notes
+KoreaScience,"도태랑 (single term; site matches substring 도태, 407 hits; all 21 pages screened by title for tomato)",2026-12-08,407,407,Space-separated terms are treated as a phrase by the site (AND not supported via GET); single-term queries used. 1 tomato-ethylene-relevant record found (also found via 슈퍼도태랑).
+KoreaScience,도태랑 에틸렌 (phrase),2026-12-08,0,0,phrase search
+KoreaScience,도태랑 저장 | 도태랑 숙성 | 도태랑 후숙 | 도태랑 수확후 (phrases),2026-12-08,0,0,"4 queries, 0 each"
+KoreaScience,도태랑다이아,2026-12-08,3,3,"no ethylene/postharvest record (disease, seedling)"
+KoreaScience,슈퍼도태랑,2026-12-08,8,8,"1 candidate (2003 conference abstract, 1-MCP)"
+KoreaScience,모모타로,2026-12-08,8,8,growth/yield/other topics; no ethylene record
+KoreaScience,모모타로 에틸렌 | 모모타로 저장 | 모모타로 숙성 (phrases),2026-12-08,0,0,"3 queries, 0 each"
+KoreaScience,슈퍼모모타로,2026-12-08,0,0,
+KoreaScience,Dotaerang,2026-12-08,11,11,no ethylene/postharvest record
+KoreaScience,Dotaerang ethylene | Dotaerang storage | Dotaerang ClO2 | Dotaerang tomato (phrases),2026-12-08,0,0,"4 queries, 0 each"
+KoreaScience,Momotaro,2026-12-08,25,25,2 pages screened; growth/yield/disease/astronomy/medicine; no ethylene record
+KoreaScience,Momotaro ethylene | Momotaro storage | Momotaro ripening | Momotaro postharvest (phrases),2026-12-08,0,0,"4 queries, 0 each"
+KoreaScience,토마토 에틸렌 (phrase; cultivar-free check),2026-12-08,2,2,1 record already listed (2003); 1 record with cultivar not stated in the record listed as possible
+KoreaScience,토마토 이산화염소 저장 | tomato chlorine dioxide carbon dioxide storage | tomato ClO2 (phrases),2026-12-08,0,0,target 2020 KJFP Dotaerang study NOT indexed under 도태랑 in KoreaScience; found via Crossref instead
+"Crossref (query.bibliographic, filter issn:1738-7248, 2019-2021)",tomato storage chlorine dioxide carbon dioxide,2026-12-08,27,10,target 2020 KJFP Dotaerang CO2/ClO2 record found (top 10 screened)
+"Crossref (filter issn:1226-8763, 2010)",tomato 1-methylcyclopropene,2026-12-08,0,0,DOI check for 2010 HST record: no DOI registered
+"KCI (kci.go.kr article search, POST form; relevance-ranked, tokenised)",도태랑,2026-12-08,573,50,top 50 screened by title; tokenised (도태); 1 Dotaerang tomato record
+KCI,도태랑 에틸렌,2026-12-08,78,50,2 Dotaerang tomato records (2004 quality; 2020 KJFP CO2/ClO2)
+KCI,도태랑 토마토,2026-12-08,78,50,"same 2 records; first attempt timed out, retry OK"
+KCI,도태랑 저장 | 도태랑 숙성 | 도태랑 후숙 | 도태랑 수확후,2026-12-08,78,50,"4 queries, 78 each (tokenised OR-like); same 2 records"
+KCI,슈퍼도태랑,2026-12-08,8,8,1 ethylene record = known C1
+KCI,슈퍼도태랑 에틸렌,2026-12-08,0,0,
+KCI,도태랑다이아,2026-12-08,3,3,no ethylene record
+KCI,모모타로,2026-12-08,37,37,mostly Japanese literature/folk-tale papers; York (Momotaro line) on-vine quality record excluded
+KCI,모모타로 에틸렌,2026-12-08,21,21,no new tomato ethylene record
+KCI,슈퍼모모타로,2026-12-08,0,0,
+KCI,Momotaro,2026-12-08,56,50,1 Momotaro respiration (no ethylene) record excluded
+KCI,Momotaro ethylene,2026-12-08,21,21,no new record
+KCI,Dotaerang,2026-12-08,14,14,"first attempt timed out; retry OK; 2 ethylene records (2026 pollination, new; 2016 = known E1)"
+KCI,Dotaerang ethylene,2026-12-08,2,2,same 2 Dotaerang records as 도태랑 에틸렌
+KCI,토마토 에틸렌 저장 (cultivar-free check),2026-12-08,4,4,"1 possible (2006 1-MCP vacuum infiltration, cultivar not stated); cherry tomato and fruit-disc records not kept"
+Crossref (DOI checks),10.11002/kjfp.2020.27.7.837; 10.1007/s13580-026-00843-x; 10.1007/s13580-016-0130-9,2026-12-08,3,3,all 3 resolve; metadata match
+ScienceON (scienceon.kisti.re.kr),도태랑 (total and article search pages),2026-12-08,NA,0,inaccessible by simple GET: result list is loaded by JavaScript; OpenAPI needs a registered key; not searched further. KoreaScience (same KISTI back end for Korean journals) covers its journal articles.
+RISS (riss.kr),도태랑 에틸렌,2026-12-08,NA,0,inaccessible: automated-access browser check page returned; not bypassed
+CNKI (kns.cnki.net),"桃太郎 乙烯 (narrowing 贮藏, 采后 not reached)",2026-12-08,NA,0,inaccessible: connection failed (TLS certificate error from this host; cnki.net home redirects); not bypassed
+Baidu Scholar (xueshu.baidu.com),桃太郎 乙烯,2026-12-08,NA,0,inaccessible: redirected to a security CAPTCHA; not bypassed
+Wanfang (s.wanfangdata.com.cn),桃太郎 乙烯,2026-12-08,NA,0,inaccessible by simple GET: results rendered by JavaScript only
+"Crossref (query.bibliographic, supplementary Chinese check)",桃太郎 番茄 乙烯,2026-12-08,20524,10,top 10 screened; no Momotaro tomato ethylene record (relevance-ranked noise)
+Crossref (query.bibliographic),Dotaerang tomato,2026-12-08,75269,10,top 10 screened; only the 2020 KJFP record (already listed)
