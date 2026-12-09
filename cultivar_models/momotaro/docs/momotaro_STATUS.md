@@ -17,7 +17,7 @@ GitHub. Last update: 2026-12-08.
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED 12-08** (revision 4, SHA-256 f1eea4d5...dedf789), by the AI under the student's conditional delegation after two independent AI reviews. Hypothesis: the student's, in `docs/momotaro_hypothesis_STUDENT.md`, due before reading the Phase 1 inventory | `docs/momotaro_context_and_claims.md` |
-| 1. Inventory, metadata only | **in progress**: search protocol committed; cultivar-group membership adopted (`docs/momotaro_cultivar_group.md`); database searches next | `docs/momotaro_search_protocol.md` |
+| 1. Inventory, metadata only | **in progress**: search protocol committed; membership adopted; four database searches done (raw outputs in `data/inventory/`); design checks running | `docs/momotaro_search_protocol.md` |
 | 2. Protocol, go/no-go | not started; the go/no-go is expected to bind here | |
 | 3. Test lock-away and freeze | not started | |
 | 4-10 | not started | |
