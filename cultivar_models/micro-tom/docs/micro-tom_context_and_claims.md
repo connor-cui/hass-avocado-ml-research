@@ -1,10 +1,12 @@
 # Micro-Tom arm: context of use and claim page (Phase 0)
 
-**Version v2, 2026-12-08.** AI-drafted (Claude) from the session brief v3 (`docs/cultivar_session_brief.md`, tag
-`cultivar-pipeline-v1`), the report `reports/Next two tomato cultivars pipeline.md` and its notes. v1 (commit d6b559e)
-was reviewed by two independent AI reviewers (methods/statistics; cold read). v2 applies their findings (see
-`micro-tom_deviations_log.md`). Approval status and SHA-256 are recorded in `micro-tom_protocol_hashes.md`. After
-approval this file changes only by a dated, logged addendum.
+**Version v2.1, 2026-12-08. Submitted for approval.** AI-drafted (Claude) from the session brief v3
+(`docs/cultivar_session_brief.md`, tag `cultivar-pipeline-v1`), the report `reports/Next two tomato cultivars
+pipeline.md` and its notes. v1 (commit d6b559e) was reviewed by two independent AI reviewers (methods/statistics; cold
+read); v2 (3d6f4b0) applied their findings and both re-checked it; v2.1 applies their re-check (see
+`micro-tom_deviations_log.md`). Whether this version is approved is recorded **only** in `micro-tom_protocol_hashes.md`
+(with its SHA-256), so approving it does not change these bytes. After approval this file changes only by a dated,
+logged addendum.
 
 Written **before** the documented data search. No Micro-Tom ethylene curve has been viewed or digitised in this arm.
 Some statements about candidate papers (including two rough peak days for development series and one qualitative test
@@ -21,8 +23,9 @@ possible result.
 Glossary: **lab cluster** = one independent research group (papers sharing a PI or institute count as one); **G** =
 number of external (test) lab clusters; **cold start** = forecast from harvest stage and storage temperature alone;
 **SITAR-type curve** = a standard empirical model in which every curve has the same shape, shifted in time and size
-(Cole, Donaldson & Ben-Shlomo 2010, doi:10.1093/ije/dyq115); **sign-flip test** = exact test asking how often a result
-this good would arise if each lab's win or loss were a coin toss; **e-value** = a betting score of evidence that stays
+(Cole, Donaldson & Ben-Shlomo 2010, doi:10.1093/ije/dyq115); **sign-flip test** = exact test that keeps the size of
+each lab's difference d_j but treats its sign (+ or -) as a coin toss, and asks how often the mean difference would be
+this favourable by chance (it uses the sizes, so it is not a simple count of wins); **e-value** = a betting score of evidence that stays
 valid when labs are added later; **theta, f\*** = the model's identifiable combinations (Phase 5); **prior exposure**
 = knowing something about data before the rules for it are fixed (Weston et al. 2019, doi:10.1177/2515245919848684).
 
@@ -44,21 +47,30 @@ than the pre-specified SITAR-type curve given the same information?**
   Ailsa Craig shape score), so per-lab units and fresh- versus dry-weight basis cannot affect the primary score. The
   exact formula is fixed in the protocol (Phase 2) and is also the development score.
 - **The comparator (primary): the SITAR-type curve,** adapted to peaked curves (a common curve on the log scale,
-  shifted in time and size), fitted on development labs only. At forecast time its shift and size come from the same
-  stage-and-temperature rule as the mechanistic model, with no test-lab data. The naive (flat) curve and a peak-aligned
-  mean curve are reported beside it, never as the verdict comparator.
+  shifted in time and size), fitted on development labs only. **Equal information:** its time axis is converted to
+  25 C-equivalent days with the same borrowed Arrhenius temperature term that the mechanistic model uses, and at
+  forecast time its shift and size come from the development labs' MG series (the same start-stage information the
+  mechanistic model gets), with no test-lab data. The naive (flat) curve and a peak-aligned mean curve are reported
+  beside it, never as the verdict comparator.
 - **Secondary task (only if the protocol includes it):** warm start (first two points of a series known), tested only
   after the primary hypothesis passes (fixed sequence), against a comparator and margin named in the protocol.
 - **What a win can be credited to:** the **transferred model package**: the structure plus its borrowed terms
   (activation energies, kdiff), its parent parameters (Ailsa Craig refit or avocado, chosen in the protocol), its
-  start-stage rule and its scale handling. A win does not isolate the climacteric mechanism. The protocol adds a
-  like-for-like contrast (both models without stage information) as a descriptive secondary result.
+  start-stage rule and its scale handling. A win does not isolate the climacteric mechanism. How much a result leans
+  on borrowed terms is shown descriptively by the pre-specified parent-source (Ailsa Craig vs avocado) and kdiff
+  (10/15/25 d-1) sensitivities. (A "no stage information" contrast, used for Ailsa Craig, is not used: every primary
+  series starts at MG, so removing stage information would change neither forecast.)
 
 **Hypothesis (written by the student, in the student's own words):**
 
 > _(to be written by the student; one falsifiable sentence naming what is compared, on which labs, and what result
-> would count against it. It must be added by a logged, hashed addendum before the protocol is frozen (Phase 3), and
-> it cannot change sections 1-6.)_
+> would count against it.)_
+
+Rules for adding it (because it must be in the student's own words, it may follow this page's approval): it is added
+by a dated addendum, hashed in `micro-tom_protocol_hashes.md` beside the approved hash of this page, **before the
+protocol is frozen and before any Micro-Tom value is digitised**; the addendum may only add the sentence; if the
+sentence conflicts with sections 1-6, sections 1-6 govern and the conflict is logged. The student is asked to write
+it as soon as possible, ideally before Phase 1 ends.
 
 ## 2. What the answer is used for (context of use)
 
@@ -105,9 +117,14 @@ The model's temperature terms are borrowed, so any result outside 20-26 C is lab
   protocol from development data only. A lab whose sign changes anywhere on the temperature grid (unstated
   temperatures) counts as a tie, as in the Ailsa Craig rule.
 - **Model failure:** if the mechanistic model gives no forecast for a lab (fit failure, or a parameter at a bound the
-  protocol says invalidates the fit), the lab is a **loss**, with a substitute d_j fixed in the protocol that cannot be
-  a win (for example, the model is given the worse of the naive and comparator scores). Results are reported with and
+  protocol says invalidates the fit), the lab's category is a **loss**, whatever its substitute value. A substitute
+  d_j, fixed in the protocol and never favourable to the model (for example, the model is given the worse of the naive
+  and comparator scores), is used only in the mean, the interval and the sign-flip test. Results are reported with and
   without that lab. If the comparator cannot be fitted, the protocol's named fallback comparator is used and reported.
+- **Transfer failure at Phase 5** (the whole model cannot be fitted identifiably on development data): the primary
+  result is a **loss in every test lab** under the rule above. The protocol's pre-specified fallback package (for
+  example, parent parameters as fixed priors) is scored as a labelled secondary result, and its wording names the
+  fallback package.
 - **Not evaluable:** a test cluster is not evaluable **only** for design or eligibility facts (for example, the fruit
   turn out to be treated, or no figure or data can be obtained), never for fit, residuals, unit plausibility or
   digitisation disagreement. Disagreement between digitisation passes goes to a further re-digitisation pass, then to
@@ -161,7 +178,7 @@ G = 0, see 6c.
 | Outcome | Allowed wording |
 |---|---|
 | **No-go at Phase 2** (fewer than 3 qualifying clusters, or fewer than 2 development or 2 test clusters under the split rule) | "Micro-Tom could not be evaluated under the pre-specified rules: [counts]. Options: a single-lab calibration study labelled as such, waiting for more data, or dropping the cultivar." The draft protocol and inventory are hashed and committed as they stand; no re-planning around data seen since |
-| **No identifiable transfer at Phase 5** (no fit without a parameter at a bound, or no identifiable fit on development data) | "Under the pre-specified parameterisation the model could not be transferred to Micro-Tom development data: [reason]." The external test is still scored with the protocol's pre-specified fallback (for example, parent parameters as fixed priors), labelled as such |
+| **No identifiable transfer at Phase 5** (no fit without a parameter at a bound, or no identifiable fit on development data) | "Under the pre-specified parameterisation the model could not be transferred to Micro-Tom development data: [reason]. Primary result: a loss in every external lab." The fallback package is scored as a labelled secondary: "The pre-specified fallback package ([name]) had [result]; secondary, not the transferred model" |
 | **G = 0 on the scoring date** | "Not evaluable: no test cluster met the pre-specified design rules on [date]." |
 | **Arm stopped before scoring** (pooling protocol not frozen, the other arm's freeze never confirmed, or the student stops it) | "Not scored; no external result exists. Development results only, labelled exploratory." |
 
@@ -180,7 +197,7 @@ G = 0, see 6c.
 |---|---|
 | UC Davis 12.5 C arm | "Partly exposed: the source paper reports no obvious climacteric peak at 12.5 C, known before the test; 12.5 C is near the chilling range. The frozen model [did / did not] forecast a peak-free curve over the observed 14 days ('peak-free' defined numerically in the protocol)." Never called a confirmed prediction |
 | Volcani and Pisa, if not admitted to the test | "Secondary robustness check under an assumed temperature grid; reported separately, not counted." |
-| Like-for-like contrast (both models without stage information) | "Descriptive: [result]; shows whether any difference comes from the stage rule or the model structure." |
+| Parent-source and kdiff sensitivities | "Descriptive: with [Ailsa Craig / avocado] parent values (kdiff [value]) the result was [row / categories]; shows how much it depends on borrowed terms." |
 | Anything after scoring | "POST HOC; verdict unchanged." |
 | Parameter values | "Conditional on the transferred terms (activation energies, kdiff, lab-scale convention); only identifiable combinations reported (theta = kdiff Km/Vmax, kclim at 25 C, take-off threshold f*)." |
 
@@ -194,7 +211,7 @@ hash-frozen (private-repository timestamp)" unless the protocol is deposited on 
 
 ## 7. What was already known when this page was written (prior exposure)
 
-What was read, and by whom. The protocol classifies every series; Phase 1 checks every series against the four
+What was read, and by whom. The protocol classifies every series (the UC Davis classification below is fixed here); Phase 1 checks every series against the four
 sources the brief names (`data/experimental/Ethylene_Integrated_536_With_Hue.xlsx`, `data/experimental/ailsa_craig/`,
 `data/metadata/artifact_catalog.json`, `git log --all -- data/`) and any research note that states an outcome.
 
@@ -204,7 +221,7 @@ sources the brief names (`data/experimental/Ethylene_Integrated_536_With_Hue.xls
 | Hao 2015 (Toulouse), Mitalo 2023 | Inventory session (AI, 2026-12-08) | Rough peak days: about day 5 after MG (Hao), about day 14 at 20 C (Mitalo) | Development only; no test exposure |
 | Tobaruela 2021 Fig 6 (USP) | Inventory session | Magnitude "about 100x below other Micro-Tom sets" (unit flag) | Development only |
 | La Plata (Steelheart/Alegre) | Earlier note | Wild-type ripening time 14.0 +/- 0.5 d | Grade C, outside the fit domain |
-| **UC Davis, Zhou 2024** | Inventory session read the full text (Methods, Fig 4 legend, Results text) | 12.5 C: "no obvious climacteric peak" over 14 d (while colour developed). By contrast, the 20 C arm implies a climacteric peak occurred, with no timing, height or shape known | 12.5 C arm: **partly exposed**, secondary only. 20 C arm: proposed **not exposed** under a rule the protocol must state: knowledge that does not distinguish the compared models (both forecast a peak for MG fruit at 20 C) is not a known test outcome. If the protocol does not adopt that rule, UC Davis 20 C is labelled partly exposed |
+| **UC Davis, Zhou 2024** | Inventory session read the full text (Methods, Fig 4 legend, Results text) | 12.5 C: "no obvious climacteric peak" over 14 d (while colour developed). By contrast, the 20 C arm implies a climacteric peak occurred, with no timing, height or shape known | 12.5 C arm: **partly exposed**, secondary only. 20 C arm: **not exposed**, by the rule adopted here: knowledge that cannot tell the compared models apart is not a known test outcome. In plain words: both models predict a peak for MG fruit at 20 C, so knowing that one occurred tells us nothing about which model wins. Its timing, height and shape, which decide the score, are unknown |
 | Akdeniz, Ustun 2025 | Inventory session read the Springer article page and the Crossref abstract | Design facts only are in the note (20 C, 21 % O2 control, days 5-20, units, n). Whether the page text states anything about the Micro-Tom control's ethylene is unknown and will not be checked by re-reading it | Recorded as possible exposure; Phase 1 asks a metadata-only subagent to report, without values or shapes, whether the abstract or page states a Micro-Tom control outcome |
 | Pisa (Shiriaev 2023), Volcani (Kumaran 2025) | Inventory session read the full texts | Design facts (time points, n, enclosure, unstated temperature); Volcani's background unconfirmed | Recorded; any outcome statement found later is logged |
 | This session (AI, 2026-12-08) | Read the report, the inventory note and the Ailsa Craig documents; Crossref author lists only | Everything above; no figures or values | — |
