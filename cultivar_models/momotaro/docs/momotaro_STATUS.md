@@ -18,8 +18,8 @@ GitHub. Last update: 2026-12-08.
 |---|---|---|
 | 0. Claim page | **APPROVED 12-08** (revision 4, SHA-256 f1eea4d5...dedf789), by the AI under the student's conditional delegation after two independent AI reviews. Hypothesis: the student's, in `docs/momotaro_hypothesis_STUDENT.md`, due before reading the Phase 1 inventory | `docs/momotaro_context_and_claims.md` |
 | 1. Inventory, metadata only | **done 12-08** (searches, design checks, independent recheck, point counts; hashed) | `docs/momotaro_inventory.md`, `data/inventory/` |
-| 2. Protocol, go/no-go | **NO-GO 12-08 accepted 12-10** (delegated). Path: single-lab calibration (N2) + exploratory check on GIF (MIE excluded, X3). Protocol **revision 8** after 6 independent reviews (each found real issues, now fixed) | `docs/momotaro_protocol_DRAFT.md` |
-| 3. Test lock-away and freeze | test list written (`docs/momotaro_test_clusters.md`); **freeze waits on the student**: hypothesis file, explicit OK of the claim-page deviation, then one final review | |
+| 2. Protocol, go/no-go | **NO-GO 12-08 accepted 12-10** (delegated). Path: single-lab calibration (N2) + exploratory check on GIF (MIE excluded, X3). Protocol **revision 9**: 7 independent reviews; the last one MEETS AFTER MINOR FIXES, all applied; text ready to freeze | `docs/momotaro_protocol_DRAFT.md` |
+| 3. Test lock-away and freeze | test list written (`docs/momotaro_test_clusters.md`); **freeze waits only on the student's hypothesis file** (deviation OK given 12-10; final review done) | |
 | 4-10 | not started | |
 
 ## Latest results
