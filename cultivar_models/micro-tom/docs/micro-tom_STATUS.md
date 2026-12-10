@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-08.
+from GitHub. Last update: 2026-12-10.
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -16,7 +16,7 @@ from GitHub. Last update: 2026-12-08.
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
-| 1. Inventory (metadata only) | NEXT: may start (claim page approved and hashed) | — |
+| 1. Inventory (metadata only) | **IN PROGRESS**: search S1/S2/S4 done (OpenAlex S3 failed: rate limit, logged gap); S5 regional done; S6 snowball done; exposure audit done; screen of 1,438 records done; 302 candidates being design-screened by 6 metadata-only subagents | `docs/micro-tom_search_protocol.md`, `data/micro-tom_search_log.csv`, `data/micro-tom_screening.csv`, `data/micro-tom_exposure_audit.md`, `data/micro-tom_search_S5_regional.md`, `results/inventory/` |
 | 2. Protocol | not started | — |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
@@ -37,8 +37,10 @@ from GitHub. Last update: 2026-12-08.
 ## How to resume
 
 1. Read this file, then `docs/micro-tom_deviations_log.md` and the brief.
-2. Claim page approved and hashed: start Phase 1 (documented search; metadata-only subagents for any paper that
-   could hold a test cluster; development candidates: methods and captions only).
+2. Phase 1: if `results/inventory/design_screen/batch_{1..6}_output.csv` are missing, rerun the design-screen
+   subagents for the missing batches (brief: design facts only, never results). Then build
+   `data/micro-tom_inventory.csv`, `_duplicates.csv`, `_clusters.csv` (primary + strict), `docs/micro-tom_inventory.md`;
+   hash them; independent check; report to the student.
 
 ## Proposals outside this arm (not this arm's work)
 
