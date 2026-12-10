@@ -72,6 +72,7 @@ def load_development(ids=None, drop=(), all_quality_one=False):
         df = pd.read_csv(p).sort_values("t_d")
         df = df[np.isfinite(df["y_uL_kg_h"])]
         t, y = df["t_d"].to_numpy(float), df["y_uL_kg_h"].to_numpy(float)
+        t = np.clip(t, 0.0, None)        # day-0 points read at -0.01 by one pass average to -0.005 d
         s = {"id": sid, **meta, "t": t, "y": y, "z": np.log(y + C_LOG),
              "sd_dig": df["sd_dig_log"].to_numpy(float)}
         s["quality"] = quality_label(len(t), meta["weaknesses"])
