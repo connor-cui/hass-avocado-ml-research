@@ -17,3 +17,7 @@ added, never edited. Timestamps are private-repository commit times (GitHub push
 | 12-08 | `data/inventory/momotaro_clusters.csv` | **hashed at NO-GO** as it stands (brief `<data_rules>`); not frozen; a restart may not be re-planned around data seen since | ac148609c88753b86c9f1b696002eb6de808cba40cd8457ed7754bb753ef1aba |
 | 12-08 | `data/inventory/momotaro_duplicates.csv` | **hashed at NO-GO** as it stands (brief `<data_rules>`); not frozen; a restart may not be re-planned around data seen since | 3408aad26d07018daddac75a76da8bde7af806cf9d87b1451c11ef64dab47ff5 |
 | 12-08 | `data/inventory/pointcounts.csv` | **hashed at NO-GO** as it stands (brief `<data_rules>`); not frozen; a restart may not be re-planned around data seen since | 940ab68d713bc544fc36c0eb045762d1d5bd1ad5ff1d139cf327bb8c778172c6 |
+| 12-10 | `docs/momotaro_protocol_FROZEN_20261210.md` | **FROZEN protocol** (approved by the student 12-10) | 76180f41e5736b1fda269c825250fe3e1754ff89209f90f60a5475a279060759 |
+| 12-10 | `docs/momotaro_test_clusters.md` | **FROZEN test list** (with the protocol) | 4c213d6cd582c8d28eada2843996dd3a27197fc7bb8b18b71ec7c017ea94c00c |
+| 12-10 | `docs/momotaro_protocol_DRAFT.md` | draft revision 9 as frozen (source of the frozen copy) | 6739cef895cc7dcfea8b31259916e3f5aa2bce89a96a78baf2ca1816bc50da96 |
+| 12-10 | `docs/momotaro_hypothesis_STUDENT.md` | hypothesis file at freeze: not yet written (logged deviation) | 2f25611a25f7eabdb4684b88999cbae52d67b777e283a6658c6edc0c46e52c7c |
