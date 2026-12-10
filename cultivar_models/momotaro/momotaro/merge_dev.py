@@ -104,3 +104,73 @@ if __name__ == "__main__":
     else:
         st, d = main(json.loads(sys.argv[1]) if len(sys.argv) > 1 else None)
         print(json.dumps(st, indent=1)); print(len(d), "disputes")
+
+
+def apply_pass3(mapping):
+    """Pass 3 resolution (rules addendum 2026-12-10). Pass-3 rows follow disputes.csv row order. Unmatched points
+    that pass 3 finds as vertices are added (log mean with the pass that had them); if pass 3 says a pass-A-only and a
+    pass-B-only point are the same vertex (pass-3 times within 0.25 d), the three readings are combined by the
+    outside-tolerance rule so the vertex is not counted twice. Points pass 3 finds absent are dropped."""
+    out = DEV / "final"
+    disp = pd.read_csv(out / "disputes.csv")
+    p3 = pd.read_csv(DEV / "pass3" / "disputes_pass3.csv", comment="#")
+    assert len(disp) == len(p3) and (disp["series_id"].values == p3["series_id"].values).all()
+    report = {}
+    for sid in disp["series_id"].unique():
+        fin = pd.read_csv(out / f"{sid}.csv")
+        A, B = read(DEV / "passA", sid), read(DEV / "passB", mapping.get(sid, sid))
+        zA, zB = np.log(A["value_uL_kg_h"].to_numpy() + C_LOG), np.log(B["value_uL_kg_h"].to_numpy() + C_LOG)
+        tol = max(0.05 * max(np.ptp(zA), np.ptp(zB)), 0.05)
+        added, n_drop, n_res = [], 0, 0
+        for k in np.flatnonzero(disp["series_id"].values == sid):
+            d, q = disp.iloc[k], p3.iloc[k]
+            if str(q["vertex_present"]).strip().lower() != "yes":
+                n_drop += 1
+                continue
+            z3, t3 = np.log(float(q["value_uL_kg_h"]) + C_LOG), float(q["t_d"])
+            if d["reason"] == "outside_tolerance":
+                ia = int(np.argmin(np.abs(A["t_d"].to_numpy() - d["t_d_A"])))
+                ib = int(np.argmin(np.abs(B["t_d"].to_numpy() - d["t_d_B"])))
+                j = int(np.argmin(np.abs(fin["t_d"].to_numpy() - 0.5 * (d["t_d_A"] + d["t_d_B"]))))
+                trio = [zA[ia], zB[ib], z3]
+                zc = min(trio[:2], key=lambda z: abs(z - z3))
+                fin.loc[j, "y_uL_kg_h"] = np.exp(0.5 * (zc + z3)) - C_LOG
+                fin.loc[j, "sd_dig_log"] = max(0.5 * (max(trio) - min(trio)), 0.01)
+                fin.loc[j, "flag"] = "pass3_resolved" if abs(zc - z3) <= tol else "pass3_outside_tolerance"
+                n_res += 1
+            else:
+                if d["reason"] == "unmatched_in_A":
+                    i = int(np.argmin(np.abs(A["t_d"].to_numpy() - d["t_d_A"]))); zo, to, src = zA[i], A["t_d"][i], "A"
+                else:
+                    i = int(np.argmin(np.abs(B["t_d"].to_numpy() - d["t_d_B"]))); zo, to, src = zB[i], B["t_d"][i], "B"
+                added.append({"t3": t3, "z3": z3, "zo": zo, "to": to, "src": src})
+        # combine pass-A-only and pass-B-only readings that pass 3 places at the same vertex
+        rows, used = [], set()
+        for i, a in enumerate(added):
+            if i in used:
+                continue
+            grp = [a] + [b for j, b in enumerate(added) if j > i and j not in used and b["src"] != a["src"]
+                         and abs(b["t3"] - a["t3"]) <= MATCH_D]
+            used |= {i} | {j for j, b in enumerate(added) if any(b is g for g in grp[1:])}
+            z3 = a["z3"]
+            if len(grp) == 1:
+                z = 0.5 * (a["zo"] + z3); sd = max(0.5 * abs(a["zo"] - z3), 0.01)
+                ok = abs(a["zo"] - z3) <= tol; t = 0.5 * (a["to"] + a["t3"])
+            else:
+                trio = [g["zo"] for g in grp] + [z3]
+                zc = min(trio[:-1], key=lambda zz: abs(zz - z3))
+                z = 0.5 * (zc + z3); sd = max(0.5 * (max(trio) - min(trio)), 0.01)
+                ok = abs(zc - z3) <= tol; t = a["t3"]
+            rows.append({"series_id": sid, "t_d": t, "y_uL_kg_h": np.exp(z) - C_LOG, "sd_dig_log": sd,
+                         "flag": ("pass3_added" if ok else "pass3_outside_tolerance") + ("_merged_AB" if len(grp) > 1 else ""),
+                         "occluded": ""})
+        fin = pd.concat([fin, pd.DataFrame(rows)], ignore_index=True).sort_values("t_d").reset_index(drop=True)
+        fin.loc[fin["flag"] == "outside_tolerance_pending_pass3", "flag"] = "pass3_missing"
+        fin.to_csv(out / f"{sid}.csv", index=False)
+        report[sid] = {"n_final": len(fin), "added": len(rows), "resolved": n_res, "dropped_absent": n_drop,
+                       "flags": fin["flag"].value_counts().to_dict(),
+                       "min_gap_d": float(np.min(np.diff(fin["t_d"].to_numpy()))) if len(fin) > 1 else None}
+    ag = json.loads((out / "agreement.json").read_text())
+    ag["pass3"] = report
+    (out / "agreement.json").write_text(json.dumps(ag, indent=1))
+    return report

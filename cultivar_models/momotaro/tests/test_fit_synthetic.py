@@ -24,8 +24,8 @@ def make(truth, rng, noise=0.15):
     for s in series:
         y = FT.predict_series(p, s, FT.Spec())
         z = np.log(y + 0.1) + rng.normal(0, noise, y.size)
-        s["y"] = np.clip(np.exp(z) - 0.1, 0, None)
-        s["z"] = np.log(s["y"] + 0.1)
+        s["z"] = z
+        s["y"] = np.exp(z) - 0.1
         s["sd_dig"] = np.full(y.size, 0.02)
     return D.add_weights(series), p
 

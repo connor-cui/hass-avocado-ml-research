@@ -1,0 +1,177 @@
+{
+ "mapping_B_for_A": {
+  "A1-F2-T2": "A1-F2-T5",
+  "A1-F2-T4": "A1-F2-T2",
+  "A1-F2-T5": "A1-F2-T4"
+ },
+ "series": {
+  "A1-F2-T1": {
+   "n_A": 20,
+   "n_B": 21,
+   "matched": 19,
+   "unmatched_A": 1,
+   "unmatched_B": 2,
+   "outside_tol": 0,
+   "tol_log": 0.14904341254609207,
+   "median_diff_pct_range": 0.31780880499978853,
+   "max_diff_pct_range": 2.5924509374442417,
+   "unit_A": "\u00b5g kg-1 h-1",
+   "unit_B": "ug kg-1 h-1 (printed: mu-g.kg-1.h-1)"
+  },
+  "A1-F2-T2": {
+   "n_A": 20,
+   "n_B": 21,
+   "matched": 19,
+   "unmatched_A": 1,
+   "unmatched_B": 2,
+   "outside_tol": 3,
+   "tol_log": 0.19013272341863904,
+   "median_diff_pct_range": 0.2180725765903616,
+   "max_diff_pct_range": 16.460565535799116,
+   "unit_A": "\u00b5g kg-1 h-1",
+   "unit_B": "ug kg-1 h-1 (printed: mu-g.kg-1.h-1)"
+  },
+  "A1-F2-T3": {
+   "n_A": 17,
+   "n_B": 21,
+   "matched": 17,
+   "unmatched_A": 0,
+   "unmatched_B": 4,
+   "outside_tol": 1,
+   "tol_log": 0.17945295594158628,
+   "median_diff_pct_range": 0.1278096530323867,
+   "max_diff_pct_range": 6.659597754084983,
+   "unit_A": "\u00b5g kg-1 h-1",
+   "unit_B": "ug kg-1 h-1 (printed: mu-g.kg-1.h-1)"
+  },
+  "A1-F2-T4": {
+   "n_A": 19,
+   "n_B": 21,
+   "matched": 17,
+   "unmatched_A": 2,
+   "unmatched_B": 4,
+   "outside_tol": 2,
+   "tol_log": 0.1980886913205669,
+   "median_diff_pct_range": 0.03360269251926272,
+   "max_diff_pct_range": 11.446244716733164,
+   "unit_A": "\u00b5g kg-1 h-1",
+   "unit_B": "ug kg-1 h-1 (printed: mu-g.kg-1.h-1)"
+  },
+  "A1-F2-T5": {
+   "n_A": 15,
+   "n_B": 21,
+   "matched": 15,
+   "unmatched_A": 0,
+   "unmatched_B": 6,
+   "outside_tol": 1,
+   "tol_log": 0.21235328246198823,
+   "median_diff_pct_range": 0.21903105415803215,
+   "max_diff_pct_range": 8.99760641594678,
+   "unit_A": "\u00b5g kg-1 h-1",
+   "unit_B": "ug kg-1 h-1 (printed: mu-g.kg-1.h-1)"
+  },
+  "A3-F2-15C": {
+   "n_A": 19,
+   "n_B": 19,
+   "matched": 19,
+   "unmatched_A": 0,
+   "unmatched_B": 0,
+   "outside_tol": 0,
+   "tol_log": 0.1903997467502049,
+   "median_diff_pct_range": 0.011658397141828522,
+   "max_diff_pct_range": 0.04518591157416245,
+   "unit_A": "\u00b5L kgFW-1 h-1",
+   "unit_B": "uL/(kg FW h) (printed: mu-l/(kgFW.h))"
+  },
+  "A3-F2-20C": {
+   "n_A": 15,
+   "n_B": 15,
+   "matched": 15,
+   "unmatched_A": 0,
+   "unmatched_B": 0,
+   "outside_tol": 0,
+   "tol_log": 0.20149919015308557,
+   "median_diff_pct_range": 0.018326437695176185,
+   "max_diff_pct_range": 1.2106789146984716,
+   "unit_A": "\u00b5L kgFW-1 h-1",
+   "unit_B": "uL/(kg FW h) (printed: mu-l/(kgFW.h))"
+  },
+  "A3-F2-25C": {
+   "n_A": 15,
+   "n_B": 15,
+   "matched": 15,
+   "unmatched_A": 0,
+   "unmatched_B": 0,
+   "outside_tol": 0,
+   "tol_log": 0.19327800655089025,
+   "median_diff_pct_range": 0.02106348775096546,
+   "max_diff_pct_range": 0.2574098064941483,
+   "unit_A": "\u00b5L kgFW-1 h-1",
+   "unit_B": "uL/(kg FW h) (printed: mu-l/(kgFW.h))"
+  }
+ },
+ "pass3": {
+  "A1-F2-T1": {
+   "n_final": 22,
+   "added": 3,
+   "resolved": 0,
+   "dropped_absent": 0,
+   "flags": {
+    "within_tolerance": 19,
+    "pass3_added": 3
+   },
+   "min_gap_d": 0.3200000000000003
+  },
+  "A1-F2-T2": {
+   "n_final": 22,
+   "added": 3,
+   "resolved": 3,
+   "dropped_absent": 0,
+   "flags": {
+    "within_tolerance": 16,
+    "pass3_resolved": 3,
+    "pass3_added": 2,
+    "pass3_outside_tolerance": 1
+   },
+   "min_gap_d": 0.3250000000000002
+  },
+  "A1-F2-T3": {
+   "n_final": 21,
+   "added": 4,
+   "resolved": 1,
+   "dropped_absent": 0,
+   "flags": {
+    "within_tolerance": 16,
+    "pass3_added": 4,
+    "pass3_resolved": 1
+   },
+   "min_gap_d": 0.35499999999999954
+  },
+  "A1-F2-T4": {
+   "n_final": 22,
+   "added": 5,
+   "resolved": 2,
+   "dropped_absent": 0,
+   "flags": {
+    "within_tolerance": 15,
+    "pass3_resolved": 2,
+    "pass3_added": 2,
+    "pass3_outside_tolerance": 2,
+    "pass3_added_merged_AB": 1
+   },
+   "min_gap_d": 0.3150000000000004
+  },
+  "A1-F2-T5": {
+   "n_final": 18,
+   "added": 3,
+   "resolved": 1,
+   "dropped_absent": 3,
+   "flags": {
+    "within_tolerance": 14,
+    "pass3_added": 3,
+    "pass3_resolved": 1
+   },
+   "min_gap_d": 0.3150000000000004
+  }
+ }
+}

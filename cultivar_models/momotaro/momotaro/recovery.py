@@ -31,9 +31,11 @@ def simulate(series, params, spec, ea_true, rng):
     pred = FT.predict_all(p, series, spec)
     out = copy.deepcopy(series)
     for s in out:
+        # noise is added on the log(y + 0.1) scale the likelihood uses, and z is kept as drawn: clipping y at 0
+        # (as a first draft did) distorts near-zero lag-phase points, which carry the temperature information
         z = np.log(pred[s["id"]] + C_LOG) + rng.normal(0, np.sqrt(sig ** 2 + s["sd_dig"] ** 2))
-        s["y"] = np.clip(np.exp(z) - C_LOG, 0, None)
-        s["z"] = np.log(s["y"] + C_LOG)
+        s["z"] = z
+        s["y"] = np.exp(z) - C_LOG          # may be slightly negative; only z enters the likelihood
     return out
 
 

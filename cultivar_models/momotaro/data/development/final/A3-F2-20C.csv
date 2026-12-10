@@ -1,0 +1,16 @@
+series_id,t_d,y_uL_kg_h,sd_dig_log,flag,occluded
+A3-F2-20C,-0.005,0.0009950493836207996,0.01,within_tolerance,1|True
+A3-F2-20C,1.005,0.002469507659595971,0.024395082084715858,within_tolerance,1|True
+A3-F2-20C,2.0,1.5234999230058497,0.01,within_tolerance,0|False
+A3-F2-20C,3.0,2.4024959540426836,0.01,within_tolerance,1|True
+A3-F2-20C,4.0,2.7854999566799514,0.01,within_tolerance,0|False
+A3-F2-20C,5.0,3.90849922040656,0.01,within_tolerance,0|False
+A3-F2-20C,6.0,4.566497830279149,0.01,within_tolerance,1|True
+A3-F2-20C,6.995,5.527499800088846,0.01,within_tolerance,0|False
+A3-F2-20C,7.995,4.019499241412722,0.01,within_tolerance,0|False
+A3-F2-20C,9.004999999999999,3.411,0.01,within_tolerance,1|False
+A3-F2-20C,10.0,2.607999815361884,0.01,within_tolerance,0|False
+A3-F2-20C,11.0,2.0684999423564667,0.01,within_tolerance,0|False
+A3-F2-20C,12.0,1.5644999249023712,0.01,within_tolerance,0|False
+A3-F2-20C,13.0,1.0769983007634292,0.01,within_tolerance,0|False
+A3-F2-20C,13.995000000000001,1.014,0.01,within_tolerance,0|False

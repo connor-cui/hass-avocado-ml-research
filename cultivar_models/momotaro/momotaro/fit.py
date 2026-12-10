@@ -269,17 +269,39 @@ def optimise(series, spec, starts, workers=1):
     return res[int(vals.argmin())], vals
 
 
-def fit(series, spec=Spec(), n_starts=N_STARTS, seed=SEED, centre=None, workers=1):
+VERIFY_TOL = 1e-4
+
+
+def verify(x, fx, series, spec):
+    """Derivative-free convergence check (decided 2026-12-10 on synthetic data, before any Momotaro fit): a Powell
+    search from the solution. Converged if it cannot lower the objective by more than VERIFY_TOL; any improvement is
+    kept. A gradient test is not used: when a batch's f0 lies at the take-off threshold f*(T) the objective has a
+    near-kink (lag time diverges as the gap goes to 0), where finite-difference gradients stay large at a true
+    optimum (synthetic replicate: Powell and L-BFGS-B agreed to 1e-5 while max|grad| was 1.3)."""
+    names, free, fixed = layout(series, spec)
+    bnds = [bounds_for(n) for n in free]
+    pol = minimize(objective, x, args=(series, spec), method="Powell", bounds=bnds,
+                   options={"maxiter": 20000, "xtol": 1e-8, "ftol": 1e-12})
+    gain = fx - float(pol.fun)
+    if pol.fun < fx:
+        x, fx = pol.x, float(pol.fun)
+    return x, fx, bool(np.isfinite(fx) and fx < PENALTY and gain <= VERIFY_TOL), gain
+
+
+def fit(series, spec=Spec(), n_starts=N_STARTS, seed=SEED, centre=None, workers=1, check=True):
     starts = start_points(series, spec, n_starts, seed, centre)
     best, vals = optimise(series, spec, starts, workers)
     names, free, fixed = layout(series, spec)
-    p = unpack(best["x"], series, spec)
+    x, fx, success, gain = best["x"], float(best["fun"]), None, None
+    if check:
+        x, fx, success, gain = verify(x, fx, series, spec)
+    p = unpack(x, series, spec)
     at_bound = {}
-    for n, v in zip(free, best["x"]):
+    for n, v in zip(free, x):
         lo, hi = bounds_for(n)
         tol = 1.0 if n == "ea" else 0.01 * (hi - lo)        # protocol: 1 % of range; 1 kJ/mol for Ea
         at_bound[n] = bool(v - lo <= tol or hi - v <= tol)
-    return {"x": best["x"], "free": free, "params": p, "objective": float(best["fun"]), "success": best["success"],
+    return {"x": x, "free": free, "params": p, "objective": fx, "success": success, "verify_gain": gain,
             "message": best["message"], "start_objectives": vals,
             "starts_reaching_best": int(np.sum(vals - vals.min() < 1e-4)), "at_bound": at_bound,
             "weights": {s["id"]: s["v"] for s in series}}
@@ -342,7 +364,7 @@ def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, se
     def prof(v):
         spv = Spec(**{**sp0.__dict__, "fixed": {**sp0.fixed, name: v}})
         centre = {k: val for k, val in res_free["params"].items() if k != name}
-        r = fit(series, spv, n_starts=1, seed=seed, centre=centre)
+        r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
         return r["objective"] - fmin
 
     def side(edge):
