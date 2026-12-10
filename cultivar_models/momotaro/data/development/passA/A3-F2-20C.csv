@@ -1,0 +1,21 @@
+# Pass A (AI-digitised, Claude), 2026-12-10. Source: Suga et al. 2014, Food Preserv. Sci. 40:279, doi:10.5891/jafps.40.279.
+# FIGURE NUMBER: the rules name Fig. 2 (ethylene production rate vs storage days). In the PDF that plot is printed as Fig. 3 (Fig. 2 is a*/b* vs a*). Digitised the ethylene-vs-days plot (Fig. 3); series IDs kept as in the rules.
+# Viewing: PDF page 3 rendered to PNG by the Windows.Data.Pdf viewer API (no decryption); crop 2625x2356 px. Points = marker centres (Hough circles; diamond template match).
+# Axis calibration (linear): x ticks 0,5,10,15,20 d at px 536.5,1026,1515,2005,2494 -> t = (px-536.5)/97.88; y ticks 0..6 at px 2033,1721,1408.5,1097,785,472.5,160.5 -> v = -0.003204*py + 6.5145 (resid <0.002).
+# Printed unit: ul/(kgFW.h) (axis label with micro-litre symbol, prefix micro). Already uL kg-1 h-1, no conversion. Legend: open circle 15 C, filled circle 20 C, open diamond 25 C. Means of fruit; error bars S.D. (not digitised).
+series_id,point,t_d,value_printed,unit_printed,value_uL_kg_h,occluded,note
+A3-F2-20C,1,0.00,0.002,µL kgFW-1 h-1,0.002,1,partly covered by 25 C diamond
+A3-F2-20C,2,1.00,0.005,µL kgFW-1 h-1,0.005,1,partly covered by 25 C diamond
+A3-F2-20C,3,2.00,1.524,µL kgFW-1 h-1,1.524,0,
+A3-F2-20C,4,3.00,2.398,µL kgFW-1 h-1,2.398,1,overlaps 25 C diamond
+A3-F2-20C,5,4.00,2.786,µL kgFW-1 h-1,2.786,0,
+A3-F2-20C,6,5.00,3.911,µL kgFW-1 h-1,3.911,0,
+A3-F2-20C,7,6.00,4.571,µL kgFW-1 h-1,4.571,1,overlaps 25 C diamond
+A3-F2-20C,8,7.00,5.529,µL kgFW-1 h-1,5.529,0,
+A3-F2-20C,9,8.00,4.017,µL kgFW-1 h-1,4.017,0,
+A3-F2-20C,10,9.00,3.411,µL kgFW-1 h-1,3.411,1,overlaps 15 C circle
+A3-F2-20C,11,10.00,2.607,µL kgFW-1 h-1,2.607,0,
+A3-F2-20C,12,11.00,2.068,µL kgFW-1 h-1,2.068,0,
+A3-F2-20C,13,12.00,1.565,µL kgFW-1 h-1,1.565,0,
+A3-F2-20C,14,13.00,1.075,µL kgFW-1 h-1,1.075,0,
+A3-F2-20C,15,14.00,1.014,µL kgFW-1 h-1,1.014,0,

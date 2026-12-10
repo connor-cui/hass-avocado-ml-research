@@ -1,0 +1,24 @@
+# Pass A (AI-digitised, Claude), 2026-12-10. Source: Nakamura et al. 2010, Food Preserv. Sci. 36:67, doi:10.5891/jafps.36.67, Fig. 2 (individual fruit, 25 C, n=5).
+# Viewing: PDF page 3 rendered to PNG by the Windows.Data.Pdf viewer API (no decryption); Fig. 2 crop 3038x2176 px. Points = line vertices (no markers), located by fitting straight segments to trace pixels.
+# Axis calibration (linear, both axes): x ticks 0,10,20,30 d at px 625.5,1390,2153.5,2917.5 -> t = (px-625.7)/76.395; y ticks 0,2,4,6,8,10 at px 1801.5,1468.5,1143.5,809.5,484.5,151.5 -> v = (1800.5-py)/164.8 (resid <=2.4 px).
+# Printed unit: ug kg-1 h-1 (axis label '(ug.kg-1.h-1)', prefix micro, mass basis; text also ug). Converted x 24.46536/28.05 = 0.87221 (25 C, 101325 Pa).
+# Trace identity: T1 long-dash black, T2 thick solid black, T3 solid light grey, T4 thin solid black, T5 dotted dark grey. Day-0 order: T1 and T2 tie at ~0.10 (T1 rises at ~0.9 d, T2 falls); T3 ~0.02 above T4 on the axis; T5 hidden at the axis before ~3 d (ranked last).
+# Methods say daily to 16 d then 20 and 26 d; the plotted last vertex is at 27.0 d (recorded as plotted). Collinear vertices are undetectable and are not invented.
+series_id,point,t_d,value_printed,unit_printed,value_uL_kg_h,occluded,note
+A1-F2-T3,1,0.00,0.020,µg kg-1 h-1,0.017,1,near-zero region; overlaps other traces and the x axis
+A1-F2-T3,2,0.93,0.031,µg kg-1 h-1,0.027,1,near-zero region; overlaps other traces and the x axis
+A1-F2-T3,3,2.95,0.186,µg kg-1 h-1,0.162,0,
+A1-F2-T3,4,4.00,0.227,µg kg-1 h-1,0.198,0,
+A1-F2-T3,5,5.36,0.846,µg kg-1 h-1,0.738,0,
+A1-F2-T3,6,5.96,1.452,µg kg-1 h-1,1.266,0,
+A1-F2-T3,7,6.30,1.991,µg kg-1 h-1,1.737,0,
+A1-F2-T3,8,7.86,3.474,µg kg-1 h-1,3.030,0,
+A1-F2-T3,9,8.94,4.042,µg kg-1 h-1,3.525,0,
+A1-F2-T3,10,10.11,3.787,µg kg-1 h-1,3.303,0,
+A1-F2-T3,11,11.15,3.454,µg kg-1 h-1,3.013,0,
+A1-F2-T3,12,11.92,3.088,µg kg-1 h-1,2.693,0,
+A1-F2-T3,13,12.85,1.949,µg kg-1 h-1,1.700,0,
+A1-F2-T3,14,13.80,1.478,µg kg-1 h-1,1.289,0,
+A1-F2-T3,15,15.95,0.981,µg kg-1 h-1,0.856,0,
+A1-F2-T3,16,20.00,0.386,µg kg-1 h-1,0.337,0,
+A1-F2-T3,17,27.00,0.342,µg kg-1 h-1,0.298,0,

@@ -1,0 +1,27 @@
+# Pass B (independent). Source: Nakamura et al. 2010 Food Preserv. Sci. 36:67, Fig. 2 (page 3), viewed as rendered page (pdf.js in built-in browser), no extraction/decryption.
+# Calibration (8x render, same frame as all values): x linear, ticks 0 d@px30, 10 d@px515, 20 d@px1000, 30 d@px1485; y linear, ticks 0@px1076, 2@px864, 4@px658, 6@px446, 8@px240, 10@px28 (least-squares 104.63 px/unit).
+# Unit printed: ug.kg-1.h-1 (prefix mu, mass basis; read at 16x). Converted to uL C2H4 kg-1 h-1 at 25 C, 101325 Pa, M=28.05: factor 0.87221.
+# Vertices are line kinks (no markers); t read from kink position (lines-intersection fits), so t is not forced to integer days. 'collinear' = schedule point with no visible kink, value on the straight segment.
+# Trace order at day 0: T1 long-dash black 0.095 and T2 thin black (hidden inside T1 band) are tied; tie broken by first deviation (T2 drops below) -> T1 dashed, T2 thin. T3 grey solid, T4 grey dotted, T5 thick black all ~0 at day 0; first rise: T3 (~day 1), then T4 (~day 3) above T5.
+series_id,point,t_d,value_printed,unit_printed,value_uL_kg_h,occluded,note
+A1-F2-T3,1,0.00,0.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.000,TRUE,"grey solid; clipped at axis, top edge only"
+A1-F2-T3,2,1.00,0.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.000,TRUE,start of rise; partly under black traces
+A1-F2-T3,3,2.00,0.105,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.092,FALSE,collinear: no visible kink; value on straight segment
+A1-F2-T3,4,2.95,0.190,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.166,FALSE,
+A1-F2-T3,5,4.05,0.238,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.208,FALSE,
+A1-F2-T3,6,4.88,0.630,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.549,FALSE,collinear: no visible kink; value on straight segment
+A1-F2-T3,7,5.38,0.860,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.750,FALSE,partly overlapped by black traces
+A1-F2-T3,8,5.93,1.400,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),1.221,FALSE,
+A1-F2-T3,9,6.30,2.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),1.744,FALSE,line intersection
+A1-F2-T3,10,7.12,2.780,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),2.425,FALSE,collinear: no visible kink; value on straight segment
+A1-F2-T3,11,7.99,3.570,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),3.114,FALSE,
+A1-F2-T3,12,8.93,4.036,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),3.520,FALSE,peak
+A1-F2-T3,13,10.09,3.796,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),3.311,FALSE,
+A1-F2-T3,14,11.18,3.442,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),3.002,FALSE,
+A1-F2-T3,15,11.92,3.094,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),2.699,FALSE,
+A1-F2-T3,16,12.82,1.982,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),1.729,FALSE,
+A1-F2-T3,17,13.78,1.484,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),1.294,FALSE,
+A1-F2-T3,18,14.91,1.222,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),1.066,FALSE,
+A1-F2-T3,19,15.95,0.981,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.856,FALSE,
+A1-F2-T3,20,20.03,0.384,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.335,FALSE,
+A1-F2-T3,21,27.00,0.340,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.297,FALSE,end

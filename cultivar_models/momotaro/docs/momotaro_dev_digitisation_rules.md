@@ -28,3 +28,20 @@ in the built-in browser's PDF viewer, using zoom) instead.
 
 Comparison (main session, after both passes): tolerance as protocol section 5; points outside go to a third pass;
 final = mean of the passes on log(y + 0.1), sd_dig = half the difference (floor 0.01).
+
+## Addendum 2026-12-10 (after passes A and B, before pass 3; AI-written)
+
+- **A1 trace numbering.** The two passes numbered the five traces differently (the day-0 ordering rule is
+  ambiguous when traces overlap near zero). Identity was fixed by agreement of whole traces, not by results: each
+  pass-A trace has one pass-B partner with median |log difference| <= 0.009 (all other pairs >= 0.2): A:T2 = B:T5,
+  A:T4 = B:T2, A:T5 = B:T4, T1 and T3 the same. Pass A's numbering is kept.
+- **Why A1 has many disputes.** A1 is drawn as lines without markers. Pass A placed points only at visible kinks,
+  while pass B read every measurement day, so many disputes are "vertex on one pass only", not value disagreements.
+- **Pass 3 resolution rule** (set before pass 3 reports):
+  - *Unmatched point, pass 3 finds a vertex:* final = log(y + 0.1) mean of pass 3 and the pass that had the point;
+    sd_dig = half their difference (floor 0.01); flag `pass3_added`.
+  - *Unmatched point, pass 3 finds no vertex:* the point is dropped.
+  - *Matched point outside tolerance:* final = log mean of pass 3 and whichever original pass is closer to pass 3;
+    sd_dig = half the range of all three readings (floor 0.01); flag `pass3_resolved`.
+  - *Still disagreeing:* a point where pass 3 and the closer pass still differ by more than the tolerance is kept,
+    flagged `pass3_outside_tolerance`.

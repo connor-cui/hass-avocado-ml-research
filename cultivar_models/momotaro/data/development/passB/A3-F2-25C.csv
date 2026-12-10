@@ -1,0 +1,19 @@
+# Pass B (independent). Source: Suga et al. 2014 Food Preserv. Sci. 40:279. NOTE: in this paper Fig. 2 is a*/b* vs a*; ethylene production rate vs storage days is printed as Fig. 3 (page 3). Fig. 3 digitised here under the requested series IDs.
+# Calibration (8x render, same frame as all values): x linear, ticks 0 d@px30.5, 5@px341, 10@px652, 15@px962.5, 20@px1273; y linear, ticks 0@px1242.5, 1@px1045, 2@px846, 3@px648.5, 4@px451, 5@px252, 6@px54.5 (least-squares 198.10 px/unit).
+# Unit printed: uL/(kg FW.h) (printed 'mu-script-l/(kgFW.h)', prefix mu read at 12x); no conversion needed. Legend: open circle 15 C, filled circle 20 C, open diamond 25 C. Marker centres by circle/diamond template match; error bars (S.D.) ignored.
+series_id,point,t_d,value_printed,unit_printed,value_uL_kg_h,occluded,note
+A3-F2-25C,1,-0.01,0.000,uL/(kg FW h) (printed: mu-l/(kgFW.h)),0.000,FALSE,open diamond; at 0 (on top at day 0)
+A3-F2-25C,2,0.99,0.000,uL/(kg FW h) (printed: mu-l/(kgFW.h)),0.000,TRUE,at 0; overlaps open circle
+A3-F2-25C,3,2.00,1.211,uL/(kg FW h) (printed: mu-l/(kgFW.h)),1.211,FALSE,
+A3-F2-25C,4,3.00,2.291,uL/(kg FW h) (printed: mu-l/(kgFW.h)),2.291,FALSE,
+A3-F2-25C,5,4.00,3.952,uL/(kg FW h) (printed: mu-l/(kgFW.h)),3.952,FALSE,
+A3-F2-25C,6,5.00,3.583,uL/(kg FW h) (printed: mu-l/(kgFW.h)),3.583,FALSE,
+A3-F2-25C,7,6.00,4.673,uL/(kg FW h) (printed: mu-l/(kgFW.h)),4.673,FALSE,
+A3-F2-25C,8,6.99,3.583,uL/(kg FW h) (printed: mu-l/(kgFW.h)),3.583,FALSE,
+A3-F2-25C,9,7.99,2.220,uL/(kg FW h) (printed: mu-l/(kgFW.h)),2.220,FALSE,
+A3-F2-25C,10,9.01,2.175,uL/(kg FW h) (printed: mu-l/(kgFW.h)),2.175,FALSE,
+A3-F2-25C,11,10.00,1.715,uL/(kg FW h) (printed: mu-l/(kgFW.h)),1.715,FALSE,
+A3-F2-25C,12,11.00,1.402,uL/(kg FW h) (printed: mu-l/(kgFW.h)),1.402,FALSE,
+A3-F2-25C,13,12.00,1.211,uL/(kg FW h) (printed: mu-l/(kgFW.h)),1.211,FALSE,
+A3-F2-25C,14,13.00,0.852,uL/(kg FW h) (printed: mu-l/(kgFW.h)),0.852,FALSE,
+A3-F2-25C,15,13.99,0.822,uL/(kg FW h) (printed: mu-l/(kgFW.h)),0.822,FALSE,

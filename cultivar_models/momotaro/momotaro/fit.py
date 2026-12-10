@@ -281,7 +281,8 @@ def fit(series, spec=Spec(), n_starts=N_STARTS, seed=SEED, centre=None, workers=
         at_bound[n] = bool(v - lo <= tol or hi - v <= tol)
     return {"x": best["x"], "free": free, "params": p, "objective": float(best["fun"]), "success": best["success"],
             "message": best["message"], "start_objectives": vals,
-            "starts_reaching_best": int(np.sum(vals - vals.min() < 1e-4)), "at_bound": at_bound}
+            "starts_reaching_best": int(np.sum(vals - vals.min() < 1e-4)), "at_bound": at_bound,
+            "weights": {s["id"]: s["v"] for s in series}}
 
 
 def numeric_hessian(fun, x, h=None):

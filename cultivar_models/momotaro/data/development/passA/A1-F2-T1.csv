@@ -1,0 +1,27 @@
+# Pass A (AI-digitised, Claude), 2026-12-10. Source: Nakamura et al. 2010, Food Preserv. Sci. 36:67, doi:10.5891/jafps.36.67, Fig. 2 (individual fruit, 25 C, n=5).
+# Viewing: PDF page 3 rendered to PNG by the Windows.Data.Pdf viewer API (no decryption); Fig. 2 crop 3038x2176 px. Points = line vertices (no markers), located by fitting straight segments to trace pixels.
+# Axis calibration (linear, both axes): x ticks 0,10,20,30 d at px 625.5,1390,2153.5,2917.5 -> t = (px-625.7)/76.395; y ticks 0,2,4,6,8,10 at px 1801.5,1468.5,1143.5,809.5,484.5,151.5 -> v = (1800.5-py)/164.8 (resid <=2.4 px).
+# Printed unit: ug kg-1 h-1 (axis label '(ug.kg-1.h-1)', prefix micro, mass basis; text also ug). Converted x 24.46536/28.05 = 0.87221 (25 C, 101325 Pa).
+# Trace identity: T1 long-dash black, T2 thick solid black, T3 solid light grey, T4 thin solid black, T5 dotted dark grey. Day-0 order: T1 and T2 tie at ~0.10 (T1 rises at ~0.9 d, T2 falls); T3 ~0.02 above T4 on the axis; T5 hidden at the axis before ~3 d (ranked last).
+# Methods say daily to 16 d then 20 and 26 d; the plotted last vertex is at 27.0 d (recorded as plotted). Collinear vertices are undetectable and are not invented.
+series_id,point,t_d,value_printed,unit_printed,value_uL_kg_h,occluded,note
+A1-F2-T1,1,0.00,0.100,µg kg-1 h-1,0.087,1,day-0 point; overlaps T2 at ~0.10
+A1-F2-T1,2,0.86,0.095,µg kg-1 h-1,0.083,1,end of flat start; overlaps T2
+A1-F2-T1,3,1.69,0.287,µg kg-1 h-1,0.250,1,vertex in dash gap; intersection of adjacent dash lines
+A1-F2-T1,4,2.95,0.748,µg kg-1 h-1,0.652,0,
+A1-F2-T1,5,3.95,1.497,µg kg-1 h-1,1.306,0,
+A1-F2-T1,6,4.83,1.684,µg kg-1 h-1,1.469,0,
+A1-F2-T1,7,5.97,2.717,µg kg-1 h-1,2.370,0,
+A1-F2-T1,8,6.30,3.262,µg kg-1 h-1,2.845,0,vertex in dash gap
+A1-F2-T1,9,7.14,3.981,µg kg-1 h-1,3.472,0,peak
+A1-F2-T1,10,7.88,2.995,µg kg-1 h-1,2.612,1,vertex in dash gap; crossed by T4
+A1-F2-T1,11,8.95,2.490,µg kg-1 h-1,2.172,0,
+A1-F2-T1,12,10.10,2.255,µg kg-1 h-1,1.967,0,
+A1-F2-T1,13,11.20,2.086,µg kg-1 h-1,1.819,0,
+A1-F2-T1,14,12.00,1.667,µg kg-1 h-1,1.454,0,
+A1-F2-T1,15,12.88,1.768,µg kg-1 h-1,1.542,0,
+A1-F2-T1,16,13.83,1.627,µg kg-1 h-1,1.419,0,vertex in dash gap
+A1-F2-T1,17,14.89,1.462,µg kg-1 h-1,1.275,0,
+A1-F2-T1,18,15.95,1.280,µg kg-1 h-1,1.116,0,overlaps T2 nearby
+A1-F2-T1,19,20.00,0.556,µg kg-1 h-1,0.485,1,overlaps T2
+A1-F2-T1,20,27.00,0.233,µg kg-1 h-1,0.203,0,

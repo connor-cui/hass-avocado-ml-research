@@ -1,0 +1,27 @@
+# Pass B (independent). Source: Nakamura et al. 2010 Food Preserv. Sci. 36:67, Fig. 2 (page 3), viewed as rendered page (pdf.js in built-in browser), no extraction/decryption.
+# Calibration (8x render, same frame as all values): x linear, ticks 0 d@px30, 10 d@px515, 20 d@px1000, 30 d@px1485; y linear, ticks 0@px1076, 2@px864, 4@px658, 6@px446, 8@px240, 10@px28 (least-squares 104.63 px/unit).
+# Unit printed: ug.kg-1.h-1 (prefix mu, mass basis; read at 16x). Converted to uL C2H4 kg-1 h-1 at 25 C, 101325 Pa, M=28.05: factor 0.87221.
+# Vertices are line kinks (no markers); t read from kink position (lines-intersection fits), so t is not forced to integer days. 'collinear' = schedule point with no visible kink, value on the straight segment.
+# Trace order at day 0: T1 long-dash black 0.095 and T2 thin black (hidden inside T1 band) are tied; tie broken by first deviation (T2 drops below) -> T1 dashed, T2 thin. T3 grey solid, T4 grey dotted, T5 thick black all ~0 at day 0; first rise: T3 (~day 1), then T4 (~day 3) above T5.
+series_id,point,t_d,value_printed,unit_printed,value_uL_kg_h,occluded,note
+A1-F2-T4,1,0.00,0.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.000,TRUE,grey dotted; hidden at axis
+A1-F2-T4,2,1.00,0.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.000,TRUE,hidden
+A1-F2-T4,3,2.00,0.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.000,TRUE,hidden
+A1-F2-T4,4,2.97,0.090,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.078,TRUE,rise hidden; first dash 3.0-3.4 at 0.093
+A1-F2-T4,5,3.96,0.066,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.058,FALSE,"between dash centroids (3.19:0.093, 4.46:0.049); vertex not visible"
+A1-F2-T4,6,4.88,0.063,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.055,FALSE,between dashes; vertex not visible
+A1-F2-T4,7,5.32,0.078,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.068,FALSE,between dashes; vertex not visible
+A1-F2-T4,8,5.98,0.100,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.087,FALSE,flat dash ends ~5.85; kink in gap
+A1-F2-T4,9,6.28,0.250,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.218,FALSE,interpolated in dash gap
+A1-F2-T4,10,7.12,0.680,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.593,FALSE,interpolated between dashes
+A1-F2-T4,11,7.88,1.200,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),1.047,FALSE,kink between dashes (line intersection suggests ~7.6)
+A1-F2-T4,12,8.94,2.400,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),2.093,FALSE,from dash centroids
+A1-F2-T4,13,10.10,3.990,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),3.480,FALSE,from dash centroids
+A1-F2-T4,14,11.18,5.530,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),4.823,FALSE,corner dash
+A1-F2-T4,15,11.93,5.620,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),4.902,FALSE,kink in gap
+A1-F2-T4,16,12.86,7.900,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),6.890,FALSE,apex in dash gap; line intersection (top dash centroids 7.63/7.56)
+A1-F2-T4,17,13.85,6.790,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),5.922,FALSE,line intersection
+A1-F2-T4,18,14.88,3.750,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),3.271,FALSE,line intersection
+A1-F2-T4,19,15.95,2.910,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),2.538,FALSE,
+A1-F2-T4,20,20.00,1.000,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.872,FALSE,
+A1-F2-T4,21,27.00,1.130,ug kg-1 h-1 (printed: mu-g.kg-1.h-1),0.986,FALSE,end
