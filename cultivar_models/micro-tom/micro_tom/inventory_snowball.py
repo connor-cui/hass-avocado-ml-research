@@ -5,7 +5,8 @@ Forward: papers citing each seed (Europe PMC /citations by PMID). OpenAlex was u
 not used. Bibliographic fields only; no abstracts. Seeds are given as DOIs on the command line (the A, A- and B
 rows of the inventory). Writes results/inventory/raw/S6_back.csv and S6_fwd.csv in the search-CSV format.
 
-Run:  python -I micro_tom/inventory_snowball.py DOI [DOI ...]
+Run:  python -I micro_tom/inventory_snowball.py [--suffix=_2] DOI [DOI ...]
+(2026-12-10: second run with --suffix=_2 from the A/A-/B papers that were not seeds in the first run.)
 """
 from __future__ import annotations
 
@@ -58,7 +59,7 @@ def crossref_refs(doi: str, tag: str) -> list[dict]:
     return rows
 
 
-def main(seeds: list[str]) -> None:
+def main(seeds: list[str], suffix: str = "") -> None:
     back, fwd = [], []
     for doi in seeds:
         pmid = pmid_for(doi)
@@ -69,7 +70,7 @@ def main(seeds: list[str]) -> None:
         else:
             back += crossref_refs(doi, "S6back")
         print(f"{doi}: pmid={pmid or '-'} back={len(back)} fwd={len(fwd)}", flush=True)
-    for name, rows in (("S6_back.csv", back), ("S6_fwd.csv", fwd)):
+    for name, rows in ((f"S6_back{suffix}.csv", back), (f"S6_fwd{suffix}.csv", fwd)):
         with open(os.path.join(OUT, name), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS)
             w.writeheader()
@@ -78,4 +79,8 @@ def main(seeds: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    args = sys.argv[1:]
+    sfx = ""
+    if args and args[0].startswith("--suffix="):
+        sfx, args = args[0].split("=", 1)[1], args[1:]
+    main(args, sfx)

@@ -32,7 +32,7 @@ PATH = os.path.join("data", "micro-tom_screening.csv")
 FRUIT = re.compile(r"fruit|ripen|postharvest|post-harvest|storage|shelf|ethylene|climacteric|harvest|colou?r|soften|"
                    r"chill|1-MCP|methylcyclopropene|carotenoid|lycopene|micro[\s-]?tom|ACC|ACS|ACO|quality|flavou?r|"
                    r"aroma|volatile|pigment|pectin|antioxidant|phenolic|firmness|texture|sugar|acid", re.I)
-MICROTOM = re.compile(r"micro[\s\-]?tom", re.I)
+MICROTOM = re.compile(r"micro[\s\-\u2010-\u2015\u2212\u00ad]?tom", re.I)
 
 
 def fetch(url: str) -> dict:
@@ -72,14 +72,14 @@ def main() -> None:
         route = r["route"]
         if route != "title_screen":
             r["final_route"], r["screen_reason"] = route, {
-                "design_screen": "open full text flags Micro-Tom, ethylene, postharvest",
-                "exclude_no_design": "open full text lacks a Micro-Tom/ethylene/postharvest flag",
-                "exclude_R1_title": "R1: S4/S6-only record, title does not name tomato"}.get(route, "")
+                "design_screen": "open full text flags Micro-Tom and ethylene",
+                "exclude_no_design": "open full text lacks a Micro-Tom or ethylene flag",
+                "exclude_R1_title": "R1 (revised): S4/S6-only record, title names neither tomato nor a fruit/ripening/quality/ethylene term"}.get(route, "")
         else:
             srcs = {s.split(":")[0] for s in r["sources"].split(";")}
             if r.get("start_id") or srcs & {"S1", "S2"}:
                 r["final_route"], r["screen_reason"] = "design_screen_record", "S1/S2 query match or starting row"
-            elif not FRUIT.search(r.get("title") or ""):
+            elif not FRUIT.search(r.get("title") or "") and not re.search(r"tomato|lycopersic", r.get("title") or "", re.I):
                 r["final_route"], r["screen_reason"] = "exclude_R2_title", "R2: title names no fruit/quality/ethylene term"
             else:
                 m = "yes" if MICROTOM.search(r.get("title") or "") else abstract_mentions_microtom(r)

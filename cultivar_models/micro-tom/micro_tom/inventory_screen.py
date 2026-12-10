@@ -14,7 +14,7 @@ Flags (design facts only):
   f_postharv  - postharvest design wording (after harvest, days of storage, stored at, postharvest, detached,
                 DAH, shelf life)
   f_mg        - harvest at mature green or breaker is mentioned
-Route: "design_screen" if f_microtom and f_ethylene and f_postharv; "exclude_no_design" if full text was read and a
+Route: "design_screen" if f_microtom and f_ethylene (f_postharv recorded only, since 2026-12-10); "exclude_no_design" if full text was read and a
 flag is missing; "title_screen" if no open full text.
 
 Record-screen title rule (R1, added 2026-12-08 before any snowball record was screened): records found ONLY by
@@ -37,6 +37,16 @@ ROOT = os.path.dirname(HERE)
 RAW = os.path.join(ROOT, "results", "inventory", "raw")
 OUT = os.path.join(ROOT, "data", "micro-tom_screening.csv")
 UA = {"User-Agent": "research-inventory-script/1.0"}
+
+# Unicode hyphens (U+2010-U+2015, minus sign, soft hyphen, and their XML entities) are turned into "-" before
+# matching (correction 2026-12-10 after the independent check found "Micro‐Tom" missed).
+UHYPH = re.compile(r"[\u2010-\u2015\u2212\u00ad]|&#x?(?:2010|2011|2012|2013|2014|2015|2212|8208|8209|8210|8211|8212|8213|8722|xad|173);",
+                   re.I)
+
+
+def dehyphen(t: str) -> str:
+    return UHYPH.sub("-", t or "")
+
 
 PATS = {
     "f_microtom": re.compile(r"micro[\s\-]?tom", re.I),
@@ -84,10 +94,43 @@ def merge() -> list[dict]:
                         rec[f] = r[f]
             for k in keys:
                 alias[k] = hit
-    return list(recs.values())
+    out = list(recs.values())
+    # Near-duplicates (preprint/paper, two records of one paper): same normalised title start within one year,
+    # difflib ratio >= 0.95 on full normalised titles. Merged pairs are written for audit.
+    import difflib
+    pairs, gone = [], set()
+    by = sorted(range(len(out)), key=lambda i: norm_title(out[i].get("title"))[:25])
+    for a_i, a in enumerate(by):
+        for b in by[a_i + 1:a_i + 15]:
+            ra, rb = out[a], out[b]
+            if a in gone or b in gone or not ra.get("title") or not rb.get("title"):
+                continue
+            ya, yb = str(ra.get("year") or "0")[:4], str(rb.get("year") or "0")[:4]
+            if not (ya.isdigit() and yb.isdigit() and abs(int(ya) - int(yb)) <= 1):
+                continue
+            ta, tb = norm_title(ra["title"]) , norm_title(rb["title"])
+            if difflib.SequenceMatcher(None, ta, tb).ratio() >= 0.95:
+                keep, drop = (ra, rb) if ("biorxiv" not in (ra.get("journal") or "").lower() and ra.get("pmid")) else (rb, ra)
+                keep["sources"] += ";" + drop["sources"]
+                for f in ("doi", "pmid", "pmcid"):
+                    if not keep.get(f) and drop.get(f):
+                        keep[f] = drop[f]
+                pairs.append([keep.get("doi"), keep.get("title"), drop.get("doi"), drop.get("title")])
+                gone.add(b if drop is rb else a)
+    with open(os.path.join(ROOT, "results", "inventory", "near_duplicates_merged.csv"), "w", newline="",
+              encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["kept_doi", "kept_title", "merged_doi", "merged_title"])
+        w.writerows(pairs)
+    return [r for i, r in enumerate(out) if i not in gone]
 
 
-TITLE_R1 = re.compile(r"tomato|lycopersic|micro[\s\-]?tom", re.I)
+# R1 (revised 2026-12-10): an S4/S6-only record is excluded only if its title names neither tomato nor any fruit,
+# ripening, quality or ethylene term (protocol 3.1: exclude only when clearly not about tomato fruit).
+TITLE_R1 = re.compile(r"tomato|lycopersic|micro[\s\-]?tom|fruit|ripen|postharvest|post-harvest|storage|shelf|"
+                      r"ethylene|climacteric|harvest|colou?r|soften|chill|1-MCP|methylcyclopropene|carotenoid|"
+                      r"lycopene|\bACC\b|\bACS|\bACO|quality|flavou?r|aroma|volatile|pigment|pectin|firmness|"
+                      r"texture|\bRIN\b|\bNOR\b|\bSl[A-Z]", re.I)
 
 
 def pmcid_for(pmid: str) -> str:
@@ -112,7 +155,7 @@ def flags_for(pmcid: str) -> dict | None:
             if k == 3:
                 return None
             time.sleep(4 * (k + 1))
-    txt = re.sub(r"<ref-list.*?</ref-list>", " ", txt, flags=re.S)        # ignore reference lists
+    txt = dehyphen(re.sub(r"<ref-list.*?</ref-list>", " ", txt, flags=re.S))   # ignore reference lists
     out = {f: bool(p.search(txt)) for f, p in PATS.items()}
     del txt                                                               # nothing is kept
     return out
@@ -124,7 +167,7 @@ def main() -> None:
     for r in recs:
         r["start_id"] = START.get(r.get("doi", "").lower(), "")
         srcs = set(t.split(":")[0] for t in r["sources"].split(";"))
-        if not r["start_id"] and not (srcs & {"S1", "S2"}) and not TITLE_R1.search(r.get("title") or ""):
+        if not r["start_id"] and not (srcs & {"S1", "S2"}) and not TITLE_R1.search(dehyphen(r.get("title"))):
             r["fulltext_read_by_script"] = "no"
             r["route"] = "exclude_R1_title"
             for f in PATS:
@@ -138,7 +181,7 @@ def main() -> None:
             r[f] = "" if fl is None else ("yes" if fl[f] else "no")
         if fl is None:
             r["route"] = "title_screen"
-        elif fl["f_microtom"] and fl["f_ethylene"] and fl["f_postharv"]:
+        elif fl["f_microtom"] and fl["f_ethylene"]:      # postharvest flag recorded only (on-vine series are kept)
             r["route"] = "design_screen"
         else:
             r["route"] = "exclude_no_design"

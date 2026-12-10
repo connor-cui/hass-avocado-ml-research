@@ -25,4 +25,8 @@ and verified source lists only.
 
 | File | Origin | Source file and commit | SHA-256 of source | Label |
 |---|---|---|---|---|
-| (none yet) | | | | |
+| `micro_tom/inventory_search.py` | Written new by Claude (Phase 1) | — | `59a053805af14145…` (at Phase 1 close) | AI-written |
+| `micro_tom/inventory_screen.py` | Written new by Claude (Phase 1) | — | `5e8064ea4c503ec7…` (at Phase 1 close) | AI-written |
+| `micro_tom/inventory_snowball.py` | Written new by Claude (Phase 1) | — | `10a7cef6a9f20fca…` (at Phase 1 close) | AI-written |
+| `micro_tom/inventory_record_screen.py` | Written new by Claude (Phase 1) | — | `b84bd868c98dbb75…` (at Phase 1 close) | AI-written |
+| `micro_tom/inventory_build.py` | Written new by Claude (Phase 1) | — | `b92d437983896902…` (at Phase 1 close) | AI-written |
