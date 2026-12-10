@@ -21,3 +21,17 @@ added, never edited. Timestamps are private-repository commit times (GitHub push
 | 12-10 | `docs/momotaro_test_clusters.md` | **FROZEN test list** (with the protocol) | 4c213d6cd582c8d28eada2843996dd3a27197fc7bb8b18b71ec7c017ea94c00c |
 | 12-10 | `docs/momotaro_protocol_DRAFT.md` | draft revision 9 as frozen (source of the frozen copy) | 6739cef895cc7dcfea8b31259916e3f5aa2bce89a96a78baf2ca1816bc50da96 |
 | 12-10 | `docs/momotaro_hypothesis_STUDENT.md` | hypothesis file at freeze: not yet written (logged deviation) | 2f25611a25f7eabdb4684b88999cbae52d67b777e283a6658c6edc0c46e52c7c |
+| 12-10 | `docs/momotaro_sealed_digitisation_rules.md` | sealed digitisation rules, written before any external value was digitised | (in git, commit ec7f87e) |
+| 12-10 | sealed `passA\GIF06-F2-CTRL.csv` (12 rows) | sealed pass A (main session saw only this hash) | da9ec151b12dea1a8529506c89c18c1e41f679d70ed97124a25378165dd4c628 |
+| 12-10 | sealed `passA\MIE01-F5B-NA25.csv` (14 rows) | sealed pass A | 93e5b972186da8aa9eb2eea356b527cc63faf5502d4874d8788264a6bd9a06aa |
+| 12-10 | sealed `passA\calibration_GIF06-F2-CTRL.json` | sealed pass A axis calibration | 4f42c715e11459a0092425c082d9ba4fed209c519643c0d8543c3bd2d09cc960 |
+| 12-10 | sealed `passA\calibration_MIE01-F5B-NA25.json` | sealed pass A axis calibration | 0e4506e79fd8d29a0c14f08c352e0af7295dd1b0f2b99e1dbac01b36c5663051 |
+| 12-10 | sealed `passB\GIF06-F2-CTRL.csv` (13 rows) | sealed pass B | 080d1c761402e3d872c07070507813a428aaadf73a6336e5e1137e8430ff4d61 |
+| 12-10 | sealed `passB\MIE01-F5B-NA25.csv` (14 rows) | sealed pass B | cd8cfbf3ebafcd362cc2352b8576d8f3196ffaae50ff23d118bbc15b56fb8372 |
+| 12-10 | sealed `passB\calibration_GIF06-F2-CTRL.json` | sealed pass B axis calibration | 46ff2d9b863706eaad92235cced19089788ea0457cf32c68b2e334a1a0777d43 |
+| 12-10 | sealed `passB\calibration_MIE01-F5B-NA25.json` | sealed pass B axis calibration | 9120bb8ce7377c395ad9171920e5c3645598fa6d73e95d6a035d99ae6691ffdc |
+| 12-10 | sealed `pass4\disputes.csv` (1 row) | comparator's dispute list | ca1f02587fb538f3d33cda0f301a3563ae67245d25174924a3570369a084b0b5 |
+| 12-10 | sealed `pass4\GIF06-F2-CTRL_pass4.csv` (0 rows) | pass 4: disputed marker absent | 07f91289a86a58a992f0313c48265f716c0a7674465cc1190f3798bd9d69a40b |
+| 12-10 | sealed `final\GIF06-F2-CTRL.csv` (12 rows) | **FINAL sealed test series** (after pass 4) | a7895696821ebf060c31158bb8379e72e30ca2fd5f335f52b66764b361903872 |
+| 12-10 | sealed `final\MIE01-F5B-NA25.csv` (14 rows) | **FINAL sealed excluded series** (shown only, X3) | 305d85410ada561c6091916b895f202d3072af0544a943b5669eb66e50ec79d3 |
+| 12-10 | sealed `final\agreement.json` | final agreement statistics (after pass 4) | 0b4eda0c4c8916dcb719933da7c69e85e3c7ea6cb161e59dad321ca9dbd528ca |

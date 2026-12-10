@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-08.
+GitHub. Last update: 2026-12-10.
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -20,11 +20,13 @@ GitHub. Last update: 2026-12-08.
 | 1. Inventory, metadata only | **done 12-08** (searches, design checks, independent recheck, point counts; hashed) | `docs/momotaro_inventory.md`, `data/inventory/` |
 | 2. Protocol, go/no-go | **NO-GO 12-08 accepted 12-10** (delegated). Path: single-lab calibration (N2) + exploratory check on GIF (MIE excluded, X3). Protocol **revision 9**: 7 independent reviews; the last one MEETS AFTER MINOR FIXES, all applied; text ready to freeze | `docs/momotaro_protocol_DRAFT.md` |
 | 3. Test lock-away and freeze | **FROZEN 12-10** (approved by the student; hypothesis missing, logged) | `docs/momotaro_protocol_FROZEN_20261210.md`, `docs/momotaro_test_clusters.md` |
-| 4-10 | not started | |
+| 4. Digitisation | **sealed: done 12-10** (2 passes + comparator + pass 4; GIF06 12 points, MIE01 14 points; X7 not met; hashes only). **Development: pass A done, pass B running**; then merge into `data/development/final/` | `docs/momotaro_sealed_digitisation_rules.md`, `docs/momotaro_dev_digitisation_rules.md`, `data/development/` |
+| 5. Code | **in progress**: model wrapper (parity tests pass), loader with scoring lock (test passes), fit (alternating least squares, 8 parallel starts ~1 min), Laplace SD and Ea profile (checked on synthetic data). To do: SITAR copy, recovery driver, leave-one-temperature-out, scorer | `momotaro/`, `tests/` |
+| 6-10 | not started (fit gate below) | |
 
 ## Latest results
 
-None. No Momotaro ethylene value has been digitised or viewed by this arm.
+None. Development values (A1, A3) are being digitised; the external values are sealed (hashes only). No fit has run on Momotaro data.
 
 ## Gate before the first fit (brief Phase 3)
 

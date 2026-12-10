@@ -13,10 +13,11 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 import numpy as np
-from scipy.optimize import minimize
+from scipy.optimize import least_squares, minimize, minimize_scalar
 from scipy.special import expit, logit
 
 from . import model as M
+from model.ailsa_craig import simulate_ac as S
 from .data import C_LOG
 
 SEED = 20261208
@@ -93,20 +94,49 @@ def predict_series(p, s, spec):
                     log_scale=p[f"ls:{scale_key(s, spec)}"], kdiff25=spec.kdiff25)
 
 
-def data_nll(p, series, spec):
-    sig2 = np.exp(2 * p["log_sigma"])
-    tot = 0.0
+def predict_all(p, series, spec):
+    """Predictions for all series; series at one temperature with their own f0 are solved as one stacked ODE
+    system (simulate_ac.simulate_efflux_multi: same equations, start and units). Raises on solver failure."""
+    th, kc, ea = np.exp(p["log_theta"]), np.exp(p["log_kclim"]), 1000.0 * p["ea"]
+    vmax = spec.kdiff25 * M.KM_CLIM / th
+    out = {}
+    groups = {}
     for s in series:
-        try:
-            yhat = predict_series(p, s, spec)
-        except (RuntimeError, ValueError):
-            return PENALTY
+        groups.setdefault(s["temp_c"], []).append(s)
+    for temp, grp in groups.items():
+        f0s = np.array([float(expit(p[f"f0:{f0_key(s, spec)}"])) for s in grp])
+        if len(grp) == 1:
+            out[grp[0]["id"]] = predict_series(p, grp[0], spec)
+            continue
+        tu = np.unique(np.concatenate([s["t"] for s in grp]))
+        Y = S.simulate_efflux_multi(tu, vmax, M.to_ref(spec.kdiff25, S.EA_DIFF), M.to_ref(kc, ea), M.KM_CLIM, f0s,
+                                    temp, ea_clim=ea, c0_mode="qss")
+        for s, row in zip(grp, Y):
+            out[s["id"]] = row[np.searchsorted(tu, s["t"])] * np.exp(p[f"ls:{scale_key(s, spec)}"])
+    return out
+
+
+def residuals(p, series, spec):
+    """Per-point log residuals r, weights v_i w_ij and digitisation SDs, concatenated over series."""
+    pred = predict_all(p, series, spec)
+    r, w, d = [], [], []
+    for s in series:
+        yhat = pred[s["id"]]
         if not np.all(np.isfinite(yhat)):
-            return PENALTY
-        r = s["z"] - np.log(np.clip(yhat, 0, None) + C_LOG)
-        sd2 = sig2 + s["sd_dig"] ** 2
-        tot += s["v"] * np.sum(s["w"] * (0.5 * np.log(sd2) + 0.5 * r ** 2 / sd2))
-    return float(tot)
+            raise RuntimeError("non-finite prediction")
+        r.append(s["z"] - np.log(np.clip(yhat, 0, None) + C_LOG))
+        w.append(s["v"] * s["w"])
+        d.append(s["sd_dig"])
+    return np.concatenate(r), np.concatenate(w), np.concatenate(d)
+
+
+def data_nll(p, series, spec):
+    try:
+        r, w, d = residuals(p, series, spec)
+    except (RuntimeError, ValueError):
+        return PENALTY
+    sd2 = np.exp(2 * p["log_sigma"]) + d ** 2
+    return float(np.sum(w * (0.5 * np.log(sd2) + 0.5 * r ** 2 / sd2)))
 
 
 def prior_nll(p, spec):
@@ -155,32 +185,102 @@ def start_points(series, spec, n_starts=N_STARTS, seed=SEED, centre=None):
     return pts
 
 
-def optimise(series, spec, starts):
+def prior_resid(p, spec):
+    """Prior terms as residuals (sum of squares / 2 = prior_nll)."""
+    out = []
+    if "theta" not in spec.drop_prior and spec.theta_fixed is None and "log_theta" not in spec.fixed:
+        out.append(p["log_theta"] - np.log(M.AC["theta25"]))
+    if "kclim" not in spec.drop_prior and "log_kclim" not in spec.fixed:
+        out.append(p["log_kclim"] - np.log(M.AC["kclim25"]))
+    if ("ea" not in spec.drop_prior and spec.ea_fixed is None and spec.ea_prior_sd is not None
+            and "ea" not in spec.fixed):
+        out.append((p["ea"] - 59.0) / spec.ea_prior_sd)
+    out += [v / 0.6 for k, v in p.items() if k.startswith("ls:") and k not in spec.fixed]
+    return np.array(out)
+
+
+def _sigma_step(p, series, spec):
+    r, w, d = residuals(p, series, spec)
+    f = lambda ls: float(np.sum(w * (0.5 * np.log(np.exp(2 * ls) + d ** 2) + 0.5 * r ** 2 / (np.exp(2 * ls) + d ** 2))))
+    return float(minimize_scalar(f, bounds=SIGMA_BOUNDS, method="bounded", options={"xatol": 1e-9}).x)
+
+
+def optimise_one(x0, series, spec, max_alt=30):
+    """Alternate (a) weighted Gauss-Newton least squares on all free parameters except log sigma, sigma fixed
+    (the objective is then an exact sum of squares plus constants), and (b) the 1-D sigma update; then polish
+    jointly with L-BFGS-B on the full objective. Returns a scipy-like result (x, fun, success, message)."""
     names, free, fixed = layout(series, spec)
+    isg = free.index("log_sigma")
+    sub = [n for n in free if n != "log_sigma"]
+    lo = np.array([bounds_for(n)[0] for n in sub]); hi = np.array([bounds_for(n)[1] for n in sub])
+    x = np.array(x0, float)
+    ls = x[isg]
+    xs = np.clip(np.delete(x, isg), lo + 1e-9, hi - 1e-9)
+    msg = ""
+    for _ in range(max_alt):
+        def res(xx):
+            p = {**fixed, **dict(zip(sub, xx)), "log_sigma": ls}
+            try:
+                r, w, d = residuals(p, series, spec)
+            except (RuntimeError, ValueError):
+                return np.full(sum(len(s["t"]) for s in series) + len(prior_resid(p, spec)), 1e5)
+            return np.r_[np.sqrt(w / (np.exp(2 * ls) + d ** 2)) * r, prior_resid(p, spec)]
+        r1 = least_squares(res, xs, bounds=(lo, hi), method="trf", x_scale="jac", diff_step=1e-7,
+                           ftol=1e-12, xtol=1e-12, gtol=1e-10, max_nfev=2000)
+        xs = r1.x
+        p = {**fixed, **dict(zip(sub, xs)), "log_sigma": ls}
+        try:
+            ls_new = _sigma_step(p, series, spec)
+        except (RuntimeError, ValueError):
+            break
+        done = abs(ls_new - ls) < 1e-7
+        ls = ls_new
+        msg = r1.message
+        if done:
+            break
+    x = np.insert(xs, isg, ls)
     bnds = [bounds_for(n) for n in free]
-    best = None
-    vals = []
-    for x0 in starts:
-        r = minimize(objective, x0, args=(series, spec), method="L-BFGS-B", bounds=bnds,
-                     options={"maxiter": 3000, "maxfun": 60000, "ftol": 1e-12, "gtol": 1e-7, "eps": 1e-6})
-        vals.append(float(r.fun))
-        if best is None or r.fun < best.fun:
-            best = r
-    return best, np.array(vals)
+    pol = minimize(objective, x, args=(series, spec), method="L-BFGS-B", bounds=bnds,
+                   options={"maxiter": 500, "ftol": 1e-13, "gtol": 1e-8, "eps": 1e-7})
+    fx = objective(x, series, spec)
+    if pol.fun <= fx:
+        x, fx = pol.x, float(pol.fun)
+    # converged: projected gradient of the full objective small (central differences)
+    g = np.zeros_like(x)
+    for i, n in enumerate(free):
+        h = 1e-5 if n != "ea" else 1e-3
+        b = bounds_for(n)
+        if x[i] - h <= b[0] or x[i] + h >= b[1]:
+            continue
+        e = np.zeros_like(x); e[i] = h
+        g[i] = (objective(x + e, series, spec) - objective(x - e, series, spec)) / (2 * h) * (1.0 if n != "ea" else 1.0)
+    ok = fx < PENALTY and float(np.max(np.abs(g))) < 1e-3
+    return {"x": x, "fun": fx, "success": bool(ok), "message": f"{msg}; max|grad| {np.max(np.abs(g)):.2e}"}
 
 
-def fit(series, spec=Spec(), n_starts=N_STARTS, seed=SEED, centre=None):
+def optimise(series, spec, starts, workers=1):
+    if workers > 1 and len(starts) > 1:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(min(workers, len(starts))) as ex:
+            res = list(ex.map(optimise_one, starts, [series] * len(starts), [spec] * len(starts)))
+    else:
+        res = [optimise_one(x0, series, spec) for x0 in starts]
+    vals = np.array([r["fun"] for r in res])
+    return res[int(vals.argmin())], vals
+
+
+def fit(series, spec=Spec(), n_starts=N_STARTS, seed=SEED, centre=None, workers=1):
     starts = start_points(series, spec, n_starts, seed, centre)
-    best, vals = optimise(series, spec, starts)
+    best, vals = optimise(series, spec, starts, workers)
     names, free, fixed = layout(series, spec)
-    p = unpack(best.x, series, spec)
+    p = unpack(best["x"], series, spec)
     at_bound = {}
-    for n, v in zip(free, best.x):
+    for n, v in zip(free, best["x"]):
         lo, hi = bounds_for(n)
         tol = 1.0 if n == "ea" else 0.01 * (hi - lo)        # protocol: 1 % of range; 1 kJ/mol for Ea
         at_bound[n] = bool(v - lo <= tol or hi - v <= tol)
-    return {"x": best.x, "free": free, "params": p, "objective": float(best.fun), "success": bool(best.success),
-            "message": str(best.message), "start_objectives": vals,
+    return {"x": best["x"], "free": free, "params": p, "objective": float(best["fun"]), "success": best["success"],
+            "message": best["message"], "start_objectives": vals,
             "starts_reaching_best": int(np.sum(vals - vals.min() < 1e-4)), "at_bound": at_bound}
 
 
@@ -201,18 +301,29 @@ def numeric_hessian(fun, x, h=None):
     return H
 
 
-def laplace_sd(res, series, spec, name="ea"):
-    """Posterior SD of one parameter from the inverse Hessian of the full objective at the mode."""
-    free = res["free"]
-    h = np.array([0.5 if n == "ea" else 1e-3 for n in free])
-    H = numeric_hessian(lambda x: objective(x, series, spec), res["x"], h)
+def laplace_sd(res, series, spec, name="ea", k=0.05):
+    """Posterior SD of one parameter from the inverse Hessian of the full objective at the mode.
+    Finite-difference steps are scaled to each parameter's own curvature, h_i = k / sqrt(|d2f/dx_i^2|) (first a
+    pilot diagonal with fixed steps): with equal steps in kJ/mol and log units the cross terms were wrong and the
+    Hessian showed a spurious near-zero eigenvalue along Ea (synthetic check 2026-12-10: fixed steps gave no valid
+    SD; scaled steps k = 0.1 / 0.03 gave 8.7 / 8.3 kJ/mol against 8.4 from the re-optimised profile curvature)."""
+    free, x = res["free"], np.asarray(res["x"], float)
+    fun = lambda xx: objective(xx, series, spec)
+    f0 = fun(x)
+    d = np.zeros(x.size)
+    for i, n in enumerate(free):
+        h = 0.5 if n == "ea" else 1e-3
+        e = np.zeros_like(x); e[i] = h
+        d[i] = (fun(x + e) - 2 * f0 + fun(x - e)) / h ** 2
+    if np.any(~np.isfinite(d)) or np.any(d <= 0):
+        return float("nan"), False
+    H = numeric_hessian(fun, x, k / np.sqrt(d))
     try:
-        cov = np.linalg.inv(H)
-        var = cov[free.index(name), free.index(name)]
         pd_ok = bool(np.all(np.linalg.eigvalsh(H) > 0))
+        var = np.linalg.inv(H)[free.index(name), free.index(name)]
     except np.linalg.LinAlgError:
         return float("nan"), False
-    return (float(np.sqrt(var)) if var > 0 else float("nan")), pd_ok
+    return (float(np.sqrt(var)) if pd_ok and var > 0 else float("nan")), pd_ok
 
 
 def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, seed=SEED):
