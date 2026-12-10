@@ -6,6 +6,16 @@ session**. It binds nothing until it is frozen (Phase 3, with the student's appr
 hashed and committed as it stands (brief `<data_rules>`). Choices marked (R) are recommendations the student may
 change before any freeze.
 
+**Revision 2 (2026-12-10), after the no-go.** The no-go of section 12 (revision 1, hashed 2026-12-08) stands as the
+pre-specified outcome N1. The student delegated the choice of path in chat ("do what's best and more aligned with
+reaching the ultimate research goal"). Chosen: option (a), outcome N2, a **single-lab calibration study** whose main
+product is a tomato activation energy for the climacteric switch (the arm's special value: the only
+multi-temperature Momotaro series), **plus an exploratory, descriptive external check** on the two labs the Phase 1
+search found (Gifu, Mie). The external check is a logged deviation from claim page section 4 (which stops the arm
+when condition (3) fails); it never counts toward any verdict or toward G, and is reported as "post-no-go,
+exploratory". Revision 2 changes sections 9, 10 and 13 only; nothing in it depends on any ethylene value (none has
+been digitised or viewed by this session).
+
 What the author knew when writing it: the claim page's section 7 (prior exposure), and Phase 1 metadata only
 (bibliographic and design fields: cultivar names, institutions, temperatures, start stages, point counts, units,
 access). Decisions below that depend on metadata (for example the breaker-start rule) are disclosed as such; none
@@ -150,11 +160,22 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   and estimation rows apply.
 - **Development:** calibration only (no leave-one-lab-out, no tuning, no development decision rule; one model, no
   candidate variants). Within-cluster experiment folds (A1 vs A3) are reported as within-lab fit checks.
+- **Calibration outputs (primary product of the N2 study):** Ea_clim with its 95 % profile interval and synthetic
+  recovery bias (E1/E2 rule, section 7); kclim at 25 C and f*(T) at 15, 20 and 25 C; theta with its interval; the
+  per-temperature fit (log RMSE and shape score per series); and a leave-one-temperature-out check inside A3
+  (fit two temperatures, predict the third in cold start), reported as a within-lab temperature check, never as
+  external validation. Wording: "single-lab estimate".
 
 ## 10. Split, external test and scoring
 
 - **Split rule:** development = NARO NFRI / Chiba / Iwate (the only cluster with multi-temperature series; named in
   the brief); test = every other qualifying cluster that is not partly exposed. Whole clusters only.
+- **External check after the no-go (revision 2):** test clusters GIF (A2-005 untreated control, 20 C, turning start,
+  breaker rule of section 8) and MIE (A2-003 normal atmosphere, 25 C, mature green). Listed in
+  `docs/momotaro_test_clusters.md`. G would be 2, so the analysis is **descriptive only**: per cluster, the cold-start
+  shape-score difference (model minus SITAR-type curve) and its sign against the margin; the warm-start difference
+  only if cold start is better in both. No test, no interval, no e-value decision. Sealed digitisation as the brief's
+  Phase 4. Partly exposed KOR and the sensitivity-only Dotaerang series (B1-01, A1-002) are not scored.
 - **Temperature-grid robustness rule:** a test cluster without a stated constant temperature is predicted on the
   grid 19.0-25.0 C (step 0.5, weights N(22, 1.5)); it counts as better or worse only if its sign holds at every grid
   temperature.
@@ -164,7 +185,8 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Power (exact sign-flip, one-sided 0.05, effect in between-lab SD units; from the Ailsa Craig test-B draft):**
   G = 6: 0.64 at 1 SD, 0.92 at 1.5 SD; G = 8: 0.79 / 0.98.
 - **Betting e-value:** E = product over clusters of (1 + 0.5 s_j), s_j = +1 better, -1 worse, 0 no clear difference.
-- **Scoring date:** scored once on 2027-03-01 (R), no early stop; latest date for the X2 rule 2027-11-30 (R).
+- **Scoring date:** scored once on 2027-01-31 (aligned with the project's data cutoff), or earlier the same day the
+  frozen model is fitted if the scorer is ready, never twice; no early stop. Latest date for the X2 rule: 2027-01-31.
 - **Scorer:** written from the frozen protocol alone, independently reviewed, hashed, dry-run on development only,
   run once under a lock (as `model/ailsa_craig/score_testA.py`).
 
@@ -213,3 +235,19 @@ primary clusters. Under the general rule (development plus at least 2 test clust
 GIF, MIE; G = 2, descriptive only), but the Momotaro block requires conditions (2) and (3) explicitly. The no-go needs
 the student's approval. This draft and the inventory are hashed and committed as they stand, so any restart cannot be
 re-planned around data seen since.
+
+**Approval (2026-12-10):** the student delegated the decision in chat ("do what's best and more aligned with reaching
+the ultimate research goal"). The AI accepted the no-go as recorded and chose option (a) plus the exploratory
+external check of section 10 (revision 2). Reason: the arm's unique value for the project goal is a tomato
+temperature factor (multi-temperature series in one lab), which the single-lab calibration delivers; the two labs
+found by the search give an honest, labelled first look at transfer without any claim.
+
+## 13. After the no-go: what each result may say (revision 2)
+
+| Result | Allowed wording |
+|---|---|
+| Calibration fits A1 and A3 | "Single-lab calibration: the model can be fitted to one lab's Momotaro data at 15-25 C. Calibration is not validation." |
+| Ea_clim meets E1 | "A single-lab estimate of the climacteric activation energy for Momotaro: X kJ/mol (95 % profile interval ...), replacing the avocado value for this lab." |
+| Ea_clim fails E1 | "The data do not identify Ea_clim; the avocado value (59 kJ/mol) is kept." |
+| Leave-one-temperature-out in A3 | "Within one lab, the model fitted at two temperatures predicted the third with shape score ...; this is a within-lab check." |
+| External check, both labs | "Exploratory, after a failed go/no-go: in k of 2 external labs the cold-start shape score was better / worse than the comparator's." Never "validated", "generalises", "significant" or "confirms". |
