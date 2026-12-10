@@ -1,0 +1,52 @@
+key,doi,include,exclude_reason,cultivar_wt,series_kind,control_type,detached,harvest_stage,time_axis,n_points,storage_temp_C,temp_stated,colour_measured_same_expt,units,figure_or_table,replicates_and_error,data_location,licence_open,first_author,last_author,corresponding_authors,institute_of_measurement,country,seed_source,growth_setting,grade,outcome_stated,fulltext_seen,notes
+C154,10.1073/pnas.2503732122,yes,,Micro-Tom WT (Ailsa Craig also used),on_vine_stages,untreated WT,picked per stage,ripening stages (list unv.),stage names,unv.,n.s.,no (growth 25 C only),yes (hue angle),unv.,Fig. 1C,>10 fruits; error type unv.,Fig. 1C; Dataset S8 (content unv.),CC BY-NC-ND 4.0,Xiaoqing He,Mingchun Liu,Mingchun Liu,College of Life Sciences Sichuan University Chengdu,China,n.s.,greenhouse 25 C,C,yes,yes,methods for ethylene in SI Appendix (not opened); figure not inspected; Toulouse co-authors
+C155,10.1093/plphys/kiaf084,no,Micro-Tom used only for transgenic OE of kiwifruit gene; no tomato fruit ethylene series found,,,,,,,,,,,,,,,,Yang Y,Ding Y,,,,,,,no,yes,
+C156,10.3389/fpls.2025.1649082,yes,,Micro-Tom WT,on_vine_stages,untreated WT (also TRV empty vector),picked per age,30-45 dpa,DPA,6,n.s.,no (growth 25-30 C),no (lycopene only),unv.,Fig. 5B,repeated >=3 times; error type unv.,Fig. 5B (bar chart),CC BY,Jiaqi Sun,Jing Jiang,unv.,College of Horticulture Shenyang Agricultural University Shenyang,China,n.s.,controlled 25-30 C 16 h light,C,yes,yes,ethylene method not found in text; figure not inspected
+C157,10.1093/plphys/kiaf516,no,fruit ethylene not measured (stated not directly determined),,,,,,,,,,,,,,,,Iglesias-Sanchez A,Florez-Sarasa I,,,,,,,no,yes,Ailsa Craig and MicroTom used for respiration/metabolism
+C158,10.1186/s43897-024-00121-3,no,apple study; Micro-Tom only for OE; no tomato fruit ethylene,,,,,,,,,,,,,,,,Su Q,Yang H,,,,,,,no,yes,
+C159,10.1093/hr/uhaf200,unclear,tomato ethylene panel exists; number of time points unv.,Micro-Tom WT (implied),unv.,untreated WT (unv.),yes,n.s.,unv.,unv.,25 (vial equilibration 24 h),yes,no,release rate per mass (unv.),Fig. 1H,3 biological; SD,Fig. 1H,CC BY 4.0,Hui Wang,Nan Wang,Shu-Hui Zhang; Xue-Sen Chen; Nan Wang,College of Horticultural Science and Engineering Shandong Agricultural University Taian (unv.),China,n.s.,plant culture room 23 C,D,yes,yes,apple gene OE in Micro-Tom; figure not inspected; likely single comparison
+C160,10.3389/fpls.2025.1607254,no,Akebia study; Micro-Tom only for transformation; no tomato fruit ethylene series,,,,,,,,,,,,,,,,Niu J,Luan M,,,,,,,no,yes,
+C161,10.1126/sciadv.ads9601,no,glycoalkaloid study; ethylene only as treatment; no WT ethylene production series,,,,,,,,,,,,,,,,Bai F,Liu M,,,,,,,no,yes,
+C162,10.1038/s41588-025-02273-4,unclear,WT tomato ethylene shown as box plot (likely single time); Suppl. Method 9 says dynamics,Micro-Tom WT,single_time (likely),untreated WT,unv.,unv.,unv.,unv.,n.s.,no,no,unv.,Fig. 6f,n WT=8 fruit; box plot,Fig. 6f; Suppl. Method 9,CC BY-NC-ND 4.0,Manyi Sun,Jun Wu,Jun Wu,College of Horticulture Nanjing Agricultural University Nanjing (unv.),China,n.s.,n.s.,D,yes,yes,pear genome paper; PyACS1 OE in Micro-Tom; supplement not opened
+C163,10.3390/ijms26125767,no,review,,,,,,,,,,,,,,,,Xu L,Wang X,,,,,,,no,yes,
+C164,10.1093/hr/uhaf175,no,citrus study; Micro-Tom transformation only; no ethylene measurement,,,,,,,,,,,,,,,,Sheng X,Li C,,,,,,,no,yes,
+C165,10.1111/jipb.13879,no,review,,,,,,,,,,,,,,,,Du M,Li C,,,,,,,no,yes,
+C166,10.1093/hr/uhae322,no,grape study; Micro-Tom transformation only; no tomato fruit ethylene,,,,,,,,,,,,,,,,Li M,Feng J,,,,,,,no,yes,
+C167,10.3390/nu17030518,no,review,,,,,,,,,,,,,,,,Shohael AM,Hefferon K,,,,,,,no,yes,
+C168,10.1093/plphys/kiaf420,no,cold tolerance of plants; no fruit ethylene production,,,,,,,,,,,,,,,,Deng C,Altabella T,,,,,,,no,yes,
+C169,10.3389/fpls.2025.1495494,no,fruit set study; no fruit ethylene production series,,,,,,,,,,,,,,,,Li X,Bouzayen M,,,,,,,no,yes,
+C170,10.3390/ijms26031037,no,review,,,,,,,,,,,,,,,,Hussain S,Chen X,,,,,,,no,yes,
+C171,10.1016/j.plaphe.2025.100131,no,multi-omics method paper; Micro-Tom only cited,,,,,,,,,,,,,,,,Sahu A,Szymański J,,,,,,,no,yes,
+C172,10.3389/fpls.2025.1568423,no,review,,,,,,,,,,,,,,,,Vangenechten B,Ceusters J,,,,,,,no,yes,
+C173,10.3389/fmicb.2025.1554406,no,non-tomato root rot study,,,,,,,,,,,,,,,,Yingtao L,Aili Z,,,,,,,no,yes,
+C174,10.1038/s41467-025-65299-6,no,tobacco multi-omics; no Micro-Tom fruit ethylene,,,,,,,,,,,,,,,,Li J,Yan J,,,,,,,no,yes,
+C175,10.1080/15592324.2026.2684157,no,review (no primary data),,,,,,,,,,,,,,,,Vijeev A,Mahato KK,,,,,,,no,yes,
+C176,10.1038/s42003-026-10266-0,yes,,Micro-Tom WT,on_vine_stages,water spray (mock for EBR),picked per stage then enclosed 12 h,MG B P R,DPA,4,room temp (incubation),no (room temperature),no (pigment contents only),unv. (ethylene concentration),Fig. 1F,n=3 biological; SD,Fig. 1F,CC BY-NC-ND 4.0,Wu Xuetong,Weibiao Liao,Weibiao Liao,College of Horticulture Gansu Agricultural University Lanzhou,China,n.s.,controlled environment (n.s.),C,yes,yes,stages 30/39/45/50 dpa; also 36 and 42 dpa in later expt; quantity may be accumulated concentration not rate
+C177,10.1186/s43897-026-00234-x,yes,,MicroTom WT,on_vine_stages,untreated WT,picked per age,MG Br Or RR (35-44 DPA),DPA,unv.,n.s.,no,no (lycopene at 44 DPA only),unv.,Fig. 3b,3 biological; SD,Fig. 3b,CC BY 4.0,Ye Liu,Benzhong Zhu,unv.,College of Food Science and Nutritional Engineering China Agricultural University Beijing,China,TGRC,n.s.,C,yes,yes,series 35-47 DPA; WT presence in Fig. 3b implied by legend (unv.); method per Wang et al. 2021
+C178,10.1016/j.xplc.2026.101736,no,kiwifruit study; Micro-Tom OE for starch only; no tomato fruit ethylene,,,,,,,,,,,,,,,,Li A,Zeng Y,,,,,,,no,yes,
+C179,10.5511/plantbiotechnology.25.1023b,yes,,Micro-Tom WT,on_vine_stages,untreated WT,picked per stage,IMG Y O O-R R (26-39 DPA),stage names,5,n/a (incubation 25 C 1 h),yes (incubation 25 C),no (stage by colour),nl g-1 FW h-1,Fig. 7,3 biological; SD,Fig. 7,CC BY 4.0,Shoko Kokubo,Reiko Motohashi,Reiko Motohashi,Faculty of Agriculture Shizuoka University Shizuoka,Japan,n.s.,n.s. (as previously described),C,yes,yes,GC-FID; five fruits per bottle
+C180,10.1111/pbi.70664,no,pear study; transgenic MicroTom fruit sampled at single age (44 DAFB),,,,,,,,,,,,,,,,Wang L,Zhang S,,,,,,,no,yes,tomato ethylene not confirmed; single time at most
+C181,10.3389/fpls.2026.1991681,no,fig gene OE; WT Micro-Tom fruit ethylene at single age (47 DAF) only,,,,,,,,,,,,,,,,Zhai Y,Hao R,,,,,,,no,yes,single_time
+C182,10.3390/plants15172715,no,review,,,,,,,,,,,,,,,,Thakur V,Teja RR,,,,,,,no,yes,
+C183,10.1186/s12870-026-09716-y,no,blackcurrant study; ethylene measured in blackcurrant not tomato fruit; tomato used for seedling stress,,,,,,,,,,,,,,,,Zhao X,Qin D,,,,,,,no,yes,
+C184,10.3390/plants15203144,no,melon study; Micro-Tom OE without ethylene measurement,,,,,,,,,,,,,,,,Xia Y,Li H,,,,,,,no,yes,
+C185,10.1093/hr/uhaf275,yes,,Micro-Tom WT,on_vine_stages,untreated WT,picked per age,26-38 DPA,DPA,4,n.s.,no (growth 24 C),yes (hue angle),unv.,Fig. 4C,3 repetitions; SD,Fig. 4C,CC BY 4.0,Fan Liu,Fangcheng Bi,Ganjun Yi; Fangcheng Bi,Institute of Fruit Tree Research Guangdong Academy of Agricultural Sciences Guangzhou,China,n.s.,plant culture room 24 C 16 h light,C,yes,yes,26/32/35/38 DPA; method per ref 35; banana gene OE study
+C186,10.1186/s43897-026-00240-z,no,apple study; Micro-Tom OE for esters; no ethylene measurement,,,,,,,,,,,,,,,,Wang B,Zhao Z,,,,,,,no,yes,
+C187,10.3390/plants15152338,no,review,,,,,,,,,,,,,,,,Fan J,Feng M,,,,,,,no,yes,
+C188,10.1111/pbi.70501,no,tomato cultivar used is not Micro-Tom (Micro-Tom not named outside refs),,,,,,,,,,,,,,,,Dai Z,Jia W,,,,,,,no,yes,cultivar unv.
+C189,10.3390/plants15192994,no,review,,,,,,,,,,,,,,,,Chae J,Heo JB,,,,,,,no,yes,
+C190,10.1111/tpj.71133,no,root ACC/grafting salinity study; no fruit ethylene series,,,,,,,,,,,,,,,,Martín-Rodríguez JA,Pérez-Alfocea F,,,,,,,no,yes,
+C191,10.1093/hr/uhag005,no,review,,,,,,,,,,,,,,,,Zhai C,Jia W,,,,,,,no,yes,
+C192,10.1016/j.molp.2026.02.011,no,shoot apical meristem hypoxia; seedlings only,,,,,,,,,,,,,,,,Voloboeva V,Weits DA,,,,,,,no,yes,
+C193,10.1093/hr/uhag238,no,peach study; MicroTom transformation for malate; no ethylene,,,,,,,,,,,,,,,,Zhang H,Tan B,,,,,,,no,yes,
+C194,10.1111/jipb.70066,no,light/DNA methylation; ethylene genes by expression only; no ethylene production,,,,,,,,,,,,,,,,Zhang Z,Zhang Y,,,,,,,no,yes,
+C195,10.3390/ijms272210103,no,leaf transcriptome; no fruit,,,,,,,,,,,,,,,,Guerriero G,Saffie-Siebert S,,,,,,,no,yes,
+C196,10.3390/ijms27157022,no,review,,,,,,,,,,,,,,,,Janah I,Baslam M,,,,,,,no,yes,
+C197,10.1038/s41467-026-72418-4,no,shoot meristem signalling; no fruit ethylene,,,,,,,,,,,,,,,,Liu L,Zhou Z,,,,,,,no,yes,
+C198,10.1007/s00299-026-04024-z,no,SlGLK2 genome editing; no ethylene measurement,,,,,,,,,,,,,,,,Ezura K,Park C,,,,,,,no,yes,
+C199,10.11606/t.11.2016.tde-07012016-171609,no,thesis on drought electrical signalling in plants; no fruit ethylene (title),,,,,,,,,,,,,,,,Francynês da Conceição Oliveira Macedo,Francynês da Conceição Oliveira Macedo,,,,,,,no,no,not opened; title-level exclusion
+C200,10.1016/j.plantsci.2004.05.023,no,genotype/regeneration paper; no fruit ethylene (abstract),,,,,,,,,,,,,,,,Lima JE,Peres LEP,,,,,,,no,abstract_only,
+C201,10.1111/j.1399-3054.2005.00636.x,unclear,abstract reports respiration; ethylene not mentioned; full text closed,Micro-Tom,postharvest_detached (unv.),non-chilled (unv.),yes,green (unv.),unv.,unv.,4 then rewarm (step),yes (4 C chilling),pigments (unv.),unv.,unv.,unv.,unv.,no (closed),Malacrida C,Boggio SB,unv.,unv. (Rosario Argentina likely),Argentina (unv.),n.s.,unv.,D,no,abstract_only,chilling step-temperature support at most; verify whether ethylene measured
+C202,10.1111/j.1365-3059.2006.01396.x,no,root ethylene after Pythium treatment; not fruit,,,,,,,,,,,,,,,,Hase S,Takahashi H,,,,,,,no,abstract_only,
+C203,,no,agroinjection method; no fruit ethylene production series (abstract),,,,,,,,,,,,,,,,Orzaez D,Granell A,,,,,,,no,abstract_only,
+C204,10.1073/pnas.0700409104,no,folate biofortification; no fruit ethylene series (title/abstract),,,,,,,,,,,,,,,,Díaz de la Garza RI,Hanson AD,,,,,,,no,abstract_only,Europe PMC full text returned HTTP 500

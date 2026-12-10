@@ -1,0 +1,52 @@
+key,doi,include,exclude_reason,cultivar_wt,series_kind,control_type,detached,harvest_stage,time_axis,n_points,storage_temp_C,temp_stated,colour_measured_same_expt,units,figure_or_table,replicates_and_error,data_location,licence_open,first_author,last_author,corresponding_authors,institute_of_measurement,country,seed_source,growth_setting,grade,outcome_stated,fulltext_seen,notes
+C205,10.1016/j.jplph.2006.01.003,no,GS expression/protein in fruit; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C206,10.1104/pp.107.099481,no,fruit wax/cuticle study; no ethylene measurement,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C207,10.1111/j.1365-3059.2008.01858.x,no,bacterial wilt resistance in plants; not fruit ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C208,10.1016/j.jplph.2007.10.016,unclear,closed; abstract mentions ethylene production but organ/series not verified,Micro-Tom,,,,,,,,,,,,,,,F Horchani,P Raymond,,unv. (co-authors INRA Bordeaux),unv.,,,D,no,abstract_only,root hypoxia; companion of C215/C217
+C209,10.1093/pcp/pcn113,no,GABA metabolism in fruit; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C210,10.1016/j.plantsci.2008.01.019,no,transgenic developmental phenotypes; no fruit ethylene series,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C211,10.1002/jsfa.3622,no,chilling storage quality study; ethylene not among measured variables in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C212,10.1007/bf03195689,no,cold-stress transcriptome; no ethylene measurement,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C213,10.1007/s00299-009-0718-y,no,in vitro callus/shoot/root formation; not fruit,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C214,10.1016/j.jplph.2009.04.008,no,endo-beta-mannanase and softening; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C215,10.1016/j.plantsci.2010.05.003,no,carotenoid/ascorbate under root hypoxia; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C216,10.1016/j.plantsci.2010.01.013,no,hypocotyl anthocyanin; not fruit,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C217,10.4161/psb.6.1.13880,yes,,Micro-Tom,on_vine_stages,untreated WT (normoxic control plants),yes (picked at stage; jar 2 h),MG; Breaker; Turning; Orange; Red ripe,stage names (with DPA),5,22 (measurement),yes,yes (CIELAB used to define stages),unv.,Fig. 1,mean +/- SD; n>=3,Fig. 1 (figure only),free in PMC; no OA licence,Faouzi Horchani,Samira Aschi-Smiti,Faouzi Horchani,UR Ecologie Vegetale; Faculte des Sciences de Tunis; Tunis (affiliation; growth site unv.),Tunisia (unv.),n.s.,growth chamber hydroponics 23/18 C,C,yes,yes,addendum-style report; hypoxia methods cited to companion papers (C208/C215 co-authors at INRA Bordeaux)
+C218,10.1016/j.plaphy.2011.08.003,no,ascorbate transgenics; methods contain no ethylene assay,,,,,,,,,,,,,,,,,,,,,,,,,yes,
+C219,10.1016/j.phytochem.2010.12.013,no,tocopherol transgenics; no ethylene measurement,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C220,10.1007/s11033-012-1451-0,no,MsrA gene family; no fruit ethylene production series,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C221,10.1002/jsfa.4732,no,protein/amino acid/protease during ripening; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C222,10.1016/j.plaphy.2012.04.009,no,Cd stress in mutant plants; antioxidant enzymes not fruit ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C223,10.1016/j.jplph.2012.02.002,no,GDH genes and protein; no ethylene measurement,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C224,10.1016/j.postharvbio.2011.06.017,unclear,closed; abstract not retrievable; chilling + temperature pre-treatment design,Micro-Tom,unv.,,,,,,,,,,,,,,Kietsuda Luengwilai,Mikal E. Saltveit,Mikal E. Saltveit (metadata),University of California Davis (unv. dept),USA,,,D,unv.,no,same lab and growth method cited by C231 which measured ethylene; likely postharvest chilling design
+C225,10.1016/j.postharvbio.2011.05.014,unclear,closed; abstract not retrievable; GC-MS metabolite study of chilled fruit,Micro-Tom,,,,,,,,,,,,,,,Kietsuda Luengwilai,Diane M. Beckles,Diane M. Beckles (metadata),University of California Davis (unv. dept),USA,,,D,unv.,no,chilling/heat-shock design; ethylene measurement unv.
+C226,10.4161/psb.25647,no,Sl-ARF4 addendum on firmness/shelf life; full-text term search finds no ethylene production assay,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C227,,no,VIS-NIR quality phenotyping on fruit; no ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C228,10.1071/fp13239,no,GRP1 expression/circadian; no ethylene production series,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C229,10.1111/tpj.12493,no,miR156/SPL ovary and fruit development; no ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C230,10.1111/ppl.12129,no,Gentiana promoter study; not Micro-Tom fruit ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C231,10.1016/j.postharvbio.2014.06.005,yes,,Micro-Tom,postharvest_detached,other (WT chilled at 0 C; non-chilled control single time),yes,mature green,weeks at 0 C then 1 wk at 20 C,4,0 then 20 (measured at 20),yes,no,ng kg-1 s-1,Table 1,3 jars x 4 fruit per treatment; +/- type n.s.,Table 1,green author copy (eScholarship); Elsevier,Fei Tao,Mikal Saltveit,Diane M. Beckles,Dept Plant Sciences; University of California Davis; Davis CA,USA,other lab (David Weiss; Hebrew University of Jerusalem),greenhouse Davis CA (May-Aug 2012),D,yes,yes,chilling step-temperature series; growth as in Luengwilai et al. 2012a (C224)
+C232,10.1016/j.scienta.2014.06.010,no,nutrient-enriched near-isogenic lines; ethylene not expected (title/metadata only),,,,,,,,,,,,,,,,,,,,,,,,,no,
+C233,10.1016/j.phytochem.2014.11.007,no,tocopherol/isoprenoid profiling in mutants; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C234,10.1016/j.scienta.2014.12.020,unclear,publisher page blocked; abstract not retrievable via APIs,Micro-Tom,,,,,,,,,,,,,,,Carla Gonzalez,Silvana B. Boggio,Silvana B. Boggio (metadata),IBR (CONICET-UNR); Rosario,Argentina,,,D,unv.,no,MG fruit chilled 4 wk at 4 C vs Minitomato per search snippet; ethylene measurement unv.; bronze OA on ScienceDirect
+C235,10.1016/j.postharvbio.2014.08.009,unclear,closed; abstract not retrievable; RNA-seq chilling study,Micro-Tom,,,,,,,,,,,,,,,Abraham Cruz-Mendivil,Angel Valdez-Ortiz,Angel Valdez-Ortiz (metadata),Universidad Autonoma de Sinaloa; Culiacan (unv.),Mexico,,,D,unv.,no,ethylene measurement unv.
+C236,10.1073/pnas.1613910113,no,fruit ethylene measured only in Ailsa Craig; Micro-Tom not used,,,,,,,,,,,,,,,,,,,,,,,,,yes,
+C237,10.5511/plantbiotechnology.16.1102a,no,PpERS1 promoter-GUS in transgenic tomato; no fruit ethylene production series,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C238,10.1007/s13197-017-2802-6,no,review,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C239,10.1111/mpp.12463,no,pathogen resistance transgenics; not fruit ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C240,10.1007/s13205-017-0870-y,no,review,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C241,10.1016/bs.pmbts.2017.03.011,no,review,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C242,,no,conference poster abstracts collection; not a primary design record,,,,,,,,,,,,,,,,,,,,,,,,,no,
+C243,10.1111/ppl.12491,no,sHsp expression after chilling; no ethylene measurement in abstract,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C244,10.1007/s00203-017-1354-5,no,arbuscular mycorrhiza in roots; not fruit,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C245,10.5511/plantbiotechnology.18.0525a,no,qPCR reference genes; no ethylene production assay (full-text term search),,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C246,10.3390/ijms19082290,no,PG gene family expression; no ethylene production,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C247,10.1093/aob/mcy007,no,gene evolution in Solanaceae; no ethylene measurement,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C248,10.1007/s00299-018-2310-9,no,coffee promoter in tomato; not fruit ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C249,10.1016/j.jplph.2017.11.013,no,UV-A/B on plants; no fruit ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C250,10.1093/aob/mcy178,no,WT AC for profiling; Micro-Tom used for VIGS/CRISPR; no ethylene production assay,,,,,,,,,,,,,,,,,,,,,,,,,yes,
+C251,10.1007/s00438-018-1505-7,no,ethylene receptor mutants; seedling triple response and shelf life; no fruit ethylene production assay,,,,,,,,,,,,,,,,,,,,,,,,,yes,
+C252,10.1016/j.foodchem.2018.08.026,unclear,closed; abstract names ethylene only in interpretation; dynamic fruit series of MT and hormone mutants,Micro-Tom,unv.,,,,,,,,,,,,,,Y Li,B Ouyang,,unv.,unv.,,,D,no,abstract_only,if ethylene measured it would be on-vine developmental series
+C253,10.1016/j.ecoenv.2019.109747,no,Cd/Se in plants; ethylene production of plants not fruit series,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C254,10.1111/plb.12952,no,ionising radiation on photosynthesis/fruit traits; no ethylene,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
+C255,10.5511/plantbiotechnology.20.0422a,no,TIL/CHL heat and oxidative stress; no fruit ethylene production,,,,,,,,,,,,,,,,,,,,,,,,,abstract_only,
