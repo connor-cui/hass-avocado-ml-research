@@ -10,11 +10,13 @@ change before any freeze.
 pre-specified outcome N1. The student delegated the choice of path in chat ("do what's best and more aligned with
 reaching the ultimate research goal"). Chosen: option (a), outcome N2, a **single-lab calibration study** whose main
 product is a tomato activation energy for the climacteric switch (the arm's special value: the only
-multi-temperature Momotaro series), **plus an exploratory, descriptive external check** on the two labs the Phase 1
-search found (Gifu, Mie). The external check is a logged deviation from claim page section 4 (which stops the arm
+multi-temperature Momotaro series), **plus an exploratory, descriptive external check** on the labs the Phase 1
+search found (planned: Gifu and Mie; after the blind series-list check, Gifu only, Mie excluded by X3). The external check is a logged deviation from claim page section 4 (which stops the arm
 when condition (3) fails); it never counts toward any verdict or toward G, and is reported as "post-no-go,
-exploratory". Revision 2 changes sections 3, 4, 7, 8, 9, 10, 12 (approval note) and adds 13 (revision 3 after review 1 of 2026-12-10); nothing in it depends on any ethylene value (none has
-been digitised or viewed by this session).
+exploratory". Revision history: revision 2 (12-10) changed sections 9, 10, 12 (approval note) and added 13; revision 3 (12-10,
+after independent review 1 and the blind series-list check) changed sections 3, 4, 4a, 7, 8, 10, 11 and 12;
+revision 4 (12-10, after independent review 2) changed sections 3, 7, 8, 9, 10, 12 and 13. Nothing in any revision
+depends on an ethylene value (none has been digitised or viewed by this session).
 
 What the author knew when writing it: the claim page's section 7 (prior exposure), and Phase 1 metadata only
 (bibliographic and design fields: cultivar names, institutions, temperatures, start stages, point counts, units,
@@ -67,9 +69,18 @@ values, fit or residuals; when a series is excluded, results with it included ar
 | X9 | Inventory-only codes (not series rules): N-POINTS no plotted or tabulated ethylene time series; ACCESS full text not accessible; UNCONFIRMED series existence not shown |
 | X8 | Storage below 12 C or above 25 C, or chilling then rewarming: outside the claim domain; used only in the 5 C stress test (C1-C3) or reported descriptively |
 
-X3 is applied to how the fruit are stored between measurements: a static assay that seals the fruit only for the
-measurement (A1: 2 h; A3: a fixed assay time, duration unstated, quality weakness "enclosure unstated"; GIF: 1 h)
-is not storage enclosure.
+**X3 vs F3 boundary.** X3 concerns the container the fruit **live in** during storage: closed without ethylene
+scrubbing for at least 12 h in every 24 h (MIE: closed desiccator, ventilated every 24 h). F3 concerns a
+**measurement incubation** of at least 12 h after which the fruit return to open storage. A static assay that seals
+the fruit only for the measurement is neither. Methods text (development papers, read by a subagent):
+- A3 (Suga 2014, p. 280): fruit stored in polypropylene container boxes; for measurement "2～3個入れ一定時間密閉"
+  (2-3 fruit sealed in a 2.5 L desiccator for a fixed time). Not X3; quality weakness "enclosure unstated"
+  (sealing time not given).
+- A1 (Nakamura 2010, p. 68): measured fruit "測定用チャンバ内に入れた状態で保蔵" (stored inside the measurement
+  chambers); each fruit "密閉" (sealed) for the assay, "密閉直後および2h後" (measured right after sealing and 2 h
+  later), which implies the chambers were not sealed between assays; not stated directly. Not X3; quality weakness
+  "enclosure unstated"; sensitivity: A1 dropped.
+- GIF (metadata): 1 h static jar, ventilated between measurements. Not X3.
 
 Flags (kept, labelled, dropped in a sensitivity set): F1 enclosed 4-12 h per day; F2 handling stress (infiltration,
 injection) in the control; F3 accumulation assay of at least 12 h; F4 start stage defined from the fruit's own
@@ -127,9 +138,11 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Identifiable parameterisation:** fitted shared terms log theta (theta = kdiff Km_clim / Vmax at 25 C), log
   kclim at 25 C, and the take-off threshold f* reported as a derived constrained quantity; kdiff fixed at 15 d-1 at
   25 C (sensitivities 10 and 25); lab log-scales sum to zero; temperature terms anchored at 25 C. **f0:** A3's three series come
-  from one harvest lot selected at one colour criterion, so they share **one** f0 (primary); per-series f0 is a
-  sensitivity. Each A1 trace has its own f0 (individual fruit). f0 is parameterised on the logit gap scale above
-  f*(T), as in the Ailsa Craig repaired pooling.
+  from one harvest lot selected at one colour criterion, so they share **one absolute** f0, fitted as logit f0
+  (bounds logit 0.001 to logit 0.999). The gap at each temperature, g(T) = logit f0 - logit f*(T), is derived and
+  reported, never constrained; if f0 lies at or below f*(T) at some temperature, the model predicts no take-off there,
+  and that is reported as fitted, not corrected. Sensitivity: one free logit f0 per A3 series. Each A1 trace has its
+  own absolute logit f0 (individual fruit).
 - **Parent source (R):** primary = the frozen Ailsa Craig refit (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json`,
   hash recorded at freeze) as the prior centre (log-normal priors, SD 1 on the log scale) and starting values;
   sensitivity = avocado Table 2 values as the prior centre. Reason: tomato is biologically closer; the Ailsa Craig
@@ -137,14 +150,21 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Activation energy rule (decides E1/E2 and the primary model):** Ea_clim is fitted jointly with the other shared
   terms on A1 and A3, with a normal prior centred at 59 kJ/mol (SD 20 kJ/mol) and bounds 20-150 kJ/mol. **E1** needs
   all of:
-  1. the **data-only** 95 % profile interval (likelihood without the Ea prior term) lies strictly inside 20-150 kJ/mol;
-  2. the posterior SD of Ea_clim (Laplace approximation at the optimum) is at most 0.5 x the prior SD (10 kJ/mol);
-  3. the estimate is not at a bound;
+  The reported estimate is the **posterior mode** (all priors in place); the same estimator is used in recovery.
+  1. the **Ea-prior-free** 95 % profile interval (the objective without the Ea prior term; the priors on theta,
+     kclim and the lab scales stay in place; threshold: chi-square(1) 3.84 / 2 on the negative log objective) lies
+     strictly inside 20-150 kJ/mol;
+  2. the posterior SD of Ea_clim (Laplace approximation at the mode) is at most 10 kJ/mol (0.5 x the prior SD);
+  3. the estimate is not at a bound (more than 1 kJ/mol from 20 and from 150);
   4. **synthetic recovery** passes: true Ea_clim 35, 59 and 90 kJ/mol (other shared terms at the fitted values);
      50 replicates per truth at the real design (A1 and A3 time points, weights and sd_dig), residual noise at the
      fitted sigma plus the digitisation SD, seed 20261208; bias = median(estimate / truth) within 0.80-1.25 at
-     every truth, and coverage of the 95 % profile interval at least 0.85 at every truth (coverage computed on the
-     first 20 replicates per truth, to bound run time).
+     every truth, and the Ea-prior-free 95 % profile interval covers the truth in at least 17 of the first 20
+     replicates at every truth (an interval cut off at a bound counts as covering if the truth lies inside the cut
+     interval). A replicate whose optimiser fails or whose Hessian is not positive definite counts as not covering
+     and is left out of the bias median; if more than 5 of 50 replicates fail at any truth, criterion 4 fails.
+  E1/E2 is decided **once, on the primary set**. Sensitivity sets report their Ea mode and Ea-prior-free profile
+  interval only (no recovery; criterion 2 is not computed under the flat prior) and never change E1/E2.
   Otherwise **E2**: the primary model uses 59 kJ/mol fixed. Either way the fitted value and all four checks are
   reported. Ea_diff 19 kJ/mol and Ea for Vmax 0 stay fixed (transferred assumptions). The range 15-25 C in one lab
   is narrow for an Arrhenius term; any E1 value is "a single-lab estimate".
@@ -157,29 +177,36 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Observation model for cumulative ethylene (primary):** cumulative values are differenced into interval-mean
   rates and fitted against the model's integrated efflux over each interval divided by the interval length.
   **Sensitivity:** the cumulative curve fitted directly with AR(1) residuals.
+- **Bounds:** Ea_clim 20-150 kJ/mol; log theta and log kclim at 25 C within ln(100) of the Ailsa Craig values; logit
+  f0 as above; log lab scale within ±ln(10); sigma 0.01-3. "At a bound" = within 1 % of the parameter's bounded
+  range (1 kJ/mol for Ea).
 - **Calibration acceptance (D1-D3):** no parameter at a bound; finite profile intervals for theta and kclim at
   25 C; recovery bias reported beside every estimate. **Fallback:** Ea_clim fixed at 59 kJ/mol and theta fixed at
   the Ailsa Craig value, fitting kclim at 25 C and f0 only.
 
 ## 8. Cold-start information rule (all models)
 
-- **Mature-green start:** f0 = the development cluster's pooled mature-green gap above f*(T).
-- **Breaker or turning start (used in the external check; pre-specified here without Momotaro test data):** f0 = expit(logit f*(T) + 0.05), the minimum gap used in the Ailsa Craig `cold_f0` rule,
-  i.e. ripening just taking off. *Disclosure: written after Phase 1 showed that some candidate clusters start at
-  turning or breaker (metadata only).*
-- Lab scale 1 in cold start. Temperature: stated, or the grid in section 10.
-- The comparators receive the same information. Mature-green start: the comparator starts at the development
-  curve's day 0. Breaker or turning start: the comparator starts at the day on which the development SITAR mean
-  curve first reaches 10 % of its rise on the log scale (from its day-0 value to its maximum), the comparator's own
-  "ripening just taking off". Temperature enters through the same Arrhenius factor (the primary model's
-  Ea_clim) on a 25 C-equivalent time axis.
+Both the model and the comparator start from **one development-time anchor** t_start on the development time axis
+(mature-green day 0) at the external series' temperature T:
+- **Mature-green start:** t_start = 0. The model starts from A3's shared absolute f0 (the development lot at mature
+  green) at temperature T.
+- **Breaker start:** t_start = t_br(T), the day on which the primary development fit at temperature T first reaches
+  f = f*(T) (the model's take-off, taken as breaker). **Turning start:** t_start = t_br(T) + 1 d (turning is the
+  next USDA stage after breaker, about 1-2 days later at 20 C; assumption, sensitivities +0 d and +2 d).
+  *Disclosure: written after Phase 1 showed that the external cluster starts at turning (metadata only).*
+- **Model:** starts from the primary development fit's state (f, C) at t_start and temperature T; lab scale 1.
+- **Comparator:** the SITAR-type development mean curve, its time axis scaled from 25 C to T with the primary model's
+  Ea_clim, evaluated from t_start onward and re-timed so that t_start is the external day 0.
+- Temperature: as stated by the external paper (both external series state one).
 
 ## 9. Scores, comparators and decision rule
 
 - **Primary score (development and test):** cold-start shape score: centred log(y + 0.1) RMSE per series (each
   series' observed and predicted log values centred on their own means over the observed times), mean per lab.
 - **Warm score (secondary):** log(y + 0.1) RMSE on points 3 onward after fitting each model's two warm parameters
-  on the first 2 points.
+  on the first 2 points. Model: the start offset (logit f at external day 0; prior centred on the cold-start value,
+  SD 0.5) and the log lab scale (prior N(0, 0.6^2)), as in the Ailsa Craig "Gwanpua v2" warm start. Comparator:
+  time shift and log size (section below).
 - **Primary cold comparator:** SITAR-type size-and-shift curve (`model/ailsa_craig/baseline_sitar.py` copied as a
   pre-planned adaptation; natural spline df 5, with 4 and 6 as sensitivities), fitted on the development series,
   with the information rule of section 8.
@@ -195,7 +222,8 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   sign-flip test passing at 0.05; the sign-flip p is always reported. With G under 6, the claim page's descriptive
   and estimation rows apply.
 - **Development:** calibration only (no leave-one-lab-out, no tuning, no development decision rule; one model, no
-  candidate variants). Within-cluster experiment folds (A1 vs A3) are reported as within-lab fit checks.
+  candidate variants). Within-cluster experiment folds are reported as within-lab fit checks: (i) fit on A3 alone, predict A1 (25 C)
+  in cold start; (ii) fit on A1 alone with Ea_clim at its primary value, predict A3's 25 C series in cold start.
 - **Calibration outputs (primary product of the N2 study):** Ea_clim with its 95 % profile interval and synthetic
   recovery bias (E1/E2 rule, section 7); kclim at 25 C and f*(T) at 15, 20 and 25 C; theta with its interval; the
   per-temperature fit (log RMSE and shape score per series); and a leave-one-temperature-out check inside A3
@@ -220,9 +248,10 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   for completeness", never counted. Listed in `docs/momotaro_test_clusters.md`. The analysis is **descriptive
   only**: per cluster, the cold-start
   shape-score difference (model minus SITAR-type curve) and its class against the margin (better, worse, no clear
-  difference); the warm-start difference is reported for both clusters, also descriptively. No test, no interval, no e-value decision. Sealed digitisation as the brief's
+  difference); the warm-start difference is reported for GIF (and for the excluded MIE, shown only), also
+  descriptively. No test, no interval, no e-value decision. Sealed digitisation as the brief's
   Phase 4. Partly exposed KOR and the sensitivity-only Dotaerang series (B1-01, A1-002) are not scored.
-- **[Not applicable after the no-go; kept for the record only.]** **Temperature-grid robustness rule** (both external clusters state their temperature): a test cluster without a stated constant temperature is predicted on the
+- **[Not applicable after the no-go; kept for the record only.]** **Temperature-grid robustness rule** (the external series states its temperature): a test cluster without a stated constant temperature is predicted on the
   grid 19.0-25.0 C (step 0.5, weights N(22, 1.5)); it counts as better or worse only if its sign holds at every grid
   temperature.
 - **[Not applicable after the no-go; kept for the record only.]** **Fixed sequence:** (1) cold superiority vs the SITAR-type curve; (2) only if (1) passes, warm non-inferiority at
@@ -231,8 +260,9 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **[Not applicable after the no-go; kept for the record only.]** **Power (exact sign-flip, one-sided 0.05, effect in between-lab SD units; from the Ailsa Craig test-B draft):**
   G = 6: 0.64 at 1 SD, 0.92 at 1.5 SD; G = 8: 0.79 / 0.98.
 - **[Not applicable after the no-go; kept for the record only.]** **Betting e-value:** E = product over clusters of (1 + 0.5 s_j), s_j = +1 better, -1 worse, 0 no clear difference.
-- **Scoring date:** scored once on 2027-01-31 (aligned with the project's data cutoff), or earlier the same day the
-  frozen model is fitted if the scorer is ready, never twice; no early stop.
+- **Scoring date:** the external check is scored exactly once, by 2027-01-31 (the project's data cutoff). It may run
+  earlier only after the freeze, the primary development fit and the scorer's hash are all committed and pushed.
+  There is one run and no early stop.
 - **Scorer:** written from the frozen protocol alone, independently reviewed, hashed, dry-run on development only,
   run once under a lock (as `model/ailsa_craig/score_testA.py`).
 
@@ -240,7 +270,8 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 
 Per-series A3 f0; Ea_clim prior SD 40 kJ/mol and flat (bounds only); Ea_diff 10 and 30 kJ/mol; digitisation at 0, 1 and 2 x sd_dig; kdiff 10 / 15 / 25 d-1; parent source (Ailsa
 Craig vs avocado); Student-t nu = 4; cumulative AR(1) observation model; SITAR df 4 / 6; quality weights all 1;
-cultivar sets strict 'Momotaro', "unverified Momotaro-named" and "pink Momotaro"; flags F1-F5 dropped.
+cultivar sets strict 'Momotaro', "unverified Momotaro-named" and "pink Momotaro"; flags F1-F5 dropped; A1 dropped
+(enclosure between assays not stated directly); turning anchor +0 d and +2 d.
 
 ## 12. Series list and go/no-go (metadata only, 2026-12-08)
 
@@ -274,7 +305,7 @@ Sensitivity-only series (cultivars outside the primary group): KOR B1-01 (Dotaer
 | (1) cultivar definition accepts the Momotaro-series rows | **met** on breeding grounds plus the Japanese-institution seed-source rule (section 1, disclosed as written after Phase 1 metadata) |
 | (2) Hokkaido has an air-control series of at least 4 points | **not met**: 0 plotted or tabulated points in every accessible record |
 | (3) Choi & Bae have at least 4 points from mature green | **not shown**: full text unavailable; the 2003 version has no ethylene figure or table |
-| (4) a further cluster counts toward G | **met**: Gifu and Mie, both found by the documented Phase 1 search |
+| (4) a further cluster counts toward G | **met**: Gifu and Mie, both found by the documented Phase 1 search (12-10 note: Mie later fails X3; (4) rests on Gifu alone, which does not change the no-go) |
 
 **Decision: NO-GO (outcome N1).** Conditions (2) and (3) fail, and the claim page keeps (3) even when (4) gives two
 primary clusters. Under the general rule (development plus at least 2 test clusters) the count would be met (DEV,
@@ -288,12 +319,19 @@ external check of section 10 (revision 2). Reason: the arm's unique value for th
 temperature factor (multi-temperature series in one lab), which the single-lab calibration delivers; the two labs
 found by the search give an honest, labelled first look at transfer without any claim.
 
-## 13. After the no-go: what each result may say (revision 2)
+## 13. After the no-go: what each result may say (revision 4)
 
-| Result | Allowed wording |
+Claim page rows apply word for word: N2 (the study as a whole), D1-D3 (calibration), E1/E2 (activation energy),
+E3 ("not tested externally"), C3 ("Stress test not evaluable: [reason]."). Quoted from the claim page:
+
+- N2: "Single-lab calibration study: how well the model can be fitted to one lab's Momotaro data. Calibration is not
+  validation; nothing is claimed about other labs." Any activation energy: "a single-lab estimate".
+- E1: "Single-lab estimate of tomato Ea_clim: value (interval; recovery bias b), from one lab cluster."
+- E2: "One lab's data did not determine tomato's activation energy ([reason]); the avocado value was kept."
+
+Additions for this path, each labelled where it is reported:
+
+| Result | Wording |
 |---|---|
-| Calibration fits A1 and A3 | "Single-lab calibration: the model can be fitted to one lab's Momotaro data at 15-25 C. Calibration is not validation." |
-| Ea_clim meets E1 | "A single-lab estimate of the climacteric activation energy for Momotaro: X kJ/mol (95 % profile interval ...), replacing the avocado value for this lab." |
-| Ea_clim fails E1 | "The data do not identify Ea_clim; the avocado value (59 kJ/mol) is kept." |
-| Leave-one-temperature-out in A3 | "Within one lab, the model fitted at two temperatures predicted the third with shape score ...; this is a within-lab check." |
-| External check (GIF) | "Exploratory, after a failed go/no-go, one external lab: the model's cold-start shape score was better than / worse than / not clearly different from the comparator's." MIE beside it as "excluded by X3, shown for completeness". Never "validated", "generalises", "significant" or "confirms". |
+| Leave-one-temperature-out (within A3) | "Within-lab temperature check: fitted on two of A3's temperatures, the model's cold-start shape score at the third was [x] against the comparator's [y]." |
+| External check (GIF), **deviation from claim page section 4** | Claim page row T1-T4 / W1 sentences with G = 1, prefixed "Exploratory, after a failed go/no-go (logged deviation):". MIE beside it as "excluded by X3, shown for completeness". Never "validated", "generalises", "significant" or "confirms". |
