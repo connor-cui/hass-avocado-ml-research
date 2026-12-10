@@ -17,7 +17,7 @@ exploratory". Revision history: revision 2 (12-10) changed sections 9, 10, 12 (a
 after independent review 1 and the blind series-list check) changed sections 3, 4, 4a, 7, 8, 10, 11 and 12;
 revision 4 (12-10, after independent review 2) changed sections 3, 7, 8, 9, 10, 12 and 13; revision 5 (12-10,
 after independent review 3) changed sections 7, 8, 9 and 13; revision 6 (12-10, after independent review 4)
-changed sections 7, 8, 9 and 13; revision 7 (12-10, after independent review 5) changed sections 7, 8 and 10; revision 8 (12-10, after independent review 6) changed sections 7 and 9. Nothing in any revision
+changed sections 7, 8, 9 and 13; revision 7 (12-10, after independent review 5) changed sections 7, 8 and 10; revision 8 (12-10, after independent review 6) changed sections 7 and 9; revision 9 (12-10, after the final review 7: MEETS AFTER MINOR FIXES) changed sections 7, 8 and 9. Nothing in any revision
 depends on an ethylene value (none has been digitised or viewed by this session).
 
 What the author knew when writing it: the claim page's section 7 (prior exposure), and Phase 1 metadata only
@@ -148,11 +148,13 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Complete parameter set (revision 6).** Only the product of internal ethylene scale and lab scale is identifiable
   (scale symmetry of C, Vmax and Km_clim). So **Km_clim is fixed** at the Ailsa Craig value 5.8e-4 mol m-3, and
   **Vmax is derived**, Vmax = kdiff(25 C) Km_clim / theta. **One DEV log lab scale** (single lab, single unit basis
-  after section 6 conversions) is fitted with prior N(0, 0.6^2); there is no sum-to-zero rule with one lab.
+  after section 6 conversions) is fitted with prior N(0, 0.6^2); there is no sum-to-zero rule with one lab. If the
+  unit prefix of A1 or A3 cannot be confirmed at digitisation, one log scale per paper is fitted instead, each with
+  prior N(0, 0.6^2).
   Fitted: log theta, log kclim(25 C), Ea_clim (section rule), logit f0 (section above), the DEV log lab scale, log
   sigma. Conversion to `simulate_ac`'s reference 283 K: k_ref = k_25 exp((Ea/R)(1/298.15 - 1/283)) for kclim (Ea_clim)
-  and kdiff (Ea_diff 19 kJ/mol); Vmax has Ea 0. Starts and seed: 8 starts (the Ailsa Craig values with Ea 59 kJ/mol,
-  plus 7 jittered: SD 0.5 on log and logit scales, SD 15 kJ/mol on Ea), seed 20261208; the best objective is kept.
+  and kdiff (Ea_diff 19 kJ/mol); Vmax has Ea 0. Starts and seed: 8 starts (the Ailsa Craig values of theta and kclim(25 C), Ea 59 kJ/mol, every logit f0 at
+  logit 0.24 (the Ailsa Craig f0 prior centre), log lab scale 0, sigma 0.5; plus 7 jittered: SD 0.5 on log and logit scales, SD 15 kJ/mol on Ea), seed 20261208; the best objective is kept.
   Recovery uses the same jitter SDs.
 - **Point weights in the likelihood:** each series' total weight is its section 4 weight; within a series every
   point has weight nbar / n_i (as in `baseline_sitar.py`), so series count by weight, not by number of points. The
@@ -207,7 +209,7 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   **Sensitivity:** the cumulative curve fitted directly with AR(1) residuals.
 - **Bounds:** Ea_clim 20-150 kJ/mol; log theta and log kclim at 25 C within ln(100) of the Ailsa Craig values; logit
   f0 as above; log lab scale within ±ln(10); sigma 0.01-3. "At a bound" = within 1 % of the parameter's bounded
-  range (1 kJ/mol for Ea).
+  range; for Ea, within 1 kJ/mol (this overrides the 1 % rule).
 - **Calibration score reported with D1:** the in-sample shape score per series of the primary fit and of the
   SITAR-type curve, aggregated with section 4 weights.
 - **Calibration acceptance (D1-D3):** no parameter at a bound; finite profile intervals for theta and kclim at
@@ -244,8 +246,9 @@ Both the model and the comparator start from **one development-time anchor** t_s
   t25 in [0, the largest development t25]; t_br is the first time on a 0.01-d grid (25 C-equivalent, converted to T)
   at which the curve has completed 10 % of that rise. For prediction at T the curve is evaluated from t_start onward
   on T's time axis and re-timed so that t_start is the external day 0.
-- **Units in the external series:** if a conversion would need a fruit mass that is not stated, the series keeps its
-  own unit scale; the cold shape score is scale-free and the warm lab scale absorbs it.
+- **Units in the external series:** if a conversion to µL kg-1 h-1 would need a fruit mass that is not stated, a
+  nominal Momotaro fruit mass of 200 g is used (sensitivities 150 and 250 g), because the +0.1 offset makes the log
+  score depend on the unit.
 - Temperature: as stated by the external paper (both external series state one).
 
 ## 9. Scores, comparators and decision rule
@@ -254,7 +257,7 @@ Both the model and the comparator start from **one development-time anchor** t_s
   series' observed and predicted log values centred on their own means over the observed times), mean per lab.
 - **Warm score (secondary):** log(y + 0.1) RMSE on points 3 onward after fitting each model's two warm parameters
   on the first 2 points. Model: logit f at external day 0 (free, prior N(cold-start
-  value, 0.5^2); no gap floor) and the log lab scale (prior N(0, 0.6^2)); C at day 0 reset to the quasi-steady-state
+  value, 0.5^2); no gap floor) and the log lab scale (prior N(0, 1), the same as the comparator's log size); C at day 0 reset to the quasi-steady-state
   value at that f; residual SD sqrt(sigma^2 + sd_dig^2) with sigma from the primary development fit. This differs
   from the Ailsa Craig "Gwanpua v2" warm start, which parameterised a gap above f*(T) with a floor. Comparator: time
   shift (prior centred on t_start, SD 5 d) and log size (prior N(0, 1)), residual SD sqrt(s^2 + sd_dig^2) with s
