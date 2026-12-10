@@ -18,8 +18,8 @@ GitHub. Last update: 2026-12-08.
 |---|---|---|
 | 0. Claim page | **APPROVED 12-08** (revision 4, SHA-256 f1eea4d5...dedf789), by the AI under the student's conditional delegation after two independent AI reviews. Hypothesis: the student's, in `docs/momotaro_hypothesis_STUDENT.md`, due before reading the Phase 1 inventory | `docs/momotaro_context_and_claims.md` |
 | 1. Inventory, metadata only | **done 12-08** (searches, design checks, independent recheck, point counts; hashed) | `docs/momotaro_inventory.md`, `data/inventory/` |
-| 2. Protocol, go/no-go | **NO-GO 12-08 accepted 12-10** (delegated); path: single-lab calibration (N2) plus exploratory external check (GIF, MIE); protocol revision 2 under review | `docs/momotaro_protocol_DRAFT.md` section 12 |
-| 3. Test lock-away and freeze | not started | |
+| 2. Protocol, go/no-go | **NO-GO 12-08 accepted 12-10** (delegated). Path: single-lab calibration (N2) + exploratory check on GIF (MIE excluded, X3). Protocol **revision 8** after 6 independent reviews (each found real issues, now fixed) | `docs/momotaro_protocol_DRAFT.md` |
+| 3. Test lock-away and freeze | test list written (`docs/momotaro_test_clusters.md`); **freeze waits on the student**: hypothesis file, explicit OK of the claim-page deviation, then one final review | |
 | 4-10 | not started | |
 
 ## Latest results
@@ -34,12 +34,14 @@ Review, freeze and digitisation may continue.
 
 ## What waits on the student
 
-1. **Approve or reject the no-go** and choose an option: (a) single-lab calibration study labelled as such, (b) wait
-   for more data (for example library copies of the Hokkaido dissertation and Choi & Bae 2007), (c) drop the cultivar,
-   or a logged deviation amending conditions (2)-(3) (see the protocol draft section 12). Nothing is fitted until then.
-2. Write the hypothesis in your own words in `docs/momotaro_hypothesis_STUDENT.md` **before reading the Phase 1
-   inventory** (the AI does not write it).
-3. Optional: read the approved claim page yourself; any change now needs a logged deviation.
+1. **Write your hypothesis** in `docs/momotaro_hypothesis_STUDENT.md` (your own words; do this before reading
+   `docs/momotaro_inventory.md`). The protocol freeze waits for it.
+2. **Say yes or no to the deviation**: an exploratory, descriptive check on one external lab (Gifu) after the
+   go/no-go failed. The claim page would have stopped the arm; reviewers asked for your explicit OK, not a general
+   delegation. If no, the study is calibration only.
+3. **Confirm the Micro-Tom arm has frozen or stopped** (when it has). No Momotaro fit runs before that.
+4. A subagent installed PyMuPDF into a temporary scratchpad environment without asking (outside the project);
+   logged as a process deviation.
 
 ## How to resume
 
