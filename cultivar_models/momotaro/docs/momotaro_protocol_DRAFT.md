@@ -17,7 +17,7 @@ exploratory". Revision history: revision 2 (12-10) changed sections 9, 10, 12 (a
 after independent review 1 and the blind series-list check) changed sections 3, 4, 4a, 7, 8, 10, 11 and 12;
 revision 4 (12-10, after independent review 2) changed sections 3, 7, 8, 9, 10, 12 and 13; revision 5 (12-10,
 after independent review 3) changed sections 7, 8, 9 and 13; revision 6 (12-10, after independent review 4)
-changed sections 7, 8, 9 and 13; revision 7 (12-10, after independent review 5) changed sections 7, 8 and 10. Nothing in any revision
+changed sections 7, 8, 9 and 13; revision 7 (12-10, after independent review 5) changed sections 7, 8 and 10; revision 8 (12-10, after independent review 6) changed sections 7 and 9. Nothing in any revision
 depends on an ethylene value (none has been digitised or viewed by this session).
 
 What the author knew when writing it: the claim page's section 7 (prior exposure), and Phase 1 metadata only
@@ -167,8 +167,8 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   all of:
   The reported estimate is the **posterior mode** (all priors in place); the same estimator is used in recovery.
   1. the **Ea-prior-free** 95 % profile interval lies strictly inside 20-150 kJ/mol and contains the posterior mode.
-     Ea-prior-free objective: the negative log objective without the Ea prior term (priors on theta, kclim, f0 and
-     the lab scale stay); its minimum is found by re-optimising all parameters with Ea free; the interval is the set
+     Ea-prior-free objective: the negative log objective without the Ea prior term (priors on theta, kclim and the lab
+     scale stay; logit f0 has bounds only, no prior); its minimum is found by re-optimising all parameters with Ea free; the interval is the set
      of Ea whose re-optimised objective is at most that minimum + 1.92. E1 quotes the posterior mode with this
      interval; if the mode lies outside it, criterion 1 fails;
   2. the posterior SD of Ea_clim (Laplace approximation at the mode) is at most 10 kJ/mol (0.5 x the prior SD);
@@ -186,7 +186,7 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   Under E2 the primary model is refitted with Ea_clim fixed at 59 kJ/mol and all other parameters free; the D1-D3
   checks apply to that fit. Order: the primary fit is run first and E1/E2 decided on it; if the calibration fallback (D2/D3) is then needed,
   Ea_clim is fixed at 59 kJ/mol and the outcome is E2 (reason "calibration fallback"). Recovery fits use 4 starts
-  (the mode plus 3 jittered, seed 20261208); profile limits are found by warm-started bisection from the mode to a
+  (the mode plus 3 jittered, seed 20261208); profile limits are found by warm-started bisection from the Ea-prior-free minimiser to a
   tolerance of 0.5 kJ/mol. If recovery has not finished by 2027-01-17, criterion 4 fails. The bias quoted in the E1
   sentence is the one at truth 59 kJ/mol; all three are reported. Either way the fitted value and all four checks are
   reported. Ea_diff 19 kJ/mol and Ea for Vmax 0 stay fixed (transferred assumptions). The range 15-25 C in one lab
@@ -211,7 +211,9 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Calibration score reported with D1:** the in-sample shape score per series of the primary fit and of the
   SITAR-type curve, aggregated with section 4 weights.
 - **Calibration acceptance (D1-D3):** no parameter at a bound; finite profile intervals for theta and kclim at
-  25 C; recovery bias reported beside every estimate. **Fallback:** Ea_clim fixed at 59 kJ/mol and theta fixed at
+  25 C, each computed with that parameter's own prior removed (re-optimised minimum + 1.92), "finite" meaning both
+  limits strictly inside the parameter's bounds; recovery bias reported beside every estimate (from the truth-59
+  replicates of the E1 recovery study; for the E2 refit and the fallback, "not computed"). **Fallback:** Ea_clim fixed at 59 kJ/mol and theta fixed at
   the Ailsa Craig value; free: log kclim(25 C), the f0s (as above), the DEV log lab scale and log sigma. Fallback
   pass checks: no free parameter at a bound and a finite profile interval for kclim at 25 C.
 
@@ -274,7 +276,7 @@ Both the model and the comparator start from **one development-time anchor** t_s
 - **Development:** calibration only (no leave-one-lab-out, no tuning, no development decision rule; one model, no
   candidate variants). Within-cluster experiment folds are reported as within-lab fit checks: (i) fit on A3 alone (Ea_clim refitted under E1,
   fixed under E2), predict A1 (25 C) in cold start from A3's shared absolute f0; (ii) fit on A1 alone with Ea_clim at its primary value, predict A3's
-  25 C series in cold start from the mean logit f0 of the A1 traces. No f0 comes from the predicted series.
+  25 C series in cold start from the section-4-weighted mean logit f0 of the A1 traces. No f0 comes from the predicted series.
 - **Calibration outputs (primary product of the N2 study):** Ea_clim with its 95 % profile interval and synthetic
   recovery bias (E1/E2 rule, section 7); kclim at 25 C and f*(T) at 15, 20 and 25 C; theta with its interval; the
   per-temperature fit (log RMSE and shape score per series); and a leave-one-temperature-out check inside A3
