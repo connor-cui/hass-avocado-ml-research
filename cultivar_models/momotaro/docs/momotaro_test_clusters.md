@@ -1,6 +1,6 @@
 # Momotaro arm: test clusters (post-no-go exploratory external check)
 
-AI-written (Claude), 2026-12-08/10. Protocol draft revision 3, section 10. Whole clusters; assigned by the split
+AI-written (Claude), 2026-12-08/10. Protocol draft revision 5, section 10. Whole clusters; assigned by the split
 rule (everything outside the development cluster that qualifies by metadata and is not partly exposed). Metadata
 only: no value of these series has been digitised or viewed by the main session. A metadata subagent viewed the
 figures on 2026-12-08 to count points and reported counts only.

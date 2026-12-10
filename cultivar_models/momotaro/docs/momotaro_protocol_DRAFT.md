@@ -15,7 +15,8 @@ search found (planned: Gifu and Mie; after the blind series-list check, Gifu onl
 when condition (3) fails); it never counts toward any verdict or toward G, and is reported as "post-no-go,
 exploratory". Revision history: revision 2 (12-10) changed sections 9, 10, 12 (approval note) and added 13; revision 3 (12-10,
 after independent review 1 and the blind series-list check) changed sections 3, 4, 4a, 7, 8, 10, 11 and 12;
-revision 4 (12-10, after independent review 2) changed sections 3, 7, 8, 9, 10, 12 and 13. Nothing in any revision
+revision 4 (12-10, after independent review 2) changed sections 3, 7, 8, 9, 10, 12 and 13; revision 5 (12-10,
+after independent review 3) changed sections 7, 8, 9 and 13. Nothing in any revision
 depends on an ethylene value (none has been digitised or viewed by this session).
 
 What the author knew when writing it: the claim page's section 7 (prior exposure), and Phase 1 metadata only
@@ -165,9 +166,18 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
      and is left out of the bias median; if more than 5 of 50 replicates fail at any truth, criterion 4 fails.
   E1/E2 is decided **once, on the primary set**. Sensitivity sets report their Ea mode and Ea-prior-free profile
   interval only (no recovery; criterion 2 is not computed under the flat prior) and never change E1/E2.
+  Order: the primary fit is run first and E1/E2 decided on it; if the calibration fallback (D2/D3) is then needed,
+  Ea_clim is fixed at 59 kJ/mol and the outcome is E2 (reason "calibration fallback"). Recovery fits use 4 starts
+  (the mode plus 3 jittered, seed 20261208); profile limits are found by warm-started bisection from the mode to a
+  tolerance of 0.5 kJ/mol. If recovery has not finished by 2027-01-31, criterion 4 fails. The bias quoted in the E1
+  sentence is the one at truth 59 kJ/mol; all three are reported.
   Otherwise **E2**: the primary model uses 59 kJ/mol fixed. Either way the fitted value and all four checks are
   reported. Ea_diff 19 kJ/mol and Ea for Vmax 0 stay fixed (transferred assumptions). The range 15-25 C in one lab
   is narrow for an Arrhenius term; any E1 value is "a single-lab estimate".
+- **theta and f* at other temperatures:** theta(T) = kdiff(T) Km_clim / Vmax with kdiff(T) from Ea_diff 19 kJ/mol;
+  f*(T) = (1 - sqrt(1 - 4 theta(T)/kclim(T)))/2 (`take_off_threshold`). If 4 theta(T)/kclim(T) >= 1, f*(T) is
+  undefined and reported as "no take-off possible at T under the fit"; a derived A3 gap at that T is then reported
+  as undefined.
 - **E3 (external check of Ea):** not tested externally: neither external cluster has 2 or more temperatures.
 - **5 C stress test (C1-C3):** outcome C3, not evaluable: no accessible 5 C Momotaro series (A5 is paywalled; the
   Mie 5 C series in A2-004 is low-O2 storage, X2).
@@ -190,13 +200,19 @@ Both the model and the comparator start from **one development-time anchor** t_s
 (mature-green day 0) at the external series' temperature T:
 - **Mature-green start:** t_start = 0. The model starts from A3's shared absolute f0 (the development lot at mature
   green) at temperature T.
-- **Breaker start:** t_start = t_br(T), the day on which the primary development fit at temperature T first reaches
-  f = f*(T) (the model's take-off, taken as breaker). **Turning start:** t_start = t_br(T) + 1 d (turning is the
-  next USDA stage after breaker, about 1-2 days later at 20 C; assumption, sensitivities +0 d and +2 d).
+- **Breaker start:** t_start = t_br(T), defined on the **observed development data, model-free**: the first day on
+  which the SITAR-type development mean curve at temperature T reaches 10 % of its rise on the log(y + 0.1) scale
+  (from its day-0 value to its maximum), i.e. the onset of the ethylene rise taken as breaker. One t_br(T) serves
+  both the model and the comparator. (The model's take-off threshold f*(T) is not used as an anchor: it is the
+  smallest f at which the feedback can start, not a stage the trajectory crosses.) **Turning start:** t_start =
+  t_br(T) + 1 d (turning is the next USDA stage after breaker, about 1-2 days later at 20 C; assumption,
+  sensitivities +0 d and +2 d).
   *Disclosure: written after Phase 1 showed that the external cluster starts at turning (metadata only).*
 - **Model:** starts from the primary development fit's state (f, C) at t_start and temperature T; lab scale 1.
-- **Comparator:** the SITAR-type development mean curve, its time axis scaled from 25 C to T with the primary model's
-  Ea_clim, evaluated from t_start onward and re-timed so that t_start is the external day 0.
+- **Comparator:** the SITAR-type development mean curve. All development series enter its fit on 25 C-equivalent
+  days (each series' time multiplied by the Arrhenius factor exp(-Ea_clim/R (1/T - 1/298.15)), with the primary
+  model's Ea_clim, 59 kJ/mol under E2). For prediction at T its time axis is scaled back from 25 C to T with the same
+  factor, evaluated from t_start onward and re-timed so that t_start is the external day 0.
 - Temperature: as stated by the external paper (both external series state one).
 
 ## 9. Scores, comparators and decision rule
@@ -223,7 +239,8 @@ Both the model and the comparator start from **one development-time anchor** t_s
   and estimation rows apply.
 - **Development:** calibration only (no leave-one-lab-out, no tuning, no development decision rule; one model, no
   candidate variants). Within-cluster experiment folds are reported as within-lab fit checks: (i) fit on A3 alone, predict A1 (25 C)
-  in cold start; (ii) fit on A1 alone with Ea_clim at its primary value, predict A3's 25 C series in cold start.
+  in cold start from A3's shared absolute f0; (ii) fit on A1 alone with Ea_clim at its primary value, predict A3's
+  25 C series in cold start from the mean logit f0 of the A1 traces. No f0 comes from the predicted series.
 - **Calibration outputs (primary product of the N2 study):** Ea_clim with its 95 % profile interval and synthetic
   recovery bias (E1/E2 rule, section 7); kclim at 25 C and f*(T) at 15, 20 and 25 C; theta with its interval; the
   per-temperature fit (log RMSE and shape score per series); and a leave-one-temperature-out check inside A3
@@ -334,4 +351,4 @@ Additions for this path, each labelled where it is reported:
 | Result | Wording |
 |---|---|
 | Leave-one-temperature-out (within A3) | "Within-lab temperature check: fitted on two of A3's temperatures, the model's cold-start shape score at the third was [x] against the comparator's [y]." |
-| External check (GIF), **deviation from claim page section 4** | Claim page row T1-T4 / W1 sentences with G = 1, prefixed "Exploratory, after a failed go/no-go (logged deviation):". MIE beside it as "excluded by X3, shown for completeness". Never "validated", "generalises", "significant" or "confirms". |
+| External check (GIF), **deviation from claim page section 4** | Claim page row T1-T4 / W1 sentences adapted: "G independent lab clusters" becomes "1 exploratory external lab (not counted as G)" and "test" becomes "check"; prefixed "Exploratory, after a failed go/no-go (logged deviation):". MIE beside it as "excluded by X3, shown for completeness". Never "validated", "generalises", "significant" or "confirms". |
