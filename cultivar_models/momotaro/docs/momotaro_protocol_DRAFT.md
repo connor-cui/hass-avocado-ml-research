@@ -373,6 +373,11 @@ external check of section 10 (revision 2). Reason: the arm's unique value for th
 temperature factor (multi-temperature series in one lab), which the single-lab calibration delivers; the two labs
 found by the search give an honest, labelled first look at transfer without any claim.
 
+**Explicit student approval of the section 4 deviation (2026-12-10):** asked "Do you OK the exploratory Gifu check
+after the failed go/no-go?", the student answered in chat "yes, but if you have to download stuff, do it on disk d".
+Downloads for this arm go to `D:\Connor's_Drive\Codex_Editing_downloads\momotaro\` (outside every repository);
+sealed test files stay in `D:\Connor's_Drive\Codex_Editing\sealed\momotaro\`.
+
 ## 13. After the no-go: what each result may say (revision 6)
 
 Claim page rows apply word for word: N2 (the study as a whole), D1-D3 (calibration), E1/E2 (activation energy),

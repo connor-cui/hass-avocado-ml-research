@@ -36,9 +36,8 @@ Review, freeze and digitisation may continue.
 
 1. **Write your hypothesis** in `docs/momotaro_hypothesis_STUDENT.md` (your own words; do this before reading
    `docs/momotaro_inventory.md`). The protocol freeze waits for it.
-2. **Say yes or no to the deviation**: an exploratory, descriptive check on one external lab (Gifu) after the
-   go/no-go failed. The claim page would have stopped the arm; reviewers asked for your explicit OK, not a general
-   delegation. If no, the study is calibration only.
+2. ~~Say yes or no to the Gifu deviation~~: **approved 12-10** ("yes, but if you have to download stuff, do it on
+   disk d"). Downloads go to `D:\Connor's_Drive\Codex_Editing_downloads\momotaro\`.
 3. **Confirm the Micro-Tom arm has frozen or stopped** (when it has). No Momotaro fit runs before that.
 4. A subagent installed PyMuPDF into a temporary scratchpad environment without asking (outside the project);
    logged as a process deviation.
