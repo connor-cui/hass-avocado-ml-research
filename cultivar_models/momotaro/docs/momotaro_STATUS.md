@@ -20,13 +20,15 @@ GitHub. Last update: 2026-12-10.
 | 1. Inventory, metadata only | **done 12-08** (searches, design checks, independent recheck, point counts; hashed) | `docs/momotaro_inventory.md`, `data/inventory/` |
 | 2. Protocol, go/no-go | **NO-GO 12-08 accepted 12-10** (delegated). Path: single-lab calibration (N2) + exploratory check on GIF (MIE excluded, X3). Protocol **revision 9**: 7 independent reviews; the last one MEETS AFTER MINOR FIXES, all applied; text ready to freeze | `docs/momotaro_protocol_DRAFT.md` |
 | 3. Test lock-away and freeze | **FROZEN 12-10** (approved by the student; hypothesis missing, logged) | `docs/momotaro_protocol_FROZEN_20261210.md`, `docs/momotaro_test_clusters.md` |
-| 4. Digitisation | **sealed: done 12-10** (2 passes + comparator + pass 4; GIF06 12 points, MIE01 14 points; X7 not met; hashes only). **Development: pass A done, pass B running**; then merge into `data/development/final/` | `docs/momotaro_sealed_digitisation_rules.md`, `docs/momotaro_dev_digitisation_rules.md`, `data/development/` |
-| 5. Code | **in progress**: model wrapper (parity tests pass), loader with scoring lock (test passes), fit (alternating least squares, 8 parallel starts ~1 min), Laplace SD and Ea profile (checked on synthetic data). To do: SITAR copy, recovery driver, leave-one-temperature-out, scorer | `momotaro/`, `tests/` |
+| 4. Digitisation | **sealed: done 12-10** (2 passes + comparator + pass 4; GIF06 12 points, MIE01 14 points; X7 not met; hashes only). **Development: done 12-10** (passes A and B, merge, pass 3 on disputes; final points A1 T1-T5 22/22/21/22/18, A3 15/20/25 C 19/15/15; N = 154) | `docs/momotaro_sealed_digitisation_rules.md`, `docs/momotaro_dev_digitisation_rules.md`, `data/development/` |
+| 5. Code | **written and dry-run on synthetic data 12-10**: model wrapper, loader with scoring lock, fit (alternating least squares, 8 parallel starts, Powell convergence check), Laplace SD and Ea profile, adapted SITAR, recovery driver (unclipped noise), leave-one-temperature-out and experiment folds, scorer. All tests pass. Open item: recovery at truth 90 kJ/mol (see below) | `momotaro/`, `tests/` |
 | 6-10 | not started (fit gate below) | |
 
 ## Latest results
 
-None. Development values (A1, A3) are being digitised; the external values are sealed (hashes only). No fit has run on Momotaro data.
+None on Momotaro data: no fit has run on it (gate below). Development values are final; external values are sealed (hashes only).
+
+Synthetic dry run only (made-up data with true Ea 70 kJ/mol on the development design, 2 replicates per truth; not evidence about Momotaro): recovery estimates 35.8, 36.9 (truth 35); 40.2, 59.2 (truth 59); 62.7 (Hessian not positive definite) and a convergence failure (truth 90). Leave-one-temperature-out and experiment folds run end to end. At truth 90 the design looks weakly informative; being diagnosed on synthetic data before any real run.
 
 ## Gate before the first fit (brief Phase 3)
 
@@ -37,7 +39,7 @@ Review, freeze and digitisation may continue.
 ## What waits on the student
 
 1. **Write your hypothesis** in `docs/momotaro_hypothesis_STUDENT.md` (your own words; do this before reading
-   `docs/momotaro_inventory.md`). The protocol freeze waits for it.
+   `docs/momotaro_inventory.md`). The freeze went ahead without it (logged); written now it is labelled post-freeze.
 2. ~~Say yes or no to the Gifu deviation~~: **approved 12-10** ("yes, but if you have to download stuff, do it on
    disk d"). Downloads go to `D:\Connor's_Drive\Codex_Editing_downloads\momotaro\`.
 3. **Confirm the Micro-Tom arm has frozen or stopped** (when it has). No Momotaro fit runs before that.
