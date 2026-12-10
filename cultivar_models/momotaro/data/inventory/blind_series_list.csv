@@ -1,0 +1,82 @@
+rec_id,figure,temperature_C,start_stage,n_points,list,rule_or_reason
+A1,Fig. 2 individual fruit trace 1,25,mature green,22,A,"DEV cluster; Momotaro from Japanese institution (s1 R1 rule); detached, untreated air; 25 C in domain; no X1-X8 (chamber sealed 2 h for assay only)"
+A1,Fig. 2 individual fruit trace 2,25,mature green,21,A,"DEV cluster; Momotaro from Japanese institution (s1 R1 rule); detached, untreated air; 25 C in domain; no X1-X8 (chamber sealed 2 h for assay only)"
+A1,Fig. 2 individual fruit trace 3,25,mature green,21,A,"DEV cluster; Momotaro from Japanese institution (s1 R1 rule); detached, untreated air; 25 C in domain; no X1-X8 (chamber sealed 2 h for assay only)"
+A1,Fig. 2 individual fruit trace 4,25,mature green,unclear (19 by design),A,"DEV cluster; Momotaro from Japanese institution (s1 R1 rule); detached, untreated air; 25 C in domain; no X1-X8 (chamber sealed 2 h for assay only)"
+A1,Fig. 2 individual fruit trace 5,25,mature green,unclear (19 by design),A,"DEV cluster; Momotaro from Japanese institution (s1 R1 rule); detached, untreated air; 25 C in domain; no X1-X8 (chamber sealed 2 h for assay only)"
+A3,Fig. 2 (15 C symbol),15,mature green,19,A,"DEV cluster; Momotaro, Japanese institution; untreated air; in domain; desiccator sealing time unstated (quality B weakness, not an exclusion)"
+A3,Fig. 2 (20 C symbol),20,mature green,15,A,"DEV cluster; Momotaro, Japanese institution; untreated air; in domain; desiccator sealing time unstated (quality B weakness, not an exclusion)"
+A3,Fig. 2 (25 C symbol),25,mature green,15,A,"DEV cluster; Momotaro, Japanese institution; untreated air; in domain; desiccator sealing time unstated (quality B weakness, not an exclusion)"
+A2-005; B2-C08,Fig. 2 untreated control,20,turning,12 visible (low confidence),B,"GIF cluster; Momotaro, Japanese institution; untreated air control; >=4 points; 20 C stated; not partly exposed; jars sealed 1 h then ventilated; cold-start breaker/turning rule (s8)"
+B1-01; A1-004,"Fig. 1B right, control",20,breaker,6,C,Dotaerang = unverified Momotaro-named (s1 sensitivity only); KOR cluster partly exposed; film-covered storage box (possible F1)
+A1-002,Table 1 control,23,mature green,4,C,Dotaerang = unverified Momotaro-named (s1 sensitivity only); NAS cluster; untreated control of sound study; day 0 not tabulated
+A2-003,Fig. 5(b) normal atmosphere,25,mature green,14,D,"X3: fruit stored sealed in 18-L desiccator, ventilated only once per 24 h (>=12 h enclosed per 24 h, not a short assay). Would qualify MIE (B, flag F3) if the 24-h closure is read as an accumulation assay"
+A2-004,Fig. 5 normal-air phase,25,mature green after low-O2 storage,5,D,X2: normal-air phase follows 0-140 h low-O2 storage; no untreated-from-harvest control
+A2-004,"Figs 3(c), 4(c) low-O2 arms",5; 10; 25,mature green; red ripe,unclear,D,X2 (low-O2 closed storage); X8 for 5 and 10 C
+A2-005; B2-C08,Fig. 2 hot-air-treated arms (8),38 then 20,turning,unclear,D,X2 (hot air treatment arms; only the control is used)
+A2,Momotaro MG individual time course (Table 1/Fig. 7 model only),25,mature green,0 plotted,D,No digitisable Momotaro ethylene series (X5: nothing to convert)
+A2,Fig. 2 harvest-stage comparison,25,MG; pink; red,not a time series,D,"X5: one bar per stage, no storage-time axis or time origin"
+A4,unclear,unclear,mature green,unclear,D,Not assessable: inaccessible; cultivar unconfirmed (s1)
+A5,unclear,5; 15; 25,mature green,unclear,D,s1 cultivar not stated; X8 (5 C); probable X6 duplicate of A4; inaccessible
+A6,unclear,unclear,mature green,unclear,D,Not assessable: inaccessible; cultivar not stated (s1)
+A7,none (colour only),12; 15; 20; 25; 30,mature green,0,D,No ethylene measured; X8 for 30 C
+B2-C01,unclear,unclear,unclear,unclear,D,Not assessable: full text not found; cultivar unknown (s1)
+B2-C05,unclear,unclear,unclear,unclear,D,Not assessable: paywalled; cultivar unknown (rin F1 lines) (s1)
+B2-C06,unclear,unclear,unclear,unclear,D,Not assessable: cultivar unknown (RIN/rin genotypes) (s1)
+B2-C07,unclear,unclear,unclear,unclear,D,"Not assessable: probable review, no primary series"
+B2-C14,unclear,unclear,unclear,unclear,D,Not assessable: paywalled; ethylene not indicated
+B2-C17,none,25; 15,mature green,not stated,D,s1 cultivar (KEK-1); MAP arm X2; ethylene not stated
+B1; A2-015,"none (air control, text only)",15,almost full maturity,0,D,No plotted/tabulated series; X3 (container sealed 2 d between samplings)
+B1; A2-015,"none (air control, text only)",20,almost full maturity,0,D,No plotted/tabulated series; X3 (container sealed 2 d between samplings)
+B1; A2-015,none (MA arms),15; 20,almost full maturity,0,D,X2 (modified atmosphere arms)
+B2; A2-006,"none (air control, text only)",15; 20,not stated,0,D,X6 (same experiment as B1); no plotted series; X3
+A2-016; Hokkaido-3,none,10 then 20,breaker,0,D,s1 cultivar ('Maru'); X8 (10 C); no air-control ethylene series; HWT/MAP arms X2
+A2-018; Hokkaido-4,unclear,10 then 20,unclear,unclear,D,s1 cultivar (probably 'Maru'); X8; HWT/MAP X2; paywalled
+A2-019; Hokkaido-6,none,10,breaker to turning,0,D,s1 cultivar ('Maru'); ethylene not measured; X8
+A2-017; Hokkaido-5,unclear,unclear,unclear,unclear,D,Not assessable: dissertation inaccessible; probably compiles other Hokkaido records (X6)
+C1,unclear (untreated control),20,mature green,unclear,D,Series and point count not confirmed (full text unread); cultivar Supermomotaro would be sensitivity-only (C); KOR partly exposed; 1-MCP arms X2
+B1-02; Korea-2003,none (text-only abstract),20,mature green,0,D,No figure or table; probable X6 precursor of C1; 1-MCP arms X2
+E1,unclear (untreated control),20,breaker,unclear,D,Ethylene series for control not confirmed (paywalled); Dotaerang would be sensitivity-only (C); absorbent/1-MCP arms X2
+B1-01; A1-004,"Fig. 1B left, control",4 then 20,breaker,7,D,X8 (chilling at 4 C then rewarming)
+B1-01; A1-004,Fig. 1B CO2 / CO2+ClO2 arms,4 then 20; 20,breaker,unclear,D,X2 (CO2 and ClO2 treatments)
+A1-002,Table 1 sound-treated arm,23,mature green,4,D,X2 (sound treatment)
+B1-05,unclear,unclear,unclear,unclear,D,No untreated postharvest series confirmed; Dotaerang (s1 sensitivity only); pre-harvest pollination / 1-MCP design
+B1-03,Table 1 control,12,unclear,6,D,"s1 cultivar (Plum Dandy, US-grown); ethylene measured at room temperature, not storage temperature"
+B1-03,Table 1 control,17,unclear,6,D,"s1 cultivar (Plum Dandy, US-grown); ethylene measured at room temperature"
+B1-03,Table 1 control,23,unclear,6,D,"s1 cultivar (Plum Dandy, US-grown); ethylene measured at room temperature"
+B1-03,Table 1 1-MCP arms,12; 17; 23,unclear,6,D,X2 (1-MCP); s1 cultivar
+B1-08; B2-C11,unclear,unclear,unclear,unclear,D,s1 cultivar not stated; 1-MCP vacuum infiltration X2; control unclear
+B2-C09,unclear,unclear,unclear,unclear,D,Not assessable: cultivar and design unclear; sound treatment X2
+B2-C10,unclear,unclear,unclear,unclear,D,Not assessable: cultivar unclear; MAP X2 unless air control exists
+B2-C15,unclear,unclear,unclear,unclear,D,s1 cultivar (unnamed cherry tomato); active packaging X2
+B2-C16,unclear,20,unclear,unclear,D,s1 cultivar (unnamed cherry tomato); active packaging X2; control unclear
+B2-C18,unclear,unclear,breaker,unclear,D,"s1 cultivar (TY Megaton, Yureka); on-vine arms X1"
+B2-C19,unclear,12,pink,unclear,D,"s1 cultivar (TY Megaton, Yureka); ethylene not listed"
+B2-C20,unclear,12 (unverified),unclear,unclear,D,"s1 cultivar (TY Megaton, Yureka)"
+B2-C21,unclear,20; 10,unclear,unclear,D,"s1 cultivar (Unicorn); X2 (all arms MAP, no untreated air control); X8 for 10 C"
+D1,unclear,unclear,unclear,unclear,D,Not assessable: paywalled; cultivar unread (s1); CO2/DACP arms X2
+A2-011,unclear,unclear,unclear,unclear,D,Not assessable: image-only PDF; cultivar unknown (s1)
+B2-C03,none,25,MG; turning; pink,0,D,No ethylene series; field-ripened arm X1; cultivar unread (s1)
+B2-C22,Fig. 1 (CO2 atmospheres),25,pink,unclear,D,s1 cultivar (TVR-2); X2 (CO2 atmospheres); air arm unconfirmed
+B2-C12,unclear,unclear,unclear,unclear,D,Not assessable: inaccessible; 60% CO2 X2; cultivar unknown
+B2-C13,unclear,unclear,unclear,unclear,D,"Excised pericarp tissue, wounding/CO2 X2; not whole fruit; cultivar unknown"
+A2-001; B2-C23,none,unclear,MG; pink; full ripe,0,D,No ethylene series (respiration only)
+A2-002,unclear,unclear,unclear,unclear,D,Not assessable: Japanese text not extractable
+A1-003,unclear,unclear,different ripening stages,unclear,D,Not assessable: image-only PDF; House Momotaro but no ethylene series read
+A1-001; A2-012,unclear,unclear,unclear,unclear,D,Not assessable: inaccessible; UV-A arms X2; cultivar unread
+A1-010,unclear,unclear,unclear,unclear,D,Not assessable: paywalled NIR/texture study; no ethylene series indicated
+B2-C02,unclear,unclear,unclear,unclear,D,Not assessable: paywalled; touch/wound stimuli X2
+B2-C04,unclear,unclear,unclear,unclear,D,Not assessable: thesis not located
+A2-008,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+A2-009,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+A2-007,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+A2-010,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+A2-013,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+A2-014,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B1-04,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B1-06,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B1-07,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B1-09,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B1-10,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B1-11,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files
+B2-K07,unclear,unclear,unclear,unclear,D,Not assessed: listed in momotaro_clusters.csv but no design row in the permitted files

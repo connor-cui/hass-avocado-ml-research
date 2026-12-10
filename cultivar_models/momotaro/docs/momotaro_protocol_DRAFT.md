@@ -64,7 +64,12 @@ values, fit or residuals; when a series is excluded, results with it included ar
 | X5 | Not convertible to an ethylene production rate or to cumulative production per fruit mass, or no definable time origin |
 | X6 | Duplicate of another series (same fruit or same figure; `data/inventory/momotaro_duplicates.csv`) |
 | X7 | Digitised values cannot meet the tolerance rule after the fourth pass (section 5) |
+| X9 | Inventory-only codes (not series rules): N-POINTS no plotted or tabulated ethylene time series; ACCESS full text not accessible; UNCONFIRMED series existence not shown |
 | X8 | Storage below 12 C or above 25 C, or chilling then rewarming: outside the claim domain; used only in the 5 C stress test (C1-C3) or reported descriptively |
+
+X3 is applied to how the fruit are stored between measurements: a static assay that seals the fruit only for the
+measurement (A1: 2 h; A3: a fixed assay time, duration unstated, quality weakness "enclosure unstated"; GIF: 1 h)
+is not storage enclosure.
 
 Flags (kept, labelled, dropped in a sensitivity set): F1 enclosed 4-12 h per day; F2 handling stress (infiltration,
 injection) in the control; F3 accumulation assay of at least 12 h; F4 start stage defined from the fruit's own
@@ -208,9 +213,12 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 
 - **Split rule:** development = NARO NFRI / Chiba / Iwate (the only cluster with multi-temperature series; named in
   the brief); test = every other qualifying cluster that is not partly exposed. Whole clusters only.
-- **External check after the no-go (revision 2):** test clusters GIF (A2-005 untreated control, 20 C, turning start,
-  breaker rule of section 8) and MIE (A2-003 normal atmosphere, 25 C, mature green). Listed in
-  `docs/momotaro_test_clusters.md`. G would be 2, so the analysis is **descriptive only**: per cluster, the cold-start
+- **External check after the no-go (revision 2; revision 3 after the blind series-list check):** one test cluster,
+  GIF (A2-005 untreated control, 20 C, turning start, breaker rule of section 8). MIE (A2-003) meets X3: its fruit
+  stayed in the closed desiccator, ventilated only every 24 h (design fact from the methods). As section 3 says, the
+  excluded MIE series is still digitised (sealed) and its result is reported beside GIF as "excluded by X3, shown
+  for completeness", never counted. Listed in `docs/momotaro_test_clusters.md`. The analysis is **descriptive
+  only**: per cluster, the cold-start
   shape-score difference (model minus SITAR-type curve) and its class against the margin (better, worse, no clear
   difference); the warm-start difference is reported for both clusters, also descriptively. No test, no interval, no e-value decision. Sealed digitisation as the brief's
   Phase 4. Partly exposed KOR and the sensitivity-only Dotaerang series (B1-01, A1-002) are not scored.
@@ -253,7 +261,7 @@ supply series; A4-A6 and the other NFRI records were not accessible.
 | SNT Seoul Tech | E1 untreated control, 20 C, breaker | unclear (paywalled) | Dotaerang (outside the primary group) | not confirmed |
 | OKA Okayama | none readable | unclear (paywalled or scanned) | unclear | not confirmed |
 | GIF Gifu | A2-005 untreated control, 20 C, turning start (breaker rule) | 12 (low-confidence count) | Momotaro (Japanese institution) | qualifies by metadata |
-| MIE Mie | A2-003 normal atmosphere, 25 C, mature green | 14 | 桃太郎 | qualifies by metadata |
+| MIE Mie | A2-003 normal atmosphere, 25 C, mature green | 14 | 桃太郎 | qualified by point count on 12-08; **X3 on 12-10** (closed desiccator, ventilated every 24 h): excluded, shown only |
 
 Sensitivity-only series (cultivars outside the primary group): KOR B1-01 (Dotaerang, breaker, 4 then 20 C and 20 C,
 7 and 6 points); NAS A1-002 (Dotaerang, mature green, 23 C, 4 points).
@@ -288,4 +296,4 @@ found by the search give an honest, labelled first look at transfer without any 
 | Ea_clim meets E1 | "A single-lab estimate of the climacteric activation energy for Momotaro: X kJ/mol (95 % profile interval ...), replacing the avocado value for this lab." |
 | Ea_clim fails E1 | "The data do not identify Ea_clim; the avocado value (59 kJ/mol) is kept." |
 | Leave-one-temperature-out in A3 | "Within one lab, the model fitted at two temperatures predicted the third with shape score ...; this is a within-lab check." |
-| External check, both labs | "Exploratory, after a failed go/no-go: of 2 external labs, k better, m worse and n no clear difference in cold-start shape score against the comparator." Never "validated", "generalises", "significant" or "confirms". |
+| External check (GIF) | "Exploratory, after a failed go/no-go, one external lab: the model's cold-start shape score was better than / worse than / not clearly different from the comparator's." MIE beside it as "excluded by X3, shown for completeness". Never "validated", "generalises", "significant" or "confirms". |
