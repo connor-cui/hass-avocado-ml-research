@@ -26,6 +26,12 @@ GitHub. Last update: 2026-12-08.
 
 None. No Momotaro ethylene value has been digitised or viewed by this arm.
 
+## Gate before the first fit (brief Phase 3)
+
+2026-12-10: the coordinating session reports that the Micro-Tom arm has **not** frozen a protocol or stopped at a
+go/no-go (still Phase 1; last commit 55f16d6). No Momotaro fit may run until it does **and the student confirms it**.
+Review, freeze and digitisation may continue.
+
 ## What waits on the student
 
 1. **Approve or reject the no-go** and choose an option: (a) single-lab calibration study labelled as such, (b) wait
