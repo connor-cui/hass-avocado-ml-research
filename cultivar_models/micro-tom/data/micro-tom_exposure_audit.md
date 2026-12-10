@@ -49,3 +49,14 @@ integrated workbook; MAIN-IMG = git-ignored `data/images/wt_research/source_figu
   new cluster found by the Phase 1 search.
 - The brief's Micro-Tom block placed Toulouse in development; this audit gives a design-independent reason: its
   series have stated outcomes in a project note.
+
+## Addendum 2026-12-10: open checks closed
+
+- **Akdeniz (MT-17 = C300), claim page section 7:** a metadata-only subagent read only the Springer abstract/keywords
+  and the Crossref abstract. Both state nothing about the Micro-Tom air control's ethylene; they do mention ethylene
+  of a treatment (content not reported). The control series stays **not exposed**.
+- **Volcani (MT-19 = C153):** an earlier inventory session read the full text for design facts (claim page section 7);
+  no outcome of the control series is recorded in any note. Class: not exposed (full text read for design).
+- **Design-screen subagents (Phase 1):** they read methods and captions of many papers, including possible test
+  papers, and met some result sentences. They recorded none. This is screener exposure, not main-session exposure;
+  the main session's classes above are unchanged.

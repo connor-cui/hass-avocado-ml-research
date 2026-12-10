@@ -1,0 +1,138 @@
+structure,key_a,key_b,link_reason
+strict,C009,C142,strict: PI of one is author of the other zhang yang
+primary,C017,C022,a: shared PI rao jingping
+strict,C017,C022,a: shared PI rao jingping
+primary,C017,C054,b: same institute CN-NWAFU-Hort
+strict,C017,C054,b: same institute CN-NWAFU-Hort
+primary,C018,C020,b: same institute FR-Toulouse-GBF
+strict,C018,C020,b: same institute FR-Toulouse-GBF
+primary,C018,C040,b: same institute FR-Toulouse-GBF
+strict,C018,C040,b: same institute FR-Toulouse-GBF
+primary,C018,C057,b: same institute FR-Toulouse-GBF
+strict,C018,C057,b: same institute FR-Toulouse-GBF
+primary,C018,C077,a: shared PI zouine mohamed
+strict,C018,C077,a: shared PI zouine mohamed
+primary,C018,C117,b: same institute FR-Toulouse-GBF
+strict,C018,C117,b: same institute FR-Toulouse-GBF
+strict,C018,C120,strict: PI of one is author of the other liu mingchun
+strict,C018,C138,strict: PI of one is author of the other liu mingchun
+primary,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
+strict,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
+primary,C020,C040,a: shared PI chervin christian
+strict,C020,C040,a: shared PI chervin christian
+primary,C020,C057,a: shared PI chervin christian
+strict,C020,C057,a: shared PI chervin christian
+strict,C020,C064,strict: PI of one is author of the other purgatto eduardo
+primary,C020,C077,"c: shared authors bouzayen mondher, zouine mohamed"
+strict,C020,C077,"c: shared authors bouzayen mondher, zouine mohamed"
+strict,C020,C085,strict: PI of one is author of the other li zhengguo
+primary,C020,C117,b: same institute FR-Toulouse-GBF
+strict,C020,C117,b: same institute FR-Toulouse-GBF
+strict,C020,C298,strict: PI of one is author of the other purgatto eduardo
+primary,C022,C054,b: same institute CN-NWAFU-Hort
+strict,C022,C054,b: same institute CN-NWAFU-Hort
+primary,C027,C035,a: shared PI freschi luciano
+strict,C027,C035,a: shared PI freschi luciano
+primary,C027,C064,"c: shared authors freschi luciano, purgatto eduardo"
+strict,C027,C064,"c: shared authors freschi luciano, purgatto eduardo"
+primary,C027,C298,"c: shared authors freschi luciano, purgatto eduardo"
+strict,C027,C298,"c: shared authors freschi luciano, purgatto eduardo"
+primary,C029,C038,b: same institute CN-CAU-Hort
+strict,C029,C038,b: same institute CN-CAU-Hort
+primary,C035,C064,"c: shared authors freschi luciano, purgatto eduardo"
+strict,C035,C064,"c: shared authors freschi luciano, purgatto eduardo"
+primary,C035,C298,"c: shared authors freschi luciano, purgatto eduardo"
+strict,C035,C298,"c: shared authors freschi luciano, purgatto eduardo"
+primary,C040,C057,a: shared PI chervin christian
+strict,C040,C057,a: shared PI chervin christian
+primary,C040,C117,b: same institute FR-Toulouse-GBF
+strict,C040,C117,b: same institute FR-Toulouse-GBF
+primary,C042,C085,b: same institute CN-Chongqing-LifeSci
+strict,C042,C085,b: same institute CN-Chongqing-LifeSci
+primary,C057,C117,b: same institute FR-Toulouse-GBF
+strict,C057,C117,b: same institute FR-Toulouse-GBF
+strict,C063,C106,strict: PI of one is author of the other ezura hiroshi
+primary,C063,C266,a: shared PI bartoli carlos g
+strict,C063,C266,a: shared PI bartoli carlos g
+strict,C063,C302,strict: PI of one is author of the other ezura hiroshi
+strict,C064,C117,strict: PI of one is author of the other purgatto eduardo
+primary,C064,C298,a: shared PI purgatto eduardo
+strict,C064,C298,a: shared PI purgatto eduardo
+primary,C077,C091,b: same institute CN-SCAU-Hort
+strict,C077,C091,b: same institute CN-SCAU-Hort
+primary,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
+strict,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
+primary,C085,C299,"c: shared authors hu nan, li zhengguo"
+strict,C085,C299,"c: shared authors hu nan, li zhengguo"
+strict,C094,C154,strict: PI of one is author of the other huang tengbo
+primary,C106,C151,b: same institute JP-Tsukuba
+strict,C106,C151,b: same institute JP-Tsukuba
+strict,C106,C266,strict: PI of one is author of the other ezura hiroshi
+primary,C106,C302,a: shared PI ezura hiroshi
+strict,C106,C302,a: shared PI ezura hiroshi
+primary,C111,C117,"c: shared authors djari anis, maza elie, pirrello julien"
+strict,C111,C117,"c: shared authors djari anis, maza elie, pirrello julien"
+strict,C117,C120,strict: PI of one is author of the other liu mingchun
+strict,C117,C138,strict: PI of one is author of the other liu mingchun
+primary,C117,C154,"c: shared authors bouzayen mondher, liu mingchun, pirrello julien, ying shiyu"
+strict,C117,C154,"c: shared authors bouzayen mondher, liu mingchun, pirrello julien, ying shiyu"
+strict,C117,C298,strict: PI of one is author of the other purgatto eduardo
+primary,C120,C138,a: shared PI liu mingchun
+strict,C120,C138,a: shared PI liu mingchun
+primary,C120,C142,b: same institute CN-Sichuan-LifeSci
+strict,C120,C142,b: same institute CN-Sichuan-LifeSci
+primary,C120,C154,a: shared PI liu mingchun
+strict,C120,C154,a: shared PI liu mingchun
+primary,C120,C278,b: same institute CN-Sichuan-LifeSci
+strict,C120,C278,b: same institute CN-Sichuan-LifeSci
+primary,C131,C132,a: shared PI beckles diane m
+strict,C131,C132,a: shared PI beckles diane m
+primary,C131,C224,b: same institute US-UCDavis-PlantSci
+strict,C131,C224,b: same institute US-UCDavis-PlantSci
+primary,C131,C225,a: shared PI beckles diane m
+strict,C131,C225,a: shared PI beckles diane m
+primary,C131,C231,a: shared PI beckles diane m
+strict,C131,C231,a: shared PI beckles diane m
+primary,C132,C224,b: same institute US-UCDavis-PlantSci
+strict,C132,C224,b: same institute US-UCDavis-PlantSci
+primary,C132,C225,a: shared PI beckles diane m
+strict,C132,C225,a: shared PI beckles diane m
+primary,C132,C231,a: shared PI beckles diane m
+strict,C132,C231,a: shared PI beckles diane m
+primary,C138,C142,b: same institute CN-Sichuan-LifeSci
+strict,C138,C142,b: same institute CN-Sichuan-LifeSci
+primary,C138,C154,a: shared PI liu mingchun
+strict,C138,C154,a: shared PI liu mingchun
+primary,C138,C278,b: same institute CN-Sichuan-LifeSci
+strict,C138,C278,b: same institute CN-Sichuan-LifeSci
+primary,C141,C176,a: shared PI liao weibiao
+strict,C141,C176,a: shared PI liao weibiao
+primary,C141,C293,b: same institute CN-GansuAU-Hort
+strict,C141,C293,b: same institute CN-GansuAU-Hort
+primary,C142,C154,b: same institute CN-Sichuan-LifeSci
+strict,C142,C154,b: same institute CN-Sichuan-LifeSci
+primary,C142,C278,b: same institute CN-Sichuan-LifeSci
+strict,C142,C278,b: same institute CN-Sichuan-LifeSci
+primary,C150,C252,b: same institute CN-HZAU-Hort
+strict,C150,C252,b: same institute CN-HZAU-Hort
+primary,C150,C283,b: same institute CN-HZAU-Hort
+strict,C150,C283,b: same institute CN-HZAU-Hort
+primary,C151,C302,a: shared PI wang ning
+strict,C151,C302,a: shared PI wang ning
+primary,C154,C278,b: same institute CN-Sichuan-LifeSci
+strict,C154,C278,b: same institute CN-Sichuan-LifeSci
+primary,C176,C293,b: same institute CN-GansuAU-Hort
+strict,C176,C293,b: same institute CN-GansuAU-Hort
+primary,C201,C234,a: shared PI boggio sb
+strict,C201,C234,a: shared PI boggio sb
+primary,C208,C217,"c: shared authors aschismiti samira, horchani faouzi"
+strict,C208,C217,"c: shared authors aschismiti samira, horchani faouzi"
+primary,C224,C225,b: same institute US-UCDavis-PlantSci
+strict,C224,C225,b: same institute US-UCDavis-PlantSci
+primary,C224,C231,a: shared PI saltveit mikal e
+strict,C224,C231,a: shared PI saltveit mikal e
+primary,C225,C231,a: shared PI beckles diane m
+strict,C225,C231,a: shared PI beckles diane m
+primary,C252,C283,b: same institute CN-HZAU-Hort
+strict,C252,C283,b: same institute CN-HZAU-Hort
+strict,C266,C302,strict: PI of one is author of the other ezura hiroshi

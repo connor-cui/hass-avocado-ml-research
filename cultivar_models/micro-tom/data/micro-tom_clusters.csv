@@ -1,132 +1,56 @@
-structure,key_a,key_b,link_reason
-strict,C009,C142,strict: PI of one is author of the other zhang yang
-primary,C017,C022,a: shared PI rao jingping
-strict,C017,C022,a: shared PI rao jingping
-primary,C017,C054,b: same institute CN-NWAFU-Hort
-strict,C017,C054,b: same institute CN-NWAFU-Hort
-primary,C018,C020,b: same institute FR-Toulouse-GBF
-strict,C018,C020,b: same institute FR-Toulouse-GBF
-primary,C018,C040,b: same institute FR-Toulouse-GBF
-strict,C018,C040,b: same institute FR-Toulouse-GBF
-primary,C018,C057,b: same institute FR-Toulouse-GBF
-strict,C018,C057,b: same institute FR-Toulouse-GBF
-primary,C018,C077,"c: shared authors bouzayen mondher, hao yanwei, hu guojian"
-strict,C018,C077,"c: shared authors bouzayen mondher, hao yanwei, hu guojian"
-primary,C018,C117,b: same institute FR-Toulouse-GBF
-strict,C018,C117,b: same institute FR-Toulouse-GBF
-strict,C018,C120,strict: PI of one is author of the other liu mingchun
-strict,C018,C138,strict: PI of one is author of the other liu mingchun
-primary,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
-strict,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
-primary,C020,C040,a: shared PI chervin christian
-strict,C020,C040,a: shared PI chervin christian
-primary,C020,C057,a: shared PI chervin christian
-strict,C020,C057,a: shared PI chervin christian
-strict,C020,C064,strict: PI of one is author of the other purgatto eduardo
-strict,C020,C085,strict: PI of one is author of the other li zhengguo
-primary,C020,C117,b: same institute FR-Toulouse-GBF
-strict,C020,C117,b: same institute FR-Toulouse-GBF
-strict,C020,C298,strict: PI of one is author of the other purgatto eduardo
-primary,C022,C054,b: same institute CN-NWAFU-Hort
-strict,C022,C054,b: same institute CN-NWAFU-Hort
-primary,C027,C035,a: shared PI freschi luciano
-strict,C027,C035,a: shared PI freschi luciano
-primary,C027,C064,"c: shared authors freschi luciano, purgatto eduardo"
-strict,C027,C064,"c: shared authors freschi luciano, purgatto eduardo"
-primary,C027,C298,"c: shared authors freschi luciano, purgatto eduardo"
-strict,C027,C298,"c: shared authors freschi luciano, purgatto eduardo"
-primary,C029,C038,b: same institute CN-CAU-Hort
-strict,C029,C038,b: same institute CN-CAU-Hort
-primary,C035,C064,"c: shared authors freschi luciano, purgatto eduardo"
-strict,C035,C064,"c: shared authors freschi luciano, purgatto eduardo"
-primary,C035,C298,"c: shared authors freschi luciano, purgatto eduardo"
-strict,C035,C298,"c: shared authors freschi luciano, purgatto eduardo"
-primary,C040,C057,a: shared PI chervin christian
-strict,C040,C057,a: shared PI chervin christian
-primary,C040,C117,b: same institute FR-Toulouse-GBF
-strict,C040,C117,b: same institute FR-Toulouse-GBF
-primary,C042,C085,b: same institute CN-Chongqing-LifeSci
-strict,C042,C085,b: same institute CN-Chongqing-LifeSci
-primary,C057,C117,b: same institute FR-Toulouse-GBF
-strict,C057,C117,b: same institute FR-Toulouse-GBF
-strict,C063,C106,strict: PI of one is author of the other ezura hiroshi
-primary,C063,C266,a: shared PI bartoli carlos g
-strict,C063,C266,a: shared PI bartoli carlos g
-strict,C063,C302,strict: PI of one is author of the other ezura hiroshi
-strict,C064,C117,strict: PI of one is author of the other purgatto eduardo
-primary,C064,C298,a: shared PI purgatto eduardo
-strict,C064,C298,a: shared PI purgatto eduardo
-primary,C077,C091,b: same institute CN-SCAU-Hort
-strict,C077,C091,b: same institute CN-SCAU-Hort
-primary,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
-strict,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
-primary,C085,C299,"c: shared authors hu nan, li zhengguo"
-strict,C085,C299,"c: shared authors hu nan, li zhengguo"
-strict,C094,C154,strict: PI of one is author of the other huang tengbo
-primary,C106,C151,b: same institute JP-Tsukuba
-strict,C106,C151,b: same institute JP-Tsukuba
-strict,C106,C266,strict: PI of one is author of the other ezura hiroshi
-primary,C106,C302,a: shared PI ezura hiroshi
-strict,C106,C302,a: shared PI ezura hiroshi
-primary,C111,C117,"c: shared authors djari anis, maza elie, pirrello julien"
-strict,C111,C117,"c: shared authors djari anis, maza elie, pirrello julien"
-strict,C117,C120,strict: PI of one is author of the other liu mingchun
-strict,C117,C138,strict: PI of one is author of the other liu mingchun
-primary,C117,C154,"c: shared authors bouzayen mondher, liu mingchun, pirrello julien, ying shiyu"
-strict,C117,C154,"c: shared authors bouzayen mondher, liu mingchun, pirrello julien, ying shiyu"
-strict,C117,C298,strict: PI of one is author of the other purgatto eduardo
-primary,C120,C138,a: shared PI liu mingchun
-strict,C120,C138,a: shared PI liu mingchun
-primary,C120,C142,b: same institute CN-Sichuan-LifeSci
-strict,C120,C142,b: same institute CN-Sichuan-LifeSci
-primary,C120,C154,a: shared PI liu mingchun
-strict,C120,C154,a: shared PI liu mingchun
-primary,C120,C278,b: same institute CN-Sichuan-LifeSci
-strict,C120,C278,b: same institute CN-Sichuan-LifeSci
-primary,C131,C132,a: shared PI beckles diane m
-strict,C131,C132,a: shared PI beckles diane m
-primary,C131,C224,b: same institute US-UCDavis-PlantSci
-strict,C131,C224,b: same institute US-UCDavis-PlantSci
-primary,C131,C225,a: shared PI beckles diane m
-strict,C131,C225,a: shared PI beckles diane m
-primary,C131,C231,a: shared PI beckles diane m
-strict,C131,C231,a: shared PI beckles diane m
-primary,C132,C224,b: same institute US-UCDavis-PlantSci
-strict,C132,C224,b: same institute US-UCDavis-PlantSci
-primary,C132,C225,a: shared PI beckles diane m
-strict,C132,C225,a: shared PI beckles diane m
-primary,C132,C231,a: shared PI beckles diane m
-strict,C132,C231,a: shared PI beckles diane m
-primary,C138,C142,b: same institute CN-Sichuan-LifeSci
-strict,C138,C142,b: same institute CN-Sichuan-LifeSci
-primary,C138,C154,a: shared PI liu mingchun
-strict,C138,C154,a: shared PI liu mingchun
-primary,C138,C278,b: same institute CN-Sichuan-LifeSci
-strict,C138,C278,b: same institute CN-Sichuan-LifeSci
-primary,C141,C176,a: shared PI liao weibiao
-strict,C141,C176,a: shared PI liao weibiao
-primary,C141,C293,b: same institute CN-GansuAU-Hort
-strict,C141,C293,b: same institute CN-GansuAU-Hort
-primary,C142,C154,b: same institute CN-Sichuan-LifeSci
-strict,C142,C154,b: same institute CN-Sichuan-LifeSci
-primary,C142,C278,b: same institute CN-Sichuan-LifeSci
-strict,C142,C278,b: same institute CN-Sichuan-LifeSci
-primary,C150,C283,b: same institute CN-HZAU-Hort
-strict,C150,C283,b: same institute CN-HZAU-Hort
-primary,C151,C302,a: shared PI wang ning
-strict,C151,C302,a: shared PI wang ning
-primary,C154,C278,b: same institute CN-Sichuan-LifeSci
-strict,C154,C278,b: same institute CN-Sichuan-LifeSci
-primary,C176,C293,b: same institute CN-GansuAU-Hort
-strict,C176,C293,b: same institute CN-GansuAU-Hort
-primary,C201,C234,a: shared PI boggio sb
-strict,C201,C234,a: shared PI boggio sb
-primary,C208,C217,"c: shared authors aschismiti samira, horchani faouzi"
-strict,C208,C217,"c: shared authors aschismiti samira, horchani faouzi"
-primary,C224,C225,b: same institute US-UCDavis-PlantSci
-strict,C224,C225,b: same institute US-UCDavis-PlantSci
-primary,C224,C231,a: shared PI saltveit mikal e
-strict,C224,C231,a: shared PI saltveit mikal e
-primary,C225,C231,a: shared PI beckles diane m
-strict,C225,C231,a: shared PI beckles diane m
-strict,C266,C302,strict: PI of one is author of the other ezura hiroshi
+structure,cluster,n_papers,n_series,papers,pis,institutes,countries,grades,in_domain_series,exposed_any_series,exposed_in_domain_series,relatedness
+primary,P01,1,1,C008/MT-15,Lara MV,AR-Rosario-CEFOBI,Argentina,D,,yes,no,
+primary,P02,1,1,C009,Cathie Martin,UK-JohnInnes,UK,D,,no,no,
+primary,P03,3,3,C017 C022 C054,Changhai Liu; Jingping Rao,CN-NWAFU-Hort,China,A A C,C017 C022,no,no,
+primary,P04,13,14,C018/MT-07 C020/MT-06 C040/MT-08 C057/MT-09 C077 C091 C111/MT-18 C117/MT-10 C120 C138 C142 C154/MT-11 C278,Christian Chervin; Houcheng Liu; Juan Du; Julien Pirrello; Mingchun Liu; Mohamed Zouine; Pietro Tonutti; Yang Zhang; Yanwei Hao,CN-SCAU-Hort; CN-Sichuan-LifeSci; FR-Toulouse-GBF; IT-Pisa-SantAnna,China; France; Italy,A- B B B B B C C C C C C C D,C020 C138,yes,yes,"C040: seed from the Peres lab, ESALQ-USP (no link)"
+primary,P05,4,5,C027/MT-04 C035/MT-03 C064/MT-02 C298/MT-05,Eduardo Purgatto; Luciano Freschi,BR-USP-FCF-FoodNutrition; BR-USP-IB-Botanica,Brazil,A- A- A- C D,C035 C064a C064b,yes,yes,C027: ESALQ-USP mutant collection (no link); C035: ESALQ-USP mutant collection (no link)
+primary,P06,2,2,C029 C038,Ping Leng; Wensuo Jia,CN-CAU-Hort,China,C D,,no,no,
+primary,P07,3,3,C042 C085 C299/MT-12,Hongwei Guo; Wei Deng; Zhengguo Li,CN-Chongqing-LifeSci; CN-SUSTech-Biology,China,C C C,,yes,no,"C299: Micro-Tom seed from the Bouzayen lab, Toulouse (seed from another lab: no link)"
+primary,P08,2,2,C063/MT-14 C266,Carlos G. Bartoli,AR-LaPlata-INFIVE,Argentina; Argentina (unv.),D D,,no,no,
+primary,P09,1,1,C094,Tengbo Huang,CN-Shenzhen-LifeSci,China,C,,no,no,
+primary,P10,3,4,C106/MT-01 C151 C302/S5-4,Hiroshi Ezura; Ning Wang,JP-Tsukuba,Japan,B B C D,C106a,yes,yes,C151: WT-B line from Brazil (USP) beside NBRP WT-J (no link)
+primary,P11,1,1,C114/MT-21,Manuel Rodriguez-Concepcion,ES-Valencia-IBMCP,Spain,B,,yes,no,
+primary,P12,1,1,C115/MT-13,Yijie Sun,CN-Tianjin-ChemEng,China,C,,yes,no,
+primary,P13,1,1,C116,Hua Zhang,CN-Hefei-FoodBio,China,C,,no,no,
+primary,P14,5,7,C131/MT-20 C132/MT-16 C224 C225 C231,Diane M. Beckles; Mikal E. Saltveit; Mikal Saltveit,US-UCDavis-PlantSci,USA,B B B D D D D,C132a,yes,no,"C231: seed from the Weiss lab, Hebrew University (no link)"
+primary,P15,1,1,C133,Wei Wang,CN-HenanAU-Hort,China,C,,no,no,
+primary,P16,3,3,C141 C176 C293,Jihua Yu; Weibiao Liao,CN-GansuAU-Hort,China,C C D,,no,no,
+primary,P17,3,3,C150 C252 C283,B Ouyang; Pengwei Wang; Yuyang Zhang,CN-HZAU-Hort,China; unv.,C D D,,no,no,
+primary,P18,1,1,C153/MT-19,Simon Michaeli,IL-Volcani-Postharvest,Israel,B,,no,no,
+primary,P19,1,1,C156,Jing Jiang,CN-ShenyangAU-Hort,China,C,,no,no,
+primary,P20,1,1,C159,Nan Wang,CN-ShandongAU-Hort,China,D,,no,no,
+primary,P21,1,1,C162,Jun Wu,CN-NJAU-Hort,China,D,,no,no,
+primary,P22,1,1,C177,Benzhong Zhu,CN-CAU-FoodSci,China,C,,no,no,
+primary,P23,1,1,C179,Reiko Motohashi,JP-Shizuoka-Agr,Japan,C,,no,no,
+primary,P24,1,1,C185,Fangcheng Bi,CN-GDAAS-FruitTree,China,C,,no,no,
+primary,P25,2,2,C201 C234,Boggio SB; Silvana B. Boggio,AR-Rosario-IBR; AR-Rosario-unv,Argentina; Argentina (unv.),D D,,no,no,
+primary,P26,2,2,C208 C217,P Raymond; Samira Aschi-Smiti,FR-Bordeaux-INRA-unv; TN-Tunis-Sciences,Tunisia (unv.); unv.,C D,,no,no,
+primary,P27,1,1,C235,Angel Valdez-Ortiz,MX-Sinaloa,Mexico,D,,no,no,
+primary,P28,1,1,C289,Lijun Gan,CN-NJAU-LifeSci,China,D,,no,no,
+primary,P29,1,1,C300/MT-17,Mustafa Erkan,TR-Akdeniz-Hort,Turkiye,A,C300,no,no,C300: a Toulouse-affiliated co-author (single non-PI co-author: no link)
+primary,P30,1,1,C301/S5-3,Yu Nagata,unv-C301,unv.,D,,no,no,
+strict,S01,1,1,C008/MT-15,Lara MV,AR-Rosario-CEFOBI,Argentina,D,,yes,no,
+strict,S02,22,24,C009 C018/MT-07 C020/MT-06 C027/MT-04 C035/MT-03 C040/MT-08 C042 C057/MT-09 C064/MT-02 C077 C085 C091 C094 C111/MT-18 C117/MT-10 C120 C138 C142 C154/MT-11 C278 C298/MT-05 C299/MT-12,Cathie Martin; Christian Chervin; Eduardo Purgatto; Hongwei Guo; Houcheng Liu; Juan Du; Julien Pirrello; Luciano Freschi; Mingchun Liu; Mohamed Zouine; Pietro Tonutti; Tengbo Huang; Wei Deng; Yang Zhang; Yanwei Hao; Zhengguo Li,BR-USP-FCF-FoodNutrition; BR-USP-IB-Botanica; CN-Chongqing-LifeSci; CN-SCAU-Hort; CN-SUSTech-Biology; CN-Shenzhen-LifeSci; CN-Sichuan-LifeSci; FR-Toulouse-GBF; IT-Pisa-SantAnna; UK-JohnInnes,Brazil; China; France; Italy; UK,A- A- A- A- B B B B B C C C C C C C C C C C C D D D,C020 C035 C064a C064b C138,yes,yes,"C027: ESALQ-USP mutant collection (no link); C035: ESALQ-USP mutant collection (no link); C040: seed from the Peres lab, ESALQ-USP (no link); C299: Micro-Tom seed from the Bouzayen lab, Toulouse (seed from another lab: no link)"
+strict,S03,3,3,C017 C022 C054,Changhai Liu; Jingping Rao,CN-NWAFU-Hort,China,A A C,C017 C022,no,no,
+strict,S04,2,2,C029 C038,Ping Leng; Wensuo Jia,CN-CAU-Hort,China,C D,,no,no,
+strict,S05,5,6,C063/MT-14 C106/MT-01 C151 C266 C302/S5-4,Carlos G. Bartoli; Hiroshi Ezura; Ning Wang,AR-LaPlata-INFIVE; JP-Tsukuba,Argentina; Argentina (unv.); Japan,B B C D D D,C106a,yes,yes,C151: WT-B line from Brazil (USP) beside NBRP WT-J (no link)
+strict,S06,1,1,C114/MT-21,Manuel Rodriguez-Concepcion,ES-Valencia-IBMCP,Spain,B,,yes,no,
+strict,S07,1,1,C115/MT-13,Yijie Sun,CN-Tianjin-ChemEng,China,C,,yes,no,
+strict,S08,1,1,C116,Hua Zhang,CN-Hefei-FoodBio,China,C,,no,no,
+strict,S09,5,7,C131/MT-20 C132/MT-16 C224 C225 C231,Diane M. Beckles; Mikal E. Saltveit; Mikal Saltveit,US-UCDavis-PlantSci,USA,B B B D D D D,C132a,yes,no,"C231: seed from the Weiss lab, Hebrew University (no link)"
+strict,S10,1,1,C133,Wei Wang,CN-HenanAU-Hort,China,C,,no,no,
+strict,S11,3,3,C141 C176 C293,Jihua Yu; Weibiao Liao,CN-GansuAU-Hort,China,C C D,,no,no,
+strict,S12,3,3,C150 C252 C283,B Ouyang; Pengwei Wang; Yuyang Zhang,CN-HZAU-Hort,China; unv.,C D D,,no,no,
+strict,S13,1,1,C153/MT-19,Simon Michaeli,IL-Volcani-Postharvest,Israel,B,,no,no,
+strict,S14,1,1,C156,Jing Jiang,CN-ShenyangAU-Hort,China,C,,no,no,
+strict,S15,1,1,C159,Nan Wang,CN-ShandongAU-Hort,China,D,,no,no,
+strict,S16,1,1,C162,Jun Wu,CN-NJAU-Hort,China,D,,no,no,
+strict,S17,1,1,C177,Benzhong Zhu,CN-CAU-FoodSci,China,C,,no,no,
+strict,S18,1,1,C179,Reiko Motohashi,JP-Shizuoka-Agr,Japan,C,,no,no,
+strict,S19,1,1,C185,Fangcheng Bi,CN-GDAAS-FruitTree,China,C,,no,no,
+strict,S20,2,2,C201 C234,Boggio SB; Silvana B. Boggio,AR-Rosario-IBR; AR-Rosario-unv,Argentina; Argentina (unv.),D D,,no,no,
+strict,S21,2,2,C208 C217,P Raymond; Samira Aschi-Smiti,FR-Bordeaux-INRA-unv; TN-Tunis-Sciences,Tunisia (unv.); unv.,C D,,no,no,
+strict,S22,1,1,C235,Angel Valdez-Ortiz,MX-Sinaloa,Mexico,D,,no,no,
+strict,S23,1,1,C289,Lijun Gan,CN-NJAU-LifeSci,China,D,,no,no,
+strict,S24,1,1,C300/MT-17,Mustafa Erkan,TR-Akdeniz-Hort,Turkiye,A,C300,no,no,C300: a Toulouse-affiliated co-author (single non-PI co-author: no link)
+strict,S25,1,1,C301/S5-3,Yu Nagata,unv-C301,unv.,D,,no,no,

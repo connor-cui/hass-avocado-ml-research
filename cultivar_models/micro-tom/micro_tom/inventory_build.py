@@ -63,18 +63,49 @@ INSTITUTE = {
     "C162": "CN-NJAU-Hort", "C289": "CN-NJAU-LifeSci",
     "C179": "JP-Shizuoka-Agr", "C185": "CN-GDAAS-FruitTree",
     "C208": "FR-Bordeaux-INRA-unv", "C217": "TN-Tunis-Sciences",
-    "C235": "MX-Sinaloa", "C252": "unv-C252",
+    "C235": "MX-Sinaloa", "C252": "CN-HZAU-Hort",   # C252: Europe PMC affiliation = MOE Key Lab of Horticultural Plant Biology (HZAU)
     "C299": "CN-SUSTech-Biology", "C300": "TR-Akdeniz-Hort", "C301": "unv-C301",
 }
 DUPLICATES = {"C267": ("C114", "bioRxiv preprint of the published paper"),
               "C272": ("C266", "same study, second record (screener note)")}
+# Why some institute keys merge units (one line each; the cautious choice is to merge):
+INSTITUTE_REASONS = {
+    "FR-Toulouse-GBF": "GBF (INP-ENSAT/INRAE UMR990) and LRSV share the Castanet-Tolosan campus and staff (Pirrello, Bouzayen)",
+    "CN-NWAFU-Hort": "College of Horticulture and its state key laboratory are one unit at Northwest A&F University",
+    "CN-HZAU-Hort": "the National Key Lab of Horticultural Crop Genetic Improvement and the MOE Key Lab of Horticultural Plant Biology sit in HZAU's College of Horticulture and Forestry",
+    "BR-USP-IB-Botanica": "two USP institutes kept apart under rule (b); they are linked by rule (c) anyway",
+}
+# Spelling variants of one person (same affiliation and co-author network), mapped to one form.
+NAME_VARIANTS = {("zouine", "mohammed"): ("zouine", "mohamed"), ("ariizumi", "toru"): ("ariizumi", "tohru")}
+# Relatedness that is NOT a link under the rule (recorded per protocol section 6).
+RELATEDNESS = {
+    "C300": "a Toulouse-affiliated co-author (single non-PI co-author: no link)",
+    "C299": "Micro-Tom seed from the Bouzayen lab, Toulouse (seed from another lab: no link)",
+    "C040": "seed from the Peres lab, ESALQ-USP (no link)",
+    "C151": "WT-B line from Brazil (USP) beside NBRP WT-J (no link)",
+    "C231": "seed from the Weiss lab, Hebrew University (no link)",
+    "C027": "ESALQ-USP mutant collection (no link)",
+    "C035": "ESALQ-USP mutant collection (no link)",
+}
+# Papers with more than one Micro-Tom WT/control series (from the screeners' cells): key -> [(suffix, label, temp)].
+SERIES = {
+    "C132": [("a", "20 C arm", "20"), ("b", "12.5 C arm", "12.5"), ("c", "5 then 20 C arm", "5->20")],
+    "C106": [("a", "20 C control", "20"), ("b", "5 then 20 C control", "5->20")],
+    "C018": [("a", "postharvest bench series", "room temp"), ("b", "on-vine stage series", "n.a.")],
+    "C064": [("a", "block 1 (Fig 1C)", "22"), ("b", "block 2 (Fig 6B)", "22")],
+}
+SERIES_EXPOSURE = {"C132a": "not exposed (claim page rule: knowing a 20 C peak occurred cannot separate the models)",
+                   "C132b": "partly exposed (12.5 C outcome stated in a note)", "C132c": "not exposed",
+                   "C106a": "seen", "C106b": "seen (pixel-read earlier)",
+                   "C064a": "seen (Fig 1C digitised)", "C064b": "figure viewed (Fig 6 not digitised)"}
+EXPOSED_WORDS = ("seen", "partly exposed", "figure viewed")
 # Prior-exposure class per starting-inventory paper (data/micro-tom_exposure_audit.md).
 EXPOSURE = {"MT-01": "seen", "MT-02": "seen", "MT-03": "figure viewed", "MT-04": "figure viewed",
             "MT-05": "not opened", "MT-06": "partly exposed", "MT-07": "partly exposed", "MT-08": "not exposed",
             "MT-09": "not exposed", "MT-10": "not exposed", "MT-11": "not exposed", "MT-12": "seen",
             "MT-13": "partly exposed", "MT-14": "not exposed (design only)", "MT-15": "partly exposed",
-            "MT-16": "20 C not exposed; 12.5 C partly exposed", "MT-17": "not exposed (full text read earlier)",
-            "MT-18": "not exposed", "MT-19": "not exposed", "MT-20": "not exposed", "MT-21": "partly exposed"}
+            "MT-16": "20 C not exposed; 12.5 C partly exposed", "MT-17": "not exposed (abstract states no control outcome; full text read earlier)",
+            "MT-18": "not exposed", "MT-19": "not exposed (full text read for design)", "MT-20": "not exposed", "MT-21": "partly exposed"}
 
 
 def norm(name: str) -> tuple[str, str]:
@@ -95,7 +126,9 @@ def norm(name: str) -> tuple[str, str]:
         else:
             fam, giv = parts[0], ""
     clean = lambda t: re.sub(r"[^a-z ]", "", t.lower().replace("-", ""))
-    return (clean(fam).replace(" ", ""), clean(giv).strip())
+    out = (clean(fam).replace(" ", ""), clean(giv).strip())
+    first = (out[0], out[1].split()[0]) if out[1] else out
+    return NAME_VARIANTS.get(first, out)
 
 
 def same_person(a: tuple[str, str], b: tuple[str, str]) -> bool:
@@ -119,14 +152,54 @@ def overlap(xs: list, ys: list) -> list[str]:
     return sorted({f"{x[0]} {x[1]}" for x in xs for y in ys if same_person(x, y)})
 
 
+CR_CACHE: dict[str, dict] = {}
+
+
+def crossref(doi: str) -> dict:
+    if doi not in CR_CACHE:
+        try:
+            req = urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(doi), headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                CR_CACHE[doi] = json.load(r)["message"]
+        except Exception:
+            CR_CACHE[doi] = {}
+    return CR_CACHE[doi]
+
+
 def crossref_authors(doi: str) -> list[str]:
-    try:
-        req = urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(doi), headers=UA)
-        with urllib.request.urlopen(req, timeout=60) as r:
-            msg = json.load(r)["message"]
-        return [f"{a.get('family', '')}|{a.get('given', '')}" for a in msg.get("author", [])]
-    except Exception:
-        return []
+    return [f"{a.get('family', '')}|{a.get('given', '')}" for a in crossref(doi).get("author", [])]
+
+
+def temp_value(cell: str):
+    m = re.match(r"\s*(\d+(?:\.\d+)?)\b", cell or "")
+    return float(m.group(1)) if m else None
+
+
+def domain(r: dict, temp: str) -> str:
+    """Claim page section 3 domain, from design cells only."""
+    kind, ctrl = r["series_kind"].lower(), r["control_type"].lower()
+    if temp == "n.a.":                                   # the on-vine half of a split paper
+        kind = "on_vine_stages"
+    if r.get("include") == "unclear" or kind.startswith("unv") or not kind or not ctrl or "unv" in ctrl             or r.get("grade") == "D" and r.get("fulltext_seen") != "yes":
+        return "unverified design"
+    if "on_vine" in kind and "postharvest" not in kind:
+        return "out: on-vine stage series"
+    if "single" in kind:
+        return "out: single time"
+    if "->" in temp or "then" in temp or "chill" in (r["notes"] + r["storage_temp_C"]).lower() and "then" in r["storage_temp_C"]:
+        return "out: chilling or step temperature"
+    t = temp_value(temp)
+    if t is None:
+        return "temperature unstated: robustness only"
+    if t == 12.5:
+        return "secondary: 12.5 C extrapolation check"
+    if not 20 <= t <= 26:
+        return "out: temperature outside 20-26 C"
+    if any(w in ctrl for w in ("mock", "buffer", "injected")):
+        return "in domain (mock-injected: quality-labelled)"
+    if any(w in ctrl for w in ("water spray", "water dip")):
+        return "in domain? (water-treated control: protocol to decide)"
+    return "in domain"
 
 
 class DSU:
@@ -155,7 +228,8 @@ def clusters(rows, strict: bool) -> dict[str, str]:
             sh = overlap(a["auth"], b["auth"])
             if pi:
                 reason = "a: shared PI " + ", ".join(pi)
-            elif INSTITUTE.get(a["key"]) and INSTITUTE.get(a["key"]) == INSTITUTE.get(b["key"])                     and not INSTITUTE[a["key"]].startswith("unv"):
+            elif INSTITUTE.get(a["key"]) and INSTITUTE.get(a["key"]) == INSTITUTE.get(b["key"]) \
+                    and not INSTITUTE[a["key"]].startswith("unv"):
                 reason = "b: same institute " + INSTITUTE[a["key"]]
             elif len(sh) >= 2:
                 reason = "c: shared authors " + ", ".join(sh)
@@ -176,11 +250,12 @@ def clusters(rows, strict: bool) -> dict[str, str]:
 
 
 def main() -> None:
+    import glob
     rows = []
-    for b in range(1, 7):
-        with open(os.path.join(DS, f"batch_{b}_input.csv"), encoding="utf-8") as f:
+    for out_path in sorted(glob.glob(os.path.join(DS, "batch_*_output.csv"))):
+        with open(out_path.replace("_output", "_input"), encoding="utf-8") as f:
             inp = {r["key"]: r for r in csv.DictReader(f)}
-        with open(os.path.join(DS, f"batch_{b}_output.csv"), encoding="utf-8-sig") as f:
+        with open(out_path, encoding="utf-8-sig") as f:
             for o in csv.DictReader(f):
                 if o["include"] in ("yes", "unclear"):
                     i = inp[o["key"]]
@@ -188,49 +263,99 @@ def main() -> None:
                     o["doi"] = o["doi"] or i["doi"]
                     rows.append(o)
     for r in rows:
+        cr = crossref(r["doi"]) if r["doi"] else {}
+        if not r["title"] and cr.get("title"):
+            r["title"] = cr["title"][0]
+        if not r["journal"] and cr.get("container-title"):
+            r["journal"] = cr["container-title"][0]
+        if not r["year"]:
+            dp = (cr.get("issued") or {}).get("date-parts") or [[""]]
+            r["year"] = str(dp[0][0] or "")
         auth = crossref_authors(r["doi"]) if r["doi"] else []        # full given names where Crossref has them
         if not auth:
             auth = [a for a in r["authors"].split(",") if a.strip()]
-        r["authors_used"] = "crossref" if auth and "|" in auth[0] else "search record"
         r["auth"] = [norm(a) for a in auth]
         pis = [r["last_author"]] + re.split(r";", r["corresponding_authors"])
         r["pis"] = [norm(p) for p in pis if p and "unv" not in p.lower() and "n.s" not in p.lower()]
         r["pis"] = [p for p in r["pis"] if p[0]]
         r["auth"] = [a for a in r["auth"] if a[0]] + r["pis"]
-    dup = {k for k in DUPLICATES}
+    dup = set(DUPLICATES)
     core = [r for r in rows if r["key"] not in dup]
     prim, strict = clusters(core, False), clusters(core, True)
     for k, (of, _) in DUPLICATES.items():
         prim[k], strict[k] = prim[of], strict[of]
 
-    out_fields = ["key", "start_id", "doi", "year", "title", "journal", "include", "grade", "series_kind",
-                  "control_type", "harvest_stage", "time_axis", "n_points", "storage_temp_C", "temp_stated",
-                  "colour_measured_same_expt", "units", "figure_or_table", "replicates_and_error", "data_location",
-                  "licence_open", "last_author", "corresponding_authors", "institute_of_measurement", "institute_key",
-                  "country", "seed_source", "cluster_primary", "cluster_strict", "duplicate_of", "prior_exposure",
-                  "outcome_stated", "fulltext_seen", "notes"]
+    series = []
     for r in rows:
         r["institute_key"] = INSTITUTE.get(r["key"], "unassigned")
         r["cluster_primary"], r["cluster_strict"] = prim[r["key"]], strict[r["key"]]
         r["duplicate_of"] = DUPLICATES.get(r["key"], ("", ""))[0]
-        r["prior_exposure"] = EXPOSURE.get(r["start_id"], "not exposed (new in this search)")
+        r["relatedness"] = RELATEDNESS.get(r["key"], "")
+        paper_exp = EXPOSURE.get(r["start_id"], "not exposed (new in this search)")
+        for suf, label, temp in SERIES.get(r["key"], [("", "single WT/control series", r["storage_temp_C"])]):
+            s_ = dict(r)
+            s_["series_id"] = r["key"] + suf
+            s_["series_label"] = label
+            s_["series_temp"] = temp
+            s_["prior_exposure"] = SERIES_EXPOSURE.get(s_["series_id"], paper_exp)
+            s_["domain"] = "duplicate record" if r["duplicate_of"] else domain(r, temp)
+            series.append(s_)
+
+    out_fields = ["series_id", "key", "start_id", "doi", "year", "title", "journal", "include", "grade",
+                  "series_label", "series_kind", "series_temp", "domain", "control_type", "harvest_stage", "time_axis",
+                  "n_points", "storage_temp_C", "temp_stated", "colour_measured_same_expt", "units", "figure_or_table",
+                  "replicates_and_error", "data_location", "licence_open", "last_author", "corresponding_authors",
+                  "institute_of_measurement", "institute_key", "country", "seed_source", "cluster_primary",
+                  "cluster_strict", "duplicate_of", "relatedness", "prior_exposure", "outcome_stated",
+                  "fulltext_seen", "notes"]
     with open(os.path.join("data", "micro-tom_inventory.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=out_fields, extrasaction="ignore")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows(series)
     with open(os.path.join("data", "micro-tom_duplicates.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["key", "duplicate_of", "reason"])
         for k, (of, why) in DUPLICATES.items():
             w.writerow([k, of, why])
-    with open(os.path.join("data", "micro-tom_clusters.csv"), "w", newline="", encoding="utf-8") as f:
+    with open(os.path.join("data", "micro-tom_cluster_links.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["structure", "key_a", "key_b", "link_reason"])
-        for (a, b, s), why in sorted(((k[0][0], k[0][1], k[1]), v) for k, v in clusters.why.items()):
-            w.writerow(["strict" if s else "primary", a, b, why])
+        for (a, b, st), why in sorted(((k[0][0], k[0][1], k[1]), v) for k, v in clusters.why.items()):
+            w.writerow(["strict" if st else "primary", a, b, why])
+    # Cluster table (protocol section 6): PIs, institutes, relatedness, in-domain series and two exposure readings.
+    table = []
+    for struct, col in (("primary", "cluster_primary"), ("strict", "cluster_strict")):
+        for cid in sorted({x[col] for x in series}):
+            mem = [x for x in series if x[col] == cid and not x["duplicate_of"]]
+            if not mem:
+                continue
+            indom = [x for x in mem if x["domain"].startswith("in domain")]
+            any_exp = any(x["prior_exposure"].startswith(EXPOSED_WORDS) for x in mem)
+            indom_exp = any(x["prior_exposure"].startswith(EXPOSED_WORDS) for x in indom)
+            table.append({
+                "structure": struct, "cluster": cid, "n_papers": len({x["key"] for x in mem}), "n_series": len(mem),
+                "papers": " ".join(sorted({x["key"] + ("/" + x["start_id"] if x["start_id"] else "") for x in mem})),
+                "pis": "; ".join(sorted({x["last_author"] for x in mem if x["last_author"]})),
+                "institutes": "; ".join(sorted({x["institute_key"] for x in mem})),
+                "countries": "; ".join(sorted({x["country"] for x in mem if x["country"]})),
+                "grades": " ".join(sorted(x["grade"] for x in mem if x["grade"])),
+                "in_domain_series": " ".join(x["series_id"] for x in indom),
+                "exposed_any_series": "yes" if any_exp else "no",
+                "exposed_in_domain_series": "yes" if indom_exp else "no",
+                "relatedness": "; ".join(f"{x['key']}: {x['relatedness']}" for x in mem if x["relatedness"]),
+            })
+    with open(os.path.join("data", "micro-tom_clusters.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(table[0]))
+        w.writeheader()
+        w.writerows(table)
     unassigned = [r["key"] for r in rows if r["institute_key"] == "unassigned"]
-    print("rows", len(rows), "primary clusters", len(set(prim[r["key"]] for r in core)),
-          "strict clusters", len(set(strict[r["key"]] for r in core)), "unassigned institutes", unassigned)
+    for struct in ("primary", "strict"):
+        t = [x for x in table if x["structure"] == struct]
+        usable_arm = [x["cluster"] for x in t if x["in_domain_series"] and x["exposed_in_domain_series"] == "no"]
+        usable_any = [x["cluster"] for x in t if x["in_domain_series"] and x["exposed_any_series"] == "no"]
+        print(struct, "clusters", len(t), "with in-domain series", sum(1 for x in t if x["in_domain_series"]),
+              "unexposed (series rule)", usable_arm, "unexposed (any-series rule)", usable_any)
+    print("papers", len(rows), "series", len(series), "unassigned institutes", unassigned)
 
 
 if __name__ == "__main__":
