@@ -17,7 +17,7 @@ exploratory". Revision history: revision 2 (12-10) changed sections 9, 10, 12 (a
 after independent review 1 and the blind series-list check) changed sections 3, 4, 4a, 7, 8, 10, 11 and 12;
 revision 4 (12-10, after independent review 2) changed sections 3, 7, 8, 9, 10, 12 and 13; revision 5 (12-10,
 after independent review 3) changed sections 7, 8, 9 and 13; revision 6 (12-10, after independent review 4)
-changed sections 7, 8, 9 and 13. Nothing in any revision
+changed sections 7, 8, 9 and 13; revision 7 (12-10, after independent review 5) changed sections 7, 8 and 10. Nothing in any revision
 depends on an ethylene value (none has been digitised or viewed by this session).
 
 What the author knew when writing it: the claim page's section 7 (prior exposure), and Phase 1 metadata only
@@ -138,7 +138,7 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
 - **Structure:** Gwanpua 2018 Eqs. 1, 2, 4 and 11 (climacteric fraction f, internal ethylene C), as restated in
   `model/ailsa_craig/simulate_ac.py` (imported unchanged, parity-tested).
 - **Identifiable parameterisation:** fitted shared terms log theta (theta = kdiff Km_clim / Vmax at 25 C), log
-  kclim at 25 C, and the take-off threshold f* reported as a derived constrained quantity; kdiff fixed at 15 d-1 at
+  kclim at 25 C, and the take-off threshold f* reported as a derived quantity; kdiff fixed at 15 d-1 at
   25 C (sensitivities 10 and 25); one DEV lab scale (below); temperature terms anchored at 25 C. **f0:** A3's three series come
   from one harvest lot selected at one colour criterion, so they share **one absolute** f0, fitted as logit f0
   (bounds logit 0.001 to logit 0.999). The gap at each temperature, g(T) = logit f0 - logit f*(T), is derived and
@@ -155,7 +155,9 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   plus 7 jittered: SD 0.5 on log and logit scales, SD 15 kJ/mol on Ea), seed 20261208; the best objective is kept.
   Recovery uses the same jitter SDs.
 - **Point weights in the likelihood:** each series' total weight is its section 4 weight; within a series every
-  point has weight nbar / n_i (as in `baseline_sitar.py`), so series count by weight, not by number of points.
+  point has weight nbar / n_i (as in `baseline_sitar.py`), so series count by weight, not by number of points. The
+  weights are scaled so that the total point weight equals N (the number of development points), in the model and
+  in the SITAR copy alike.
 - **Parent source (R):** primary = the frozen Ailsa Craig refit (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json`,
   hash recorded at freeze) as the prior centre (log-normal priors, SD 1 on the log scale) and starting values;
   sensitivity = avocado Table 2 values as the prior centre. Reason: tomato is biologically closer; the Ailsa Craig
@@ -171,7 +173,8 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
      interval; if the mode lies outside it, criterion 1 fails;
   2. the posterior SD of Ea_clim (Laplace approximation at the mode) is at most 10 kJ/mol (0.5 x the prior SD);
   3. the estimate is not at a bound (more than 1 kJ/mol from 20 and from 150);
-  4. **synthetic recovery** passes: true Ea_clim 35, 59 and 90 kJ/mol (other shared terms at the fitted values);
+  4. **synthetic recovery** passes: true Ea_clim 35, 59 and 90 kJ/mol (all other parameters, i.e. theta, kclim, the f0s, the lab scale and sigma, at
+     the primary fit's values);
      50 replicates per truth at the real design (A1 and A3 time points, weights and sd_dig), residual noise at the
      fitted sigma plus the digitisation SD, seed 20261208; bias = median(estimate / truth) within 0.80-1.25 at
      every truth, and the Ea-prior-free 95 % profile interval covers the truth in at least 17 of the first 20
@@ -180,10 +183,11 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
      and is left out of the bias median; if more than 5 of 50 replicates fail at any truth, criterion 4 fails.
   E1/E2 is decided **once, on the primary set**. Sensitivity sets report their Ea mode and Ea-prior-free profile
   interval only (no recovery; criterion 2 is not computed under the flat prior) and never change E1/E2.
-  Order: the primary fit is run first and E1/E2 decided on it; if the calibration fallback (D2/D3) is then needed,
+  Under E2 the primary model is refitted with Ea_clim fixed at 59 kJ/mol and all other parameters free; the D1-D3
+  checks apply to that fit. Order: the primary fit is run first and E1/E2 decided on it; if the calibration fallback (D2/D3) is then needed,
   Ea_clim is fixed at 59 kJ/mol and the outcome is E2 (reason "calibration fallback"). Recovery fits use 4 starts
   (the mode plus 3 jittered, seed 20261208); profile limits are found by warm-started bisection from the mode to a
-  tolerance of 0.5 kJ/mol. If recovery has not finished by 2027-01-31, criterion 4 fails. The bias quoted in the E1
+  tolerance of 0.5 kJ/mol. If recovery has not finished by 2027-01-17, criterion 4 fails. The bias quoted in the E1
   sentence is the one at truth 59 kJ/mol; all three are reported. Either way the fitted value and all four checks are
   reported. Ea_diff 19 kJ/mol and Ea for Vmax 0 stay fixed (transferred assumptions). The range 15-25 C in one lab
   is narrow for an Arrhenius term; any E1 value is "a single-lab estimate".
@@ -208,7 +212,8 @@ ethylene; F5 fewer than 4 points (kept under the inclusive-data rule, never coun
   SITAR-type curve, aggregated with section 4 weights.
 - **Calibration acceptance (D1-D3):** no parameter at a bound; finite profile intervals for theta and kclim at
   25 C; recovery bias reported beside every estimate. **Fallback:** Ea_clim fixed at 59 kJ/mol and theta fixed at
-  the Ailsa Craig value, fitting kclim at 25 C and f0 only.
+  the Ailsa Craig value; free: log kclim(25 C), the f0s (as above), the DEV log lab scale and log sigma. Fallback
+  pass checks: no free parameter at a bound and a finite profile interval for kclim at 25 C.
 
 ## 8. Cold-start information rule (all models)
 
@@ -216,8 +221,8 @@ Both the model and the comparator start from **one development-time anchor** t_s
 (mature-green day 0) at the external series' temperature T:
 - **Mature-green start:** t_start = 0. The model starts from A3's shared absolute f0 (the development lot at mature
   green) at temperature T.
-- **Breaker start:** t_start = t_br(T), defined on the **observed development data, model-free**: the first day on
-  which the SITAR-type development mean curve at temperature T reaches 10 % of its rise on the log(y + 0.1) scale
+- **Breaker start:** t_start = t_br(T), defined on the **observed development data, model-free**: the first
+  time (0.01-d grid, below) at which the SITAR-type development mean curve at temperature T reaches 10 % of its rise on the log(y + 0.1) scale
   (from its day-0 value to its maximum), i.e. the onset of the ethylene rise taken as breaker. One t_br(T) serves
   both the model and the comparator. (The model's take-off threshold f*(T) is not used as an anchor: it is the
   smallest f at which the feedback can start, not a stage the trajectory crosses.) **Turning start:** t_start =
@@ -229,7 +234,7 @@ Both the model and the comparator start from **one development-time anchor** t_s
   the per-series f0 sensitivity, the shared f0 is replaced by the section-4-weighted mean logit f0 of the A3 series.
 - **Comparator (SITAR-type, adapted copy of `model/ailsa_craig/baseline_sitar.py` in this arm's package):**
   changes from the parent, fixed now: (1) the 25 C-equivalent day axis uses the Arrhenius factor of the primary
-  model's Ea_clim (59 kJ/mol under E2), t25 = t exp(-(Ea_clim/R)(1/298.15 - 1/T)), instead of Q10 = 2; (2) series
+  model's Ea_clim (59 kJ/mol under E2), t25 = t exp((Ea_clim/R)(1/298.15 - 1/T)) (below 25 C, t25 < t), instead of Q10 = 2; (2) series
   weights are the section 4 weights, point weights nbar / n_i; (3) there are no stage groups (all development series
   start at mature green): the development mean curve is h(t25 - b_bar) with a = 0 and b_bar the section-4-weighted
   mean of the development series' conditional-mode shifts; (4) df 5 (4 and 6 sensitivities), knots, 4 starts and
@@ -307,7 +312,8 @@ Both the model and the comparator start from **one development-time anchor** t_s
   G = 6: 0.64 at 1 SD, 0.92 at 1.5 SD; G = 8: 0.79 / 0.98.
 - **[Not applicable after the no-go; kept for the record only.]** **Betting e-value:** E = product over clusters of (1 + 0.5 s_j), s_j = +1 better, -1 worse, 0 no clear difference.
 - **Scoring date:** the external check is scored exactly once, by 2027-01-31 (the project's data cutoff). It may run
-  earlier only after the freeze, the primary development fit and the scorer's hash are all committed and pushed.
+  earlier only after the freeze, the E1/E2 decision (with its recovery study, deadline 2027-01-17), the final primary
+  development fit and the scorer's hash are all committed and pushed.
   There is one run and no early stop.
 - **Scorer:** written from the frozen protocol alone, independently reviewed, hashed, dry-run on development only,
   run once under a lock (as `model/ailsa_craig/score_testA.py`).
