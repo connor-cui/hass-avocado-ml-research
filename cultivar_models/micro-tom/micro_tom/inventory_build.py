@@ -25,6 +25,7 @@ import re
 import sys
 import unicodedata
 import urllib.parse
+import time
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -156,14 +157,31 @@ def overlap(xs: list, ys: list) -> list[str]:
 CR_CACHE: dict[str, dict] = {}
 
 
+CR_FILE = os.path.join("results", "inventory", "crossref_authors.json")   # committed, so rebuilds are reproducible
+CR_FAILED: list[str] = []
+
+
 def crossref(doi: str) -> dict:
+    """Crossref author list for a DOI. Successful lookups are stored in CR_FILE; a failed lookup is retried once,
+    never stored, and reported, so a network error cannot silently change the clusters."""
+    if not CR_CACHE and os.path.exists(CR_FILE):
+        CR_CACHE.update(json.load(open(CR_FILE, encoding="utf-8")))
     if doi not in CR_CACHE:
-        try:
-            req = urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(doi), headers=UA)
-            with urllib.request.urlopen(req, timeout=60) as r:
-                CR_CACHE[doi] = json.load(r)["message"]
-        except Exception:
-            CR_CACHE[doi] = {}
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request("https://api.crossref.org/works/" + urllib.parse.quote(doi), headers=UA)
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    msg = json.load(r)["message"]
+                CR_CACHE[doi] = {"author": [{"family": a.get("family", ""), "given": a.get("given", "")}
+                                            for a in msg.get("author", [])]}
+                with open(CR_FILE, "w", encoding="utf-8") as f:
+                    json.dump(CR_CACHE, f, ensure_ascii=False, indent=0, sort_keys=True)
+                break
+            except Exception:
+                time.sleep(3)
+        else:
+            CR_FAILED.append(doi)
+            return {}
     return CR_CACHE[doi]
 
 
@@ -318,9 +336,11 @@ def main() -> None:
         w.writerows(series)
     with open(os.path.join("data", "micro-tom_duplicates.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["key", "duplicate_of", "reason"])
+        w.writerow(["key", "duplicate_of", "reason", "status"])
+        kept_keys = {r["key"] for r in rows}
         for k, (of, why) in DUPLICATES.items():
-            w.writerow([k, of, why])
+            w.writerow([k, of, why, "in inventory, counted once" if k in kept_keys
+                        else "dropped: the paper it duplicates was excluded at the design screen"])
     with open(os.path.join("data", "micro-tom_cluster_links.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["structure", "key_a", "key_b", "link_reason"])
@@ -359,6 +379,7 @@ def main() -> None:
         usable_any = [x["cluster"] for x in t if x["in_domain_series"] and x["exposed_any_series"] == "no"]
         print(struct, "clusters", len(t), "with in-domain series", sum(1 for x in t if x["in_domain_series"]),
               "unexposed (series rule)", usable_arm, "unexposed (any-series rule)", usable_any)
+    print("Crossref lookups failed (screener author cells used instead):", sorted(set(CR_FAILED)))
     print("papers", len(rows), "series", len(series), "unassigned institutes", unassigned)
 
 
