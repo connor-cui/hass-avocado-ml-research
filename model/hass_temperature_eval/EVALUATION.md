@@ -118,5 +118,3 @@ No ethylene forecaster is distinguishable from another with 10 barrels: the equi
   (problem 4).
 - **Testing.** Evaluate any refinement leave-one-data-set-out across the four data sets, because no untouched data
   remain.
-EOF
-cd "D:/Connor's_Drive/Codex_Editing" && bash scripts/hass_commit.sh "Evaluation notes: what the metrics mean and what's going wrong (no heat suppression; under-reaction after cold storage; slightly weak cold-side sensitivity; between-data-set variation not in intervals; warm side unresolved) (AI-written, Claude)" model/hass_temperature_eval/EVALUATION.md 2>&1 | tail -1
