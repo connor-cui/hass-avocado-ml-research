@@ -270,6 +270,7 @@ def optimise(series, spec, starts, workers=1):
 
 
 VERIFY_TOL = 1e-4
+VERIFY_ROUNDS = 3
 
 
 def verify(x, fx, series, spec):
@@ -280,11 +281,18 @@ def verify(x, fx, series, spec):
     optimum (synthetic replicate: Powell and L-BFGS-B agreed to 1e-5 while max|grad| was 1.3)."""
     names, free, fixed = layout(series, spec)
     bnds = [bounds_for(n) for n in free]
-    pol = minimize(objective, x, args=(series, spec), method="Powell", bounds=bnds,
-                   options={"maxiter": 20000, "xtol": 1e-8, "ftol": 1e-12})
-    gain = fx - float(pol.fun)
-    if pol.fun < fx:
-        x, fx = pol.x, float(pol.fun)
+    # Repeated up to VERIFY_ROUNDS times (added 2026-12-10, synthetic data only): the check passes when a Powell
+    # search from the point being returned cannot improve it by more than VERIFY_TOL. A single round flagged a
+    # converged fit as failed after one Powell step of 0.0026 that a second round confirmed (gain -3e-8).
+    gain = np.inf
+    for _ in range(VERIFY_ROUNDS):
+        pol = minimize(objective, x, args=(series, spec), method="Powell", bounds=bnds,
+                       options={"maxiter": 20000, "xtol": 1e-8, "ftol": 1e-12})
+        gain = fx - float(pol.fun)
+        if pol.fun < fx:
+            x, fx = pol.x, float(pol.fun)
+        if gain <= VERIFY_TOL:
+            break
     return x, fx, bool(np.isfinite(fx) and fx < PENALTY and gain <= VERIFY_TOL), gain
 
 
