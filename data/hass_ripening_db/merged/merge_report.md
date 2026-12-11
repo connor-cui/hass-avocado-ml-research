@@ -2,37 +2,67 @@
 
 | source | A rows | B rows | merged | needs 3rd read | A fc | B fc | fc merged | fc 3rd |
 |---|---|---|---|---|---|---|---|---|
+| BarrientosPriego2016_RCSH_Ca | 0 | 0 | 0 | 0 | 30 | 30 | 18 | 24 |
+| Benitez2021_BSAA | 9 | 9 | 9 | 0 | 29 | 25 | 19 | 16 |
+| Blakey2009_coldchain | 4 | 0 | 0 | 4 | 50 | 50 | 40 | 20 |
 | CajusteBontemps1994a_RFM | 3 | 3 | 3 | 0 | 6 | 6 | 6 | 0 |
 | CajusteBontemps1994b_RFM | 6 | 18 | 3 | 18 | 98 | 0 | 0 | 98 |
 | CamposGutierrez2020_UNALM | 0 | 9 | 0 | 9 | 0 | 0 | 0 | 0 |
+| CeraCandelilla_UNAM | 239 | 67 | 0 | 306 | 0 | 0 | 0 | 0 |
+| Chaplin1984_UNSW_PhD | 59 | 59 | 48 | 22 | 30 | 30 | 0 | 60 |
+| Chirinos2021_hydrothermalCA | 8 | 8 | 4 | 8 | 0 | 0 | 0 | 0 |
 | Chirinos2022_coldAOX | 3 | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Chirinos2023_storageAOX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Correa1992_UPM_05-037 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Daiuto2012_RBPA | 0 | 0 | 0 | 0 | 10 | 10 | 10 | 0 |
+| Dixon2003_ethylene | 8 | 8 | 8 | 0 | 0 | 0 | 0 | 0 |
+| Dixon2003_storagetemp | 21 | 21 | 21 | 0 | 0 | 0 | 0 | 0 |
 | Dixon2004_fruitage | 30 | 30 | 30 | 0 | 0 | 0 | 0 | 0 |
 | Donadon2009_UNESP_thesis | 19 | 10 | 8 | 13 | 161 | 141 | 95 | 112 |
 | Donadon2012_RBF | 19 | 17 | 17 | 2 | 0 | 0 | 0 | 0 |
 | Eaks1983_chilling | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| EricksonYamashita1964_temperature | 7 | 7 | 4 | 6 | 94 | 84 | 72 | 34 |
 | Escobar2019_InfTecnol | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
+| EspinosaCruz2014_RFM_MAP | 1 | 2 | 1 | 1 | 32 | 32 | 32 | 0 |
+| Faubion1992_WAC2_CA | 3 | 3 | 3 | 0 | 58 | 58 | 0 | 116 |
 | Fuentealba2022_CAblackspot | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Garate2014_UChile_rheology | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Gomez2000_UChile_AC | 16 | 16 | 16 | 0 | 48 | 50 | 0 | 98 |
+| Hofman2011_WAC7_below5C | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Kok2010_lowtemp | 20 | 20 | 0 | 40 | 0 | 0 | 0 | 0 |
+| Kok2011_UKZN_MSc | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Kok2011_WAC7 | 21 | 18 | 0 | 39 | 0 | 0 | 0 | 0 |
+| Kok2011_ultralow | 21 | 18 | 0 | 39 | 0 | 0 | 0 | 0 |
 | Lallu2003_prepack | 17 | 9 | 1 | 24 | 0 | 0 | 0 | 0 |
 | Lemmer2006_extended | 40 | 40 | 35 | 10 | 0 | 0 | 0 | 0 |
 | Lemmer2007_lateseason | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Lemmer2010_coldchainbreaks | 82 | 88 | 82 | 6 | 20 | 0 | 0 | 20 |
+| Machipyane2017_UL_MSc | 9 | 2 | 0 | 11 | 9 | 9 | 9 | 0 |
 | Mathaba2015_WAC8_abs | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mathaba2015_colour | 3 | 3 | 3 | 0 | 144 | 144 | 144 | 0 |
+| Meir1997_MAP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MenaChacon2025_DMstorage | 24 | 24 | 24 | 0 | 0 | 0 | 0 | 0 |
 | Mondaca2003_UChile_AC | 24 | 24 | 12 | 24 | 0 | 0 | 0 | 0 |
 | Nthai2017_UL_MSc | 3 | 9 | 3 | 6 | 72 | 72 | 72 | 0 |
 | ObandoParedes2015_WAC8_CA | 9 | 9 | 8 | 2 | 21 | 24 | 0 | 45 |
+| Olivares2024_delayedCA | 4 | 4 | 4 | 0 | 24 | 24 | 24 | 0 |
+| OsunaGarcia2010_harvestDate | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| OsunaGarcia2017_REMEXCA_clima | 7 | 6 | 5 | 3 | 21 | 21 | 12 | 18 |
 | Pachon2022_RFNAM | 5 | 5 | 5 | 0 | 15 | 15 | 15 | 0 |
 | Quezada2005_UChile_CA | 72 | 72 | 12 | 120 | 48 | 8 | 8 | 40 |
 | Rodriguez2021_DYNA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | SerranoGarcia2022_onTreeVsCold | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sibeko2024_ripeningT | 3 | 3 | 3 | 0 | 9 | 9 | 9 | 0 |
 | Sibuyi2018_UL_MSc | 66 | 18 | 0 | 84 | 66 | 66 | 61 | 10 |
+| UCE2023_1MCP_Ecuador | 9 | 9 | 4 | 10 | 0 | 0 | 0 | 0 |
+| UTN_Ecuador_firmness | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Uarrota2022_firmnessModel | 0 | 0 | 0 | 0 | 40 | 40 | 7 | 66 |
 | Vuthapanich1995_WAC3_location | 30 | 30 | 0 | 60 | 0 | 0 | 0 | 0 |
 | WUR2005_QUEST_Report555 | 10 | 11 | 0 | 21 | 72 | 29 | 21 | 59 |
 | Wills1998_lowEthylene | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Woolf2003_LTconditioning | 23 | 23 | 2 | 42 | 0 | 0 | 0 | 0 |
+| Xavier2024_deepLearning | 6 | 6 | 0 | 12 | 0 | 0 | 0 | 0 |
+| Xavier2024_photodataset | 9 | 9 | 0 | 18 | 0 | 0 | 0 | 0 |
 
-Totals: merged ripening rows 242, merged firmness points 422, items needing a third read 881.
+Totals: merged ripening rows 382, merged firmness points 674, items needing a third read 1796.
 Mismatches are often labelling/condition-parsing differences, not value disagreements; the third read resolves them.
