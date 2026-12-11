@@ -190,3 +190,38 @@ Other fixes:
 **Blind holdout 3** (`model/hass_blind_holdout3/`, scored once) then tested the same lab's unseen 1992 season. There, the
 ripening temperature barely mattered (implied Q10 about 1.0-1.3), so a temperature-blind rule beat every temperature
 model. See that folder's README.
+
+## Correction 2 (11 Dec, after audit B — `audit_refine_B.md`)
+
+Audit B re-derived M1 independently with a Metropolis sampler and with importance sampling. Its quantiles match the
+code's within Monte Carlo error, and the scoring and M3 fit are also correct. The wording of the conclusions changes:
+- **Point error.** The refinements are *indistinguishable* from the frozen factor: macro-MAE gaps are 0.003-0.016, below
+  sampling noise of about ±0.03. "NO WORSE" is a frozen-rule label, not non-inferiority; that is not shown.
+- **Intervals.** "Hierarchical intervals better" is **withdrawn**.
+  - Dropping Hopkirk 25 °C alone turns the gain from −0.138 to +0.003.
+  - A τ = 0 version, with no between-data-set term, scores better still (IS90 0.515 vs 0.558; CRPS 0.072 vs 0.074).
+  - Any gain comes from the residual-noise term, not the hierarchy.
+  - M1's τ prior was set from a Q10 range that included the held-out sets, which is optimistic and was undisclosed until
+    now. Coverage fell from 0.9 to 0.8.
+- **Storage.** "Failure 2 is mostly a confound" and "storage does not change Q10" are **withdrawn** (see correction 1).
+  The joint-draw rerun of `diag_hold` has not been done.
+- **Heat.** The endpoint-mismatch explanation and the ≤ 27 °C validity range are **post hoc**. The Eaks ratio is coarse
+  and Hopkirk's wording was read at abstract level. Separately, the digitised Erickson values plateau at 21/24/27 °C, and
+  30 and 33 °C are identical. This hints that the 21 °C reference is quantised to sampling days, which weakens every
+  Erickson ratio. Holdout 3 independently found 25 °C ≥ 20 °C in both Hopkirk seasons, so the plateau may be real; see
+  `model/hass_blind_holdout3/README.md`.
+- **M0's own interval quirks.**
+  - Non-finite draws are dropped (13% at 9 °C), which cuts the slow tail.
+  - 18-19% of Nthai draws sit at exactly 1.0.
+  - The central value comes from a different run than the pooled draws.
+- **M1 code note.** Residual draws are shared across a fold's points. Per-point scores are unaffected; a per-point
+  residual is needed before any joint score.
+- **M2 and M3 are not the report's ranked methods.** The post-storage base-temperature rule (rank 2) remains untested.
+- **Freeze record.** The folder is untracked in the working checkout (branch `ailsa-craig-tomato`), but on `main` the
+  protocol and hashes were committed at `e0ead98`, before the results at `d993e49`. `run_lodo_sens.py` was written after
+  the main results and is not hashed. Design items in the research report that the protocol dropped (separate Nthai
+  groups, a coverage-nearer-90% rule) are recorded here as deviations.
+
+**Most honest summary of part A:** on 10 already-seen clean points from 3 held-out data sets, no simple refinement
+measurably changed the frozen factor's point accuracy (about 10% typical error). An extra residual-noise term lowered
+the interval score only because of one point. The frozen factor stays.
