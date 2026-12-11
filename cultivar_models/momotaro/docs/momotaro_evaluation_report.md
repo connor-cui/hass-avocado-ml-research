@@ -78,8 +78,24 @@ Hessians all follow. They are model/design properties that the frozen criterion 
 ## 5. Synthetic recovery of Ea (frozen criterion-4 machinery; synthetic data only)
 
 ### 5a. Real development design, prior-centre parameters (Ea 59, f0 0.24, sigma 0.15), 12 replicates per truth
-PENDING (running). Partial, truth 35 (10 of 12): median estimate 35.9; 9 of 10 profile intervals cover 35; no
-optimiser failures; all Hessians positive definite.
+Done (`results/evaluation/recovery_design_prior_centre*.json*`; 83 min). Every replicate was profiled.
+
+| Truth Ea | Failures (Wilson 95 %) | Median estimate / truth | RMSE | Coverage of profile interval (Wilson 95 %) | Median profile width | Median Laplace SD | Profile width / Laplace 95 % width |
+|---|---|---|---|---|---|---|---|
+| 35 | 0/12 (0-24 %) | 1.02 | 2.4 | 11/12 (65-99 %) | 9.7 | 1.7 | 1.5 |
+| 59 | 1/12 (non-PD Hessian; 2-35 %) | 0.99 | 4.0 | **9/12** (47-91 %) | 12.1 | 2.3 | 1.3 |
+| 90 | 0/12 (0-24 %) | 0.93 | 9.6 | 11/12 (65-99 %) | 44.2 | 5.1 | 2.2 |
+
+**What it means.** At the real design and the prior-centre state, the frozen machinery recovers Ea well: bias
+within 7 % at every truth (criterion: 0.80-1.25), one failure in 36. Truth 90 is biased low (median 83) and its
+intervals are wide and skewed upward (mean upper arm 16 kJ/mol longer than the lower), as the threshold analysis
+predicts. Two warnings: (1) at truth 59 the profile intervals look **too narrow** (width 12 against a spread of
+estimates of SD 4.2, which needs about 16 for 95 %), giving 9/12 coverage; if that rate held over 20 replicates,
+criterion 4 (17 of 20) would fail. Twelve replicates cannot settle it (Wilson 47-91 %). (2) Laplace SDs are
+1.3-2.2 times too small. These numbers depend on the assumed true state (f0 0.24, sigma 0.15); the protocol run
+uses the primary fit's values, which do not exist yet. Earlier counting bug: the parent-process setting
+"profiles for the first 4 replicates" did not reach the worker processes, so the built-in summary file undercounts
+coverage; `evaluation/summarise_recovery.py` recomputes it from the rows.
 
 ### 5b. Between-fruit timing noise (exploratory, item 5)
 PENDING.

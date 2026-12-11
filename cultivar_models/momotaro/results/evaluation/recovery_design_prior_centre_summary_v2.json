@@ -1,0 +1,66 @@
+{
+ "35.0": {
+  "n": 12,
+  "failed": 0,
+  "failure_rate_wilson95": [
+   0.0,
+   0.243
+  ],
+  "bias_median_ratio": 1.0245694112284789,
+  "rmse": 2.4429698826605097,
+  "sd_estimates": 2.515717673328639,
+  "coverage": "11/12",
+  "coverage_wilson95": [
+   0.646,
+   0.985
+  ],
+  "median_profile_width": 9.735149381285524,
+  "median_laplace_sd": 1.6812832665798023,
+  "profile_width_over_2x1.96_laplace": 1.4771196051155477,
+  "one_sided_profiles": 0,
+  "mean_upper_minus_lower_asymmetry": -0.7982585398110608
+ },
+ "59.0": {
+  "n": 12,
+  "failed": 1,
+  "failure_rate_wilson95": [
+   0.015,
+   0.354
+  ],
+  "bias_median_ratio": 0.994739569715423,
+  "rmse": 3.996736474591361,
+  "sd_estimates": 4.1874646487716305,
+  "coverage": "9/12",
+  "coverage_wilson95": [
+   0.468,
+   0.911
+  ],
+  "median_profile_width": 12.072862533454668,
+  "median_laplace_sd": 2.3078253418194294,
+  "profile_width_over_2x1.96_laplace": 1.3345082121124507,
+  "one_sided_profiles": 0,
+  "mean_upper_minus_lower_asymmetry": -0.018054121955416964
+ },
+ "90.0": {
+  "n": 12,
+  "failed": 0,
+  "failure_rate_wilson95": [
+   0.0,
+   0.243
+  ],
+  "bias_median_ratio": 0.9263207872879362,
+  "rmse": 9.552451998052614,
+  "sd_estimates": 7.8235615183568346,
+  "coverage": "11/12",
+  "coverage_wilson95": [
+   0.646,
+   0.985
+  ],
+  "median_profile_width": 44.180889024916006,
+  "median_laplace_sd": 5.123946103612333,
+  "profile_width_over_2x1.96_laplace": 2.199600606140261,
+  "one_sided_profiles": 0,
+  "mean_upper_minus_lower_asymmetry": 16.16730213198157
+ },
+ "note": "12 replicates per truth at the real development design, parameters at the prior centre (Ea 59, f0 0.24, sigma 0.15); synthetic only. Protocol run is 50 replicates with profiles for 20; these counts are a preview."
+}

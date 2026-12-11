@@ -1,0 +1,26 @@
+{
+ "35.0": {
+  "n": 12,
+  "failed": 0,
+  "bias_median_ratio": 1.0245694112284789,
+  "covered_of_first_20": 4,
+  "pass": false
+ },
+ "59.0": {
+  "n": 12,
+  "failed": 1,
+  "bias_median_ratio": 0.994739569715423,
+  "covered_of_first_20": 2,
+  "pass": false
+ },
+ "90.0": {
+  "n": 12,
+  "failed": 0,
+  "bias_median_ratio": 0.9263207872879362,
+  "covered_of_first_20": 3,
+  "pass": false
+ },
+ "criterion4_pass": false,
+ "note": "n_rep 12 per truth, profiles for first 4 (protocol: 50 and 20); parameters at prior centre, not a Momotaro fit",
+ "runtime_s": 4976.8
+}
