@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-11 (queue added).
+from GitHub. Last update: 2026-12-11 (second-check fixes applied; third independent check running).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -16,7 +16,7 @@ from GitHub. Last update: 2026-12-11 (queue added).
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
-| 1. Inventory (metadata only) | **IN CHECK**: corrected screen re-run (1,748 unique records), 370 candidates design-screened (incl. 6 paywalled full texts via NCSSM), 61 papers / 67 series, 29 primary / 25 strict clusters; build reproducible; report rewritten; second independent check running; then hashes, AI-log hashes, report to the student | `docs/micro-tom_inventory.md`, `data/micro-tom_inventory.csv`, `_clusters.csv`, `_cluster_links.csv`, `_duplicates.csv`, `_screening.csv`, `_search_log.csv`, `data/micro-tom_exposure_audit.md`, `results/inventory/` |
+| 1. Inventory (metadata only) | **IN THIRD CHECK**: second-check fixes applied; C301 snowball and R3b re-screen (1,765 unique records); 499 candidates design-screened in 12 batches + paywalled batch + cultivar recheck; 65 records / 71 series, 30 primary / 26 strict clusters; 34 cultivar-unverified records held apart | `docs/micro-tom_inventory.md` (v3, b9ea36e), `data/micro-tom_inventory.csv` and companions |
 | 2. Protocol | not started | — |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
@@ -29,9 +29,10 @@ from GitHub. Last update: 2026-12-11 (queue added).
 
 ## Important findings so far
 
-- Unexposed test clusters with a claim-page (in-domain) series: **4 under the series rule** (Northwest A&F, UC Davis
-  20 C arm, Akdeniz, Meijo) and **3 under the any-series rule** (UC Davis drops: its 12.5 C arm is partly exposed).
-  Same under the strict cluster structure. Estimation tier only (G 3-5); no significance claim possible.
+- Unexposed test clusters with an in-domain series (firm): **3 under the series rule** (Northwest A&F, UC Davis
+  20 C arm, Akdeniz) and **2 under the any-series rule** (UC Davis drops: its 12.5 C arm is partly exposed). Meijo is
+  conditional (stage axis): +1 if the protocol admits stage-axis series. Same under the strict structure. G = 3-4:
+  estimation tier; G = 2: descriptive only (claims page sections 4 and 6). No significance claim is possible.
 - Meijo (C301, Suzuki & Nagata 2019) was added from a paywalled full text. Four paywalled papers were not obtained
   (C063, C201, C289, C293); the student chose not to sign in by hand.
 - Screener contact: the batch 7 subagent briefly printed Results text of C316 (Northwest A&F, on-vine). Logged in
@@ -41,10 +42,11 @@ from GitHub. Last update: 2026-12-11 (queue added).
 ## How to resume
 
 1. Read this file, then `docs/micro-tom_deviations_log.md`, `docs/micro-tom_inventory.md` and the brief.
-2. Phase 1 close: apply fixes from the second independent check; rebuild (`micro_tom/inventory_build.py`, offline
-   thanks to `results/inventory/crossref_authors.json`); hash the inventory files in
-   `docs/micro-tom_protocol_hashes.md`; update code hashes in `docs/micro-tom_ai_log.md`; report to the student.
-3. Then Phase 2 (protocol), which needs the student's decisions on the exposure reading and the pool.
+2. Phase 1 close: act on the third independent check; rebuild (`micro_tom/inventory_build.py`, offline thanks to
+   `results/inventory/crossref_authors.json`); hash the inventory files in `docs/micro-tom_protocol_hashes.md`;
+   update code hashes in `docs/micro-tom_ai_log.md`; report to the student.
+3. Then Phase 2 (protocol). The AI decides the exposure reading, the stage-axis rule and screener contact by rule,
+   with reasons logged (student's "decide, don't ask"); the Phase 3 freeze still needs the student's yes.
 
 ## Queued by the student (2026-12-11)
 
