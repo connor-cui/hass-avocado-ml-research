@@ -96,3 +96,14 @@ The starting rows agree with the classes above: C106 (MT-01), C064 (MT-02) and C
 C018, C020, C035, C115 and C132 have outcomes stated in notes. An earlier exposure subagent attributed LEAD03/QUEUE02
 to C040; the ID map shows they are C106 (MT-01, already seen). Limits: outcome checks outside the named files were
 keyword screens; PDFs and the xlsx content were not searched for wording.
+
+## Addendum 2026-12-11 (c): screener contact in design-screen batches 9-12 (C371-C499)
+
+- All four screeners worked from Methods, captions, affiliations and abstracts only, and recorded no results.
+  Three of them (batches 10, 11, 12) reported that web-search summaries sometimes showed result sentences
+  despite cultivar- or design-only queries. Batch 12 also saw the PubMed abstract of C479, which states results.
+  Nothing from these was recorded, and the main session has not seen it.
+- This is screener contact, not main-session exposure. It is listed so that Phase 2 can rule on it.
+  - Of these rows, only C442 was included at screening.
+  - The rows whose include is unclear are rechecked for cultivar in `results/inventory/design_screen/cultivar_check_output.csv`.
+  - Any of these rows that becomes a test candidate will carry this flag into the Phase 2 exposure reading.
