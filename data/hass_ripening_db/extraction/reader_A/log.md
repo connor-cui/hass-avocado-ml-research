@@ -81,3 +81,7 @@
 
 - wave1_batch6 sources: Chirinos2021_hydrothermalCA, Faubion1992_WAC2_CA, MenaChacon2025_DMstorage, Kok2011_UKZN_MSc, OsunaGarcia2017_REMEXCA_clima, Dixon2003_storagetemp, Blakey2009_coldchain, Kok2010_lowtemp, Kok2011_ultralow, Kok2011_WAC7, UTN_Ecuador_firmness - all 11 JSON saved (Kok2011_UKZN_MSc full text truncated; UTN not obtained).
 - [batch4] Machipyane2017_UL_MSc: included (Hass control only); 9 % ripe-by-day rows (densimeter <=65; 66.67% at d4 after 2.0 C, 70% at d3 after 5.5 C) and 9 densimeter firmness points (Figs 4.7/4.8 + text), 28 d storage then ambient (T not stated). PDF via ULSpace DSpace 9 REST API (web handle page 403).
+
+# Reader A log (wave1_batch4) - index
+
+- wave1_batch4 sources: Uarrota2022_firmnessModel, Olivares2024_delayedCA, Woolf2003_LTconditioning, EricksonYamashita1964_temperature, Sibeko2024_ripeningT, Daiuto2012_RBPA, BarrientosPriego2016_RCSH_Ca, CeraCandelilla_UNAM, Machipyane2017_UL_MSc - all 9 done (JSON saved; all obtained).
