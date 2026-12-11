@@ -1,0 +1,14 @@
+{
+  "logged": "2026-12-11 (UTC 04:4x), AFTER the frozen predictions and BEFORE any extraction/opening of the 1992 table",
+  "deviations": [
+    {"id": 1,
+     "what": "S1 'model central prediction > 0 days' threshold",
+     "issue": "The model's day grid makes 'already at or below 15 N at transfer' come out as 0.02 d, not 0. Read literally, the frozen rule would score ratios of 0.02/0.02 = 1 for the 20 and 25 C holds, which carries no information.",
+     "change": "Treat a central prediction <= 0.1 d as 'ripe at transfer' (S1 reported qualitatively, as the protocol already says for 0). The score_holdout3.py check stays as frozen; the S1 table is interpreted with this rule in the write-up. P1 and P2 are unaffected (all central values >= 1.1 d).",
+     "decided_before_data": true},
+    {"id": 2,
+     "what": "Launch of the freeze",
+     "issue": "The first launch (23:24 local) died in worker start-up (BrokenProcessPool) because it was backgrounded with '&' inside a shell that then exited; no output was written. Re-run unchanged with 8 workers (FREEZE_WORKERS only changes parallelism).",
+     "decided_before_data": true}
+  ]
+}
