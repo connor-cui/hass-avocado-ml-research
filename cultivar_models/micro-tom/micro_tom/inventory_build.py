@@ -95,7 +95,13 @@ SERIES = {
     "C106": [("a", "20 C control", "20"), ("b", "5 then 20 C control", "5->20")],
     "C018": [("a", "postharvest bench series", "room temp"), ("b", "on-vine stage series", "n.a.")],
     "C064": [("a", "block 1 (Fig 1C)", "22"), ("b", "block 2 (Fig 6B)", "22")],
+    "C301": [("a", "mature-green harvest, stage axis", "20"), ("b", "breaker harvest, stage axis", "20")],
 }
+SERIES_STAGE = {"C301a": "mature green", "C301b": "breaker"}   # per-series start stage where a paper has two
+# Prior exposure of rows that are not starting-inventory papers, from the four-source presence check of
+# 2026-12-11 (search protocol section 5; hits classified by a metadata-only subagent). Rows not listed: no hit.
+NEW_EXPOSURE: dict[str, str] = {}
+NO_HIT = "not exposed (new in this search; four-source presence check 2026-12-11: no hit)"
 SERIES_EXPOSURE = {"C132a": "not exposed (claim page rule: knowing a 20 C peak occurred cannot separate the models)",
                    "C132b": "partly exposed (12.5 C outcome stated in a note)", "C132c": "not exposed",
                    "C106a": "seen", "C106b": "seen (pixel-read earlier)",
@@ -114,7 +120,7 @@ def norm(name: str) -> tuple[str, str]:
     """Return (family, given) lower-case, accents/hyphens removed. Accepts 'Given Family', 'Family G' or
     'Family, Given'. Given may be a full first name or initials only."""
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
-    s = re.sub(r"\(.*?\)|unv\.?|metadata", "", s).strip().strip(".")
+    s = re.sub(r"\(.*?\)|\bunv\.?|metadata", "", s).strip().strip(".")
     if not s:
         return ("", "")
     if "|" in s:                                                     # 'Family|Given' from Crossref
@@ -194,8 +200,23 @@ def temp_value(cell: str):
     return float(m.group(1)) if m else None
 
 
-def domain(r: dict, temp: str) -> str:
-    """Claim page section 3 domain, from design cells only."""
+def domain(r: dict, temp: str, stage: str | None = None) -> str:
+    """Claim page section 3 domain, from design cells only. A series that passes the fruit, control and temperature
+    rows but starts at another stage than mature green, or uses a ripening-stage axis, is 'conditional': claim page
+    section 3 leaves those to a protocol rule, so they are not counted as in domain (fix after the second check)."""
+    base = _domain_base(r, temp)
+    if not base.startswith("in domain"):
+        return base
+    stage = (stage if stage is not None else r["harvest_stage"]) or ""
+    cond = []
+    if not re.search(r"(?<!im)mature[\s\-]?green|\bMG\b", stage, re.I):
+        cond.append(f"start stage '{stage}' is not mature green")
+    if re.search(r"stage|score", r["time_axis"] or "", re.I) and not re.search(r"days", r["time_axis"] or "", re.I)             or (r["key"] == "C301"):
+        cond.append("ripening-stage axis, not days")
+    return f"conditional (protocol rule): {'; '.join(cond)} [{base}]" if cond else base
+
+
+def _domain_base(r: dict, temp: str) -> str:
     kind, ctrl = r["series_kind"].lower(), r["control_type"].lower()
     if temp == "n.a.":                                   # the on-vine half of a split paper
         kind = "on_vine_stages"
@@ -313,20 +334,32 @@ def main() -> None:
         r["cluster_primary"], r["cluster_strict"] = prim[r["key"]], strict[r["key"]]
         r["duplicate_of"] = DUPLICATES.get(r["key"], ("", ""))[0]
         r["relatedness"] = RELATEDNESS.get(r["key"], "")
-        paper_exp = EXPOSURE.get(r["start_id"], "not exposed (new in this search)")
+        paper_exp = EXPOSURE.get(r["start_id"]) or NEW_EXPOSURE.get(r["key"], NO_HIT)
         for suf, label, temp in SERIES.get(r["key"], [("", "single WT/control series", r["storage_temp_C"])]):
             s_ = dict(r)
             s_["series_id"] = r["key"] + suf
             s_["series_label"] = label
             s_["series_temp"] = temp
             s_["prior_exposure"] = SERIES_EXPOSURE.get(s_["series_id"], paper_exp)
-            s_["domain"] = "duplicate record" if r["duplicate_of"] else domain(r, temp)
+            if s_["series_id"] in SERIES_STAGE:
+                s_["harvest_stage"] = SERIES_STAGE[s_["series_id"]]
+            s_["domain"] = "duplicate record" if r["duplicate_of"] else domain(r, temp, s_["harvest_stage"])
+            m_pts = re.match(r"\s*(\d+)\b", r["n_points"] or "")
+            ok_pts = bool(m_pts) and int(m_pts.group(1)) >= 4 and "~" not in (r["n_points"] or "")
+            s_["grade_points_check"] = (f"{r['grade']} -> B: >= 4 points not verified" if r["grade"] in ("A", "A-")
+                                        and not ok_pts else r["grade"])
+            cells = " ".join((r["units"], r["notes"], r["replicates_and_error"])).lower()
+            s_["basis"] = ("fresh weight" if re.search(r"\bfw\b|fresh", cells) else
+                           "dry weight" if re.search(r"\bdw\b|dry weight", cells) else "unv. (Phase 4)")
+            s_["enclosure"] = ("closed container (screener cells)" if re.search(r"jar|sealed|container|airtight|"
+                               r"closed|chamber|vial|bag", cells) else "unv. (Phase 4)")
+            s_["colour_metric"] = r["colour_measured_same_expt"]
             series.append(s_)
 
     out_fields = ["series_id", "key", "start_id", "doi", "year", "title", "journal", "include", "grade",
-                  "series_label", "series_kind", "series_temp", "domain", "control_type", "harvest_stage", "time_axis",
+                  "grade_points_check", "series_label", "series_kind", "series_temp", "domain", "control_type", "harvest_stage", "time_axis",
                   "n_points", "storage_temp_C", "temp_stated", "colour_measured_same_expt", "units", "figure_or_table",
-                  "replicates_and_error", "data_location", "licence_open", "last_author", "corresponding_authors",
+                  "replicates_and_error", "basis", "enclosure", "colour_metric", "data_location", "licence_open", "last_author", "corresponding_authors",
                   "institute_of_measurement", "institute_key", "country", "seed_source", "cluster_primary",
                   "cluster_strict", "duplicate_of", "relatedness", "prior_exposure", "outcome_stated",
                   "fulltext_seen", "notes"]
@@ -364,6 +397,7 @@ def main() -> None:
                 "countries": "; ".join(sorted({x["country"] for x in mem if x["country"]})),
                 "grades": " ".join(sorted(x["grade"] for x in mem if x["grade"])),
                 "in_domain_series": " ".join(x["series_id"] for x in indom),
+                "conditional_series": " ".join(x["series_id"] for x in mem if x["domain"].startswith("conditional")),
                 "exposed_any_series": "yes" if any_exp else "no",
                 "exposed_in_domain_series": "yes" if indom_exp else "no",
                 "relatedness": "; ".join(f"{x['key']}: {x['relatedness']}" for x in mem if x["relatedness"]),
@@ -377,6 +411,9 @@ def main() -> None:
         t = [x for x in table if x["structure"] == struct]
         usable_arm = [x["cluster"] for x in t if x["in_domain_series"] and x["exposed_in_domain_series"] == "no"]
         usable_any = [x["cluster"] for x in t if x["in_domain_series"] and x["exposed_any_series"] == "no"]
+        cond_only = [x["cluster"] for x in t if not x["in_domain_series"] and x["conditional_series"]
+                     and x["exposed_any_series"] == "no"]
+        print(struct, "unexposed clusters with only conditional series", cond_only)
         print(struct, "clusters", len(t), "with in-domain series", sum(1 for x in t if x["in_domain_series"]),
               "unexposed (series rule)", usable_arm, "unexposed (any-series rule)", usable_any)
     print("Crossref lookups failed (screener author cells used instead):", sorted(set(CR_FAILED)))
