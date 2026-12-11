@@ -1,0 +1,9 @@
+{
+ "source_id": "CamposGutierrez2020_UNALM",
+ "reader": "A",
+ "sections_read": "none (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained - record not located",
+ "notes": "LA Referencia record https://repositorioslatinoamericanos.uchile.cl/handle/2250/4739648 is a JavaScript-only DSpace page (no metadata via curl/WebFetch; its /server/api/pid/find returned HTTP 500). Searches of the UNALM DSpace 7 API (repositorio.lamolina.edu.pe/server/api/discover) for author 'Campos Gutierrez' and title words found no matching item (related UNALM Hass theses found: 20.500.12996/4335 Teran Hilares 2020, /4645 Llanos Gomez 2021, /4427 Martinez Quispialaya 2020, /5159, /5478, /6911, /7958 - not this source). Needs the original handle or a manual search."
+}

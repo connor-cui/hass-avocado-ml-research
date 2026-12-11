@@ -1,0 +1,16 @@
+{
+ "source_id": "Fuentealba2022_CAblackspot",
+ "sections_read": [
+  "Abstract",
+  "2.1 orchards",
+  "2.2 Postharvest treatments",
+  "2.3 Quality parameters",
+  "3.2 Quality parameters incl. Table 1",
+  "Figure 1 caption",
+  "text search for days/shelf/ripe across full text layer"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Downloaded from MDPI to D:/hass_ripening_db_sources/Fuentealba2022_CAblackspot/A_src.pdf. Design: 6 orchards (coast/intermediate/interior, Chile), early and middle harvests 2019/20; 400 fruit per orchard per harvest; T1 40 d RA 5 C, T2 40 d CA 4 kPa O2 + 6 kPa CO2 at 5 C, T3 10 d RA + 30 d CA, T4 MeJA + T3; shelf life at 20 C, 60-65% RH until ready-to-eat (RTE, 4-14 N firmness, TA.XT plus 10 mm probe, 2 mm deformation). Reason no usable data: the main text reports no days (or time) to RTE for any group, and firmness is given only at harvest (Table 1, 221-286 N, mean +/- SD, n=5) plus a qualitative statement that firmness did not change in cold storage and decreased at 20 C; no firmness time course. Supplementary Figure S1 (weight loss) and other supplements were not checked; days to RTE might be in supplementary material - possible follow-up."
+}

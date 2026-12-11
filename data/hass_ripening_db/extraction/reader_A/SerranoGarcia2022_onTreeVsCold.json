@@ -1,0 +1,9 @@
+{
+ "source_id": "SerranoGarcia2022_onTreeVsCold",
+ "reader": "A",
+ "sections_read": "none (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained - access blocked",
+ "notes": "Unpaywall: publisher OA PDF https://www.sciencedirect.com/science/article/pii/S0308814622014091/pdf (403 to bots per screening) and green copy http://hdl.handle.net/10481/75650 (digibug.ugr.es) which returns an Anubis bot-check page to curl and WebFetch ('Access Denied ... Protected by Anubis'). Not in Europe PMC full text. Not bypassed; needs manual download. Screening already doubted that ripening days are reported (metabolite focus)."
+}

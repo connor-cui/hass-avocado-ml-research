@@ -1,0 +1,33 @@
+{
+ "source_id": "Escobar2019_InfTecnol",
+ "reader": "A",
+ "sections_read": "Full text via pdftotext: abstract, Materiales y Metodos (storage, ripening, endpoint), Results incl. Tablas 1-5, Figs 2-7 captions, conclusions. Local copy D:/hass_ripening_db_sources/InfoTec2019_materiaseca/src.pdf",
+ "ripening_times": [
+  {
+   "group_label": "all farms/DM pooled, 3-4 wk at 5 C (approximate statement)",
+   "storage_T_C": 5,
+   "storage_days": "21-28 (3 and 4 weeks)",
+   "storage_RH": "90 +/- 0.5 %",
+   "storage_atmosphere": "air",
+   "ripening_T_C": 20,
+   "ripening_RH": "90 +/- 0.5 %",
+   "treatment": "prochloraz 0.05% fungicide dip before storage (all fruit)",
+   "endpoint_definition": "'grado 5 de madurez: color 75% purpura de la epidermis y firmeza al tacto suave (indice bajo 1mm de deformacion en la zona ecuatorial ...) que corresponde a 2,0 Kgf cm-2 aproximadamente' [ripeness grade 5: 75% purple skin, soft to touch, ~2.0 kgf/cm2]",
+   "endpoint_type": "eating-ripe",
+   "days": 7,
+   "days_qualifier": "approximate ('aprox, 7 dias'), not a group mean",
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.206, Results (weight loss paragraph): 'a 3 y 4 semanas (21 y 28 dias) y maduracion (aprox, 7 dias)'",
+   "confidence": "low",
+   "notes": "Only number on ripening time in the paper; generic approximation, not usable as a group value without caution. DM 22/26/30% x 4 farms not separated."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "no usable data (per group)",
+ "notes": "Methods say days to eating ripeness were recorded ('Se registraron los dias a madurez de consumo ... para cada tratamiento') but no table or figure reports them; results give weight loss (Tabla 4), skin colour at ripeness (Tabla 5), chilling injury (Fig 6) and flesh damage (Fig 7). Only an approximate pooled '~7 days' ripening at 20 C after 3-4 wk at 5 C is stated (recorded, low confidence). Design: 4 Antioquia farms (BV, CS, EB, LE), DM 22/26/30%, harvests 2016-2017 (Tabla 2 dates), storage 0/3/4/5 wk at 5 C 90% RH, ripening 20 C 90% RH. No firmness time course. Probable same programme as Rodriguez 2021 DYNA."
+}

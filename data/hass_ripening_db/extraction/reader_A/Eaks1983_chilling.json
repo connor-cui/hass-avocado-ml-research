@@ -1,0 +1,9 @@
+{
+ "source_id": "Eaks1983_chilling",
+ "reader": "A",
+ "sections_read": "none (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained - access blocked",
+ "notes": "Unpaywall lists publisher OA PDF https://journals.ashs.org/downloadpdf/journals/hortsci/18/2/article-p235.pdf, but journals.ashs.org returns a JavaScript bot-check page to curl and HTTP 403 to WebFetch; article landing page likewise. No local copy found on D: (searched hass_ripening_db_sources, holdout_sources, research_tmp, claude/research_downloads). Not bypassed. Needs a manual browser download into D:/hass_ripening_db_sources/Eaks1983_chilling/. Note: screening CSV says it was digitised earlier in the hass_meta registry; that registry was not used (reader must read the source)."
+}
