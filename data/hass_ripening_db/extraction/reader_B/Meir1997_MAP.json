@@ -1,0 +1,11 @@
+{
+ "source_id": "Meir1997_MAP",
+ "reader": "B",
+ "sections_read": [
+  "bibliographic record / abstract snippet only (web search: iifiir.org FRIDOC record)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not extracted: full text not obtained (closed access; needs library/manual download)",
+ "notes": "Batch CSV lists access 'open' but OpenAlex reports oa_status 'closed', no repository copy; ScienceDirect PDF URL (pii S0925521497000380/pdfft) returned HTTP 403 to the automated client (not bypassed). No local copy found under D:/hass_ripening_db_sources, D:/holdout_sources, D:/research_tmp, papers/. The batch note says Table 2 shelf life at 20 C was transcribed earlier in external_data_sources.md; reader B deliberately did NOT use that secondary transcription (readers must read the source itself). Design from abstract: 30 um PE bags (40x70 cm, 3.2 kg fruit) at 5 C vs perforated bags and unwrapped controls, prolonged storage then ripening. Needs manual download, then re-read Table 2."
+}

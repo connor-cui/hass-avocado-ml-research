@@ -1,0 +1,11 @@
+{
+ "source_id": "Hofman2011_WAC7_below5C",
+ "reader": "B",
+ "sections_read": [
+  "Abstract (English and Spanish) - the local source.pdf is a 1-page abstract-only document from avocadosource WAC7"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data (abstract only; full text not obtained)",
+ "notes": "Local D:/hass_ripening_db_sources/Hofman2011_WAC7_below5C/source.pdf has 1 page: the bilingual abstract only. The abstract reports no days-to-ripe or firmness numbers (only qualitative skin damage / flesh disorder outcomes for conditioned vs non-conditioned fruit stored 1-5 C up to 40 d). One web search found no full paper; related but different works surfaced (Marques et al. 2011b WAC7 'MarquesJose2011b.pdf' on partly ripened fruit; Marques et al. Acta Hort 880 long-term storage) - not in this batch, not opened. A Hort Innovation/QDAF project report may hold the full data (unverified)."
+}

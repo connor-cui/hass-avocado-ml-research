@@ -1,0 +1,11 @@
+{
+ "source_id": "OsunaGarcia2010_harvestDate",
+ "reader": "B",
+ "sections_read": [
+  "pubhort.org landing page (title, authors, abstract)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not extracted: full text not obtained (needs manual download)",
+ "notes": "Local folder OsunaGarcia2010_Fruits/src.pdf is an 8.8 kB pubhort HTML error page, not the paper. pubhort.org full-text PDF link is under /members/ (login required). Web search pointed to a CIRAD journal copy (https://revues.cirad.fr/index.php/fruits/article/download/36120/34898/38163) but the CIRAD server returned a 680-byte 'Nothing to see here' HTML block page to the automated client; not bypassed. Cambridge Core page (resolve.cambridge.org ...7E44B84C645CA2AEEF38070E40BB95C6) not tried (publisher paywall expected). Design from abstract: harvests Oct 2007-Apr 2008, five skin-blackening ripening categories, 7 d refrigeration (simulated shipment to Canada), then simulated market conditions until edible ripe; firmness every 3 d. EXPOSURE: the abstract's qualitative results (firmness affected by harvest date, not ripening degree; shelf life not affected by blackening) were read on the landing page and in a search summary; no numbers seen. Needs library/manual download, then re-read."
+}

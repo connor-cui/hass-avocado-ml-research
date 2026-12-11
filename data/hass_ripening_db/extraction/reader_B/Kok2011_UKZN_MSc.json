@@ -1,0 +1,13 @@
+{
+ "source_id": "Kok2011_UKZN_MSc",
+ "reader": "B",
+ "citation": "Kok RD. 2011. Enhancement of 'Hass' avocado shelf life using ultra-low temperature shipping or 1-MCP treatment and cold chain management. MSc thesis, University of KwaZulu-Natal. hdl:10413/8653",
+ "sections_read": [
+  "Title page, abstract, table of contents",
+  "Chapter 1 literature review sections 1-6.3 (all that the file contains)"
+ ],
+ "status": "no usable data",
+ "notes": "The only bitstream on the UKZN ResearchSpace record (bitstreams/eb231c7e-985a-4f69-a915-7901e065066f/download; repository sizeBytes 955149, matches the downloaded file, saved as D:/hass_ripening_db_sources/Kok2011_UKZN_MSc/rB_source.pdf) has 45 PDF pages and stops in Chapter 1 (literature review, section 6.3 'Solutions', thesis p. ~33). The table of contents lists the data chapters (Ch. 2 ultra-low temperature vs 1-MCP p.54; Ch. 3 cold chain breaks p.74; Ch. 4 56-day storage p.93; Ch. 5 antioxidants p.118), but none of these pages are in the archived file. So no Hass ripening numbers could be read from this copy. The same trials are reported in Kok2010_lowtemp, Kok2011_ultralow and Kok2011_WAC7 (same duplicate group DG_Kok_ULT_UKZN). A complete copy would need manual retrieval (library/author). No bot check was met; the repository simply holds a truncated file.",
+ "ripening_times": [],
+ "firmness_curves": []
+}

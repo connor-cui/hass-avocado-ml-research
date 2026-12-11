@@ -1,0 +1,2673 @@
+{
+ "source_id": "CeraCandelilla_UNAM",
+ "sections_read": [
+  "Indice (pp. i-iii)",
+  "Objetivo",
+  "3 Material experimental y metodo de trabajo (thesis pp.35-53; OCR + page images)",
+  "4.3.2, 4.8.2, 4.14, 4.21 ripening-pattern discussion (OCR)",
+  "Tablas 12, 28, 38, 56, 57 (rendered page images)"
+ ],
+ "ripening_times": [
+  {
+   "row_id": "CeraCandelilla_UNAM_B1",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment Testigo",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "none (untreated control, stem on)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 90,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 6,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 4,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B2",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-48F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-48F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 91,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B3",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-48F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-48F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 90,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B4",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-48F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-48F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 91,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B5",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-50F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-50F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B6",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-50F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-50F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 98,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 2,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B7",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-50F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-50F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B8",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-54F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-54F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B9",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-54F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-54F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 98,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 2,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B10",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-54F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-54F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B11",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 4,
+    "14": 6,
+    "16": 20,
+    "20": 57,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 77,
+    "14": 73,
+    "16": 48,
+    "20": 11,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 19,
+    "14": 21,
+    "16": 32,
+    "20": 32,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B12",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 11,
+    "16": 27,
+    "20": 75,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 68,
+    "14": 67,
+    "16": 44,
+    "20": 7,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 29,
+    "14": 22,
+    "16": 29,
+    "20": 18,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B13",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-48-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-48-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 16,
+    "14": 14,
+    "16": 26,
+    "20": 69,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 74,
+    "14": 69,
+    "16": 44,
+    "20": 31,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 17,
+    "16": 30,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B14",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-48-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-48-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 4,
+    "14": 17,
+    "16": 32,
+    "20": 62,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 73,
+    "14": 68,
+    "16": 44,
+    "20": 29,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 23,
+    "14": 15,
+    "16": 24,
+    "20": 9,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B15",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-48-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-48-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 1,
+    "14": 5,
+    "16": 28,
+    "20": 73,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 83,
+    "14": 77,
+    "16": 50,
+    "20": 12,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 16,
+    "14": 18,
+    "16": 22,
+    "20": 15,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B16",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-48-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-48-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 7,
+    "14": 30,
+    "16": 34,
+    "20": 97,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 38,
+    "14": 27,
+    "16": 18,
+    "20": 3,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 63,
+    "14": 43,
+    "16": 48,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B17",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-48-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-48-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 3,
+    "16": 33,
+    "20": 61,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 90,
+    "14": 83,
+    "16": 54,
+    "20": 25,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 14,
+    "16": 13,
+    "20": 14,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B18",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-48-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-48-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 5,
+    "14": 19,
+    "16": 35,
+    "20": 100,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 45,
+    "14": 42,
+    "16": 27,
+    "20": 0,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 50,
+    "14": 39,
+    "16": 38,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B19",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-50-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-50-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 2,
+    "14": 10,
+    "16": 32,
+    "20": 82,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 84,
+    "14": 77,
+    "16": 50,
+    "20": 7,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 14,
+    "14": 13,
+    "16": 18,
+    "20": 11,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B20",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-50-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-50-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 2,
+    "14": 10,
+    "16": 31,
+    "20": 82,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 73,
+    "14": 68,
+    "16": 45,
+    "20": 9,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 25,
+    "14": 22,
+    "16": 24,
+    "20": 9,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B21",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-50-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-50-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 2,
+    "14": 9,
+    "16": 42,
+    "20": 84,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 98,
+    "14": 91,
+    "16": 58,
+    "20": 16,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 0,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B22",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-50-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-50-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 10,
+    "16": 30,
+    "20": 73,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 97,
+    "14": 90,
+    "16": 56,
+    "20": 14,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 14,
+    "20": 13,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B23",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-50-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-50-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 8,
+    "14": 34,
+    "16": 34,
+    "20": 100,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 34,
+    "14": 32,
+    "16": 20,
+    "20": 0,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 58,
+    "14": 34,
+    "16": 46,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B24",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-50-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-50-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 5,
+    "14": 21,
+    "16": 33,
+    "20": 91,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 69,
+    "14": 64,
+    "16": 41,
+    "20": 9,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 26,
+    "14": 15,
+    "16": 26,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B25",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-54-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-54-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 3,
+    "16": 30,
+    "20": 79,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 97,
+    "14": 90,
+    "16": 58,
+    "20": 8,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 3,
+    "14": 7,
+    "16": 12,
+    "20": 13,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B26",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 1-54-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 1-54-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 12,
+    "16": 32,
+    "20": 78,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 71,
+    "14": 69,
+    "16": 41,
+    "20": 11,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 26,
+    "14": 19,
+    "16": 27,
+    "20": 11,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B27",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-54-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-54-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 29,
+    "20": 81,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 98,
+    "14": 93,
+    "16": 61,
+    "20": 4,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 2,
+    "14": 7,
+    "16": 10,
+    "20": 15,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B28",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 2-54-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 2-54-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 13,
+    "16": 29,
+    "20": 86,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 68,
+    "14": 63,
+    "16": 40,
+    "20": 8,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 29,
+    "14": 24,
+    "16": 31,
+    "20": 6,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B29",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-54-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-54-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 6,
+    "14": 25,
+    "16": 34,
+    "20": 92,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 81,
+    "14": 75,
+    "16": 49,
+    "20": 8,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 13,
+    "14": 0,
+    "16": 17,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B30",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 1 (harvest 31 Jul 1975), treatment 3-54-183F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 19,
+   "ripening_RH": "70% (mean of ambient record)",
+   "treatment": "code 3-54-183F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 11,
+    "14": 46,
+    "16": 32,
+    "20": 91,
+    "25": 100
+   },
+   "pct_firm_by_day": {
+    "10": 60,
+    "14": 54,
+    "16": 36,
+    "20": 9,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 29,
+    "14": 0,
+    "16": 32,
+    "20": 0,
+    "25": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.55 (PDF p.60), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-25 'maduros' column is cut off at the right edge of the scan (only '1' or '10' visible); recorded as 100 because firm and changing are both 0 at day 25."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B31",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment TESTIGO",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "none (untreated control, stem on)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 64,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 26,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 7,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B32",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment TSP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "none (untreated control, stem/peduncle removed: 'testigo sin pedunculo')",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 87,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 5,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 8,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B33",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-50F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-50F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 72,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 18,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B34",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-50FSP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-50FSP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 92,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 2,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 6,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B35",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-54",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-54: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 80,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 17,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 3,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B36",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-54FSP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-54FSP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 91,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B37",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 17,
+    "14": 30,
+    "16": 39,
+    "20": 75,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 74,
+    "14": 65,
+    "16": 38,
+    "20": 5,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 5,
+    "16": 23,
+    "20": 20,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B38",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 180FSP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 180FSP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 50,
+    "14": 72,
+    "16": 90,
+    "20": 100,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 50,
+    "14": 28,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 10,
+    "20": 0,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B39",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-50-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-50-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 8,
+    "14": 22,
+    "16": 50,
+    "20": 87,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 92,
+    "14": 70,
+    "16": 50,
+    "20": 13,
+    "24": 8
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B40",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-50-180FSP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-50-180FSP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 34,
+    "14": 57,
+    "16": 88,
+    "20": 100,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 61,
+    "14": 43,
+    "16": 12,
+    "20": 0,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 5,
+    "14": 0,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B41",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-54-180F",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-54-180F: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 11,
+    "14": 33,
+    "16": 47,
+    "20": 82,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 86,
+    "14": 65,
+    "16": 50,
+    "20": 8,
+    "24": 5
+   },
+   "pct_changing_by_day": {
+    "10": 3,
+    "14": 2,
+    "16": 3,
+    "20": 10,
+    "24": 6
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B42",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 2 (harvest 20 Sep 1975), treatment 2-54-180FSP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 17,
+   "ripening_RH": "66% (mean of ambient record)",
+   "treatment": "code 2-54-180FSP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 38,
+    "14": 62,
+    "16": 93,
+    "20": 100,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 58,
+    "14": 28,
+    "16": 7,
+    "20": 0,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 4,
+    "14": 10,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.71 (PDF p.76), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Day-24 'maduros' column is cut off at the scan edge (only '10' or '9' visible); left null. Implied by 100 - firm - changing: 180F 100, 180FSP 100, 2-50-180F 92, 2-50-180FSP 100, 2-54-180F 89. Testigo day-10 percentages sum to 97."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B43",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment Testigo",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "none (untreated control, stem on)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 59,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 30,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 11,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B44",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-50-CAP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-50-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 80,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 20,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B45",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-50-TBZ",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-50-TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 79,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 21,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B46",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-54-CAP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-54-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 81,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 19,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B47",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-54-TBZ",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-54-TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 79,
+    "14": 100
+   },
+   "pct_firm_by_day": {
+    "10": 21,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B48",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-50-180CAP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-50-180CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 4,
+    "16": 18,
+    "20": 55,
+    "24": 100
+   },
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 96,
+    "16": 78,
+    "20": 37,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 4,
+    "20": 8,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B49",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-50-180TBZ",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-50-180TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 5,
+    "16": 28,
+    "20": 69,
+    "24": 100
+   },
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 95,
+    "16": 70,
+    "20": 25,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 2,
+    "20": 6,
+    "24": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B50",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-50-TAG-CAP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-50-TAG-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 14,
+    "14": 53,
+    "16": 100
+   },
+   "pct_firm_by_day": {
+    "10": 86,
+    "14": 47,
+    "16": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B51",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-54-180CAP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-54-180CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 10,
+    "16": 63,
+    "20": 91,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 86,
+    "16": 32,
+    "20": 7,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 4,
+    "16": 5,
+    "20": 2,
+    "24": null
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B52",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-54-180TBZ",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-54-180TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 9,
+    "16": 48,
+    "20": 73,
+    "24": null
+   },
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 87,
+    "16": 50,
+    "20": 15,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 4,
+    "16": 2,
+    "20": 12,
+    "24": null
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B53",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, ambient (harvest 9 Nov 1975), treatment 2-54-TAG-CAP",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none (ambient room from harvest/treatment day)",
+   "ripening_T_C": 16,
+   "ripening_RH": "65% (mean of ambient record)",
+   "treatment": "code 2-54-TAG-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "10": 27,
+    "14": 58,
+    "16": 100
+   },
+   "pct_firm_by_day": {
+    "10": 69,
+    "14": 30,
+    "16": 0
+   },
+   "pct_changing_by_day": {
+    "10": 4,
+    "14": 12,
+    "16": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.94 (PDF p.99), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient (not controlled) storage room; mean T/RH from a hygrothermograph. Rightmost column partly at the scan edge; '100' for 2-50-180 rows at day 24 legible; blanks recorded as null."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B54",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment TESTIGO",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "none (untreated control, stem on)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 27,
+    "22": 100
+   },
+   "pct_firm_by_day": {
+    "15": 60,
+    "22": 0
+   },
+   "pct_changing_by_day": {
+    "15": 13,
+    "22": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B55",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment 2-50-180CAP",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "code 2-50-180CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 0,
+    "22": 15,
+    "30": 58,
+    "35": 100
+   },
+   "pct_firm_by_day": {
+    "15": 100,
+    "22": 80,
+    "30": 40,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 0,
+    "22": 5,
+    "30": 2,
+    "35": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B56",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment 2-50-180TBZ",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "code 2-50-180TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 0,
+    "22": 18,
+    "30": 54,
+    "35": 100
+   },
+   "pct_firm_by_day": {
+    "15": 100,
+    "22": 76,
+    "30": 35,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 0,
+    "22": 6,
+    "30": 11,
+    "35": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B57",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment 2-50-TAG-CAP",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "code 2-50-TAG-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 35,
+    "22": 100
+   },
+   "pct_firm_by_day": {
+    "15": 55,
+    "22": 0
+   },
+   "pct_changing_by_day": {
+    "15": 10,
+    "22": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B58",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment 2-54-180CAP",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "code 2-54-180CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 0,
+    "22": 27,
+    "30": 63,
+    "35": 100
+   },
+   "pct_firm_by_day": {
+    "15": 95,
+    "22": 65,
+    "30": 33,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 5,
+    "22": 8,
+    "30": 4,
+    "35": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B59",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment 2-54-180TBZ",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "code 2-54-180TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 15,
+    "22": 30,
+    "30": 70,
+    "35": 100
+   },
+   "pct_firm_by_day": {
+    "15": 85,
+    "22": 48,
+    "30": 24,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 0,
+    "22": 22,
+    "30": 6,
+    "35": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B60",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 8 C (harvest 9 Nov 1975), treatment 2-54-TAG-CAP",
+   "storage_T_C": 8,
+   "storage_days": 30,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 8 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 8,
+   "ripening_RH": "80% per Tabla 54 caption (68% per discussion text)",
+   "treatment": "code 2-54-TAG-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "15": 40,
+    "22": 100
+   },
+   "pct_firm_by_day": {
+    "15": 50,
+    "22": 0
+   },
+   "pct_changing_by_day": {
+    "15": 10,
+    "22": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.120 (PDF p.125), Tabla 56",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Day-35 'maduros' values at the scan edge read as 100. Caption says 'Baja temperatura (8 y 6 C)' but discussion (thesis p.131-132) assigns Tabla 56 to 8 C and Tabla 57 to 6 C; discussion text gives 2-50-TAG-CAP 45% ripe at 15 d vs 35% in the table."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B61",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment TESTIGO",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "none (untreated control, stem on)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 100
+   },
+   "pct_firm_by_day": {
+    "30": 0
+   },
+   "pct_changing_by_day": {
+    "30": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B62",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment 2-50-180CAP",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "code 2-50-180CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 26,
+    "50": 53,
+    "55": 77
+   },
+   "pct_firm_by_day": {
+    "30": 100,
+    "35": 100,
+    "45": 68,
+    "50": 42,
+    "55": 10
+   },
+   "pct_changing_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 6,
+    "50": 5,
+    "55": 13
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B63",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment 2-50-180TBZ",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "code 2-50-180TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 28,
+    "50": 46,
+    "55": 84
+   },
+   "pct_firm_by_day": {
+    "30": 100,
+    "35": 100,
+    "45": 65,
+    "50": 44,
+    "55": 8
+   },
+   "pct_changing_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 7,
+    "50": 10,
+    "55": 8
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B64",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment 2-50-TAG-CAP",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "code 2-50-TAG-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 100
+   },
+   "pct_firm_by_day": {
+    "30": 0
+   },
+   "pct_changing_by_day": {
+    "30": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B65",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment 2-54-180CAP",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "code 2-54-180CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 39,
+    "35": 85,
+    "45": 100
+   },
+   "pct_firm_by_day": {
+    "30": 58,
+    "35": 15,
+    "45": 0
+   },
+   "pct_changing_by_day": {
+    "30": 3,
+    "35": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B66",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment 2-54-180TBZ",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "code 2-54-180TBZ: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 46,
+    "35": 93,
+    "45": 100
+   },
+   "pct_firm_by_day": {
+    "30": 48,
+    "35": 5,
+    "45": 0
+   },
+   "pct_changing_by_day": {
+    "30": 6,
+    "35": 2
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  },
+  {
+   "row_id": "CeraCandelilla_UNAM_B67",
+   "source_id": "CeraCandelilla_UNAM",
+   "group": "Experiment 3, 6 C (harvest 9 Nov 1975), treatment 2-54-TAG-CAP",
+   "storage_T_C": 6,
+   "storage_days": 35,
+   "storage_atmosphere": "air, domestic refrigerator controlled at 6 +/- 0.5 C; then ambient ~16 C (68% RH)",
+   "ripening_T_C": 6,
+   "ripening_RH": "80% (Tabla 57 caption)",
+   "treatment": "code 2-54-TAG-CAP: hot-water dip [minutes]-[water C] (48/50/54 C for 1/2/3 min), candelilla wax emulsion 180 or 183, TAG = commercial-type wax emulsion, F/CAP = captan, TBZ = thiabendazole (200 ppm in emulsion), SP = peduncle removed (codes inferred from Methods pp.35-52 and Tablas 3-8; full Tablas 4/6/8 not transcribed)",
+   "endpoint_definition": "'maduro cuando la fruta presenta la consistencia caracteristica para su consumo' [ripe when the fruit shows the consistency characteristic for eating]; assessed by touch (texture) and visual inspection (colour) on all fruit of each treatment; classes firme / cambiante ('cuando se inicia el ablandamiento') / maduro; 'Maduros* incluyendo fruta invendible'",
+   "endpoint_type": "other: % fruit ripe (eating-ripe by touch) by day after harvest",
+   "days": null,
+   "days_counted_from": "harvest ('dias despues del corte'); fruit treated and sent to UNAM the same day",
+   "pct_ripe_by_day": {
+    "30": 100
+   },
+   "pct_firm_by_day": {
+    "30": 0
+   },
+   "pct_changing_by_day": {
+    "30": 0
+   },
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "thesis p.121 (PDF p.126), Tabla 57",
+   "confidence": "low",
+   "notes": "Low-temperature arm: most ripening of controls occurred during the cold hold (control 100% ripe by the next assessment); transfer to ambient was at ~5% ripe per Methods (thesis p.53) but at 30 d (8 C) / 35 d (6 C) per discussion (thesis pp.131-132) - conflicting; ripening_T_C set to the cold temperature. Tabla 57 caption: '6 C y 80% H.R., 16 C y 68% H.R.'; discussion: removed from 6 C to ambient at 35 d, candelilla treatments followed to 55 d total."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included (sparse: % ripe by day, not mean days to ripe)",
+ "notes": "Scanned UNAM Facultad de Quimica thesis, year not printed in the pages read (harvests 1975; probably 1976-77). Hass in 'estado sazon completo' from Rancho Tanaxuri, Uruapan, Michoacan, Mexico; harvests 31 Jul 1975 (Exp 1), 20 Sep 1975 (Exp 2), 9 Nov 1975 (Exp 3). Ambient storage rooms averaged 19 C/70% RH (Exp 1), 17 C/66% (Exp 2), 16 C/65% (Exp 3); Exp 3 also 8 and 6 +/- 0.5 C in commercial refrigerators. Page images were used as the authority over the poor OCR. Controls: Exp 1 testigo 90% ripe at 10 d and 100% at 14 d (19 C); Exp 2 testigo 64%/100% at 10/14 d (17 C), TSP (stem removed) 87%/100%; Exp 3 testigo 59%/100% at 10/14 d (16 C); 8 C testigo 27% at 15 d, 100% at 22 d; 6 C testigo 100% at first assessment (30 d). No mean days-to-ripe or firmness instrument data; first assessment day 10 (ambient) means early ripening is not resolved. Ripe % includes unsaleable fruit (Tabla footnote)."
+}
