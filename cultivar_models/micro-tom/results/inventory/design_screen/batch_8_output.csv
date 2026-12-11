@@ -1,0 +1,35 @@
+key,doi,include,exclude_reason,cultivar_wt,series_kind,control_type,detached,harvest_stage,time_axis,n_points,storage_temp_C,temp_stated,colour_measured_same_expt,units,figure_or_table,replicates_and_error,data_location,licence_open,first_author,last_author,corresponding_authors,institute_of_measurement,country,seed_source,growth_setting,grade,outcome_stated,fulltext_seen,notes
+C337,10.3389/fpls.2021.794349,no,fungal VOC growth promotion of seedlings; not fruit ethylene production,Micro-Tom (seedlings),none,,,,,,,,,,,,,,,,,,,,,,no,yes,Methods: Micro-Tom seedlings co-cultured with fungus on plates
+C338,10.1111/nph.17380,no,review (pollen heat stress),,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C339,10.3390/plants10081752,no,plant eco-physiology under radiation/light quality; no ethylene measured,Microtom (Holland Online Vof seed),none,,,,,,,,,,,,,,,,,,,,,,no,yes,no ethylene method or caption
+C340,,no,not Micro-Tom (Ligeer 87-5 and Ailsa Craig backgrounds; regex hit was 'ultramicrotome'),Ligeer 87-5; Ailsa Craig,none,,,,,,,,,,,,,,,,,,,,,,no,yes,Methods: on-vine fruit ethylene at 37/43/49 DAF in non-Micro-Tom backgrounds; TGRC l1 mutant
+C341,,no,strawberry proteome; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,no,title/abstract triage; Europe PMC full text not returned
+C342,10.14348/molcells.2022.2025,no,no fruit ethylene production method (VIGS fruits; transcripts/carotenoids only),Micro-Tom and Moneymaker,none,,,,,,,,,,,,,,,,,,,,,,no,yes,Methods have no ethylene measurement section; no ethylene-production caption or supplement
+C343,10.3389/fpls.2022.1025477,no,tissue-culture gas-exchange (CO2) perspective; no fruit ethylene production series,MicroTom,none,,,,,,,,,,,,,,,,,,,,,,no,yes,no Methods/caption describing ethylene measurement
+C344,10.1007/s42994-022-00085-2,no,citrus; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,no,title triage
+C345,10.1093/plcell/koac079,no,cistrome/deep-learning promoter study; Micro-Tom used only for cloning/transient assays,Micro-Tom (WT),none,,,,,,,,,,,,,,,,,,,,,,no,yes,no ethylene production measurement in Methods
+C346,10.1080/21645698.2022.2106111,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,no,title triage
+C347,10.1073/pnas.2201761119,no,embryo/endosperm development; not tomato fruit,,none,,,,,,,,,,,,,,,,,,,,,,no,no,title triage
+C348,10.3390/ijms23147645,no,Micro-Tom seedlings under salt stress; not fruit,Micro-Tom (seedlings),none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C349,10.3390/plants12112187,no,single time point per treatment (fruit ethylene as ripeness check in priming x salinity factorial),Micro-Tom (WT),single_time,other,,,,,,,,,,,,CC BY,Nasratullah Habibi,Kaihei Koshio,,"Graduate School of Agriculture, Tokyo University of Agriculture, Setagaya, Tokyo",Japan,,greenhouse,,no,yes,"factorial CRD 5 salinity x 4 priming levels; 0 MPa/0 mM combination is the untreated control; one ethylene determination per fruit (n=10), GC, nL/g/h; greenhouse Tokyo University of Agriculture"
+C350,10.1111/pbi.13939,unclear,,Micro-Tom (WT) alongside slspy CRISPR and SlSPY-OE lines in same background,unv.,untreated WT,unv.,unv.,unv. (ripening stages likely from Fig. 1/S2 design; S3 axis not inspected),unv.,unv.,unv.,unv. (carotenoid content measured; same fruit unv.),unv.,figure (supplementary),at least 3 biological replicates (general statement); S3 error type unv.,Supporting Figure S3 (supplementary TIF; not opened),CC BY-NC-ND 4.0,Jin Xu,Yanhong Zhou,Yanhong Zhou,"Department of Horticulture, Zijingang Campus, Zhejiang University, Hangzhou",China,n.s.,"growth chamber, 12 h photoperiod, 25/20 C day/night, 600 umol/m2/s",C,no,yes,"Grade C provisional: Supporting Fig. S3 legend title is ""Ethylene production in slspy mutants, 35Spro:SlSPY-HA and WT fruits""; time axis and points not verifiable without opening the supplement. Methods: each fruit sealed in 110 mL gastight container at 25 C for 1 h, 1 mL headspace by GC (Agilent 7890A). Separate arm: detached MG fruit 24 h with ethylene, 1-MCP or water control, then 10 d open air; Methods describe only carotenoid/firmness after that arm. Fruit-level ethylene of WT is a genotype control, not an air control series."
+C351,10.3389/fpls.2023.1118383,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C352,10.3390/ijms24119186,no,pedicel/flower abscission under low temperature; no fruit ethylene production,MicroTom and Ailsa Craig,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C353,10.3389/fpls.2023.1041413,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C354,10.1111/pbi.14297,no,papaya; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C355,10.1111/ppl.70007,no,Micro-Tom leaves under drought/biostimulant; no fruit ethylene,Micro Tom (Pan America Seed),none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C356,10.1093/hr/uhae065,no,grape; Micro-Tom only as seedlings for auxiliary work,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C357,10.1111/pbi.70085,no,fig; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C358,10.1186/s12870-025-06710-8,no,no fruit ethylene production method (EBR-treated fruit quality),Micro-Tom,none,,,,,,,,,,,,,,,,,,,,,,no,yes,"Methods list hardness, sugars/acids, flavonoids, volatiles only"
+C359,10.1111/pbi.70222,no,peach; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C360,10.1093/hr/uhaf243,no,Capsicum genetics; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C361,10.1093/jxb/eraf400,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C362,10.1016/j.fochx.2025.102330,no,no fruit ethylene production method (salt-stress fruit quality at red stage; GC-MS volatiles only),MicroTom,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C363,10.1111/jipb.13932,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C364,10.3389/fpls.2025.1629548,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C365,10.1111/pbi.70028,no,review,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C366,10.1111/pbi.70769,no,banana; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C367,10.1111/pbi.70579,no,papaya; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C368,10.1111/tpj.71129,no,pear; other species,,none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C369,10.1111/pbi.70533,no,ethylene from 2-week-old plants/seedlings; not fruit,tomato (cultivar not checked),none,,,,,,,,,,,,,,,,,,,,,,no,yes,
+C370,,no,Agrobacterium transformation protocol; no fruit ethylene,Micro-Tom,none,,,,,,,,,,,,,,,,,,,,,,no,no,title triage; no PMCID

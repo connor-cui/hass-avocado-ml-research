@@ -1,0 +1,35 @@
+key,doi,include,exclude_reason,cultivar_wt,series_kind,control_type,detached,harvest_stage,time_axis,n_points,storage_temp_C,temp_stated,colour_measured_same_expt,units,figure_or_table,replicates_and_error,data_location,licence_open,first_author,last_author,corresponding_authors,institute_of_measurement,country,seed_source,growth_setting,grade,outcome_stated,fulltext_seen,notes
+C303,10.1111/j.1365-313x.2008.03434.x,no,metabolite annotation / mass-spectral methods; no fruit ethylene production series,Micro-Tom (metabolomics material),none,,,,,,,,,,,,,CC BY 2.5,,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C304,,no,Aux/IAA gene in seedling differential growth (auxin-ethylene crosstalk); no fruit ethylene production series,n.s.,none,,,,,,,,,,,,,CC BY-NC,,,,,,,,,no,no,Europe PMC full text returned server error; title/abstract triage
+C305,10.1186/1471-2164-11-210,no,full-length cDNA genomics resource; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,CC BY 2.0,,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C306,10.1186/1746-4811-6-23,no,transformation method (Rg1 allele); no fruit ethylene production series,Micro-MsK (Micro-Tom background),none,,,,,,,,,,,,,CC BY 2.0,,,,,,,,,no,yes,only ethylene mention is KMnO4 scrubbing during explant culture
+C307,10.1186/1746-4811-7-18,no,Micro-Tom developmental mutant toolkit; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,open access (CC BY),,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C308,10.1093/pcp/pcr153,no,review (omics/bioinformatics),,none,,,,,,,,,,,,,open access,,,,,,,,,no,yes,review; no Methods
+C309,10.1270/jsbbs.63.31,no,review (tomato breeding omics),,none,,,,,,,,,,,,,CC BY-NC-ND 3.0,,,,,,,,,no,yes,review; no Methods
+C310,,no,other species (petunia petals),,none,,,,,,,,,,,,,CC BY-NC 3.0,,,,,,,,,no,yes,
+C311,10.3390/metabo4040889,no,review (pollen thermotolerance),,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,review; no Methods
+C312,,no,ARF gene family; ethylene treatment of seedlings only; no fruit ethylene production series,Micro-Tom / Ailsa Craig,none,,,,,,,,,,,,,open access (CC BY),,,,,,,,,no,yes,
+C313,10.1111/tpj.12766,no,tonoplast amino acid transporter; no fruit ethylene production series,Micro-Tom and M82,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,Experimental procedures checked: no ethylene measurement
+C314,10.3389/fpls.2016.01416,no,other species (sweet orange),,none,,,,,,,,,,,,,open access (CC BY),,,,,,,,,no,yes,
+C315,,no,axillary shoot formation; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C316,10.3389/fpls.2017.01386,yes,,Micro-Tom (WT),on_vine_stages,untreated WT,yes (harvested at each stage; 3 h in sealed bag),breaker; pink; mature red,ripening stage (B; P; MR),3,n.s. (room temperature during 3 h incubation),no,no (stages by colour/days after breaker only),unv.,Figure 6A,3 biological replicates of 5 fruits; mean ± SD,Figure 6A (figure not inspected),CC BY,Shuming Nie,Xiaofeng Wang,Xiaofeng Wang,"State Key Laboratory of Crop Stress Biology for Arid Areas, College of Horticulture, Northwest A&F University, Yangling",China,n.s.,growth chamber 25/20 C; 12 h photoperiod,C,yes,yes,series a: WT Micro-Tom vs SlBRI1-OE lines; on-vine stage series; 3 stages; incubation at room temperature (not stated numerically); GC-FID headspace; Methods list B/P/R while caption abbreviates B/P/MR
+C317,10.3389/fpls.2017.00984,no,sterol glycosyltransferase gene family expression; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,CC BY,,,,,,,,,no,no,Europe PMC full text returned server error; title/abstract triage
+C318,,no,other species (persimmon),,none,,,,,,,,,,,,,CC BY (MDPI),,,,,,,,,no,yes,
+C319,10.1111/pbi.12781,no,CRISPR GABA engineering; no fruit ethylene production series,Micro-Tom and Ailsa Craig,none,,,,,,,,,,,,,CC BY,,,,,,,,,no,yes,Experimental procedures checked: no ethylene measurement
+C320,,no,"cultivar M82, not Micro-Tom",M82,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,fruit ethylene measured on M82 WT/SlGRAS38-RNAi only
+C321,,no,leaves under drought; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,
+C322,,no,shoot transcriptome; no fruit ethylene production series,n.s.,none,,,,,,,,,,,,,open access (CC BY),,,,,,,,,no,yes,
+C323,,no,other species (Crocus/saffron tissues),,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,
+C324,10.1038/s41438-018-0098-y,yes,,Micro-Tom (WT),on_vine_stages,untreated WT,yes (harvested; 2 h open jar then 1 h sealed),different developmental stages (not listed in Methods),developmental stage,unv.,n.s. (room temperature during 1 h incubation),no,no,unv. (normalised to fruit weight),Fig. 2e,at least 10 individual fruits per sample; error type unv.,Fig. 2e (figure not inspected),CC BY 4.0,Wei Jian,Zhengguo Li,Zhengguo Li,"Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing",China,n.s.,greenhouse 25/18 C; 16/8 h,C,yes,yes,series a: WT Micro-Tom vs SlMYB75-OE lines; on-vine stage series; stage count not stated in Methods/caption; GC-FID headspace; anthocyanin-purple OE fruit
+C325,10.3390/plants8110509,no,leaf volatiles after insect herbivory; no fruit ethylene production series,Micro-Tom (plants),none,,,,,,,,,,,,,CC BY (MDPI),,,,,,,,,no,yes,
+C326,10.3390/biology8040090,no,review (abiotic stress omics),,none,,,,,,,,,,,,,CC BY (MDPI),,,,,,,,,no,yes,review; no Methods
+C327,10.3389/fpls.2019.01204,no,Agrobacterium transformation tool; no fruit ethylene production series,,none,,,,,,,,,,,,,open access (CC BY),,,,,,,,,no,yes,
+C328,,no,"other species (papaya, 1-MCP)",,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,
+C329,,no,Micro-Tom not used (LCYb lines from Rosati et al. 2000; WT cultivar not stated),n.s.,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,full text has no Micro-Tom mention; fruit ethylene stage series exists but not Micro-Tom
+C330,10.3390/genes11030272,no,ARF4 CRISPR salinity/osmotic stress; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C331,10.1111/pbi.13328,no,"chilling tolerance (gene expression, chilling injury); no fruit ethylene production measured",n.s.,none,,,,,,,,,,,,,CC BY,,,,,,,,,no,yes,Experimental procedures checked: no ethylene measurement
+C332,10.3390/ijms21249485,no,review (aquaporins),,none,,,,,,,,,,,,,CC BY (MDPI),,,,,,,,,no,yes,review; no Methods
+C333,,no,selenium treatments; no fruit ethylene production measured,n.s.,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C334,,no,PHYB2 overexpression fruit quality; no fruit ethylene production measured,Micro-Tom,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,Methods checked: no ethylene measurement
+C335,10.3390/plants10091862,no,foliar herbicide/nitroprusside on plants; no fruit ethylene production series,Micro-Tom,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,
+C336,10.1186/s43897-021-00008-7,no,review (vacuole),,none,,,,,,,,,,,,,CC BY 4.0,,,,,,,,,no,yes,review; no Methods

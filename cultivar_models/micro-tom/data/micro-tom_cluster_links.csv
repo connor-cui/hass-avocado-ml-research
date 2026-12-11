@@ -4,6 +4,8 @@ primary,C017,C022,a: shared PI rao jingping
 strict,C017,C022,a: shared PI rao jingping
 primary,C017,C054,b: same institute CN-NWAFU-Hort
 strict,C017,C054,b: same institute CN-NWAFU-Hort
+primary,C017,C316,b: same institute CN-NWAFU-Hort
+strict,C017,C316,b: same institute CN-NWAFU-Hort
 primary,C018,C020,b: same institute FR-Toulouse-GBF
 strict,C018,C020,b: same institute FR-Toulouse-GBF
 primary,C018,C040,b: same institute FR-Toulouse-GBF
@@ -18,6 +20,7 @@ strict,C018,C120,strict: PI of one is author of the other liu mingchun
 strict,C018,C138,strict: PI of one is author of the other liu mingchun
 primary,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
 strict,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
+strict,C018,C324,strict: PI of one is author of the other bouzayen mondher
 primary,C020,C040,a: shared PI chervin christian
 strict,C020,C040,a: shared PI chervin christian
 primary,C020,C057,a: shared PI chervin christian
@@ -29,8 +32,12 @@ strict,C020,C085,strict: PI of one is author of the other li zhengguo
 primary,C020,C117,b: same institute FR-Toulouse-GBF
 strict,C020,C117,b: same institute FR-Toulouse-GBF
 strict,C020,C298,strict: PI of one is author of the other purgatto eduardo
+primary,C020,C324,"c: shared authors bouzayen mondher, li zhengguo"
+strict,C020,C324,"c: shared authors bouzayen mondher, li zhengguo"
 primary,C022,C054,b: same institute CN-NWAFU-Hort
 strict,C022,C054,b: same institute CN-NWAFU-Hort
+primary,C022,C316,b: same institute CN-NWAFU-Hort
+strict,C022,C316,b: same institute CN-NWAFU-Hort
 primary,C027,C035,a: shared PI freschi luciano
 strict,C027,C035,a: shared PI freschi luciano
 primary,C027,C064,"c: shared authors freschi luciano, purgatto eduardo"
@@ -49,8 +56,14 @@ primary,C040,C117,b: same institute FR-Toulouse-GBF
 strict,C040,C117,b: same institute FR-Toulouse-GBF
 primary,C042,C085,b: same institute CN-Chongqing-LifeSci
 strict,C042,C085,b: same institute CN-Chongqing-LifeSci
+primary,C042,C324,b: same institute CN-Chongqing-LifeSci
+strict,C042,C324,b: same institute CN-Chongqing-LifeSci
+primary,C054,C316,b: same institute CN-NWAFU-Hort
+strict,C054,C316,b: same institute CN-NWAFU-Hort
 primary,C057,C117,b: same institute FR-Toulouse-GBF
 strict,C057,C117,b: same institute FR-Toulouse-GBF
+strict,C063,C106,strict: PI of one is author of the other ezura hiroshi
+strict,C063,C302,strict: PI of one is author of the other ezura hiroshi
 strict,C064,C117,strict: PI of one is author of the other purgatto eduardo
 primary,C064,C298,a: shared PI purgatto eduardo
 strict,C064,C298,a: shared PI purgatto eduardo
@@ -60,6 +73,8 @@ primary,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
 strict,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
 primary,C085,C299,"c: shared authors hu nan, li zhengguo"
 strict,C085,C299,"c: shared authors hu nan, li zhengguo"
+primary,C085,C324,a: shared PI li zhengguo
+strict,C085,C324,a: shared PI li zhengguo
 strict,C094,C154,strict: PI of one is author of the other huang tengbo
 primary,C106,C151,b: same institute JP-Tsukuba
 strict,C106,C151,b: same institute JP-Tsukuba
@@ -122,3 +137,4 @@ primary,C224,C231,a: shared PI saltveit mikal e
 strict,C224,C231,a: shared PI saltveit mikal e
 primary,C225,C231,a: shared PI beckles diane m
 strict,C225,C231,a: shared PI beckles diane m
+strict,C299,C324,strict: PI of one is author of the other li zhengguo

@@ -65,6 +65,7 @@ INSTITUTE = {
     "C208": "FR-Bordeaux-INRA-unv", "C217": "TN-Tunis-Sciences",
     "C235": "MX-Sinaloa", "C252": "CN-HZAU-Hort",   # C252: Europe PMC affiliation = MOE Key Lab of Horticultural Plant Biology (HZAU)
     "C299": "CN-SUSTech-Biology", "C300": "TR-Akdeniz-Hort", "C301": "JP-Meijo-Agr",   # C301 from the paywalled full text (corresponding address)
+    "C316": "CN-NWAFU-Hort", "C324": "CN-Chongqing-LifeSci", "C350": "CN-ZJU-Hort",   # batches 7-8
 }
 DUPLICATES = {"C267": ("C114", "bioRxiv preprint of the published paper"),
               "C272": ("C266", "same study, second record (screener note)")}

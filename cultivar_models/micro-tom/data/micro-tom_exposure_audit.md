@@ -60,3 +60,14 @@ integrated workbook; MAIN-IMG = git-ignored `data/images/wt_research/source_figu
 - **Design-screen subagents (Phase 1):** they read methods and captions of many papers, including possible test
   papers, and met some result sentences. They recorded none. This is screener exposure, not main-session exposure;
   the main session's classes above are unchanged.
+
+## Addendum 2026-12-11: specific screener exposure in batch 7
+
+- The batch 7 design screener reported that its Methods-heading filter also printed two **Results** subsections:
+  C316 (SlBRI1 overexpression, Northwest A&F University; on-vine stage series, grade C, outside the claim-page
+  domain) and C329 (no Micro-Tom; excluded). It recorded nothing from them. The main session has not seen that
+  text, so the main-session class of the Northwest A&F cluster is unchanged. Northwest A&F is a candidate test
+  cluster, so this screener contact is listed here openly. The Phase 1 check must say whether it affects the
+  split. C316's own series is on-vine and cannot be a claim-page test series.
+- Batch 8 screener: the same kind of filter briefly printed one Results paragraph each from C342 and C349. Both
+  are excluded (no claim-page series); nothing was recorded.
