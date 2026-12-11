@@ -34,7 +34,7 @@ Files: `results/evaluation/design_identifiability.json`, `fisher_eigen.json`, `f
 
 | Metric | Value | Meaning |
 |---|---|---|
-| Share of Ea information from A3 15 C | **99.3 %** (20 C 0.7 %, every 25 C series 0 %) | One series decides Ea. 25 C is the reference temperature, so the five A1 traces and A3 25 C say nothing about Ea. |
+| Share of Ea information from A3 15 C | **99.3 %** (20 C 0.7 %, every 25 C series 0 %), **conditional** on all other parameters being known | **Corrected 12-11 (section 5c):** this share holds f0 fixed. With f0 free, dropping the 15 C series loses 78 % of the Ea precision and dropping 20 C loses 56 %. Under timing noise, the Ea error is driven mainly by the 20 vs 25 C contrast. |
 | Ea SD from data alone, all temperatures take off | 2.5-5 kJ/mol (sigma 0.15); doubles at sigma 0.3 | Good precision only while the 15 C series has a climacteric inside its 18-day window. |
 | Ea SD when 15 C cannot take off | 10-37 kJ/mol; hundreds when 20 C also cannot | Posterior collapses back to the prior (SD 20). |
 | Ea where the 15 C threshold disappears | about 85 kJ/mol (Ailsa Craig theta, kclim) | Above it no 15 C climacteric is possible at any f0, so the likelihood is flat in Ea. |
@@ -130,6 +130,62 @@ both ignore. Script `evaluation/eval_timing_noise.py` (resumable); rows in `resu
   sensitivity analysis after the gate (section 9): per-series random time-scales with a stated prior SD, or interval
   inflation calibrated by this kind of simulation.
 
+### 5c. Why timing noise hurts: which series drive the Ea error
+Scripts: `evaluation/analyse_timing_noise_drivers.py` (replays the random streams of 5b to recover each replicate's
+true per-series time-scales) and `evaluation/eval_influence.py` (linearised influence, I^-1 J' W dz/de, at the
+design point). Outputs: `results/evaluation/timing_noise_drivers.json` and `influence_timing.json`.
+
+| Quantity (truth Ea 59, f0 0.24) | 15 C | 20 C | A3 25 C | A1 (5 traces at 25 C) |
+|---|---|---|---|---|
+| Refit regression of the Ea error on the true time-scales, s = 0.1 (R^2 = 0.975, n = 12) | -11 | -118 | +104 | +87 (on their mean) |
+| Linearised influence dEa/de (kJ/mol per unit log time-scale) | -21 | -122 | +89 | +9 to +12 each |
+| Conditional information share (others fixed) | 99.3 % | 0.7 % | 0 % | 0 % |
+| Marginal share: precision lost when the series is dropped | 78 % | 56 % | 8 % | - |
+
+Arrhenius arithmetic for the 20 vs 25 C pair alone gives R / (1/293.15 - 1/298.15) = 145 kJ/mol per unit log
+time-scale. That is the same order as the fitted coefficients.
+
+**What it means.**
+- **The timing noise acts almost linearly.** Twelve refits are explained to R^2 = 0.975 by a linear combination of
+  the true time-scales. The linear influence predicts an Ea SD of 15.4 kJ/mol at s = 0.1, against 19.0 observed. The
+  frozen model's own SD (Fisher about 3, profile half-width about 6) ignores this source entirely.
+- **The 20 C series is the lever.** Its time-scale moves Ea 6x more than the 15 C series does. The A3 batch shares one
+  f0, and near the 15 C take-off threshold the 15 C onset is far more sensitive to f0 than to Ea. So the fit uses the
+  15 C timing to pin f0, and Ea is then set by how the 20 C onset compares with the 25 C onsets. Those temperatures
+  are only 5 K apart, so a few percent of timing error becomes many kJ/mol.
+- **My earlier headline was wrong in an important way.** "99 % of the Ea information is the 15 C series" was a
+  conditional share. It is still true that without the 15 C series Ea is poorly determined (78 % of precision lost).
+  But the vulnerability to between-lot timing sits in the 20 vs 25 C contrast.
+- **The take-off point moves these numbers.** At f0 0.30 (further above the 15 C threshold), the 20 C influence
+  grows to -192 and the 15 C influence changes sign (+6). At Ea 35 the 15 C and 20 C influences are equal (-56, -57).
+
+### 5d. What a timing random effect costs, and which extra data would help (Fisher; `evaluation/eval_design_re.py`)
+Expected posterior SD of Ea (Fisher plus priors) with a per-series log time-scale lt ~ N(0, tau^2).
+Output: `results/evaluation/design_identifiability_time_re.json`.
+
+| Design (truth Ea 59, f0 0.24) | tau = 0 (frozen) | 0.05 | 0.1 | 0.2 |
+|---|---|---|---|---|
+| As digitised | 3.0 | 4.7 | 5.4 | 6.0 |
+| + a second 15 C lot | 2.8 | 4.2 | 4.9 | 5.5 |
+| 15 C window extended to day 35 | 2.4 | 4.1 | 4.8 | 5.0 |
+| + a second 20 C lot | 2.7 | 4.4 | 5.2 | 5.7 |
+| + a 12 C series to day 40 (no take-off at this point) | 3.0 | 4.7 | 5.4 | 6.0 |
+| + a 30 C series to day 12 | 2.0 | 4.0 | 4.8 | 5.3 |
+| + three more 15 C lots | 2.6 | 3.8 | 4.4 | 4.9 |
+
+At Ea 45 or f0 0.30, where 12 C does take off, the 12 C series is the best single addition: SD 3.6 against 5.4 at
+tau 0.1. At Ea 70, 15 C no longer takes off at f0 0.24, and every design except +30 C stays at 9-10 kJ/mol.
+
+**What it means.**
+- **An honest timing model costs only about 2x in SD, not 6x.** The SD rises from 3.0 to 5.4 at tau 0.1, far less than the 19 that the
+  frozen model's estimate actually scatters by. Ea keeps information that a pure time-scale cannot imitate: kclim
+  carries Ea_clim while kdiff has its own fixed activation energy, so temperature changes the shape and height of the
+  peak, not just its timing.
+- **So the random effect should help a lot, if it works as the linear theory says.** The simulations in 5e test this.
+- **Most extra data helps little once timing noise is admitted.** The exception is a series cold enough to sit far from
+  the existing ones in 1/T and still ripen. Extra lots at existing temperatures average down the lot noise only
+  slowly, because each lot brings its own time-scale.
+
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
 Truth 90: 62.7 (genuine optimum; 16 starts agree; non-PD Hessian -> counts as failure) and 71.0 (converged after
@@ -214,7 +270,11 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 
 ## 8. Diagnosis: what is going wrong (ranked)
 
-1. **Ea rests on one series.** 99 % of the Ea information is the A3 15 C trace. Any problem with that series
+1. **Ea rests on very few series, and its error comes from the 20 vs 25 C contrast** (corrected 12-11, section 5c).
+   The 15 C trace dominates information conditional on f0. Under realistic timing noise, though, the fitted Ea moves
+   by -122 kJ/mol per unit log time-scale of the 20 C series and +89 for A3 25 C, but only -21 for 15 C, because the
+   shared f0 absorbs the 15 C timing near its threshold. Original wording, kept for the record: 99 % of the Ea
+   information is the A3 15 C trace. Any problem with that series
    (digitisation, an atypical fruit lot, the window ending before the climacteric) decides the E1/E2 outcome.
 2. **Threshold mechanics make Ea fragile.** Timing depends on a tiny gap above f*; above about 85 kJ/mol no 15 C
    climacteric is possible, so high Ea values are unidentifiable and criterion 4 may fail at truth 90 (the report
