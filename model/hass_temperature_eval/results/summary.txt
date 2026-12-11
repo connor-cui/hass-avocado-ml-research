@@ -1,0 +1,144 @@
+oracle Q10 (all points) = 1.572; per data set = Erickson1964 1.50, Hopkirk1994 1.17, Nthai2017 1.90, Xavier2024 2.46
+
+== all (n=19) | implied Q10 obs 1.81 vs factor 2.04
+  factor               MAE 0.221 RMSE 0.290 bias +0.078 in10% 0.26 in25% 0.68 R2 +0.65 slope 0.72+-0.12 rho 0.66
+  Q10=2                MAE 0.308 RMSE 0.408 bias +0.211 in10% 0.26 in25% 0.47 R2 +0.30 slope 0.64+-0.15 rho 0.65
+  FIT-T3               MAE 0.311 RMSE 0.464 bias +0.192 in10% 0.42 in25% 0.63 R2 +0.09 slope 0.51+-0.12 rho 0.66
+  BLIND                MAE 0.355 RMSE 0.487 bias +0.227 in10% 0.26 in25% 0.53 R2 +0.00
+  ORACLE-Q10           MAE 0.315 RMSE 0.372 bias +0.216 in10% 0.16 in25% 0.42 R2 +0.41 slope 0.98+-0.23 rho 0.65
+  ORACLE-Q10-per-set   MAE 0.270 RMSE 0.344 bias +0.171 in10% 0.26 in25% 0.42 R2 +0.50 slope 0.92+-0.21 rho 0.66
+  factor intervals: cov90 0.53 width 0.47 IS90 2.61 CRPS 0.183 PIT mean 0.61 extreme-PIT share 0.47
+  factor - Q10=2     : -0.087 [-0.143, -0.037] wins 14/19 sign p 0.06
+  factor - FIT-T3    : -0.090 [-0.176, -0.010] wins 12/19 sign p 0.36
+  factor - BLIND     : -0.134 [-0.337, +0.061] wins 11/19 sign p 0.65
+  factor - ORACLE-Q10: -0.094 [-0.174, -0.025] wins 13/19 sign p 0.17
+
+== clean (no flagged points) (n=10) | implied Q10 obs 2.23 vs factor 2.06
+  factor               MAE 0.099 RMSE 0.117 bias +0.046 in10% 0.50 in25% 1.00 R2 +0.96 slope 0.94+-0.08 rho 0.90
+  Q10=2                MAE 0.160 RMSE 0.193 bias +0.150 in10% 0.40 in25% 0.70 R2 +0.89 slope 1.11+-0.11 rho 0.90
+  FIT-T3               MAE 0.117 RMSE 0.151 bias +0.078 in10% 0.70 in25% 0.90 R2 +0.93 slope 0.86+-0.08 rho 0.90
+  BLIND                MAE 0.472 RMSE 0.573 bias +0.372 in10% 0.10 in25% 0.30 R2 +0.00
+  ORACLE-Q10           MAE 0.250 RMSE 0.308 bias +0.227 in10% 0.20 in25% 0.60 R2 +0.71 slope 1.70+-0.16 rho 0.90
+  ORACLE-Q10-per-set   MAE 0.246 RMSE 0.329 bias +0.237 in10% 0.40 in25% 0.50 R2 +0.67 slope 1.63+-0.24 rho 0.90
+  factor intervals: cov90 0.90 width 0.53 IS90 0.70 CRPS 0.076 PIT mean 0.62 extreme-PIT share 0.10
+  factor - Q10=2     : -0.061 [-0.119, -0.009] wins 8/10 sign p 0.11
+  factor - FIT-T3    : -0.018 [-0.073, +0.031] wins 5/10 sign p 1.00
+  factor - BLIND     : -0.373 [-0.593, -0.183] wins 9/10 sign p 0.02
+  factor - ORACLE-Q10: -0.151 [-0.272, -0.051] wins 8/10 sign p 0.11
+
+== cold side (T < Tref), clean (n=7) | implied Q10 obs 2.62 vs factor 2.26
+  factor               MAE 0.090 RMSE 0.108 bias +0.044 in10% 0.57 in25% 1.00 R2 +0.97 slope 0.86+-0.12 rho 0.81
+  Q10=2                MAE 0.166 RMSE 0.198 bias +0.157 in10% 0.43 in25% 0.71 R2 +0.91 slope 1.50+-0.16 rho 0.82
+  FIT-T3               MAE 0.078 RMSE 0.082 bias +0.022 in10% 0.86 in25% 1.00 R2 +0.99 slope 1.12+-0.12 rho 0.81
+  BLIND                MAE 0.603 RMSE 0.674 bias +0.603 in10% 0.00 in25% 0.14 R2 +0.00
+  ORACLE-Q10           MAE 0.312 RMSE 0.360 bias +0.312 in10% 0.14 in25% 0.43 R2 +0.71 slope 2.29+-0.25 rho 0.82
+  ORACLE-Q10-per-set   MAE 0.326 RMSE 0.391 bias +0.326 in10% 0.29 in25% 0.29 R2 +0.66 slope 1.80+-0.65 rho 0.70
+  factor intervals: cov90 1.00 width 0.60 IS90 0.60 CRPS 0.071 PIT mean 0.61 extreme-PIT share 0.00
+  factor - Q10=2     : -0.075 [-0.150, -0.014] wins 6/7 sign p 0.12
+  factor - FIT-T3    : +0.012 [-0.021, +0.048] wins 3/7 sign p 1.00
+  factor - BLIND     : -0.512 [-0.750, -0.316] wins 7/7 sign p 0.02
+  factor - ORACLE-Q10: -0.222 [-0.357, -0.107] wins 7/7 sign p 0.02
+
+== warm side (T > Tref), clean (n=3) | implied Q10 obs 1.40 vs factor 1.61
+  factor               MAE 0.121 RMSE 0.135 bias +0.049 in10% 0.33 in25% 1.00 R2 +0.51 slope -1.95+-1.84 rho -0.87
+  Q10=2                MAE 0.147 RMSE 0.181 bias +0.133 in10% 0.33 in25% 0.67 R2 +0.12 slope -2.16+-2.03 rho -0.87
+  FIT-T3               MAE 0.209 RMSE 0.246 bias +0.209 in10% 0.33 in25% 0.67 R2 -0.63 slope -1.69+-1.60 rho -0.87
+  BLIND                MAE 0.167 RMSE 0.193 bias -0.167 in10% 0.33 in25% 0.67 R2 +0.00
+  ORACLE-Q10           MAE 0.107 RMSE 0.117 bias +0.029 in10% 0.33 in25% 1.00 R2 +0.63 slope -3.31+-3.11 rho -0.87
+  ORACLE-Q10-per-set   MAE 0.058 RMSE 0.074 bias +0.031 in10% 0.67 in25% 1.00 R2 +0.85 slope 0.85+-0.80 rho 0.87
+  factor intervals: cov90 0.67 width 0.36 IS90 0.92 CRPS 0.087 PIT mean 0.63 extreme-PIT share 0.33
+  factor - Q10=2     : -0.027 [-0.087, +0.087] wins 2/3 sign p 1.00
+  factor - FIT-T3    : -0.089 [-0.168, +0.059] wins 2/3 sign p 1.00
+  factor - BLIND     : -0.046 [-0.190, +0.132] wins 2/3 sign p 1.00
+  factor - ORACLE-Q10: +0.014 [-0.009, +0.041] wins 1/3 sign p 1.00
+
+== no cold storage, clean (n=4) | implied Q10 obs 2.40 vs factor 2.38
+  factor               MAE 0.059 RMSE 0.066 bias -0.021 in10% 0.75 in25% 1.00 R2 +0.99 slope 0.96+-0.11 rho 1.00
+  Q10=2                MAE 0.170 RMSE 0.215 bias +0.155 in10% 0.50 in25% 0.50 R2 +0.92 slope 1.62+-0.11 rho 1.00
+  FIT-T3               MAE 0.074 RMSE 0.075 bias -0.005 in10% 1.00 in25% 1.00 R2 +0.99 slope 1.21+-0.08 rho 1.00
+  BLIND                MAE 0.675 RMSE 0.774 bias +0.675 in10% 0.00 in25% 0.25 R2 +0.00
+  ORACLE-Q10           MAE 0.336 RMSE 0.406 bias +0.336 in10% 0.25 in25% 0.50 R2 +0.72 slope 2.48+-0.17 rho 1.00
+  ORACLE-Q10-per-set   MAE 0.371 RMSE 0.444 bias +0.371 in10% 0.25 in25% 0.25 R2 +0.67 slope 2.77+-0.18 rho 1.00
+  factor intervals: cov90 1.00 width 0.59 IS90 0.59 CRPS 0.045 PIT mean 0.46 extreme-PIT share 0.00
+  factor - Q10=2     : -0.112 [-0.213, -0.010] wins 3/4 sign p 0.62
+  factor - FIT-T3    : -0.015 [-0.048, +0.019] wins 3/4 sign p 0.62
+  factor - BLIND     : -0.616 [-0.941, -0.292] wins 4/4 sign p 0.12
+  factor - ORACLE-Q10: -0.277 [-0.466, -0.089] wins 4/4 sign p 0.12
+
+== after cold storage, clean (n=6) | implied Q10 obs 2.19 vs factor 1.87
+  factor               MAE 0.126 RMSE 0.141 bias +0.090 in10% 0.33 in25% 1.00 R2 +0.87 slope 1.12+-0.17 rho 0.71
+  Q10=2                MAE 0.153 RMSE 0.177 bias +0.146 in10% 0.33 in25% 0.83 R2 +0.79 slope 1.02+-0.15 rho 0.74
+  FIT-T3               MAE 0.146 RMSE 0.185 bias +0.133 in10% 0.50 in25% 0.83 R2 +0.77 slope 0.80+-0.12 rho 0.71
+  BLIND                MAE 0.336 RMSE 0.386 bias +0.169 in10% 0.17 in25% 0.33 R2 +0.00
+  ORACLE-Q10           MAE 0.193 RMSE 0.220 bias +0.154 in10% 0.17 in25% 0.67 R2 +0.68 slope 1.57+-0.24 rho 0.74
+  ORACLE-Q10-per-set   MAE 0.162 RMSE 0.222 bias +0.148 in10% 0.50 in25% 0.67 R2 +0.67 slope 1.30+-0.31 rho 0.88
+  factor intervals: cov90 0.83 width 0.49 IS90 0.77 CRPS 0.096 PIT mean 0.72 extreme-PIT share 0.17
+  factor - Q10=2     : -0.027 [-0.069, +0.023] wins 5/6 sign p 0.22
+  factor - FIT-T3    : -0.020 [-0.101, +0.059] wins 2/6 sign p 0.69
+  factor - BLIND     : -0.210 [-0.355, -0.056] wins 5/6 sign p 0.22
+  factor - ORACLE-Q10: -0.067 [-0.136, -0.003] wins 4/6 sign p 0.69
+
+== blind holdouts only, clean (n=10) | implied Q10 obs 2.23 vs factor 2.06
+  factor               MAE 0.099 RMSE 0.117 bias +0.046 in10% 0.50 in25% 1.00 R2 +0.96 slope 0.94+-0.08 rho 0.90
+  Q10=2                MAE 0.160 RMSE 0.193 bias +0.150 in10% 0.40 in25% 0.70 R2 +0.89 slope 1.11+-0.11 rho 0.90
+  FIT-T3               MAE 0.117 RMSE 0.151 bias +0.078 in10% 0.70 in25% 0.90 R2 +0.93 slope 0.86+-0.08 rho 0.90
+  BLIND                MAE 0.472 RMSE 0.573 bias +0.372 in10% 0.10 in25% 0.30 R2 +0.00
+  ORACLE-Q10           MAE 0.250 RMSE 0.308 bias +0.227 in10% 0.20 in25% 0.60 R2 +0.71 slope 1.70+-0.16 rho 0.90
+  ORACLE-Q10-per-set   MAE 0.246 RMSE 0.329 bias +0.237 in10% 0.40 in25% 0.50 R2 +0.67 slope 1.63+-0.24 rho 0.90
+  factor intervals: cov90 0.90 width 0.53 IS90 0.70 CRPS 0.076 PIT mean 0.62 extreme-PIT share 0.10
+  factor - Q10=2     : -0.061 [-0.119, -0.009] wins 8/10 sign p 0.11
+  factor - FIT-T3    : -0.018 [-0.073, +0.031] wins 5/10 sign p 1.00
+  factor - BLIND     : -0.373 [-0.593, -0.183] wins 9/10 sign p 0.02
+  factor - ORACLE-Q10: -0.151 [-0.272, -0.051] wins 8/10 sign p 0.11
+
+== dataset Erickson1964 (all its points) (n=8) | implied Q10 obs 1.41 vs factor 1.92
+  factor               MAE 0.233 RMSE 0.319 bias +0.193 in10% 0.38 in25% 0.62 R2 +0.67 slope 0.64+-0.10 rho 0.80
+  Q10=2                MAE 0.385 RMSE 0.501 bias +0.378 in10% 0.25 in25% 0.38 R2 +0.18 slope 0.58+-0.16 rho 0.80
+  FIT-T3               MAE 0.397 RMSE 0.571 bias +0.358 in10% 0.50 in25% 0.50 R2 -0.06 slope 0.47+-0.13 rho 0.80
+  BLIND                MAE 0.379 RMSE 0.553 bias +0.378 in10% 0.25 in25% 0.62 R2 +0.00
+  ORACLE-Q10           MAE 0.378 RMSE 0.443 bias +0.378 in10% 0.12 in25% 0.38 R2 +0.36 slope 0.90+-0.25 rho 0.80
+  ORACLE-Q10-per-set   MAE 0.378 RMSE 0.442 bias +0.378 in10% 0.12 in25% 0.25 R2 +0.36 slope 1.00+-0.28 rho 0.80
+  factor intervals: cov90 0.50 width 0.43 IS90 3.59 CRPS 0.210 PIT mean 0.73 extreme-PIT share 0.50
+  factor - Q10=2     : -0.152 [-0.242, -0.069] wins 7/8 sign p 0.07
+  factor - FIT-T3    : -0.164 [-0.306, -0.042] wins 7/8 sign p 0.07
+  factor - BLIND     : -0.146 [-0.543, +0.202] wins 4/8 sign p 1.00
+  factor - ORACLE-Q10: -0.145 [-0.298, -0.020] wins 6/8 sign p 0.29
+
+== dataset Hopkirk1994 (all its points) (n=3) | implied Q10 obs 1.14 vs factor 1.70
+  factor               MAE 0.272 RMSE 0.312 bias +0.272 in10% 0.00 in25% 0.67 R2 +0.03 slope 0.67+-0.27 rho 0.50
+  Q10=2                MAE 0.410 RMSE 0.479 bias +0.410 in10% 0.00 in25% 0.33 R2 -1.28 slope 0.52+-0.31 rho 0.50
+  FIT-T3               MAE 0.459 RMSE 0.574 bias +0.459 in10% 0.33 in25% 0.33 R2 -2.28 slope 0.42+-0.24 rho 0.50
+  BLIND                MAE 0.224 RMSE 0.317 bias +0.179 in10% 0.67 in25% 0.67 R2 +0.00
+  ORACLE-Q10           MAE 0.330 RMSE 0.360 bias +0.330 in10% 0.00 in25% 0.33 R2 -0.29 slope 0.80+-0.48 rho 0.50
+  ORACLE-Q10-per-set   MAE 0.232 RMSE 0.296 bias +0.232 in10% 0.33 in25% 0.33 R2 +0.13 slope 2.24+-1.34 rho 0.50
+  factor intervals: cov90 0.33 width 0.44 IS90 2.88 CRPS 0.216 PIT mean 0.95 extreme-PIT share 0.67
+  factor - Q10=2     : -0.137 [-0.271, -0.062] wins 3/3 sign p 0.25
+  factor - FIT-T3    : -0.187 [-0.434, +0.042] wins 2/3 sign p 1.00
+  factor - BLIND     : +0.049 [-0.408, +0.422] wins 1/3 sign p 1.00
+  factor - ORACLE-Q10: -0.057 [-0.182, +0.041] wins 2/3 sign p 1.00
+
+== dataset Nthai2017 (all its points) (n=6) | implied Q10 obs 2.19 vs factor 1.82
+  factor               MAE 0.218 RMSE 0.279 bias -0.112 in10% 0.33 in25% 0.67 R2 +0.49 slope 1.08+-0.47 rho 0.68
+  Q10=2                MAE 0.205 RMSE 0.263 bias -0.063 in10% 0.33 in25% 0.67 R2 +0.55 slope 0.95+-0.41 rho 0.68
+  FIT-T3               MAE 0.205 RMSE 0.285 bias -0.079 in10% 0.33 in25% 0.83 R2 +0.47 slope 0.74+-0.32 rho 0.68
+  BLIND                MAE 0.354 RMSE 0.391 bias -0.029 in10% 0.00 in25% 0.33 R2 +0.00
+  ORACLE-Q10           MAE 0.241 RMSE 0.275 bias -0.051 in10% 0.17 in25% 0.50 R2 +0.50 slope 1.45+-0.63 rho 0.68
+  ORACLE-Q10-per-set   MAE 0.213 RMSE 0.262 bias -0.061 in10% 0.33 in25% 0.50 R2 +0.55 slope 1.02+-0.44 rho 0.68
+  factor intervals: cov90 0.67 width 0.54 IS90 1.63 CRPS 0.166 PIT mean 0.42 extreme-PIT share 0.33
+  factor - Q10=2     : +0.013 [-0.032, +0.058] wins 3/6 sign p 1.00
+  factor - FIT-T3    : +0.012 [-0.077, +0.093] wins 2/6 sign p 0.69
+  factor - BLIND     : -0.136 [-0.301, +0.074] wins 5/6 sign p 0.22
+  factor - ORACLE-Q10: -0.023 [-0.090, +0.043] wins 4/6 sign p 0.69
+
+== dataset Xavier2024 (all its points) (n=2) | implied Q10 obs 1.75 vs factor 2.44
+  factor               MAE 0.103 RMSE 0.103 bias -0.103 in10% 0.00 in25% 1.00 R2 +0.97 slope 0.98+-0.00 rho 1.00
+  Q10=2                MAE 0.157 RMSE 0.170 bias +0.067 in10% 0.50 in25% 0.50 R2 +0.93 slope 1.52+-0.00 rho 1.00
+  FIT-T3               MAE 0.058 RMSE 0.082 bias -0.058 in10% 0.50 in25% 1.00 R2 +0.98 slope 1.14+-0.00 rho 1.00
+  BLIND                MAE 0.458 RMSE 0.648 bias +0.458 in10% 0.50 in25% 0.50 R2 +0.00
+  ORACLE-Q10           MAE 0.262 RMSE 0.331 bias +0.203 in10% 0.50 in25% 0.50 R2 +0.74 slope 2.33+-0.00 rho 1.00
+  ORACLE-Q10-per-set   MAE 0.066 RMSE 0.084 bias -0.051 in10% 0.50 in25% 1.00 R2 +0.98 slope 1.17+-0.00 rho 1.00
+  factor intervals: cov90 0.50 width 0.48 IS90 1.23 CRPS 0.071 PIT mean 0.23 extreme-PIT share 0.50
+  factor - Q10=2     : -0.053 [-0.112, +0.005] wins 1/2 sign p 1.00
+  factor - FIT-T3    : +0.045 [-0.020, +0.111] wins 1/2 sign p 1.00
+  factor - BLIND     : -0.355 [-0.805, +0.095] wins 1/2 sign p 1.00
+  factor - ORACLE-Q10: -0.158 [-0.353, +0.037] wins 1/2 sign p 1.00

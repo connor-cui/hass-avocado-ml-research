@@ -1,0 +1,1966 @@
+{
+  "note": "Descriptive, post hoc: all data seen. Errors on ln(ratio); signed error = ln(obs) - ln(pred): POSITIVE = observed ratio larger than predicted (model predicts too little slowdown when cold / too much speed-up when warm, i.e. the model is too FAST relative to the reference).",
+  "oracle_q10_all": 1.5715221057357578,
+  "oracle_q10_per_set": {
+    "Erickson1964": 1.5000194282324424,
+    "Hopkirk1994": 1.174250389755361,
+    "Nthai2017": 1.8976992256594172,
+    "Xavier2024": 2.462218495653324
+  },
+  "subsets": {
+    "all": {
+      "points": 19,
+      "models": {
+        "factor": {
+          "n": 19,
+          "MAE": 0.2207676646029455,
+          "RMSE": 0.289869488469345,
+          "median_AE": 0.13259031449787234,
+          "max_AE": 0.6165266330415858,
+          "bias_mean_signed": 0.07811390962426758,
+          "share_obs_above_pred": 0.5789473684210527,
+          "within_10pct": 0.2631578947368421,
+          "within_25pct": 0.6842105263157895,
+          "R2_vs_no_temperature_effect": 0.6456295903698742,
+          "pearson_r": 0.8237682234817421,
+          "spearman_rho": 0.6552210782352228,
+          "calibration_slope": 0.7246390460955745,
+          "calibration_intercept": 0.11897872718150083,
+          "calibration_slope_se": 0.12095370264849202
+        },
+        "Q10=2": {
+          "n": 19,
+          "MAE": 0.3081672526297857,
+          "RMSE": 0.4083124346187877,
+          "median_AE": 0.22314355131420982,
+          "max_AE": 0.9951776582551363,
+          "bias_mean_signed": 0.2108314412367295,
+          "share_obs_above_pred": 0.7368421052631579,
+          "within_10pct": 0.2631578947368421,
+          "within_25pct": 0.47368421052631576,
+          "R2_vs_no_temperature_effect": 0.296866719466787,
+          "pearson_r": 0.710884347401802,
+          "spearman_rho": 0.6454852455696293,
+          "calibration_slope": 0.6374779113521678,
+          "calibration_intercept": 0.21651833072956567,
+          "calibration_slope_se": 0.15296351591796664
+        },
+        "FIT-T3": {
+          "n": 19,
+          "MAE": 0.31067637655410746,
+          "RMSE": 0.4642902449667736,
+          "median_AE": 0.11931481649840753,
+          "max_AE": 1.1768873541847087,
+          "bias_mean_signed": 0.19213173372131914,
+          "share_obs_above_pred": 0.631578947368421,
+          "within_10pct": 0.42105263157894735,
+          "within_25pct": 0.631578947368421,
+          "R2_vs_no_temperature_effect": 0.09085833751551042,
+          "pearson_r": 0.7228281604737063,
+          "spearman_rho": 0.6552210782352228,
+          "calibration_slope": 0.5095584719966395,
+          "calibration_intercept": 0.20899641052297016,
+          "calibration_slope_se": 0.11814899592574671
+        },
+        "BLIND": {
+          "n": 19,
+          "MAE": 0.3549424774306191,
+          "RMSE": 0.48693812466068837,
+          "median_AE": 0.1778570756389896,
+          "max_AE": 1.1564148609933143,
+          "bias_mean_signed": 0.22651845637571774,
+          "share_obs_above_pred": 0.5789473684210527,
+          "within_10pct": 0.2631578947368421,
+          "within_25pct": 0.5263157894736842,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 19,
+          "MAE": 0.3147711892742297,
+          "RMSE": 0.37247031540550474,
+          "median_AE": 0.314784134076152,
+          "max_AE": 0.7058546141474609,
+          "bias_mean_signed": 0.21628797233174266,
+          "share_obs_above_pred": 0.7894736842105263,
+          "within_10pct": 0.15789473684210525,
+          "within_25pct": 0.42105263157894735,
+          "R2_vs_no_temperature_effect": 0.4148923507903901,
+          "pearson_r": 0.7108843474018021,
+          "spearman_rho": 0.6454852455696293,
+          "calibration_slope": 0.9774831379597663,
+          "calibration_intercept": 0.21651833072956567,
+          "calibration_slope_se": 0.2345481386417048
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 19,
+          "MAE": 0.26993970222590613,
+          "RMSE": 0.34397679477866144,
+          "median_AE": 0.22551839506357627,
+          "max_AE": 0.6698411887782172,
+          "bias_mean_signed": 0.17126773958642616,
+          "share_obs_above_pred": 0.7894736842105263,
+          "within_10pct": 0.2631578947368421,
+          "within_25pct": 0.42105263157894735,
+          "R2_vs_no_temperature_effect": 0.5009882945713111,
+          "pearson_r": 0.7247188241104053,
+          "spearman_rho": 0.6631471396654877,
+          "calibration_slope": 0.9182392647633284,
+          "calibration_intercept": 0.17578507881347177,
+          "calibration_slope_se": 0.2117430995313045
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.5263157894736842,
+        "n": 19,
+        "mean_width90_log": 0.47063071843403337,
+        "interval_score90_log": 2.6126354012762785,
+        "CRPS_log": 0.182560200840485,
+        "PIT": [
+          0.452,
+          0.0,
+          0.534,
+          0.728,
+          0.471,
+          0.11,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.862,
+          1.0,
+          1.0,
+          0.902,
+          0.756,
+          0.697,
+          0.133,
+          0.0,
+          0.02
+        ],
+        "PIT_mean": 0.6139427904172944,
+        "PIT_share_below_0p05_or_above_0p95": 0.47368421052631576
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.08739958802684017,
+          "ci95": [
+            -0.14277752452866344,
+            -0.03711063388103136
+          ],
+          "wins": 14,
+          "losses": 5,
+          "n": 19,
+          "signtest_p": 0.063568115234375
+        },
+        "FIT-T3": {
+          "mean_diff": -0.08990871195116194,
+          "ci95": [
+            -0.17645945210920047,
+            -0.01008572696070561
+          ],
+          "wins": 12,
+          "losses": 7,
+          "n": 19,
+          "signtest_p": 0.359283447265625
+        },
+        "BLIND": {
+          "mean_diff": -0.13417481282767363,
+          "ci95": [
+            -0.3369744841500969,
+            0.06093698539437786
+          ],
+          "wins": 11,
+          "losses": 8,
+          "n": 19,
+          "signtest_p": 0.6476058959960938
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.0940035246712842,
+          "ci95": [
+            -0.1742735657802297,
+            -0.025362371598907
+          ],
+          "wins": 13,
+          "losses": 6,
+          "n": 19,
+          "signtest_p": 0.1670684814453125
+        }
+      },
+      "implied_Q10_obs_median": 1.8091496328898655,
+      "implied_Q10_factor_median": 2.0394826776026314
+    },
+    "clean (no flagged points)": {
+      "points": 10,
+      "models": {
+        "factor": {
+          "n": 10,
+          "MAE": 0.09932637033504696,
+          "RMSE": 0.11673960593541892,
+          "median_AE": 0.08662890175750898,
+          "max_AE": 0.2100801515109288,
+          "bias_mean_signed": 0.04564713158664706,
+          "share_obs_above_pred": 0.6,
+          "within_10pct": 0.5,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9585496152605761,
+          "pearson_r": 0.9713003866206689,
+          "spearman_rho": 0.8963581269790831,
+          "calibration_slope": 0.9390524775642536,
+          "calibration_intercept": 0.06551594541523553,
+          "calibration_slope_se": 0.08130284340211225
+        },
+        "Q10=2": {
+          "n": 10,
+          "MAE": 0.16002488047620828,
+          "RMSE": 0.1930558141260019,
+          "median_AE": 0.16794338417525034,
+          "max_AE": 0.3246382443213798,
+          "bias_mean_signed": 0.14983874605265896,
+          "share_obs_above_pred": 0.8,
+          "within_10pct": 0.4,
+          "within_25pct": 0.7,
+          "R2_vs_no_temperature_effect": 0.8866405079993855,
+          "pearson_r": 0.9651659012624428,
+          "spearman_rho": 0.8985678841491289,
+          "calibration_slope": 1.1108024363599078,
+          "calibration_intercept": 0.12526197921680515,
+          "calibration_slope_se": 0.10646129855983662
+        },
+        "FIT-T3": {
+          "n": 10,
+          "MAE": 0.11724101626376211,
+          "RMSE": 0.15122848489163213,
+          "median_AE": 0.08527338204605762,
+          "max_AE": 0.36765467883916014,
+          "bias_mean_signed": 0.07803071275043327,
+          "share_obs_above_pred": 0.7,
+          "within_10pct": 0.7,
+          "within_25pct": 0.9,
+          "R2_vs_no_temperature_effect": 0.9304400402085413,
+          "pearson_r": 0.9676154908905844,
+          "spearman_rho": 0.8963581269790831,
+          "calibration_slope": 0.861261142177528,
+          "calibration_intercept": 0.11876654067606313,
+          "calibration_slope_se": 0.07943754668381642
+        },
+        "BLIND": {
+          "n": 10,
+          "MAE": 0.4718755870677803,
+          "RMSE": 0.5733950506972957,
+          "median_AE": 0.4390140958230593,
+          "max_AE": 1.1564148609933143,
+          "bias_mean_signed": 0.3716458438318414,
+          "share_obs_above_pred": 0.7,
+          "within_10pct": 0.1,
+          "within_25pct": 0.3,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 10,
+          "MAE": 0.2504484794729679,
+          "RMSE": 0.30798616919794863,
+          "median_AE": 0.19038954173110717,
+          "max_AE": 0.6139612884290553,
+          "bias_mean_signed": 0.2269915578147057,
+          "share_obs_above_pred": 0.9,
+          "within_10pct": 0.2,
+          "within_25pct": 0.6,
+          "R2_vs_no_temperature_effect": 0.7114942003012916,
+          "pearson_r": 0.9651659012624427,
+          "spearman_rho": 0.8985678841491289,
+          "calibration_slope": 1.7032600374236373,
+          "calibration_intercept": 0.1252619792168052,
+          "calibration_slope_se": 0.16324349806381291
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 10,
+          "MAE": 0.24555869708700398,
+          "RMSE": 0.32923312877941624,
+          "median_AE": 0.17308515645329098,
+          "max_AE": 0.6698411887782172,
+          "bias_mean_signed": 0.23718958140734533,
+          "share_obs_above_pred": 0.9,
+          "within_10pct": 0.4,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.6703150072837818,
+          "pearson_r": 0.9243106240141217,
+          "spearman_rho": 0.8963581269790831,
+          "calibration_slope": 1.6306813826263102,
+          "calibration_intercept": 0.15239051991869806,
+          "calibration_slope_se": 0.23804618500943964
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.9,
+        "n": 10,
+        "mean_width90_log": 0.5291943160227667,
+        "interval_score90_log": 0.6961385211866354,
+        "CRPS_log": 0.07607589886989771,
+        "PIT": [
+          0.534,
+          0.728,
+          0.471,
+          0.11,
+          0.862,
+          1.0,
+          0.902,
+          0.756,
+          0.697,
+          0.133
+        ],
+        "PIT_mean": 0.6192530357739685,
+        "PIT_share_below_0p05_or_above_0p95": 0.1
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.06069851014116132,
+          "ci95": [
+            -0.11914089688640367,
+            -0.008769340374381294
+          ],
+          "wins": 8,
+          "losses": 2,
+          "n": 10,
+          "signtest_p": 0.109375
+        },
+        "FIT-T3": {
+          "mean_diff": -0.017914645928715146,
+          "ci95": [
+            -0.0727063332722263,
+            0.03101743153567602
+          ],
+          "wins": 5,
+          "losses": 5,
+          "n": 10,
+          "signtest_p": 1.0
+        },
+        "BLIND": {
+          "mean_diff": -0.37254921673273345,
+          "ci95": [
+            -0.5933616255984232,
+            -0.18322767520599
+          ],
+          "wins": 9,
+          "losses": 1,
+          "n": 10,
+          "signtest_p": 0.021484375
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.15112210913792096,
+          "ci95": [
+            -0.27154991632167325,
+            -0.05148756651216591
+          ],
+          "wins": 8,
+          "losses": 2,
+          "n": 10,
+          "signtest_p": 0.109375
+        }
+      },
+      "implied_Q10_obs_median": 2.225687960855991,
+      "implied_Q10_factor_median": 2.0568637797299085
+    },
+    "cold side (T < Tref), clean": {
+      "points": 7,
+      "models": {
+        "factor": {
+          "n": 7,
+          "MAE": 0.09020368104721276,
+          "RMSE": 0.1081802185498776,
+          "median_AE": 0.07539109283577428,
+          "max_AE": 0.2100801515109288,
+          "bias_mean_signed": 0.044349583574604313,
+          "share_obs_above_pred": 0.5714285714285714,
+          "within_10pct": 0.5714285714285714,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9742064589609976,
+          "pearson_r": 0.956704999933876,
+          "spearman_rho": 0.8108437164260032,
+          "calibration_slope": 0.8641048035402952,
+          "calibration_intercept": 0.12020162432330977,
+          "calibration_slope_se": 0.1175668611102176
+        },
+        "Q10=2": {
+          "n": 7,
+          "MAE": 0.16551699986233478,
+          "RMSE": 0.1979503343013186,
+          "median_AE": 0.19423286569795406,
+          "max_AE": 0.3246382443213798,
+          "bias_mean_signed": 0.1569206917111936,
+          "share_obs_above_pred": 0.8571428571428571,
+          "within_10pct": 0.42857142857142855,
+          "within_25pct": 0.7142857142857143,
+          "R2_vs_no_temperature_effect": 0.9136369964350204,
+          "pearson_r": 0.9710578902962899,
+          "spearman_rho": 0.8153742483272114,
+          "calibration_slope": 1.495442905781308,
+          "calibration_intercept": -0.06384599967713955,
+          "calibration_slope_se": 0.16449567955770453
+        },
+        "FIT-T3": {
+          "n": 7,
+          "MAE": 0.07781086363639182,
+          "RMSE": 0.08151004170120273,
+          "median_AE": 0.08197859964613918,
+          "max_AE": 0.11931481649840753,
+          "bias_mean_signed": 0.021796144331636343,
+          "share_obs_above_pred": 0.5714285714285714,
+          "within_10pct": 0.8571428571428571,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9853567495769646,
+          "pearson_r": 0.9708832596156479,
+          "spearman_rho": 0.8108437164260032,
+          "calibration_slope": 1.118834130629491,
+          "calibration_intercept": -0.047213112597282336,
+          "calibration_slope_se": 0.12345694293287598
+        },
+        "BLIND": {
+          "n": 7,
+          "MAE": 0.602515307785444,
+          "RMSE": 0.6735849429295783,
+          "median_AE": 0.5408064559779266,
+          "max_AE": 1.1564148609933143,
+          "bias_mean_signed": 0.602515307785444,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.0,
+          "within_25pct": 0.14285714285714285,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 7,
+          "MAE": 0.31191517962601967,
+          "RMSE": 0.36008073955614667,
+          "median_AE": 0.314784134076152,
+          "max_AE": 0.6139612884290553,
+          "bias_mean_signed": 0.31191517962601967,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.14285714285714285,
+          "within_25pct": 0.42857142857142855,
+          "R2_vs_no_temperature_effect": 0.7142310475987517,
+          "pearson_r": 0.97105789029629,
+          "spearman_rho": 0.8153742483272114,
+          "calibration_slope": 2.293052352327302,
+          "calibration_intercept": -0.06384599967713955,
+          "calibration_slope_se": 0.25223109722159737
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 7,
+          "MAE": 0.325745109500363,
+          "RMSE": 0.39050715391055174,
+          "median_AE": 0.2461071353860919,
+          "max_AE": 0.6698411887782172,
+          "bias_mean_signed": 0.325745109500363,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.2857142857142857,
+          "within_25pct": 0.2857142857142857,
+          "R2_vs_no_temperature_effect": 0.6638963354376186,
+          "pearson_r": 0.7801352583604778,
+          "spearman_rho": 0.702731220902536,
+          "calibration_slope": 1.7991534799839606,
+          "calibration_intercept": 0.10456324238498949,
+          "calibration_slope_se": 0.6452345297626102
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 1.0,
+        "n": 7,
+        "mean_width90_log": 0.599933204314702,
+        "interval_score90_log": 0.599933204314702,
+        "CRPS_log": 0.07133279015258133,
+        "PIT": [
+          0.534,
+          0.728,
+          0.471,
+          0.11,
+          0.862,
+          0.902,
+          0.697
+        ],
+        "PIT_mean": 0.6147261602226829,
+        "PIT_share_below_0p05_or_above_0p95": 0.0
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.07531331881512204,
+          "ci95": [
+            -0.1498469832187759,
+            -0.014344633188469926
+          ],
+          "wins": 6,
+          "losses": 1,
+          "n": 7,
+          "signtest_p": 0.125
+        },
+        "FIT-T3": {
+          "mean_diff": 0.012392817410820909,
+          "ci95": [
+            -0.021188575450327443,
+            0.0481176798003727
+          ],
+          "wins": 3,
+          "losses": 4,
+          "n": 7,
+          "signtest_p": 1.0
+        },
+        "BLIND": {
+          "mean_diff": -0.5123116267382314,
+          "ci95": [
+            -0.7499150171161528,
+            -0.3158132314887481
+          ],
+          "wins": 7,
+          "losses": 0,
+          "n": 7,
+          "signtest_p": 0.015625
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.22171149857880695,
+          "ci95": [
+            -0.35689634125173036,
+            -0.10737031940339722
+          ],
+          "wins": 7,
+          "losses": 0,
+          "n": 7,
+          "signtest_p": 0.015625
+        }
+      },
+      "implied_Q10_obs_median": 2.621322734389265,
+      "implied_Q10_factor_median": 2.2624137695512605
+    },
+    "warm side (T > Tref), clean": {
+      "points": 3,
+      "models": {
+        "factor": {
+          "n": 3,
+          "MAE": 0.12061264533999343,
+          "RMSE": 0.1346113394691968,
+          "median_AE": 0.10790685258786989,
+          "max_AE": 0.1993404397786812,
+          "bias_mean_signed": 0.048674743614746836,
+          "share_obs_above_pred": 0.6666666666666666,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.5137780845645016,
+          "pearson_r": -0.7279483013136301,
+          "spearman_rho": -0.8660254037844387,
+          "calibration_slope": -1.950907835216022,
+          "calibration_intercept": -0.5879078297561775,
+          "calibration_slope_se": 1.8374998373320497
+        },
+        "Q10=2": {
+          "n": 3,
+          "MAE": 0.14720993524191306,
+          "RMSE": 0.18112162555265404,
+          "median_AE": 0.14165390265254665,
+          "max_AE": 0.27913230948444007,
+          "bias_mean_signed": 0.13331420618274478,
+          "share_obs_above_pred": 0.6666666666666666,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.11973820542271951,
+          "pearson_r": -0.72794830131363,
+          "spearman_rho": -0.8660254037844387,
+          "calibration_slope": -2.155565817577855,
+          "calibration_intercept": -0.8145034652782741,
+          "calibration_slope_se": 2.0302608701754776
+        },
+        "FIT-T3": {
+          "n": 3,
+          "MAE": 0.2092447057276261,
+          "RMSE": 0.2464368331095979,
+          "median_AE": 0.21128846729250858,
+          "max_AE": 0.36765467883916014,
+          "bias_mean_signed": 0.2092447057276261,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": -0.62960548071134,
+          "pearson_r": -0.7279483013136301,
+          "spearman_rho": -0.8660254037844387,
+          "calibration_slope": -1.6939701065567763,
+          "calibration_intercept": -0.8044808299003356,
+          "calibration_slope_se": 1.5954981260807581
+        },
+        "BLIND": {
+          "n": 3,
+          "MAE": 0.16704957205989812,
+          "RMSE": 0.1930475884779371,
+          "median_AE": 0.1356049695714314,
+          "max_AE": 0.2981024658127305,
+          "bias_mean_signed": -0.16704957205989812,
+          "share_obs_above_pred": 0.0,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 3,
+          "MAE": 0.10702617911584704,
+          "RMSE": 0.1168301205128826,
+          "median_AE": 0.11728460829131077,
+          "max_AE": 0.158581041106242,
+          "bias_mean_signed": 0.028836440254973183,
+          "share_obs_above_pred": 0.6666666666666666,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.6337472555744956,
+          "pearson_r": -0.7279483013136302,
+          "spearman_rho": -0.8660254037844387,
+          "calibration_slope": -3.305258428445861,
+          "calibration_intercept": -0.8145034652782762,
+          "calibration_slope_se": 3.1131208327620232
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 3,
+          "MAE": 0.05845706812249973,
+          "RMSE": 0.07410278913239748,
+          "median_AE": 0.04184557839829339,
+          "max_AE": 0.12065191784300569,
+          "bias_mean_signed": 0.030560015856970796,
+          "share_obs_above_pred": 0.6666666666666666,
+          "within_10pct": 0.6666666666666666,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.8526533225073658,
+          "pearson_r": 0.7279483013136301,
+          "spearman_rho": 0.8660254037844387,
+          "calibration_slope": 0.8492146451559625,
+          "calibration_intercept": 0.0007633840223416899,
+          "calibration_slope_se": 0.7998490467702136
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.6666666666666666,
+        "n": 3,
+        "mean_width90_log": 0.36413691000825105,
+        "interval_score90_log": 0.9206175938878136,
+        "CRPS_log": 0.08714315254363596,
+        "PIT": [
+          1.0,
+          0.756,
+          0.133
+        ],
+        "PIT_mean": 0.6298157453936348,
+        "PIT_share_below_0p05_or_above_0p95": 0.3333333333333333
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.026597289901919636,
+          "ci95": [
+            -0.08706325899911753,
+            0.08706325899911734
+          ],
+          "wins": 2,
+          "losses": 1,
+          "n": 3,
+          "signtest_p": 1.0
+        },
+        "FIT-T3": {
+          "mean_diff": -0.0886320603876326,
+          "ci95": [
+            -0.16831423906047882,
+            0.059115881536660385
+          ],
+          "wins": 2,
+          "losses": 1,
+          "n": 3,
+          "signtest_p": 1.0
+        },
+        "BLIND": {
+          "mean_diff": -0.04643692671990471,
+          "ci95": [
+            -0.19019561322486064,
+            0.13189915898314875
+          ],
+          "wins": 2,
+          "losses": 1,
+          "n": 3,
+          "signtest_p": 1.0
+        },
+        "ORACLE-Q10": {
+          "mean_diff": 0.013586466224146417,
+          "ci95": [
+            -0.009377755703440904,
+            0.040759398672439245
+          ],
+          "wins": 1,
+          "losses": 2,
+          "n": 3,
+          "signtest_p": 1.0
+        }
+      },
+      "implied_Q10_obs_median": 1.4035607828433254,
+      "implied_Q10_factor_median": 1.60880076190509
+    },
+    "no cold storage, clean": {
+      "points": 4,
+      "models": {
+        "factor": {
+          "n": 4,
+          "MAE": 0.058970108497475957,
+          "RMSE": 0.06597557245989166,
+          "median_AE": 0.058206584862268484,
+          "max_AE": 0.09786671067924368,
+          "bias_mean_signed": -0.02127456207958882,
+          "share_obs_above_pred": 0.25,
+          "within_10pct": 0.75,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9927309583027605,
+          "pearson_r": 0.9869054325264589,
+          "spearman_rho": 1.0,
+          "calibration_slope": 0.9648193868405593,
+          "calibration_intercept": 0.0032309139122721486,
+          "calibration_slope_se": 0.11150379829765097
+        },
+        "Q10=2": {
+          "n": 4,
+          "MAE": 0.17047052719230066,
+          "RMSE": 0.21465258279192123,
+          "median_AE": 0.1635783929594144,
+          "max_AE": 0.3246382443213798,
+          "bias_mean_signed": 0.15542698792780363,
+          "share_obs_above_pred": 0.75,
+          "within_10pct": 0.5,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.9230545289660674,
+          "pearson_r": 0.9955719014478843,
+          "spearman_rho": 1.0,
+          "calibration_slope": 1.618194300264469,
+          "calibration_intercept": -0.16594773927210515,
+          "calibration_slope_se": 0.10804019705820776
+        },
+        "FIT-T3": {
+          "n": 4,
+          "MAE": 0.07421497478449371,
+          "RMSE": 0.07520832229960597,
+          "median_AE": 0.07578574254303516,
+          "max_AE": 0.08856816444597607,
+          "bias_mean_signed": -0.004865550158459887,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 1.0,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9905541155786936,
+          "pearson_r": 0.9953203416811852,
+          "spearman_rho": 1.0,
+          "calibration_slope": 1.211138898649199,
+          "calibration_intercept": -0.14847228934059653,
+          "calibration_slope_se": 0.08314372202456907
+        },
+        "BLIND": {
+          "n": 4,
+          "MAE": 0.6752873733477627,
+          "RMSE": 0.7738282620906287,
+          "median_AE": 0.6834387783793734,
+          "max_AE": 1.1564148609933143,
+          "bias_mean_signed": 0.6752873733477627,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.0,
+          "within_25pct": 0.25,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 4,
+          "MAE": 0.33625389049510074,
+          "RMSE": 0.4059184818749062,
+          "median_AE": 0.3444052955267114,
+          "max_AE": 0.6139612884290553,
+          "bias_mean_signed": 0.33625389049510074,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.25,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.7248379876491899,
+          "pearson_r": 0.9955719014478842,
+          "spearman_rho": 1.0,
+          "calibration_slope": 2.481274432075649,
+          "calibration_intercept": -0.16594773927210527,
+          "calibration_slope_se": 0.16566451788461323
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 4,
+          "MAE": 0.37117882821332693,
+          "RMSE": 0.44354994316302737,
+          "median_AE": 0.3793302332449377,
+          "max_AE": 0.6698411887782172,
+          "bias_mean_signed": 0.37117882821332693,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.25,
+          "within_25pct": 0.25,
+          "R2_vs_no_temperature_effect": 0.6714542288853383,
+          "pearson_r": 0.9955719014478842,
+          "spearman_rho": 1.0,
+          "calibration_slope": 2.7662330640791017,
+          "calibration_intercept": -0.16594773927210515,
+          "calibration_slope_se": 0.1846900371007286
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 1.0,
+        "n": 4,
+        "mean_width90_log": 0.5893980517576672,
+        "interval_score90_log": 0.5893980517576672,
+        "CRPS_log": 0.04547498076733221,
+        "PIT": [
+          0.534,
+          0.728,
+          0.471,
+          0.11
+        ],
+        "PIT_mean": 0.46063717072393967,
+        "PIT_share_below_0p05_or_above_0p95": 0.0
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.11150041869482467,
+          "ci95": [
+            -0.2128101519450165,
+            -0.01019068544463285
+          ],
+          "wins": 3,
+          "losses": 1,
+          "n": 4,
+          "signtest_p": 0.625
+        },
+        "FIT-T3": {
+          "mean_diff": -0.015244866287017803,
+          "ci95": [
+            -0.0477692097055107,
+            0.01897332391568311
+          ],
+          "wins": 3,
+          "losses": 1,
+          "n": 4,
+          "signtest_p": 0.625
+        },
+        "BLIND": {
+          "mean_diff": -0.6163172648502867,
+          "ci95": [
+            -0.9406146915329592,
+            -0.29201983816761423
+          ],
+          "wins": 4,
+          "losses": 0,
+          "n": 4,
+          "signtest_p": 0.125
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.2772837819976248,
+          "ci95": [
+            -0.4659678155392326,
+            -0.08859974845601701
+          ],
+          "wins": 4,
+          "losses": 0,
+          "n": 4,
+          "signtest_p": 0.125
+        }
+      },
+      "implied_Q10_obs_median": 2.4028623072035344,
+      "implied_Q10_factor_median": 2.379489967161099
+    },
+    "after cold storage, clean": {
+      "points": 6,
+      "models": {
+        "factor": {
+          "n": 6,
+          "MAE": 0.12623054489342764,
+          "RMSE": 0.14075407116310307,
+          "median_AE": 0.12024858354287112,
+          "max_AE": 0.2100801515109288,
+          "bias_mean_signed": 0.09026159403080432,
+          "share_obs_above_pred": 0.8333333333333334,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.8668237009276191,
+          "pearson_r": 0.9555279782499114,
+          "spearman_rho": 0.7061878636037996,
+          "calibration_slope": 1.1177629855351936,
+          "calibration_intercept": 0.08096343339049847,
+          "calibration_slope_se": 0.1724851751601231
+        },
+        "Q10=2": {
+          "n": 6,
+          "MAE": 0.1530611159988133,
+          "RMSE": 0.17720164995543145,
+          "median_AE": 0.16794338417525034,
+          "max_AE": 0.27913230948444007,
+          "bias_mean_signed": 0.14611325146922918,
+          "share_obs_above_pred": 0.8333333333333334,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.8333333333333334,
+          "R2_vs_no_temperature_effect": 0.7889231841485872,
+          "pearson_r": 0.9574996113028029,
+          "spearman_rho": 0.7406560798180413,
+          "calibration_slope": 1.0233491585322354,
+          "calibration_intercept": 0.145573771355727,
+          "calibration_slope_se": 0.1541354476415502
+        },
+        "FIT-T3": {
+          "n": 6,
+          "MAE": 0.14592504391660768,
+          "RMSE": 0.18532645945902257,
+          "median_AE": 0.10496283931801545,
+          "max_AE": 0.36765467883916014,
+          "bias_mean_signed": 0.1332948880230287,
+          "share_obs_above_pred": 0.8333333333333334,
+          "within_10pct": 0.5,
+          "within_25pct": 0.8333333333333334,
+          "R2_vs_no_temperature_effect": 0.7691234260309633,
+          "pearson_r": 0.9576455069087978,
+          "spearman_rho": 0.7061878636037996,
+          "calibration_slope": 0.8031518577713093,
+          "calibration_intercept": 0.1403663168799681,
+          "calibration_slope_se": 0.12074792251282401
+        },
+        "BLIND": {
+          "n": 6,
+          "MAE": 0.3362677295477922,
+          "RMSE": 0.38569809540639693,
+          "median_AE": 0.3536627131438621,
+          "max_AE": 0.5664282446541382,
+          "bias_mean_signed": 0.16921815748789404,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.16666666666666666,
+          "within_25pct": 0.3333333333333333,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 6,
+          "MAE": 0.1932448721248793,
+          "RMSE": 0.2196495498370682,
+          "median_AE": 0.17089083983973058,
+          "max_AE": 0.3404059227523636,
+          "bias_mean_signed": 0.15415000269444237,
+          "share_obs_above_pred": 0.8333333333333334,
+          "within_10pct": 0.16666666666666666,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.6756860375371787,
+          "pearson_r": 0.957499611302803,
+          "spearman_rho": 0.7406560798180413,
+          "calibration_slope": 1.5691626782625359,
+          "calibration_intercept": 0.145573771355727,
+          "calibration_slope_se": 0.23634513188373454
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 6,
+          "MAE": 0.16181194300278876,
+          "RMSE": 0.22248532630982576,
+          "median_AE": 0.10477688452497656,
+          "max_AE": 0.4604914670561939,
+          "bias_mean_signed": 0.14786341687002427,
+          "share_obs_above_pred": 0.8333333333333334,
+          "within_10pct": 0.5,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.6672578967746464,
+          "pearson_r": 0.90184631647662,
+          "spearman_rho": 0.8827348295047495,
+          "calibration_slope": 1.3003095140743914,
+          "calibration_intercept": 0.14145038509188715,
+          "calibration_slope_se": 0.311476452599754
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.8333333333333334,
+        "n": 6,
+        "mean_width90_log": 0.4890584921994996,
+        "interval_score90_log": 0.767298834139281,
+        "CRPS_log": 0.09647651093827471,
+        "PIT": [
+          0.862,
+          1.0,
+          0.902,
+          0.756,
+          0.697,
+          0.133
+        ],
+        "PIT_mean": 0.724996945807321,
+        "PIT_share_below_0p05_or_above_0p95": 0.16666666666666666
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.026830571105385753,
+          "ci95": [
+            -0.06873311679440498,
+            0.022504751090881178
+          ],
+          "wins": 5,
+          "losses": 1,
+          "n": 6,
+          "signtest_p": 0.21875
+        },
+        "FIT-T3": {
+          "mean_diff": -0.019694499023180035,
+          "ci95": [
+            -0.10077944813486993,
+            0.05945438085160995
+          ],
+          "wins": 2,
+          "losses": 4,
+          "n": 6,
+          "signtest_p": 0.6875
+        },
+        "BLIND": {
+          "mean_diff": -0.21003718465436452,
+          "ci95": [
+            -0.3545900373252404,
+            -0.055932125488486424
+          ],
+          "wins": 5,
+          "losses": 1,
+          "n": 6,
+          "signtest_p": 0.21875
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.06701432723145169,
+          "ci95": [
+            -0.1361017928201916,
+            -0.003400220974367292
+          ],
+          "wins": 4,
+          "losses": 2,
+          "n": 6,
+          "signtest_p": 0.6875
+        }
+      },
+      "implied_Q10_obs_median": 2.186977570688721,
+      "implied_Q10_factor_median": 1.8722399154795415
+    },
+    "blind holdouts only, clean": {
+      "points": 10,
+      "models": {
+        "factor": {
+          "n": 10,
+          "MAE": 0.09932637033504696,
+          "RMSE": 0.11673960593541892,
+          "median_AE": 0.08662890175750898,
+          "max_AE": 0.2100801515109288,
+          "bias_mean_signed": 0.04564713158664706,
+          "share_obs_above_pred": 0.6,
+          "within_10pct": 0.5,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9585496152605761,
+          "pearson_r": 0.9713003866206689,
+          "spearman_rho": 0.8963581269790831,
+          "calibration_slope": 0.9390524775642536,
+          "calibration_intercept": 0.06551594541523553,
+          "calibration_slope_se": 0.08130284340211225
+        },
+        "Q10=2": {
+          "n": 10,
+          "MAE": 0.16002488047620828,
+          "RMSE": 0.1930558141260019,
+          "median_AE": 0.16794338417525034,
+          "max_AE": 0.3246382443213798,
+          "bias_mean_signed": 0.14983874605265896,
+          "share_obs_above_pred": 0.8,
+          "within_10pct": 0.4,
+          "within_25pct": 0.7,
+          "R2_vs_no_temperature_effect": 0.8866405079993855,
+          "pearson_r": 0.9651659012624428,
+          "spearman_rho": 0.8985678841491289,
+          "calibration_slope": 1.1108024363599078,
+          "calibration_intercept": 0.12526197921680515,
+          "calibration_slope_se": 0.10646129855983662
+        },
+        "FIT-T3": {
+          "n": 10,
+          "MAE": 0.11724101626376211,
+          "RMSE": 0.15122848489163213,
+          "median_AE": 0.08527338204605762,
+          "max_AE": 0.36765467883916014,
+          "bias_mean_signed": 0.07803071275043327,
+          "share_obs_above_pred": 0.7,
+          "within_10pct": 0.7,
+          "within_25pct": 0.9,
+          "R2_vs_no_temperature_effect": 0.9304400402085413,
+          "pearson_r": 0.9676154908905844,
+          "spearman_rho": 0.8963581269790831,
+          "calibration_slope": 0.861261142177528,
+          "calibration_intercept": 0.11876654067606313,
+          "calibration_slope_se": 0.07943754668381642
+        },
+        "BLIND": {
+          "n": 10,
+          "MAE": 0.4718755870677803,
+          "RMSE": 0.5733950506972957,
+          "median_AE": 0.4390140958230593,
+          "max_AE": 1.1564148609933143,
+          "bias_mean_signed": 0.3716458438318414,
+          "share_obs_above_pred": 0.7,
+          "within_10pct": 0.1,
+          "within_25pct": 0.3,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 10,
+          "MAE": 0.2504484794729679,
+          "RMSE": 0.30798616919794863,
+          "median_AE": 0.19038954173110717,
+          "max_AE": 0.6139612884290553,
+          "bias_mean_signed": 0.2269915578147057,
+          "share_obs_above_pred": 0.9,
+          "within_10pct": 0.2,
+          "within_25pct": 0.6,
+          "R2_vs_no_temperature_effect": 0.7114942003012916,
+          "pearson_r": 0.9651659012624427,
+          "spearman_rho": 0.8985678841491289,
+          "calibration_slope": 1.7032600374236373,
+          "calibration_intercept": 0.1252619792168052,
+          "calibration_slope_se": 0.16324349806381291
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 10,
+          "MAE": 0.24555869708700398,
+          "RMSE": 0.32923312877941624,
+          "median_AE": 0.17308515645329098,
+          "max_AE": 0.6698411887782172,
+          "bias_mean_signed": 0.23718958140734533,
+          "share_obs_above_pred": 0.9,
+          "within_10pct": 0.4,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.6703150072837818,
+          "pearson_r": 0.9243106240141217,
+          "spearman_rho": 0.8963581269790831,
+          "calibration_slope": 1.6306813826263102,
+          "calibration_intercept": 0.15239051991869806,
+          "calibration_slope_se": 0.23804618500943964
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.9,
+        "n": 10,
+        "mean_width90_log": 0.5291943160227667,
+        "interval_score90_log": 0.6961385211866354,
+        "CRPS_log": 0.07607589886989771,
+        "PIT": [
+          0.534,
+          0.728,
+          0.471,
+          0.11,
+          0.862,
+          1.0,
+          0.902,
+          0.756,
+          0.697,
+          0.133
+        ],
+        "PIT_mean": 0.6192530357739685,
+        "PIT_share_below_0p05_or_above_0p95": 0.1
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.06069851014116132,
+          "ci95": [
+            -0.11914089688640367,
+            -0.008769340374381294
+          ],
+          "wins": 8,
+          "losses": 2,
+          "n": 10,
+          "signtest_p": 0.109375
+        },
+        "FIT-T3": {
+          "mean_diff": -0.017914645928715146,
+          "ci95": [
+            -0.0727063332722263,
+            0.03101743153567602
+          ],
+          "wins": 5,
+          "losses": 5,
+          "n": 10,
+          "signtest_p": 1.0
+        },
+        "BLIND": {
+          "mean_diff": -0.37254921673273345,
+          "ci95": [
+            -0.5933616255984232,
+            -0.18322767520599
+          ],
+          "wins": 9,
+          "losses": 1,
+          "n": 10,
+          "signtest_p": 0.021484375
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.15112210913792096,
+          "ci95": [
+            -0.27154991632167325,
+            -0.05148756651216591
+          ],
+          "wins": 8,
+          "losses": 2,
+          "n": 10,
+          "signtest_p": 0.109375
+        }
+      },
+      "implied_Q10_obs_median": 2.225687960855991,
+      "implied_Q10_factor_median": 2.0568637797299085
+    },
+    "dataset Erickson1964 (all its points)": {
+      "points": 8,
+      "models": {
+        "factor": {
+          "n": 8,
+          "MAE": 0.23313460216563128,
+          "RMSE": 0.3193336944476944,
+          "median_AE": 0.1332674486373137,
+          "max_AE": 0.6165266330415858,
+          "bias_mean_signed": 0.19301226687709888,
+          "share_obs_above_pred": 0.625,
+          "within_10pct": 0.375,
+          "within_25pct": 0.625,
+          "R2_vs_no_temperature_effect": 0.6668401998481053,
+          "pearson_r": 0.9322886902075843,
+          "spearman_rho": 0.8024095954818835,
+          "calibration_slope": 0.6439989946404852,
+          "calibration_intercept": 0.25884173186359205,
+          "calibration_slope_se": 0.102006010348151
+        },
+        "Q10=2": {
+          "n": 8,
+          "MAE": 0.3854477417951343,
+          "RMSE": 0.500960667404639,
+          "median_AE": 0.29943905370252544,
+          "max_AE": 0.9951776582551363,
+          "bias_mean_signed": 0.37792597216288576,
+          "share_obs_above_pred": 0.875,
+          "within_10pct": 0.25,
+          "within_25pct": 0.375,
+          "R2_vs_no_temperature_effect": 0.18008211533861562,
+          "pearson_r": 0.8244953704345966,
+          "spearman_rho": 0.8024095954818835,
+          "calibration_slope": 0.5849811866098771,
+          "calibration_intercept": 0.3779259721628857,
+          "calibration_slope_se": 0.1639055743112095
+        },
+        "FIT-T3": {
+          "n": 8,
+          "MAE": 0.39726999727801166,
+          "RMSE": 0.5707636957512441,
+          "median_AE": 0.17379730525324738,
+          "max_AE": 1.1768873541847087,
+          "bias_mean_signed": 0.35772973480653486,
+          "share_obs_above_pred": 0.75,
+          "within_10pct": 0.5,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": -0.06432872823611424,
+          "pearson_r": 0.8358903166461197,
+          "spearman_rho": 0.8024095954818835,
+          "calibration_slope": 0.46697713544363934,
+          "calibration_intercept": 0.36849479109547717,
+          "calibration_slope_se": 0.12518755767914158
+        },
+        "BLIND": {
+          "n": 8,
+          "MAE": 0.3790619219764778,
+          "RMSE": 0.5532462119627509,
+          "median_AE": 0.17062905861109573,
+          "max_AE": 1.1564148609933143,
+          "bias_mean_signed": 0.3779259721628857,
+          "share_obs_above_pred": 0.75,
+          "within_10pct": 0.25,
+          "within_25pct": 0.625,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 8,
+          "MAE": 0.3779259721628857,
+          "RMSE": 0.4433583921751563,
+          "median_AE": 0.3799671580547094,
+          "max_AE": 0.7058546141474609,
+          "bias_mean_signed": 0.3779259721628857,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.125,
+          "within_25pct": 0.375,
+          "R2_vs_no_temperature_effect": 0.3577960552218584,
+          "pearson_r": 0.8244953704345966,
+          "spearman_rho": 0.8024095954818835,
+          "calibration_slope": 0.8969867594658667,
+          "calibration_intercept": 0.3779259721628857,
+          "calibration_slope_se": 0.25132625343360276
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 8,
+          "MAE": 0.3779259721628857,
+          "RMSE": 0.44170460987247273,
+          "median_AE": 0.3845467577574674,
+          "max_AE": 0.6698411887782172,
+          "bias_mean_signed": 0.3779259721628857,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.125,
+          "within_25pct": 0.25,
+          "R2_vs_no_temperature_effect": 0.36257812191386196,
+          "pearson_r": 0.8244953704345966,
+          "spearman_rho": 0.8024095954818835,
+          "calibration_slope": 1.0000000000000002,
+          "calibration_intercept": 0.37792597216288565,
+          "calibration_slope_se": 0.28018947970119573
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.5,
+        "n": 8,
+        "mean_width90_log": 0.42863651667351504,
+        "interval_score90_log": 3.5930490387067366,
+        "CRPS_log": 0.21029499058846673,
+        "PIT": [
+          0.534,
+          0.728,
+          0.471,
+          0.11,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "PIT_mean": 0.7303185853619698,
+        "PIT_share_below_0p05_or_above_0p95": 0.5
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.15231313962950294,
+          "ci95": [
+            -0.24205403854322569,
+            -0.06910338563255405
+          ],
+          "wins": 7,
+          "losses": 1,
+          "n": 8,
+          "signtest_p": 0.0703125
+        },
+        "FIT-T3": {
+          "mean_diff": -0.1641353951123804,
+          "ci95": [
+            -0.3059866434148346,
+            -0.041618371737349086
+          ],
+          "wins": 7,
+          "losses": 1,
+          "n": 8,
+          "signtest_p": 0.0703125
+        },
+        "BLIND": {
+          "mean_diff": -0.14592731981084658,
+          "ci95": [
+            -0.5425541507196455,
+            0.20169541561378712
+          ],
+          "wins": 4,
+          "losses": 4,
+          "n": 8,
+          "signtest_p": 1.0
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.14479136999725445,
+          "ci95": [
+            -0.297729474543899,
+            -0.02046299528181817
+          ],
+          "wins": 6,
+          "losses": 2,
+          "n": 8,
+          "signtest_p": 0.2890625
+        }
+      },
+      "implied_Q10_obs_median": 1.407951472035282,
+      "implied_Q10_factor_median": 1.9203350895690159
+    },
+    "dataset Hopkirk1994 (all its points)": {
+      "points": 3,
+      "models": {
+        "factor": {
+          "n": 3,
+          "MAE": 0.27241393883048715,
+          "RMSE": 0.31243326196056914,
+          "median_AE": 0.1993404397786812,
+          "max_AE": 0.48531106221490783,
+          "bias_mean_signed": 0.27241393883048715,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.0,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.027134819222539353,
+          "pearson_r": 0.9278133970439046,
+          "spearman_rho": 0.5,
+          "calibration_slope": 0.6729800276213667,
+          "calibration_intercept": 0.24181601647069956,
+          "calibration_slope_se": 0.2705841390893014
+        },
+        "Q10=2": {
+          "n": 3,
+          "MAE": 0.4098970857879571,
+          "RMSE": 0.4787728740935306,
+          "median_AE": 0.27913230948444007,
+          "max_AE": 0.756326082181477,
+          "bias_mean_signed": 0.4098970857879571,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.0,
+          "within_25pct": 0.3333333333333333,
+          "R2_vs_no_temperature_effect": -1.284531796400962,
+          "pearson_r": 0.8582822483558908,
+          "spearman_rho": 0.5,
+          "calibration_slope": 0.5191142299603692,
+          "calibration_intercept": 0.2987888805631676,
+          "calibration_slope_se": 0.31038503196481765
+        },
+        "FIT-T3": {
+          "n": 3,
+          "MAE": 0.459094621478747,
+          "RMSE": 0.5738684431307352,
+          "median_AE": 0.36765467883916014,
+          "max_AE": 0.9190183234594576,
+          "bias_mean_signed": 0.459094621478747,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.3333333333333333,
+          "R2_vs_no_temperature_effect": -2.282183223078092,
+          "pearson_r": 0.8645886364341671,
+          "spearman_rho": 0.5,
+          "calibration_slope": 0.4152709319961956,
+          "calibration_intercept": 0.29522629066009365,
+          "calibration_slope_se": 0.24134654255487087
+        },
+        "BLIND": {
+          "n": 3,
+          "MAE": 0.22380887946499697,
+          "RMSE": 0.31676043670932674,
+          "median_AE": 0.06744128079553253,
+          "max_AE": 0.5408064559779266,
+          "bias_mean_signed": 0.1788480256013086,
+          "share_obs_above_pred": 0.6666666666666666,
+          "within_10pct": 0.6666666666666666,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 3,
+          "MAE": 0.32952957353582496,
+          "RMSE": 0.36041286483920204,
+          "median_AE": 0.314784134076152,
+          "max_AE": 0.5152235454250809,
+          "bias_mean_signed": 0.32952957353582496,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.0,
+          "within_25pct": 0.3333333333333333,
+          "R2_vs_no_temperature_effect": -0.29460924222818163,
+          "pearson_r": 0.8582822483558908,
+          "spearman_rho": 0.5,
+          "calibration_slope": 0.7959890020109379,
+          "calibration_intercept": 0.2987888805631676,
+          "calibration_slope_se": 0.4759319964156439
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 3,
+          "MAE": 0.23239135154913035,
+          "RMSE": 0.29569609292868126,
+          "median_AE": 0.22380887946499706,
+          "max_AE": 0.4604914670561939,
+          "bias_mean_signed": 0.23239135154913035,
+          "share_obs_above_pred": 1.0,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.3333333333333333,
+          "R2_vs_no_temperature_effect": 0.12857642230401523,
+          "pearson_r": 0.858282248355891,
+          "spearman_rho": 0.5,
+          "calibration_slope": 2.2400710609337544,
+          "calibration_intercept": 0.29878888056316755,
+          "calibration_slope_se": 1.3393671136783636
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.3333333333333333,
+        "n": 3,
+        "mean_width90_log": 0.4396136891310931,
+        "interval_score90_log": 2.8831023056502914,
+        "CRPS_log": 0.21636945473231506,
+        "PIT": [
+          0.862,
+          1.0,
+          1.0
+        ],
+        "PIT_mean": 0.9540229885057471,
+        "PIT_share_below_0p05_or_above_0p95": 0.6666666666666666
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.13748314695746988,
+          "ci95": [
+            -0.2710150199665692,
+            -0.06164255120008175
+          ],
+          "wins": 3,
+          "losses": 0,
+          "n": 3,
+          "signtest_p": 0.25
+        },
+        "FIT-T3": {
+          "mean_diff": -0.18668068264825996,
+          "ci95": [
+            -0.43370726124454984,
+            0.04197945236024886
+          ],
+          "wins": 2,
+          "losses": 1,
+          "n": 3,
+          "signtest_p": 1.0
+        },
+        "BLIND": {
+          "mean_diff": 0.04860505936549018,
+          "ci95": [
+            -0.4082161414800544,
+            0.42213216059337616
+          ],
+          "wins": 1,
+          "losses": 2,
+          "n": 3,
+          "signtest_p": 1.0
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.05711563470533784,
+          "ci95": [
+            -0.18219381957827974,
+            0.040759398672439245
+          ],
+          "wins": 2,
+          "losses": 1,
+          "n": 3,
+          "signtest_p": 1.0
+        }
+      },
+      "implied_Q10_obs_median": 1.1444023796646836,
+      "implied_Q10_factor_median": 1.7049971533564516
+    },
+    "dataset Nthai2017 (all its points)": {
+      "points": 6,
+      "models": {
+        "factor": {
+          "n": 6,
+          "MAE": 0.21765677993164348,
+          "RMSE": 0.27881229567343546,
+          "median_AE": 0.15899350204939933,
+          "max_AE": 0.5330735617585838,
+          "bias_mean_signed": -0.11180822576626274,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.49070732247209503,
+          "pearson_r": 0.7572358160856162,
+          "spearman_rho": 0.6831300510639732,
+          "calibration_slope": 1.0796595449086093,
+          "calibration_intercept": -0.11842604123412899,
+          "calibration_slope_se": 0.46562148948160664
+        },
+        "Q10=2": {
+          "n": 6,
+          "MAE": 0.2047753205756634,
+          "RMSE": 0.262800946027733,
+          "median_AE": 0.18075427851335613,
+          "max_AE": 0.5232990588953469,
+          "bias_mean_signed": -0.06338934483508558,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.6666666666666666,
+          "R2_vs_no_temperature_effect": 0.5475220335662997,
+          "pearson_r": 0.7572358160856161,
+          "spearman_rho": 0.6831300510639732,
+          "calibration_slope": 0.9458967988320713,
+          "calibration_intercept": -0.06151427076764472,
+          "calibration_slope_se": 0.40793403665537364
+        },
+        "FIT-T3": {
+          "n": 6,
+          "MAE": 0.20530673306702552,
+          "RMSE": 0.28526097618439417,
+          "median_AE": 0.1550157978032966,
+          "max_AE": 0.623838896771105,
+          "bias_mean_signed": -0.07884198145298368,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.8333333333333334,
+          "R2_vs_no_temperature_effect": 0.4668758997617928,
+          "pearson_r": 0.7572358160856161,
+          "spearman_rho": 0.6831300510639732,
+          "calibration_slope": 0.7431688002790713,
+          "calibration_intercept": -0.06597217115323786,
+          "calibration_slope_se": 0.32050414906626035
+        },
+        "BLIND": {
+          "n": 6,
+          "MAE": 0.3539490541834656,
+          "RMSE": 0.3906863215745902,
+          "median_AE": 0.3536627131438621,
+          "max_AE": 0.5664282446541382,
+          "bias_mean_signed": -0.028731985807088318,
+          "share_obs_above_pred": 0.3333333333333333,
+          "within_10pct": 0.0,
+          "within_25pct": 0.3333333333333333,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 6,
+          "MAE": 0.24094070108912277,
+          "RMSE": 0.27530138654833364,
+          "median_AE": 0.26180328066279135,
+          "max_AE": 0.40274779051714893,
+          "bias_mean_signed": -0.051334217997265764,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.16666666666666666,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.503452974275141,
+          "pearson_r": 0.757235816085616,
+          "spearman_rho": 0.6831300510639732,
+          "calibration_slope": 1.450400327043937,
+          "calibration_intercept": -0.06151427076764468,
+          "calibration_slope_se": 0.6255097394428845
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 6,
+          "MAE": 0.21265106487924126,
+          "RMSE": 0.26172351665538307,
+          "median_AE": 0.18337952661454882,
+          "max_AE": 0.49704657788342066,
+          "bias_mean_signed": -0.06076409673389293,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.3333333333333333,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.5512245598131164,
+          "pearson_r": 0.7572358160856161,
+          "spearman_rho": 0.6831300510639732,
+          "calibration_slope": 1.0234194379342016,
+          "calibration_intercept": -0.061514270767644694,
+          "calibration_slope_se": 0.4413669895315828
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.6666666666666666,
+        "n": 6,
+        "mean_width90_log": 0.5386901062331377,
+        "interval_score90_log": 1.6323212734738537,
+        "CRPS_log": 0.16573962306690523,
+        "PIT": [
+          0.902,
+          0.756,
+          0.697,
+          0.133,
+          0.0,
+          0.02
+        ],
+        "PIT_mean": 0.4180022019732079,
+        "PIT_share_below_0p05_or_above_0p95": 0.3333333333333333
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": 0.01288145935598003,
+          "ci95": [
+            -0.03236070814464514,
+            0.05804217266607825
+          ],
+          "wins": 3,
+          "losses": 3,
+          "n": 6,
+          "signtest_p": 1.0
+        },
+        "FIT-T3": {
+          "mean_diff": 0.012350046864617985,
+          "ci95": [
+            -0.07749291966685104,
+            0.09347646765495993
+          ],
+          "wins": 2,
+          "losses": 4,
+          "n": 6,
+          "signtest_p": 0.6875
+        },
+        "BLIND": {
+          "mean_diff": -0.13629227425182214,
+          "ci95": [
+            -0.3009639331704265,
+            0.0735810411905927
+          ],
+          "wins": 5,
+          "losses": 1,
+          "n": 6,
+          "signtest_p": 0.21875
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.023283921157479293,
+          "ci95": [
+            -0.09000976606210354,
+            0.043441923747144985
+          ],
+          "wins": 4,
+          "losses": 2,
+          "n": 6,
+          "signtest_p": 0.6875
+        }
+      },
+      "implied_Q10_obs_median": 2.186977570688721,
+      "implied_Q10_factor_median": 1.8241417197538605
+    },
+    "dataset Xavier2024 (all its points)": {
+      "points": 2,
+      "models": {
+        "factor": {
+          "n": 2,
+          "MAE": 0.10316315702479614,
+          "RMSE": 0.10346161712706786,
+          "median_AE": 0.10316315702479614,
+          "max_AE": 0.11101613424526713,
+          "bias_mean_signed": -0.10316315702479614,
+          "share_obs_above_pred": 0.0,
+          "within_10pct": 0.0,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9745010714157056,
+          "pearson_r": 1.0,
+          "spearman_rho": 0.9999999999999999,
+          "calibration_slope": 0.9831480576362993,
+          "calibration_intercept": -0.09370401814758866,
+          "calibration_slope_se": 0.0
+        },
+        "Q10=2": {
+          "n": 2,
+          "MAE": 0.15662634239350143,
+          "RMSE": 0.1701656552132877,
+          "median_AE": 0.15662634239350143,
+          "max_AE": 0.22314355131420982,
+          "bias_mean_signed": 0.0665172089207084,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.5,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.9310225351276403,
+          "pearson_r": 0.9999999999999999,
+          "spearman_rho": 0.9999999999999999,
+          "calibration_slope": 1.5194575803303019,
+          "calibration_intercept": -0.13691700591223022,
+          "calibration_slope_se": 0.0
+        },
+        "FIT-T3": {
+          "n": 2,
+          "MAE": 0.05778345673277703,
+          "RMSE": 0.0817181481922922,
+          "median_AE": 0.05778345673277703,
+          "max_AE": 0.11556691346555406,
+          "bias_mean_signed": -0.05778345673277703,
+          "share_obs_above_pred": 0.0,
+          "within_10pct": 0.5,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.9840925546004233,
+          "pearson_r": 1.0,
+          "spearman_rho": 0.9999999999999999,
+          "calibration_slope": 1.144328057700641,
+          "calibration_intercept": -0.13224646162049558,
+          "calibration_slope_se": 0.0
+        },
+        "BLIND": {
+          "n": 2,
+          "MAE": 0.45814536593707755,
+          "RMSE": 0.6479153900465997,
+          "median_AE": 0.45814536593707755,
+          "max_AE": 0.9162907318741551,
+          "bias_mean_signed": 0.45814536593707755,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.5,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.0
+        },
+        "ORACLE-Q10": {
+          "n": 2,
+          "MAE": 0.26150594588253373,
+          "RMSE": 0.3308911074452718,
+          "median_AE": 0.26150594588253373,
+          "max_AE": 0.46424608807060597,
+          "bias_mean_signed": 0.20274014218807226,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.5,
+          "within_25pct": 0.5,
+          "R2_vs_no_temperature_effect": 0.7391843785110788,
+          "pearson_r": 0.9999999999999998,
+          "spearman_rho": 0.9999999999999999,
+          "calibration_slope": 2.3298754939879154,
+          "calibration_intercept": -0.13691700591223022,
+          "calibration_slope_se": 0.0
+        },
+        "ORACLE-Q10-per-set": {
+          "n": 2,
+          "MAE": 0.0661830605331465,
+          "RMSE": 0.08352616169336996,
+          "median_AE": 0.0661830605331465,
+          "max_AE": 0.11713816023565762,
+          "bias_mean_signed": -0.05095509970251112,
+          "share_obs_above_pred": 0.5,
+          "within_10pct": 0.5,
+          "within_25pct": 1.0,
+          "R2_vs_no_temperature_effect": 0.983380863408398,
+          "pearson_r": 1.0,
+          "spearman_rho": 0.9999999999999999,
+          "calibration_slope": 1.1688505747126436,
+          "calibration_intercept": -0.1369170059122301,
+          "calibration_slope_se": 0.0
+        }
+      },
+      "factor_intervals": {
+        "coverage90": 0.5,
+        "n": 2,
+        "mean_width90_log": 0.4809549060332039,
+        "interval_score90_log": 1.226222878400701,
+        "CRPS_log": 0.07136889433155229,
+        "PIT": [
+          0.452,
+          0.0
+        ],
+        "PIT_mean": 0.22614107883817428,
+        "PIT_share_below_0p05_or_above_0p95": 0.5
+      },
+      "factor_vs": {
+        "Q10=2": {
+          "mean_diff": -0.0534631853687052,
+          "ci95": [
+            -0.1121274170689426,
+            0.005201046331532191
+          ],
+          "wins": 1,
+          "losses": 1,
+          "n": 2,
+          "signtest_p": 1.0
+        },
+        "FIT-T3": {
+          "mean_diff": 0.045379700292019154,
+          "ci95": [
+            -0.020256733661228862,
+            0.11101613424526717
+          ],
+          "wins": 1,
+          "losses": 1,
+          "n": 2,
+          "signtest_p": 1.0
+        },
+        "BLIND": {
+          "mean_diff": -0.35498220891228144,
+          "ci95": [
+            -0.805274597628888,
+            0.09531017980432514
+          ],
+          "wins": 1,
+          "losses": 1,
+          "n": 2,
+          "signtest_p": 1.0
+        },
+        "ORACLE-Q10": {
+          "mean_diff": -0.15834278885773756,
+          "ci95": [
+            -0.3532299538253387,
+            0.03654437610986363
+          ],
+          "wins": 1,
+          "losses": 1,
+          "n": 2,
+          "signtest_p": 1.0
+        }
+      },
+      "implied_Q10_obs_median": 1.75,
+      "implied_Q10_factor_median": 2.437585320558269
+    }
+  },
+  "ethylene_forecasts": {
+    "study3m_forecasters": {
+      "F1m_mech_hier": {
+        "interval_score_90": 4.956701705026548,
+        "coverage_90": 0.8983050847457628,
+        "interval_score_50": 4.342401485687564,
+        "coverage_50": 0.288135593220339,
+        "crps": 0.9761283219887573,
+        "log_predictive_density": -2.0300347541845345,
+        "mean_width_90": 4.129487377763746
+      },
+      "F2m_laplace": {
+        "interval_score_90": 5.453920393317528,
+        "coverage_90": 0.8135593220338984,
+        "interval_score_50": 3.520745031683082,
+        "coverage_50": 0.3389830508474576,
+        "crps": 0.7936865267481054,
+        "log_predictive_density": -1.7510756714420697,
+        "mean_width_90": 3.4835316784082337
+      },
+      "F3_gp": {
+        "interval_score_90": 5.0159491160527905,
+        "coverage_90": 0.8135593220338984,
+        "interval_score_50": 2.5529984999907787,
+        "coverage_50": 0.4067796610169492,
+        "crps": 0.5818258766824247,
+        "log_predictive_density": -1.5889566889968896,
+        "mean_width_90": 2.8569480587001412
+      },
+      "F4_gp_cvconformal": {
+        "interval_score_90": 4.362676748834851,
+        "coverage_90": 0.9491525423728814,
+        "interval_score_50": 2.610088843673981,
+        "coverage_50": 0.6440677966101694,
+        "crps": null,
+        "log_predictive_density": null,
+        "mean_width_90": 3.859107317415514
+      },
+      "F5m_refit_cvconformal": {
+        "interval_score_90": 4.5537296188941205,
+        "coverage_90": 0.8813559322033898,
+        "interval_score_50": 2.375413645366657,
+        "coverage_50": 0.4915254237288136,
+        "crps": null,
+        "log_predictive_density": null,
+        "mean_width_90": 3.456706528527732
+      },
+      "F6m_published_cvconformal": {
+        "interval_score_90": 4.2411443751237545,
+        "coverage_90": 0.9152542372881356,
+        "interval_score_50": 2.555851096127647,
+        "coverage_50": 0.5084745762711864,
+        "crps": null,
+        "log_predictive_density": null,
+        "mean_width_90": 3.5301510523133675
+      }
+    },
+    "blend_barrel_mean_is90": {
+      "F4": 4.292474197882418,
+      "F5m": 4.53661763305428,
+      "blend": 4.009784501496931
+    },
+    "blend_wis": {
+      "F4": 0.5132202260409291,
+      "F5m": 0.47066270597302573,
+      "blend": 0.45490258693960045
+    },
+    "equivalence_margins": {
+      "3m: F1m (hierarchical) - F4 (GP)": {
+        "margin_share": 0.3923896084344531,
+        "MDE": 1.7823216072568278,
+        "label": "inconclusive"
+      },
+      "3m: F5m (shared refit) - F4 (GP)": {
+        "margin_share": 0.306382525809756,
+        "MDE": 1.8747014808747893,
+        "label": "inconclusive"
+      },
+      "3m: F6m (published) - F4 (GP)": {
+        "margin_share": 0.22078061886876466,
+        "MDE": 1.5450316812920553,
+        "label": "inconclusive"
+      },
+      "3i: F1 (hierarchical) - F4 (GP)": {
+        "margin_share": 0.4811674045244685,
+        "MDE": 2.323381101204797,
+        "label": "inconclusive"
+      },
+      "3i: F5 (shared refit) - F4 (GP)": {
+        "margin_share": 0.8423085421957234,
+        "MDE": 3.6011456415518457,
+        "label": "inconclusive"
+      },
+      "P0 (leaky replay): A1 (hierarchical) - A4 (GP)": {
+        "margin_share": 0.16916009537918134,
+        "MDE": 0.9277303057907192,
+        "label": "inconclusive"
+      },
+      "P0 (leaky replay): A5 (shared refit) - A4 (GP)": {
+        "margin_share": 0.2331924416833463,
+        "MDE": 0.9040807813027365,
+        "label": "inconclusive"
+      }
+    }
+  }
+}
