@@ -1,0 +1,2520 @@
+{
+"10.1016/0925-5214(93)90035-2": {
+"author": [
+{
+"aff": "",
+"family": "Murray",
+"given": "A.J."
+},
+{
+"aff": "",
+"family": "Hobson",
+"given": "G.E."
+},
+{
+"aff": "",
+"family": "Schuch",
+"given": "W."
+},
+{
+"aff": "",
+"family": "Bird",
+"given": "C.R."
+}
+],
+"journal": "Postharvest Biology and Technology",
+"license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"title": "Reduced ethylene synthesis in EFE antisense tomatoes has differential effects on fruit ripening processes",
+"year": "1993"
+},
+"10.1038/s41438-018-0093-3": {
+"author": [
+{
+"aff": "",
+"family": "Wang",
+"given": "Anquan"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Danyang"
+},
+{
+"aff": "",
+"family": "Ma",
+"given": "Qiyue"
+},
+{
+"aff": "",
+"family": "Rose",
+"given": "Jocelyn K. C."
+},
+{
+"aff": "",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "",
+"family": "Liu",
+"given": "Yongsheng"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James J."
+}
+],
+"journal": "Horticulture Research",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "The tomato HIGH PIGMENT1/DAMAGED DNA BINDING PROTEIN 1 gene contributes to regulation of fruit ripening",
+"year": "2019"
+},
+"10.1038/s41438-018-0111-5": {
+"author": [
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Gao",
+"given": "Ying"
+},
+{
+"aff": "College of Horticulture, South China Agricultural University , 510642 Guangzhou, China",
+"family": "Wei",
+"given": "Wei"
+},
+{
+"aff": "College of Food Science, Beijing Technology and Business University , 100037 Beijing, China",
+"family": "Zhao",
+"given": "Xiaodan"
+},
+{
+"aff": "College of Horticulture, South China Agricultural University , 510642 Guangzhou, China",
+"family": "Tan",
+"given": "Xiaoli"
+},
+{
+"aff": "College of Horticulture, South China Agricultural University , 510642 Guangzhou, China",
+"family": "Fan",
+"given": "Zhongqi"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Zhang",
+"given": "Yiping"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Jing",
+"given": "Yuan"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Meng",
+"given": "Lanhuan"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Zhu",
+"given": "Hongliang"
+},
+{
+"aff": "College of Horticulture, South China Agricultural University , 510642 Guangzhou, China",
+"family": "Chen",
+"given": "Jianye"
+},
+{
+"aff": "Department of Plant Sciences, University of California , Davis, CA 95616, USA; Crops Pathology and Genetics Research Unit, United States Department of Agriculture, Agricultural Research Service , Davis, CA 95616, USA",
+"family": "Jiang",
+"given": "Cai-Zhong"
+},
+{
+"aff": "Plant Sciences Division, School of Biosciences, University of Nottingham , Sutton Bonington Campus, Loughborough LE12 5RD, UK; College of Agriculture & Biotechnology, Zhejiang University , 310058 Hangzhou, China",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University , 100083 Beijing, China",
+"family": "Fu",
+"given": "Da-Qi"
+}
+],
+"journal": "Horticulture Research",
+"license": "https://creativecommons.org/licenses/by/4.0; https://creativecommons.org/licenses/by/4.0/",
+"title": "A NAC transcription factor, NOR-like1, is a new positive regulator of tomato fruit ripening",
+"year": "2018"
+},
+"10.1038/s41438-020-00383-0": {
+"author": [
+{
+"aff": "",
+"family": "Hu",
+"given": "Songshen"
+},
+{
+"aff": "",
+"family": "Liu",
+"given": "Lihong"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Shuo"
+},
+{
+"aff": "",
+"family": "Shao",
+"given": "Zhiyong"
+},
+{
+"aff": "",
+"family": "Meng",
+"given": "Fanliang"
+},
+{
+"aff": "",
+"family": "Liu",
+"given": "Haoran"
+},
+{
+"aff": "",
+"family": "Duan",
+"given": "Wenyi"
+},
+{
+"aff": "",
+"family": "Liang",
+"given": "Dongyi"
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "Changqing"
+},
+{
+"aff": "",
+"family": "Xu",
+"given": "Tao"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Qiaomei"
+}
+],
+"journal": "Horticulture Research",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "Regulation of fruit ripening by the brassinosteroid biosynthetic gene SlCYP90B3 via an ethylene-dependent pathway in tomato",
+"year": "2020"
+},
+"10.1038/s41438-021-00523-0": {
+"author": [
+{
+"aff": "",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Peiwen"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Xiaojing"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Yuying"
+},
+{
+"aff": "",
+"family": "Tian",
+"given": "Shiping"
+},
+{
+"aff": "",
+"family": "Qin",
+"given": "Guozheng"
+}
+],
+"journal": "Horticulture Research",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "The transcription factor SlHY5 regulates the ripening of tomato fruit at both the transcriptional and translational levels",
+"year": "2021"
+},
+"10.1038/s41467-017-02782-9": {
+"author": [
+{
+"aff": "",
+"family": "Shinozaki",
+"given": "Yoshihito"
+},
+{
+"aff": "",
+"family": "Nicolas",
+"given": "Philippe"
+},
+{
+"aff": "",
+"family": "Fernandez-Pozo",
+"given": "Noe"
+},
+{
+"aff": "",
+"family": "Ma",
+"given": "Qiyue"
+},
+{
+"aff": "",
+"family": "Evanich",
+"given": "Daniel J."
+},
+{
+"aff": "",
+"family": "Shi",
+"given": "Yanna"
+},
+{
+"aff": "",
+"family": "Xu",
+"given": "Yimin"
+},
+{
+"aff": "",
+"family": "Zheng",
+"given": "Yi"
+},
+{
+"aff": "",
+"family": "Snyder",
+"given": "Stephen I."
+},
+{
+"aff": "",
+"family": "Martin",
+"given": "Laetitia B. B."
+},
+{
+"aff": "",
+"family": "Ruiz-May",
+"given": "Eliel"
+},
+{
+"aff": "",
+"family": "Thannhauser",
+"given": "Theodore W."
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Kunsong"
+},
+{
+"aff": "",
+"family": "Domozych",
+"given": "David S."
+},
+{
+"aff": "",
+"family": "Catalá",
+"given": "Carmen"
+},
+{
+"aff": "",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "",
+"family": "Mueller",
+"given": "Lukas A."
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James J."
+},
+{
+"aff": "",
+"family": "Rose",
+"given": "Jocelyn K. C."
+}
+],
+"journal": "Nature Communications",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "High-resolution spatiotemporal transcriptome mapping of tomato fruit development and ripening",
+"year": "2018"
+},
+"10.1038/s41598-017-08512-x": {
+"author": [
+{
+"aff": "",
+"family": "Guo",
+"given": "Jun-E"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "Mingku"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Fenfen"
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "Zhiguo"
+},
+{
+"aff": "",
+"family": "Lu",
+"given": "Yu"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"journal": "Scientific Reports",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "The tomato histone deacetylase SlHDA1 contributes to the repression of fruit ripening and carotenoid accumulation",
+"year": "2017"
+},
+"10.1038/s41598-018-21672-8": {
+"author": [
+{
+"aff": "",
+"family": "Zhang",
+"given": "Jianling"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "",
+"family": "Yao",
+"given": "Qiyuan"
+},
+{
+"aff": "",
+"family": "Guo",
+"given": "Xuhu"
+},
+{
+"aff": "",
+"family": "Nguyen",
+"given": "Vanluc"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Fenfen"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"journal": "Scientific Reports",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "A tomato MADS-box protein, SlCMB1, regulates ethylene biosynthesis and carotenoid accumulation during fruit ripening",
+"year": "2018"
+},
+"10.1038/s41598-024-71792-7": {
+"author": [
+{
+"aff": "",
+"family": "Garcia",
+"given": "J."
+},
+{
+"aff": "",
+"family": "Moravek",
+"given": "M."
+},
+{
+"aff": "",
+"family": "Fish",
+"given": "T."
+},
+{
+"aff": "",
+"family": "Thannhauser",
+"given": "T."
+},
+{
+"aff": "",
+"family": "Fei",
+"given": "Z."
+},
+{
+"aff": "",
+"family": "Sparks",
+"given": "J. P."
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "J."
+},
+{
+"aff": "",
+"family": "Kao-Kniffin",
+"given": "J."
+}
+],
+"journal": "Scientific Reports",
+"license": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+"title": "Rhizosphere microbiomes derived from vermicompost alter gene expression and regulatory pathways in tomato (Solanum lycopersicum, L.)",
+"year": "2024"
+},
+"10.1038/srep04367": {
+"author": [
+{
+"aff": "",
+"family": "Xie",
+"given": "Qiaoli"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "Zhiguo"
+},
+{
+"aff": "",
+"family": "Dong",
+"given": "Tingting"
+},
+{
+"aff": "",
+"family": "Zhao",
+"given": "Zhiping"
+},
+{
+"aff": "",
+"family": "Cui",
+"given": "Baolu"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"journal": "Scientific Reports",
+"license": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+"title": "Overexpression of a novel MADS-box gene SlFYFL delays senescence, fruit ripening and abscission in tomato",
+"year": "2014"
+},
+"10.1038/srep31806": {
+"author": [
+{
+"aff": "",
+"family": "Liu",
+"given": "Dan-Dan"
+},
+{
+"aff": "",
+"family": "Zhou",
+"given": "Li-Jie"
+},
+{
+"aff": "",
+"family": "Fang",
+"given": "Mou-Jing"
+},
+{
+"aff": "",
+"family": "Dong",
+"given": "Qing-Long"
+},
+{
+"aff": "",
+"family": "An",
+"given": "Xiu-Hong"
+},
+{
+"aff": "",
+"family": "You",
+"given": "Chun-Xiang"
+},
+{
+"aff": "",
+"family": "Hao",
+"given": "Yu-Jin"
+}
+],
+"journal": "Scientific Reports",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "Polycomb-group protein SlMSI1 represses the expression of fruit-ripening genes to prolong shelf life in tomato",
+"year": "2016"
+},
+"10.1073/pnas.2405894122": {
+"author": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University; Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University",
+"family": "Chen",
+"given": "Yao"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University; National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Hubei Hongshan Laboratory, College of Horticulture and Forestry Sciences, Huazhong Agricultural University",
+"family": "Wang",
+"given": "Xin"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University; United States Department of Agriculture–Agricultural Research Service, Robert W. Holley Center for Agriculture and Health",
+"family": "Colantonio",
+"given": "Vincent"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University",
+"family": "Gao",
+"given": "Zhuo"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University",
+"family": "Pei",
+"given": "Yangang"
+},
+{
+"aff": "United States Department of Agriculture–Agricultural Research Service, Robert W. Holley Center for Agriculture and Health",
+"family": "Fish",
+"given": "Tara"
+},
+{
+"aff": "National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Huazhong Agricultural University",
+"family": "Ye",
+"given": "Jie"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University; Plant Biology Section, School of Integrative Plant Science, Cornell University",
+"family": "Courtney",
+"given": "Lance"
+},
+{
+"aff": "United States Department of Agriculture–Agricultural Research Service, Robert W. Holley Center for Agriculture and Health",
+"family": "Thannhauser",
+"given": "Theodore W."
+},
+{
+"aff": "National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Huazhong Agricultural University",
+"family": "Ye",
+"given": "Zhibiao"
+},
+{
+"aff": "School of Horticulture, Anhui Agricultural University",
+"family": "Liu",
+"given": "Yongsheng"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University",
+"family": "Liu",
+"given": "Mingchun"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University; United States Department of Agriculture–Agricultural Research Service, Robert W. Holley Center for Agriculture and Health; Plant Biology Section, School of Integrative Plant Science, Cornell University",
+"family": "Giovannoni",
+"given": "James J."
+}
+],
+"journal": "Proceedings of the National Academy of Sciences",
+"license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+"title": "Ethylene response factor SlERF.D6 promotes ripening in part through transcription factors SlDEAR2 and SlTCP12",
+"year": "2025"
+},
+"10.1073/pnas.2422798122": {
+"author": [
+{
+"aff": "National Engineering Laboratory of Crop Stress Resistance Breeding, School of Life Sciences, Anhui Agricultural University; Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Niu",
+"given": "Qingfeng"
+},
+{
+"aff": "National Engineering Laboratory of Crop Stress Resistance Breeding, School of Life Sciences, Anhui Agricultural University; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Xu",
+"given": "Yaping"
+},
+{
+"aff": "Chinese Academy of Sciences Key Laboratory of Tissue Microenvironment and Tumor, Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences",
+"family": "Huang",
+"given": "Huan"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Li",
+"given": "Linzhu"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Tang",
+"given": "Dengguo"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Wu",
+"given": "Siqun"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Liu",
+"given": "Ping"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Liu",
+"given": "Ruie"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Ma",
+"given": "Yu"
+},
+{
+"aff": "Department of Horticulture, Zhejiang University",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Zhu",
+"given": "Jian-Kang"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences",
+"family": "Lang",
+"given": "Zhaobo"
+}
+],
+"journal": "Proceedings of the National Academy of Sciences",
+"license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+"title": "Two transcription factors play critical roles in mediating epigenetic regulation of fruit ripening in tomato",
+"year": "2025"
+},
+"10.1093/hr/uhab042": {
+"author": [
+{
+"aff": "Sequentia Biotech SL , Carrer de Valencia, 08009, Barcelona, Spain",
+"family": "Aiese Cigliano",
+"given": "Riccardo"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "Aversano",
+"given": "Riccardo"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "Di Matteo",
+"given": "Antonio"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Palombieri",
+"given": "Samuela"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Termolino",
+"given": "Pasquale"
+},
+{
+"aff": "Institute for Applied Calculus , National Research Council of Italy , Via P. Castellino 111, 80131, Napoli",
+"family": "Angelini",
+"given": "Claudia"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "Bostan",
+"given": "Hamed"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Cammareri",
+"given": "Maria"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Consiglio",
+"given": "Federica Maria"
+},
+{
+"aff": "Institute of Genetics and Biophysics \"Adriano Buzzati Traverso\" , National Research Council of Italy , Via P. Castellino 111, 80131, Napoli",
+"family": "Della Ragione",
+"given": "Floriana"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Paparo",
+"given": "Rosa"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via P. Castellino 111, 80131 Napoli, Italy",
+"family": "Valkov",
+"given": "Vladimir Totev"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Vitiello",
+"given": "Antonella"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "Carputo",
+"given": "Domenico"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "Chiusano",
+"given": "Maria Luisa"
+},
+{
+"aff": "Institute of Genetics and Biophysics \"Adriano Buzzati Traverso\" , National Research Council of Italy , Via P. Castellino 111, 80131, Napoli",
+"family": "D’Esposito",
+"given": "Maurizio"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Grandillo",
+"given": "Silvana"
+},
+{
+"aff": "Institute of Genetics and Biophysics \"Adriano Buzzati Traverso\" , National Research Council of Italy , Via P. Castellino 111, 80131, Napoli",
+"family": "Matarazzo",
+"given": "Maria Rosaria"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "Frusciante",
+"given": "Luigi"
+},
+{
+"aff": "University of Naples Federico II Department of Agricultural Sciences, , Via Universita’ 100, 80055 Portici, Italy",
+"family": "D’Agostino",
+"given": "Nunzio"
+},
+{
+"aff": "Institute of Biosciences and Bioresources , National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy",
+"family": "Conicella",
+"given": "Clara"
+}
+],
+"journal": "Horticulture Research",
+"license": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model",
+"title": "Multi-omics data integration provides insights into the post-harvest biology of a long shelf-life tomato landrace",
+"year": "2022"
+},
+"10.1093/hr/uhae199": {
+"author": [
+{
+"aff": "Cornell University Boyce Thompson Institute for Plant Research, , Ithaca, NY 14853",
+"family": "Chen",
+"given": "Yao"
+},
+{
+"aff": "Cornell University Boyce Thompson Institute for Plant Research, , Ithaca, NY 14853",
+"family": "Tang",
+"given": "Xuemei"
+},
+{
+"aff": "Cornell University Boyce Thompson Institute for Plant Research, , Ithaca, NY 14853; Cornell University US Department of Agriculture–Agricultural Research Service Robert W. Holley Center for Agriculture and Health, , Ithaca, NY 14853",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Cornell University Boyce Thompson Institute for Plant Research, , Ithaca, NY 14853; Cornell University Plant Biology Section, School of Integrative Plant Science, , Ithaca, NY 14853; Cornell University US Department of Agriculture–Agricultural Research Service Robert W. Holley Center for Agriculture and Health, , Ithaca, NY 14853",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"journal": "Horticulture Research",
+"license": "",
+"title": "Fruit ripening and postharvest changes in very early–harvested tomatoes",
+"year": "2024"
+},
+"10.1093/hr/uhae234": {
+"author": [
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; Guangdong AIB Polytechnic , Guangzhou 510507,",
+"family": "Zhou",
+"given": "Yijie"
+},
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; South China National Botanical Garden , Guangzhou 510650,; University of Chinese Academy of Sciences , Beijing 100049,",
+"family": "Li",
+"given": "Zhiwei"
+},
+{
+"aff": "Guangdong AIB Polytechnic , Guangzhou 510507,",
+"family": "Su",
+"given": "Xinguo"
+},
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; South China National Botanical Garden , Guangzhou 510650,",
+"family": "Hou",
+"given": "Huiyu"
+},
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; South China National Botanical Garden , Guangzhou 510650,; University of Chinese Academy of Sciences , Beijing 100049,",
+"family": "Jiang",
+"given": "Yueming"
+},
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; South China National Botanical Garden , Guangzhou 510650,; University of Chinese Academy of Sciences , Beijing 100049,",
+"family": "Duan",
+"given": "Xuewu"
+},
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; South China National Botanical Garden , Guangzhou 510650,; University of Chinese Academy of Sciences , Beijing 100049,",
+"family": "Qu",
+"given": "Hongxia"
+},
+{
+"aff": "Chinese Academy of Sciences State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, , Guangzhou 510650,; South China National Botanical Garden , Guangzhou 510650,; University of Chinese Academy of Sciences , Beijing 100049,",
+"family": "Jiang",
+"given": "Guoxiang"
+}
+],
+"journal": "Horticulture Research",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Histone deacetylase SlHDA7 impacts fruit ripening and shelf life in tomato",
+"year": "2024"
+},
+"10.1093/jxb/eraa131": {
+"author": [
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China; College of Agriculture & Biotechnology, Zhejiang University, Hangzhou, China",
+"family": "Gao",
+"given": "Ying"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China",
+"family": "Wei",
+"given": "Wei"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China",
+"family": "Fan",
+"given": "Zhongqi"
+},
+{
+"aff": "School of Food and Chemical Engineering, Beijing Technology and Business University, Beijing, China",
+"family": "Zhao",
+"given": "Xiaodan"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China",
+"family": "Zhang",
+"given": "Yiping"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China",
+"family": "Jing",
+"given": "Yuan"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China",
+"family": "Zhu",
+"given": "Hongliang"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China",
+"family": "Shan",
+"given": "Wei"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China",
+"family": "Chen",
+"given": "Jianye"
+},
+{
+"aff": "College of Agriculture & Biotechnology, Zhejiang University, Hangzhou, China; Plant Sciences Division, School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, UK",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "Department of Pomology, Faculty of Agriculture, University of Zagreb, Zagreb, Croatia",
+"family": "Jemrić",
+"given": "Tomislav"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, CA, USA; Crops Pathology and Genetics Research Unit, United States Department of Agriculture, Agricultural Research Service, Davis, CA, USA",
+"family": "Jiang",
+"given": "Cai-Zhong"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China",
+"family": "Fu",
+"given": "Da-Qi"
+}
+],
+"journal": "Journal of Experimental Botany",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "Re-evaluation of the nor mutation and the role of the NAC-NOR transcription factor in tomato fruit ripening",
+"year": "2020"
+},
+"10.1093/jxb/erad300": {
+"author": [
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Fu",
+"given": "Mengjie"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Li",
+"given": "Fenfen"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Zhou",
+"given": "Shengen"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Guo",
+"given": "Pengyu"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Chen",
+"given": "Yanan"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Xie",
+"given": "Qiaoli"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University , Chongqing , People’s Republic of China",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"journal": "Journal of Experimental Botany",
+"license": "https://academic.oup.com/pages/standard-publication-reuse-rights",
+"title": "Trihelix transcription factor SlGT31 regulates fruit ripening mediated by ethylene in tomato",
+"year": "2023"
+},
+"10.1093/jxb/erp185": {
+"author": [
+{
+"aff": "",
+"family": "Yokotani",
+"given": "Naoki"
+},
+{
+"aff": "",
+"family": "Nakano",
+"given": "Ryohei"
+},
+{
+"aff": "",
+"family": "Imanishi",
+"given": "Shunsuke"
+},
+{
+"aff": "",
+"family": "Nagata",
+"given": "Masayasu"
+},
+{
+"aff": "",
+"family": "Inaba",
+"given": "Akitsugu"
+},
+{
+"aff": "",
+"family": "Kubo",
+"given": "Yasutaka"
+}
+],
+"journal": "Journal of Experimental Botany",
+"license": "",
+"title": "Ripening-associated ethylene biosynthesis in tomato fruit is autocatalytically and developmentally regulated",
+"year": "2009"
+},
+"10.1093/jxb/eru137": {
+"author": [
+{
+"aff": "",
+"family": "Wang",
+"given": "Shufen"
+},
+{
+"aff": "",
+"family": "Lu",
+"given": "Gang"
+},
+{
+"aff": "",
+"family": "Hou",
+"given": "Zheng"
+},
+{
+"aff": "",
+"family": "Luo",
+"given": "Zhidan"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Taotao"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Hanxia"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Junhong"
+},
+{
+"aff": "",
+"family": "Ye",
+"given": "Zhibiao"
+}
+],
+"journal": "Journal of Experimental Botany",
+"license": "",
+"title": "Members of the tomato FRUITFULL MADS-box family regulate style abscission and fruit ripening",
+"year": "2014"
+},
+"10.1093/jxb/erx288": {
+"author": [
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Kilambi",
+"given": "Himabindu Vasuki"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Manda",
+"given": "Kalyani"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Rai",
+"given": "Avanish"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Charakana",
+"given": "Chaitanya"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Bagri",
+"given": "Jayram"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Sharma",
+"given": "Rameshwar"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad, India",
+"family": "Sreelakshmi",
+"given": "Yellamaraju"
+}
+],
+"journal": "Journal of Experimental Botany",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "Green-fruited Solanum habrochaites lacks fruit-specific carotenogenesis due to metabolic and structural blocks",
+"year": "2017"
+},
+"10.1093/jxb/ery116": {
+"author": [
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China",
+"family": "Zhang",
+"given": "Lincheng"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China",
+"family": "Zhu",
+"given": "Mingku"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China",
+"family": "Ren",
+"given": "Lijun"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China",
+"family": "Li",
+"given": "Anzhou"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"journal": "Journal of Experimental Botany",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "The SlFSR gene controls fruit shelf-life in tomato",
+"year": "2018"
+},
+"10.1093/plcell/koag144": {
+"author": [
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Wu",
+"given": "Yu-Di"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Ou",
+"given": "Ruo-Han"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Yang",
+"given": "Can"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Cui",
+"given": "Tong-Hao"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Wang",
+"given": "Qian-Yu"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Mei",
+"given": "Yu-Yang"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Qian",
+"given": "Jia-Fei"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Liu",
+"given": "Yi-Long"
+},
+{
+"aff": "Department of Chemistry, Zhejiang University , Hangzhou 310058 ,",
+"family": "Pan",
+"given": "Yuan-Jiang"
+},
+{
+"aff": "Institute of Virology and Biotechnology, Zhejiang Academy of Agricultural Sciences , Hangzhou 310021 ,",
+"family": "Deng",
+"given": "Zhi-Ping"
+},
+{
+"aff": "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University , Shanghai 200240 ,",
+"family": "Gong",
+"given": "Qing-Qiu"
+},
+{
+"aff": "College of Chemical and Biological Engineering, Zhejiang University , Hangzhou 310058 ,",
+"family": "Li",
+"given": "Jing"
+},
+{
+"aff": "Agricultural Experiment Station of Zhejiang University, Zhejiang University , Hangzhou 310058 ,",
+"family": "Qi",
+"given": "Zhen-Yu"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Shi",
+"given": "Yan-Na"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,; Plant and Crop Sciences Division, School of Biosciences, University of Nottingham , Loughborough LE12 5RD  ",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Chen",
+"given": "Kun-Song"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Li",
+"given": "Xian"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University , Hangzhou 310058 ,",
+"family": "Zhao",
+"given": "Xiao-Yong"
+}
+],
+"journal": "The Plant Cell",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "SlSEC1- and SlSPY-mediated\n                    <i>O</i>\n                    -glycosylation stabilizes the transcription factor SlNOR to promote tomato fruit ripening",
+"year": "2026"
+},
+"10.1104/pp.104.057745": {
+"author": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (C.S.B., J.J.G.); United States Department of Agriculture Agricultural Research Service Plant, Soil and Nutrition Laboratory, Ithaca, New York 14853 (R.P.M., J.J.G.); Warwick Horticulture Research International, University of Warwick, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., G.B.S.); and Plant Science Division, Sch",
+"family": "Barry",
+"given": "Cornelius S."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (C.S.B., J.J.G.); United States Department of Agriculture Agricultural Research Service Plant, Soil and Nutrition Laboratory, Ithaca, New York 14853 (R.P.M., J.J.G.); Warwick Horticulture Research International, University of Warwick, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., G.B.S.); and Plant Science Division, Sch",
+"family": "McQuinn",
+"given": "Ryan P."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (C.S.B., J.J.G.); United States Department of Agriculture Agricultural Research Service Plant, Soil and Nutrition Laboratory, Ithaca, New York 14853 (R.P.M., J.J.G.); Warwick Horticulture Research International, University of Warwick, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., G.B.S.); and Plant Science Division, Sch",
+"family": "Thompson",
+"given": "Andrew J."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (C.S.B., J.J.G.); United States Department of Agriculture Agricultural Research Service Plant, Soil and Nutrition Laboratory, Ithaca, New York 14853 (R.P.M., J.J.G.); Warwick Horticulture Research International, University of Warwick, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., G.B.S.); and Plant Science Division, Sch",
+"family": "Seymour",
+"given": "Graham B."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (C.S.B., J.J.G.); United States Department of Agriculture Agricultural Research Service Plant, Soil and Nutrition Laboratory, Ithaca, New York 14853 (R.P.M., J.J.G.); Warwick Horticulture Research International, University of Warwick, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., G.B.S.); and Plant Science Division, Sch",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (C.S.B., J.J.G.); United States Department of Agriculture Agricultural Research Service Plant, Soil and Nutrition Laboratory, Ithaca, New York 14853 (R.P.M., J.J.G.); Warwick Horticulture Research International, University of Warwick, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., G.B.S.); and Plant Science Division, Sch",
+"family": "Giovannoni",
+"given": "James J."
+}
+],
+"journal": "Plant Physiology",
+"license": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model",
+"title": "Ethylene Insensitivity Conferred by the<i>Green-ripe</i>and<i>Never-ripe 2</i>Ripening Mutants of Tomato",
+"year": "2005"
+},
+"10.1104/pp.107.097477": {
+"author": [
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Saladié",
+"given": "Montserrat"
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Matas",
+"given": "Antonio J."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Isaacson",
+"given": "Tal"
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Jenks",
+"given": "Matthew A."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Goodwin",
+"given": "S. Mark"
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Niklas",
+"given": "Karl J."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Xiaolin",
+"given": "Ren"
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Labavitch",
+"given": "John M."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Shackel",
+"given": "Kenneth A."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Fernie",
+"given": "Alisdair R."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Lytovchenko",
+"given": "Anna"
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "O'Neill",
+"given": "Malcolm A."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Watkins",
+"given": "Chris B."
+},
+{
+"aff": "Department of Plant Biology (M.S., A.J.M., T.I., K.J.N., J.K.C.R.) and Department of Horticulture (C.B.W.), Cornell University, Ithaca, New York 14853; Department of Horticulture and Landscape Architecture, Purdue University, West Lafayette, Indiana 47907 (M.A.J., S.M.G.); College of Horticulture, Northwest Agricultural & Forestry University, Yangling, Shaanxi 712100, China (R.X.); Department of",
+"family": "Rose",
+"given": "Jocelyn K.C."
+}
+],
+"journal": "Plant Physiology",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "A Reevaluation of the Key Factors That Influence Tomato Fruit Softening and Integrity",
+"year": "2007"
+},
+"10.1104/pp.109.138701": {
+"author": [
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616 (D.C., B.B.-U., L.Y., J.M.L., A.B.B., A.L.T.P.); and Escuela de Biología, Instituto Tecnológico de Costa Rica, Costa Rica (B.B.-U.)",
+"family": "Cantu",
+"given": "Dario"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616 (D.C., B.B.-U., L.Y., J.M.L., A.B.B., A.L.T.P.); and Escuela de Biología, Instituto Tecnológico de Costa Rica, Costa Rica (B.B.-U.)",
+"family": "Blanco-Ulate",
+"given": "Barbara"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616 (D.C., B.B.-U., L.Y., J.M.L., A.B.B., A.L.T.P.); and Escuela de Biología, Instituto Tecnológico de Costa Rica, Costa Rica (B.B.-U.)",
+"family": "Yang",
+"given": "Liya"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616 (D.C., B.B.-U., L.Y., J.M.L., A.B.B., A.L.T.P.); and Escuela de Biología, Instituto Tecnológico de Costa Rica, Costa Rica (B.B.-U.)",
+"family": "Labavitch",
+"given": "John M."
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616 (D.C., B.B.-U., L.Y., J.M.L., A.B.B., A.L.T.P.); and Escuela de Biología, Instituto Tecnológico de Costa Rica, Costa Rica (B.B.-U.)",
+"family": "Bennett",
+"given": "Alan B."
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616 (D.C., B.B.-U., L.Y., J.M.L., A.B.B., A.L.T.P.); and Escuela de Biología, Instituto Tecnológico de Costa Rica, Costa Rica (B.B.-U.)",
+"family": "Powell",
+"given": "Ann L.T."
+}
+],
+"journal": "Plant Physiology",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Ripening-Regulated Susceptibility of Tomato Fruit to<i>Botrytis cinerea</i>Requires<i>NOR</i>But Not<i>RIN</i>or Ethylene    ",
+"year": "2009"
+},
+"10.1104/pp.112.197483": {
+"author": [
+{
+"aff": "Department of Horticulture, Michigan State University, East Lansing, Michigan 48824 (C.S.B., Q.M.)",
+"family": "Barry",
+"given": "Cornelius S."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (G.M.A., R.P.M., J.J.G.)",
+"family": "Aldridge",
+"given": "Georgina M."
+},
+{
+"aff": "Department of Genetics, Hebrew University of Jerusalem, Jerusalem 91904, Israel (G.H., J.H.); and",
+"family": "Herzog",
+"given": "Gal"
+},
+{
+"aff": "Department of Horticulture, Michigan State University, East Lansing, Michigan 48824 (C.S.B., Q.M.)",
+"family": "Ma",
+"given": "Qian"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (G.M.A., R.P.M., J.J.G.); United States Department of Agriculture, Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, New York 14853 (R.P.M., J.J.G.)",
+"family": "McQuinn",
+"given": "Ryan P."
+},
+{
+"aff": "Department of Genetics, Hebrew University of Jerusalem, Jerusalem 91904, Israel (G.H., J.H.); and",
+"family": "Hirschberg",
+"given": "Joseph"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853 (G.M.A., R.P.M., J.J.G.); United States Department of Agriculture, Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, New York 14853 (R.P.M., J.J.G.)",
+"family": "Giovannoni",
+"given": "James J."
+}
+],
+"journal": "Plant Physiology",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Altered Chloroplast Development and Delayed Fruit Ripening Caused by Mutations in a Zinc Metalloprotease at the <i>lutescent2</i> Locus of Tomato\n \n ",
+"year": "2012"
+},
+"10.1104/pp.112.212191": {
+"author": [
+{
+"aff": "Department of Plant Sciences, School of Life Sciences, University of Hyderabad, Hyderabad 500046, India",
+"family": "Kilambi",
+"given": "Himabindu Vasuki"
+},
+{
+"aff": "Department of Plant Sciences, School of Life Sciences, University of Hyderabad, Hyderabad 500046, India",
+"family": "Kumar",
+"given": "Rakesh"
+},
+{
+"aff": "Department of Plant Sciences, School of Life Sciences, University of Hyderabad, Hyderabad 500046, India",
+"family": "Sharma",
+"given": "Rameshwar"
+},
+{
+"aff": "Department of Plant Sciences, School of Life Sciences, University of Hyderabad, Hyderabad 500046, India",
+"family": "Sreelakshmi",
+"given": "Yellamaraju"
+}
+],
+"journal": "Plant Physiology",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Chromoplast-Specific Carotenoid-Associated Protein Appears to Be Important for Enhanced Accumulation of Carotenoids in<i>hp1</i>Tomato Fruits      ",
+"year": "2013"
+},
+"10.1104/pp.113.224436": {
+"author": [
+{
+"aff": "",
+"family": "Dong",
+"given": "T."
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Z."
+},
+{
+"aff": "",
+"family": "Deng",
+"given": "L."
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Y."
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "M."
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "J."
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "G."
+}
+],
+"journal": "PLANT PHYSIOLOGY",
+"license": "",
+"title": "A Tomato MADS-Box Transcription Factor, SlMADS1, Acts as a Negative Regulator of Fruit Ripening",
+"year": "2013"
+},
+"10.1104/pp.120.2.383": {
+"author": [
+{
+"aff": "Horticulture Research International, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., M.T., G.B.S.)",
+"family": "Thompson",
+"given": "Andrew J."
+},
+{
+"aff": "Horticulture Research International, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., M.T., G.B.S.)",
+"family": "Tor",
+"given": "Mahmut"
+},
+{
+"aff": "Plant Science Division, School of Biological Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, United Kingdom (C.S.B., D.G.)",
+"family": "Barry",
+"given": "Cornelius S."
+},
+{
+"aff": "Department of Horticultural Sciences, Texas A&M University, College Station, Texas 77843–2133 (J.V., J.J.G.)",
+"family": "Vrebalov",
+"given": "Julia"
+},
+{
+"aff": "Centre for Plant Biochemistry and Biotechnology, University of Leeds, Leeds LS12 9JT, United Kingdom (C.O.)",
+"family": "Orfila",
+"given": "Caroline"
+},
+{
+"aff": "Chemistry Department, University of Glasgow, Glasgow G12 8QQ, Scotland, United Kingdom (M.C.J.)",
+"family": "Jarvis",
+"given": "Michael C."
+},
+{
+"aff": "Department of Horticultural Sciences, Texas A&M University, College Station, Texas 77843–2133 (J.V., J.J.G.)",
+"family": "Giovannoni",
+"given": "James J."
+},
+{
+"aff": "Plant Science Division, School of Biological Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, United Kingdom (C.S.B., D.G.)",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Horticulture Research International, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., M.T., G.B.S.)",
+"family": "Seymour",
+"given": "Graham B."
+}
+],
+"journal": "Plant Physiology",
+"license": "https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model",
+"title": "Molecular and Genetic Characterization of a Novel Pleiotropic Tomato-Ripening Mutant1",
+"year": "1999"
+},
+"10.1104/pp.16.01269": {
+"author": [
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.);",
+"family": "Qin",
+"given": "Guozheng"
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "Zhu"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "",
+"family": "Cai",
+"given": "Jianghua"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Yong"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Li"
+},
+{
+"aff": "",
+"family": "Tian",
+"given": "Shiping"
+}
+],
+"journal": "Plant Physiology",
+"license": "http://aspb.org/publications/aspb-journals/open-articles",
+"title": "A Tomato Vacuolar Invertase Inhibitor Mediates Sucrose Metabolism and Influences Fruit Ripening",
+"year": "2016"
+},
+"10.1104/pp.17.01449": {
+"author": [
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China; Hubei Provincial Research Center of Engineering Technology for Utilization of Botanical Functional Ingredients, Hubei Engineering University, Xiaogan 432000, People’s Republic of China",
+"family": "Li",
+"given": "Shan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Xu",
+"given": "Huijinlan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Ju",
+"given": "Zheng"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Cao",
+"given": "Dongyan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Zhu",
+"given": "Hongliang"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Fu",
+"given": "Daqi"
+},
+{
+"aff": "Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Zijingang Campus, Hangzhou 310058, People’s Republic of China; Division of Plant and Crop Sciences, School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, United Kingdom",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Beijing 100093, People’s Republic of China",
+"family": "Qin",
+"given": "Guozheng"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People’s Republic of China",
+"family": "Zhu",
+"given": "Benzhong"
+}
+],
+"journal": "Plant Physiology",
+"license": "http://aspb.org/publications/aspb-journals/open-articles",
+"title": "The\n                    <i>RIN-MC</i>\n                    Fusion of MADS-Box Transcription Factors Has Transcriptional Activity and Modulates Expression of Many Ripening Genes",
+"year": "2017"
+},
+"10.1105/tpc.010069": {
+"author": [
+{
+"aff": "School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, United Kingdom",
+"family": "Lu",
+"given": "Chungui"
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, United Kingdom",
+"family": "Zainal",
+"given": "Zamri"
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, United Kingdom",
+"family": "Tucker",
+"given": "Gregory A."
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, United Kingdom",
+"family": "Lycett",
+"given": "Grantley W."
+}
+],
+"journal": "The Plant Cell",
+"license": "http://aspb.org/publications/aspb-journals/open-articles",
+"title": "Developmental Abnormalities and Reduced Fruit Softening in Tomato Plants Expressing an Antisense Rab11 GTPase Gene",
+"year": "2001"
+},
+"10.1105/tpc.109.066936": {
+"author": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York 14853",
+"family": "Vrebalov",
+"given": "Julia"
+},
+{
+"aff": "Department of Molecular, Cellular, and Developmental Biology, Yale University, New Haven, Connecticut 06520-8104",
+"family": "Pan",
+"given": "Irvin L."
+},
+{
+"aff": "Department of Plant Biology, Cornell University, Ithaca, New York 14853",
+"family": "Arroyo",
+"given": "Antonio Javier Matas"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York 14853; U.S. Department of Agriculture–Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, New York 14853",
+"family": "McQuinn",
+"given": "Ryan"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York 14853",
+"family": "Chung",
+"given": "MiYoung"
+},
+{
+"aff": "Division of Plant Sciences, University of Nottingham, Sutton Bonnington, Loughborough, Leics LE12 5RD, United Kingdom",
+"family": "Poole",
+"given": "Mervin"
+},
+{
+"aff": "Department of Plant Biology, Cornell University, Ithaca, New York 14853",
+"family": "Rose",
+"given": "Jocelyn"
+},
+{
+"aff": "Division of Plant Sciences, University of Nottingham, Sutton Bonnington, Loughborough, Leics LE12 5RD, United Kingdom",
+"family": "Seymour",
+"given": "Graham"
+},
+{
+"aff": "Consiglio Nationale delle Ricerche-Instituto Di Genetica Vegetale, 80055 Portici (Naples), Italy",
+"family": "Grandillo",
+"given": "Silvana"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York 14853; U.S. Department of Agriculture–Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, New York 14853",
+"family": "Giovannoni",
+"given": "James"
+},
+{
+"aff": "Department of Molecular, Cellular, and Developmental Biology, Yale University, New Haven, Connecticut 06520-8104; Department of Ecology and Evolutionary Biology, Yale University, New Haven, Connecticut 06520-8104",
+"family": "Irish",
+"given": "Vivian F."
+}
+],
+"journal": "The Plant Cell",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Fleshy Fruit Expansion and Ripening Are Regulated by the Tomato\n                    <i>SHATTERPROOF</i>\n                    Gene\n                    <i>TAGL1</i>\n                     \n ",
+"year": "2009"
+},
+"10.1111/j.1365-313x.2007.03170.x": {
+"author": [
+{
+"aff": "",
+"family": "Kevany",
+"given": "Brian M."
+},
+{
+"aff": "",
+"family": "Tieman",
+"given": "Denise M."
+},
+{
+"aff": "",
+"family": "Taylor",
+"given": "Mark G."
+},
+{
+"aff": "",
+"family": "Cin",
+"given": "Valeriano Dal"
+},
+{
+"aff": "",
+"family": "Klee",
+"given": "Harry J."
+}
+],
+"journal": "The Plant Journal",
+"license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+"title": "Ethylene receptor degradation controls the timing of ripening in tomato fruit",
+"year": "2007"
+},
+"10.1111/jfpp.12883": {
+"author": [
+{
+"aff": "College of Food Science and Biotechnology; Tianjin Agricultural University; No. 22 Jinjing Road Tianjin 300384 China",
+"family": "Li",
+"given": "Ling"
+},
+{
+"aff": "College of Food Science and Biotechnology; Tianjin Agricultural University; No. 22 Jinjing Road Tianjin 300384 China",
+"family": "Guo",
+"given": "Mei"
+},
+{
+"aff": "Institute of Microbiology Chinese Academy of Sciences; No. 1 Beichen West Road Chaoyang District Beijing 100101 China",
+"family": "Wang",
+"given": "Xiaoguang"
+},
+{
+"aff": "School of Agricultural Engineering and Food Science; Shandong University of Technology; No. 266 Xincun West Road Zibo 255049 China",
+"family": "Zhang",
+"given": "Xinhua"
+},
+{
+"aff": "College of Food Science and Biotechnology; Tianjin Agricultural University; No. 22 Jinjing Road Tianjin 300384 China",
+"family": "Liu",
+"given": "Tieling"
+}
+],
+"journal": "Journal of Food Processing and Preservation",
+"license": "http://doi.wiley.com/10.1002/tdm_license_1; http://onlinelibrary.wiley.com/termsAndConditions",
+"title": "Effects and Mechanism of 1-Methylcyclopropene and Ethephon on Softening in Ailsa Craig Tomato Fruit",
+"year": "2016"
+},
+"10.1111/nph.16362": {
+"author": [
+{
+"aff": "College of Agriculture &amp; Biotechnology Zhejiang University Zijingang Campus Hangzhou 310058 China; Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology Zhejiang University Zijingang Campus Hangzhou 310058 China",
+"family": "Li",
+"given": "Shan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering China Agricultural University Beijing 100083 China",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "GBF Laboratory University of Toulouse INRA Castanet‐Tolosan 31320 France",
+"family": "Pirrello",
+"given": "Julien"
+},
+{
+"aff": "College of Agriculture &amp; Biotechnology Zhejiang University Zijingang Campus Hangzhou 310058 China",
+"family": "Xu",
+"given": "Changjie"
+},
+{
+"aff": "College of Agriculture &amp; Biotechnology Zhejiang University Zijingang Campus Hangzhou 310058 China",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "GBF Laboratory University of Toulouse INRA Castanet‐Tolosan 31320 France",
+"family": "Bouzayen",
+"given": "Mondher"
+},
+{
+"aff": "College of Agriculture &amp; Biotechnology Zhejiang University Zijingang Campus Hangzhou 310058 China",
+"family": "Chen",
+"given": "Kunsong"
+},
+{
+"aff": "Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology Zhejiang University Zijingang Campus Hangzhou 310058 China; Plant and Crop Sciences Division School of Biosciences University of Nottingham Sutton Bonington Campus Loughborough LE12 5RD UK",
+"family": "Grierson",
+"given": "Donald"
+}
+],
+"journal": "New Phytologist",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "Roles of RIN and ethylene in tomato fruit ripening and ripening‐associated traits",
+"year": "2019"
+},
+"10.1111/pbi.13377": {
+"author": [
+{
+"aff": "Department of Plant Biology Cornell University Ithaca NY USA; Boyce Thompson Institute for Plant Research Cornell University Ithaca NY USA",
+"family": "McQuinn",
+"given": "Ryan P."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research Cornell University Ithaca NY USA",
+"family": "Gapper",
+"given": "Nigel E."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research Cornell University Ithaca NY USA",
+"family": "Gray",
+"given": "Amanda G."
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research Cornell University Ithaca NY USA",
+"family": "Zhong",
+"given": "Silin"
+},
+{
+"aff": "Max‐Planck‐Institut fur Molekulare Pflanzenphysiologie Potsdam‐Golm Germany",
+"family": "Tohge",
+"given": "Takayuki"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research Cornell University Ithaca NY USA",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Max‐Planck‐Institut fur Molekulare Pflanzenphysiologie Potsdam‐Golm Germany",
+"family": "Fernie",
+"given": "Alisdair R."
+},
+{
+"aff": "Department of Plant Biology Cornell University Ithaca NY USA; Boyce Thompson Institute for Plant Research Cornell University Ithaca NY USA; Robert W. Holley Center for Agriculture and Health USDA‐ARS Cornell University Ithaca NY USA",
+"family": "Giovannoni",
+"given": "James J."
+}
+],
+"journal": "Plant Biotechnology Journal",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "Manipulation of ZDS in tomato exposes carotenoid‐ and ABA‐specific effects on fruit development and ripening",
+"year": "2020"
+},
+"10.1111/pbi.14548": {
+"author": [
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Xu",
+"given": "Dawei"
+},
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Lin",
+"given": "Li"
+},
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Liu",
+"given": "Xiaorui"
+},
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Wangzha",
+"given": "MeLongying"
+},
+{
+"aff": "Institute of Biology/Plant Physiology Humboldt‐Universität zu Berlin  Berlin Germany",
+"family": "Pang",
+"given": "Xiaoqing"
+},
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Feng",
+"given": "Liping"
+},
+{
+"aff": "Key Laboratory of Systems Biomedicine (Ministry of Education), Shanghai Center for Systems Biomedicine Shanghai Jiao Tong University  Shanghai China",
+"family": "Wan",
+"given": "Bingbing"
+},
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Wu",
+"given": "Guo‐Zhang"
+},
+{
+"aff": "Department of Horticulture Zhejiang University  Hangzhou China; Hainan Institute Zhejiang University, Yazhou Bay Science and Technology City  Sanya China",
+"family": "Yu",
+"given": "Jingquan"
+},
+{
+"aff": "Department of Molecular Biology University of Geneva  Geneva Switzerland; Department of Plant Biology University of Geneva  Geneva Switzerland",
+"family": "Rochaix",
+"given": "Jean‐David"
+},
+{
+"aff": "Institute of Biology/Plant Physiology Humboldt‐Universität zu Berlin  Berlin Germany",
+"family": "Grimm",
+"given": "Bernhard"
+},
+{
+"aff": "School of Agriculture and Biology Shanghai Jiao Tong University  Shanghai China",
+"family": "Yin",
+"given": "Ruohe"
+}
+],
+"journal": "Plant Biotechnology Journal",
+"license": "http://creativecommons.org/licenses/by-nc/4.0/",
+"title": "Characterization of a tomato <i>chlh</i> mis‐sense mutant reveals a new function of <scp>ChlH</scp> in fruit ripening",
+"year": "2024"
+},
+"10.1186/s12870-015-0634-y": {
+"author": [
+{
+"aff": "",
+"family": "Ma",
+"given": "Yingxuan"
+},
+{
+"aff": "",
+"family": "Zhou",
+"given": "Leilei"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Zhichao"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Jianting"
+},
+{
+"aff": "",
+"family": "Qu",
+"given": "Guiqin"
+}
+],
+"journal": "BMC Plant Biology",
+"license": "",
+"title": "Oligogalacturonic acids promote tomato fruit ripening through the regulation of 1-aminocyclopropane-1-carboxylic acid synthesis at the transcriptional and post-translational levels",
+"year": "2016"
+},
+"10.1186/s12870-016-0746-z": {
+"author": [
+{
+"aff": "",
+"family": "El-Sharkawy",
+"given": "I."
+},
+{
+"aff": "",
+"family": "Sherif",
+"given": "S."
+},
+{
+"aff": "",
+"family": "El Kayal",
+"given": "W."
+},
+{
+"aff": "",
+"family": "Jones",
+"given": "B."
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Z."
+},
+{
+"aff": "",
+"family": "Sullivan",
+"given": "A. J."
+},
+{
+"aff": "",
+"family": "Jayasankar",
+"given": "Subramanian"
+}
+],
+"journal": "BMC Plant Biology",
+"license": "",
+"title": "Overexpression of plum auxin receptor PslTIR1 in tomato alters plant growth, fruit development and fruit shelf-life characteristics",
+"year": "2016"
+},
+"10.1186/s12870-020-02489-y": {
+"author": [
+{
+"aff": "",
+"family": "Chung",
+"given": "Mi-Young"
+},
+{
+"aff": "",
+"family": "Nath",
+"given": "Ujjal Kumar"
+},
+{
+"aff": "",
+"family": "Vrebalov",
+"given": "Julia"
+},
+{
+"aff": "",
+"family": "Gapper",
+"given": "Nigel"
+},
+{
+"aff": "",
+"family": "Lee",
+"given": "Je Min"
+},
+{
+"aff": "",
+"family": "Lee",
+"given": "Do-Jin"
+},
+{
+"aff": "",
+"family": "Kim",
+"given": "Chang Kil"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James"
+}
+],
+"journal": "BMC Plant Biology",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "Ectopic expression of miRNA172 in tomato (Solanum lycopersicum) reveals novel function in fruit development through regulation of an AP2 transcription factor",
+"year": "2020"
+},
+"10.1186/s13059-017-1178-2": {
+"author": [
+{
+"aff": "",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "",
+"family": "Cai",
+"given": "Jianghua"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Peiwen"
+},
+{
+"aff": "",
+"family": "Tian",
+"given": "Shiping"
+},
+{
+"aff": "",
+"family": "Qin",
+"given": "Guozheng"
+}
+],
+"journal": "Genome Biology",
+"license": "",
+"title": "Post-transcriptional regulation of fruit ripening and disease resistance in tomato by the vacuolar protease SlVPE3",
+"year": "2017"
+},
+"10.1186/s43897-021-00011-y": {
+"author": [
+{
+"aff": "",
+"family": "Wang",
+"given": "Yuying"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Peiwen"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "",
+"family": "Kong",
+"given": "Lingxi"
+},
+{
+"aff": "",
+"family": "Tian",
+"given": "Shiping"
+},
+{
+"aff": "",
+"family": "Qin",
+"given": "Guozheng"
+}
+],
+"journal": "Molecular Horticulture",
+"license": "https://creativecommons.org/licenses/by/4.0",
+"title": "Genome-wide binding analysis of the tomato transcription factor SlDof1 reveals its regulatory impacts on fruit ripening",
+"year": "2021"
+},
+"10.1371/journal.pone.0095559": {
+"author": [
+{
+"aff": "",
+"family": "Dong",
+"given": "Tingting"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "",
+"family": "Tian",
+"given": "Shibing"
+},
+{
+"aff": "",
+"family": "Xie",
+"given": "Qiaoli"
+},
+{
+"aff": "",
+"family": "Yin",
+"given": "Wencheng"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Yanjie"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"journal": "PLoS ONE",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "A Non-Climacteric Fruit Gene CaMADS-RIN Regulates Fruit Ripening and Ethylene Biosynthesis in Climacteric Fruit",
+"year": "2014"
+},
+"10.1371/journal.pone.0249575": {
+"author": [
+{
+"aff": "",
+"family": "Ito",
+"given": "Yasuhiro"
+},
+{
+"aff": "",
+"family": "Nakamura",
+"given": "Nobutaka"
+},
+{
+"aff": "",
+"family": "Kotake-Nara",
+"given": "Eiichi"
+}
+],
+"journal": "PLOS ONE",
+"license": "http://creativecommons.org/licenses/by/4.0/",
+"title": "Semi-dominant effects of a novel ripening inhibitor (rin) locus allele on tomato fruit ripening",
+"year": "2021"
+},
+"10.3389/fpls.2016.01714": {
+"author": [
+{
+"aff": "",
+"family": "Bodanapu",
+"given": "Reddaiah"
+},
+{
+"aff": "",
+"family": "Gupta",
+"given": "Suresh K."
+},
+{
+"aff": "",
+"family": "Basha",
+"given": "Pinjari O."
+},
+{
+"aff": "",
+"family": "Sakthivel",
+"given": "Kannabiran"
+},
+{
+"aff": "",
+"family": "Sadhana",
+"given": ""
+},
+{
+"aff": "",
+"family": "Sreelakshmi",
+"given": "Yellamaraju"
+},
+{
+"aff": "",
+"family": "Sharma",
+"given": "Rameshwar"
+}
+],
+"journal": "Frontiers in Plant Science",
+"license": "",
+"title": "Nitric Oxide Overproduction in Tomato shr Mutant Shifts Metabolic Profiles and Suppresses Fruit Growth and Ripening",
+"year": "2016"
+},
+"10.3389/fpls.2018.00938": {
+"author": [
+{
+"aff": "",
+"family": "Yin",
+"given": "Wencheng"
+},
+{
+"aff": "",
+"family": "Yu",
+"given": "Xiaohui"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "",
+"family": "Tang",
+"given": "Boyan"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Yunshu"
+},
+{
+"aff": "",
+"family": "Liao",
+"given": "Changguang"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Yanjie"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"journal": "Frontiers in Plant Science",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Suppression of SlMBP15 Inhibits Plant Vegetative Growth and Delays Fruit Ripening in Tomato",
+"year": "2018"
+},
+"10.3389/fpls.2021.647035": {
+"author": [
+{
+"aff": "",
+"family": "Adaskaveg",
+"given": "Jaclyn A."
+},
+{
+"aff": "",
+"family": "Silva",
+"given": "Christian J."
+},
+{
+"aff": "",
+"family": "Huang",
+"given": "Peng"
+},
+{
+"aff": "",
+"family": "Blanco-Ulate",
+"given": "Barbara"
+}
+],
+"journal": "Frontiers in Plant Science",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Single and Double Mutations in Tomato Ripening Transcription Factors Have Distinct Effects on Fruit Development and Quality Traits",
+"year": "2021"
+},
+"10.3390/agronomy10111669": {
+"author": [
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Gamrasni",
+"given": "Dan"
+},
+{
+"aff": "Weizmann Institute of Science, Rehovot 761000, Israel",
+"family": "Feldmesser",
+"given": "Ester"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel",
+"family": "Ben-Arie",
+"given": "Ruth"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Raz",
+"given": "Amir"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Tabatznik Asiag",
+"given": "Amit"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Glikman",
+"given": "Michal"
+},
+{
+"aff": "Weizmann Institute of Science, Rehovot 761000, Israel",
+"family": "Aharoni",
+"given": "Asaph"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Goldway",
+"given": "Martin"
+}
+],
+"journal": "Agronomy",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Gene Expression in 1-Methylcyclopropene (1-MCP) Treated Tomatoes during Pre-Climacteric Ripening Suggests Shared Regulation of Methionine Biosynthesis, Ethylene Production and Respiration",
+"year": "2020"
+},
+"10.3390/ijms231810788": {
+"author": [
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan",
+"family": "Chen",
+"given": "Haoting"
+},
+{
+"aff": "Department of Horticulture, Zhejiang University, Hangzhou 310058, China",
+"family": "Bai",
+"given": "Songling"
+},
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan; RIKEN Center for Sustainable Resource Science, Yokohama 230-0045, Kanagawa, Japan; Tsukuba Plant Innovation Research Center, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan",
+"family": "Kusano",
+"given": "Miyako"
+},
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan; Tsukuba Plant Innovation Research Center, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan",
+"family": "Ezura",
+"given": "Hiroshi"
+},
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan; Tsukuba Plant Innovation Research Center, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan",
+"family": "Wang",
+"given": "Ning"
+}
+],
+"journal": "International Journal of Molecular Sciences",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"title": "Increased ACS Enzyme Dosage Causes Initiation of Climacteric Ethylene Production in Tomato",
+"year": "2022"
+}
+}

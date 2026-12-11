@@ -14,6 +14,28 @@ protocol can be frozen before anyone sees a value. The search produces metadata 
 
 ## 1. Exposure rules (hard)
 
+### 1.0 Stricter rules from the coordinator (2026-12-11, after an independent review of test-B v4)
+
+Added on 2026-12-11 **before any search was run** (the protocol was first committed as 55742bb; this amendment is
+logged in `results/ailsa_craig_testB_search/search_deviations.md`). They override anything below that is looser:
+
+1. **"Seen" also covers qualitative descriptions of the control curve**: peak day, fold change, timing or shape
+   words in an abstract, Results or legend. **Any exposure excludes that lab, whatever was seen.** Each exposure is
+   logged with its date in `exposure_log.md`.
+2. **A script cuts out the Methods section before any agent or model reads it.** Agents (and this session) see
+   only that extracted Methods text. Nobody opens whole pages or PDFs in an agent context. Figure legends are
+   therefore **not** read in the design screen (the earlier plan to read captions for the time axis is withdrawn);
+   design facts not stated in Methods are recorded as "unclear".
+3. **Nobody reads or `head`s files in `data/experimental/ailsa_craig/reviews/` or `digitised/`**: their first lines
+   hold digitised values. DOIs and titles are taken from them by a script that prints only IDs
+   (`model/ailsa_craig/testB_search/known_inventory.py`).
+4. Already exposed (full list in section 2.1): HU23 (its Dryad data), YOK09 and its supplement YOK09S, LIS18,
+   LIL17 (its review holds an ethylene value; excluded). MUR93 stays admissible (no value or curve wording in its
+   review).
+5. This section states these rules exactly; the rules below apply in addition.
+
+### 1.1 Rules for this search
+
 A locked test is credible only if its values stay unseen until scoring. Therefore, for every paper found here:
 
 1. No session prints, records or summarises any ethylene value, peak day, peak height, curve shape, treatment
@@ -25,21 +47,21 @@ A locked test is credible only if its values stay unseen until scoring. Therefor
    yes/no flags only.
 4. The record screen may hold an abstract in memory only, to set one yes/no flag (cultivar named); the abstract is
    never printed or saved.
-5. The manual design screen reads **only the Methods section**, extracted by heading from the JATS XML (or the
-   publisher's HTML). The extractor first checks that the section heading is a Methods heading (for example
+5. The manual design screen reads **only the Methods section**, cut out by a script from the JATS XML (or the
+   publisher's HTML) before this session reads anything. The extractor first checks that the section heading is a Methods heading (for example
    "Materials and methods", "Methods", "Experimental procedures") and that it does not contain "Result" or
    "Discussion"; otherwise it prints nothing. It prints Methods sentences that name design keywords (fruit,
    cultivar, harvest, detach, storage, temperature, ethylene assay, enclosure, time), and it **drops any sentence
    with outcome wording** (higher, lower, increase, decrease, reduce, delay, peak, significant, than, compared,
-   similar, differ, enhance, inhibit, suppress, accelerate, promote, maximum, climacteric rise). Figure captions are
-   used only for: which fruit, detached or not, time axis, number of points; captions are filtered the same way
-   and only caption sentences naming ethylene and a time/stage/detachment term are printed.
+   similar, differ, enhance, inhibit, suppress, accelerate, promote, maximum, climacteric rise). Figure captions
+   are not read (rule 1.0.2).
 6. Only design facts are written to files: lab and institute of measurement, PI, detached yes/no, untreated
    wild-type Ailsa Craig arm yes/no, enclosure/sealing, storage temperature, time origin, number of time points,
    units, open access, licence. Never a raw paragraph.
 7. If any value, curve description or Results sentence is seen by accident, the screen of that paper stops, the
-   incident is written to `results/ailsa_craig_testB_search/exposure_log.md` (paper, kind of thing seen, never its
-   content) and the paper is marked **exposed** in `candidates.csv`. An exposed paper cannot enter test B.
+   incident is written to `results/ailsa_craig_testB_search/exposure_log.md` (date, paper, kind of thing seen,
+   never its content) and the paper is marked **exposed** in `candidates.csv`. An exposed paper cannot enter test
+   B, and (rule 1.0.1) neither can any other paper in its lab cluster under either cluster rule.
 8. Downloads or temporary files, if any are needed, go only to
    `D:\Connor's_Drive\Codex_Editing_downloads\ailsa-craig-testB\` (never C: temp, never the repository). No PDF is
    downloaded into the repository.
@@ -52,7 +74,40 @@ Before the search, every paper already in the project is listed as **already inv
 the headers of `data/experimental/ailsa_craig/reviews/*.md`, and `data/experimental/ailsa_craig/duplicates.csv`
 (dataset IDs, mapped to their papers). Records matching one of these by DOI, or by normalised title + year when no
 DOI is present, are marked "already inventoried" and are not screened. They still take part in the cluster rule
-(section 7), so a new paper from a lab the project already knows is labelled as such.
+(section 7), so a new paper from a lab the project already knows is labelled as such; under rule 1.0.1 such a lab
+is excluded from test B.
+
+### 2.1 Exposed and cleared list (fixed before the search)
+
+**Cleared (admissible):** MUR93 doi:10.1016/0925-5214(93)90035-2.
+
+**Exposed (values digitised or seen, or named by the coordinator):** ADA21 10.3389/fpls.2021.647035;
+BAR05 10.1104/pp.104.057745; BAR12 10.1104/pp.112.197483; BOD16 10.3389/fpls.2016.01714;
+CAN09 10.1104/pp.109.138701; CHH22 10.3390/ijms231810788; CHU20 10.1186/s12870-020-02489-y;
+CHY24 10.1093/hr/uhae199; CHY25 10.1073/pnas.2405894122; CIG22 10.1093/hr/uhab042;
+DON13 10.1104/pp.113.224436; DON14 10.1371/journal.pone.0095559; ELS16 10.1186/s12870-016-0746-z;
+GAM20 10.3390/agronomy10111669; GAO18 10.1038/s41438-018-0111-5; GAO20 10.1093/jxb/eraa131;
+GAR24 10.1038/s41598-024-71792-7; GUO17 10.1038/s41598-017-08512-x; HU20 10.1038/s41438-020-00383-0;
+HU23 10.1093/jxb/erad300 (Dryad data); ITO21 10.1371/journal.pone.0249575; KEV07 10.1111/j.1365-313x.2007.03170.x
+(cautious: review file exists, not digitised, content not checked); KIL13 10.1104/pp.112.212191;
+KIL17 10.1093/jxb/erx288; LI20 10.1111/nph.16362; LIL17 10.1111/jfpp.12883; LIS18 10.1104/pp.17.01449;
+LIU16 10.1038/srep31806; LU01 10.1105/tpc.010069; LUE10 (no DOI; Luengwilai & Beckles 2010, J Stored Prod
+Postharvest Res 1:1-8); MA16 10.1186/s12870-015-0634-y; MCQ20 10.1111/pbi.13377; NIU25 10.1073/pnas.2422798122;
+QIN16 10.1104/pp.16.01269; SAL07 10.1104/pp.107.097477; SHI18 10.1038/s41467-017-02782-9;
+THO99 10.1104/pp.120.2.383; VRE09 10.1105/tpc.109.066936; WAN14 10.1093/jxb/eru137;
+WAN17 10.1186/s13059-017-1178-2; WAN19 10.1038/s41438-018-0093-3; WAN21A 10.1038/s41438-021-00523-0;
+WAN21B 10.1186/s43897-021-00011-y; WU26 10.1093/plcell/koag144; XIE14 10.1038/srep04367; XU25 10.1111/pbi.14548;
+YIN18 10.3389/fpls.2018.00938; YOK09 and YOK09S 10.1093/jxb/erp185; ZHA18 10.1038/s41598-018-21672-8;
+ZHA18B 10.1093/jxb/ery116; ZHO24 10.1093/hr/uhae234.
+
+**Prior contact (not inventoried, treated as exposed, cautious):** doi:10.1111/tpj.70043 (Li et al. 2025), listed
+in the `New_Source_Leads` sheet of the old workbook `data/experimental/Ethylene_Integrated_536_With_Hue.xlsx`. Its
+lab (Fu/Luo, China Agricultural University) is already exposed through GAO18, GAO20 and LIS18. (The other Ailsa
+Craig leads in that sheet resolve to already-inventoried papers: YOK09, LU01, LIU16, GUO17, ZHA18.)
+
+Every new paper found by the search also gets a presence check: its DOI and title are searched (file names only
+printed) in `data/`, `docs/`, `reports/`, `research_notes/` and `results/` (excluding this search's own outputs);
+a hit marks it "prior contact" and it is treated as exposed unless a check that reads no value clears it.
 
 ## 3. Sources and strings
 
