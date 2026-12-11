@@ -1,0 +1,41 @@
+{
+ "design": "real development design, prior centre, truth Ea 59, sigma 0.15, 4 starts, 12 reps per s",
+ "summary": {
+  "0.0": {
+   "n": 12,
+   "failures": 0,
+   "errors": 0,
+   "median_ea": 60.32802714085474,
+   "median_ratio": 1.0225089345907583,
+   "sd_ea": 3.4728786815025585,
+   "rmse": 3.34687347300662,
+   "coverage": 11,
+   "median_width": 11.455346411172936,
+   "median_sigma_hat": 0.14691881280157942
+  },
+  "0.1": {
+   "n": 12,
+   "failures": 0,
+   "errors": 0,
+   "median_ea": 58.81058883637138,
+   "median_ratio": 0.9967896412944302,
+   "sd_ea": 19.017283065509545,
+   "rmse": 18.31119373362816,
+   "coverage": 4,
+   "median_width": 13.824749813118558,
+   "median_sigma_hat": 0.17412870742437841
+  },
+  "0.2": {
+   "n": 12,
+   "failures": 0,
+   "errors": 0,
+   "median_ea": 58.13798413470712,
+   "median_ratio": 0.9853895616052054,
+   "sd_ea": 25.24309993626318,
+   "rmse": 24.793416703981737,
+   "coverage": 5,
+   "median_width": 18.732951749161735,
+   "median_sigma_hat": 0.22413788365556747
+  }
+ }
+}

@@ -47,7 +47,8 @@ Files: `results/evaluation/design_identifiability.json`, `fisher_eigen.json`, `f
 **Caveat (literature, report section 1):** the Fisher SD counts only point-to-point noise inside a trace. If whole
 fruit run fast or slow (between-fruit timing spread of 10-20 %), the realistic Ea SD over a 15-25 C span is
 about 101 kJ/mol x sigma(log rate), so 10-20 kJ/mol. The frozen recovery simulator has the same blind spot.
-Exploratory test: section 5b (PENDING).
+Exploratory test: section 5b. A 10 % between-series timing spread raises the Ea SD from 3.5 to 19 kJ/mol, so
+the Fisher SD is far too optimistic if real lots vary.
 
 ## 3. Prior predictive checks (4000 draws from the frozen priors)
 
@@ -102,11 +103,32 @@ Same design and truth (Ea 59) as 5a. Each series' clock is additionally stretche
 noise is added. This mimics fruit lots that ripen faster or slower, which the frozen simulator and the Fisher SD
 both ignore. Script `evaluation/eval_timing_noise.py` (resumable); rows in `results/evaluation/timing_noise_recovery.jsonl`.
 
-| s (log time-scale SD) | n | Converged | Median Ea | SD of estimates | Coverage | Median width |
-|---|---|---|---|---|---|---|
-| 0 (control) | 12 | 12 | 60.3 | 3.5 | 11/12 | 11.5 |
-| 0.1 | PENDING (rerun; the first run died with "paging file too small" after 1 row) | | | | | |
-| 0.2 | PENDING | | | | | |
+| s (log time-scale SD) | n | Converged | Median Ea | SD of estimates | Coverage | Median width | Median fitted sigma |
+|---|---|---|---|---|---|---|---|
+| 0 (control) | 12 | 12 | 60.3 | 3.5 | 11/12 | 11.5 | 0.147 |
+| 0.1 | 12 | 12 | 58.8 | **19.0** | **4/12** | 13.8 | 0.174 |
+| 0.2 | 12 | 12 | 58.1 | **25.2** | **5/12** | 18.7 | 0.224 |
+
+(The true sigma is 0.15. Summary in `results/evaluation/timing_noise_recovery_summary.json`.)
+
+**What it means.** This is the most serious weakness found so far.
+- **Precision collapses; bias does not.** With a 10 % between-series timing spread, the median estimate stays on
+  target (58.8). But individual estimates range from 30 to 90 kJ/mol, and the SD rises from 3.5 to 19.
+- **The intervals do not notice.** Profile widths grow only from 11.5 to 13.8, so coverage falls from 11/12 to
+  4/12. A real-data interval would look precise while being wrong most of the time, if real fruit lots vary this
+  much.
+- **The fit residuals do not flag it either.** Fitted sigma rises only from 0.147 to 0.174. The model absorbs a lot's
+  timing shift into Ea, which is exactly what one would expect when Ea rests on one series (section 2).
+- **It is worse than plain Arrhenius arithmetic predicts.** A 10 % timing shift between 15 C and 25 C converts to
+  about 7 kJ/mol of Ea (R ln 1.1 / (1/288.15 - 1/298.15) = 6.8). The observed SD is about 3x that. The likely cause
+  is the threshold: timing near f* is very sensitive to the gap, so small timing errors move the fitted gap and Ea
+  together. This is a hypothesis, not yet tested.
+- **Unknown input.** Whether 10 % is realistic for Momotaro lots is not known from the development data. Each
+  temperature has only one lot (A3) or one experiment (A1), so between-lot spread cannot be estimated from them.
+- **Consequence for the frozen protocol.** Criterion 4 (section 5a) simulates no timing noise, so passing it does not
+  mean real-data intervals are trustworthy. The frozen protocol stands as written. The fix belongs in a labelled
+  sensitivity analysis after the gate (section 9): per-series random time-scales with a stated prior SD, or interval
+  inflation calibrated by this kind of simulation.
 
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
@@ -201,8 +223,11 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 4. **Laplace is overconfident** (1.5-3x) where it works and meaningless at kinks. The MCMC test (6b) shows that
    the posterior can also sit far from the likelihood optimum: median about 80 against a mode at 63, with mass
    leaking onto the high-Ea ridge. A plain ensemble sampler does not converge there.
-5. **Precision is overstated** by both the Fisher analysis and the frozen recovery simulator, which ignore
-   between-fruit timing variability (testing in 5b).
+5. **Precision is badly overstated if fruit lots vary in timing** (section 5b; arguably the most serious item for
+   the real run). The Fisher analysis and the frozen recovery simulator both ignore between-lot timing spread. A 10 %
+   spread raises the Ea SD from 3.5 to 19 kJ/mol and drops interval coverage to 4/12, while the fit residuals barely
+   change. Real-data Ea intervals should be read as lower bounds on the uncertainty until a timing random effect is
+   tested.
 6. **The comparator is fragile** in two folds (2-series fit; time extrapolation), which makes those folds weak
    tests of the model.
 7. **Statistical power is tiny by design:** 3 LOTO folds cannot give a sign-test p below 0.125 even if the model
@@ -218,7 +243,8 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 | Solver tolerance check | done | added check |
 | Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
 | Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
-| Timing-noise recovery | control done (s = 0); s = 0.1, 0.2 rerunning after a memory crash | exploratory; never replaces criterion 4 |
+| Timing-noise recovery | done: s = 0.1 gives Ea SD 19 (vs 3.5) and coverage 4/12 | exploratory; never replaces criterion 4 |
+| Per-series random time-scale (or simulation-calibrated interval inflation) | proposed | labelled sensitivity after the gate; prior SD for the time-scale to be fixed before any real score |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |

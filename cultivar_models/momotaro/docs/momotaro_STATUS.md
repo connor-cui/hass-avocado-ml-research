@@ -42,8 +42,9 @@ Synthetic dry run only (made-up data with true Ea 70 kJ/mol on the development d
 - Done 12-11 (synthetic only): recovery at the real design (bias within 7 %, 1/36 failures, coverage 31/36);
   160-start study (the frozen 8 starts found the best basin in 6/6 datasets; no deviation needed); 3000-step MCMC
   test (not converged, split R-hat 1.55: posterior slides onto the flat high-Ea ridge; profiles stay the method).
-- Running: timing-noise recovery, s = 0.1 and 0.2 (resumable script, 4 workers; the first run died with "paging
-  file too small" after the control rows). Run one study at a time; other sessions use about 19 Python processes.
+- Timing-noise recovery done 12-11: a 10 % between-series timing spread raises the Ea SD from 3.5 to 19 kJ/mol
+  and drops coverage to 4/12, with residuals barely changing. Most serious weakness found; proposed fix is a
+  labelled after-gate sensitivity (per-series random time-scale). Run one study at a time (memory is tight).
 - Candidate methods not in the frozen protocol: `momotaro/sampler.py` (ensemble MCMC). Anything adopted for the
   real run must be logged as a deviation or labelled sensitivity before the gate opens.
 
