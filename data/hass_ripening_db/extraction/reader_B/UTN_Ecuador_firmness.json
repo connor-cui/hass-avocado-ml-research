@@ -1,0 +1,10 @@
+{
+ "source_id": "UTN_Ecuador_firmness",
+ "reader": "B",
+ "citation": "Arias Yepez DF. 2025. Experimentacion numerica aplicada al cambio de firmeza de aguacate Persea americana Hass en almacenamiento en frio. Trabajo de grado (Ingeniero en Agroindustrias), Universidad Tecnica del Norte, Ecuador. 03 EIA 649. hdl 123456789/16831",
+ "sections_read": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Full text not obtained. repositorio.utn.edu.ec timed out / refused connections from this machine (curl: handle page and direct bitstream https://repositorio.utn.edu.ec/bitstream/123456789/16831/2/03%20EIA%20649%20TRABAJO%20DE%20GRADO.pdf, connection timeout after 30-120 s, plus http:// root; WebFetch: ECONNREFUSED 192.100.198.141:443). No bot check was seen; the server was simply unreachable. Design known only from a web-search summary of the abstract (not a reading of the source, so no values recorded): Hass from Cotacachi, Imbabura; cold storage at 2, 6, 10, 14 and 18 C; firmness change modelled vs temperature and time (neural-net fitting mentioned). If obtained, it may hold firmness-vs-time courses at 5 constant temperatures (storage = the only temperature; check whether a ripening phase exists). Empty folder D:/hass_ripening_db_sources/UTN_Ecuador_firmness/ was created.",
+ "ripening_times": [],
+ "firmness_curves": []
+}
