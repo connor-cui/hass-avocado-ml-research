@@ -4,3 +4,8 @@ S2,Europe PMC REST (lite),"TITLE_ABS:(""Micro-Tom"" OR ""MicroTom"" OR ""Micro T
 S3a,OpenAlex API,Micro-Tom ethylene,2026-12-09T02:14:26+00:00,FAILED: HTTP Error 401: Unauthorized
 S3b,OpenAlex API,MicroTom ethylene ripening,2026-12-09T02:20:04+00:00,FAILED: HTTP Error 401: Unauthorized
 S4,Crossref REST (top 200 by relevance),Micro-Tom tomato ethylene postharvest storage ripening,2026-12-09T02:25:56+00:00,200
+S5,"J-STAGE, KoreaScience, Zenodo, Dryad, figshare (SciELO, AGRIS, CNKI only via domain-limited web search)","see data/micro-tom_search_S5_regional.md (per-source queries and hits)",2026-12-08 (date only; searched by a subagent by hand),"leads; 2 added by hand as S5-3 (C301), S5-4 (C302)"
+S6_back,Europe PMC references (Crossref references when no PMID),backward snowball from 9 seed papers (micro_tom/inventory_snowball.py),2026-12-09T02:32:04+00:00 (commit time),502
+S6_fwd,Europe PMC citations,forward snowball from the same 9 seeds,2026-12-09T02:32:04+00:00 (commit time),402
+S6_back_2,Europe PMC references (Crossref references when no PMID),backward snowball from 5 A/A-/B papers not seeded in round 1 (--suffix=_2),2026-12-11T04:57:29+00:00 (commit time),227
+S6_fwd_2,Europe PMC citations,forward snowball from the same 5 seeds (--suffix=_2),2026-12-11T04:57:29+00:00 (commit time),199
