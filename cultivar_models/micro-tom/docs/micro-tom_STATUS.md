@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-11.
+from GitHub. Last update: 2026-12-11 (queue added).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -45,6 +45,19 @@ from GitHub. Last update: 2026-12-11.
    thanks to `results/inventory/crossref_authors.json`); hash the inventory files in
    `docs/micro-tom_protocol_hashes.md`; update code hashes in `docs/micro-tom_ai_log.md`; report to the student.
 3. Then Phase 2 (protocol), which needs the student's decisions on the exposure reading and the pool.
+
+## Queued by the student (2026-12-11)
+
+- **Post-build diagnostics and repair research.** The student asked: once the model is fully built (Phase 5 fit
+  with synthetic recovery, Phase 6 baselines, Phase 7 development leave-one-lab-out), compute a broad set of
+  evaluation metrics to find what is actually wrong with the model and what can be fixed, then use the
+  deep-research skill to find fixes. Placement: end of Phase 7, **development data only, before Phase 8 scoring**
+  (diagnosing on test data would contaminate the external test). It will be written into the Phase 2 protocol as
+  a pre-specified diagnostic step; candidate fixes stay within the protocol's cap of 5 named variants and are
+  judged by the frozen decision rule; a fix that changes the frozen protocol needs the student's yes.
+- **Decide, don't ask.** The student said not to ask for choices: method choices are made by the AI with the
+  reason logged. The brief's approval gates (Phase 3 freeze, other arm's freeze confirmation, protocol-changing
+  fixes, Phase 8 scoring, no-go) and the student-written hypothesis sentence still stop for the student.
 
 ## Proposals outside this arm (not this arm's work)
 
