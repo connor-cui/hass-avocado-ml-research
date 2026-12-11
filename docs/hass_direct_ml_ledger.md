@@ -63,3 +63,10 @@ Times are local (UTC-5), from the first commit on `main`. "Seen before writing" 
 **From now on:** each new protocol carries these five fields itself, filled in before hashing.
 
 **8 Dec 2026, student's decision.** The hierarchical-pooling line is closed. No new hierarchical study will be run, because it is not needed for the main project's methods. No further looks at the GWA18 barrel outcomes are planned in this folder.
+
+**11 Dec 2026 additions** (the five fields are filled in for each new protocol):
+
+| Protocol | Data seen before | Built on | Knowledge at design time | Margin / power | Stop rules |
+|---|---|---|---|---|---|
+| `hass_temperature_eval/protocol_refine.json` | All 4 data sets, fully scored | EVALUATION.md | Knew where the factor failed; flags, candidates and priors were chosen after that (post hoc, disclosed) | 0.02 log macro-MAE margin, beating every fold; no power (3 folds, minimum p 0.125) | None (exploratory) |
+| `hass_blind_holdout3/protocol_holdout3.json` | Methods only for 1992; 1991 data scored; an extractor in holdout 1 had the page open but recorded no 1992 value | Holdouts 1-2; refinement part A | Knew the 1991 ratios and the model's cold-side gap | Rule-based (beat BLIND, within 0.05 of HOPKIRK-1991); n = 3 per family, no power | VOID if no shelf life reported |

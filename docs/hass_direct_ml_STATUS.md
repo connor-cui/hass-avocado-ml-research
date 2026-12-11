@@ -4,6 +4,21 @@ AI-maintained (Claude). Updated and committed with every change so any session o
 stopped. Branch: `main` (committed with `scripts/hass_commit.sh` while a tomato session holds the shared
 working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full write-up: its `README.md`.
 
+## Latest (11 Dec): temperature-model evaluation, refinements, blind holdout 3
+
+Deep-research pass 5 is done. Notes are in `research_notes/Hass temperature model refinements/` and the report is `reports/Hass temperature model refinements.md`.
+- **Evaluation.** `model/hass_temperature_eval/EVALUATION.md` gives many metrics, with corrections after audit A.
+- **Refinement part A.** Exploratory leave-one-data-set-out test (`protocol_refine.json`, `e0ead98` before results `d993e49`): no refinement beats the frozen factor. Audits: `audit_refine_A.md` is committed; audit B was still pending at the time of writing.
+- **Blind holdout 3.** The test used Hopkirk 1992 (`model/hass_blind_holdout3/`): protocol `d635dfd`, then predictions `055fb24`, then reads, then scored once at `c132210`; both audits are committed.
+  - P1, temperature transfer: DOES NOT TRANSFER. A temperature-blind rule wins on a season with a flat response.
+  - P2, storage history: INCONCLUSIVE. The direction was right, but the size was about 4× too strong.
+- **Next justified step** (both holdout-3 auditors):
+  - Add one plateau/deactivation parameter above about 20-22 °C. Fit it on data that exclude both Hopkirk seasons, preregister it, and test it on new blind data at 25 °C or above.
+  - The cold-hold under-ripening needs a second storage × ripening data set first. Candidates are the Hopkirk 1990 storage series (unseen) and Cox 2004 (library access needed).
+- **Student tasks:**
+  - Read the Hopkirk discussion of 1992 (uneven ripening, season).
+  - Review the audits and write the conclusions in your own words.
+
 ## Also in progress (6 Dec)
 
 Literature review and method plan requested by the user (deep research). Part 1 (audit) done: `reports/Hass ML methods audit.md` (24-item action list). Brief written with instant-prompt (`docs/hass_method_search_brief.md`). Pass 2 done: `reports/Hass ML new method combinations.md` (20 merged candidates, top-10, protocols P0-P7; P1 must be hashed before `study2c_test.py` runs).

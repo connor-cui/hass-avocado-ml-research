@@ -21,6 +21,18 @@ This is the one-page entry point. Every analysis below was planned in advance an
      - The cold-side replication did not pass (2/3 batches).
      - On this data the factor ties simple Q10 / fitted Arrhenius rules.
      - **Current headline:** the frozen mechanism factor predicts Hass ripening-time changes between about 9 and 25 °C clearly better than a temperature-blind forecast, but no better than a simple Q10 or fitted Arrhenius rule. Its behaviour above 20 °C is unresolved because the data sets disagree.
+   - **Blind holdout 3 (11 Dec; [`model/hass_blind_holdout3`](../model/hass_blind_holdout3/README.md); preregistered, scored once, double AI-audited).** The test used Hopkirk 1994's unseen 1992 table: holds of 10 d at 6, 15, 20 or 25 °C, then ripening at 15-25 °C.
+     - **Temperature transfer to a new season FAILED.** After the 6 °C hold, ripening temperature changed 1992 shelf life much less than in 1991 or in the model: Q10 ≈ 1.1 against the model's ≈ 1.9. A temperature-blind rule won (log MAE 0.11 against 0.20 for the frozen factor). Every temperature-aware rule also lost to it, including the same lab's 1991 ratios.
+     - **Storage history: INCONCLUSIVE.** After a 15 °C hold, the model's direction was right but its size was badly wrong: shelf-life losses of 65-79% predicted against 9-31% observed.
+     - **Two structural findings** (both auditors):
+       - The model ripens far too little during a 6 °C hold: about 0.8 d-at-20 °C equivalent, against about 5 observed (post-hoc reading).
+       - 25 °C is never faster than 20 °C in either Hopkirk season, whereas the model always says about 1.3× faster.
+   - **Refinement part A (11 Dec, exploratory leave-one-data-set-out; [`model/hass_temperature_eval`](../model/hass_temperature_eval/EVALUATION.md)).** Three refinements were compared with the frozen factor: a hierarchical sensitivity multiplier, an equal-weight rule average, and a thermal-time rule. None beat it on point error; it had the lowest fold error in 8 of 9 comparisons. The hierarchical model's better interval score rests on a single point.
+   - **Revised headline (11 Dec):**
+     - The frozen mechanism factor beats temperature-blind forecasts on 3 of 4 external Hass data sets between about 9 and 25 °C.
+     - It ties simple Q10 / fitted Arrhenius rules.
+     - It fails on a season with an unusually flat temperature response.
+     - Its main systematic errors are too little ripening at cold-storage temperatures and too much speed-up above about 20 °C.
 2. **Within one batch, Hass ripening timing is very regular.**
    - Report: [`model/hass_multistate`](../model/hass_multistate/README.md).
    - End of shelf life varies by a coefficient of variation of only 6–13% between fruit.
