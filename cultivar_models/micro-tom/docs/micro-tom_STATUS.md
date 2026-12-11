@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-10.
+from GitHub. Last update: 2026-12-11.
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -16,7 +16,7 @@ from GitHub. Last update: 2026-12-10.
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
-| 1. Inventory (metadata only) | **IN PROGRESS**: search S1/S2/S4 done (OpenAlex S3 failed: rate limit, logged gap); S5 regional done; S6 snowball done; exposure audit done; screen of 1,438 records done; 302 candidates being design-screened by 6 metadata-only subagents | `docs/micro-tom_search_protocol.md`, `data/micro-tom_search_log.csv`, `data/micro-tom_screening.csv`, `data/micro-tom_exposure_audit.md`, `data/micro-tom_search_S5_regional.md`, `results/inventory/` |
+| 1. Inventory (metadata only) | **IN CHECK**: corrected screen re-run (1,748 unique records), 370 candidates design-screened (incl. 6 paywalled full texts via NCSSM), 61 papers / 67 series, 29 primary / 25 strict clusters; build reproducible; report rewritten; second independent check running; then hashes, AI-log hashes, report to the student | `docs/micro-tom_inventory.md`, `data/micro-tom_inventory.csv`, `_clusters.csv`, `_cluster_links.csv`, `_duplicates.csv`, `_screening.csv`, `_search_log.csv`, `data/micro-tom_exposure_audit.md`, `results/inventory/` |
 | 2. Protocol | not started | — |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
@@ -29,18 +29,22 @@ from GitHub. Last update: 2026-12-10.
 
 ## Important findings so far
 
-- UC Davis 20 C settled as not exposed; 12.5 C partly exposed (secondary only).
-- Su et al. 2015 (Toulouse) has one USP author (E. Purgatto). Whether that merges the Toulouse and USP clusters must
-  be decided by a written rule in the protocol before any Micro-Tom value is viewed. Go/no-go still holds on the
-  starting inventory either way.
+- Unexposed test clusters with a claim-page (in-domain) series: **4 under the series rule** (Northwest A&F, UC Davis
+  20 C arm, Akdeniz, Meijo) and **3 under the any-series rule** (UC Davis drops: its 12.5 C arm is partly exposed).
+  Same under the strict cluster structure. Estimation tier only (G 3-5); no significance claim possible.
+- Meijo (C301, Suzuki & Nagata 2019) was added from a paywalled full text. Four paywalled papers were not obtained
+  (C063, C201, C289, C293); the student chose not to sign in by hand.
+- Screener contact: the batch 7 subagent briefly printed Results text of C316 (Northwest A&F, on-vine). Logged in
+  the exposure audit; Phase 2 must say whether screener contact matters.
+- Under the strict rule Toulouse and USP merge (Purgatto); La Plata joins Tsukuba (Ezura).
 
 ## How to resume
 
-1. Read this file, then `docs/micro-tom_deviations_log.md` and the brief.
-2. Phase 1: if `results/inventory/design_screen/batch_{1..6}_output.csv` are missing, rerun the design-screen
-   subagents for the missing batches (brief: design facts only, never results). Then build
-   `data/micro-tom_inventory.csv`, `_duplicates.csv`, `_clusters.csv` (primary + strict), `docs/micro-tom_inventory.md`;
-   hash them; independent check; report to the student.
+1. Read this file, then `docs/micro-tom_deviations_log.md`, `docs/micro-tom_inventory.md` and the brief.
+2. Phase 1 close: apply fixes from the second independent check; rebuild (`micro_tom/inventory_build.py`, offline
+   thanks to `results/inventory/crossref_authors.json`); hash the inventory files in
+   `docs/micro-tom_protocol_hashes.md`; update code hashes in `docs/micro-tom_ai_log.md`; report to the student.
+3. Then Phase 2 (protocol), which needs the student's decisions on the exposure reading and the pool.
 
 ## Proposals outside this arm (not this arm's work)
 
