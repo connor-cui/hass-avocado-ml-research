@@ -1,0 +1,8 @@
+{
+  "frozen": "2026-12-11, before predictions were generated and before the 1990/1991 storage results were opened",
+  "sha256": {
+    "protocol_holdout4.json": "27d38a25da58f3473a3570846ebe54446a43e1a3b0595c8d4276222307441e3d",
+    "freeze_holdout4.py": "7e2e71955d4845eec5f5ea86940822c91ae94e5cab1dcf75a8e6b091e4a0b325",
+    "score_holdout4.py": "16d6aa6c9f4226b75c3de30fbd3682222495a59da5fe2a35ff3550cba99ca438"
+  }
+}

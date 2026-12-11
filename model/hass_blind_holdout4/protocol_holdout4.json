@@ -1,0 +1,54 @@
+{
+  "title": "Blind holdout 4: Hopkirk et al. (1994) 1990 cold-storage series (and 1991 storage series, secondary)",
+  "date_frozen": "2026-12-11",
+  "purpose": "Directly test the weak spot found in holdout 3: the frozen mechanism makes almost no ripening progress at cold-storage temperatures, so it should under-predict how much shelf life at 20 C is lost as storage gets longer.",
+  "source": "Hopkirk, White, Beever & Forbes (1994) NZ J Crop Hort Sci 22:305-311, doi:10.1080/01140671.1994.9513839 (local copy D:/holdout_sources/D2_Hopkirk_1994.pdf, not committed)",
+  "design_from_methods": {
+    "1990": "4 replicates x 11 fruit stored at 0, 2, 4, 6 or 10 C for each of 2, 3, 4 or 5 weeks, then ripened at 20 C",
+    "1991_storage": "on three occasions (early, mid, late season) 4 x 21 fruit stored at 2, 4 or 6 C for 3 weeks, then ripened at 20 C",
+    "endpoint": "shelf life = mean time AT the ripening temperature for fruit in a treatment to reach 'fully ripe' (hand squeeze; 1-2 d after eating-ripe)"
+  },
+  "blindness": {
+    "predictor": "Claude (this session) has read only the Methods and has seen no 1990 or 1991-storage-series value.",
+    "disclosed_exposure": [
+      "While locating section headings (10 Dec), a line printout showed the Results fragment 'storage at 2 C (no fruit was stored at 0 C), and'. This suggests 0 C cells may be absent or that 0 C is handled specially; no numbers were seen.",
+      "AI extractors (holdout 1 and 3) and auditors (holdout 3) had Results pages open; they were told to record only other experiments and reported no 1990/1991-storage value into the prediction loop.",
+      "The 1991 ripening-temperature experiment (6 C 10 d -> 20 C shelf life 9.2 d) and the 1992 table were seen; both are used only to build the EMP-1992 baseline below."
+    ]
+  },
+  "model_endpoint": "days from transfer to firmness <= 15 N at 20 C (firmness_below_15N_day), as in holdouts 1-3; frozen by freeze_holdout4.py with central parameters and 400 Table 2 draws, chambers 0.0 and 0.1 uL/L; 90% interval = union of the chambers' 5-95% draw quantiles (non-finite draws dropped and counted). A central value <= 0.1 d means 'ripe at transfer' (holdout 3 deviation 1 rule, adopted here in advance).",
+  "targets": {
+    "P1_duration": "SL(T, w wk) / SL(T, 2 wk) for T in {4, 6, 10} C and w in {3, 4, 5} (n = 9). How shelf life changes with longer storage at a fixed storage temperature.",
+    "P2_storage_temperature": "SL(T, w) / SL(6 C, w) for T in {4, 10} C and w in {2, 3, 4, 5} (n = 8).",
+    "S1_cold_rows": "the same ratios for 0 and 2 C (below the model's 5-20 C calibration range; chilling possible). Secondary.",
+    "S2_1991_storage": "SL(T)/SL(6 C) for T in {2, 4} C after 3 weeks, per occasion (early/mid/late) if reported. Secondary.",
+    "S3_absolute": "absolute shelf-life days vs model days (endpoint offset and lot speed differ; descriptive only)."
+  },
+  "competitors": {
+    "M0 FACTOR": "frozen mechanism (all targets)",
+    "BLIND": "ratio 1: storage duration/temperature has no effect on later shelf life (all ratio targets)",
+    "EMP-1992": "rate summation fixed from the already-seen 1992 table: a lot needs S0 = 15.0 d at 20 C from harvest (10 d at 20 C hold + 5.0 d); 10 d at 6 C used 5.0 d-at-20 equivalent, so r(6) = 0.5 per day; r(T) = 0.5 * 2^((T-6)/10); predicted SL(T, w) = max(S0 - r(T) * 7w, 0.5) d. Ratios formed from these. Derived post hoc from 1992 but fixed before 1990 is opened."
+  },
+  "hypothesis_H1": "Directional (from holdout 3): the model under-predicts the loss of shelf life with storage duration, i.e. ln(observed P1 ratio) < ln(model P1 ratio). CONFIRMED if true in >= 6 of the 9 P1 cells; REFUTED if true in <= 3; otherwise MIXED.",
+  "decision_rules": {
+    "P1": "Report MAE (|ln obs - ln pred|) for M0, BLIND, EMP-1992. The model's cold-storage dynamics are ADEQUATE only if M0 MAE < BLIND MAE and M0 MAE < EMP-1992 MAE; otherwise NOT ADEQUATE.",
+    "P2": "Same comparison on P2 (M0 vs BLIND and EMP-1992).",
+    "coverage": "Report M0 90% coverage on P1 and P2; no calibration claim (correlated cells, one season).",
+    "missing_cells": "Ratios whose numerator or denominator is not reported are dropped; if fewer than 5 P1 cells remain, H1 and P1 are VOID. No substitute targets chosen after opening.",
+    "no_p_values": "Cells share fruit lots and denominators; no significance tests."
+  },
+  "extraction": {
+    "who": "two independent fresh AI readers, given only the instruction to record 1990 and 1991 storage-series shelf life per cell (plus SE/LSD/letters/footnotes, table number, caption); neither sees predictions",
+    "merge_rule": "mean if within 10% (or 0.3 d); otherwise a third read decides by median",
+    "known_trap": "scanned two-column page with an OCR layer that misplaces table columns; the page image is the authority (holdout 3 lesson)"
+  },
+  "code": ["freeze_holdout4.py", "score_holdout4.py"],
+  "five_fields": {
+    "data_seen_before": "Methods only for 1990 and 1991 storage; 1991 ripening and 1992 tables seen",
+    "built_on": "holdouts 1-3; refinement part A",
+    "knowledge_at_design": "knew from holdout 3 that the model barely ripens at 6 C and over-states storage losses at 15 C",
+    "margin_power": "rule-based comparisons; n = 9 and 8 correlated cells, one season; no power",
+    "stop_rules": "VOID if < 5 P1 cells reported"
+  },
+  "authorship": "AI-written (Claude); student review pending"
+}
