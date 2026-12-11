@@ -16,3 +16,13 @@
 - C3 ObandoParedes2015_WAC8_CA: 8 firmness rows (unstored 0+11 d end-of-shelf 1.0 lbf for T1-T3 plus T0, and 54.8 lbf initial). AI-written (Claude), reader C.
 - [C2] Lemmer2010_coldchainbreaks: 52 ripening_times rows, 3 firmness curves; status extracted. 2026-12-11
 - [C2] Donadon2012_RBF: 18 ripening_times rows, 0 firmness curves; status extracted. 2026-12-11
+- C4 Benitez2021_BSAA: 9 ripening_times rows (Cuadro 3, days to eating ripeness as ranges, midpoints) and 52 firmness points (9 curves, Fig 4, low confidence; hidden markers omitted). Text from BSAA2021_frioacelerada/src.pdf (same article; Benitez folder has no PDF).
+- C4 CamposGutierrez2020_UNALM: 9 ripening_times rows (Fig 14 printed mean/SD days to eating ripeness, 3 harvests x 22/37/57 d at 7 C, shelf 19-20 C); no firmness curves.
+- [C1] UCE2023_1MCP_Ecuador: 3 ripening rows (Tabla 18 total days to consumption maturity for T6/T3/T4: 44.60/47.63/49.25 d from harvest); 5 C storage duration not reported (storage_days null).
+- [C1] BarrientosPriego2016_RCSH_Ca: 12 firmness points (Fig 4A, 3 arms x days 0/3/6/9, digitised); ripening T conflict 22 C (methods) vs 20 C (figure), recorded 20; hidden markers low confidence.
+- [C1] Quezada2005_UChile_CA: 30 firmness points (Figura 1, 5 CA atmospheres x 4/6 C x 20/30/45 d, at removal from storage, digitised).
+- [C1] OsunaGarcia2017_REMEXCA_clima: 21 firmness points (Fig 2c, 7 groups x Inicial/Termino/A consumo); 'A consumo' day not reported (null); 6C3S marker hidden (estimate).
+- [C1] Xavier2024_photodataset: 9 ripening rows (T10/T20/Tamb x stage>=3/4/5, computed per fruit from spreadsheet; storage 5 C x 3 d transport; Tamb 18.7 C).
+- [C1] Gomez2000_UChile_AC: 50 firmness points (Apendice II Cuadro 2, 2 maturities x 4 atmospheres x 2 storage periods x 3 evaluations, plus 2 harvest points).
+- [C1] CeraCandelilla_UNAM: 67 ripening rows (% firm/changing/ripe by day; Tablas 12, 28, 38, 56 (8 C), 57 (6 C)); refrigerated storage 30 d (8 C) / 35 d (6 C) from discussion text.
+- C4 Nthai2017_UL_MSc: 18 ripening_times rows (% ripe by day, Tables 4.1/4.2) and 72 firmness points (18 curves); Tables 4.1 (2014) and 4.2 (2015) are numerically identical in the source - flagged.

@@ -1,0 +1,2663 @@
+{
+ "source_id": "CeraCandelilla_UNAM",
+ "reader": "C (third read, batch C1)",
+ "sections_read": "Index; 3.1 material (harvest dates, PDF p. 40); 3.2.2 experimental units; 3.2.3.1 ripeness index definition (PDF p. 49); 3.4 storage conditions (PDF p. 57-58); Tablas 12, 28, 38, 56, 57 (PDF pp. 60, 76, 99, 125, 126) read from own renders in C_pages/; discussion 4.21.2 (PDF pp. 136-137). Scanned PDF: page images used as the authority over the OCR text.",
+ "ripening_times": [
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); Testigo",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "control",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 6,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 4,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 90,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-48F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 48 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 91,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-48F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 48 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 90,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-48F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 48 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 91,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-50F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 50 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-50F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 50 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 2,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 98,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-50F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 50 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-54F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 54 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-54F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 54 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 2,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 98,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-54F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 54 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 100,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 77,
+    "14": 73,
+    "16": 48,
+    "20": 11,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 19,
+    "14": 21,
+    "16": 32,
+    "20": 32,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 4,
+    "14": 6,
+    "16": 20,
+    "20": 57,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 68,
+    "14": 67,
+    "16": 44,
+    "20": 7,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 29,
+    "14": 22,
+    "16": 29,
+    "20": 18,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 11,
+    "16": 27,
+    "20": 75,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-48-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 48 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 74,
+    "14": 69,
+    "16": 44,
+    "20": 31,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 17,
+    "16": 30,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 16,
+    "14": 14,
+    "16": 26,
+    "20": 69,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-48-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 48 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 73,
+    "14": 68,
+    "16": 44,
+    "20": 29,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 23,
+    "14": 15,
+    "16": 24,
+    "20": 9,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 4,
+    "14": 17,
+    "16": 32,
+    "20": 62,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-48-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 48 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 83,
+    "14": 77,
+    "16": 50,
+    "20": 12,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 16,
+    "14": 18,
+    "16": 22,
+    "20": 15,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 1,
+    "14": 5,
+    "16": 28,
+    "20": 73,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-48-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 48 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 38,
+    "14": 27,
+    "16": 18,
+    "20": 3,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 63,
+    "14": 43,
+    "16": 48,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 7,
+    "14": 30,
+    "16": 34,
+    "20": 97,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0. Day 10 values print as 38 / 63 / 7 (sum 108); transcribed as printed."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-48-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 48 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 90,
+    "14": 83,
+    "16": 54,
+    "20": 25,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 14,
+    "16": 13,
+    "20": 14,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 3,
+    "16": 33,
+    "20": 61,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-48-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 48 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 45,
+    "14": 42,
+    "16": 27,
+    "20": 0,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 50,
+    "14": 39,
+    "16": 38,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 5,
+    "14": 19,
+    "16": 35,
+    "20": 100,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-50-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 84,
+    "14": 77,
+    "16": 50,
+    "20": 7,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 14,
+    "14": 13,
+    "16": 18,
+    "20": 11,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 2,
+    "14": 10,
+    "16": 32,
+    "20": 82,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-50-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 50 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 73,
+    "14": 68,
+    "16": 45,
+    "20": 9,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 25,
+    "14": 22,
+    "16": 24,
+    "20": 9,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 2,
+    "14": 10,
+    "16": 31,
+    "20": 82,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-50-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 98,
+    "14": 91,
+    "16": 58,
+    "20": 16,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 0,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 2,
+    "14": 9,
+    "16": 42,
+    "20": 84,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-50-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 97,
+    "14": 90,
+    "16": 56,
+    "20": 14,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 14,
+    "20": 13,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 10,
+    "16": 30,
+    "20": 73,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-50-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 34,
+    "14": 32,
+    "16": 20,
+    "20": 0,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 58,
+    "14": 34,
+    "16": 46,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 8,
+    "14": 34,
+    "16": 34,
+    "20": 100,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-50-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 50 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 69,
+    "14": 64,
+    "16": 41,
+    "20": 9,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 26,
+    "14": 15,
+    "16": 26,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 5,
+    "14": 21,
+    "16": 33,
+    "20": 91,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-54-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 97,
+    "14": 90,
+    "16": 58,
+    "20": 8,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 3,
+    "14": 7,
+    "16": 12,
+    "20": 13,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 3,
+    "16": 30,
+    "20": 79,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 1-54-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 1 min at 54 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 71,
+    "14": 69,
+    "16": 41,
+    "20": 11,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 26,
+    "14": 19,
+    "16": 27,
+    "20": 11,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 12,
+    "16": 32,
+    "20": 78,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-54-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 98,
+    "14": 93,
+    "16": 61,
+    "20": 4,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 2,
+    "14": 7,
+    "16": 10,
+    "20": 15,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 29,
+    "20": 81,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 2-54-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 68,
+    "14": 63,
+    "16": 40,
+    "20": 8,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 29,
+    "14": 24,
+    "16": 31,
+    "20": 6,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 3,
+    "14": 13,
+    "16": 29,
+    "20": 86,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-54-180F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 81,
+    "14": 75,
+    "16": 49,
+    "20": 8,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 13,
+    "14": 0,
+    "16": 17,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 6,
+    "14": 25,
+    "16": 34,
+    "20": 92,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 1 (harvest 31 Jul 1975); 3-54-183F",
+   "experiment": 1,
+   "harvest": "31 Jul 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 19.0,
+   "ripening_RH": "70%",
+   "treatment": "hot-water dip 3 min at 54 C; candelilla wax emulsion 183; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 60,
+    "14": 54,
+    "16": 36,
+    "20": 9,
+    "25": 0
+   },
+   "pct_changing_by_day": {
+    "10": 29,
+    "14": 0,
+    "16": 32,
+    "20": 0,
+    "25": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 11,
+    "14": 46,
+    "16": 32,
+    "20": 91,
+    "25": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 45,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 60 (printed p. 55), Tabla 12",
+   "confidence": "medium",
+   "notes": "Ambient storage 19 C / 70% RH (table title and methods p. 58). Day-25 'Maduros' column is cut at the page edge (only '1(' visible); recorded 100 because firm and changing are both 0."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); Testigo",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "control",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 26,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 7,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 64,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); TSP",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "stem (peduncle) removed only, no hot water/wax (TSP = testigo sin pedunculo)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 5,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 8,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 87,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-50F",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 50 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 18,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 10,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 72,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-50FSP",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 50 C; captan 200 ppm; stem (peduncle) removed",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 2,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 6,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 92,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-54F",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 54 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 17,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 3,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 80,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-54FSP",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 54 C; captan 200 ppm; stem (peduncle) removed",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 91,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 180F",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 74,
+    "14": 65,
+    "16": 38,
+    "20": 5,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 9,
+    "14": 5,
+    "16": 23,
+    "20": 20,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 17,
+    "14": 30,
+    "16": 39,
+    "20": 75,
+    "24": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 180FSP",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "candelilla wax emulsion 180; captan 200 ppm; stem (peduncle) removed",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 50,
+    "14": 28,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 10,
+    "20": 0,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 50,
+    "14": 72,
+    "16": 90,
+    "20": 100,
+    "24": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-50-180F",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 92,
+    "14": 70,
+    "16": 50,
+    "20": 13,
+    "24": 8
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 8,
+    "14": 22,
+    "16": 50,
+    "20": 87
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-50-180FSP",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; captan 200 ppm; stem (peduncle) removed",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 61,
+    "14": 43,
+    "16": 12,
+    "20": 0,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 5,
+    "14": 0,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 34,
+    "14": 57,
+    "16": 88,
+    "20": 100,
+    "24": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-54-180F",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 86,
+    "14": 65,
+    "16": 50,
+    "20": 8,
+    "24": 5
+   },
+   "pct_changing_by_day": {
+    "10": 3,
+    "14": 2,
+    "16": 3,
+    "20": 10,
+    "24": 6
+   },
+   "pct_ripe_by_day": {
+    "10": 11,
+    "14": 33,
+    "16": 47,
+    "20": 82,
+    "24": 89
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 2 (harvest 20 Sep 1975); 2-54-180FSP",
+   "experiment": 2,
+   "harvest": "20 Sep 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 17.0,
+   "ripening_RH": "66%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; captan 200 ppm; stem (peduncle) removed",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 58,
+    "14": 28,
+    "16": 7,
+    "20": 0,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 4,
+    "14": 10,
+    "16": 0,
+    "20": 0,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 38,
+    "14": 62,
+    "16": 93,
+    "20": 100,
+    "24": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 80,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 76 (printed p. 71), Tabla 28",
+   "confidence": "medium",
+   "notes": "Ambient 17 C / 66% RH. Day-24 'Maduros' column is cut at the page edge; value recorded as the complement of firm+changing when the partly visible digits agree (100, or 89 for 2-54-180F); left out for 2-50-180F (complement 92 but visible digits read '10')."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; Testigo",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "control",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 30,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 11,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 59,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-50-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 50 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 20,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 80,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-50-TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 50 C; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 21,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 79,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-54-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 54 C; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 19,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 81,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-54-TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 54 C; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 21,
+    "14": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 79,
+    "14": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-50-180CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 96,
+    "16": 78,
+    "20": 37,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 4,
+    "20": 8,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 4,
+    "16": 18,
+    "20": 55,
+    "24": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-50-180TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 95,
+    "16": 70,
+    "20": 25,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 2,
+    "20": 6,
+    "24": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 5,
+    "16": 28,
+    "20": 69,
+    "24": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-50-TAG-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 50 C; commercial wax TAG; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 86,
+    "14": 47,
+    "16": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 0,
+    "16": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 14,
+    "14": 53,
+    "16": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-54-180CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 86,
+    "16": 32,
+    "20": 7,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 4,
+    "16": 5,
+    "20": 2
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 10,
+    "16": 63,
+    "20": 91
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-54-180TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 100,
+    "14": 87,
+    "16": 50,
+    "20": 15,
+    "24": 0
+   },
+   "pct_changing_by_day": {
+    "10": 0,
+    "14": 4,
+    "16": 2,
+    "20": 12
+   },
+   "pct_ripe_by_day": {
+    "10": 0,
+    "14": 9,
+    "16": 48,
+    "20": 73
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), ambient; 2-54-TAG-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "65%",
+   "treatment": "hot-water dip 2 min at 54 C; commercial wax TAG; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "10": 69,
+    "14": 30,
+    "16": 0
+   },
+   "pct_changing_by_day": {
+    "10": 4,
+    "14": 12,
+    "16": 0
+   },
+   "pct_ripe_by_day": {
+    "10": 27,
+    "14": 58,
+    "16": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 70,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 99 (printed p. 94), Tabla 38",
+   "confidence": "medium",
+   "notes": "Ambient 16 C / 65% RH. Day-24 'Maduros' partly cut; 100 visible for 2-50-180CAP/TBZ; 2-54-180CAP/TBZ day-24 changing and ripe cells are blank/cut (firm 0)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; Testigo",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "control",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 60,
+    "22": 0
+   },
+   "pct_changing_by_day": {
+    "15": 13,
+    "22": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 27,
+    "22": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; 2-50-180CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 100,
+    "22": 80,
+    "30": 40,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 0,
+    "22": 5,
+    "30": 2,
+    "35": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 0,
+    "22": 15,
+    "30": 58,
+    "35": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; 2-50-180TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 100,
+    "22": 76,
+    "30": 35,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 0,
+    "22": 6,
+    "30": 11,
+    "35": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 0,
+    "22": 18,
+    "30": 54,
+    "35": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; 2-50-TAG-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 50 C; commercial wax TAG; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 55,
+    "22": 0
+   },
+   "pct_changing_by_day": {
+    "15": 10,
+    "22": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 35,
+    "22": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; 2-54-180CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 95,
+    "22": 65,
+    "30": 33,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 5,
+    "22": 8,
+    "30": 4,
+    "35": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 0,
+    "22": 27,
+    "30": 63,
+    "35": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; 2-54-180TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 85,
+    "22": 48,
+    "30": 24,
+    "35": 0
+   },
+   "pct_changing_by_day": {
+    "15": 0,
+    "22": 22,
+    "30": 6,
+    "35": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 15,
+    "22": 30,
+    "30": 70,
+    "35": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 8 C; 2-54-TAG-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 8.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air, 8 +/- 0.5 C, 68% RH (commercial refrigerator)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 54 C; commercial wax TAG; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "15": 50,
+    "22": 0
+   },
+   "pct_changing_by_day": {
+    "15": 10,
+    "22": 0
+   },
+   "pct_ripe_by_day": {
+    "15": 40,
+    "22": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 125 (printed p. 120), Tabla 56",
+   "confidence": "medium",
+   "notes": "Tabla 56 is titled '8 y 6 C' but the discussion (PDF p. 136-137) ties it to 8 C: fruit at 8 C was moved to ambient (16 C) at 30 d storage, when 2-50-180CAP had 40% firm fruit (matches the day-30 column). Days 15-30 are therefore during 8 C storage; day 35 after transfer. Day-35 'Maduros' column cut at page edge; recorded 100 (firm and changing 0). Testigo and TAG arms were fully ripe by day 22, still in storage. The 8 C TAG test was stopped at 25 d."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; Testigo",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "control",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 0
+   },
+   "pct_changing_by_day": {
+    "30": 0
+   },
+   "pct_ripe_by_day": {
+    "30": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; 2-50-180CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 100,
+    "35": 100,
+    "45": 68,
+    "50": 42,
+    "55": 10
+   },
+   "pct_changing_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 6,
+    "50": 5,
+    "55": 13
+   },
+   "pct_ripe_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 26,
+    "50": 53,
+    "55": 77
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; 2-50-180TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 50 C; candelilla wax emulsion 180; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 100,
+    "35": 100,
+    "45": 65,
+    "50": 44,
+    "55": 8
+   },
+   "pct_changing_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 7,
+    "50": 10,
+    "55": 8
+   },
+   "pct_ripe_by_day": {
+    "30": 0,
+    "35": 0,
+    "45": 28,
+    "50": 46,
+    "55": 84
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; 2-50-TAG-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 50 C; commercial wax TAG; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 0
+   },
+   "pct_changing_by_day": {
+    "30": 0
+   },
+   "pct_ripe_by_day": {
+    "30": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; 2-54-180CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 58,
+    "35": 15,
+    "45": 0
+   },
+   "pct_changing_by_day": {
+    "30": 3,
+    "35": 0
+   },
+   "pct_ripe_by_day": {
+    "30": 39,
+    "35": 85,
+    "45": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; 2-54-180TBZ",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 54 C; candelilla wax emulsion 180; thiabendazole (TBZ)",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 48,
+    "35": 5,
+    "45": 0
+   },
+   "pct_changing_by_day": {
+    "30": 6,
+    "35": 2
+   },
+   "pct_ripe_by_day": {
+    "30": 46,
+    "35": 93,
+    "45": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  },
+  {
+   "group_label": "Exp 3 (harvest 9 Nov 1975), refrigerated 6 C; 2-54-TAG-CAP",
+   "experiment": 3,
+   "harvest": "9 Nov 1975",
+   "storage_T_C": 6.0,
+   "storage_days": 35,
+   "storage_atmosphere": "air, 6 +/- 0.5 C, 80% RH per table title (68% in discussion text)",
+   "ripening_T_C": 16.0,
+   "ripening_RH": "68%",
+   "treatment": "hot-water dip 2 min at 54 C; commercial wax TAG; captan 200 ppm",
+   "endpoint_definition": "'Indice de madurez': % of fruit per category; 'firme: cuando la fruta tenia esta consistencia; cambiante: cuando se inicia el ablandamiento; maduro: cuando la fruta presenta la consistencia caracteristica para su consumo' [firm / changing (softening begins) / ripe (eating consistency), judged by touch and visual inspection]; 'Maduros' includes unsaleable fruit",
+   "endpoint_type": "other (% firm / changing / ripe by day)",
+   "days": null,
+   "days_counted_from": "harvest ('Dias despues del corte')",
+   "pct_firm_by_day": {
+    "30": 0
+   },
+   "pct_changing_by_day": {
+    "30": 0
+   },
+   "pct_ripe_by_day": {
+    "30": 100
+   },
+   "error_value": null,
+   "error_type": "none (no replicates)",
+   "n_fruit": 20,
+   "n_reps": 1,
+   "data_form": "table",
+   "location": "PDF p. 126 (printed p. 121), Tabla 57",
+   "confidence": "medium",
+   "notes": "Tabla 57 '(6 C y 80% H.R., 16 C y 68% H.R.)'. Discussion (PDF p. 137): fruit at 6 C was moved to ambient at 35 d storage and followed to 55 d in total. Days 30-35 are in storage, 45-55 after transfer to 16 C. Testigo and TAG arms were already 100% ripe at the first listed day (30)."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "extracted (third read of all 67 listed items)",
+ "notes": "All rows are % firm / changing / ripe by day after harvest (days null, per protocol). No replicates: one lot per treatment (45 fruit in Exp 1, 80 in Exp 2, 70 ambient / 20 refrigerated in Exp 3, per 3.2.2). Codes: n-TT = hot-water dip n min at TT C with captan 200 ppm (F); 180/183 = candelilla wax emulsions; SP = stem removed; CAP = captan, TBZ = thiabendazole; TAG = commercial wax. Refrigerated storage durations are 30 d (8 C) and 35 d (6 C) from the discussion text, not 50 d; the methods also say fruit was moved to ambient at about 50% ripe fruit per treatment. Right-hand columns are cut at the page edge on Tablas 12, 28, 38 and 56."
+}
