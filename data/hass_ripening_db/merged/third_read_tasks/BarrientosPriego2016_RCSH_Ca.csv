@@ -1,0 +1,7 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"firmness_curves","(None, 0.0, 20.0, 'control')","Fig 4A: Control (0% Ca(NO3)2); held at room temperature from harvest (22 Feb 2002)",""
+"firmness_curves","(None, 0.0, 20.0, 'treated')","Fig 4A: 0.3% Ca(NO3)2; held at room temperature from harvest (22 Feb 2002)",""
+"firmness_curves","(None, 0.0, 20.0, 'treated')","Fig 4A: 0.5% Ca(NO3)2 (open circles; legend misprinted as 0.3%); held at room temperature from harvest (22 Feb 2002)",""
+"firmness_curves","(None, 0.0, 20.0, 'control')","","Fig 4A: room temperature, no cold storage; control"
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Fig 4A: room temperature, no cold storage; 0.3% Ca(NO3)2"
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Fig 4A: room temperature, no cold storage; second Ca arm (legend repeats '0.3 %'; presumably 0.5% Ca(NO3)2)"

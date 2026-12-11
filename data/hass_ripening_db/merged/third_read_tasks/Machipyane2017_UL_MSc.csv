@@ -1,0 +1,3 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"ripening_times","(2.0, 28.0, None, 'control')","commercial 'Hass' control (Burgershall, ARC-ITSC), 28 d at 2.0 C then ambient",""
+"ripening_times","(5.5, 28.0, None, 'control')","commercial 'Hass' control (Burgershall, ARC-ITSC), 28 d at 5.5 C then ambient",""

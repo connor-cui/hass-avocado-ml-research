@@ -1,0 +1,7 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"ripening_times","(None, 0.0, 20.0, 'control')","T6 control, refrigerated 5 C then ripening (total)",""
+"ripening_times","(None, 0.0, 20.0, 'treated')","T3 1-MCP 0.10%, refrigerated 5 C (total)",""
+"ripening_times","(None, 0.0, 20.0, 'treated')","T4 1-MCP 0.20%, refrigerated 5 C (total)",""
+"ripening_times","(None, 0.0, 5.0, 'control')","","T6 refrigerated 5 C, control (no 1-MCP): total days to consumption maturity"
+"ripening_times","(None, 0.0, 5.0, 'treated')","","T3 refrigerated 5 C, 1-MCP 0.10%: total days to consumption maturity"
+"ripening_times","(None, 0.0, 5.0, 'treated')","","T4 refrigerated 5 C, 1-MCP 0.20%: total days to consumption maturity"
