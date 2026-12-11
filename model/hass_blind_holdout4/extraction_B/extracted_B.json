@@ -1,0 +1,33 @@
+{
+  "y1990": {
+    "0":  {"2": 7.4, "3": 6.4, "4": 6.4, "5": 9.8},
+    "2":  {"2": 7.3, "3": 7.5, "4": 7.4, "5": 6.8},
+    "4":  {"2": 7.1, "3": 6.0, "4": 6.7, "5": 6.5},
+    "6":  {"2": 6.6, "3": 5.7, "4": 6.8, "5": 6.0},
+    "10": {"2": 4.6, "3": 4.1, "4": 3.2, "5": 0.1}
+  },
+  "y1991": {},
+  "y1991_storage_weeks": 3,
+  "errors": {
+    "y1990_dispersion": "No SE, SD or LSD is printed for shelf life. Only Duncan's multiple range test letters (P<0.05; letters compare storage temperatures WITHIN each storage time, within a column) and a per-storage-time ANOVA P value.",
+    "y1990_duncan_letters": {
+      "0":  {"2": "a", "3": "b", "4": "b", "5": "a"},
+      "2":  {"2": "a", "3": "a", "4": "a", "5": "b"},
+      "4":  {"2": "a", "3": "bc", "4": "ab", "5": "bc"},
+      "6":  {"2": "b", "3": "c", "4": "ab", "5": "c"},
+      "10": {"2": "c", "3": "d", "4": "c", "5": "d"}
+    },
+    "y1990_anova_shelf_life_by_weeks": {"2": "P<0.001", "3": "P<0.001", "4": "P<0.001", "5": "P<0.001"},
+    "y1990_replication": "four replicates of 11 fruit per treatment (Methods, Storage temperature)",
+    "y1991": "Not reported: shelf life for the 1991 storage series is 'data not shown' (Results, p. 308), so no values, SE, LSD or letters exist in the paper."
+  },
+  "endpoint_definition": "During ripening, fruit was assessed daily by gentle hand-squeezing by one trained assessor, to gauge the state of ripeness. When each individual fruit was judged to be \"fully ripe\" (usually 1-2 days after optimum eating firmness), it was cut into quarters longitudinally, the skin peeled away, and the exposed flesh evaluated visually for rots and internal disorders. Shelf life was the mean time (at the ripening temperature) for all fruit within a treatment to reach the fully ripe stage.",
+  "locations": {
+    "y1990": "Table 1, p. 307 (PDF page 3). Caption: \"Shelf life and percentage of fruit with slight, moderate, or severe symptoms of stem end or body rots in 'Hass' avocados stored at reduced temperatures for various periods and then held at 20°C until individual fruit became \"fully ripe\". (1990 data.) (Within a column, values within each storage time, followed by the same letter do not differ significantly according to Duncan's multiple range test ( P< 0.05); ANOVA = analysis of variance.)\" Columns: Time in storage (weeks) | Storage temperature (°C) | Shelf life (days) | Stem end rot (%) | Body rot (%). No footnotes beyond the caption.",
+    "endpoint_definition": "Methods, p. 306 (PDF page 2), left column, last sentences of first Methods paragraph.",
+    "y1990_design": "Methods, 'Storage temperature', p. 306 right column: \"In 1990, four replicates of 11 fruit were stored at 0, 2, 4, 6, or 10°C for each of 2, 3, 4, or 5 weeks, before ripening at 20°C.\"",
+    "y1991_design": "Methods, 'Storage temperature', p. 306 right column: \"On three occasions during the 1991 season (early, mid, and late season), four replicates of 21 fruit were stored at 2, 4, or 6°C for 3 weeks, before ripening at 20°C.\"",
+    "y1991_result": "Results, p. 307 bottom right to p. 308 top left: \"In 1991, fruit harvested early in the season took longer to reach the \"fully ripe\" stage after a period of storage than fruit harvested in the middle or the end of the season (data not shown).\""
+  },
+  "notes": "1990: all 20 cells (5 temperatures x 4 durations) are printed in Table 1 and were read from the rendered page image three times (full page at 200 dpi, row-block crops at 400 dpi, shelf-life-column crop at 450 dpi); all reads agree. Days are counted at 20 C from removal from storage (Methods: mean time at the ripening temperature to fully ripe). The 5-week 10 C value is printed as 0.1d (image is unambiguous: '0.1d'; the OCR layer renders it 'O.ld'). Taken literally it means fruit were essentially fully ripe on removal from 10 C after 5 weeks; consistent with the text that shelf life after 10 C storage decreased with storage length, but users should treat it as a near-zero/edge value. The text (p. 307) attributes the long shelf life at 0 and 2 C, especially 5 weeks (0 C: 9.8 d), to uneven flesh ripening from chilling injury, not to better keeping quality. 1991 storage series: design was early/mid/late harvest x 2, 4, 6 C for 3 weeks then 20 C, but shelf life values are NOT reported (data not shown); only the qualitative statement that early-harvest fruit took longer to reach fully ripe than mid- or late-season fruit. y1991 is therefore empty. Not part of the requested series but nearby: Table 2 (1991 ripening-temperature trial, 6 C for 10 days then ripened at 15/20/25/30 C) gives shelf life 15.8a/9.2bc/8.6c/9.8b days; Table 3 (1992, 10-day storage at 6/15/20/25 C then various ripening temperatures) gives e.g. 6 C->20 C 10.0 d. These were not entered as storage-series cells."
+}
