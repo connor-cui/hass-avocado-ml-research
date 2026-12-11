@@ -125,6 +125,20 @@ This is the one-page entry point. Every analysis below was planned in advance an
 - stage compensation;
 - the colour ratio.
 
+**Blind holdout 4 (11 Dec; Hopkirk 1990 storage series, 20 cells, 2–5 wk at 0–10 C, then 20 C).** Order: protocol hashed `81402f1`, then predictions frozen `b6d4f16`, then two reads agreeing on all 20 cells, then scored once `24eeaef`; double audit and corrections at `2294455`.
+
+The pre-registered rule gave "ADEQUATE", but that verdict came from comparing unequal cell sets. On matched cells the frozen model **lost** to "storage doesn't change shelf life":
+- storage duration: 0.28 vs 0.10;
+- storage temperature: 0.35 vs 0.15.
+
+Under the protocol's own ripe-at-removal rule, duration is lost under every handling, and the temperature result depends on how that rule is applied.
+
+The model's clear misses:
+- it predicts a 6 C shelf-life decline that did not occur;
+- it has fruit ripening in 10 C storage about a week too early.
+
+This is about 4–6 effective data points from one season. It counts as evidence against the factor's storage-phase behaviour, not as a confirmation.
+
 ## Status
 
 **Methods: not yet research-grade** (see `reports/Hass ML research grade review.md`).

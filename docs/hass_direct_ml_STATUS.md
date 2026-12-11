@@ -4,6 +4,19 @@ AI-maintained (Claude). Updated and committed with every change so any session o
 stopped. Branch: `main` (committed with `scripts/hass_commit.sh` while a tomato session holds the shared
 working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full write-up: its `README.md`.
 
+## Latest (11 Dec, evening): blind holdout 4 scored; open ripening database wave 1 extracted
+- **Blind holdout 4** (`model/hass_blind_holdout4/`): Hopkirk 1990 storage series, scored once.
+  - On matched cells the model **loses** to "no storage effect" (0.28 vs 0.10 on duration, 0.35 vs 0.15 on temperature). The pre-registered "ADEQUATE" came from unequal cell sets.
+  - Both audits are committed and the corrections are appended to the README (`2294455`).
+- **Open Hass ripening database** (`data/hass_ripening_db/`): the steps so far, in order:
+  1. Protocol `84a011e`.
+  2. Screening: 352 distinct studies, 147 extraction groups.
+  3. Seal: 3 groups sealed for future blind tests (`d9815bf`).
+  4. Wave 1: all 61 A-grade sources double-read.
+  5. Merge so far (`99d3612`): 382 agreed ripening-time rows from 31 sources; about 1,800 items queued for a third read, many of them format mismatches.
+  6. Still to do: improve the merge, run the third reads, then wave 2 (107 B-grade rows).
+- **Needs the student:** 12 sources are behind bot checks or failing servers and need a manual browser download (list in `data/hass_ripening_db/extraction/*/log.md`; "not obtained").
+
 ## Latest (11 Dec): temperature-model evaluation, refinements, blind holdout 3
 
 Deep-research pass 5 is done. Notes are in `research_notes/Hass temperature model refinements/` and the report is `reports/Hass temperature model refinements.md`.
