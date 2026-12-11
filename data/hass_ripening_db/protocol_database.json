@@ -1,0 +1,38 @@
+{
+  "title": "Open Hass ripening-time database (v1): protocol",
+  "date_frozen": "2026-12-11, before any literature screening for this database",
+  "purpose": "Collect every published measurement of how long 'Hass' avocados take to ripen (or soften) at known ripening temperatures and storage histories, so that temperature models can be tested on many groups instead of five. The database itself is a contribution; model tests come later under their own protocols.",
+  "storage": {
+    "sources_folder": "D:/hass_ripening_db_sources/<source_id>/ (PDFs, page images, scratch; outside the repo; never committed)",
+    "repo_folder": "data/hass_ripening_db/ (spreadsheets, logs, protocol; small text files only)",
+    "estimated_size": "under 0.5 GB on D: (about 40-80 PDFs at 1-3 MB plus page images); repo files under 5 MB"
+  },
+  "inclusion": {
+    "cultivar": "'Hass' only (record the stated cultivar name; 'Hass' clones only if the source calls them Hass)",
+    "measurement": "a ripening endpoint (days to eating-ripe / fully ripe / shelf life / days to a firmness threshold) OR a firmness time course from which such an endpoint can be derived later, at >= 1 known ripening temperature",
+    "storage_history": "pre-ripening storage temperature, duration and atmosphere known or explicitly 'none'",
+    "arms": "untreated / air-stored control arms are primary. Treated arms (1-MCP, ethylene, coatings, MAP/CA, heat treatments) are recorded with the treatment field set, but are not primary.",
+    "publication": "any published or archived source (journal, thesis, grower yearbook, conference proceedings, technical report, data repository). Sparse sets (one condition) are INCLUDED and labelled, not dropped (project rule: inclusive data threshold).",
+    "exclusion": "other cultivars; no usable time scale; endpoint not defined at all; duplicate publication of the same data (keep the most complete, link the other)"
+  },
+  "tables": {
+    "sources.csv": "source_id, citation, doi_or_url, access (open/closed/obtained), country, region, season_or_harvest_date, maturity (dry matter %, oil %, harvest timing), design summary, seen_before_this_database (yes/no + where), status (included/sealed/excluded + reason)",
+    "ripening_times.csv": "row_id, source_id, group label, storage_T_C, storage_days, storage_atmosphere, ripening_T_C, ripening_RH, treatment, endpoint_definition (verbatim), endpoint_type (eating-ripe / fully-ripe / firmness threshold N / other), days (reported), days_counted_from (harvest / removal from storage), error_value and type (SE/SD/LSD/none), n_fruit, n_reps, data_form (table / text / figure-digitised), location (page, table/figure), reader_A, reader_B, merged, confidence (high/medium/low), notes",
+    "firmness_curves.csv": "curve_id, source_id, group label, conditions (as above), day, firmness_value, firmness_unit, instrument (penetrometer probe / Firmtech / AWETA / hand squeeze score), data_form, location, reader_A, reader_B, merged"
+  },
+  "screening": "Screeners read titles, abstracts' design sentences and MATERIALS AND METHODS only, and record design (not results), so that sources can still be sealed. Any accidental results exposure is logged per source.",
+  "sealing_rule": {
+    "who_is_eligible": "sources graded A at screening (an endpoint at >= 2 constant ripening temperatures OR >= 2 storage histories, same harvest) that nobody in the project has seen results of",
+    "how": "sort eligible source_ids alphabetically; draw a random permutation with numpy default_rng(20261211); seal the first max(3, round(0.2 * n_eligible)). The sealed list is committed (ids + sha256) BEFORE any extraction; sealed sources' results are not opened by anyone until a future preregistered test.",
+    "already_seen": "sources already used or exposed in the project (Xavier 2024, Gwanpua 2018, Eaks 1978/1980/1983, Erickson & Yamashita 1964, Hopkirk 1994, Nthai 2017, and every source marked 'not blind' in research_notes) are never eligible for sealing and go straight to extraction. Hopkirk 1990/1991 storage series stay reserved for blind holdout 4 until it is scored."
+  },
+  "extraction": {
+    "readers": "two independent AI readers per source (each sees the source only, never the other reader or any model prediction)",
+    "agreement": "values agree if within 10% or 0.3 d (days) / 5% or 2 N (firmness); merged = mean; otherwise a third read decides by median and the row is flagged",
+    "figures": "digitised from rendered page images with axis calibration recorded; flagged data_form = figure-digitised; confidence medium at best",
+    "scans": "for scanned PDFs the page image is the authority over the OCR text layer (holdout 3 lesson)"
+  },
+  "human_check": "a random 15% of merged rows (default_rng(20261212)) are listed for the student to check by hand against the source; results recorded in human_check.csv. Errors found trigger a re-read of that source.",
+  "not_in_scope_v1": "fitting or scoring models; deriving days from firmness curves (a later documented script); non-Hass cultivars",
+  "authorship": "AI-written (Claude); student review pending"
+}
