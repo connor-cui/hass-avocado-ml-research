@@ -1,0 +1,129 @@
+{
+ "note": "Linear influence of each series' timing on the Ea estimate (gate-free; development y/z discarded).\nAI-written (Claude), 2026-12-11. Exploratory.\n\nFor the frozen model at a design point, a small change dz in the data moves the estimate by I^-1 J' W dz (I = Fisher\nplus prior, J = Jacobian of the predicted log efflux). A timing perturbation of series i (clock t * exp(e_i)) gives\ndz = dz/de_i * e_i, and dz/de_i is the Jacobian column of that series' lt parameter. The resulting dEa/de_i is the\nlinearised regression coefficient that analyse_timing_noise_drivers.py estimates from full refits, and its square times\nvar(e) is the Ea variance contributed by that series' timing.\n\nAlso reported: the conditional information share (J_ea^2 W, holding the other parameters fixed, as in eval_design.py)\nnext to a marginal share: the drop in 1/var(Ea) when the series is removed. These differ when f0 absorbs a series'\ninformation, as happens near the take-off threshold.\nOutput: results/evaluation/influence_timing.json\n",
+ "rows": [
+  {
+   "ea": 59.0,
+   "f0": 0.24,
+   "sd_ea": 3.0261210031184063,
+   "dEa_de": {
+    "A1-F2-T1": 12.105122031912996,
+    "A1-F2-T2": 9.293388998748393,
+    "A1-F2-T3": 11.735436107018492,
+    "A1-F2-T4": 9.822410167644753,
+    "A1-F2-T5": 9.313240219975137,
+    "A3-F2-15C": -20.70612152543346,
+    "A3-F2-20C": -121.71869756367668,
+    "A3-F2-25C": 88.73914465686723
+   },
+   "sd_ea_from_timing_s0.1": 15.385921585548301,
+   "conditional_share": {
+    "A1-F2-T1": 6.262475237669196e-22,
+    "A1-F2-T2": 6.453878594352031e-22,
+    "A1-F2-T3": 6.142622890262589e-22,
+    "A1-F2-T4": 6.460240086735969e-22,
+    "A1-F2-T5": 7.890869570418891e-22,
+    "A3-F2-15C": 0.9925609401199349,
+    "A3-F2-20C": 0.007439059880065033,
+    "A3-F2-25C": 3.9978470286775954e-22
+   },
+   "marginal_share_drop_one": {
+    "A3-F2-15C": 0.7819311328708944,
+    "A3-F2-20C": 0.5627835216235825,
+    "A3-F2-25C": 0.08028867142971831
+   }
+  },
+  {
+   "ea": 45.0,
+   "f0": 0.24,
+   "sd_ea": 3.3249912646980397,
+   "dEa_de": {
+    "A1-F2-T1": 13.553315699274798,
+    "A1-F2-T2": 7.225609859951823,
+    "A1-F2-T3": 11.52213516618896,
+    "A1-F2-T4": 8.548443358802606,
+    "A1-F2-T5": 5.109004428668456,
+    "A3-F2-15C": -28.72881694049828,
+    "A3-F2-20C": -136.9396754894612,
+    "A3-F2-25C": 120.48993670708494
+   },
+   "sd_ea_from_timing_s0.1": 18.59125700613816,
+   "conditional_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.8407742230627839,
+    "A3-F2-20C": 0.15922577693721596,
+    "A3-F2-25C": 0.0
+   },
+   "marginal_share_drop_one": {
+    "A3-F2-15C": 0.47940557982906407,
+    "A3-F2-20C": 0.2656859087761293,
+    "A3-F2-25C": 0.15374806300695773
+   }
+  },
+  {
+   "ea": 59.0,
+   "f0": 0.3,
+   "sd_ea": 4.0242997893178725,
+   "dEa_de": {
+    "A1-F2-T1": 9.421608976774168,
+    "A1-F2-T2": 6.990379204985253,
+    "A1-F2-T3": 9.053691671621703,
+    "A1-F2-T4": 7.383110538428865,
+    "A1-F2-T5": 7.153922588181156,
+    "A3-F2-15C": 6.1653062849311455,
+    "A3-F2-20C": -191.9830919550622,
+    "A3-F2-25C": 146.28101912131598
+   },
+   "sd_ea_from_timing_s0.1": 24.21134972136613,
+   "conditional_share": {
+    "A1-F2-T1": 2.4922007035183017e-19,
+    "A1-F2-T2": 2.560785918950262e-19,
+    "A1-F2-T3": 2.6592573607125114e-19,
+    "A1-F2-T4": 2.5468753697772293e-19,
+    "A1-F2-T5": 3.1584611369846677e-19,
+    "A3-F2-15C": 0.8943908224680561,
+    "A3-F2-20C": 0.10560917753194374,
+    "A3-F2-25C": 3.892394972968913e-19
+   },
+   "marginal_share_drop_one": {
+    "A3-F2-15C": 0.5645314509674662,
+    "A3-F2-20C": 0.6681412961344174,
+    "A3-F2-25C": 0.18128686913369355
+   }
+  },
+  {
+   "ea": 35.0,
+   "f0": 0.24,
+   "sd_ea": 2.6337284956012,
+   "dEa_de": {
+    "A1-F2-T1": 10.82824962689025,
+    "A1-F2-T2": 5.038981297024676,
+    "A1-F2-T3": 8.999095381249342,
+    "A1-F2-T4": 6.191757442149029,
+    "A1-F2-T5": 3.0208646910906167,
+    "A3-F2-15C": -55.91194999321367,
+    "A3-F2-20C": -57.31588044274357,
+    "A3-F2-25C": 80.422058713573
+   },
+   "sd_ea_from_timing_s0.1": 11.467368204858081,
+   "conditional_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.8208086283476274,
+    "A3-F2-20C": 0.17919137165237253,
+    "A3-F2-25C": 0.0
+   },
+   "marginal_share_drop_one": {
+    "A3-F2-15C": 0.2930642377647777,
+    "A3-F2-20C": -0.02488085396201472,
+    "A3-F2-25C": 0.12044755398788388
+   }
+  }
+ ]
+}
