@@ -8,7 +8,7 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
 
 Deep-research pass 5 is done. Notes are in `research_notes/Hass temperature model refinements/` and the report is `reports/Hass temperature model refinements.md`.
 - **Evaluation.** `model/hass_temperature_eval/EVALUATION.md` gives many metrics, with corrections after audit A.
-- **Refinement part A.** Exploratory leave-one-data-set-out test (`protocol_refine.json`, `e0ead98` before results `d993e49`): no refinement beats the frozen factor. Audits: `audit_refine_A.md` is committed; audit B was still pending at the time of writing.
+- **Refinement part A.** Exploratory leave-one-data-set-out test (`protocol_refine.json`, `e0ead98` before results `d993e49`): point error is indistinguishable from the frozen factor. Both audits are committed (`audit_refine_A.md`, `audit_refine_B.md`), and the hierarchical-interval claim was withdrawn after audit B.
 - **Blind holdout 3.** The test used Hopkirk 1992 (`model/hass_blind_holdout3/`): protocol `d635dfd`, then predictions `055fb24`, then reads, then scored once at `c132210`; both audits are committed.
   - P1, temperature transfer: DOES NOT TRANSFER. A temperature-blind rule wins on a season with a flat response.
   - P2, storage history: INCONCLUSIVE. The direction was right, but the size was about 4× too strong.
