@@ -1,0 +1,16 @@
+- C4 Woolf2003_LTconditioning: 23 ripening_times rows (21 conditioning arms + stored and non-stored controls), 0 firmness rows; Table 2 p.118 verified on rendered image. Firmness time course not shown in source.
+- [C2] Vuthapanich1995_WAC3_location: 30 ripening_times rows, 0 firmness curves; status extracted. 2026-12-11
+- C4 Uarrota2022_firmnessModel: 0 ripening_times, 40 firmness_curves points (Fig 2a-d, 2 orchards x RA/CA x TA/penetrometer, incl. RTE). RTE shelf-life temperature/duration not stated; some red RA markers hidden under black (low confidence).
+- [C2] Donadon2009_UNESP_thesis: 20 ripening_times rows, 29 firmness curves; status extracted. 2026-12-11
+- [C2] Chaplin1984_UNSW_PhD: 10 ripening_times rows, 0 firmness curves; status extracted. 2026-12-11
+- [C2] Kok2011_ultralow: 21 ripening_times rows, 0 firmness curves; status extracted. 2026-12-11
+- C4 Sibuyi2018_UL_MSc: 18 ripening_times rows (% fully ripe by day, Fig 4.7) and 66 firmness points (18 curves, Fig 4.6), all figure-digitised; no days-to-ripe reported.
+- [C2] Xavier2024_deepLearning: 6 ripening_times rows, 0 firmness curves; status extracted. 2026-12-11
+- C4 EricksonYamashita1964_temperature: 7 ripening_times rows (text: 6 C >32 d, 9 C 32 d, 21/24/27 C 10 d, 30/33 C >10 d) and 94 firmness points (12 curves, Figs 1/3/5, digitised from scan). 36 vs 39 C curve identity ambiguous.
+- C3 Faubion1992_WAC2_CA: 32 firmness rows (Table 2: 29 groups after 9 wk at 5 C, read at removal; column-shifted rows 1/4% O2 and CO2-shock assigned via text; +3 harvest baselines from Table 1). No days-to-ripe in paper. AI-written (Claude), reader C.
+- C3 CajusteBontemps1994b_RFM: 18 ripening_times rows (% soft/changing/firm by day, Figs 1-3, 3 harvests x 2/5 C x 2/4/6 wk, ripening 20 C). Scanned; read from page images. Fig 3 5 C Cosecha I day 3 ambiguous (low confidence). Task-list firmness_curves items are the same hand-touch % data (no instrumental firmness). AI-written (Claude), reader C.
+- C3 Blakey2009_coldchain: 50 firmness rows (Table 4 densimeter, 1 and 5.5 C x 5 treatments x Start/0/2/5/7 d). Ripening temperature not stated in paper. AI-written (Claude), reader C.
+- C3 Kok2011_WAC7: 9 ripening_times rows (Fig 7 1-MCP x season pixel-digitised; 3 season means from text), pooled over storage T, 22.5 C. AI-written (Claude), reader C.
+- C3 WUR2005_QUEST_Report555: 3 ripening_times rows (censored RTE >21 / >30 d) + 44 firmness rows (Exp 2 Figs 11-14; Avocado 3 Fig 2a/2b constant 5.1/3.0/0.5 C). AI-written (Claude), reader C.
+- C3 Lallu2003_prepack: 8 ripening_times rows (Table 1 % ripe on shelf days 3 and 4; marginal means). Text layer garbled; read from page images. AI-written (Claude), reader C.
+- C3 ObandoParedes2015_WAC8_CA: 8 firmness rows (unstored 0+11 d end-of-shelf 1.0 lbf for T1-T3 plus T0, and 54.8 lbf initial). AI-written (Claude), reader C.

@@ -1,0 +1,1834 @@
+{
+ "source_id": "Donadon2009_UNESP_thesis",
+ "reader": "C",
+ "third_read_batch": "C2",
+ "sections_read": "Resumo; Materiais e Métodos (pp.16-22); Results 4.1.1 Hass Exp I (pp.24-38, Tabelas 1,2,5,6), 4.1.2 Hass Exp II (pp.39-53, Tabelas 7,8,14,15), 4.2.1 Hass Etapa 2 (Tabela 43), 4.3.4 Hass Etapa 3 (Tabelas 79,84,85), Conclusões. Own text extraction + renders of pdf pp.43,62.",
+ "ripening_times": [
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt001",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 5 C x 7 d then 22 C",
+   "storage_T_C": 5.0,
+   "storage_days": 7,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 6,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). "
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt002",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 5 C x 14 d then 22 C",
+   "storage_T_C": 5.0,
+   "storage_days": 14,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 6,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). last evaluation day 6, score still 4 (right-censored)"
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt003",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 5 C x 21 d then 22 C",
+   "storage_T_C": 5.0,
+   "storage_days": 21,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 6,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). last evaluation day 6, score 3"
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt004",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 10 C x 7 d then 22 C",
+   "storage_T_C": 10.0,
+   "storage_days": 7,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 6,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). "
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt005",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 10 C x 14 d then 22 C",
+   "storage_T_C": 10.0,
+   "storage_days": 14,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 2,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). text: 2-4 d for 10 C x 14 or 21 d"
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt006",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 10 C x 21 d then 22 C",
+   "storage_T_C": 10.0,
+   "storage_days": 21,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 4,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). text: 2-4 d"
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt007",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 15 C x 7 d then 22 C",
+   "storage_T_C": 15.0,
+   "storage_days": 7,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 6,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). "
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt008",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 15 C x 14 d then 22 C",
+   "storage_T_C": 15.0,
+   "storage_days": 14,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 2,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). text: 0-2 d for 15 C x 14/21 d"
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt009",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 15 C x 21 d then 22 C",
+   "storage_T_C": 15.0,
+   "storage_days": 21,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 0,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.24-25",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Storage RH 77-79%. Fruit ripened (firmness 0 N) within the window (Tabela 6). score 2 already at transfer (day 0); text 0-2 d"
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt010",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: testemunha, 22 C from harvest",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "aparência da casca aceitável (nota >= 3) [skin appearance acceptable, score >= 3 on 1-5 scale]; vida útil [shelf life] at 22 C",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 13,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.25 (pdf 37), Tabela 2; text p.25 'até 13 dias'",
+   "confidence": "high",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I harvest 24 Sep 2005 (Bauru SP). Days = last evaluation day with skin-appearance score >= 3 in Table 2; text p.24-25 states the same ranges. Firmness reached 2.0 N at day 9 and 0.0 N at day 10 (Tabela 6)."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt011",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: constant 10 C storage (no transfer)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 10.0,
+   "ripening_RH": "79%",
+   "treatment": "control",
+   "endpoint_definition": "conservaram-se por até N dias [kept (acceptable) for up to N days] during storage at constant T (appearance score >= 3)",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 20,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "text p.38 and Conclusões p.197: 'permitiu o amadurecimento em até 20 ... dias' / 'conservaram-se por até 20 dias a 10ºC'",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I fruit held at constant storage T (no 22 C phase). Tabela 1 column 10 C/21: score 3 still at day 21; firmness 0.0 N at day 17 (Tabela 5). Note the firmness endpoint (0 N) is much earlier than the appearance endpoint at 15 C."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt012",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: constant 15 C storage (no transfer)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 15.0,
+   "ripening_RH": "79%",
+   "treatment": "control",
+   "endpoint_definition": "conservaram-se por até N dias [kept (acceptable) for up to N days] during storage at constant T (appearance score >= 3)",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 16,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "text p.38 and Conclusões: '16 dias, a 15ºC'",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp I fruit held at constant storage T (no 22 C phase). Tabela 1 column 15 C/21: score 3 to day 16, 2 at day 18; firmness 0.0 N from day 5 (Tabela 5). Note the firmness endpoint (0 N) is much earlier than the appearance endpoint at 15 C."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt013",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 1 C x 15 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 15,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 8,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.40 (pdf 52) Tabela 8; text p.53 'vida útil ... 8 dias'",
+   "confidence": "high",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Tabela 8: score >=3 to day 8, 2 at day 10."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt014",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 1 C x 30 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 9,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.40 (pdf 52) Tabela 8; text p.53 'de 9 dias, quando armazenados por 30 dias'",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Tabela 8 shows score 3 to day 10 (2 at day 12); text p.40 says 8-10 d; text value 9 d used."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt015",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 1 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 0,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.40 (pdf 52) Tabela 8; Tabela 8 (score 2 at transfer); text p.53 'vida útil muito curta'",
+   "confidence": "medium",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Chilling-injured; never acceptable after transfer by appearance; fruit still softened (Tabela 15)."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt016",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 4 C x 15 d then 22 C",
+   "storage_T_C": 4.0,
+   "storage_days": 15,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 12,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.40 (pdf 52) Tabela 8; text p.53 'foi de 12 dias ao ambiente'",
+   "confidence": "high",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Tabela 8: score 4 to day 12, 3 at day 14 (last evaluation)."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt017",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 4 C x 30 d then 22 C",
+   "storage_T_C": 4.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 12,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.40 (pdf 52) Tabela 8; text p.53",
+   "confidence": "high",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Tabela 8: score 3 at day 12, 2 at day 14."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt018",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 4 C x 45 d then 22 C",
+   "storage_T_C": 4.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 8,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.40 (pdf 52) Tabela 8; Tabela 8 (score 3 to day 8, last evaluation); text p.53 says 'vida útil muito curta'",
+   "confidence": "low",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Table and text disagree; table-derived value given."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt019",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: testemunha, 22 C from harvest",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "endpoint_definition": "vida útil [shelf life] after transfer to 22 C (77% RH), based on skin appearance score >= 3",
+   "endpoint_type": "other (appearance-limited shelf life)",
+   "days": 22,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.40 (pdf 52) Tabela 8; text 'manteve-se aceitável por até 22 dias'",
+   "confidence": "high",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Exp II harvest 12 Aug 2006. Storage 1+/-0.5 C (methods also say 1-2 C, 74% RH) or 4+/-1 C (77% RH); Tabela 8 header says 3-5 C. Firmness (Tabela 15) fell from >13.0 to 1.6 by day 6 and 0.0 by day 14, so appearance shelf life far exceeds softening."
+  },
+  {
+   "row_id": "Donadon2009_UNESP_thesis_C_rt020",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 3 (harvest 1 Aug 2007): hot-water treated (38 C/60 min best), 1+/-0.5 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64-74%",
+   "treatment": "hot water 38 C (60 / 90 min / 90 min + 50 C 1 min) before storage; value stated for heat-treated fruit generally",
+   "endpoint_definition": "vida útil dos frutos foi de até 9 dias ao ambiente [shelf life up to 9 d at ambient 22 C] after 1+/-0.5 C x 45 d, heat-treated fruit",
+   "endpoint_type": "other (shelf life, appearance)",
+   "days": 9,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 5,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.196 (pdf 208) and Resumo",
+   "confidence": "low",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Pooled statement for heat-treated fruit; not separated by heat treatment. Methods say ripening 21-23 C."
+  }
+ ],
+ "firmness_curves": [
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc001",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I (harvest 24 Sep 2005): during constant storage at 5 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 5.0,
+   "ripening_RH": "77-79%",
+   "treatment": "control",
+   "phase": "during storage (constant T)",
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 5,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 7,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 10,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 14,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 17,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 21,
+     "firmness_value": 127.4
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.30 (pdf 42) Tabela 5",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Samples of 5 fruit in duplicate, different fruit each date."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc002",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I (harvest 24 Sep 2005): during constant storage at 10 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 10.0,
+   "ripening_RH": "77-79%",
+   "treatment": "control",
+   "phase": "during storage (constant T)",
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 5,
+     "firmness_value": 90.2
+    },
+    {
+     "day": 7,
+     "firmness_value": 67.6
+    },
+    {
+     "day": 10,
+     "firmness_value": 67.6
+    },
+    {
+     "day": 14,
+     "firmness_value": 56.8
+    },
+    {
+     "day": 17,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 21,
+     "firmness_value": 2.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.30 (pdf 42) Tabela 5",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Samples of 5 fruit in duplicate, different fruit each date."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc003",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I (harvest 24 Sep 2005): during constant storage at 15 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 15.0,
+   "ripening_RH": "77-79%",
+   "treatment": "control",
+   "phase": "during storage (constant T)",
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 67.6
+    },
+    {
+     "day": 5,
+     "firmness_value": 0
+    },
+    {
+     "day": 7,
+     "firmness_value": 0
+    },
+    {
+     "day": 10,
+     "firmness_value": 0
+    },
+    {
+     "day": 14,
+     "firmness_value": 0
+    },
+    {
+     "day": 17,
+     "firmness_value": 0
+    },
+    {
+     "day": 21,
+     "firmness_value": 0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.30 (pdf 42) Tabela 5",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Samples of 5 fruit in duplicate, different fruit each date."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc004",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 5 C x 7 d then 22 C",
+   "storage_T_C": 5.0,
+   "storage_days": 7,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 2,
+     "firmness_value": 17.6
+    },
+    {
+     "day": 4,
+     "firmness_value": 3.9
+    },
+    {
+     "day": 6,
+     "firmness_value": 3.9
+    },
+    {
+     "day": 8,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 10,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc005",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 5 C x 14 d then 22 C",
+   "storage_T_C": 5.0,
+   "storage_days": 14,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 89.2
+    },
+    {
+     "day": 2,
+     "firmness_value": 18.6
+    },
+    {
+     "day": 4,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 8,
+     "firmness_value": 6.9
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc006",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 5 C x 21 d then 22 C",
+   "storage_T_C": 5.0,
+   "storage_days": 21,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 2,
+     "firmness_value": 14.7
+    },
+    {
+     "day": 4,
+     "firmness_value": 2.9
+    },
+    {
+     "day": 6,
+     "firmness_value": 1.0
+    },
+    {
+     "day": 8,
+     "firmness_value": 2.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc007",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 10 C x 7 d then 22 C",
+   "storage_T_C": 10.0,
+   "storage_days": 7,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 90.2
+    },
+    {
+     "day": 2,
+     "firmness_value": 4.9
+    },
+    {
+     "day": 4,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 1.0
+    },
+    {
+     "day": 8,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 10,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc008",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 10 C x 14 d then 22 C",
+   "storage_T_C": 10.0,
+   "storage_days": 14,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 89.2
+    },
+    {
+     "day": 2,
+     "firmness_value": 17.6
+    },
+    {
+     "day": 4,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 8,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc009",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 10 C x 21 d then 22 C",
+   "storage_T_C": 10.0,
+   "storage_days": 21,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 2,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 4,
+     "firmness_value": 1.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc010",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 15 C x 7 d then 22 C",
+   "storage_T_C": 15.0,
+   "storage_days": 7,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 2,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 4,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 8,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 10,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc011",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 15 C x 14 d then 22 C",
+   "storage_T_C": 15.0,
+   "storage_days": 14,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 2,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 4,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 8,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc012",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: 15 C x 21 d then 22 C",
+   "storage_T_C": 15.0,
+   "storage_days": 21,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 2,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc013",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp I: testemunha (22 C, 77% RH, no cold storage)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": null,
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 85.3
+    },
+    {
+     "day": 7,
+     "firmness_value": 38.2
+    },
+    {
+     "day": 9,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 10,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 13,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 16,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 18,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.31 (pdf 43) Tabela 6",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc014",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II (harvest 12 Aug 2006): during storage at 1 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 1.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during storage (constant T)",
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 15,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 30,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 45,
+     "firmness_value": 127.4
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.49 (pdf 61) Tabela 14",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Text says 4 C firmness went '>13,0N para 10,3N' while table gives 127.4 -> 100.9 N: text uses kgf-like numbers (13.0 kgf = 127.4 N; 10.3 kgf = 100.9 N)."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc015",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II (harvest 12 Aug 2006): during storage at 4 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 4.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during storage (constant T)",
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 15,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 30,
+     "firmness_value": 120.5
+    },
+    {
+     "day": 45,
+     "firmness_value": 100.9
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.49 (pdf 61) Tabela 14",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Text says 4 C firmness went '>13,0N para 10,3N' while table gives 127.4 -> 100.9 N: text uses kgf-like numbers (13.0 kgf = 127.4 N; 10.3 kgf = 100.9 N)."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc016",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 1 C x 15 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 15,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 13.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 8.8
+    },
+    {
+     "day": 6,
+     "firmness_value": 4.8
+    },
+    {
+     "day": 9,
+     "firmness_value": 1.9
+    },
+    {
+     "day": 12,
+     "firmness_value": 4.9
+    },
+    {
+     "day": 15,
+     "firmness_value": 0.8
+    },
+    {
+     "day": 18,
+     "firmness_value": 0.1
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Column header for 4 C arm reads '3-5ºC'."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc017",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 1 C x 30 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 13.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 2.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 3.9
+    },
+    {
+     "day": 9,
+     "firmness_value": 1.6
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.9
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Column header for 4 C arm reads '3-5ºC'."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc018",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 1 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 4.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 1.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.2
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Column header for 4 C arm reads '3-5ºC'."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc019",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 4 C x 15 d then 22 C",
+   "storage_T_C": 4.0,
+   "storage_days": 15,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 13.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 3.8
+    },
+    {
+     "day": 6,
+     "firmness_value": 1.4
+    },
+    {
+     "day": 9,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.5
+    },
+    {
+     "day": 15,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Column header for 4 C arm reads '3-5ºC'."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc020",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 4 C x 30 d then 22 C",
+   "storage_T_C": 4.0,
+   "storage_days": 30,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 12.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 0.8
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.4
+    },
+    {
+     "day": 9,
+     "firmness_value": 0.4
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.2
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Column header for 4 C arm reads '3-5ºC'."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc021",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: 4 C x 45 d then 22 C",
+   "storage_T_C": 4.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 8.1
+    },
+    {
+     "day": 3,
+     "firmness_value": 1.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 1.3
+    },
+    {
+     "day": 9,
+     "firmness_value": 0.4
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Column header for 4 C arm reads '3-5ºC'."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc022",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Exp II: testemunha (22 C)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 22.0,
+   "ripening_RH": "77%",
+   "treatment": "control",
+   "phase": null,
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 13.0
+    },
+    {
+     "day": 2,
+     "firmness_value": 13.0
+    },
+    {
+     "day": 4,
+     "firmness_value": 9.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 1.6
+    },
+    {
+     "day": 8,
+     "firmness_value": 2.5
+    },
+    {
+     "day": 10,
+     "firmness_value": 0.2
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.6
+    },
+    {
+     "day": 14,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 16,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 18,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 20,
+     "firmness_value": 0.2
+    }
+   ],
+   "firmness_unit": "as printed in Tabela 15 (labelled Newtons, but '>13,0' equals the 127.4 N instrument maximum, so values appear to be kgf; x9.8 for N); '>13.0' recorded as 13.0 right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.50 (pdf 62) Tabela 15",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc023",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 2 (harvest 1 Aug 2007): during storage at 1+/-0.5 C (74% RH)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 1.0,
+   "ripening_RH": "74%",
+   "treatment": "control",
+   "phase": "during storage",
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 15,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 30,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 45,
+     "firmness_value": 127.4
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.110 (pdf 122) Tabela 43",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc024",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 2: 1+/-0.5 C x 45 d then 22 C (64% RH)",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 26.5
+    },
+    {
+     "day": 6,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 9,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 12,
+     "firmness_value": 3.9
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.110 (pdf 122) Tabela 43",
+   "confidence": "high",
+   "reader": "C",
+   "notes": ""
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc025",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 2: testemunha (22 C, 64% RH)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64%",
+   "treatment": "control",
+   "phase": null,
+   "days_counted_from": "harvest",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 36.3
+    },
+    {
+     "day": 9,
+     "firmness_value": 3.9
+    },
+    {
+     "day": 12,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 15,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 18,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.110 (pdf 122) Tabela 43",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Day 3 printed as '127,4' (no '>')."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc026",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 3 (harvest 1 Aug 2007): testemunha (not heat treated), 1+/-0.5 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64%",
+   "treatment": "control",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 16.7
+    },
+    {
+     "day": 6,
+     "firmness_value": 16.7
+    },
+    {
+     "day": 9,
+     "firmness_value": 2.0
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.193 (pdf 205) Tabela 85",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Table 85 storage rows list days 0,7,14,21,28 (all >127.4 N) although methods/title say 45 d at 1+/-0.5 C (74% RH); storage_days recorded as 45. Methods give ripening 21-23 C."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc027",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 3 (harvest 1 Aug 2007): 38 C/60 min hot water, 1+/-0.5 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64%",
+   "treatment": "hot water 38 C 60 min",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 19.6
+    },
+    {
+     "day": 6,
+     "firmness_value": 7.8
+    },
+    {
+     "day": 9,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.193 (pdf 205) Tabela 85",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Table 85 storage rows list days 0,7,14,21,28 (all >127.4 N) although methods/title say 45 d at 1+/-0.5 C (74% RH); storage_days recorded as 45. Methods give ripening 21-23 C."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc028",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 3 (harvest 1 Aug 2007): 38 C/90 min hot water, 1+/-0.5 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64%",
+   "treatment": "hot water 38 C 90 min",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 19.6
+    },
+    {
+     "day": 6,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 9,
+     "firmness_value": 0.0
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.193 (pdf 205) Tabela 85",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Table 85 storage rows list days 0,7,14,21,28 (all >127.4 N) although methods/title say 45 d at 1+/-0.5 C (74% RH); storage_days recorded as 45. Methods give ripening 21-23 C."
+  },
+  {
+   "curve_id": "Donadon2009_UNESP_thesis_C_fc029",
+   "source_id": "Donadon2009_UNESP_thesis",
+   "group": "Etapa 3 (harvest 1 Aug 2007): 38 C/90 min + 50 C/1 min, 1+/-0.5 C x 45 d then 22 C",
+   "storage_T_C": 1.0,
+   "storage_days": 45,
+   "storage_atmosphere": "air",
+   "ripening_T_C": 22.0,
+   "ripening_RH": "64%",
+   "treatment": "hot water 38 C 90 min + 50 C 1 min",
+   "phase": "after transfer to 22 C",
+   "days_counted_from": "removal from storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 127.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 23.5
+    },
+    {
+     "day": 6,
+     "firmness_value": 5.9
+    },
+    {
+     "day": 9,
+     "firmness_value": 8.8
+    },
+    {
+     "day": 12,
+     "firmness_value": 0.0
+    }
+   ],
+   "firmness_unit": "N (penetrometer FT 327, 8 mm tip); '>127.4' recorded as 127.4 = instrument maximum (13 kgf), right-censored",
+   "instrument": "penetrometer FT 327, 8 mm probe",
+   "data_form": "table",
+   "location": "p.193 (pdf 205) Tabela 85",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Table 85 storage rows list days 0,7,14,21,28 (all >127.4 N) although methods/title say 45 d at 1+/-0.5 C (74% RH); storage_days recorded as 45. Methods give ripening 21-23 C."
+  }
+ ],
+ "status": "extracted",
+ "notes": "Endpoint used by the thesis is 'vida útil' limited by skin appearance (score >=3), not softening; fruit softened (0 N) much earlier than the appearance endpoint in controls. Exp II Tabela 15 firmness appears to be in kgf despite the N label. Reader B's 5 C/7-21 d and Exp II 15 d storage curves are included among the firmness curves. Storage atmosphere: air (loose fruit). No error terms reported for these tables."
+}
