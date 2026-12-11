@@ -1,0 +1,36 @@
+{
+ "source_location": "Hopkirk, White, Beever & Forbes 1994, NZ J Crop Hort Sci 22:305-311; Table 3, journal page 309 (PDF page 5 of 7), bottom of page spanning both columns. Methods for the experiment on p. 306 ('Interaction between storage and ripening temperatures'); results text on p. 308.",
+ "caption": "Table 3 Shelf life, incidence of postharvest rots, uneven ripening, internal browning, and vascular browning in 'Hass' avocado fruit stored at various temperatures for 10 days and then ripened at various temperatures. (1992 data.) (Within a column, values within each group at the same storage temperature which are followed by the same letter do not differ significantly according to Duncan's multiple range test (P < 0.05); ANOVA = analysis of variance.)",
+ "shelf_life_days": {
+  "6": {
+   "15": 11.3,
+   "18": 11.8,
+   "20": 10.0,
+   "25": 10.4
+  },
+  "15": {
+   "15": 10.3,
+   "20": 6.9,
+   "25": 9.1
+  },
+  "20": {
+   "20": 5.0,
+   "25": 5.0
+  },
+  "25": {
+   "20": null,
+   "25": 6.1
+  }
+ },
+ "uncertainty": "No SE, SD or LSD is printed for shelf life. Only ANOVA P-values and Duncan letters. Shelf-life column ANOVA rows: within storage 6 C: blank (no P printed, no letters); within storage 15 C: P < 0.05 (letters 10.3a, 6.9b, 9.1a); within storage 20 C: blank; across storage temperatures at ripening 15 C: blank; at ripening 20 C: P < 0.001; at ripening 25 C: P < 0.001. Design: four replicates of 22 fruit per treatment (methods, p. 306). Units: days at the ripening temperature (column header 'Shelf life (days)').",
+ "notes": "Shelf life is defined in Methods (p. 305) as 'the mean time (at the ripening temperature) for all fruit within a treatment to reach the fully ripe stage'; 'fully ripe' was usually 1-2 days after optimum eating firmness, judged daily by hand-squeezing. Printed cells exactly: 6/15 11.3, 6/18 11.8, 6/20 10.0, 6/25 10.4, 15/15 10.3a, 15/20 6.9b, 15/25 9.1a, 20/20 5.0, 20/25 5.0, 25/25 6.1. Values are read directly from Table 3 (a printed table, not a figure, so no digitising). The OCR text layer was checked against a full-resolution render of the page image; all 10 shelf-life values agree between OCR and image. Every printed row has a shelf-life value; no cell is blank, '-', or 'ripe on removal'. Storage 25 C / ripening 20 C is set to null: the Methods wording ('ripening at each of 15 (following 6 and 15 C storage only), 18 (after 6 C only), 20, or 25 C') could imply this cell, but Table 3 has no 25->20 row (only 25->25). Other combinations (20->15, 20->18, 25->15, 25->18, 15->18) are outside the stated design and are omitted. Results text (p. 308) agrees qualitatively: of fruit ripened at 15 or 20 C, fruit stored at 6 C had a longer shelf life than fruit stored at 15 or 20 C, and for fruit ripened at 25 C, storage at 6 C still gave a longer shelf life. The OCR layer puts the across-storage ANOVA P-values in the wrong columns (e.g. 'ANOVA 15 ... P < 0.05' looks like shelf life in the raw text); the image shows that P < 0.05 is in the stem-end rot column, and the shelf-life cell for ANOVA at ripening 15 C is blank. Not used: 1991 Table 2 (6 C storage, then ripening at 15/20/25/30 C) and 1990 Table 1; these are different experiments.",
+ "sections_read": [
+  "Abstract (p. 305)",
+  "Methods: general, Storage temperature, Ripening temperature, Interaction between storage and ripening temperatures, Rate of rot development (pp. 305-306)",
+  "Results: Storage temperature and length of storage, Ripening temperatures, Interaction between storage and ripening temperatures (pp. 307-308)",
+  "Table 3 caption, headers, all rows and ANOVA rows (p. 309), verified on page image",
+  "Tables 1 and 2 captions (identified as other experiments only)",
+  "Discussion (pp. 309-310)",
+  "Figure captions 1-3 (pp. 310-311; not relevant to 1992 shelf life)"
+ ]
+}
