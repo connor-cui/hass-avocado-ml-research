@@ -1,4 +1,10 @@
-# Test B protocol: FREEZE CANDIDATE v3, not frozen (2026-12-08)
+# Test B protocol: FREEZE CANDIDATE v4, not frozen (2026-12-11)
+
+v4 (12-11, after the student asked to focus on Ailsa Craig and get new data quickly): a pre-freeze metadata check
+showed the v3 candidate labs are almost all on-vine stage series (rule X1), so test B now draws on **unseen** data
+only: a sealed literature search, library copies and author replies (test B, fixed date 2027-03-01), and the
+student's own experiment (test C, its own locked addendum). Arm B2 is dropped. v3 is kept in
+`docs/protocol_versions/testB/`.
 
 AI-drafted (Claude). Built from `reports/Ailsa Craig gaps after test A.md` section (b), the research-grade report
 task (a)11, and two rounds of independent AI critique (12-07, 12-08; deviations log). **It binds nothing** until the
@@ -10,7 +16,7 @@ change any of them before approving, and the (R) marks are removed in the frozen
 ## 0. Question and claims
 
 Test A (2 clusters, scored once on 2026-12-06) gave a direction only. Test B asks, on new independent Ailsa Craig
-labs, whether **the Gwanpua v2 model package as registered** (mechanism plus its start-stage pooling of the starting
+labs whose values no one on the project has seen, whether **the Gwanpua v2 model package as registered** (mechanism plus its start-stage pooling of the starting
 state) forecasts ethylene curves better than **the strongest pre-specified empirical comparator**. It is a
 comparison of model packages: a win cannot by itself be attributed to the mechanism rather than to the stage
 information, so a like-for-like contrast is reported beside it (section 4).
@@ -24,15 +30,32 @@ information, so a like-for-like contrast is reported beside it (section 4).
   at least 3 points for cold and at least 4 points for warm (so a warm score uses at least 2 points), passing
   exclusion rules X1-X3 and X5-X7 of `docs/ailsa_craig_protocol_screen.md`; X4 is replaced by section 5. A series
   with no stated start stage is assigned stage "unknown" and uses each model's all-series rule.
-- **Candidate sources:** already-digitised labs outside development and test A (Nottingham, CNR, Vineland, Tianjin,
-  Hyderabad, IBCAS, CAU Fu, Murray 1993); library copies; author replies that arrive before the freeze addendum
-  deadline; the student's own experiment (section 8).
-- **Arm B2 (R: yes):** comparable wild-type cultivars (Micro-Tom, Moneymaker, Momotaro), analysed and reported
-  separately and descriptively. Arm B2 makes no claim and is never pooled with Ailsa Craig.
-- **Prior exposure (Weston et al. 2019):** every already-digitised candidate series above was digitised, and its
-  values therefore seen, by AI agents during data collection, before this protocol. Model choices for test B were
-  made on development and test-A data, not on these series, but the claims below are conditional on this
-  disclosure. Only the own experiment and series obtained after the freeze are unseen.
+- **Sources (v4): unseen data only.** A series can enter test B only if no ethylene value from it has been seen
+  by anyone on the project (student or AI) before its values are opened at scoring:
+  1. New papers found by the sealed search under `docs/ailsa_craig_testB_search_protocol.md` (design facts screened
+     from Methods only; exposure log `results/ailsa_craig_testB_search/exposure_log.md`). A paper logged there as
+     exposed is excluded.
+  2. Library copies of paywalled papers whose values were never digitised (at the freeze: LIL17, MUR93; others the
+     search lists as paywalled).
+  3. Raw data from author replies.
+  The intake window closes on **2027-02-01**, a fixed calendar date set without reference to how many clusters
+  exist. Sources after that go to a later locked test.
+- **Already-digitised candidates (provisional verdicts, fixed now; the post-freeze re-screen can change a verdict
+  only on an error of fact in the metadata, recorded with its evidence):**
+
+  | Lab (series) | Verdict | Reason |
+  |---|---|---|
+  | CNR (CIG22), Vineland (ELS16), Hyderabad (BOD16, KIL13, KIL17), IBCAS (QIN16, WAN17, WAN21A), CAU Fu (GAO18, GAO20, LIS18), Nottingham/HRI (THO99) | excluded | X1: on-vine stage series |
+  | Nottingham (LU01) | excluded | values seen (digitised); handling also not stated (X1 unverified) |
+  | Tianjin (LIL17), Murray 1993 (MUR93) | source 2 above | paywalled, not digitised; eligibility judged from the library copy's Methods only |
+
+  Every other series already in `Ailsa_Craig_Integrated.csv` was used in development or test A, or was excluded
+  under X1-X7, and is not a test-B candidate.
+- **No arm B2 (v4):** other cultivars have their own arms under `cultivar_models/`; any cross-cultivar comparison
+  follows `docs/cross_cultivar_pooling_protocol_DRAFT.md`.
+- **Prior exposure (Weston et al. 2019):** because test B admits unseen series only, the earlier disclosure (that
+  the v3 candidates had been digitised and seen by AI agents) no longer applies to test B. Model choices for test B
+  were made on development and test-A data.
 
 ## 2. Models frozen for test B
 
@@ -110,29 +133,36 @@ Series with a stated constant temperature use it. "Room temperature" or unstated
 (19-25 C, step 0.5, weights N(22, 1.5)). An author-supplied temperature counts only if it arrives before the freeze
 addendum for that cluster.
 
-## 6. Size target and scoring date
+## 6. Size and scoring date
 
-- Decision threshold G >= 6 independent Ailsa Craig clusters; target G = 8.
-- Scoring happens **once, on a fixed date, with no early stop**: the later of 2027-09-01 and 3 weeks after the own
-  experiment's last reading, but no later than 2027-11-30 (R). Labs may accumulate until then; values are not opened
-  before scoring.
-- If fewer than 3 clusters exist on that date, test B is reported as not evaluable and the series are held for a
-  later analysis under the e-value rule.
+- Decision threshold G >= 6 independent Ailsa Craig clusters for a significance test (section 4); G = 3-5 gives
+  estimation only; G < 3: test B is reported as not evaluable and its series are held for a later locked test.
+- **Scoring happens once, on 2027-03-01, with no early stop** (a fixed calendar date, chosen before any test-B value was opened,
+  to leave time for sealed digitisation, refits and an independent review of the scoring script). Values are not
+  opened before scoring.
+- **No reuse for new significance tests:** test-B clusters, scored or held, enter any later test only through the
+  cumulative e-value (section 4), never through a new permutation test.
 
 ## 7. Procedure (as for test A)
 
 1. Student approves; frozen copy and SHA-256 recorded; frozen protocol deposited on OSF (secondary-data
-   preregistration template) before step 2.
-2. Re-screen candidates by metadata only (IDs, labs, times, stage, temperature, enclosure); record cluster
+   preregistration template) before step 2. An embargoed registration is acceptable, so no name becomes public
+   before a parent's decision; the embargo is lifted no later than the first public report of any test-B result.
+2. Re-screen candidates by metadata only, under the search protocol and the section-1 table, (IDs, labs, times, stage, temperature, enclosure); record cluster
    membership and a per-lab relatedness table (cultivar, temperature, start stage, enclosure, assay, units,
    harvest, distance from the training labs; Debray et al. 2015). Hash the list.
 3. Refit the 6-lab models; freeze fits by hash; list the active stage groups; compute and save development
    directions, D and the prior scales.
 4. Write the scoring script from the frozen protocol alone; independent review; hash; guarded, once-only run with a
    lock, exactly as `score_testA.py`.
-5. Late series enter only through a dated, hashed addendum written before their values are opened.
+5. Every source that arrives before 2027-02-01 enters only through a dated, hashed addendum written before its
+   values are opened; each is digitised sealed (values written to `sealed/`, never displayed) and opened only by the
+   scoring script.
 
-## 8. The student's own experiment (one cluster with known temperature)
+## 8. Test C: the student's own experiment (one cluster with known temperature)
+
+Test C is a separate locked test with its own short addendum, written and hashed before harvest, using the frozen
+test-B models unchanged. It is the only data collected after the model was built.
 
 - Home-grown Ailsa Craig. **Two harvest stages, mature green and breaker (R)** (USDA 7 CFR 51.1860), because the
   test-A advantage was largest in breaker-start series and a breaker-only design would pick the favourable case.
@@ -146,8 +176,11 @@ addendum for that cluster.
 - **Registered within-lab prediction before harvest:** the frozen model's predicted ratio of time to peak at 15 C to
   that at 25 C, with an interval from the parameter bootstrap. A within-lab ratio removes lab effects and is a
   sharper test of the temperature transfer than one cluster's shape score.
-- The experiment counts as one test-B cluster: its lab difference is the mean of its stage x temperature cell
-  differences; each cell is also reported separately.
+- **Test C outcomes, fixed now:** (1) primary: the sign of the experiment's lab difference (Gwanpua v2 minus the
+  SITAR-type comparator, cold shape score; the mean of its stage x temperature cell differences), which updates the
+  cumulative e-value; one cluster gives no significance claim. (2) Registered prediction: the observed 15 C / 25 C
+  time-to-peak ratio falls inside the frozen model's 90 % parameter-bootstrap interval (pass) or not (fail),
+  computed per stage and reported per cell.
 
 ## 9. Reporting and wording
 
