@@ -143,3 +143,50 @@ The heat "failure" (failure 1) is also re-read (`research_notes/.../heat_suppres
 1978's average ripening rate at 30 °C. The 1.07-1.18 ratios in Erickson and Hopkirk measure whether the WHOLE sample
 ripened properly, which is a different endpoint (uneven ripening and flesh damage). The honest response is a declared
 validity range (≤ about 27 °C), not a heat term fitted to that endpoint.
+
+## Correction (11 Dec, after audit A — `audit_refine_A.md`) and refinement part A results
+
+**The 10 Dec addendum's storage conclusion was wrong.** It compared the mixed after-storage Q10 with a cold-only
+no-storage Q10, which repeats the same warm/cold confound it set out to remove. Split by side:
+
+| Clean points | Observed Q10 (median) | Model Q10 | Mean log error |
+|---|---|---|---|
+| Cold side, no storage (Erickson) | 2.40 | 2.38 | −0.02 |
+| Cold side, after storage (Hopkirk 15 °C; Nthai early/mid 16 °C) | 2.95 | 2.04 | +0.13 |
+
+So the after-storage gap *widens* when side is controlled, and failures 2 and 3 are the same failure. Storage and data
+set cannot be separated here: Erickson is the only no-storage set, and there are no warm no-storage clean points. The
+honest summary is "undetermined, three cold after-storage points".
+
+Other fixes:
+- The clean-point Q10 ranges are 1.81-3.10 observed and 2.04-2.84 model on the cold side (1.14-3.10 overall).
+- The warm-side drop is a property of the mechanism, not "natural".
+- "Storage does not change Q10" has no opened source; read it as a hypothesis.
+- `diag_hold` ran chamber 0.0 only: 12.5% of draws ripe at transfer in the 28-d hold. The earlier 13-23% figure is the
+  union over both chambers.
+
+**Refinement part A** (`protocol_refine.json`, frozen `e0ead98` before results `d993e49`; exploratory, all data seen):
+
+| Model | Macro MAE | Erickson | Hopkirk | Nthai | Coverage 90% | IS90 |
+|---|---|---|---|---|---|---|
+| M0 frozen factor | **0.110** | **0.059** | **0.166** | 0.106 | 0.90 | 0.70 |
+| M1 hierarchical sensitivity | 0.113 | 0.063 | 0.166 | 0.112 | 0.80 | 0.56 |
+| M2 equal-weight rule average | 0.127 | 0.076 | 0.211 | **0.093** | – | – |
+| M3 thermal time (Tb ≈ 4 °C) | 0.121 | 0.067 | 0.185 | 0.112 | – | – |
+
+- **Point forecasts.** Every candidate is "NO WORSE" by the frozen rule, but M1 and M3 are worse than the frozen
+  factor in all 3 folds, and M2 in 2 of 3. The frozen factor has the lowest fold error in 8 of 9 comparisons.
+- **M1's interval-score gain is fragile.**
+  - One point (Hopkirk 25 °C, missed by both models) accounts for −1.41 of the −1.38 total difference. Without it, IS90 is
+    0.552 vs 0.556, and the point-by-point split is 5-5.
+  - Coverage falls from 0.90 to 0.80 and CRPS ties (0.074 vs 0.076).
+  - M1 replaces the mechanism's parameter uncertainty with a prior-driven between-set term: τ is not identified from
+    3 groups (coverage 0.80 at prior scale 0.15, 1.00 at 0.5). Its interval also does not narrow near the reference
+    temperature.
+  - Not adopted on this evidence.
+- **Post hoc design choices.** The clean flags, the candidate list and M1's priors were all chosen after seeing where the
+  frozen factor failed. `run_lodo_sens.py` was written after the main results and is not hashed.
+
+**Blind holdout 3** (`model/hass_blind_holdout3/`, scored once) then tested the same lab's unseen 1992 season. There, the
+ripening temperature barely mattered (implied Q10 about 1.0-1.3), so a temperature-blind rule beat every temperature
+model. See that folder's README.
