@@ -181,10 +181,51 @@ tau 0.1. At Ea 70, 15 C no longer takes off at f0 0.24, and every design except 
   frozen model's estimate actually scatters by. Ea keeps information that a pure time-scale cannot imitate: kclim
   carries Ea_clim while kdiff has its own fixed activation energy, so temperature changes the shape and height of the
   peak, not just its timing.
-- **So the random effect should help a lot, if it works as the linear theory says.** The simulations in 5e test this.
+- **So the random effect should help a lot, if it works as the linear theory says.** The simulations in 5e confirm
+  this: observed SD 5.2 at s 0.1 against the predicted 5.4.
 - **Most extra data helps little once timing noise is admitted.** The exception is a series cold enough to sit far from
   the existing ones in 1/T and still ripen. Extra lots at existing temperatures average down the lot noise only
   slowly, because each lot brings its own time-scale.
+
+### 5e. Does the timing random effect work? Synthetic recovery, paired with 5b (`evaluation/eval_time_re.py core`; `evaluation/compare_time_re.py`)
+Same 36 simulated datasets as 5b (same random streams), refitted with the per-series log time-scale random effect at a
+fixed tau = 0.1 (labelled sensitivity model, not the frozen protocol). Truth Ea 59, f0 0.24, sigma 0.15; 4 starts;
+profile intervals. Outputs: `results/evaluation/time_re_recovery.jsonl`, `time_re_recovery_summary.json`,
+`time_re_vs_frozen_core.json`. Interval score is Gneiting-Raftery at alpha 0.05 (lower is better).
+
+| Timing spread s | Model | Bias | SD | RMSE | Max abs error | Coverage (Wilson 95%) | Median width | Mean interval score |
+|---|---|---|---|---|---|---|---|---|
+| 0 | frozen | +0.4 | 3.5 | 3.3 | 7.8 | 11/12 | 11.5 | 19.3 |
+| 0 | random effect | +2.5 | 5.3 | 5.7 | 9.8 | 11/12 (0.65-0.99) | 21.1 | 20.9 |
+| 0.1 | frozen | +1.9 | 19.0 | 18.3 | 31.0 | 4/12 | 13.8 | 367 |
+| 0.1 | random effect | +4.3 | 5.2 | 6.6 | 12.2 | 11/12 (0.65-0.99) | 21.6 | 32 |
+| 0.2 | frozen | +5.5 | 25.2 | 24.8 | 55.7 | 5/12 | 18.7 | 526 |
+| 0.2 | random effect | +3.5 | 8.0 | 8.4 | 19.5 | 10/12 (0.55-0.95) | 22.0 | 67 |
+
+Other metrics (random effect): median |peak-time error| at 15/20/25 C is 0.4/0.13/0.10 days at s 0, rising to
+0.8/0.3/0.18 days at s 0.2. Estimated lot time-scales correlate 0.87 (s 0.1) and 0.91 (s 0.2) with the true ones, with
+shrinkage slope 0.76. The standardised error (error divided by the interval width / 3.92, i.e. by an implied SE) has SD 1.02, 0.95 and 1.38. sigma-hat
+stays at 0.14-0.15 (truth 0.15); the frozen model inflates it to 0.17 and 0.22 to soak up the timing misfit.
+No run failed to converge; no interval hit a bound.
+
+**What it means.**
+- **The random effect does what the linear theory predicted.** At s 0.1 the Ea SD falls from 19 to 5.2. The Fisher
+  calculation in 5d predicted 5.4. Coverage goes from 4/12 to 11/12, and the worst error falls from 31 to 12 kJ/mol.
+  The paired sign tests are not significant with 12 pairs (p 0.15 to 0.39). The size of the change is still large:
+  the mean interval score falls about 11-fold at s 0.1 and 8-fold at s 0.2.
+- **It has a cost when there is no timing noise.** At s 0 the frozen model is better: SD 3.5 against 5.3, interval
+  1.8 times narrower, and its interval score is lower on 11 of 12 paired datasets (sign test p 0.006). The two mean
+  interval scores are almost equal (19.3 against 20.9), so the price is wider intervals, not missed coverage.
+- **A small upward bias, +2.5 to +4.3 kJ/mol, appears at every s.** It is about half an SD, so it does not break
+  coverage here. A likely cause is the shrinkage of lot time-scales toward zero (slope 0.76): part of the remaining
+  lot timing is still credited to temperature. It needs checking at other Ea values (the `range` batch) before it is
+  called systematic.
+- **At s 0.2 the fixed tau 0.1 is too small.** Both misses at s 0.2 lie above the truth (78.5 and 74.6), and the
+  standardised-error SD is 1.38. The `tau` batch refits with tau 0.2 to see whether matching tau to the true spread
+  removes them.
+- **Caveat: this is the easy case.** The simulated perturbation is exactly the time-scale the random effect models.
+  The `mech` batch (a fixed delay in days and a per-lot ripeness offset in f0) tests what happens when the lot
+  differences have a different shape.
 
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
@@ -304,7 +345,7 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 | Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
 | Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
 | Timing-noise recovery | done: s = 0.1 gives Ea SD 19 (vs 3.5) and coverage 4/12 | exploratory; never replaces criterion 4 |
-| Per-series random time-scale (or simulation-calibrated interval inflation) | proposed | labelled sensitivity after the gate; prior SD for the time-scale to be fixed before any real score |
+| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; mech/tau/range batches running | labelled sensitivity after the gate; tau to be fixed before any real score |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |
