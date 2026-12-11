@@ -36,7 +36,7 @@ The scorer compared mean errors over **different cells**. The model is undefined
 - **10 C:** shelf life holds up longer than the model predicts. At 3 weeks the observed ratio is 0.89, against 0.26 from the model. The model's 10 C storage ripening is too fast, but by 5 weeks the fruit really are ripe at removal (0.1 d).
 - **Temperature at a fixed duration (P2):** the 4 C / 6 C ratio is about 1 in the data. The model's ratio grows with duration, up to 1.43.
 
-This is the same failure seen in holdout 3 and the LODO tests: **the model's cold-temperature response is too steep**. Holdout 3 found too little ripening at a 6 C hold; this test finds too much at 6–10 C over weeks. Both point to the cold-side temperature dependence (activation energies and the climacteric switch), not to a random miss.
+**How this relates to holdout 3 (claim to be checked by the audits):** the two misses point in *different* directions. Holdout 3 found too little ripening during a 10 d hold at 6 C. This test finds too much shelf-life loss over weeks at 6–10 C. So the shape of the model's storage-phase dynamics is wrong (slow start, then too fast), not just its speed. One plateau or rate parameter would not obviously fix both.
 - The authors attribute the long 0–2 C shelf lives to chilling-related uneven ripening. The S1 rows are secondary for that reason.
 
 Files: `results/score4.json`, `extracted4.json`, `extraction_A/`, `extraction_B/`, `frozen_holdout4.*`, `deviations_holdout4.json`.
