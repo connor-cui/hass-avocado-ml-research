@@ -227,6 +227,43 @@ No run failed to converge; no interval hit a bound.
   The `mech` batch (a fixed delay in days and a per-lot ripeness offset in f0) tests what happens when the lot
   differences have a different shape.
 
+### 5f. When the lot differences have a different shape (`eval_time_re.py mech`; misspecification test)
+Two kinds of lot difference that the time-scale random effect does not model. Frozen and random-effect fits share
+each simulated dataset (paired). 12 replicates each; truth Ea 59, f0 0.24, sigma 0.15.
+- **shift**: each series is moved earlier or later by d ~ N(0, 1 day): a lag, not a change of rate.
+- **f0lot**: each series has its own ripeness at the start (logit f0 offset ~ N(0, 0.3)), while the fit makes the A3
+  series share one f0.
+
+| Lot difference | Model | Bias | Median error | SD | RMSE | Coverage (misses below / above) | Median width | Interval score |
+|---|---|---|---|---|---|---|---|---|
+| 1-day lag | frozen | +0.7 | +2.5 | 11.6 | 11.2 | 4/12 (4 / 4) | 13.3 | 168 |
+| 1-day lag | random effect | -5.8 | -7.6 | 7.7 | 9.4 | 7/12 (4 / 1) | 21.1 | 63 |
+| f0 offset 0.3 | frozen | +4.0 | -1.3 | 17.0 | 16.8 | 6/12 (2 / 4) | 20.8 | 233 |
+| f0 offset 0.3 | random effect | +4.5 | +3.8 | 8.4 | 9.2 | 8/12 (0 / 4) | 24.3 | 78 |
+
+Standardised-error SD: lag 3.28 (frozen) and 1.47 (random effect); f0 offset 3.10 and 1.38. Median |15 C peak-time
+error| for a new lot is about 7.5 days under f0 offsets with either model, against 0.4-0.7 days in every other case.
+Regressing the Ea error on the per-series perturbations (output not saved; numbers from the run log):
+- **Lag, random effect:** intercept -5.9, R2 0.79. The bias is not explained by the sign of any one series' lag.
+- **Lag, frozen:** the 20 C and 25 C coefficients (-10, +10) dominate, as in 5c.
+- **f0 offset, random effect:** the 15 C coefficient (+15.5) and the 25 C coefficient (-13.6) dominate.
+
+**What it means.**
+- **The random effect still helps when it is the wrong shape, but it no longer gives honest intervals.** Interval
+  scores fall about 3-fold. The SD falls from 11.6 to 7.7 (lag) and from 17 to 8.4 (f0 offset). Coverage reaches only 7/12 and 8/12, below the
+  nominal 95%. Per pair the random effect is not reliably better: it has the smaller error in 5/12 (lag) and 6/12
+  (f0 offset) pairs.
+- **A lag produces a downward bias of about 6 kJ/mol under the random effect.** That is about 2.6 standard errors from
+  zero over 12 replicates. A plausible cause is that a fixed 1-day lag is a large share of the short warm-series
+  timescale and a small share of the long 15 C one. A single per-series time-scale then fits warm and cold series
+  differently, and the leftover pattern looks like a lower Ea. This is a hypothesis, not tested.
+- **Different starting ripeness is a different problem.** The time-scale cannot imitate a change in f0, because f0
+  decides whether and when 15 C takes off (section 4). The new-lot 15 C peak prediction is off by about a week.
+  The timing random effect cannot fix that; a per-lot f0 random effect would be the matching model.
+- **Consequence for the plan:** the time-scale random effect is a good sensitivity model, not a complete one. The real
+  lots probably differ in all three ways (rate, lag, ripeness). Deep research should ask which of these dominates
+  between-lot variation in tomato and whether a lag or f0 random effect is identifiable with this design.
+
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
 Truth 90: 62.7 (genuine optimum; 16 starts agree; non-PD Hessian -> counts as failure) and 71.0 (converged after
@@ -345,7 +382,7 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 | Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
 | Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
 | Timing-noise recovery | done: s = 0.1 gives Ea SD 19 (vs 3.5) and coverage 4/12 | exploratory; never replaces criterion 4 |
-| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; mech/tau/range batches running | labelled sensitivity after the gate; tau to be fixed before any real score |
+| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau/range batches running | labelled sensitivity after the gate; tau to be fixed before any real score |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |

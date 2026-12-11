@@ -82,12 +82,45 @@ def main():
             "width_ratio_median": float(np.median(wr / wf)),
             "corr_err_frozen_vs_re10": float(np.corrcoef(ef, er)[0, 1]),
         }
+    # Misspecified perturbations (mech batch): frozen and re10 rows share seeds
+    # within eval_time_re.py, so rep k is the same dataset for both models.
+    out["mech"] = {}
+    for kind_s in ("shift|1.0", "f0lot|0.3"):
+        fz = {r["rep"]: r for r in re_rows if r["scenario"] == f"{kind_s}|59.0|frozen" and r.get("success")}
+        rr = {r["rep"]: r for r in re_rows if r["scenario"] == f"{kind_s}|59.0|re10" and r.get("success")}
+        reps = sorted(set(fz) & set(rr))
+        if not reps:
+            continue
+        ef = np.array([fz[k]["ea"] - TRUTH for k in reps]); er = np.array([rr[k]["ea"] - TRUTH for k in reps])
+        isf = np.array([iscore(fz[k]["lo"], fz[k]["hi"], TRUTH) for k in reps])
+        isr = np.array([iscore(rr[k]["lo"], rr[k]["hi"], TRUTH) for k in reps])
+        d_abs = np.abs(er) - np.abs(ef); d_is = isr - isf
+        def blk(e, rows, isc):
+            return {"rmse": float(np.sqrt(np.mean(e ** 2))), "sd": float(e.std(ddof=1)), "bias": float(e.mean()),
+                    "median_err": float(np.median(e)), "max_abs_err": float(np.abs(e).max()),
+                    "coverage": int(sum(rows[k]["covers"] for k in reps)),
+                    "misses_above": int(sum((not rows[k]["covers"]) and rows[k]["lo"] > TRUTH for k in reps)),
+                    "misses_below": int(sum((not rows[k]["covers"]) and rows[k]["hi"] < TRUTH for k in reps)),
+                    "median_width": float(np.median([rows[k]["hi"] - rows[k]["lo"] for k in reps])),
+                    "mean_interval_score": float(isc.mean())}
+        out["mech"][kind_s] = {
+            "n_pairs": len(reps), "frozen": blk(ef, fz, isf), "re10": blk(er, rr, isr),
+            "re10_smaller_abs_err": int((d_abs < 0).sum()), "re10_larger_abs_err": int((d_abs > 0).sum()),
+            "sign_test_p_abs_err": sign_test_p(int((d_abs < 0).sum()), int((d_abs > 0).sum())),
+            "re10_better_interval_score": int((d_is < 0).sum()),
+            "sign_test_p_interval_score": sign_test_p(int((d_is < 0).sum()), int((d_is > 0).sum())),
+            "corr_err_frozen_vs_re10": float(np.corrcoef(ef, er)[0, 1]),
+        }
     path = os.path.join(RES, "time_re_vs_frozen_core.json")
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(out, fh, indent=1)
     for s, v in out["by_s"].items():
         print(s, json.dumps({k: (round(x, 3) if isinstance(x, float) else x)
                              for k, x in v.items() if not isinstance(x, dict)}))
+        print("   frozen", {k: round(x, 2) for k, x in v["frozen"].items()})
+        print("   re10  ", {k: round(x, 2) for k, x in v["re10"].items()})
+    for ks, v in out.get("mech", {}).items():
+        print(ks, {k: (round(x, 3) if isinstance(x, float) else x) for k, x in v.items() if not isinstance(x, dict)})
         print("   frozen", {k: round(x, 2) for k, x in v["frozen"].items()})
         print("   re10  ", {k: round(x, 2) for k, x in v["re10"].items()})
 

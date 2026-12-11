@@ -92,5 +92,73 @@
    "width_ratio_median": 1.11291485108155,
    "corr_err_frozen_vs_re10": 0.505768697345271
   }
+ },
+ "mech": {
+  "shift|1.0": {
+   "n_pairs": 12,
+   "frozen": {
+    "rmse": 11.17400544732969,
+    "sd": 11.648422261748149,
+    "bias": 0.6926771599835728,
+    "median_err": 2.5431721915220997,
+    "max_abs_err": 19.030040774091674,
+    "coverage": 4,
+    "misses_above": 4,
+    "misses_below": 4,
+    "median_width": 13.282898775219419,
+    "mean_interval_score": 168.2521598490939
+   },
+   "re10": {
+    "rmse": 9.35825017169117,
+    "sd": 7.707238312233574,
+    "bias": -5.755471374370086,
+    "median_err": -7.59113318803864,
+    "max_abs_err": 15.85104993966403,
+    "coverage": 7,
+    "misses_above": 1,
+    "misses_below": 4,
+    "median_width": 21.101273471741283,
+    "mean_interval_score": 63.00958742452087
+   },
+   "re10_smaller_abs_err": 5,
+   "re10_larger_abs_err": 7,
+   "sign_test_p_abs_err": 0.7744140625,
+   "re10_better_interval_score": 6,
+   "sign_test_p_interval_score": 1.0,
+   "corr_err_frozen_vs_re10": 0.16843754597277227
+  },
+  "f0lot|0.3": {
+   "n_pairs": 12,
+   "frozen": {
+    "rmse": 16.783140929280922,
+    "sd": 17.02281599299162,
+    "bias": 4.0056930921449165,
+    "median_err": -1.311162513813013,
+    "max_abs_err": 46.17950660523924,
+    "coverage": 6,
+    "misses_above": 4,
+    "misses_below": 2,
+    "median_width": 20.761282285231008,
+    "mean_interval_score": 232.78135748418254
+   },
+   "re10": {
+    "rmse": 9.223881178315315,
+    "sd": 8.395378016617723,
+    "bias": 4.524504719111666,
+    "median_err": 3.818867307398044,
+    "max_abs_err": 15.955199576087566,
+    "coverage": 8,
+    "misses_above": 4,
+    "misses_below": 0,
+    "median_width": 24.341685878838046,
+    "mean_interval_score": 78.0096428119338
+   },
+   "re10_smaller_abs_err": 6,
+   "re10_larger_abs_err": 6,
+   "sign_test_p_abs_err": 1.0,
+   "re10_better_interval_score": 7,
+   "sign_test_p_interval_score": 0.7744140625,
+   "corr_err_frozen_vs_re10": 0.17258787854719732
+  }
  }
 }
