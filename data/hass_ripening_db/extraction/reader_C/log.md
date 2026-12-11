@@ -26,3 +26,4 @@
 - [C1] Gomez2000_UChile_AC: 50 firmness points (Apendice II Cuadro 2, 2 maturities x 4 atmospheres x 2 storage periods x 3 evaluations, plus 2 harvest points).
 - [C1] CeraCandelilla_UNAM: 67 ripening rows (% firm/changing/ripe by day; Tablas 12, 28, 38, 56 (8 C), 57 (6 C)); refrigerated storage 30 d (8 C) / 35 d (6 C) from discussion text.
 - C4 Nthai2017_UL_MSc: 18 ripening_times rows (% ripe by day, Tables 4.1/4.2) and 72 firmness points (18 curves); Tables 4.1 (2014) and 4.2 (2015) are numerically identical in the source - flagged.
+- C4 Machipyane2017_UL_MSc: 2 ripening_times rows (control % ripe by day; final 66.67% d4 at 2.0 C, 70% d3 at 5.5 C) and 9 firmness points; ripening temperature only 'ambient' (null).
