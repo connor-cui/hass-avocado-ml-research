@@ -1,0 +1,8 @@
+{
+ "source_id": "Meir1997_MAP",
+ "sections_read": "none (full text not obtained); abstract-level bibliographic records only",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Elsevier (Postharvest Biol. Technol. 12:51-60, doi 10.1016/S0925-5214(97)00038-0): ScienceDirect PDF returns HTTP 403 to automated fetch; no copy under D:/hass_ripening_db_sources, D:/holdout_sources or other D: scratch folders; two web searches found only abstracts/index records (IIFIIR, unibo ACNP), no avocadosource copy. Batch note says Table 2 (shelf life at 20 C after storage) was transcribed earlier in external_data_sources.md; reader A did not consult that transcription to stay independent of the source. Needs manual download (library/ScienceDirect access), then extraction of Table 2."
+}

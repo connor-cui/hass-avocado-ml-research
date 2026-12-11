@@ -1,0 +1,9 @@
+{
+ "source_id": "Kok2011_UKZN_MSc",
+ "reader": "A",
+ "sections_read": "Repository PDF downloaded from UKZN ResearchSpace (hdl:10413/8653; bitstream eb231c7e-985a-4f69-a915-7901e065066f, 955 KB) to D:/hass_ripening_db_sources/Kok2011_UKZN_MSc/A_Kok_MSc_2011.pdf. It has only 45 PDF pages: front matter, table of contents, abstract, general introduction and Chapter 1 literature review up to thesis p.33 (section 6.3). The repository's extracted-text bitstream (90 KB) matches this truncated content. Chapters 2-6 (thesis pp.54-148, the experimental chapters) are not in the file.",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained (full text): repository PDF truncated after Chapter 1 literature review; experimental chapters need manual retrieval (library copy or author)",
+ "notes": "TOC shows Ch2 ultra-low temperature vs 1-MCP (p.54), Ch3 cold chain breaks (p.74), Ch4 56-day storage (p.93), Ch5 antioxidants (p.118). The same experiments are published in Kok2011_ultralow (SAAGA 34) and Kok2011_WAC7 (both extracted by reader A, marginal means only) and Kok2010_lowtemp (SAAGA 33). The thesis chapters may contain per-cell (unpooled) days-to-ripen tables, which would be the most complete version of the duplicate group DG_Kok_ULT_UKZN. Literature-review pages contain no new Hass ripening data of this trial."
+}

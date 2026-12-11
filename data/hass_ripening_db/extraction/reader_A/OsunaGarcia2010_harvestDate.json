@@ -1,0 +1,8 @@
+{
+ "source_id": "OsunaGarcia2010_harvestDate",
+ "sections_read": "none (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "DOI 10.1051/fruits/2010031 redirects to pubhort.org (members-only; the existing local folder OsunaGarcia2010_Fruits/src.pdf is an 8.8 kB PubHort HTML page, not the paper). A web search found an open copy at revues.cirad.fr/index.php/fruits/article/download/36120/34898/38163, but revues.cirad.fr returns a blocking placeholder page (\"Nothing to see here...\") to curl and WebFetch for both the download and the article view page; not bypassed. Cambridge Core holds the abstract only. Needs manual download (try the CIRAD link in a normal browser)."
+}
