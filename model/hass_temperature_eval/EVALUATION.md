@@ -118,3 +118,28 @@ No ethylene forecaster is distinguishable from another with 10 barrels: the equi
   (problem 4).
 - **Testing.** Evaluate any refinement leave-one-data-set-out across the four data sets, because no untouched data
   remain.
+
+## Addendum (10 Dec, after pass-5 research): failure 2 re-diagnosed
+
+`diag_hold.py` → `results/diag_hold.json` is a model-only diagnostic. It shows that with the central parameters the
+model barely ripens during the cold hold:
+- climacteric fraction 0.240 → 0.241;
+- firmness 64.3 → 62.9 N after 10 d at 6 °C, and → 59.4 N after 28 d at 5.5 °C.
+
+Only the tail of the parameter draws ripens in storage: 0% of draws for the 10-d hold and 12.5% for the 28-d hold.
+These draws are independent marginals of Table 2, which ignores the parameter correlations that the original freeze
+also ignored.
+
+So failure 2 ("under-reacts after cold storage", implied Q10 1.87 vs 2.19) is **mostly a confound, not a storage
+effect.** The after-storage points include the warm 25 °C ratios, where the model's implied Q10 is naturally lower
+(about 1.6). The no-storage clean points are all on the cold side. The observed post-storage Q10 (2.19) is close to the
+no-storage value (2.40), which matches the literature: storage does not change Q10.
+
+What remains is failure 3: **cold-side sensitivity a little too weak**. Observed cold-side Q10 is about 2.2-3.1; the
+model's is 2.0-2.3. The gap is larger after storage (Hopkirk 15 °C: 2.95 vs 2.26), and the draws that ripen in
+storage widen the intervals.
+
+The heat "failure" (failure 1) is also re-read (`research_notes/.../heat_suppression.md`). The model matches Eaks
+1978's average ripening rate at 30 °C. The 1.07-1.18 ratios in Erickson and Hopkirk measure whether the WHOLE sample
+ripened properly, which is a different endpoint (uneven ripening and flesh damage). The honest response is a declared
+validity range (≤ about 27 °C), not a heat term fitted to that endpoint.

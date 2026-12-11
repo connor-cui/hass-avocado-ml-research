@@ -1,0 +1,40 @@
+{
+  "Hopkirk_10d_6C": {
+    "central_f_end": 0.24010863375612512,
+    "central_firmness_end_N": 62.90256860147566,
+    "n": 400,
+    "f_end_quantiles_5_50_95": [
+      0.24000598698650863,
+      0.24010926719598108,
+      0.2734965641289137
+    ],
+    "firmness_end_quantiles_5_50_95": [
+      59.001761242510376,
+      62.91160422223645,
+      62.97277241716349
+    ],
+    "share_ripe_at_transfer_firm_le_15N": 0.0,
+    "share_f_above_0p9": 0.0,
+    "f_start": 0.24,
+    "firmness_start_N": 64.3
+  },
+  "Nthai_28d_5p5C": {
+    "central_f_end": 0.2410020458255317,
+    "central_firmness_end_N": 59.42108922314353,
+    "n": 400,
+    "f_end_quantiles_5_50_95": [
+      0.24000547320975318,
+      0.24088687479877707,
+      0.8285404900789958
+    ],
+    "firmness_end_quantiles_5_50_95": [
+      10.18460068686374,
+      59.65231573300403,
+      60.65537419610547
+    ],
+    "share_ripe_at_transfer_firm_le_15N": 0.125,
+    "share_f_above_0p9": 0.015,
+    "f_start": 0.24,
+    "firmness_start_N": 64.3
+  }
+}
