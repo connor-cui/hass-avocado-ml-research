@@ -37,3 +37,8 @@
 
 - wave1_batch1 sources: Chirinos2022_coldAOX, Fuentealba2022_CAblackspot, Pachon2022_RFNAM, Nthai2017_UL_MSc, Mondaca2003_UChile_AC, Vuthapanich1995_WAC3_location, Dixon2004_fruitage, Lemmer2006_extended, Mathaba2015_colour, Mathaba2015_WAC8_abs, CajusteBontemps1994a_RFM - all 11 done (JSON saved).
 - Garate2014_UChile_rheology: NOT OBTAINED - Univ. de Chile repository serves a bot-check page instead of the PDF; not bypassed. Needs manual download.
+- Sibuyi2018_UL_MSc: included; 66 % ripe-by-day rows (Fig 4.7) and 66 firmness points in Sinclair units (Fig 4.6), 2 girdling x 3 harvests x 3 ripening T after 28 d at 5.5 C. PDF via ULSpace REST API.
+
+# Reader A log (wave1_batch2) - index; per-source lines above were appended as each source finished (interleaved with other batches)
+
+- wave1_batch2 sources: Chirinos2023_storageAOX, Sibuyi2018_UL_MSc, Lallu2003_prepack, Lemmer2007_lateseason, Quezada2005_UChile_CA, Donadon2012_RBF, Donadon2009_UNESP_thesis, CajusteBontemps1994b_RFM, Garate2014_UChile_rheology, WUR2005_QUEST_Report555 - all 10 done (JSON saved; Garate not obtained).

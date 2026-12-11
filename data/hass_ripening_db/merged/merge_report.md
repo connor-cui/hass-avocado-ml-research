@@ -29,9 +29,10 @@
 | Quezada2005_UChile_CA | 72 | 72 | 12 | 120 | 48 | 8 | 8 | 40 |
 | Rodriguez2021_DYNA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | SerranoGarcia2022_onTreeVsCold | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sibuyi2018_UL_MSc | 66 | 18 | 0 | 84 | 66 | 66 | 61 | 10 |
 | Vuthapanich1995_WAC3_location | 30 | 30 | 0 | 60 | 0 | 0 | 0 | 0 |
 | WUR2005_QUEST_Report555 | 10 | 11 | 0 | 21 | 72 | 29 | 21 | 59 |
 | Wills1998_lowEthylene | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Totals: merged ripening rows 242, merged firmness points 361, items needing a third read 787.
+Totals: merged ripening rows 242, merged firmness points 422, items needing a third read 881.
 Mismatches are often labelling/condition-parsing differences, not value disagreements; the third read resolves them.
