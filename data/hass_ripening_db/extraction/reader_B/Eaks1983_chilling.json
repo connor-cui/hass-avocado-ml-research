@@ -1,0 +1,10 @@
+{
+ "source_id": "Eaks1983_chilling",
+ "reader": "B",
+ "sections_read": [],
+ "doi_or_url": "10.21273/HORTSCI.18.2.235",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained (full text not accessible to this reader)",
+ "notes": "journals.ashs.org PDF returned HTTP 403 to scripted requests; the only OA location (Unpaywall) is the same ASHS URL. A Wayback Machine copy exists (snapshot 2023-06-08) but fetching it was refused by this session's permission policy. The project's hass_meta registry digitisation was deliberately NOT used, to keep this an independent read of the source. Needs a manual download by the student (browser) into D:/hass_ripening_db_sources/Eaks1983_chilling/ and a re-read."
+}

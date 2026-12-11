@@ -22,3 +22,10 @@
 - Chirinos2022_coldAOX: downloaded MDPI PDF; 3 rows (7 C x 10/20/30 d, ripened ~20 C to 4-8 N: ~9.8/7.6/4.6 d). Status included.
 - Fuentealba2022_CAblackspot: downloaded MDPI PDF; no days-to-RTE or firmness time course reported (only at-harvest firmness, Table 1). Status no usable data.
 - 2026-12-11 16:08 | WUR2005_QUEST_Report555 | status: included | ripening_times rows: 11 | firmness rows: 29 | Table 1 (Exp 2, 4 T) and Table 2 (Exp 3, 6 T) RTE days; Fig 18 and Fig 15 firmness-index curves digitised
+- 2026-12-11 16:09 | Chirinos2023_storageAOX | status: no usable data | ripening_times rows: 0 | firmness rows: 0 | no days-to-ripe or firmness values reported; endpoint used only as a sampling point
+- CamposGutierrez2020_UNALM: extracted; source is actually Teran Hilares 2020 UNALM MSc thesis (Campos Gutierrez co-adviser; design matches). 9 rows: 3 harvests x 22/37/57 d at 7 C, mean+-SD days to 4-13 N at 19-20 C printed in Fig. 14 panels; n=35 inferred.
+- SerranoGarcia2022_onTreeVsCold: not obtained; Unpaywall lists ScienceDirect PDF (batch notes: 403 to bots) and the UGR repository DIGIBUG hdl 10481/75650; DIGIBUG returned an Anubis "Making sure you're not a bot" proof-of-work challenge.
+- Wills1998_lowEthylene: not obtained; only OA copy is tandfonline.com PDF, HTTP 403 (bot protection), not bypassed.
+- Eaks1983_chilling: not obtained; journals.ashs.org PDF HTTP 403; Wayback copy exists but fetch was refused by session permissions; project registry digitisation deliberately not used.
+- Correa1992_UPM_05-037: not obtained; oa.upm.es serves an Anubis bot-check page instead of the PDF; not bypassed.
+- 2026-12-11 16:11 | Sibuyi2018_UL_MSc | status: included (figure-digitised; no tabulated days to ripe) | ripening_times rows: 18 | firmness rows: 66 | Fig 4.6 firmness (SU) and Fig 4.7 ripening % digitised for 2 girdling x 3 harvests x 3 T; no mean days-to-ripe reported
