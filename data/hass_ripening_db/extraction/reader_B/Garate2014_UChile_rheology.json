@@ -1,0 +1,10 @@
+{
+ "source_id": "Garate2014_UChile_rheology",
+ "sections_read": [
+  "repository landing page metadata only"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not extracted: full text not obtained",
+ "notes": "Handle hdl:2250/130085 resolver returned HTTP 500; repositorio.uchile.cl landing page loaded, but both bitstream PDF links returned a 'Verificando acceso | Universidad de Chile' bot-verification (challenge) page instead of the PDF. Not bypassed (bot-detection). No PDF saved; D:/hass_ripening_db_sources/Garate2014_UChile_rheology/ holds only the landing page HTML. Needs a manual browser download by the student, then a re-read."
+}

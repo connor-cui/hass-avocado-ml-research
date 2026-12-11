@@ -1,0 +1,19 @@
+{
+ "source_id": "Rodriguez2021_DYNA",
+ "reader": "B",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and methods (2.1-2.3)",
+  "Results and discussion (all)",
+  "Figure 1-5 captions",
+  "Conclusions",
+  "Acknowledgements"
+ ],
+ "citation": "Rodriguez-Fonseca PE, Martinez-Alvarez OL, Ocampo-Arango CM, Ardila-Castaneda MP, Escobar-Calderon JV. 2021. DYNA 88(217):131-",
+ "access_note": "revistas.unal.edu.co (DOI target and PDF link) serves a JavaScript browser-verification gate to scripts; not bypassed. Full text read from the SciELO Colombia HTML version (pid S0012-73532021000200131), saved to D:/hass_ripening_db_sources/Rodriguez2021_DYNA/fulltext.html.",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Hass, 5 Antioquia orchards, 2016-2017, harvested at 19/22/26/30% DM, stored 0/3/4/5 weeks at 5 C/90% RH, ripened at 20 C/90% RH; Methods: ripening \"ended when the fruit were at a rating of 5 [13]\". The paper reports only sensory descriptors (PCA, PLS, PLS-DA) and general-quality response surfaces (Figs 1-5); no days to ripe, shelf life or firmness values are given anywhere. Same programme/authors (Escobar-Calderon, Agrosavia La Selva, project 4600001078) as Escobar 2019 Inf. Tecnol. - confirms the duplicate-group link; neither paper reports per-group ripening days."
+}

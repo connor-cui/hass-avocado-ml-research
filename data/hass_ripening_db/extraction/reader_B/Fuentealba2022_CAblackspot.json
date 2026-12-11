@@ -1,0 +1,9 @@
+{
+ "source_id": "Fuentealba2022_CAblackspot",
+ "reader": "B",
+ "sections_read": ["Abstract", "2.1 Plant material", "2.2 Postharvest treatments", "2.3 Quality parameters", "Results: Table 1 and firmness/weight-loss paragraphs", "text search of full paper for ripe/shelf/days/firmness"],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Downloaded open-access MDPI PDF to D:/hass_ripening_db_sources/Fuentealba2022_CAblackspot/rB_src.pdf. Design: Hass, Valparaiso region, 2019/20, 6 orchards (coast A,B; intermediate C,D; interior E,F), early (23-27% DM) and middle (>27-30% DM) harvests; 400 fruit per orchard x harvest; T1 40 d RA 5 C; T2 40 d CA 4 kPa O2/6 kPa CO2 5 C; T3 10 d RA + 30 d CA; T4 MeJA 5 uM + 10 d RA + 30 d CA; then shelf life 20 C, 60-65% RH to ready-to-eat (4-14 N). The paper reports no days to ready-to-eat for any group and no firmness time course: only firmness at harvest by orchard (Table 1, 221-286 N, texture analyser 10 mm probe) and a statement that firmness did not change in cold storage and decreased at 20 C. Supplementary material (Figure S1 = weight loss) not checked for ripening days."
+}

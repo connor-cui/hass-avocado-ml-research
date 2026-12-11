@@ -1,0 +1,43 @@
+{
+ "source_id": "Escobar2019_InfTecnol",
+ "reader": "B",
+ "sections_read": [
+  "Resumen/Abstract",
+  "Introduccion",
+  "Materiales y Metodos",
+  "Resultados y Discusion (all)",
+  "Tables 1-5 (Table 5 from embedded image)",
+  "Figs 2-7 captions",
+  "Conclusiones"
+ ],
+ "citation": "Escobar JV, Rodriguez P, Cortes M, Correa G. 2019. Inf. Tecnol. 30(3):199-210",
+ "ripening_times": [
+  {
+   "row_id": "B_Escobar2019_01",
+   "group_label": "All farms and DM levels pooled, 3-4 weeks at 5 C (approximate statement)",
+   "season_or_harvest": "Jun 2016 - Feb 2017 harvests (4 Antioquia farms)",
+   "maturity": "DM 22, 26, 30% pooled",
+   "storage_T_C": 5,
+   "storage_days": "21-28",
+   "storage_atmosphere": "air, 90+-0.5% RH (cold room)",
+   "ripening_T_C": 20,
+   "ripening_RH": 90,
+   "treatment": "prochloraz 0.05% fungicide dip (all fruit)",
+   "endpoint_definition": "Methods p.201: \"suspender la maduracion cuando los frutos llegaron al grado 5 de madurez: color 75% purpura de la epidermis y firmeza al tacto suave (indice bajo 1mm de deformacion en la zona ecuatorial ...) que corresponde a 2,0 Kgf cm-2 aproximadamente\" [ripening stopped when fruit reached ripeness grade 5: 75% purple skin and soft to touch, ~2.0 kgf/cm2]. \"Se registraron los dias a madurez de consumo\" [days to eating ripeness were recorded] - but per-treatment days are not reported.",
+   "endpoint_type": "eating-ripe (grade 5)",
+   "days": 7,
+   "days_counted_from": "removal from storage (implied)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.206, Results (weight loss paragraph): \"a 3 y 4 semanas (21 y 28 dias) y maduracion (aprox, 7 dias)\"",
+   "confidence": "low",
+   "notes": "Only an approximate, pooled ripening duration (\"aprox, 7 dias\") is given, in passing, while discussing weight loss; it may also be meant to cover the week-0 control. Not usable as a per-group value; recorded for completeness only."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "no usable data (only one approximate pooled value)",
+ "notes": "Hass, 4 Antioquia farms (BV, EB, LE, CS), DM 22/26/30% (Table 2 gives harvest dates and DM per farm), 5 C/90% RH for 0, 3, 4, 5 weeks, ripened at 20 C/90% RH to grade 5. Days to eating ripeness were recorded per Methods but never tabulated or plotted: Table 4 = weight loss, Table 5 = ripe skin colour (L*a*b*C*h), Fig. 6 chilling injury, Fig. 7 log affected pulp area. No firmness time course. Possible duplicate programme with Rodriguez 2021 DYNA (not checked by this reader beyond design similarity). Text extracted with pdftotext; Table 5 read from embedded image."
+}
