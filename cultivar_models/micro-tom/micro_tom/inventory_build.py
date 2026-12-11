@@ -64,7 +64,7 @@ INSTITUTE = {
     "C179": "JP-Shizuoka-Agr", "C185": "CN-GDAAS-FruitTree",
     "C208": "FR-Bordeaux-INRA-unv", "C217": "TN-Tunis-Sciences",
     "C235": "MX-Sinaloa", "C252": "CN-HZAU-Hort",   # C252: Europe PMC affiliation = MOE Key Lab of Horticultural Plant Biology (HZAU)
-    "C299": "CN-SUSTech-Biology", "C300": "TR-Akdeniz-Hort", "C301": "unv-C301",
+    "C299": "CN-SUSTech-Biology", "C300": "TR-Akdeniz-Hort", "C301": "JP-Meijo-Agr",   # C301 from the paywalled full text (corresponding address)
 }
 DUPLICATES = {"C267": ("C114", "bioRxiv preprint of the published paper"),
               "C272": ("C266", "same study, second record (screener note)")}
@@ -251,17 +251,19 @@ def clusters(rows, strict: bool) -> dict[str, str]:
 
 def main() -> None:
     import glob
-    rows = []
+    by_key: dict[str, dict] = {}       # later batches (e.g. batch_paywalled, re-screens) override earlier rows
     for out_path in sorted(glob.glob(os.path.join(DS, "batch_*_output.csv"))):
         with open(out_path.replace("_output", "_input"), encoding="utf-8") as f:
             inp = {r["key"]: r for r in csv.DictReader(f)}
         with open(out_path, encoding="utf-8-sig") as f:
             for o in csv.DictReader(f):
-                if o["include"] in ("yes", "unclear"):
-                    i = inp[o["key"]]
-                    o.update({k: i[k] for k in ("start_id", "title", "authors", "journal", "year", "pmid", "pmcid")})
-                    o["doi"] = o["doi"] or i["doi"]
-                    rows.append(o)
+                i = inp[o["key"]]
+                o.update({k: i[k] for k in ("start_id", "title", "authors", "journal", "year", "pmid", "pmcid")})
+                o["doi"] = o["doi"] or i["doi"]
+                by_key[o["key"]] = o
+    rows = [o for o in by_key.values() if o["include"] in ("yes", "unclear")]
+    kept = {o["key"] for o in rows}
+    rows = [o for o in rows if o["key"] not in DUPLICATES or DUPLICATES[o["key"]][0] in kept]   # a duplicate follows its paper
     for r in rows:
         cr = crossref(r["doi"]) if r["doi"] else {}
         if not r["title"] and cr.get("title"):
@@ -283,7 +285,8 @@ def main() -> None:
     core = [r for r in rows if r["key"] not in dup]
     prim, strict = clusters(core, False), clusters(core, True)
     for k, (of, _) in DUPLICATES.items():
-        prim[k], strict[k] = prim[of], strict[of]
+        if k in {r["key"] for r in rows}:
+            prim[k], strict[k] = prim[of], strict[of]
 
     series = []
     for r in rows:

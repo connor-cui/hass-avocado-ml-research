@@ -51,10 +51,6 @@ primary,C042,C085,b: same institute CN-Chongqing-LifeSci
 strict,C042,C085,b: same institute CN-Chongqing-LifeSci
 primary,C057,C117,b: same institute FR-Toulouse-GBF
 strict,C057,C117,b: same institute FR-Toulouse-GBF
-strict,C063,C106,strict: PI of one is author of the other ezura hiroshi
-primary,C063,C266,a: shared PI bartoli carlos g
-strict,C063,C266,a: shared PI bartoli carlos g
-strict,C063,C302,strict: PI of one is author of the other ezura hiroshi
 strict,C064,C117,strict: PI of one is author of the other purgatto eduardo
 primary,C064,C298,a: shared PI purgatto eduardo
 strict,C064,C298,a: shared PI purgatto eduardo
@@ -67,7 +63,6 @@ strict,C085,C299,"c: shared authors hu nan, li zhengguo"
 strict,C094,C154,strict: PI of one is author of the other huang tengbo
 primary,C106,C151,b: same institute JP-Tsukuba
 strict,C106,C151,b: same institute JP-Tsukuba
-strict,C106,C266,strict: PI of one is author of the other ezura hiroshi
 primary,C106,C302,a: shared PI ezura hiroshi
 strict,C106,C302,a: shared PI ezura hiroshi
 primary,C111,C117,"c: shared authors djari anis, maza elie, pirrello julien"
@@ -113,8 +108,6 @@ primary,C142,C154,b: same institute CN-Sichuan-LifeSci
 strict,C142,C154,b: same institute CN-Sichuan-LifeSci
 primary,C142,C278,b: same institute CN-Sichuan-LifeSci
 strict,C142,C278,b: same institute CN-Sichuan-LifeSci
-primary,C150,C252,b: same institute CN-HZAU-Hort
-strict,C150,C252,b: same institute CN-HZAU-Hort
 primary,C150,C283,b: same institute CN-HZAU-Hort
 strict,C150,C283,b: same institute CN-HZAU-Hort
 primary,C151,C302,a: shared PI wang ning
@@ -123,16 +116,9 @@ primary,C154,C278,b: same institute CN-Sichuan-LifeSci
 strict,C154,C278,b: same institute CN-Sichuan-LifeSci
 primary,C176,C293,b: same institute CN-GansuAU-Hort
 strict,C176,C293,b: same institute CN-GansuAU-Hort
-primary,C201,C234,a: shared PI boggio sb
-strict,C201,C234,a: shared PI boggio sb
-primary,C208,C217,"c: shared authors aschismiti samira, horchani faouzi"
-strict,C208,C217,"c: shared authors aschismiti samira, horchani faouzi"
 primary,C224,C225,b: same institute US-UCDavis-PlantSci
 strict,C224,C225,b: same institute US-UCDavis-PlantSci
 primary,C224,C231,a: shared PI saltveit mikal e
 strict,C224,C231,a: shared PI saltveit mikal e
 primary,C225,C231,a: shared PI beckles diane m
 strict,C225,C231,a: shared PI beckles diane m
-primary,C252,C283,b: same institute CN-HZAU-Hort
-strict,C252,C283,b: same institute CN-HZAU-Hort
-strict,C266,C302,strict: PI of one is author of the other ezura hiroshi
