@@ -1,0 +1,11 @@
+{
+  "note": "Deviations from protocol_holdout4.json, logged BEFORE any Hopkirk 1990/1991 storage table was opened. AI-written (Claude).",
+  "deviations": [
+    {"n": 1, "logged": "2026-12-11",
+     "what": "First freeze run (about 13:37 local) was killed when the previous session ended; it wrote no output. Re-run unchanged at about 13:57."},
+    {"n": 2, "logged": "2026-12-11 16:15 local",
+     "what": "Second run hung: after 2 h 16 min (holdout 3 did ~8,800 comparable jobs in 6 min) four workers were each stuck on one solver call while the other four were idle; no output written. Stopped.",
+     "change": "Re-run through freeze_holdout4_timed.py, which imports freeze_holdout4.py unchanged and adds only a wall-clock limit of 120 s per job (typical job ~0.3 s). A job over the limit raises RuntimeError inside the right-hand side, which the existing freeze_grid.job already turns into NaN (the protocol's 'undefined draw'). Timed-out jobs are counted separately in frozen_holdout4.json ('timed_out'). Draws, seed, model, cells and milestone are unchanged.",
+     "why_not_post_hoc": "No target data seen; the limit only affects how many Monte Carlo draws are undefined, which score_holdout4.py already reports as share_undefined."}
+  ]
+}
