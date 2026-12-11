@@ -14,3 +14,5 @@
 - C3 WUR2005_QUEST_Report555: 3 ripening_times rows (censored RTE >21 / >30 d) + 44 firmness rows (Exp 2 Figs 11-14; Avocado 3 Fig 2a/2b constant 5.1/3.0/0.5 C). AI-written (Claude), reader C.
 - C3 Lallu2003_prepack: 8 ripening_times rows (Table 1 % ripe on shelf days 3 and 4; marginal means). Text layer garbled; read from page images. AI-written (Claude), reader C.
 - C3 ObandoParedes2015_WAC8_CA: 8 firmness rows (unstored 0+11 d end-of-shelf 1.0 lbf for T1-T3 plus T0, and 54.8 lbf initial). AI-written (Claude), reader C.
+- [C2] Lemmer2010_coldchainbreaks: 52 ripening_times rows, 3 firmness curves; status extracted. 2026-12-11
+- [C2] Donadon2012_RBF: 18 ripening_times rows, 0 firmness curves; status extracted. 2026-12-11
