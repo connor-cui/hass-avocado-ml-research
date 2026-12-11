@@ -49,9 +49,15 @@ def dehyphen(t: str) -> str:
 
 
 PATS = {
-    "f_microtom": re.compile(r"micro[\s\-]?tom", re.I),
-    "f_ethylene": re.compile(r"gas chromatograph|GC[\s\-]?FID|ETD[\s\-]?300|photoacoustic|laser[\s\-]based|"
-                             r"ethylene (?:production|emission|evolution)|C2H4|[nµu]L\s*(?:C2H4\s*)?(?:g|kg)", re.I),
+    "f_microtom": re.compile(r"(?<![a-z])micro[\s\-]?tom(?!e)", re.I),   # not "ultramicrotome" / "microtome"
+    # Broadened 2026-12-11 after the second independent check (release/content/concentration, Greek mu U+03BC,
+    # "uL·kg" with a middle dot or slash, instrument model numbers such as GC-2014, passive "ethylene was measured").
+    "f_ethylene": re.compile(r"gas chromatograph|GC[\s\-]?FID|GC[\s\-]?\d{4}|ETD[\s\-]?300|photoacoustic|"
+                             r"laser[\s\-]based|ethylene (?:production|emission|evolution|release|content|"
+                             r"concentration|rate|level|measurement|determination|analys[ie]s)|"
+                             r"(?:production|emission|evolution|release|rate) of ethylene|"
+                             r"ethylene (?:was|were) (?:measured|determined|quantified|analy[sz]ed|detected)|C2H4|"
+                             r"[nµμu]L\s*[·./]?\s*(?:C2H4\s*)?(?:g|kg)", re.I),
     "f_postharv": re.compile(r"after harvest|days? of storage|stored at|post[\s\-]?harvest|detached|\bDAH\b|"
                              r"shelf[\s\-]life|storage at", re.I),
     "f_mg": re.compile(r"mature[\s\-]green|\bMG\b|breaker", re.I),
