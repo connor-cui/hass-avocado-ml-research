@@ -1,0 +1,38 @@
+{
+ "y1990": {
+  "0": {
+   "2": 7.4,
+   "3": 6.4,
+   "4": 6.4,
+   "5": 9.8
+  },
+  "2": {
+   "2": 7.3,
+   "3": 7.5,
+   "4": 7.4,
+   "5": 6.8
+  },
+  "4": {
+   "2": 7.1,
+   "3": 6.0,
+   "4": 6.7,
+   "5": 6.5
+  },
+  "6": {
+   "2": 6.6,
+   "3": 5.7,
+   "4": 6.8,
+   "5": 6.0
+  },
+  "10": {
+   "2": 4.6,
+   "3": 4.1,
+   "4": 3.2,
+   "5": 0.1
+  }
+ },
+ "y1991": {},
+ "merge": "readers A and B agree exactly on all 20 cells (Table 1, p.307); merged = common value. 1991 storage series: 'data not shown' per both readers.",
+ "endpoint": "fully ripe (usually 1-2 d after optimum eating firmness); shelf life = mean time at 20 C for all fruit in a treatment to reach fully ripe",
+ "AI-written": "Claude"
+}
