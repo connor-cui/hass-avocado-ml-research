@@ -1,0 +1,15 @@
+{
+  "logged": "2026-12-11, after the four Methods-only screens and BEFORE consolidation and the sealing draw",
+  "deviations": [
+    {"id": 1, "what": "sealing eligibility: provisional grades",
+     "change": "Sources graded 'A?' (design looks A but one detail unconfirmed because only part of the Methods was readable) are treated as A for the sealing draw. Reason: sealing is the conservative choice; sealing a source that later turns out B costs one source, while extracting a true A source destroys a blind test."},
+    {"id": 2, "what": "sealing eligibility: access",
+     "change": "Only sources whose full text is open or already downloaded to D:/hass_ripening_db_sources/ are eligible, because a sealed source nobody can obtain is useless as a holdout. Closed-access A/A? sources are listed as 'reserved: needs library access' (neither sealed nor extracted in v1)."},
+    {"id": 3, "what": "exposure threshold",
+     "change": "Any recorded exposure of ripening-time or firmness RESULTS (numbers or direction of a temperature/storage effect), including via search-engine summaries, makes a source ineligible for sealing; it goes to extraction. Exposure of unrelated results (respiration, mass loss, disorders only) does not, but is noted."},
+    {"id": 4, "what": "duplicate groups",
+     "change": "Publications reporting the same fruit/trial (e.g. thesis + article) form one unit for sealing; if any member is seen or exposed, the whole group goes to extraction."},
+    {"id": 5, "what": "Hopkirk 1994",
+     "change": "Its 1990/1991 storage series stay reserved for blind holdout 4 until that is scored; the rest of Hopkirk 1994 is already seen and goes to extraction after holdout 4."}
+  ]
+}
