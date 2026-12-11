@@ -1,0 +1,9 @@
+{
+ "source_id": "UTN_Ecuador_firmness",
+ "reader": "A",
+ "sections_read": "none (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download (host unreachable)",
+ "notes": "repositorio.utn.edu.ec did not accept connections (TCP connect timeout on ports 443 and 80, three attempts on 2026-12-11); this is a network failure, not a bot check. A web search found the direct file URL https://repositorio.utn.edu.ec/bitstream/123456789/16831/2/03%20EIA%20649%20TRABAJO%20DE%20GRADO.pdf. Search snippet only (not verified): curricular-integration project 'Experimentación numérica aplicada al cambio de firmeza de aguacate Persea americana Hass en almacenamiento en frío', Arias Yépez DF, dated 2025-01-24, modelling firmness vs storage temperature and time with neural-net fitting tools. No values recorded. Retry from another network or download manually into D:/hass_ripening_db_sources/UTN_Ecuador_firmness/."
+}

@@ -75,3 +75,9 @@
 # Reader A log (wave1_batch5) - index
 
 - [batch5] wave1_batch5 sources: OsunaGarcia2010_harvestDate, Xavier2024_deepLearning, Xavier2024_photodataset, Meir1997_MAP, EspinosaCruz2014_RFM_MAP, Benitez2021_BSAA, Dixon2003_ethylene, Hofman2011_WAC7_below5C, UCE2023_1MCP_Ecuador, Chaplin1984_UNSW_PhD - all 10 done (JSON saved; 2 not obtained, 1 no usable data).
+- [batch6] UTN_Ecuador_firmness: not obtained: needs manual download (repositorio.utn.edu.ec connection timeout, not a bot check); direct PDF URL found by web search and recorded in JSON.
+
+# Reader A log (wave1_batch6) - index
+
+- wave1_batch6 sources: Chirinos2021_hydrothermalCA, Faubion1992_WAC2_CA, MenaChacon2025_DMstorage, Kok2011_UKZN_MSc, OsunaGarcia2017_REMEXCA_clima, Dixon2003_storagetemp, Blakey2009_coldchain, Kok2010_lowtemp, Kok2011_ultralow, Kok2011_WAC7, UTN_Ecuador_firmness - all 11 JSON saved (Kok2011_UKZN_MSc full text truncated; UTN not obtained).
+- [batch4] Machipyane2017_UL_MSc: included (Hass control only); 9 % ripe-by-day rows (densimeter <=65; 66.67% at d4 after 2.0 C, 70% at d3 after 5.5 C) and 9 densimeter firmness points (Figs 4.7/4.8 + text), 28 d storage then ambient (T not stated). PDF via ULSpace DSpace 9 REST API (web handle page 403).
