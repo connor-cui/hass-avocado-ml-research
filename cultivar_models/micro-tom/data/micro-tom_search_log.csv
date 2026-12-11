@@ -9,3 +9,5 @@ S6_back,Europe PMC references (Crossref references when no PMID),backward snowba
 S6_fwd,Europe PMC citations,forward snowball from the same 9 seeds,2026-12-09T02:32:04+00:00 (commit time),402
 S6_back_2,Europe PMC references (Crossref references when no PMID),backward snowball from 5 A/A-/B papers not seeded in round 1 (--suffix=_2),2026-12-11T04:57:29+00:00 (commit time),227
 S6_fwd_2,Europe PMC citations,forward snowball from the same 5 seeds (--suffix=_2),2026-12-11T04:57:29+00:00 (commit time),199
+S6_back_3,Europe PMC references (Crossref references when no PMID),backward snowball from C301 (Suzuki/Nagata 2019; added by the second check) (--suffix=_3),2026-12-11T09:30:58+00:00 (run time),27
+S6_fwd_3,Europe PMC citations,forward snowball from C301 (--suffix=_3),2026-12-11T09:30:58+00:00 (run time),0
