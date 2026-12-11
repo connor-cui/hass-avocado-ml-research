@@ -71,3 +71,28 @@ integrated workbook; MAIN-IMG = git-ignored `data/images/wt_research/source_figu
   split. C316's own series is on-vine and cannot be a claim-page test series.
 - Batch 8 screener: the same kind of filter briefly printed one Results paragraph each from C342 and C349. Both
   are excluded (no claim-page series); nothing was recorded.
+
+## Addendum 2026-12-11 (b): exposure check of every non-starting inventory row (second-check item S1)
+
+Method (search protocol section 5): a presence scan by DOI and PMCID of the old workbook, `data/experimental/`,
+`data/metadata/`, `docs/`, `reports/`, `research_notes/` and `git log --all -- data/`; then a repository-wide scan
+(11,362 text files, excluding `cultivar_models/` and `.git`), and a map of earlier internal IDs (QUEUExx, LEADxx)
+to DOIs from `data/metadata/wt_image_sources.json` and `results/dataset_audit/20261029_final/cached_source_index.json`.
+The main session saw file names only. Three metadata-only subagents classified each hit (true match; Micro-Tom
+series mentioned; digitised; outcome stated yes/no; full text read). Raw article texts were not opened.
+
+| Key | Classification |
+|---|---|
+| C017 (Northwest A&F, test candidate) | full text downloaded and hashed 2026-10-25 for a WT image queue (QUEUE12); no note on its content; not digitised; no outcome anywhere -> **not exposed** (caveat recorded) |
+| C022 (Northwest A&F), C301 (Meijo) | found nowhere (earlier author-name hits were false matches) -> **not exposed** |
+| C300 (Akdeniz) | earlier notes quote its Methods and abstract; Fig 2 marked "not inspected"; air-control outcome not stated -> **not exposed** (unchanged) |
+| C176 (Gansu, on-vine C) | one subagent found a treatment-effect conclusion in `research_notes/.../micro_tom_inventory.md` and `reports/Next two tomato cultivars pipeline.md`; a second, keyword-only screen did not. Cautious reading -> **partly exposed** |
+| C156 | article HTML downloaded (QUEUE01); design noted only -> not exposed |
+| C038, C094, C116, C133, C138, C150, C151, C177, C350 | full text screened for design in earlier sessions; no outcome in any note; not digitised -> not exposed (design read) |
+| C224 | lead only, not opened -> not exposed |
+| C009, C159, C289 | false matches (shared surnames; C289's hits are a different 2025 PNAS paper) -> no hit |
+
+The starting rows agree with the classes above: C106 (MT-01), C064 (MT-02) and C299 (MT-12) were digitised;
+C018, C020, C035, C115 and C132 have outcomes stated in notes. An earlier exposure subagent attributed LEAD03/QUEUE02
+to C040; the ID map shows they are C106 (MT-01, already seen). Limits: outcome checks outside the named files were
+keyword screens; PDFs and the xlsx content were not searched for wording.

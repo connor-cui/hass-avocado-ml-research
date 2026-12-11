@@ -100,7 +100,21 @@ SERIES = {
 SERIES_STAGE = {"C301a": "mature green", "C301b": "breaker"}   # per-series start stage where a paper has two
 # Prior exposure of rows that are not starting-inventory papers, from the four-source presence check of
 # 2026-12-11 (search protocol section 5; hits classified by a metadata-only subagent). Rows not listed: no hit.
-NEW_EXPOSURE: dict[str, str] = {}
+NEW_EXPOSURE: dict[str, str] = {
+    "C176": "partly exposed (a treatment-effect conclusion is stated in a project note; full text read earlier)",
+    "C017": "not exposed (full text downloaded and hashed 2026-10-25 for a WT image queue, QUEUE12; no note on its content; not digitised)",
+    "C156": "not exposed (article HTML downloaded 2026-10-25, QUEUE01; design noted only; not digitised)",
+    "C224": "not exposed (listed as a lead only; not opened)",
+    "C038": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C094": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C116": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C133": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C138": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C150": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C151": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C177": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+    "C350": "not exposed (full text screened for design in an earlier session; no outcome in any note; not digitised)",
+}
 NO_HIT = "not exposed (new in this search; four-source presence check 2026-12-11: no hit)"
 SERIES_EXPOSURE = {"C132a": "not exposed (claim page rule: knowing a 20 C peak occurred cannot separate the models)",
                    "C132b": "partly exposed (12.5 C outcome stated in a note)", "C132c": "not exposed",
