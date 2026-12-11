@@ -1,3 +1,4 @@
 key,duplicate_of,reason,status
 C267,C114,bioRxiv preprint of the published paper,"in inventory, counted once"
 C272,C266,"same study, second record (screener note)",dropped: the paper it duplicates was excluded at the design screen
+C390,C035,PhD thesis version of the published paper (batch 9 screener note),"in inventory, counted once"

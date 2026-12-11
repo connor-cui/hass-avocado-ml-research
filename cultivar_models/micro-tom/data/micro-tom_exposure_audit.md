@@ -107,3 +107,16 @@ keyword screens; PDFs and the xlsx content were not searched for wording.
   - Of these rows, only C442 was included at screening.
   - The rows whose include is unclear are rechecked for cultivar in `results/inventory/design_screen/cultivar_check_output.csv`.
   - Any of these rows that becomes a test candidate will carry this flag into the Phase 2 exposure reading.
+- **Cultivar-only recheck** (36 rows: unclear rows plus exclusions based on lab habit). It confirmed Micro-Tom for 2 rows
+  (C390, C391), excluded none, and left 34 unverified. Its rule was fixed before the output was seen:
+  - confirmed Micro-Tom: kept;
+  - confirmed other cultivar: excluded;
+  - unverified: listed in `data/micro-tom_cultivar_unverified.csv` and not counted in clusters.
+
+  The checker saw result text about 14 times in search summaries and abstract snippets. It recorded none of it.
+- **Presence check for new rows.**
+  - C442 (Severo 2015; DOI and first author): no hit in the repository text files, the git history, or the
+    xlsx/docx files outside `cultivar_models/` -> **not exposed**. It joins the Toulouse development cluster.
+  - C390 and C391 (USP theses): the DOI hits are in `research_notes/Next two tomato cultivars pipeline/micro_tom_inventory.md`.
+    A metadata-only subagent classified them: listed from Crossref metadata only; no outcome; content not opened;
+    not digitised -> **not exposed**.

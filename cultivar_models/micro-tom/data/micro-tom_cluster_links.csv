@@ -21,6 +21,7 @@ strict,C018,C138,strict: PI of one is author of the other liu mingchun
 primary,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
 strict,C018,C154,"c: shared authors bouzayen mondher, liu mingchun"
 strict,C018,C324,strict: PI of one is author of the other bouzayen mondher
+strict,C018,C442,strict: PI of one is author of the other bouzayen mondher
 primary,C020,C040,a: shared PI chervin christian
 strict,C020,C040,a: shared PI chervin christian
 primary,C020,C057,a: shared PI chervin christian
@@ -87,6 +88,8 @@ strict,C117,C138,strict: PI of one is author of the other liu mingchun
 primary,C117,C154,"c: shared authors bouzayen mondher, liu mingchun, pirrello julien, ying shiyu"
 strict,C117,C154,"c: shared authors bouzayen mondher, liu mingchun, pirrello julien, ying shiyu"
 strict,C117,C298,strict: PI of one is author of the other purgatto eduardo
+primary,C117,C442,"c: shared authors bouzayen mondher, regad farid"
+strict,C117,C442,"c: shared authors bouzayen mondher, regad farid"
 primary,C120,C138,a: shared PI liu mingchun
 strict,C120,C138,a: shared PI liu mingchun
 primary,C120,C142,b: same institute CN-Sichuan-LifeSci

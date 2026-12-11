@@ -319,6 +319,42 @@
 }
 ]
 },
+"10.1016/j.postharvbio.2015.02.001": {
+"author": [
+{
+"family": "Severo",
+"given": "Joseana"
+},
+{
+"family": "Tiecher",
+"given": "Aline"
+},
+{
+"family": "Pirrello",
+"given": "Jullien"
+},
+{
+"family": "Regad",
+"given": "Farid"
+},
+{
+"family": "Latché",
+"given": "Alain"
+},
+{
+"family": "Pech",
+"given": "Jean-Claude"
+},
+{
+"family": "Bouzayen",
+"given": "Mondher"
+},
+{
+"family": "Rombaldi",
+"given": "Cesar Valmor"
+}
+]
+},
 "10.1016/j.postharvbio.2019.03.006": {
 "author": [
 {
@@ -1644,6 +1680,22 @@
 {
 "family": "Wang",
 "given": "Wei"
+}
+]
+},
+"10.11606/t.41.2017.tde-05092017-104106": {
+"author": [
+{
+"family": "Cruz",
+"given": "Aline Bertinatto"
+}
+]
+},
+"10.11606/t.9.2017.tde-09022017-142232": {
+"author": [
+{
+"family": "Gomes",
+"given": "Bruna Lima"
 }
 ]
 },

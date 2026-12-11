@@ -67,9 +67,12 @@ INSTITUTE = {
     "C235": "MX-Sinaloa", "C252": "CN-HZAU-Hort",   # C252: Europe PMC affiliation = MOE Key Lab of Horticultural Plant Biology (HZAU)
     "C299": "CN-SUSTech-Biology", "C300": "TR-Akdeniz-Hort", "C301": "JP-Meijo-Agr",   # C301 from the paywalled full text (corresponding address)
     "C316": "CN-NWAFU-Hort", "C324": "CN-Chongqing-LifeSci", "C350": "CN-ZJU-Hort",   # batches 7-8
+    "C390": "BR-USP-IB-Botanica", "C391": "BR-USP-FCF",   # batch 9 theses (C390 = thesis of C035)
+    "C442": "BR-UFPel",   # batch 11: screener could not verify the department; Toulouse co-authors (links by authors, not by key)
 }
 DUPLICATES = {"C267": ("C114", "bioRxiv preprint of the published paper"),
-              "C272": ("C266", "same study, second record (screener note)")}
+              "C272": ("C266", "same study, second record (screener note)"),
+              "C390": ("C035", "PhD thesis version of the published paper (batch 9 screener note)")}
 # Why some institute keys merge units (one line each; the cautious choice is to merge):
 INSTITUTE_REASONS = {
     "FR-Toulouse-GBF": "GBF (INP-ENSAT/INRAE UMR990) and LRSV share the Castanet-Tolosan campus and staff (Pirrello, Bouzayen)",
@@ -101,6 +104,8 @@ SERIES_STAGE = {"C301a": "mature green", "C301b": "breaker"}   # per-series star
 # Prior exposure of rows that are not starting-inventory papers, from the four-source presence check of
 # 2026-12-11 (search protocol section 5; hits classified by a metadata-only subagent). Rows not listed: no hit.
 NEW_EXPOSURE: dict[str, str] = {
+    "C390": "not exposed (listed in research_notes Micro-Tom inventory from Crossref metadata only; no outcome; content not opened)",
+    "C391": "not exposed (listed in research_notes Micro-Tom inventory from Crossref metadata only; no outcome; content not opened)",
     "C176": "partly exposed (a treatment-effect conclusion is stated in a project note; full text read earlier)",
     "C017": "not exposed (full text downloaded and hashed 2026-10-25 for a WT image queue, QUEUE12; no note on its content; not digitised)",
     "C156": "not exposed (article HTML downloaded 2026-10-25, QUEUE01; design noted only; not digitised)",
@@ -306,7 +311,10 @@ def clusters(rows, strict: bool) -> dict[str, str]:
 def main() -> None:
     import glob
     by_key: dict[str, dict] = {}       # later batches (e.g. batch_paywalled, re-screens) override earlier rows
-    for out_path in sorted(glob.glob(os.path.join(DS, "batch_*_output.csv"))):
+    def _order(p):                     # numbered batches in numeric order, then named re-screens (batch_paywalled)
+        m = re.search(r"batch_(\d+)_output", p)
+        return (0, int(m.group(1)), p) if m else (1, 0, p)
+    for out_path in sorted(glob.glob(os.path.join(DS, "batch_*_output.csv")), key=_order):
         with open(out_path.replace("_output", "_input"), encoding="utf-8") as f:
             inp = {r["key"]: r for r in csv.DictReader(f)}
         with open(out_path, encoding="utf-8-sig") as f:
@@ -315,6 +323,29 @@ def main() -> None:
                 o.update({k: i[k] for k in ("start_id", "title", "authors", "journal", "year", "pmid", "pmcid")})
                 o["doi"] = o["doi"] or i["doi"]
                 by_key[o["key"]] = o
+    # Cultivar-only recheck (batches 9-12 unclear rows and lab-habit exclusions), rule fixed before its output was seen:
+    # confirmed Micro-Tom -> kept; confirmed other cultivar -> excluded; still unverified -> listed apart, not counted.
+    cc_path = os.path.join(DS, "cultivar_check_output.csv")
+    unverified = []
+    if os.path.exists(cc_path):
+        with open(cc_path, encoding="utf-8-sig") as f:
+            for c in csv.DictReader(f):
+                o = by_key[c["key"]]
+                verdict = c["is_microtom"].strip().lower().rstrip(".")
+                if verdict == "no":
+                    o["include"], o["exclude_reason"] = "no", f"not Micro-Tom (cultivar check: {c['cultivar_found']})"
+                elif verdict == "unv":
+                    unverified.append({"key": o["key"], "doi": o["doi"], "year": o["year"], "title": o["title"],
+                                       "screen_include": o["include"], "evidence_kind": c["evidence_kind"],
+                                       "notes": c["notes"]})
+                    o["include"] = "cultivar unverified"
+                elif verdict == "yes" and o["include"] == "no":
+                    o["include"], o["exclude_reason"] = "unclear", ""       # design not yet screened as Micro-Tom
+                    o["notes"] = (o["notes"] + "; cultivar check: Micro-Tom confirmed, design to re-screen").strip("; ")
+    with open(os.path.join("data", "micro-tom_cultivar_unverified.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["key", "doi", "year", "title", "screen_include", "evidence_kind", "notes"])
+        w.writeheader()
+        w.writerows(unverified)
     rows = [o for o in by_key.values() if o["include"] in ("yes", "unclear")]
     kept = {o["key"] for o in rows}
     rows = [o for o in rows if o["key"] not in DUPLICATES or DUPLICATES[o["key"]][0] in kept]   # a duplicate follows its paper
