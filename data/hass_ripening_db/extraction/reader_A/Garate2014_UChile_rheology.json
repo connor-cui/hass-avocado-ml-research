@@ -1,0 +1,8 @@
+{
+ "source_id": "Garate2014_UChile_rheology",
+ "sections_read": "Repository landing page only (hdl:2250/130085, title, keywords and abstract). Full-text PDF not obtained.",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained (full text blocked)",
+ "notes": "repositorio.uchile.cl returned an access-verification (bot-check) page ('Verificando acceso | Universidad de Chile', HTTP 200, text/html) instead of the PDF for both bitstream URLs; per safety rules the check was not bypassed. Saved responses renamed blocked_response_1/2.html in D:/hass_ripening_db_sources/Garate2014_UChile_rheology/. Abstract mentions firmness by penetrometer and texturometer for three harvests in four ripening periods at 5 C (refrigeration) and ambient - likely a usable firmness time course. Needs a manual download by the student (browser) and re-read."
+}

@@ -32,3 +32,8 @@
 - Correa1992_UPM_05-037: not obtained; oa.upm.es Anubis bot-check; the D:/holdout_sources "PDF" is actually the bot-check HTML.
 - CamposGutierrez2020_UNALM: not obtained; LA Referencia page JS-only, thesis not found in UNALM DSpace API searches.
 - Mathaba2015_WAC8_abs: no usable data; no URL and 2 web searches found no copy of the WAC VIII abstract; duplicate of Mathaba2015_colour/Nthai2017 group.
+
+# Reader A log (wave1_batch1) - index; per-source lines above were appended as each source finished (interleaved with other batches)
+
+- wave1_batch1 sources: Chirinos2022_coldAOX, Fuentealba2022_CAblackspot, Pachon2022_RFNAM, Nthai2017_UL_MSc, Mondaca2003_UChile_AC, Vuthapanich1995_WAC3_location, Dixon2004_fruitage, Lemmer2006_extended, Mathaba2015_colour, Mathaba2015_WAC8_abs, CajusteBontemps1994a_RFM - all 11 done (JSON saved).
+- Garate2014_UChile_rheology: NOT OBTAINED - Univ. de Chile repository serves a bot-check page instead of the PDF; not bypassed. Needs manual download.

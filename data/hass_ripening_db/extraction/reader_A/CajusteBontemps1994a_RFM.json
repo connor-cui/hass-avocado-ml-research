@@ -1,7 +1,7 @@
 {
  "source_id": "CajusteBontemps1994a_RFM",
  "sections_read": [
-  "p.94-95 Introduction and Materiales y M閠odos (page images)",
+  "p.94-95 Introduction and Materiales y M茅todos (page images)",
   "p.96 methods cont. and Resultados",
   "Figure 1 (respiration)",
   "Figure 2 (firmness by touch, % fruit, rotated) - viewed, not digitised",
@@ -20,7 +20,7 @@
    "ripening_T_C": 20,
    "ripening_RH": "50-60%",
    "treatment": null,
-   "endpoint_definition": "'madurez de consumo' [eating ripeness]; ripening pattern 'evaluado con base en el tiempo requerido para alcanzar el ablandamiento determinado mediante cambios al tacto' [time required to reach softening judged by touch], 3-value scale: duro/saz髇 [hard], cambiante [changing], suave, estado 髉timo para el consumo [soft, optimum for eating]. Text: 'los frutos de las cosechas I y III para alcanzar la madurez de con-sumo en promedio requirieron de 9 d韆s en tanto que los correspondientes a la segunda cosecha requirieron de 11 d韆s'",
+   "endpoint_definition": "'madurez de consumo' [eating ripeness]; ripening pattern 'evaluado con base en el tiempo requerido para alcanzar el ablandamiento determinado mediante cambios al tacto' [time required to reach softening judged by touch], 3-value scale: duro/saz贸n [hard], cambiante [changing], suave, estado 贸ptimo para el consumo [soft, optimum for eating]. Text: 'los frutos de las cosechas I y III para alcanzar la madurez de con-sumo en promedio requirieron de 9 d铆as en tanto que los correspondientes a la segunda cosecha requirieron de 11 d铆as'",
    "endpoint_type": "eating-ripe (soft by touch)",
    "days": 9,
    "days_counted_from": "harvest",
@@ -29,10 +29,10 @@
    "n_fruit": null,
    "n_reps": null,
    "data_form": "text",
-   "location": "p.96, Resultados y Discusi髇 (para. 1); Figure 2 (p.98) shows % hard/changing/soft per day (not digitised)",
+   "location": "p.96, Resultados y Discusi贸n (para. 1); Figure 2 (p.98) shows % hard/changing/soft per day (not digitised)",
    "confidence": "low",
    "dry_matter_pct_day2": 26.71,
-   "notes": "Harvests I and III together 'en promedio requirieron de 9 d韆s' - 9 d may be the mean over I and III rather than each harvest separately. Text also: 30% of fruit ripe at 5 d (harvest I). Ambient temperature 20 +/- 2 C."
+   "notes": "Harvests I and III together 'en promedio requirieron de 9 d铆as' - 9 d may be the mean over I and III rather than each harvest separately. Text also: 30% of fruit ripe at 5 d (harvest I). Ambient temperature 20 +/- 2 C."
   },
   {
    "row_id": "CajusteBontemps1994a_RFM_A02",
@@ -44,7 +44,7 @@
    "ripening_T_C": 20,
    "ripening_RH": "50-60%",
    "treatment": null,
-   "endpoint_definition": "'madurez de consumo' [eating ripeness]; ripening pattern 'evaluado con base en el tiempo requerido para alcanzar el ablandamiento determinado mediante cambios al tacto' [time required to reach softening judged by touch], 3-value scale: duro/saz髇 [hard], cambiante [changing], suave, estado 髉timo para el consumo [soft, optimum for eating]. Text: 'los frutos de las cosechas I y III para alcanzar la madurez de con-sumo en promedio requirieron de 9 d韆s en tanto que los correspondientes a la segunda cosecha requirieron de 11 d韆s'",
+   "endpoint_definition": "'madurez de consumo' [eating ripeness]; ripening pattern 'evaluado con base en el tiempo requerido para alcanzar el ablandamiento determinado mediante cambios al tacto' [time required to reach softening judged by touch], 3-value scale: duro/saz贸n [hard], cambiante [changing], suave, estado 贸ptimo para el consumo [soft, optimum for eating]. Text: 'los frutos de las cosechas I y III para alcanzar la madurez de con-sumo en promedio requirieron de 9 d铆as en tanto que los correspondientes a la segunda cosecha requirieron de 11 d铆as'",
    "endpoint_type": "eating-ripe (soft by touch)",
    "days": 11,
    "days_counted_from": "harvest",
@@ -53,7 +53,7 @@
    "n_fruit": null,
    "n_reps": null,
    "data_form": "text",
-   "location": "p.96, Resultados y Discusi髇 (para. 1); Figure 2 (p.98) shows % hard/changing/soft per day (not digitised)",
+   "location": "p.96, Resultados y Discusi贸n (para. 1); Figure 2 (p.98) shows % hard/changing/soft per day (not digitised)",
    "confidence": "medium",
    "dry_matter_pct_day2": 30.3,
    "notes": "Most delayed climacteric (peak 114 mg CO2/kg/h); ripening concentrated in the last three days. Ambient temperature 20 +/- 2 C."
@@ -68,7 +68,7 @@
    "ripening_T_C": 20,
    "ripening_RH": "50-60%",
    "treatment": null,
-   "endpoint_definition": "'madurez de consumo' [eating ripeness]; ripening pattern 'evaluado con base en el tiempo requerido para alcanzar el ablandamiento determinado mediante cambios al tacto' [time required to reach softening judged by touch], 3-value scale: duro/saz髇 [hard], cambiante [changing], suave, estado 髉timo para el consumo [soft, optimum for eating]. Text: 'los frutos de las cosechas I y III para alcanzar la madurez de con-sumo en promedio requirieron de 9 d韆s en tanto que los correspondientes a la segunda cosecha requirieron de 11 d韆s'",
+   "endpoint_definition": "'madurez de consumo' [eating ripeness]; ripening pattern 'evaluado con base en el tiempo requerido para alcanzar el ablandamiento determinado mediante cambios al tacto' [time required to reach softening judged by touch], 3-value scale: duro/saz贸n [hard], cambiante [changing], suave, estado 贸ptimo para el consumo [soft, optimum for eating]. Text: 'los frutos de las cosechas I y III para alcanzar la madurez de con-sumo en promedio requirieron de 9 d铆as en tanto que los correspondientes a la segunda cosecha requirieron de 11 d铆as'",
    "endpoint_type": "eating-ripe (soft by touch)",
    "days": 9,
    "days_counted_from": "harvest",
@@ -77,7 +77,7 @@
    "n_fruit": null,
    "n_reps": null,
    "data_form": "text",
-   "location": "p.96, Resultados y Discusi髇 (para. 1); Figure 2 (p.98) shows % hard/changing/soft per day (not digitised)",
+   "location": "p.96, Resultados y Discusi贸n (para. 1); Figure 2 (p.98) shows % hard/changing/soft per day (not digitised)",
    "confidence": "low",
    "dry_matter_pct_day2": 32.0,
    "notes": "See harvest I note (9 d shared statement). Text: 20% of fruit ripe at 7 d (harvest III). Ambient temperature 20 +/- 2 C."
