@@ -1,0 +1,21 @@
+{
+  "source_location": "Hopkirk G, White A, Beever DJ, Forbes SK (1994) NZ J Crop Hort Sci 22:305-311. Table 3, printed page 309 (PDF page 5 of 7), lower half of page spanning both columns. Methods for the 1992 experiment on printed page 306 ('Interaction between storage and ripening temperatures'); results text on printed page 308.",
+  "caption": "Table 3 Shelf life, incidence of postharvest rots, uneven ripening, internal browning, and vascular browning in 'Hass' avocado fruit stored at various temperatures for 10 days and then ripened at various temperatures. (1992 data.) (Within a column, values within each group at the same storage temperature which are followed by the same letter do not differ significantly according to Duncan's multiple range test (P < 0.05); ANOVA = analysis of variance.)",
+  "shelf_life_days": {
+    "6":  {"15": 11.3, "18": 11.8, "20": 10.0, "25": 10.4},
+    "15": {"15": 10.3, "18": null, "20": 6.9,  "25": 9.1},
+    "20": {"15": null, "18": null, "20": 5.0,  "25": 5.0},
+    "25": {"15": null, "18": null, "20": null, "25": 6.1}
+  },
+  "uncertainty": "No SE, SD or LSD is printed for shelf life. Only ANOVA P-values and Duncan letters (within each storage-temperature group) are given. Shelf life column, verbatim: storage 6 C: 15 -> 11.3, 18 -> 11.8, 20 -> 10.0, 25 -> 10.4 (no letters), storage-6 ANOVA row: blank. Storage 15 C: 15 -> 10.3a, 20 -> 6.9b, 25 -> 9.1a; storage-15 ANOVA row: P < 0.05. Storage 20 C: 20 -> 5.0, 25 -> 5.0 (no letters); storage-20 ANOVA row: blank. Storage 25 C: 25 -> 6.1 (single cell, no ANOVA row). Across-storage ANOVA rows (comparing storage temperatures at a fixed ripening temperature): ripening 15: blank; ripening 20: P < 0.001; ripening 25: P < 0.001. Blank ANOVA cells are not explained in the paper (presumably non-significant, but this is not stated). Replication: four replicates of 22 fruit per treatment (Methods).",
+  "notes": "Units: days, defined in Methods as 'the mean time (at the ripening temperature) for all fruit within a treatment to reach the fully ripe stage'; 'fully ripe' judged by hand-squeezing by one trained assessor, usually 1-2 days after optimum eating firmness. Values are from a TABLE, not a figure; no digitising was needed. null means the storage x ripening combination does not appear in Table 3. Combinations absent by design per Methods: 15 C ripening only after 6 and 15 C storage; 18 C ripening only after 6 C storage. Discrepancy: Methods say all storage temperatures were ripened at 20 and 25 C, but Table 3 has no 25 C storage -> 20 C ripening row (only 25 -> 25); it is absent from the table, not printed blank. No cell is marked '-' or 'ripe on removal'. Storage duration was 10 days at the storage temperature for all treatments. Row/column assignments were re-checked against the Storage temperature and Ripening temperature columns on a full-resolution crop. The PDF text layer (OCR) gives the same numbers but loses blank-cell positions, so the page image was used as authority.",
+  "sections_read": [
+    "Abstract (p.305)",
+    "Methods incl. 'Interaction between storage and ripening temperatures' (p.306)",
+    "Results: Storage temperature; Ripening temperatures; Interaction between storage and ripening temperatures (pp.307-308)",
+    "Table 1 and Table 2 captions (pp.307-308), checked only to confirm they are 1990/1991 data",
+    "Table 3 with caption (p.309), page image at full resolution",
+    "Discussion (pp.309-310)",
+    "Fig. 1-3 captions (pp.310-311), confirmed not about the 1992 storage x ripening experiment"
+  ]
+}
