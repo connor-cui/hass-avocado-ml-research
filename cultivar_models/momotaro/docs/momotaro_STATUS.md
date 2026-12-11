@@ -39,8 +39,11 @@ Synthetic dry run only (made-up data with true Ea 70 kJ/mol on the development d
   `research_notes/Ethylene model identifiability methods/`. 12-item action list; items 1-5 under way.
 - Headline diagnosis: 99 % of the Ea information is the A3 15 C series; above about 85 kJ/mol no 15 C climacteric
   is possible, so high Ea is unidentifiable; Laplace is overconfident; priors put most mass on "no climacteric".
-- Running (synthetic only, one at a time, at most 6-10 workers; the machine ran out of paging memory once):
-  recovery at the real design, then 160-start study, timing-noise recovery, 3000-step MCMC test.
+- Done 12-11 (synthetic only): recovery at the real design (bias within 7 %, 1/36 failures, coverage 31/36);
+  160-start study (the frozen 8 starts found the best basin in 6/6 datasets; no deviation needed); 3000-step MCMC
+  test (not converged, split R-hat 1.55: posterior slides onto the flat high-Ea ridge; profiles stay the method).
+- Running: timing-noise recovery, s = 0.1 and 0.2 (resumable script, 4 workers; the first run died with "paging
+  file too small" after the control rows). Run one study at a time; other sessions use about 19 Python processes.
 - Candidate methods not in the frozen protocol: `momotaro/sampler.py` (ensemble MCMC). Anything adopted for the
   real run must be logged as a deviation or labelled sensitivity before the gate opens.
 

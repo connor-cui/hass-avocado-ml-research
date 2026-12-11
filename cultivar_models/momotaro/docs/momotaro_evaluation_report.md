@@ -98,7 +98,15 @@ uses the primary fit's values, which do not exist yet. Earlier counting bug: the
 coverage; `evaluation/summarise_recovery.py` recomputes it from the rows.
 
 ### 5b. Between-fruit timing noise (exploratory, item 5)
-PENDING.
+Same design and truth (Ea 59) as 5a. Each series' clock is additionally stretched by exp(e), e ~ N(0, s), before
+noise is added. This mimics fruit lots that ripen faster or slower, which the frozen simulator and the Fisher SD
+both ignore. Script `evaluation/eval_timing_noise.py` (resumable); rows in `results/evaluation/timing_noise_recovery.jsonl`.
+
+| s (log time-scale SD) | n | Converged | Median Ea | SD of estimates | Coverage | Median width |
+|---|---|---|---|---|---|---|
+| 0 (control) | 12 | 12 | 60.3 | 3.5 | 11/12 | 11.5 |
+| 0.1 | PENDING (rerun; the first run died with "paging file too small" after 1 row) | | | | | |
+| 0.2 | PENDING | | | | | |
 
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
@@ -112,8 +120,59 @@ the 3-round fix; profile 54-150, one-sided, covers).
 | Laplace SD vs profile width (truth 35, 10 replicates) | Laplace 0.9-2.4 kJ/mol vs profile-implied about 2.5 (half-width about 4.8) | Laplace is overconfident by 1.5-3x even where the Hessian is positive definite. Profiles, not Laplace, should carry the uncertainty (they already do for coverage). |
 | Laplace at a threshold optimum (truth 90) | NaN (non-PD) or 0.02 kJ/mol (absurd) | Laplace is meaningless at kinks. |
 | ODE solver tolerance (rtol 1e-8 vs 1e-10 vs 1e-11) | objective changes by at most 3e-5 around a truth-90 optimum | The kinks are real model behaviour, not solver artefacts (concern raised by O'Brien et al.). |
-| Ensemble MCMC (candidate; `momotaro/sampler.py`) | works (0.014 s per evaluation, acceptance 0.38); 300-step chain still drifting; 3000-step run PENDING | Candidate secondary method for posterior intervals at kinks. |
-| Starts needed (8 fit / 4 recovery vs 160 LHS) | PENDING | Decides whether the frozen start counts miss the best basin. |
+| Ensemble MCMC (candidate; `momotaro/sampler.py`) | 3000 steps x 32 walkers: **not converged** (split R-hat 1.55; post-burn run = 12 autocorrelation times, 50 needed; walker medians 52-99) | Not usable as an uncertainty method in its current form. See 6b. |
+| Starts needed (8 fit / 4 recovery vs 160 LHS) | first 8 starts found the best optimum in 6/6 datasets; first 4 missed it once (a rival basin 290 objective units worse) | The frozen 8 starts are adequate. No deviation is needed. See 6a. |
+
+### 6a. Starts study (`evaluation/eval_starts.py`; `results/evaluation/starts_study.json`)
+Six synthetic datasets on the real development design (prior centre; truth Ea 59 and 90, 3 replicates each).
+Each was fitted from 160 Latin-hypercube starts spread over a wide box: log theta and log kclim within +-2 of
+Ailsa Craig, Ea 25-140, f0 0.05-0.6, log scale +-1, sigma 0.05-1. This box is much wider than the frozen fit's
+starts, which jitter around one centre (SD 0.5 on log/logit scales, 15 kJ/mol on Ea), so the test is harsher than
+the real fit.
+
+| Truth | Rep | Best Ea | Single-start hit rate | Gap, first 8 | Gap, first 4 | Local optima found (take-off pattern 15/20/25 C) |
+|---|---|---|---|---|---|---|
+| 59 | 0 | 58.5 | 0.76 | 8e-11 | 8e-11 | best YYY (157); nnn (3) at +415 |
+| 59 | 1 | 52.6 | 0.81 | 2e-6 | 2e-6 | best YYY (159); nnn (1) at +427 |
+| 59 | 2 | 60.2 | 0.73 | 3e-6 | **290** | best YYY (159); nnn (1) at +440 |
+| 90 | 0 | 83.7 | 0.75 | 2e-7 | 2e-7 | best nYY (153); YYY (4) at +350; nnn (3) at +394 |
+| 90 | 1 | 85.0 | 0.66 | 2e-6 | 2e-6 | best nYY (154); YYY (2), nnn (4) at +403 |
+| 90 | 2 | 102.5 | 0.68 | 0 | 2e-9 | best nYY (149); YYY (3) at +419; nnn (8) at +402 |
+
+**What it means.**
+- **The landscape has a few basins, set by which temperatures take off.** The best basin always has the true
+  take-off pattern. At truth 90 that pattern is "no take-off at 15 C" (nYY), because 90 is above the roughly
+  85 kJ/mol threshold. The rival basins are 350-440 objective units worse, so a missed basin is obvious and can
+  never be mistaken for a close call.
+- **Eight starts are enough.** Single-start hit rates of 0.66-0.81 make 8 independent misses at most about
+  0.34^8 = 2e-4, and the real fit's narrower starts should do better.
+- **Four starts (the recovery runs) are slightly thin.** The 4-start miss rate is at most about 0.34^4, roughly 1 %.
+  Over 150 criterion-4 replicates that could cost one or two, but each miss is a +290 objective jump that would
+  register as a non-convergence. No change to the frozen protocol is warranted on this evidence.
+- **Truth 90, replicate 2 shows the flat ridge directly.** The best fit is at Ea 102.5: once the 15 C series sits
+  below its threshold, any higher Ea fits about equally well.
+
+### 6b. Ensemble MCMC long run (`evaluation/test_sampler.py 3000`; `evaluation/analyse_chain.py`; `results/evaluation/mcmc_test_chain_diagnostics.json`)
+One synthetic dataset (truth Ea 90; the tests' made-up design, not the real design), whose likelihood optimum sits at
+Ea 62.7. The sampler used 32 walkers and 3000 stretch-move steps, with the first 1500 discarded as burn-in.
+
+| Quantity | Steps 1500-2250 | Steps 2250-3000 | All post-burn |
+|---|---|---|---|
+| Ea median | 77.2 | 81.3 | 79.4 |
+| Ea 95 % interval | 55-107 | 52-110 | 54-109 |
+| Share of samples above 85 kJ/mol | 32 % | 42 % | 37 % |
+
+Acceptance fell from 0.39 to 0.29, and the Ea median rose steadily from 63 to about 80. The autocorrelation time was
+127 steps, so the post-burn run is only about 12 of them, well short of 50. Split R-hat across walkers was 1.55
+(below 1.01 is the target), and the walker medians ranged from 52 to 99.
+
+**What it means.** The posterior mass slides away from the likelihood optimum onto the flat high-Ea ridge, where
+15 C no longer takes off and the prior (centred at 59, SD 20) is the only restraint. The stretch move cannot cross
+that curved ridge efficiently. This is the same pathology as the threshold diagnosis, seen from the Bayesian side.
+It also shows that a mode-plus-curvature summary (Laplace) can be badly misleading here. On this dataset Laplace was
+centred at 63, while the posterior median was about 80 and still drifting. Next options, in order: a log-gap
+parameterisation (item 6), which straightens the ridge; parallel tempering (item 11); or a much longer chain. Until
+then, profile intervals remain the uncertainty method of record, as the frozen protocol already says.
 
 ## 7. Within-lab checks on synthetic data (dry run; data generated by the model itself)
 
@@ -139,7 +198,9 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
    climacteric is possible, so high Ea values are unidentifiable and criterion 4 may fail at truth 90 (the report
    estimates a 38-78 % chance of tripping the ">5 of 50 failures" rule if 10-15 % of replicates land on a kink).
 3. **The priors put most mass on "no climacteric"** at 15 C; the Ea prior SD (20) equals the realistic data SD.
-4. **Laplace is overconfident** (1.5-3x) where it works and meaningless at kinks.
+4. **Laplace is overconfident** (1.5-3x) where it works and meaningless at kinks. The MCMC test (6b) shows that
+   the posterior can also sit far from the likelihood optimum: median about 80 against a mode at 63, with mass
+   leaking onto the high-Ea ridge. A plain ensemble sampler does not converge there.
 5. **Precision is overstated** by both the Fisher analysis and the frozen recovery simulator, which ignore
    between-fruit timing variability (testing in 5b).
 6. **The comparator is fragile** in two folds (2-series fit; time extrapolation), which makes those folds weak
@@ -155,9 +216,9 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 | Design identifiability, prior predictive, eigen, centring | done | exploratory, gate-free |
 | Threshold derivation | done | documentation |
 | Solver tolerance check | done | added check |
-| Ensemble MCMC sampler | code done; long test PENDING | candidate secondary method; not in frozen protocol |
-| Starts study (160 LHS starts) | PENDING | exploratory; a repair deviation only if the frozen start counts demonstrably miss the best basin |
-| Timing-noise recovery | PENDING | exploratory; never replaces criterion 4 |
+| Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
+| Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
+| Timing-noise recovery | control done (s = 0); s = 0.1, 0.2 rerunning after a memory crash | exploratory; never replaces criterion 4 |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |

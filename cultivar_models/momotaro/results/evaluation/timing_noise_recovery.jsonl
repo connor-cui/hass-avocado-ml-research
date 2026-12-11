@@ -1,0 +1,13 @@
+{"s_time": 0.0, "rep": 0, "ea": 54.24979425188535, "success": true, "lo": 48.96174659806478, "hi": 59.22055423401248, "covers": true, "cut_hi": false, "sigma_hat": 0.13715424003023605}
+{"s_time": 0.0, "rep": 1, "ea": 61.152446613930614, "success": true, "lo": 55.56398221741053, "hi": 66.91996390189965, "covers": true, "cut_hi": false, "sigma_hat": 0.14413832553305603}
+{"s_time": 0.0, "rep": 2, "ea": 63.004651003234066, "success": true, "lo": 56.879450074768855, "hi": 69.38936865985207, "covers": true, "cut_hi": false, "sigma_hat": 0.15550123755702244}
+{"s_time": 0.0, "rep": 3, "ea": 59.53684957301061, "success": true, "lo": 53.82984951948769, "hi": 65.37547684322968, "covers": true, "cut_hi": false, "sigma_hat": 0.14818276848880058}
+{"s_time": 0.0, "rep": 4, "ea": 59.3289729974111, "success": true, "lo": 53.34365191131292, "hi": 65.17984925810804, "covers": true, "cut_hi": false, "sigma_hat": 0.14484702665749385}
+{"s_time": 0.0, "rep": 5, "ea": 51.24529506957522, "success": true, "lo": 45.500153952879245, "hi": 56.688458295811145, "covers": false, "cut_hi": false, "sigma_hat": 0.1531931566354608}
+{"s_time": 0.0, "rep": 6, "ea": 61.23518810948007, "success": true, "lo": 54.99949988902236, "hi": 67.35391102434025, "covers": true, "cut_hi": false, "sigma_hat": 0.15405126170861283}
+{"s_time": 0.0, "rep": 7, "ea": 60.176657149871275, "success": true, "lo": 54.70685065219941, "hi": 65.99108150430658, "covers": true, "cut_hi": false, "sigma_hat": 0.14565485711435827}
+{"s_time": 0.0, "rep": 8, "ea": 60.479397131838205, "success": true, "lo": 54.96858988356267, "hi": 65.92514744681822, "covers": true, "cut_hi": false, "sigma_hat": 0.1356484718599104}
+{"s_time": 0.0, "rep": 9, "ea": 61.27367317214764, "success": true, "lo": 55.67249696980849, "hi": 67.03756246841237, "covers": true, "cut_hi": false, "sigma_hat": 0.1296978665168608}
+{"s_time": 0.0, "rep": 10, "ea": 62.970396047897005, "success": true, "lo": 57.17421510150117, "hi": 69.0045934183621, "covers": true, "cut_hi": false, "sigma_hat": 0.14834641534917345}
+{"s_time": 0.0, "rep": 11, "ea": 57.92793831048716, "success": true, "lo": 51.53504384681601, "hi": 64.19708474749116, "covers": true, "cut_hi": false, "sigma_hat": 0.15514006458021518}
+{"s_time": 0.1, "rep": 0, "ea": 77.64768712754315, "success": true, "lo": 71.60293701981513, "hi": 85.06730898166167, "covers": false, "cut_hi": false, "sigma_hat": 0.16709371076017435}
