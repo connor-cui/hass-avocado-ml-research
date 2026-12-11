@@ -30,6 +30,20 @@ None on Momotaro data: no fit has run on it (gate below). Development values are
 
 Synthetic dry run only (made-up data with true Ea 70 kJ/mol on the development design, 2 replicates per truth; not evidence about Momotaro): recovery estimates 35.8, 36.9 (truth 35); 40.2, 59.2 (truth 59); 62.7 (Hessian not positive definite) and a convergence failure (truth 90). Leave-one-temperature-out and experiment folds run end to end. Diagnosed (synthetic): the truth-90 convergence flag was a one-round check (fixed; the replicate now converges and its profile interval covers 90). The other truth-90 replicate is a genuine kinked optimum with a non-positive-definite Hessian: at high Ea the 15 C series cannot take off and f0 sits on the 20 C threshold. Criterion 4 may therefore fail at truth 90 on the real design; that would be a real result (E2 fallback), not a code fault.
 
+## Gate-free evaluation and research (12-10, student's request "give a ton of evaluation metrics ... refine")
+
+- Evaluation report: `docs/momotaro_evaluation_report.md` (data quality, design identifiability, prior predictive,
+  threshold mechanics, synthetic recovery, uncertainty methods, synthetic within-lab checks, ranked diagnosis,
+  refinement table). Scripts in `evaluation/`, outputs in `results/evaluation/`.
+- Literature review (deep research, 4 notes + report): `reports/Ethylene model identifiability methods.md`,
+  `research_notes/Ethylene model identifiability methods/`. 12-item action list; items 1-5 under way.
+- Headline diagnosis: 99 % of the Ea information is the A3 15 C series; above about 85 kJ/mol no 15 C climacteric
+  is possible, so high Ea is unidentifiable; Laplace is overconfident; priors put most mass on "no climacteric".
+- Running (synthetic only, one at a time, at most 6-10 workers; the machine ran out of paging memory once):
+  recovery at the real design, then 160-start study, timing-noise recovery, 3000-step MCMC test.
+- Candidate methods not in the frozen protocol: `momotaro/sampler.py` (ensemble MCMC). Anything adopted for the
+  real run must be logged as a deviation or labelled sensitivity before the gate opens.
+
 ## Gate before the first fit (brief Phase 3)
 
 2026-12-10: the coordinating session reports that the Micro-Tom arm has **not** frozen a protocol or stopped at a
