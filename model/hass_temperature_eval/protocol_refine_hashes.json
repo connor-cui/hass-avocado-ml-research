@@ -1,0 +1,9 @@
+{
+  "frozen": "2026-12-10, before running run_lodo.py",
+  "sha256": {
+    "protocol_refine.json": "40117d12753378ce72b5d1586611a363222c83265818f89c8d78e648f8b8c77b",
+    "lodo.py": "99cc9195cb89465a3e25960281dbc2fa8c1b775793bacf2ee69e67ab434f3028",
+    "refine_models.py": "3ef1488c3f246d6e30f9086fcc0613b99ec116fec9493f3908e967c10b88c85c",
+    "run_lodo.py": "f1d5a0caca4bafd3c3a724e6879ffbcaea4b852a4251a9a5b1315c34912cfb8e"
+  }
+}

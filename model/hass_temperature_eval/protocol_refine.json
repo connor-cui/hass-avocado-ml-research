@@ -1,0 +1,36 @@
+{
+  "title": "Refinement test, part A: leave-one-data-set-out comparison of temperature-response refinements",
+  "date_frozen": "2026-12-10",
+  "status": "EXPLORATORY / POST HOC. All 4 data sets have been seen and scored before; this is not a confirmatory test. Frozen before running run_lodo.py so the decision rules cannot move after seeing results. A confirmatory test needs untouched data (part C, planned separately).",
+  "basis": "research_notes/Hass temperature model refinements/ (between_batch_sensitivity.md, new_transfer_methods.md, cold_storage_history.md, heat_suppression.md); EVALUATION.md + addendum; results/diag_hold.json",
+  "point_set": {
+    "test_points": "clean points only (flags empty in eval_all.collect): Erickson1964 9, 12, 15, 18 C vs 21; Hopkirk1994 15, 25 C vs 20 (after 10 d at 6 C); Nthai2017 early and mid batches 16, 25 C vs 21 (after 28 d at 5.5 C). n = 10.",
+    "training_only": "Xavier2024 10 C vs 20 (calibration harvest; FIT-T3 was fitted on it). Never a test point.",
+    "excluded": "flagged points: >=30 C abnormal ripening (declared outside the validity range, <= 27 C, per heat_suppression.md: endpoint mismatch), Erickson 24/27 C sampling artefact, Nthai late batch, Xavier 18.7 C fluctuating room",
+    "folds": ["Erickson1964", "Hopkirk1994", "Nthai2017"]
+  },
+  "models": {
+    "M0 FACTOR": "frozen mechanism ratio; 90% interval from frozen Monte Carlo draws (union of chamber assumptions). Comparator.",
+    "M1 HIER-SENS": "ln r = s_j * ln r_M0 + e; s_j ~ N(s0, tau^2); s0 ~ N(1, 0.12^2); tau ~ HalfNormal(0.25); sigma ~ HalfNormal(0.10). s0, s_j integrated analytically; (tau, sigma) on a 120 x 100 grid; prediction for the held-out data set uses a new draw s_new ~ N(s0, tau^2). 4000 draws, seed 20261210. Purpose: honest intervals including between-data-set variation.",
+    "M2 AVG": "equal-weight geometric mean of M0, Q10=2, FIT-T3; 0 parameters; point forecast only.",
+    "M3 THERMAL": "ratio = (Tref - Tb)/(T - Tb); Tb fitted by least squares on ln ratios of the training folds, bounded in [-15, min training T - 1]; point forecast only."
+  },
+  "code": ["lodo.py", "refine_models.py", "run_lodo.py"],
+  "primary_metrics": "macro MAE of ln ratio (mean of per-fold MAE); for interval models, 90% coverage and mean interval score IS90 (alpha 0.1) on ln scale; CRPS from draws",
+  "decision_rules": {
+    "point_forecast": "A model IMPROVES on M0 only if its MAE is lower in all 3 folds AND macro MAE is lower by >= 0.02. NO WORSE if macro MAE within 0.02 of M0 (or better without beating every fold). WORSE otherwise.",
+    "intervals_M1": "M1 intervals are preferred to M0 if IS90 is lower in >= 2 of 3 folds. Coverage is reported but n = 10 test points in 3 groups cannot establish calibration; no claim of calibrated 90% intervals will be made.",
+    "no_claim": "With 3 folds, no p-value below 0.125 is possible; results are descriptive."
+  },
+  "sensitivity_analyses_reported_not_decisive": [
+    "M1 with tau scale 0.15 and 0.5",
+    "M1 and M3 with flagged points included in training and testing (all points except Xavier 18.7)",
+    "M1 without the Xavier training-only point"
+  ],
+  "not_tested_here": {
+    "heat_term": "no heat term fitted; the >=30 C points measure whole-sample proper ripening (different endpoint); declared validity range <= 27 C",
+    "cold_storage_term": "diag_hold.json: model barely ripens during the hold, so no storage-phase change is justified by these data",
+    "low_temperature_brake": "proposal A (cold_storage_history.md) changes the ODE and needs Eaks 1983 2-week advances; planned as part B with its own protocol"
+  },
+  "authorship": "AI-written (Claude); student review pending"
+}
