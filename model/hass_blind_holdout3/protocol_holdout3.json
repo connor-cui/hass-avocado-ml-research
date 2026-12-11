@@ -1,0 +1,41 @@
+{
+  "title": "Blind holdout 3: Hopkirk et al. (1994) 1992 storage x ripening-temperature experiment",
+  "date_frozen": "2026-12-10",
+  "source": "Hopkirk, White, Beever & Forbes (1994) NZ J Crop Hort Sci 22:305-311, doi:10.1080/01140671.1994.9513839 (local copy D:/holdout_sources/D2_Hopkirk_1994.pdf, not committed)",
+  "blindness": {
+    "predictor": "The person/agent freezing predictions (Claude, this session) has read only the Methods (p. 306 right column, p. 307 left column before RESULTS) and has not seen any 1992 result.",
+    "prior_exposure_disclosed": "In blind holdout 1 (8 Dec), AI extractor B had the paper's Results pages open and noted that a 1992 table exists, but was instructed to ignore it and recorded no 1992 value (extraction_B/extracted_B.json). The same lab's 1991 experiment (10 d at 6 C, then 15/20/25/30 C) has been scored and is used here as an empirical baseline. Search-summary exposure: 'fruit ripened at 30 C failed to ripen properly' (1991/abstract).",
+    "independence": "Same lab, same cultivar and region as Hopkirk 1991 but a different season and fruit lot; treated as a NEW group for hierarchical prediction. Not independent of the lab's methods (hand-squeeze 'fully ripe' endpoint)."
+  },
+  "design_from_methods": "4 replicates x 22 fruit held 10 d at 6, 15, 20 or 25 C, then ripened at 15 (after 6 and 15 C), 18 (after 6 C), 20 or 25 C. Shelf life = mean days AT THE RIPENING TEMPERATURE for all fruit in a treatment to reach 'fully ripe' (1-2 d after eating-ripe).",
+  "model_endpoint": "days from transfer to firmness <= 15 N (firmness_below_15N_day), as in holdouts 1 and 2; frozen in frozen_holdout3.npz by freeze_holdout3.py (central parameters + 400 Table 2 draws, chambers 0.0 and 0.1 uL/L; 90% interval = union of the two chambers' 5-95% draw quantiles)",
+  "targets": {
+    "P1_temperature_ratios_after_6C_hold": "SL(T | 6 C hold) / SL(20 | 6 C hold) for T = 15, 18, 25 (n = 3)",
+    "P2_storage_history_ratios": "SL(T | 15 C hold) / SL(T | 6 C hold) for T = 15, 20, 25 (n = 3). Tests whether the model's storage dynamics (ripening progress during a warm 'hold') are right.",
+    "S1_secondary_warm_holds": "SL(T | 20 C hold) / SL(T | 6 C hold) and SL(T | 25 C hold) / SL(T | 6 C hold) for T = 20, 25; and SL(25|h)/SL(20|h) for h = 15, 20, 25. Scored only where the model's central prediction is > 0 days (not ripe at transfer); otherwise reported qualitatively (model says ripe at transfer; did the paper report ~0 or 'ripe on removal'?)."
+  },
+  "competitors": {
+    "M0 FACTOR": "frozen mechanism (all targets)",
+    "M1 HIER-SENS": "refine_models.m1_fit trained on the 4 clean groups of model/hass_temperature_eval (Erickson1964, Hopkirk1994 (1991), Nthai2017 early/mid, Xavier2024 10 C); P1 only (multiplies ln M0 ratio)",
+    "BLIND": "ratio 1 (all targets; for P2 this is 'storage temperature has no effect on later shelf life')",
+    "Q10=2": "P1 only",
+    "FIT-T3": "Arrhenius 63.2 kJ/mol from Xavier; P1 only",
+    "M3 THERMAL": "refine_models.m3_fit trained on the same 4 clean groups; P1 only",
+    "HOPKIRK-1991": "same lab's 1991 observed ratios after the same 10 d at 6 C hold (15/20 and 25/20 as observed; 18/20 by log-linear interpolation in T between the 1991 15 and 20 C values); P1 only. Hardest empirical baseline."
+  },
+  "metrics": "|ln obs - ln pred| per target; MAE per target family; 90% coverage and interval score (alpha 0.1) for M0 and M1; direction (sign of ln ratio) for P2",
+  "decision_rules": {
+    "P1": "Descriptive with n = 3: report MAE of every competitor. 'M0 beats X' only if M0 MAE < X MAE. The claim that the frozen factor transfers to a new season requires M0 MAE < BLIND MAE AND M0 MAE <= HOPKIRK-1991 MAE + 0.05.",
+    "P2": "Model's storage-history prediction SUPPORTED if (a) the observed direction matches the model's predicted direction in >= 2 of 3 ripening temperatures and (b) M0 MAE < BLIND MAE on P2. REFUTED if (a) fails. Otherwise INCONCLUSIVE.",
+    "P3": "M1 vs M0 intervals on P1: report coverage and IS90; with n = 3 no calibration claim.",
+    "no_p_values": "n = 3 per family; no significance testing."
+  },
+  "extraction": {
+    "who": "two independent AI digitisers (fresh agents), each given only the instruction to read the 1992 table and record shelf life (days) per hold x ripening cell plus any SE/LSD and footnotes; neither sees the frozen predictions",
+    "merge_rule": "mean of the two reads if they agree within 10% (or 0.3 d, whichever is larger); otherwise a third read decides by median",
+    "if_absent": "If the 1992 table does not report shelf life (only disorders), the test is VOID and reported as such; no substitute target is chosen after opening.",
+    "units": "days at ripening temperature, as reported"
+  },
+  "code": ["freeze_holdout3.py", "score_holdout3.py (written before extraction; hashed with this protocol)"],
+  "authorship": "AI-written (Claude); student review pending"
+}
