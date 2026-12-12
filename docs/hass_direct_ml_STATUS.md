@@ -24,6 +24,7 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
   - Read first: `data/hass_ripening_db/README.md`, which covers the limits (endpoints differ, firmness units cannot be compared, duplicates are flagged but not removed).
   - **Next (student):** hand-check the 510 rows in `human_check.csv` (rng 20261212), and the optional manual downloads (33 sources).
   - **Next (AI):** after the hand check, build a duplicate-resolved analysis table. Do not open the sealed groups until a model is frozen against them.
+- **New branch `hass-ethylene-peak` (11 Dec, late; `3a57043`):** it holds only a scoping note (`docs/hass_ethylene_peak_scoping.md`). The idea is to retarget the methods to predicting when the climacteric ethylene peak happens. Nothing will run there until the student has discussed it.
 - **Analysis tables built (11 Dec, late; `8d3a1d1`, provisional until hand check):** `merged/*_analysis.csv` add `experiment_group`, `independent` and `seen_status`.
   - Ripening times: 947 independent rows from 70 experiment groups; 288 of those rows are from unseen sources.
   - Firmness: 2,071 independent rows.
