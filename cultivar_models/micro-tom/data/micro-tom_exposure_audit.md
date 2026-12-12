@@ -120,3 +120,18 @@ keyword screens; PDFs and the xlsx content were not searched for wording.
   - C390 and C391 (USP theses): the DOI hits are in `research_notes/Next two tomato cultivars pipeline/micro_tom_inventory.md`.
     A metadata-only subagent classified them: listed from Crossref metadata only; no outcome; content not opened;
     not digitised -> **not exposed**.
+
+## Addendum 2026-12-11 (d): pre-freeze metadata checks (Phase 2)
+
+One metadata-only subagent checked the cultivar of the Volcani wild type (C153; Methods only, no Results read), the
+x-axis type of C035, C301a and C301b (label text only), and the cultivar release record. It recorded no value, shape or
+outcome. Its screener contact, listed openly:
+- C301 (Meijo; secondary class, stage axis): fragments of Results sections 3.1-3.2 surfaced in a heading search of
+  the extracted PDF text, and a thin strip of plotted symbols was visible in a crop of the Fig. 1 axis. Nothing was
+  recorded or passed on.
+- C035 (USP; development, already "figure viewed"): the figure captions contain outcome-style headline sentences,
+  which were read. Nothing was recorded.
+- C153: Methods only.
+The main session saw only the subagent's report: design facts and the axis-label text. Under protocol draft section 4
+(screener contact), no main-session exposure class changes. The screener-strict sensitivity adds C301 (Meijo); that
+affects no primary test count, because Meijo is secondary.

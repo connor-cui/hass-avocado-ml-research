@@ -13,8 +13,15 @@ freeze. Counts that depend on the Phase 1 close are marked [P1].
 ## 1. Cultivar definition
 
 - **Primary:** the paper names the wild-type or control fruit "Micro-Tom" (any spelling or hyphenation), the dwarf
-  cultivar released by the University of Florida (Scott & Harbaugh 1989, Florida Agricultural Experiment Station
-  Circular S-370; no DOI, record to be verified on the UF/IFAS repository before the freeze), from any seed source.
+  cultivar released by the University of Florida (Scott, J.W. & Harbaugh, B.K. 1989, *Micro-Tom: a miniature dwarf
+  tomato*, Florida Agricultural Experiment Station Circular S-370, 5 p.; no DOI). The AGRIS record
+  (https://agris.fao.org/search/en/records/65de0a9e6eef00c2ce9f8bab) confirms the authors, title, year and series.
+  The circular number and pages rest on a WorldCat summary (OCLC 21500682) and on the UF/IFAS EDIS citation HS986. Any
+  seed source counts.
+- **Wild-type control of a transgenic study (C):** where Methods states that the transgenic or mutant lines were made
+  in a Micro-Tom background and names no other wild type, the wild-type control is taken to be Micro-Tom. This is
+  the field's convention: the control is the transformation background. The stricter definition below drops such
+  rows unless the wild type is named explicitly.
 - **Stricter sensitivity:** in addition, the seed source is stated as a stock-centre accession (TGRC LA3911,
   NBRP-Tomato TOMJPF00001) or as a named lab line traced to one. Series with no stated seed source drop out.
 - Lines that carry an introgression, a transgene, a mutation or a gene edit, including Micro-Tom near-isogenic lines
@@ -56,9 +63,10 @@ A series is one ethylene production time course on one fruit lot under one condi
 | **Stage axis (C)** | the x-axis is ripening stages, not time | secondary and descriptive only, unless the axis-type check (below) finds a time axis |
 | **12.5 C arm (UC Davis C132b)** | partly exposed (claim page section 7) | secondary extrapolation check (section 11.7) |
 
-**Axis-type check (before the freeze).** A metadata-only subagent reports, for C035, C301a and C301b, only whether
-the figure's x-axis is a time axis (days or hours) or a stage axis. It does not report values, tick positions or
-shapes. A series with a time axis moves to the class its start stage and temperature give.
+**Axis-type check (done 2026-12-11, metadata-only subagent, label text only).**
+- C035 (Fig. 3A): the x-axis is labelled "Ripening stages".
+- C301a and C301b (Fig. 1): the x-axes show colour scores of the control fruit; Methods section 2.2 says so.
+- All three are **stage axis**, so they stay secondary.
 
 **Reasons for the two (C) rules.**
 - *Breaker and immature-green starts.* The cold-start forecast takes f0 from the development series of the same
@@ -109,8 +117,13 @@ shapes. A series with a time axis moves to the class its start stage and tempera
     list** (descriptive, never in G). It does not go to development, so a possible future test lab is not spent.
 - **Expected split under this rule (design count; final list in Phase 3) [P1]:**
   - Development: Toulouse cluster P04, USP cluster P05, Tsukuba P09.
-  - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17 (unstated temperature,
-    under section 11.4), the last only if its wild type is confirmed as Micro-Tom.
+  - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17. Volcani's temperature
+    is unstated, so it enters under section 11.4. Its wild type is Micro-Tom under the background rule of section 1:
+    Methods says the RNAi lines were "generated in a Micro-Tom background", and no seed source is stated, so it drops
+    out under the strict definition. The only temperature in its Methods (22 C) is for the hue fruit after 1-MCP. The
+    ethylene fruit stay "unstated" (the Ailsa Craig rule X4: a stated temperature must be for the ethylene fruit).
+  - Expected G: 4 under the series rule and 3 under the any-series rule, if every test series passes the
+    4-point check in Phase 4. Both are in the estimation tier (G 3-5).
   - Secondary: Meijo P28 (stage axis), Valencia P10 (breaker start, partly exposed).
 - **Go/no-go:** go if there are at least 3 qualifying clusters, at least 2 development clusters and at least 2 test
   clusters. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
@@ -327,13 +340,12 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 | 7 | Ailsa Craig parent primary, avocado sensitivity | the reverse | same species, same parameterisation |
 | 8 | Published figure primary over author data | author data primary | checkable; avoids selective replies |
 | 9 | Scoring date 2027-06-01 (fallback to 2027-11-30) | a later date | leaves time for Phases 4-7 and for new labs to appear |
+| 11 | Wild type of a transgenic study taken as its stated Micro-Tom background | require the wild type to be named | the field's convention; the strict cultivar set drops such rows |
 | 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |
 
 ## 16. Open items before the freeze [P1]
 
 - Phase 1 close: the final counts, clusters and exposure after the third-check fixes.
-- Volcani (C153): a metadata-only cultivar check of the wild type.
-- The axis-type check for C035, C301a and C301b.
-- The Scott & Harbaugh 1989 record.
+- Done 2026-12-11: the Volcani cultivar check (section 5), the axis-type check (section 3) and the Scott & Harbaugh record (section 1).
 - The independent inclusion check (section 14).
 - The student's hypothesis sentence (claim page section 1), added by addendum before the freeze.
