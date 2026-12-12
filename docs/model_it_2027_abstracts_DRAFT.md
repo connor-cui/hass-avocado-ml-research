@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 293, D 293; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 297, D 293; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -124,18 +124,18 @@ Digital twins of fruit ripening need mechanistic models that run in real time an
 but calibration is slow and their fixed equations can trail black-box methods. We asked whether neural networks placed
 inside a published mechanistic 'Hass' avocado (Persea americana) ripening model deliver both, and whether the gains
 survive a new study, judging each hybrid against criteria fixed before training. An amortised neural posterior
-estimator, our second design after a Gaussian version failed, returns the full uncertainty distribution of the model's
-ethylene parameters for one of the original study's 10 experimental barrels of fruit. It met its criterion: calibrated
-on 1,000 held-out simulations, within 0.25 of exact Markov chain Monte Carlo sampling on the two barrels checked, and
-about 100,000 times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's
-firmness equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a
-Gaussian- process black box (78.8 Hz) and 14 % lower than the original mechanism (93.9 Hz), with the mechanism left
-intact. Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact posterior by about 1.3
-on the log scale of the ethylene diffusion parameter (limit 0.3) on both series with an adequate reference, and its
-forecasts from the first four readings were worse than published parameters in four of four series. The neural
-firmness term failed on an unseen ethylene treatment (226.7 Hz). An identifiability check showed the diffusion
-parameter cannot be fixed from one barrel. Hybrids therefore deliver real-time inference and black-box accuracy within
-a study, which could suit monitoring fruit grown and stored like the calibration batch, and transfer across studies is
+estimator, our second design after a Gaussian version failed, returns the full posterior of the model's ethylene
+parameters for one of the original study's 10 experimental barrels. It met its criterion: calibrated on 1,000 held-out
+simulations, within 0.25 of exact Markov chain Monte Carlo sampling on the two barrels checked, and about 100,000
+times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's firmness
+equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a Gaussian-
+process black box (78.8 Hz) and 14 to 24 % lower than the refitted and published mechanism (93.9 and 105.6 Hz), with
+the mechanism left intact. It also had the lowest error of all models on a previously viewed Chilean data set at 12 °C
+(143.1 Hz). Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact posterior by about
+1.3 on the log scale of the ethylene diffusion parameter (limit 0.3) on both series with an adequate reference, and
+its four-reading forecasts trailed published parameters in all four series. The neural firmness term failed on an
+unseen ethylene treatment (226.7 Hz). Hybrids therefore deliver real-time inference and black-box accuracy within a
+study, which could suit monitoring fruit grown and stored like the calibration batch, and transfer across studies is
 the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
@@ -183,7 +183,10 @@ It was also asked to confirm two possible extra claims for E:
 - 24 % below the published mechanism (80.4 vs 105.6 Hz).
 - Lowest error on Chile at 12 °C (143.1 Hz), a data set viewed before.
 
-Update H and E only after its reply and a check of its commits.
+Update H and E only after its reply and a check of its commits. Interim reply (096834f, checked): both E claims
+confirmed and added to E; items 1-2 (MCMC repair) running, 3-4 literature passes running, 5 declined (result already
+known; preregistering it now would be in name only), 6 done post hoc (Q10 wins only on Nthai; temperature-blind beats
+the model in 4 of 7 warm rows).
 
 ## A. Ailsa Craig
 
