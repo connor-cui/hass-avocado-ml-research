@@ -45,11 +45,10 @@ fruit batch), no fruit-ethylene model validated on another laboratory, no profil
 of a fruit-ethylene model, and no published tomato activation energy for ethylene production were found. "To our
 knowledge" is kept because that search was limited. Writer and humanizer rules applied: no staged contrasts or one-
 line closers, no stock AI vocabulary, active voice, varied sentences; no number, qualifier or claim was weakened.
-Earlier versions are in git history (0c1a7a4). Titles (12-12, student request: glorified, attractive, then shortened to 11-14 words) were checked
-against the results: A's "wins" (it beat all four competitors) is scoped
-to cold-start forecasting (warm start was mixed); H's
-"fivefold" is the 1964 series against ignoring temperature; D's "fivefold" is the 3.5 to 19.0 kJ mol-1 SD change in
-simulation; titles avoid "first" because that claim needs the "to our knowledge" hedge in the body. v4 (12-12) checks
+Earlier versions are in git history (0c1a7a4). Titles (12-12, student request): they describe the project in strong terms rather than stating who won, and
+have 12-14 words. E's "100,000-fold faster" is 8 ms against 14 to 17 min of Markov chain Monte Carlo; A's "across
+laboratories" matches the held-out laboratory test; D says "for" published data because the sampling plan is real while
+the data analysed were simulated (the body says so). v4 (12-12) checks
 each abstract against the student's Model-IT guide (section 10 organisation; section 23 ten characteristics; section
 34 checklist): each now has an explicit research question, the horticultural use of the result, 5 to 7 keywords not
 repeated from the title, and a presentation preference. Q10 is spelled out. All glorified titles, relative gains and
@@ -57,7 +56,7 @@ novelty claims are kept.
 
 ### A (final). Ailsa Craig
 
-**Title:** From avocado to tomato: a cross-species ethylene model wins a locked cold-start forecasting test
+**Title:** Cross-species transfer of a mechanistic avocado ethylene model to forecast tomato ripening across laboratories
 
 **Keywords:** Solanum lycopersicum, 'Ailsa Craig', climacteric, external validation, postharvest physiology, digitised literature data
 
@@ -85,7 +84,7 @@ batch's ripeness at harvest.
 
 ### H (final). Hass
 
-**Title:** Sixty years of avocado data: fivefold temperature accuracy and a cold-storage blind spot
+**Title:** A mechanistic avocado shelf-life model stress-tested across six decades of temperature and cold-storage data
 
 **Keywords:** Persea americana, 'Hass', Arrhenius, Q10, ethylene, chilling, external validation
 
@@ -112,7 +111,7 @@ shelf life after cold storage needs this process.
 
 ### E (final). Hass hybrid machine learning
 
-**Title:** Hybrid scientific machine learning for avocado ripening digital twins: 100,000-fold faster Bayesian inference
+**Title:** 100,000-fold faster Bayesian inference for avocado ripening digital twins using hybrid scientific machine learning
 
 **Keywords:** Persea americana, 'Hass', neural posterior estimation, uncertainty quantification, Markov chain Monte Carlo, fruit firmness, ethylene
 
@@ -140,9 +139,9 @@ the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
 
-**Title:** A profile-likelihood stress test reveals fivefold hidden uncertainty in tomato ripening kinetics
+**Title:** Profile-likelihood identifiability of ripening temperature kinetics for sparse published tomato ethylene data
 
-**Keywords:** Solanum lycopersicum, 'Momotaro', ethylene, Arrhenius, experimental design, model calibration, random effects
+**Keywords:** Solanum lycopersicum, 'Momotaro', climacteric, Arrhenius, experimental design, model calibration, random effects
 
 **Preference:** Poster
 
