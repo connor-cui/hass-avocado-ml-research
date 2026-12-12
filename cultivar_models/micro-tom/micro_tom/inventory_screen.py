@@ -184,7 +184,7 @@ def flags_for(pmcid: str) -> dict | None:
 
 def main() -> None:
     recs = merge()
-    n = 0
+    todo = []
     for r in recs:
         r["start_id"] = START.get(r.get("doi", "").lower(), "")
         srcs = set(t.split(":")[0] for t in r["sources"].split(";"))
@@ -194,9 +194,35 @@ def main() -> None:
             for f in PATS:
                 r[f] = ""
             continue
+        todo.append(r)
+
+    # 2026-12-11 repair: Europe PMC full-text calls took ~19 s each, so the serial loop needed ~4 h. Fetch in
+    # parallel (8 workers; same per-record logic and results), then retry every failed fetch once, serially, and
+    # print the remaining failures, so a slow server cannot silently move records to the title route.
+    from concurrent.futures import ThreadPoolExecutor
+
+    def fetch_one(r: dict):
         if not r.get("pmcid") and r.get("pmid"):
             r["pmcid"] = pmcid_for(r["pmid"])
-        fl = flags_for(r["pmcid"]) if r.get("pmcid") else None
+        return flags_for(r["pmcid"]) if r.get("pmcid") else None
+
+    done = 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for r, fl in zip(todo, ex.map(fetch_one, todo)):
+            r["_fl"] = fl
+            done += 1
+            if done % 25 == 0:
+                print(f"{time.strftime('%H:%M:%S')} {done}/{len(todo)} fetched", flush=True)
+    failed = [r for r in todo if r.get("pmcid") and r["_fl"] is None]
+    print(f"full-text fetch failures after first pass: {len(failed)}; retrying serially", flush=True)
+    for r in failed:
+        r["_fl"] = flags_for(r["pmcid"])
+    still = [r["pmcid"] for r in failed if r["_fl"] is None]
+    print(f"full-text fetch failures after retry: {len(still)} {still}", flush=True)
+
+    n = 0
+    for r in todo:
+        fl = r.pop("_fl")
         r["fulltext_read_by_script"] = "yes" if fl else "no"
         for f in PATS:
             r[f] = "" if fl is None else ("yes" if fl[f] else "no")
