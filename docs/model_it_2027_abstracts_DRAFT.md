@@ -46,7 +46,8 @@ of a fruit-ethylene model, and no published tomato activation energy for ethylen
 knowledge" is kept because that search was limited. Writer and humanizer rules applied: no staged contrasts or one-
 line closers, no stock AI vocabulary, active voice, varied sentences; no number, qualifier or claim was weakened.
 Earlier versions are in git history (0c1a7a4). Titles (12-12, student request): they describe the project in strong terms rather than stating who won, and
-have 12-14 words. E's "100,000-fold faster" is 8 ms against 14 to 17 min of Markov chain Monte Carlo; A's "across
+have 14-16 words; "novel" is used only where the body's "to our knowledge, the first" claim or the
+new method design supports it. E's "100,000-fold faster" is 8 ms against 14 to 17 min of Markov chain Monte Carlo; A's "across
 laboratories" matches the held-out laboratory test; D says "for" published data because the sampling plan is real while
 the data analysed were simulated (the body says so). v4 (12-12) checks
 each abstract against the student's Model-IT guide (section 10 organisation; section 23 ten characteristics; section
@@ -56,7 +57,7 @@ novelty claims are kept.
 
 ### A (final). Ailsa Craig
 
-**Title:** Cross-species transfer of a mechanistic avocado ethylene model to forecast tomato ripening across laboratories
+**Title:** A novel cross-species approach: transferring a mechanistic avocado ethylene model to forecast tomato ripening across laboratories
 
 **Keywords:** Solanum lycopersicum, 'Ailsa Craig', climacteric, external validation, postharvest physiology, digitised literature data
 
@@ -84,7 +85,7 @@ batch's ripeness at harvest.
 
 ### H (final). Hass
 
-**Title:** A mechanistic avocado shelf-life model stress-tested across six decades of temperature and cold-storage data
+**Title:** A multi-decade stress test of a mechanistic avocado shelf-life model across temperature and cold storage
 
 **Keywords:** Persea americana, 'Hass', Arrhenius, Q10, ethylene, chilling, external validation
 
@@ -111,7 +112,7 @@ shelf life after cold storage needs this process.
 
 ### E (final). Hass hybrid machine learning
 
-**Title:** 100,000-fold faster Bayesian inference for avocado ripening digital twins using hybrid scientific machine learning
+**Title:** Hybrid scientific machine learning for avocado ripening digital twins: a novel 100,000-fold faster Bayesian inference framework
 
 **Keywords:** Persea americana, 'Hass', neural posterior estimation, uncertainty quantification, Markov chain Monte Carlo, fruit firmness, ethylene
 
@@ -139,7 +140,7 @@ the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
 
-**Title:** Profile-likelihood identifiability of ripening temperature kinetics for sparse published tomato ethylene data
+**Title:** A novel profile-likelihood identifiability framework for ripening temperature kinetics in sparse published tomato ethylene data
 
 **Keywords:** Solanum lycopersicum, 'Momotaro', climacteric, Arrhenius, experimental design, model calibration, random effects
 
