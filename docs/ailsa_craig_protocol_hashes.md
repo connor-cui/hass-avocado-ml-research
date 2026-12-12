@@ -102,3 +102,12 @@ design facts only; `results/ailsa_craig_testB_search/exposure_log.md`).
 Next (protocol section 7): OSF registration of the frozen protocol and search protocol (the student's action;
 embargo allowed) before step 2 (metadata re-screen), then 6-lab refits frozen by hash before any sealed digitisation.
 The GitHub push of 224fa30 is the interim timestamp until the OSF registration exists.
+
+### Test B: Amendment 1 (2026-12-12)
+
+Written the same day as the freeze, before any test-B or test-C value existed or was opened and before the OSF
+registration; one independent critique applied first. `git show 59d1c9c:docs/ailsa_craig_testB_AMENDMENT1_20261212.md | sha256sum`
+
+| File (at 59d1c9c) | SHA-256 |
+|---|---|
+| `docs/ailsa_craig_testB_AMENDMENT1_20261212.md` | `d7f97af6c3b505d44b2f4cb3019d711126b6f83fb7d217a5a6bfecd2309d6e1f` |
