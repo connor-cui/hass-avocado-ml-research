@@ -157,6 +157,23 @@ def pmcid_for(pmid: str) -> str:
     url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:" + pmid +
            "%20AND%20SRC:MED&format=json&resultType=lite")
     try:
+        # 2026-12-12 repair: NCBI's PMC ID converter first (same PMC IDs; fast), Europe PMC search second. On
+        # 2026-12-11 the Europe PMC lookup failed silently for 133 records that had a PMCID in the previous screen.
+        for k in range(3):
+            try:
+                with _NCBI_LOCK:
+                    wait = 0.34 - (time.monotonic() - _NCBI_LAST[0])
+                    if wait > 0:
+                        time.sleep(wait)
+                    _NCBI_LAST[0] = time.monotonic()
+                recs_ = json.loads(_get("https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?format=json"
+                                        "&tool=research-inventory-script&ids=" + pmid, 30)).get("records", [])
+                if recs_ and recs_[0].get("pmcid"):
+                    return recs_[0]["pmcid"]
+                if recs_ and "not found" in (recs_[0].get("errmsg") or "").lower():
+                    return ""                                          # PMC has no copy (same IDs at Europe PMC)
+            except Exception:
+                time.sleep(2 * (k + 1))
         res = __import__("json").loads(_get(url, 60)).get("resultList", {}).get("result", [])
         return next((x.get("pmcid", "") for x in res if x.get("pmcid")), "")
     except Exception:
