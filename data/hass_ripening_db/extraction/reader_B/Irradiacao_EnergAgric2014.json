@@ -1,0 +1,15 @@
+{
+ "source_id": "Irradiacao_EnergAgric2014",
+ "reader": "B",
+ "sections_read": [
+  "Resumo/Abstract",
+  "Introducao",
+  "Material e Metodos",
+  "Resultados e Discussao (antioxidant, phenolics, mass loss, respiration)",
+  "Conclusoes"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Simon & Vieites 2014, Energ. Agric. 29(3):213-219; downloaded own copy from revistas.fca.unesp.br (article 966) to D:/hass_ripening_db_sources/Irradiacao_EnergAgric2014/rB_src.pdf. Hass (Jaguacy, Bauru SP) gamma 0-1.0 kGy or electron accelerator 0-1.45 MeV, held at 21+/-1 C, 70+/-5% RH (abstract English says 79%), assessed every 3 d for 12 d. Variables: antioxidant capacity, total phenolics, mass loss, respiration only - no firmness and no days-to-ripe. Firmness for the same experiments is in the Simon 2011 UNESP thesis (Irradiacao_UNESP2011)."
+}

@@ -1,0 +1,9 @@
+{
+ "source_id": "UES_termicos_ElSalvador",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Local file D:/hass_ripening_db_sources/UES_termicos/src.pdf is not the thesis but a 7 kB Anubis 'Making sure you're not a bot!' proof-of-work page. Located the thesis by web search: 'Evaluacion de tratamientos termicos en el proceso de maduracion de aguacate (Persea americana)', Facultad de Ciencias Agronomicas, Universidad de El Salvador; PDF URL https://repositorio.ues.edu.sv/bitstreams/ebf18485-bf56-4583-b598-686e04b14c3a/download - also returns the Anubis bot check (not bypassed). Student should download it manually in a browser into D:/hass_ripening_db_sources/UES_termicos_ElSalvador/ for a re-read. Search summary repeated the already-logged qualitative exposure (40 C 10 min arm quality held to day 6); no numbers recorded."
+}

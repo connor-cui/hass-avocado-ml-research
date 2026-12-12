@@ -1,0 +1,12 @@
+{
+ "source_id": "Munhuweyi2020_nonchemical",
+ "sections_read": [
+  "Title/abstract",
+  "Introduction",
+  "Section 2 (postharvest problems, Table 1) by keyword scan"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Own MDPI download rB_src.pdf (Agronomy 10:212). This is a review article; it reports no new experiments. Hass-related numbers are citations of other studies (e.g. 1-MCP 300 ppm, 5.5 C 28 d then 21 C ripening citing Mathaba et al.), so nothing is extracted here to avoid duplicating primary sources."
+}

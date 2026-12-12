@@ -1,0 +1,62 @@
+{
+ "source_id": "BeiroValenzuela2025_C7",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Results 2.1-2.3 (skimmed)",
+  "4 Materials and methods (plant material, ripening, sampling)"
+ ],
+ "ripening_times": [
+  {
+   "row_id": "BeiroValenzuela2025_C7_B1",
+   "source_id": "BeiroValenzuela2025_C7",
+   "group": "Hass (Spain, harvested mid-January 2022, DM 28+/-2%), ripened at 22+/-2 C: ready-to-eat stage sampling",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 22,
+   "ripening_RH": "ambient",
+   "treatment": "control (no exogenous ethylene)",
+   "endpoint_definition": "'ripe fruits (ready-to-eat stage) at 8-9 days'; staging used 'a combination of days after harvest, mesocarp colour, and fruit firmness'",
+   "endpoint_type": "eating-ripe (ready-to-eat; sampling schedule)",
+   "days": 8.5,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "range as printed (sampling window)",
+   "n_fruit": 20,
+   "n_reps": "5 x 4 fruit per stage",
+   "data_form": "text",
+   "location": "p.12, section 4 (Materials and methods, sampling)",
+   "confidence": "low",
+   "notes": "Sampling window 8-9 d stated jointly for Hass, Fuerte and Bacon, i.e. a design schedule, not a measured Hass-specific ripening time. Other windows: intermediate (firm, beginning to soften) 4-5 d; overripe 12-14 d."
+  },
+  {
+   "row_id": "BeiroValenzuela2025_C7_B2",
+   "source_id": "BeiroValenzuela2025_C7",
+   "group": "Hass, 22+/-2 C: overripe stage sampling",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "none",
+   "ripening_T_C": 22,
+   "ripening_RH": "ambient",
+   "treatment": "control (no exogenous ethylene)",
+   "endpoint_definition": "'overripe fruits (overly soft texture) at 12-14 days'",
+   "endpoint_type": "other (overripe; sampling schedule)",
+   "days": 13,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "range as printed (sampling window)",
+   "n_fruit": 20,
+   "n_reps": "5 x 4 fruit per stage",
+   "data_form": "text",
+   "location": "p.12, section 4 (Materials and methods, sampling)",
+   "confidence": "low",
+   "notes": "Joint sampling window for all three cultivars; design value."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included (low confidence: sampling schedule only)",
+ "notes": "Downloaded MDPI PDF. Sugar-metabolism study; no firmness values or measured days-to-ripe. Only the stage-sampling schedule at 22+/-2 C ambient RH (no storage) is usable, and it is stated for all three cultivars together. Intermediate stage 4-5 d not recorded as a row (not a ripening endpoint).",
+ "reader": "B",
+ "batch": "wave2_batch3"
+}

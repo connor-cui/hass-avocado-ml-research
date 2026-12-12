@@ -1,0 +1,12 @@
+{
+ "source_id": "Matsui2026_MRI",
+ "sections_read": [
+  "none (full text not obtained)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "OpenAlex lists it as OA (cc-by) with no pdf_url; not in Europe PMC; https://www.sciencedirect.com/science/article/pii/S0925521426000062 returned HTTP 403 to automated access. Needs manual download (DOI 10.1016/j.postharvbio.2026.114157).",
+ "reader": "B",
+ "batch": "wave2_batch3"
+}

@@ -1,0 +1,8 @@
+{
+ "source_id": "WolteringPaillart2019_WUR1924",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "edepot.wur.nl returns 403 'Request Blocked'; research.wur.nl returns a Cloudflare 'Just a moment...' challenge; not bypassed. URL: https://edepot.wur.nl/503785 (also research.wur.nl publication page). Reader B did not use any other reader's copy."
+}

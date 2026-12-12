@@ -1,0 +1,13 @@
+{
+ "source_id": "LopezHoyos2024_edaphoclimatic",
+ "sections_read": [
+  "Methods 2.1-2.4 (PMC HTML)",
+  "Results/Discussion keyword search"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Full text read from PMC article HTML (PMC11305247; the PMC PDF link served a 'Preparing to download' interstitial, not bypassed). Fruit were stored 2 weeks at 5+/-2 C 80% RH then ripened at 20+/-1 C 90% RH 'until they reached the maturity of consumption (State of maturity 5)', but the number of days to reach it is not reported; no firmness time course. Paper reports composition (macronutrients, minerals, fatty acids, vitamin E) only.",
+ "reader": "B",
+ "batch": "wave2_batch3"
+}
