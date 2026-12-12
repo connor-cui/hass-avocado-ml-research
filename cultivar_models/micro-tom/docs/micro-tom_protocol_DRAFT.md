@@ -1,0 +1,339 @@
+# Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
+
+AI-drafted (Claude), 2026-12-11, v0.1. It binds nothing until the student approves it together with the test list
+(Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
+`docs/micro-tom_protocol_hashes.md`. Written **before any Micro-Tom ethylene value is digitised or viewed** in this
+arm. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
+(`docs/micro-tom_context_and_claims.md` v2.1). Where they conflict, the claim page governs and the conflict is logged.
+
+Choices marked **(C)** were made by Claude under the student's 2026-12-11 instruction "don't ask me for choices, just
+do the best one", each with its reason. They are listed in section 15 so the student can review them before the
+freeze. Counts that depend on the Phase 1 close are marked [P1].
+
+## 1. Cultivar definition
+
+- **Primary:** the paper names the wild-type or control fruit "Micro-Tom" (any spelling or hyphenation), the dwarf
+  cultivar released by the University of Florida (Scott & Harbaugh 1989, Florida Agricultural Experiment Station
+  Circular S-370; no DOI, record to be verified on the UF/IFAS repository before the freeze), from any seed source.
+- **Stricter sensitivity:** in addition, the seed source is stated as a stock-centre accession (TGRC LA3911,
+  NBRP-Tomato TOMJPF00001) or as a named lab line traced to one. Series with no stated seed source drop out.
+- Lines that carry an introgression, a transgene, a mutation or a gene edit, including Micro-Tom near-isogenic lines
+  (for example MT-Rg1), are not wild type and are excluded.
+- **Unverified cultivar:** a record whose cultivar could not be confirmed (`data/micro-tom_cultivar_unverified.csv`)
+  counts nowhere. It can enter later only through a dated addendum written before any of its values are viewed.
+
+## 2. Series eligibility
+
+A series is one ethylene production time course on one fruit lot under one condition.
+
+**Inclusion (all needed):**
+1. Micro-Tom under section 1.
+2. Detached fruit.
+3. Wild type and untreated, or an eligible control: an untreated air control, the 21 % O2 arm of a
+   controlled-atmosphere experiment, or the untreated arm of a 1-MCP experiment. Mock-, water- or buffer-injected
+   controls are eligible but quality-labelled (section 6).
+4. A measured ethylene production rate (not internal concentration, not cumulative release) on one time axis in days
+   or hours after harvest or treatment.
+5. At least 2 points. Series with 2-3 points are kept and labelled `sparse` (memory rule: sparse series are kept
+   and labelled, not dropped). A **qualifying** series needs at least 4 points.
+
+**Exclusions (design facts only; never triggered by fit, residuals or unit plausibility):**
+- X1 transgenic or treated fruit (other than the eligible controls above).
+- X2 on-vine stage series (each point a different fruit at a different stage).
+- X3 fruit kept sealed for the whole storage period without ethylene scrubbing, so the reading is accumulation, not
+  production (the Ailsa Craig screen rule).
+- X4 chilling or step-temperature arms (for example 5 C, 2.5 C, 5 then 20 C).
+- X5 the same measurements published twice: the first full publication is kept and the duplicate follows it
+  (for example, the thesis C390 follows C035; the preprint C267 follows C114).
+
+## 3. Domain classes of series (claim page section 3)
+
+| Class | Definition | Use |
+|---|---|---|
+| **Primary** | eligible, MG start (the paper's own MG definition), days or hours axis, constant stated storage temperature 20-26 C | development fit and scoring; test primary |
+| **Primary, unstated temperature** | as primary, but temperature unstated or "room temperature" | development fit at the grid's centre (22 C) with the grid as a sensitivity; test primary **under the temperature-grid rule** (section 11.4) |
+| **Breaker or immature-green start (C)** | as primary but the start stage is breaker, or immature green (for example 32 DPA) | development fit (own f0); in test, secondary and descriptive |
+| **Stage axis (C)** | the x-axis is ripening stages, not time | secondary and descriptive only, unless the axis-type check (below) finds a time axis |
+| **12.5 C arm (UC Davis C132b)** | partly exposed (claim page section 7) | secondary extrapolation check (section 11.7) |
+
+**Axis-type check (before the freeze).** A metadata-only subagent reports, for C035, C301a and C301b, only whether
+the figure's x-axis is a time axis (days or hours) or a stage axis. It does not report values, tick positions or
+shapes. A series with a time axis moves to the class its start stage and temperature give.
+
+**Reasons for the two (C) rules.**
+- *Breaker and immature-green starts.* The cold-start forecast takes f0 from the development series of the same
+  start stage. Under the Ailsa Craig rule (`evaluate_ac.gap_groups`), a stage group is used only with at least 3
+  training series from at least 2 labs. Development has one breaker series (C442, Toulouse) and one immature-green
+  series (C138, Toulouse) [P1]. So a breaker-start test series would be forecast with the all-series f0, which is
+  mis-specified by construction for both the model and the comparator. Scoring it would test the fallback, not the
+  model.
+- *Stage axes.* The model forecasts rate against time. Mapping stages to days needs a stage-duration model, which
+  would itself become part of what is tested.
+- Neither rule depends on any value. The claim page's primary domain is MG start, so both rules keep the primary
+  test inside it.
+
+## 4. Prior exposure and screener contact
+
+- **Exposure reading (C): the series rule is primary.** A cluster is exposed for the test if one of its own
+  primary-class series was seen or partly exposed. Reason: the approved claim page (section 7) already applies this
+  logic to UC Davis. Knowledge that cannot tell the compared models apart, such as "a peak occurred at 20 C", is not
+  a known test outcome, while the partly exposed 12.5 C arm is a different series in a different class.
+- **Any-series rule: a named sensitivity of the test list.** A cluster is exposed if any Micro-Tom series of it was
+  seen or partly exposed. The result is reported under both lists. The verdict wording follows the claim page row
+  for the G each list gives, and both rows are shown.
+- **Screener contact (C).** Exposure is defined by what the session that makes model choices (the main session) knows,
+  or what any file it can read holds.
+  - A subagent that met Results text of another series, recorded nothing and passed nothing on does not expose a
+    cluster. This covers the batch 7 screener's contact with C316 (Northwest A&F, on-vine, out of domain; exposure
+    audit addendum 2026-12-11).
+  - Reason: the main session's knowledge is what could steer model choices. The subagent text was not seen by the
+    main session, and C316 is not a test series.
+  - Named sensitivity **screener-strict:** every cluster with any recorded screener contact is treated as exposed.
+    This currently affects Northwest A&F only [P1]. It is reported beside the primary result.
+- Seen series (four-source check) may be used for development, never as primary tests. Earlier digitisations
+  may serve as one of the two digitisation passes, labelled as such, never alone.
+
+## 5. Clusters, go/no-go and the split rule
+
+- **Clusters:** the primary structure of the search protocol, section 4: shared PI (last or corresponding author),
+  same institute of measurement, at least 2 shared authors, or a shared seed lot or chamber. The strict structure
+  is a sensitivity. Built by `micro_tom/inventory_build.py` and hashed at Phase 1 close.
+- **Qualifying cluster:** at least one primary-class series with at least 4 points and the cultivar confirmed under
+  section 1. A cluster qualifying only through unstated-temperature series counts for the test only under section
+  11.4. The point count of a test series is confirmed in Phase 4 by the sealed digitisers, who report the row count
+  only.
+- **Split rule:**
+  - A qualifying cluster goes to **test** if it is not exposed under section 4.
+  - Every other cluster with an eligible series goes to **development**.
+  - An unexposed cluster with only secondary-class series (breaker start, stage axis) goes to the **secondary test
+    list** (descriptive, never in G). It does not go to development, so a possible future test lab is not spent.
+- **Expected split under this rule (design count; final list in Phase 3) [P1]:**
+  - Development: Toulouse cluster P04, USP cluster P05, Tsukuba P09.
+  - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17 (unstated temperature,
+    under section 11.4), the last only if its wild type is confirmed as Micro-Tom.
+  - Secondary: Meijo P28 (stage axis), Valencia P10 (breaker start, partly exposed).
+- **Go/no-go:** go if there are at least 3 qualifying clusters, at least 2 development clusters and at least 2 test
+  clusters. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
+  Toulouse and USP merge (S02), so development has 2 clusters. That still passes, but leave-one-lab-out then has a
+  single training lab per fold (claim page 6d).
+- **If a test series has fewer than 4 points in Phase 4:** the cluster stops qualifying. This is a design fact. It is
+  logged and G shrinks; the series is reported descriptively.
+
+## 6. Quality labels and weights
+
+| Label | Meaning | Primary weight | Sensitivity |
+|---|---|---|---|
+| `mock` | mock-, water- or buffer-injected control | 0.5 | set without mock series |
+| `sparse` | 2-3 points | 0.5 (development fit only; never a qualifying series) | set without sparse series |
+| `T-unstated` | temperature unstated | 1 (grid rule) | set without them |
+| `dig-disagree` | the two digitisation passes still disagree beyond tolerance after the re-digitisation pass | 0.5 | set without them |
+| `units-unresolved` | rate units or basis could not be resolved to a rate per mass | 1 (scale-free score) | set without them |
+
+- Within a lab, series weights are equal before the labels are applied. Labs are equally weighted: point j of
+  series i in lab l has weight w_i / (L n_l n_i), as in the Ailsa Craig code.
+- Reason for 0.5 rather than 0: two of the three development clusters have only mock-injected primary series
+  [P1], so dropping them would leave one development lab. The weight is fixed now, before any value is seen.
+
+## 7. Units, offset and error model
+
+- **Units:** each series is converted to its own basis's per-mass rate. nmol g^-1 h^-1 becomes uL kg^-1 h^-1 by the
+  ideal-gas volume at 25 C and 1 atm (24.47 L/mol, logged), and nL g^-1 h^-1 equals uL kg^-1 h^-1. Fresh- and
+  dry-weight series are never converted into each other. Each lab x basis has its own scale factor (below).
+- **Log offset c:** 0.1 uL kg^-1 h^-1 for fresh-weight series in those units (the Ailsa Craig convention). For any
+  other basis, or unresolved units, c_i = 1 % of the series' maximum. A sensitivity applies the 1 % rule to every
+  series.
+- **Error model:** Gaussian on z = log(y + c). Total SD = sqrt(sigma^2 + sd_dig^2), where sd_dig is the per-point
+  digitisation floor of `model/ailsa_craig/fit_ac.py` (bug fix 11): 3 % of the value plus max(point tolerance, 1 %
+  of the series' full scale) in quadrature, carried to the log scale. It is doubled for line-only, hidden-marker or
+  low-resolution figures, and a time-axis term sigma_t |dy/dt| is added where day placement is uncertain.
+  Sensitivities: 0, 1 and 2 x sd_dig; a Student-t likelihood with nu = 4.
+- **Lab scale:** a log scale factor per lab x basis, prior N(0, 0.6^2), soft sum-to-zero over the training labs.
+  Cold start uses scale 1, which the primary shape score does not see.
+
+## 8. Model and transfer table
+
+- **Equations:** Gwanpua, Qian & East (2018) Eqs. 1, 2 and 4 with Arrhenius Eq. 11, imported from
+  `model/ailsa_craig/simulate_ac.py` at tag `cultivar-pipeline-v1` (unchanged). The QSS start and C2H4 outside = 0
+  (air) are as in Gwanpua v2.
+- **Identifiable parameterisation:** theta = kdiff Km_clim / Vmax at 25 C; kclim at 25 C; take-off threshold f*;
+  f0 per series on the gap scale (logit f0 - logit f*).
+
+| Term | Treatment | Parent source | Reason |
+|---|---|---|---|
+| Ea_clim 59 kJ/mol, Ea_diff 19 kJ/mol, Ea_Vmax 0 | keep (borrowed) | avocado (Gwanpua 2018 Table 2) | 20-26 C is too narrow to estimate them; same as Ailsa Craig |
+| kdiff | fixed at 15 d^-1 at 25 C; 10 and 25 as sensitivities | Ailsa Craig registered spec | not identifiable together with Km_clim (Ailsa Craig Stage 2) |
+| rho | 1000 kg m^-3 | Ailsa Craig | measured tomato density |
+| kclim at 25 C, theta | **refit** on Micro-Tom development data, with a fixed prior N(parent, 1.0^2) on the log scale | **Ailsa Craig refit primary** (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json`, SHA-256 `97996484...495c`); avocado values as a sensitivity | brief: Micro-Tom's dwarf (d) mutation means the climacteric-trigger terms are refitted, not transferred; Ailsa Craig is the same species and used the same parameterisation |
+| f0 | per series (gap scale), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
+| lab scale, sigma | refit | — | section 7 |
+
+- **No tuning:** development has fewer than 4 clusters [P1], so there is no inner cross-validation and no tuned
+  prior strength. The prior SD of 1.0 is fixed now.
+- **Fit acceptance:**
+  - at least 100 Latin-hypercube starts, and at least 5 reaching the best objective;
+  - no shared parameter at a bound;
+  - every development series' f0 above f*;
+  - profile-likelihood intervals for theta, kclim at 25 C and f*;
+  - synthetic recovery with bias reported beside every estimate (never refitting generated data as if measured);
+  - the scale-symmetry check.
+  - If any of these fails, it is a transfer failure (claim page 6c).
+- **Fallback package (named now):** the Ailsa Craig parent shared parameters held fixed, with only f0 groups, lab
+  scales and sigma refitted on Micro-Tom development data. It is scored as a labelled secondary result.
+
+## 9. Baselines (same information as the model)
+
+1. **Primary comparator: SITAR-type curve.** Copied from `model/ailsa_craig/baseline_sitar.py` (spline df 5; 4 and
+   6 as sensitivities).
+   - Time axis: 25 C-equivalent days using the **same borrowed Arrhenius term** (Ea_clim 59 kJ/mol) as the
+     mechanistic model, as the claim page requires. Q10 = 2 is a sensitivity.
+   - Cold forecast: shift from the mean conditional-mode shift of the training series in the test series'
+     start-stage group, with level 0.
+   - Non-convergence: if fewer than 2 of 4 starts reach the best objective, rerun once with 12 starts and keep the
+     best; report the agreement count.
+   - Named fallback if it cannot be fitted: the peak-aligned mean curve.
+2. **Peak-aligned mean curve** (`baseline_aligned.py` copy), same time axis. Reported only.
+3. **Naive:** a flat curve, so its shape score is the SD of the centred observations. Reported only.
+
+Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-256, each logged as a
+"pre-planned adaptation". Only data and path bindings change.
+
+## 10. Scores, variants and the development decision rule
+
+- **Primary score (development and test):** the shape score. For each series, z = log(y + c) is centred on its mean
+  over the observed times, and so is the forecast. The score is the RMSE between the two. It is averaged per series,
+  then per lab (cluster).
+- **Reported only:** absolute log-RMSE, peak-day error (signed), log peak-height ratio, 50 % and 90 % interval
+  coverage (parameter bootstrap), and the PIT histogram.
+- **Tasks:** cold start (primary). Warm start (k = 2 first points known; comparator SITAR-type with shift and size
+  fitted to those points) is secondary and, per the claim page's fixed sequence, descriptive unless the primary
+  passes.
+- **Named candidate variants (cap 5 per task, cold):**
+  - V1: kdiff estimated freely instead of fixed;
+  - V2: f0 group by start stage plus a linear storage-temperature covariate;
+  - V3: a post-peak first-order loss of climacteric capacity (one extra rate). Tested only if the Phase 7
+    diagnostics show a systematic post-peak residual (section 13). AGENTS.md forbids pathways without a
+    demonstrated need.
+  - V4: lab-scale prior SD 0.3 instead of 0.6;
+  - V5: Student-t likelihood (nu = 4) as the fitting likelihood.
+  - Warm task: V1 and V5 only.
+  - Anything else is exploratory and never tested.
+- **Development decision rule** (Ailsa Craig rule on this cultivar's metric), for the model package vs the
+  SITAR-type comparator and for each variant vs the model package:
+  - mean leave-one-lab-out shape-score gain of at least 10 % of the comparator's;
+  - at least 75 % of development labs improved (3 of 3 with 3 labs);
+  - no lab worse by more than 3 x the 10 % margin;
+  - the exact sign-flip p is reported (smallest 0.125 at 3 labs) and never decides.
+  - A verdict counts only if it is the same in the primary set and every verdict set (section 12).
+  - Selection adjustment: all variants are shown; the best variant's sign-flip p is also reported times the number
+    of variants tried (Bonferroni), and labelled.
+
+## 11. External test
+
+1. **Hypotheses, fixed sequence:** (H1) cold-start superiority of the model package over the SITAR-type comparator on
+   the lab-mean shape score; (H2) only if H1 passes, warm non-inferiority against the SITAR-type warm forecast with
+   margin D = 10 % of that comparator's development warm score. One-sided alpha 0.05 each.
+2. **Per-lab margin:** m = 10 % of the comparator's mean development leave-one-lab-out shape score. The formula is
+   fixed now; the number is computed after Phase 7 and committed before scoring.
+3. **Analysis by G** (claim page sections 4-6):
+   - G < 3: descriptive only;
+   - G 3-5: 90 % t interval (df G - 1), with the Bayesian normal-normal summary: prior N(0, 0.5^2) on the mean
+     d, and a half-normal prior on the between-lab SD at 0.5, 1 and 2 x the development between-lab SD;
+   - G >= 6: exact one-sided sign-flip test on the mean d.
+   - E = product over labs of (1 + 0.5 s_j) is reported every time.
+   - Power at G = 6 and 8: 0.64 and 0.79 for an effect of 1 between-lab SD. These are recomputed from the
+     development between-lab SD and reported with the detectable effect at the realised G.
+4. **Temperature grid (unstated temperatures):**
+   - forecast at T = 19.0, 19.5, ..., 25.0 C, weighted by N(22, 1.5^2);
+   - forecast = weighted mean of z over the grid;
+   - d_j uses that forecast;
+   - the lab counts as a win or loss only if the sign of d_j holds at every grid temperature, otherwise a tie;
+   - sensitivity grid: uniform 18-26 C.
+5. **Model failure:** the lab's category is a loss, and its substitute d_j = max(naive, comparator) - comparator.
+   Results are reported with and without the lab.
+6. **Author-supplied data (C):** the digitised published figure is primary. Author data, if any arrive, are a
+   sensitivity. Reason: everyone can check a published figure, and replies to requests are selective. Any request
+   stays a draft until the student approves it.
+7. **UC Davis 12.5 C (secondary):** "peak-free" means the forecast over 0-14 d has no interior local maximum higher
+   than 1.5 x its day-0 value. Reported with the claim page 6e wording.
+8. **Scoring date (C): 2027-06-01**, fixed, with no early stop. If on that date Phase 7 is incomplete, the pooling
+   protocol is not frozen, or the student has not approved scoring, scoring happens on the first day all three
+   hold, and no later than 2027-11-30. Clusters can join the test list only by a dated, hashed addendum written
+   before any of their values are viewed. G is committed before the scoring run.
+9. **Scoring:** a scorer written from the frozen protocol alone, reviewed independently, hashed, dry-run on
+   development data, and run once under a lock, as `model/ailsa_craig/score_testA.py` is.
+
+## 12. Sensitivity families (seed 20261211 for every random draw)
+
+| Family | Settings | Verdict set? |
+|---|---|---|
+| Temperature grid | N(22, 1.5^2) on 19-25 C (primary); uniform 18-26 C | yes |
+| Digitisation floor | 0, 1 (primary), 2 x sd_dig | yes (0 and 2) |
+| kdiff | 10, 15 (primary), 25 d^-1 | yes |
+| Parent source | Ailsa Craig (primary), avocado | yes |
+| Likelihood | Gaussian (primary), Student-t nu = 4 | yes |
+| Exposure reading | series rule (primary), any-series rule, screener-strict | no: reported under each list |
+| Cluster structure | primary, strict | no: reported |
+| Quality sets | without mock, without sparse, without T-unstated, without dig-disagree | no: reported |
+| Offset rule | 0.1 / 1 % (primary), 1 % for all | no: reported |
+| Cultivar | primary, strict (section 1) | no: reported |
+| Comparator settings | spline df 4 and 6; Q10 = 2 axis | no: reported |
+
+"Agree" means the same claim-page row and the same per-lab categories. If a verdict set disagrees, the wording is
+"depends on [choice]", with both results shown.
+
+## 13. Phase 7 diagnostics and repair research (queued by the student, 2026-12-11)
+
+Run on development data only, after the Phase 7 leave-one-lab-out and its double critique, and before any Phase 8
+step.
+
+1. **Metrics,** by series, lab, start stage and temperature:
+   - shape score and absolute log-RMSE;
+   - signed peak-day error and log peak-height ratio;
+   - rise-slope and post-peak-slope errors;
+   - lag-1 residual autocorrelation;
+   - residuals against time, time from peak, temperature, stage and lab;
+   - 50 % and 90 % interval coverage and the PIT histogram;
+   - a decomposition of the shape score into a timing part (score after optimal time shift) and a form part;
+   - f0 gaps by stage;
+   - profile likelihoods and parameter correlations;
+   - synthetic-recovery bias;
+   - the scale-symmetry check;
+   - take-off failures;
+   - each baseline's metrics alongside.
+2. **Repair research:** the deep-research skill is given only the development diagnostics summary (no test-cluster
+   names, values or outcomes). It is asked which known causes and published fixes match the failure pattern.
+3. **What can follow:**
+   - a fix that is one of V1-V5 is evaluated by the section 10 rule;
+   - a fix outside V1-V5 is exploratory, reported, and never replaces the primary package, unless the student
+     approves a dated protocol change before Phase 8 (brief: a fix that changes the frozen protocol needs approval);
+   - such a change is labelled E (claim page section 8).
+
+## 14. Independent inclusion check
+
+Before the freeze, a fresh subagent receives only this protocol and the inventory files. It lists the series it
+would include, with their class and development, test or secondary role. Its list must match the main session's
+list. Every difference is resolved by rewording the rule, never by changing a series' role by hand, and is logged.
+
+## 15. Choices made by Claude under "decide, don't ask" (for review before the freeze)
+
+| # | Choice | Alternative not taken | Reason |
+|---|---|---|---|
+| 1 | Series rule primary; any-series and screener-strict as sensitivities | any-series rule primary | the claim page section 7 logic; both lists reported |
+| 2 | Breaker and immature-green starts secondary in test | admit them | the stage group cannot be built from development; a forecast would test the fallback |
+| 3 | Stage-axis series secondary unless the axis check finds time | map stages to days | the mapping would be part of the tested model |
+| 4 | Volcani admitted to the primary test under the grid rule (if cultivar confirmed) | secondary only | the brief provides the grid rule; the tie rule is conservative |
+| 5 | Unexposed secondary-only clusters kept out of development | use them for development | keeps possible future test labs unspent |
+| 6 | Mock and sparse series weighted 0.5 | weight 0 or 1 | two of three development labs are mock-only |
+| 7 | Ailsa Craig parent primary, avocado sensitivity | the reverse | same species, same parameterisation |
+| 8 | Published figure primary over author data | author data primary | checkable; avoids selective replies |
+| 9 | Scoring date 2027-06-01 (fallback to 2027-11-30) | a later date | leaves time for Phases 4-7 and for new labs to appear |
+| 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |
+
+## 16. Open items before the freeze [P1]
+
+- Phase 1 close: the final counts, clusters and exposure after the third-check fixes.
+- Volcani (C153): a metadata-only cultivar check of the wild type.
+- The axis-type check for C035, C301a and C301b.
+- The Scott & Harbaugh 1989 record.
+- The independent inclusion check (section 14).
+- The student's hypothesis sentence (claim page section 1), added by addendum before the freeze.
