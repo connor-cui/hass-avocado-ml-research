@@ -227,3 +227,7 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
   for temperature) before any sealed value is extracted.
 - RESUME HERE if interrupted: check whether `results_reference_repair/repair_2b.json` and `repair_2c.json` exist; if
   not and no python process is running, rerun `reference_repair_2b.py` / `reference_repair_2c.py` (same hashed code).
+- 12 Dec (later): storage-term blind test DONE and scored once (b235a35): P1 E-AGE vs M0 NO DIFFERENCE, P2 vs BLIND
+  BEATS -> fix not supported. Secondary T test (Rodriguez Alarcon): M0 loses to Q10-2. Post hoc: 40/40 stored Dixon
+  lots ripened sooner than control. Audits A and B running -> `model/hass_storage_term/audit_storage_{A,B}.md`.
+  Study 1 erratum committed (a7e9860). Interim results sent to the abstract session.
