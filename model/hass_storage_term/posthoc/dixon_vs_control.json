@@ -1,0 +1,11 @@
+{
+ "n_stored_rows": 40,
+ "observed_shorter_than_own_control": 40,
+ "M0_predicts_longer": 24,
+ "mean_abs_log_ratio_error": {
+  "M0": 0.4630623944531238,
+  "E-AGE": 0.1426635387545001,
+  "BLIND": 0.45105576835027694
+ },
+ "note": "Post hoc and descriptive; one source (4 lots); not a verdict. The preregistered result stands: fix_supported = false."
+}

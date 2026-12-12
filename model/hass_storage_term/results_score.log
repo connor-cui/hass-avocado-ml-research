@@ -1,0 +1,88 @@
+{
+ "P1_EAGE_vs_M0": {
+  "n_blocks": 5,
+  "n_sources": 2,
+  "mean_a": 0.15141591403470406,
+  "mean_b": 0.1719109160056842,
+  "diff": -0.020495001970980108,
+  "ci95": [
+   -0.057499064847780765,
+   0.011827707373130682
+  ],
+  "blocks_a_better": 3,
+  "source_mean_diff": {
+   "Dixon2008": -0.03329466358207693,
+   "VazquezLopez2022": 0.030703644473407177
+  },
+  "verdict": "NO DIFFERENCE"
+ },
+ "P2_EAGE_vs_BLIND": {
+  "n_blocks": 5,
+  "n_sources": 2,
+  "mean_a": 0.15141591403470406,
+  "mean_b": 0.20367633248158762,
+  "diff": -0.052260418446883505,
+  "ci95": [
+   -0.10208518112112171,
+   -0.005648413061163748
+  ],
+  "blocks_a_better": 4,
+  "source_mean_diff": {
+   "Dixon2008": -0.02988940813401551,
+   "VazquezLopez2022": -0.14174445969835547
+  },
+  "verdict": "E-AGE BEATS BLIND"
+ },
+ "sec_EAGE_vs_FITALL": {
+  "n_blocks": 5,
+  "n_sources": 2,
+  "mean_a": 0.15141591403470406,
+  "mean_b": 0.2677358989649061,
+  "diff": -0.11631998493020199,
+  "ci95": [
+   -0.15244956385137892,
+   -0.06633067777995041
+  ],
+  "blocks_a_better": 5,
+  "source_mean_diff": {
+   "Dixon2008": -0.14034211751297773,
+   "VazquezLopez2022": -0.02023145459909903
+  },
+  "verdict": "E-AGE BEATS FIT-ALL"
+ },
+ "fix_supported": false
+}
+{
+ "M0_vs_BLIND": {
+  "n_blocks": 9,
+  "n_sources": 1,
+  "mean_a": 0.3999907310784788,
+  "mean_b": 0.2580448599459215,
+  "diff": 0.1419458711325573,
+  "ci95": [
+   -0.09875313195450591,
+   0.37005279807439806
+  ],
+  "blocks_a_better": 3,
+  "source_mean_diff": {
+   "RodriguezAlarcon2021": 0.1419458711325573
+  },
+  "verdict": "NO DIFFERENCE"
+ },
+ "M0_vs_Q10": {
+  "n_blocks": 9,
+  "n_sources": 1,
+  "mean_a": 0.3999907310784788,
+  "mean_b": 0.27340184397111866,
+  "diff": 0.12658888710736024,
+  "ci95": [
+   0.05425238018886866,
+   0.16275714056660606
+  ],
+  "blocks_a_better": 1,
+  "source_mean_diff": {
+   "RodriguezAlarcon2021": 0.12658888710736024
+  },
+  "verdict": "M0 FACTOR LOSES to Q10-2"
+ }
+}
