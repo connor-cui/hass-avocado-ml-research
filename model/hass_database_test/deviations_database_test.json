@@ -1,0 +1,12 @@
+{
+ "deviations": [],
+ "notes": [
+  {
+   "utc": "2026-12-12T04:32:32.347880+00:00",
+   "what": "lot_assignment.csv completed by the value-free agent after one connection drop (resumed, same agent). Accepted unchanged, without coordinator overrides, to avoid discretion by a partly exposed coordinator.",
+   "lot_assignment_sha256": "f464560d970abc33d83495b5204ccccc58f8269c14a2ea3dadabb6bddf98a9d9",
+   "agent_exposure": "While reading Methods the agent saw some outcome numbers in source text (Lemmer2003 Tables 2-3, Arpaia1993 Table 2, Chirinos2022, Chaplin1984, Villanueva1990, Obando2015, RosasFlores2026). None were written to the output. Its judgement calls (lots, pooled rows, dips counted as air) are explained in assign_note.",
+   "scratch": "D:/hass_ripening_db_sources/_lot_assign_tmp/run_20261211_a/ (contains full-text extracts with outcome values; keep blind readers out)"
+  }
+ ]
+}
