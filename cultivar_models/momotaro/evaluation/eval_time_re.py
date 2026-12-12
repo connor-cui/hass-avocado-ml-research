@@ -35,6 +35,9 @@ OUT = ARM + r"\results\evaluation"
 ROWS = OUT + r"\time_re_recovery.jsonl"
 N_REP = 12
 TAU = {"frozen": None, "re05": 0.05, "re10": 0.1, "re20": 0.2}
+# model -> (tau of log time-scale RE, SD of logit-f0 maturity RE); 12-11 structure study after the literature review
+MODELS = {m: (t, None) for m, t in TAU.items()}
+MODELS.update({"re30": (0.3, None), "mf05": (None, 0.5), "both": (0.3, 0.5)})
 SEEDS = {"scale": 20261212, "shift": 20261213, "f0lot": 20261214}
 
 # scenario = (kind, s, truth Ea, model)
@@ -45,8 +48,11 @@ BATCHES = {
     "mech": [("shift", 1.0, 59.0, m) for m in ("frozen", "re10")] + [("f0lot", 0.3, 59.0, m) for m in ("frozen", "re10")],
     "tau": [("scale", 0.1, 59.0, "re05"), ("scale", 0.1, 59.0, "re20"), ("scale", 0.2, 59.0, "re20")],
     "range": [("scale", 0.1, ea, m) for ea in (35.0, 90.0) for m in ("frozen", "re10")],
+    # structure study (selection rule logged in docs/momotaro_deviations_log.md before this batch ran)
+    "struct": [(k, s, 59.0, m) for k, s in (("scale", 0.1), ("shift", 1.0), ("f0lot", 0.3))
+               for m in ("re30", "mf05", "both")] + [("scale", 0.0, 59.0, "both")],
 }
-N_REPS = {"core": 12, "mech": 12, "tau": 8, "range": 8}
+N_REPS = {"core": 12, "mech": 12, "tau": 8, "range": 8, "struct": 8}
 
 
 def sid(sc):
@@ -101,7 +107,7 @@ def job(args):
     t0 = time.time()
     params = centre_params(ser0, ea)
     ser, pert = simulate(ser0, params, kind, s_val, ea, rep)
-    spec = FT.Spec(time_re_sd=TAU[model])
+    spec = FT.Spec(time_re_sd=MODELS[model][0], f0_re_sd=MODELS[model][1])
     row = {"scenario": sid(sc), "kind": kind, "s": s_val, "truth": ea, "model": model, "rep": rep}
     try:
         r = FT.fit(ser, spec, n_starts=4, seed=7000 + rep, centre=dict(params))
@@ -111,7 +117,8 @@ def job(args):
                    covers=bool(lo <= ea <= hi), cut_lo=bool(clo), cut_hi=bool(chi),
                    sigma_hat=float(np.exp(q["log_sigma"])), objective=float(r["objective"]),
                    f0_A3=float(expit(q["f0:A3"])),
-                   lt_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("lt:")}, pert=pert)
+                   lt_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("lt:")},
+                   mf_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("mf:")}, pert=pert)
         for T in (15.0, 20.0, 25.0):
             pt_hat = peak_time(q, T, q["f0:A3"]); pt_true = peak_time(params, T, params["f0:A3"])
             row[f"peak_err_{int(T)}"] = pt_hat - pt_true
@@ -159,7 +166,7 @@ def summarise():
             pe = np.array([r.get(f"peak_err_{T}", np.nan) for r in ok], float)
             d[f"peak_err_{T}_median_abs"] = float(np.nanmedian(np.abs(pe))) if np.isfinite(pe).any() else None
             d[f"peak_err_{T}_n_nan"] = int(np.sum(~np.isfinite(pe)))
-        if ok[0]["kind"] == "scale" and ok[0]["model"] != "frozen" and ok[0]["s"] > 0:
+        if ok[0]["kind"] == "scale" and MODELS[ok[0]["model"]][0] is not None and ok[0]["s"] > 0:
             a = np.array([v for r in ok for v in r["pert"].values()]); b = np.array([r["lt_hat"][k_] for r in ok for k_ in r["pert"]])
             d["lt_corr"] = float(np.corrcoef(a, b)[0, 1]); d["lt_shrink_slope"] = float(np.polyfit(a, b, 1)[0])
             a15 = np.array([r["pert"]["A3-F2-15C"] for r in ok]); b15 = np.array([r["lt_hat"]["A3-F2-15C"] for r in ok])
