@@ -1,0 +1,8 @@
+{
+ "deviations": [
+  {"logged_utc": "2026-12-12 (before extraction)",
+   "what": "Exposure: the literature subagent for the chilling pass read Hopkirk et al. 1994 in full (1990 storage series and the 1992 storage x ripening matrix), because the coordinator's brief listed Hopkirk among sources to tabulate. An earlier note had kept the 1990 series unseen as a possible decisive test. It is now exposed and can only be used as development or diagnostic data. Not used in this test."},
+  {"logged_utc": "2026-12-12 (after the preregistration push d03f791, before extraction)",
+   "what": "Literature arriving after the freeze (research_notes/Hass chilling storage and UDE fixes/avocado_chilling_ripening.md) says storage progress at 0-6 C is nearly flat in temperature (Q10 about 1-1.3) and plateaus after about 2 weeks, while E-AGE uses Q10 = 2 and grows linearly with storage days. The candidate is NOT changed: the dev data cannot separate Q10 1.5-2.5 (LOSO 0.245-0.250), and amending a candidate after reading new evidence opens forking paths. Logged as a stated risk: E-AGE may over-predict the 28 d vs 14 d shortening on Dixon 2008."}
+ ]
+}
