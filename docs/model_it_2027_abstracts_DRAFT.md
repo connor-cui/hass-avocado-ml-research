@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 297, E 296, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 296, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -93,22 +93,22 @@ batch's ripeness at harvest.
 
 **Abstract:**
 
-Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond their calibration
-data. We asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius temperature
-rates extends beyond its 5 to 20 °C calibration. We tested it unchanged on independent experiments from 1964 to 2025,
-scoring each once under hash-locked rules. On the 1964 series the model was five times more accurate than ignoring
-temperature (log-ratio error in days to ripeness 0.077 against 0.387), with 45 % lower error than the standard rule
-that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to 27 °C, 7 °C beyond calibration, its
-mean error stayed nearly four times lower than ignoring temperature (0.116 against 0.451), although it won at only
-four of six temperatures (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at five of six. Overall it
-beat ignoring temperature in two of four data sets. Under cold storage the model failed. After 10 days at 15 instead
-of 6 °C it predicted 65 to 79 % shorter shelf life against 9 to 31 % observed (frozen verdict: inconclusive). After 2
-to 5 weeks at 4 to 10 °C, assuming no storage effect was more accurate on matched groups (0.100 against 0.277; frozen
-verdict: adequate), and across a provisional 13-source database the model did no better (0.373 against 0.407). A
-provisional post hoc audit found the model got the storage effect backwards at 0 to 2 °C, too weak at 4 to 7 °C and
-too strong from 8 °C, pointing to a missing temperature-specific process, plausibly chilling-triggered ripening. For
-packers, the temperature response can inform ripening-room schedules between 9 and 27 °C; shelf life after cold
-storage needs this process.
+Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond calibration data. We
+asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius temperature rates
+extends beyond its 5 to 20 °C calibration, and whether its storage response can be improved. We tested it unchanged on
+independent experiments from 1964 to 2025, scoring each once under hash-locked rules. On the 1964 series the model was
+five times more accurate than ignoring temperature (log-ratio error in days to ripeness 0.077 against 0.387), with 45
+% lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
+27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
+0.451), although it won at only four of six (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at five
+of six. After cold storage it failed: assuming no storage effect was more accurate on matched groups (0.100 against
+0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with errors
+backwards at 0 to 2 °C and too strong from 8 °C (post hoc). A one-parameter storage rule fitted on those 13 sources
+was scored once on two sealed data sets (five lots): it did not pass its hash-locked test; five lots from two sources,
+with one decisive coding choice, could not separate it from the frozen model or no storage effect. Post hoc, in all
+four lots of one blind data set every storage treatment ripened sooner than unstored fruit, while the model predicted
+slower ripening after 1 to 3 °C storage. Storage history, plausibly chilling-accelerated ripening, is the next target
+for mechanistic shelf-life prediction.
 
 ### E (final). Hass hybrid machine learning
 
@@ -188,36 +188,17 @@ confirmed and added to E; items 1-2 (MCMC repair) running, 3-4 literature passes
 known; preregistering it now would be in name only), 6 done post hoc (Q10 wins only on Nthai; temperature-blind beats
 the model in 4 of 7 warm rows).
 
-## H v5 candidate (PENDING audit A; do not submit until confirmed)
+## H v5 (promoted to the final H on 12-12)
 
-The Hass session ran the storage-rule blind test (locked at d03f791, sealed extraction 8e9f980, scored once at
-b235a35). Audit B (`model/hass_storage_term/audit_storage_B.md`, corrections at 671639b) confirmed the procedure but
-corrected over-claims, which this version applies:
-- Two sealed storage data sets (five lots), not three.
-- The rule is an empirical storage rule, not a mechanism repair.
-- No "26 %" lead and no "threefold": with five lots, neither difference is robust.
-- "40 lots" is now "all four lots of one data set".
-- The 10-vs-22 °C thesis result is left out. The audit says it is not evidence about the temperature response (one
-  thesis, a colour export limit, different harvest batches).
-- The packer closing line is replaced.
-Audit A is still running. Words: 298. The title stays.
-
-Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond calibration data. We
-asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius temperature rates
-extends beyond its 5 to 20 °C calibration, and whether its storage response can be improved. We tested it unchanged on
-independent experiments from 1964 to 2025, scoring each once under hash-locked rules. On the 1964 series the model was
-five times more accurate than ignoring temperature (log-ratio error in days to ripeness 0.077 against 0.387), with 45
-% lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
-27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
-0.451), although it won at only four of six (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at five
-of six. After cold storage it failed: assuming no storage effect was more accurate on matched groups (0.100 against
-0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with errors
-backwards at 0 to 2 °C and too strong from 8 °C (post hoc). A one-parameter storage rule fitted on those 13 sources
-was then scored once on two sealed data sets (five lots): its error (0.151) was lower than the frozen model's (0.172)
-and than no storage effect (0.204), but with five lots neither difference was robust (frozen verdict: not passed).
-Post hoc, in all four lots of one blind data set every storage treatment ripened sooner than unstored fruit, while the
-model predicted slower ripening after 1 to 3 °C storage. Storage history, plausibly chilling-accelerated ripening, is
-the next target for mechanistic shelf-life prediction.
+Both Hass audits of the storage-rule blind test are done (B: 671639b; A: 07327d0). The final H uses their
+agreed wording, with "hash-locked" in place of "preregistered". Disclosed limits:
+- The verdict rests on one figure-read block of four rows.
+- An unlogged censoring rule went against the rule; it is now logged as a deviation, and the verdict stays "did not pass".
+Left out:
+- The 10-vs-22 °C thesis test. The audits say it is not evidence about the temperature response: the colour endpoint
+  does not behave like ripening, and the blocks come from about 4 harvest batches.
+- "Beats the empirical fit". The protocol listed that comparison as no-claim.
+The v4 H is in git history (acc92b6).
 
 ## A. Ailsa Craig
 
