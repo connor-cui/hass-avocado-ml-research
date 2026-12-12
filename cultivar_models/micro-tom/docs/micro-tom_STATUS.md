@@ -16,7 +16,7 @@ from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; r
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
-| 1. Inventory (metadata only) | **THIRD-CHECK FIXES IN PROGRESS** (code fixes committed 15d6da5; full re-screen with the fixed ethylene flag running; new candidates to key and screen): second-check fixes applied; C301 snowball and R3b re-screen (1,765 unique records); 499 candidates design-screened in 12 batches + paywalled batch + cultivar recheck; 65 records / 71 series, 30 primary / 26 strict clusters; 34 cultivar-unverified records held apart | `docs/micro-tom_inventory.md` (v3, b9ea36e), `data/micro-tom_inventory.csv` and companions |
+| 1. Inventory (metadata only) | **THIRD-CHECK FIXES DONE; final verification running** (report v4, 499a176; rebuild 9a58136): second-check fixes applied; C301 snowball and R3b re-screen (1,765 unique records); 499 candidates design-screened in 12 batches + paywalled batch + cultivar recheck; 65 records / 71 series, 30 primary / 26 strict clusters; 34 cultivar-unverified records held apart | `docs/micro-tom_inventory.md` (v3, b9ea36e), `data/micro-tom_inventory.csv` and companions |
 | 2. Protocol | **DRAFTING** v0.2: the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). Counts marked [P1] wait for the Phase 1 close | `docs/micro-tom_protocol_DRAFT.md` |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
@@ -41,19 +41,15 @@ from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; r
 
 ## How to resume
 
-**Exact resume point (2026-12-12, 05:40).**
-- The re-screen is done, with full texts from NCBI PMC and Europe PMC as the fallback: 1,872 unique records. No
-  record lost a full-text read compared with the earlier screen. Route R4 added 34 records, and 48 new candidates
-  (C500-C547) are in `results/inventory/design_screen/batch_13_input.csv` and `batch_14_input.csv`.
-- Running: two metadata-only design screeners writing `batch_13_output.csv` and `batch_14_output.csv`. If they are
-  lost, rerun them with the batch 9-12 brief plus the R4 note (the brief is in `docs/micro-tom_ai_log.md` once
-  logged).
-- Then:
-  1. presence-check any new includes;
-  2. rebuild with `inventory_build.py`;
-  3. correct the report against third-check items 2-8;
-  4. hash the files and close Phase 1;
-  5. fill the [P1] counts in the Phase 2 draft.
+**Exact resume point (2026-12-12, morning).**
+- Done: batches 13-14 (0 yes, 3 unclear, now cultivar-unverified), cultivar recheck 2, the final rebuild (65 / 71,
+  29 / 25 clusters, test clusters unchanged) and report v4.
+- Running: a read-only check of the third-check fixes. If it passes:
+  1. hash the inventory files in `docs/micro-tom_protocol_hashes.md` and the code in `docs/micro-tom_ai_log.md`;
+  2. mark Phase 1 closed;
+  3. report to the student;
+  4. fill the [P1] counts in the Phase 2 draft.
+  If it was lost, rerun the check (the brief is in this session's transcript).
 - Phase 2 draft v0.2 (`docs/micro-tom_protocol_DRAFT.md`) waits for the final Phase 1 counts (marked [P1]).
 
 
