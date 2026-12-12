@@ -184,3 +184,5 @@
 - [w2b6] Elmsly2007_timeofday: included; 15 table rows (Trial 1 2003 five harvest times 4.5-4.9 d; Trial 2 2005 four orchards x dawn/mid-pm 3.0-4.6 d + means) at 20 C after 28 d at 4 C.
 - [w2b6] Ledwaba2025_UL: included; Hass firmness curve only (7 points, Fig 4.9, 28 d 5.5 C then ambient, ripening T null); other cultivars excluded; figure/text mismatch noted.
 - [w2b6] wave2_batch6 index: all 17 sources have a JSON (11 included, 3 no usable data: Escobar2021, LemmerKruger2015, Ogawa2026; 1 duplicate: Ndirangu = Langat2022; 2 not obtained: Burdon2017 (ASHS 403), RodriguezP2025 (T&F 403)).
+- [w2b5] wave2_batch5 done: 16/16 JSON saved (11 included [3 with ripening times only, 7 firmness-only, 1 both], 3 no usable data, 2 not obtained).
+- [w2b5] correction to the summary line above: 10 included (4 ripening times only: Eaks1966, HerreraGonzalez2017, Rodriguez2023, Fuentealba2016; 1 both: UNAM_0040643; 5 firmness-only: Lemmer2009, TochihuitlMartinon2018, CenobioGalindo2019, ObandoParedes2015_biofilm, Kassim2013), 4 no usable data (Vorster1988, Bower2005, Lallu2005, Madera2023), 2 not obtained (Meyer2017, Alvarez2015).
