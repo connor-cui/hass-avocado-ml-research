@@ -36,85 +36,80 @@ human (they were AI re-measurements; say so in the full paper); mechanism statem
 
 ---
 
-## BOLD VERSIONS (recommended for submission)
+## FINAL VERSIONS: clear and bold (recommended for submission)
 
-Same facts as the plain versions further down, written with stronger vocabulary, active voice and the novelty first.
-Plain versions stay below for reference and as the fact base.
+Written so a horticulturist outside modelling can follow them, with the novelty and the strongest true results first.
+Every number is from the plain versions further down, which are the checked fact base. Earlier "bold" drafts are in
+git history (commit 4a6c757).
 
-### A (bold). Ailsa Craig
+### A (final). Ailsa Craig
 
-**Title:** Cross-species transfer of a mechanistic ethylene model from avocado to tomato: a cryptographically locked
-external test
-
-**Abstract:**
-
-Mechanistic ripening models are almost always built and judged within one species, leaving their
-transferability, a prerequisite for cross-crop supply-chain tools, largely untested. We present a
-cross-species transfer of the autocatalytic ethylene core of a published 'Hass' avocado model (climacteric
-fraction coupled to internal ethylene) to tomato (Solanum lycopersicum 'Ailsa Craig'),
-retaining the avocado activation energies and re-estimating only three shared kinetic parameters. Nine
-ethylene series from four independent laboratories (20 and 25 °C) were digitised from the literature. After leave-one-laboratory-out development, the model, its empirical comparators and the
-scoring rule were frozen by cryptographic hash and confronted once with two laboratory clusters held out of all model
-fitting, predicting each curve from harvest stage alone over an assumed 19 to 25 °C. Performance was measured with a
-scale-free shape error (on centred log ethylene), adopted after development and before
-testing. Unremarkable in development (0.58 against 0.53 for the best comparator), the mechanistic model
-outperformed all four comparators in both test clusters (0.49 and 0.29 against at best 0.73 and 0.63, from a template
-partly tuned on test curves), cutting the error of the best mean-curve baseline by 41 to 59 %. A post hoc decomposition credits this advantage to climacteric
-amplitude rather than timing. Sobol sensitivity analysis and synthetic parameter
-recovery show that predicted timing is governed by ethylene diffusion and temperature rather than the transferred
-activation energy (total index at most 0.15), and two kinetic parameters collapse into one weakly constrained ratio.
-With two test clusters the result establishes a direction rather than a significant effect; it is consistent with the
-autocatalytic structure, not avocado parameter values, carrying the transferable signal, while the transferred
-temperature terms remain untested. A second locked test and a two-temperature experiment are in preparation.
-
-### H (bold). Hass
-
-**Title:** Stress-testing a mechanistic avocado ripening model against six decades of independent data: temperature
-transfer partly holds, cold-storage history breaks it
+**Title:** Can a ripening model built for avocado predict tomato? A locked, one-shot test across laboratories
 
 **Abstract:**
 
-Model-based decision tools for avocado ripening rooms and cold chains require mechanistic models that hold beyond
-their calibration data, a requirement rarely tested. We subjected the temperature response of a published 'Hass'
-avocado (Persea americana) ripening model, calibrated at 5 to 20 °C and applied without refitting, to
-out-of-sample tests spanning six decades of independent experiments (1964 to 2025). Each holdout's primary rules
-were frozen by cryptographic hash before it was scored once, with later comparisons labelled post hoc, using the mean absolute log-ratio error of ripening time. For
-ripening temperature, the frozen model cut the error of a temperature-agnostic forecast fivefold at constant 12 to
-24 °C (0.077 against 0.387) and beat it in two of four data sets, running level overall with a Q10 = 2 rule and an
-Arrhenius rule fitted to separate fruit (ahead in two data sets, behind in one). Cold-storage history, by contrast, exposed a systematic breakdown. After a 10-day hold
-at 15 instead of 6 °C the model predicted 65 to 79 % shelf-life loss against 9 to 31 % observed; after 2 to 5 weeks
-at 4 to 10 °C, a no-storage-effect forecast was more accurate on matched cells (0.100 against 0.277); and across a
-provisional database of 13 sources and 136 storage conditions it failed to beat that forecast (0.373 against 0.407)
-and narrowly trailed an empirical storage rule (0.248). A post hoc audit revealed a temperature-structured error
-signature: wrong direction at 0 to 2 °C, too weak at 4 to 7 °C and too strong from 8 °C upward. This signature
-implicates temperature-specific processes absent from the model, plausibly chilling-stimulated ripening, and
-identifies storage history, not ripening temperature, as the critical frontier for mechanistic shelf-life prediction.
-Meanwhile, empirical storage rules remain safer for cold-chain decisions.
+Fruit-ripening models are almost always built and tested on one species, so whether they work on another crop
+is rarely known. We took the core of a published avocado model, which describes how fruit switch on production of
+ethylene, the gas that drives ripening, and moved it to tomato (Solanum lycopersicum 'Ailsa Craig'), keeping the
+avocado temperature settings and refitting three shared parameters, with other inputs set for tomato. Nine tomato ethylene curves from four
+laboratories at 20 and 25 °C were digitised from published figures. After development with each laboratory held out
+in turn, the model, its competitors and the scoring rule were locked with a cryptographic hash, so nothing could
+change, and tested once on two laboratory groups never used to fit the avocado model, predicting each curve from ripeness
+at harvest alone (temperature assumed 19 to 25 °C). Scoring used a scale-free shape error on log ethylene, set before
+the test. In development the avocado model was unremarkable (0.58, against 0.53 for the best competitor). In the
+locked test it beat all four competitors in both groups (0.49 and 0.29, against at best 0.73 and 0.63, from a template
+partly tuned on test curves), cutting the error of the best average-curve method by 41 to 59 %. A post hoc analysis
+credits the gain to the size of the ethylene burst rather than its timing, and sensitivity analysis shows that predicted
+timing depends mostly on the assumed gas-exchange rate and temperature, not on the borrowed avocado temperature setting. With two test groups
+this is a strong direction rather than a proven effect, but it suggests that the switch-like structure of ripening,
+refitted for tomato, can carry from avocado to tomato. A second locked test and a two-temperature experiment
+are in preparation.
 
-### D (bold). Momotaro
+### H (final). Hass
 
-**Title:** The hidden fragility of activation energies inferred from published ripening curves: a simulation-based
-identifiability analysis in tomato
+**Title:** Six decades of avocado data put a ripening model to the test: it handles ripening temperature but fails
+after cold storage
 
 **Abstract:**
 
-Activation energies set the temperature response of most mechanistic ripening models and are often borrowed across fruits or fitted to
-a few published curves, yet whether such data can determine them is rarely examined. We performed a
-simulation-based identifiability analysis on the sampling design of eight published ethylene series for tomato
-(Solanum lycopersicum 'Momotaro'; 154 observations at 15, 20 and 25 °C), generating replicate data sets from a
-threshold-type climacteric model at known activation energies of 35, 59 and 90 kJ mol-1 and re-estimating them. Under
-idealised conditions estimation was nearly unbiased (median estimate-to-truth ratios 1.02, 0.99 and 0.93), but
-conventional curvature-based standard errors understated uncertainty 1.3- to 2.2-fold. Information analysis exposed a
-heavy dependence on the coldest data: removing the 15 °C series erased 78 % of the precision and removing 20 °C 56 %,
-and activation energy traded off almost perfectly against the onset threshold (correlation -0.95 to -0.99). At the
-assumed onset parameters, above about 85 kJ mol-1 the model admits no climacteric at 15 °C, flattening the likelihood
-and biasing high values downward. Realistic between-series timing variation proved decisive: a 10 % spread inflated
-the standard deviation more than fivefold (3.5 to 19.0 kJ mol-1) and collapsed interval coverage from 11 of 12 in a
-matched control to 4 of 12. A series-level timing random effect recovered precision and coverage (5.2 kJ mol-1;
-11 of 12) for rate-type variation but not for lag-type variation (7 of 12, with a -6 kJ mol-1 bias). On sparse
-literature designs like this, activation energies are far more fragile than single-fit standard errors suggest, and the analysis
-yields concrete design rules: several cold temperatures, explicit between-series timing models and profile-likelihood
-intervals. No real Momotaro data were fitted.
+Avocado packers and shippers need to know how temperature and cold storage change when fruit will ripen. Ripening
+models promise to answer this, but are rarely tested on data they were not built from. We took the temperature
+response of a published 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C, and tested it unchanged
+against independent experiments spanning six decades (1964 to 2025). For each historical data set the main rules
+were locked with a cryptographic hash before a single scoring; later comparisons are labelled post hoc. For ripening
+temperature, the model cut the error of a forecast that ignores temperature fivefold at 12 to 24 °C (mean absolute
+log-ratio error 0.077 against 0.387) and beat it in two of four data sets, running level overall with simple Q10
+and Arrhenius rules. Cold storage told a different story. After 10 days at 15 instead of 6 °C the model predicted
+65 to 79 % shorter shelf life, where 9 to 31 % was observed. After 2 to 5 weeks at 4 to 10 °C, simply assuming
+storage had no effect was more accurate on matched fruit groups (0.100 against 0.277). Across a provisional database
+of 13 sources and 136 storage conditions the model did no better than that assumption (0.373 against 0.407) and
+narrowly trailed an empirical storage rule (0.248). A post hoc audit (still being checked) uncovered a pattern: the model got
+the storage effect backwards at 0 to 2 °C, too weak at 4 to 7 °C and too strong from 8 °C upward. This points to a
+temperature-specific process missing from the model, plausibly chilling-triggered ripening, and makes storage history
+the key frontier for shelf-life prediction. Until it is solved, simple storage rules are the safer guide.
+
+### D (final). Momotaro
+
+**Title:** How reliable are temperature effects estimated from published ripening curves? A simulation stress test
+in tomato
+
+**Abstract:**
+
+Ripening models use the activation energy to say how much faster fruit ripen when it is warmer. It is often borrowed
+from other fruits or fitted to a few published curves without checking whether the data can pin it down. We
+stress-tested this on the sampling plan of eight published ethylene curves for tomato (Solanum lycopersicum
+'Momotaro'; 154 measurements at 15, 20 and 25 °C), generating artificial data sets from a ripening model with known
+activation energies (35, 59 and 90 kJ mol-1) and recovering them. Under ideal conditions estimates
+were close to the truth on average (median estimate-to-truth ratios 1.02, 0.99 and 0.93), but quick curvature-based error bars were
+1.3 to 2.2 times narrower than profile intervals. The two cooler temperatures carried the information: removing the 15 °C curve erased 78 % of the precision and
+removing 20 °C 56 %, and activation energy traded off almost perfectly against the ripening trigger level
+(correlation -0.95 to -0.99). At the assumed settings, above about 85 kJ mol-1 the model allows no ethylene burst at 15 °C,
+so high values are underestimated. Small, plausible differences in timing between fruit batches proved decisive: a
+10 % spread made the estimate more than five times less precise (standard deviation 3.5 to 19.0 kJ mol-1) and cut
+interval coverage from 11 of 12 in a matched control to 4 of 12. A batch timing term restored precision (5.2 kJ
+mol-1; 11 of 12) when batches differed in speed, but not when they differed by a delay (7 of 12; bias -6 kJ mol-1).
+For sparse literature data like these, temperature effects are far less certain than single fits suggest; reliable
+values need several cold temperatures, batch timing terms and honest error bars. No real Momotaro data were fitted.
 
 ---
 
