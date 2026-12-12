@@ -1,0 +1,40 @@
+{
+ "source_id": "HerreraGonzalez2017_REMEXCA",
+ "reader": "B",
+ "sections_read": [
+  "Resumen/Abstract",
+  "Materiales y metodos (Estudios 1-3, Cuadros 1-2)",
+  "Resultados Estudio 2-3 (pp. 4057-4059)",
+  "Figuras 4-5 (rendered pp. 10-11)",
+  "Cuadro 5"
+ ],
+ "citation": "Herrera-Gonzalez JA, Salazar-Garcia S. 2017. Rev. Mex. Cienc. Agric. Pub. Esp. 19:4049-4061",
+ "ripening_times": [
+  {
+   "row_id": "B_HerreraGonzalez2017_01",
+   "group": "Study 3: impacted fruit (all 15 drop treatments pooled), 28 d at 5 C then 22 C",
+   "season_or_harvest": "2013 harvest (Study 2 fruit from spring 2012 flowering, 32-40% dry matter); Michoacan packhouses",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, refrigerated 5 +/- 2 C, 85 +/- 10% RH",
+   "ripening_T_C": 22,
+   "ripening_RH": "75 +/- 10%",
+   "treatment": "induced drop impacts (metal, coated metal plate, PVC tubes, fruit, metal tube; 0.4-0.6 m); no unimpacted control arm",
+   "endpoint_definition": "\"en madurez de consumo la firmeza de todos los frutos fue menor de 1.2 kgf, esta firmeza se alcanzo tres dias despues del traslado a temperatura ambiente (Figura 5)\" [at eating ripeness the firmness of all fruit was below 1.2 kgf; this firmness was reached three days after transfer to room temperature]. Eating-ripe firmness referenced as 1.5 kgF.",
+   "endpoint_type": "firmness threshold (<1.2 kgf, texturometer; eating ripe)",
+   "days": 3,
+   "days_counted_from": "removal from 28 d storage (transfer to 22 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": "10 per treatment ripened (20 impacted per treatment)",
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.4058-4059 (PDF pp.10-11), Estudio 3 'Frutos refrigerados por 28 dias'; Figura 5",
+   "confidence": "medium",
+   "notes": "Single pooled value for all 15 impact treatments. Ripening at 'temperatura ambiente' reported as 22 +/- 2 C, 75 +/- 10% RH (recorded as 22). For the 14 d storage arm no days to eating ripeness are given (Fig 4b shows only firmness ~1 kgF and mass loss at eating ripeness). Study 2 (23 +/- 2 C, no storage) gives no days."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included (one pooled row; all arms impacted)",
+ "notes": "Study 1 = packing-line sensor impacts (no ripening). Study 2: 20 fruit/treatment impacted then held at 23 +/- 2 C, 70% RH to eating ripe; only damage incidence reported. Study 3: 15 impact treatments, 5 C for 14 or 28 d then 22 C to eating ripe; Figs 4-5 give firmness (kgF, Universal TA-XT2i texturometer) only at end of storage (14 d: ~4-6.5 kgF; 28 d: ~3-4 kgF) and at eating ripeness (~1 kgF), not as a daily time course, so no firmness curve recorded. No unimpacted control in Study 3."
+}

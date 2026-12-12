@@ -1,0 +1,9 @@
+{
+ "source_id": "Hernandez2016_heterogeneity",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "All routes blocked to automated clients: doi.org/10.1051/fruits/2016016 -> 'Making sure you're not a bot' page; CORE https://core.ac.uk/download/288915273.pdf -> 403 'Enable JavaScript and cookies'; UNAB repository https://repositorio.unab.cl/items/b751835c-be76-4fe4-8811-57635cdaf55f/full -> 403. Not bypassed. Search metadata describe it as a review (Fruits 71(5):259-268) of pre- and postharvest factors in ripening heterogeneity, so it may contain only data cited from other studies; a manual check is needed to confirm whether any original Hass ripening-time data exist."
+}

@@ -1,0 +1,14 @@
+{
+ "source_id": "Ogawa2026_VisNIR",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and methods 2.1-2.3",
+  "Results 3.1-3.6",
+  "Discussion 4.1-4.2 (start)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Ogawa et al. 2026 AgriEngineering 8:130 (open PDF saved as D:/hass_ripening_db_sources/Ogawa2026_VisNIR/rB_ogawa2026.pdf). Hass imported from Mexico, bought at retail in Japan (storage history unknown), equilibrated 12 h at 20 C. Experiment 2: 25 fruit 'at various stages' (5 per T) held 2 d at 15/20/25/30/35 C (+/-0.5 C); ripeness index (1-10 sensory scale, 5 = optimal eating) was PREDICTED from Vis-NIR spectra by a PLS model with RPD 1.36-1.43, not measured. Only a daily rate of index increase vs temperature is reported (Fig 9; fit y = 1.657 ln(T) - 4.2989, r = 0.9965; zero rate extrapolated at ~12 C). No days-to-ripe, no firmness time course (Experiment 1 firmness was single destructive readings, 0.87-12.8 kgf/cm2, FHT-15 3 mm plunger, vs sensory index). Not usable as a ripening-time endpoint; the Fig 9 rates are model outputs on mixed-ripeness fruit."
+}

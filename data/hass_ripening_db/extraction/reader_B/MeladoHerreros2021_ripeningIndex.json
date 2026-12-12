@@ -1,0 +1,9 @@
+{
+ "source_id": "MeladoHerreros2021_ripeningIndex",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Open copies not reachable by automated client: HAL https://hal.inrae.fr/hal-03324063/document -> 'Making sure you're not a bot' page; Zenodo API -> 403 'unusual traffic'; AZTI DSpace http://dspace.azti.es/handle/24689/1196 lists no files (per search metadata). Elsevier DOI 10.1016/j.postharvbio.2021.111683 not tried (closed/bot-blocked). Not bypassed. Per search metadata the study builds a ripening index from flesh firmness and dry matter for Vis-NIR prediction; whether it reports firmness vs days at a stated ripening temperature needs a manual check."
+}

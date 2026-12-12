@@ -1,0 +1,8 @@
+{
+ "source_id": "Hernandez2016_heterogeneity",
+ "sections_read": "None (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "doi.org/10.1051/fruits/2016016 resolves to a page behind an Anubis 'Making sure you're not a bot!' check; CORE PDF https://core.ac.uk/download/288915273.pdf returned HTTP 403; UNAB repository https://repositorio.unab.cl/items/b751835c-be76-4fe4-8811-57635cdaf55f shows a Cloudflare 'Just a moment...' challenge. Not bypassed. Search-result descriptions call it a review (Fruits 71(5):259-268) of pre- and postharvest factors in ripening heterogeneity, so it likely holds no original ripening-time data; check manually."
+}

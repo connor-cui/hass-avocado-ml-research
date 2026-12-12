@@ -1,0 +1,9 @@
+{
+ "source_id": "Thorp1997_mineralSurvey",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Taylor & Francis returned HTTP 403 (bot block) for https://www.tandfonline.com/doi/pdf/10.1080/01140671.1997.9514014. Not bypassed. No alternative open copy found (web search: avocadosource hosts a related WAC III 1995 paper by the same group, https://www.avocadosource.com/temp/OLD%20WAC%20III/WAC3_p307.htm, a different publication; not extracted here)."
+}

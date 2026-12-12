@@ -1,0 +1,16 @@
+{
+ "source_id": "Madera2023_Biotecnia",
+ "reader": "B",
+ "sections_read": [
+  "Resumen/Abstract",
+  "Introduccion",
+  "Materiales y metodos (application of coatings, fruit evaluation)",
+  "Resultados (respiration, ethylene, rots, weight loss; Figs 4-5, Tabla 4)",
+  "Conclusiones"
+ ],
+ "citation": "Madera-Santana TJ, et al. 2023. Biotecnia 25(1):116-125",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Hass at physiological maturity (Hermosillo supplier), control vs chitosan-agar (QA) and chitosan-agar-thyme (QAT) coatings, 30 fruit per lot, held 13 d at 25 C, 60% RH, no storage. Fruit variables: weight loss, respiration, ethylene (peak day 2: control 82, QA 34, QAT 46 uL/kg/h), visual appearance and rots. No fruit firmness, no days to ripe/eating-ripe endpoint. Texturometer used only for film mechanical properties. Introduction cites Kader & Arpaia (5-7 d at 25 C) - secondary, not recorded. Fig 4 x-axis label says 20 C while text says 25 C (inconsistency noted)."
+}

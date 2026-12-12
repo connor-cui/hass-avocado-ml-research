@@ -1,0 +1,8 @@
+{
+ "source_id": "Vo2020_Massey_coldshock",
+ "sections_read": "None (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Massey Research Online server unreachable from this machine (connection refused / timeout) for https://mro.massey.ac.nz/handle/10179/16947 and the full-text bitstream https://mro.massey.ac.nz/server/api/core/bitstreams/48a9cdaf-9cf4-4d43-bbf2-df349a070b47/content (item 9ce34996-68b4-4719-8cb8-b9cfeb201ecd). Not a bot check; network refusal. Search summary: Vo DH 2020 MFoodTech thesis, four cold-shock experiments, no significant effect on firmness/ripening; cultivar not confirmed from full text (batch lists Hass as 'unclear'). Batch notes say the project already read this thesis in full (lead L01)."
+}

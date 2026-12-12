@@ -1,0 +1,15 @@
+{
+ "source_id": "Ogawa2026_VisNIR",
+ "sections_read": [
+  "Abstract",
+  "Introduction (objectives)",
+  "2.1 Plant materials",
+  "2.2 Experiment 1 (firmness, sensory index)",
+  "2.3 Experiment 2 (storage temperatures)",
+  "3.1 and 3.6 headings/captions (Fig 3, Fig 9)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Ogawa A, Terakado M, Nakadate R, Chiba R, Yamamoto N. 2026. AgriEngineering 8:130. 92 imported (Mexico) 'Hass' fruit bought from Japanese suppliers; storage history before purchase unknown; equilibrated 12 h at 20 C. Exp 1 (n=67): firmness (kgf/cm2) vs sensory 10-point ripeness index at one time per fruit (cross-sectional, no time course). Exp 2 (n=25, 5 per temperature, fruit 'at various stages'): held 2 d at 15, 20, 25, 30, 35 C; ripeness index on days 0-2 is PLS-predicted from Vis-NIR spectra, not measured (authors: 'model-predicted estimates'). Reason for no usable data: no measured days-to-ripe or firmness time course; pre-purchase storage history unknown; the temperature-rate relation (Fig 9) is a model output from spectra, so not entered as data. Own copy downloaded from mdpi.com (A_ogawa2026.pdf)."
+}

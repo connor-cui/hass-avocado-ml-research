@@ -1,0 +1,13 @@
+{
+ "source_id": "AV10019_bruising",
+ "reader": "B",
+ "sections_read": [
+  "Full-text search of the 203-page final report (text layer)",
+  "Methods sections 2.1.1 fruit samples, temperature gradient block, fruit origin, firmness meter comparison",
+  "Appendix slides on vibration/skin spotting"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Hort Innovation AV10019 final report (PDF from https://era.dpi.qld.gov.au/id/eprint/2738/1/AV10019-Reducing-Flesh-Bruising-Skin-Spotting-in-Hass-Avocado.pdf). Studies bruising and skin spotting. Fruit came from ripeners/markets at the Brisbane Produce Market with unknown storage history and were ethephon-dipped or ethylene-gassed (48 h) to initiate ripening, then held at 20 C 'until they reached the firm ripe stage'; no days-to-ripe or firmness-vs-time course for defined storage histories was found. Fails the inclusion requirement of known storage history and a ripening endpoint time."
+}

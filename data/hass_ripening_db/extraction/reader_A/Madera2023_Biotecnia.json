@@ -1,0 +1,9 @@
+{
+ "source_id": "Madera2023_Biotecnia",
+ "reader": "A",
+ "sections_read": "Full article (Biotecnia 25(1):116-125; local folder Biotecnia2022_quitosano) via pypdfium2 text layer (A_text.txt): Resumen/Abstract, M&M (coating application and fruit evaluation), Results (film properties, weight loss Fig 4, respiration/ethylene Fig 5, rots Table 4), Discussion; keyword search for firmeza/textura/maduro.",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Hass from local market (Hermosillo), physiological maturity; Control (uncoated), chitosan-agar (QA) and chitosan-agar-thyme (QAT) coatings, 30 fruit per lot, stored 13 d at 25 C, 60% RH (Fig 4 axis label says 20 C, caption and text 25 C), no prior cold storage. Variables: weight loss, respiration, ethylene (peak day 2: 82, 34, 46 uL/kg/h for Control, QA, QAT), rot and stem-end rot incidence. Firmness, days to ripe or shelf life are not measured or reported (the only ripening-time statement is a citation of Kader & Arpaia 1999: ripening in 5-7 d at 25 C after harvest)."
+}

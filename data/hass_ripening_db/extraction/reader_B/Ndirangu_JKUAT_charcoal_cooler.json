@@ -1,0 +1,10 @@
+{
+ "source_id": "Ndirangu_JKUAT_charcoal_cooler",
+ "sections_read": [
+  "Same article as Langat2022_Kenya (read in full there)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "duplicate publication: same article as Langat2022_Kenya (rows recorded under Langat2022_Kenya)",
+ "notes": "OpenAlex lists AgEcon record 333836 with file https://ageconsearch.umn.edu/record/333836/files/ijaer_08__18.pdf = IJAER 8(2) 2022, doi:10.51193/IJAER.2022.8206, Langat VK ... Ndirangu SN ... (Ndirangu is 5th author). AgEcon returned an empty HTTP 202 (bot gate, not bypassed); the identical PDF was obtained from the publisher (ijaer.in/2022files/ijaer_08__18.pdf, same file name). Not a separate dataset; do not double count."
+}

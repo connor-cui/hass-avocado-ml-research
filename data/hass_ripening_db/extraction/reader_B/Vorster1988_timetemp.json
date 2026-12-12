@@ -1,0 +1,16 @@
+{
+ "source_id": "Vorster1988_timetemp",
+ "reader": "B",
+ "sections_read": [
+  "Introduction",
+  "Materials and Methods (Exp I, II; treatment table p.2)",
+  "Results",
+  "Discussion",
+  "Figures 1-5 (rendered pages 2,3,4,5,7)"
+ ],
+ "citation": "Vorster LL, Toerien JC, Bezuidenhout JJ. 1988. SAAGA Yearbook 11:61-64",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Hass appears only in Experiment IID (count 14, Westfalia packhouse; cold storage 21, 28, 35, 42, 49 d at 5.5 C up to 28 d then 3.5 C; ripened at uncontrolled ambient/room temperature). The only Hass results are grey pulp and vascular browning % (Fig 5). 'Days to ripening' (Fig 4) is for Pinkerton only (Exps IIA-C, p.7 caption: 'Days to ripening of Pinkerton avocados'). Experiment I is Fuerte (cold damage only). No Hass ripening times or firmness."
+}

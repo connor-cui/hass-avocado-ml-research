@@ -1,0 +1,8 @@
+{
+ "source_id": "MeladoHerreros2021_ripeningIndex",
+ "sections_read": "Accepted manuscript (Zenodo record 18606915, 31 pp.): Abstract, Methods 2.1-2.4, Table 1",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Warehouse samples (Bizkaia, Spain; Chile Feb 2018 and South Africa Apr 2018 batches) taken at three commercial ripeness classes (reception; during ethylene ripening at 21 C; after holding at 8-10 C to edible ripeness) and measured once each (Vis-NIR, flesh firmness, DMC). No time scale: days in the ripening chamber are not reported, so no days-to-ripe or firmness time course. Table 1 gives class firmness/DMC summaries only. Warehouse protocol is mixed-temperature (21 C then 8-10 C)."
+}

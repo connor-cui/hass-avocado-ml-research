@@ -1,0 +1,31 @@
+{
+ "source_id": "HerreraGonzalez2017_REMEXCA",
+ "reader": "A",
+ "sections_read": "Full article (REMEXCA Pub. Esp. 19, 13 pp.) via pypdf text layer (own extraction, A_text.txt): Abstract, M&M Studies 1-3, Results Study 2-3 (14-d and 28-d refrigeration), Discussion, Conclusions; keyword search for dias/days/testigo/control. Figs 4-5 seen only as text-layer axis residue (not rendered).",
+ "ripening_times": [
+  {
+   "group_label": "Study 3: impacted fruit (all impact surface x drop-height treatments pooled), 28 d at 5 C then 22 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air (refrigeration 5 +/- 2 C, 85 +/- 10% RH)",
+   "ripening_T_C": 22,
+   "ripening_RH": "75 +/- 10%",
+   "treatment": "induced drop impacts (free fall 0.4-0.6 m onto metal, coated metal plate, PVC tube, metal tube or other fruit) before storage; no non-impacted control reported",
+   "endpoint_definition": "'en madurez de consumo la firmeza de todos los frutos fue menor de 1.2 kgf, esta firmeza se alcanzó tres días después del traslado a temperatura ambiente' [at consumption maturity the firmness of all fruit was below 1.2 kgf; this firmness was reached three days after transfer to room temperature]; consumption-maturity firmness cited as 1.5 kgF",
+   "endpoint_type": "firmness threshold (< 1.2 kgf, texturometer)",
+   "days": 3,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 10,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.4058-4059 (PDF pp.10-11), Results Study 3 'Frutos refrigerados por 28 dias'; Figure 5",
+   "confidence": "medium",
+   "notes": "Single pooled statement for all impact treatments. 10 fruit per treatment transferred to ripening at each removal. Firmness by Universal TA texturometer (kgF). Ripening 'temperatura ambiente' stated as 22 +/- 2 C (controlled-looking spec given, so recorded as 22). Harvest: 'Similar al estudio 2' - Study 2 fruit harvested 2013, 32-40% dry matter (assumed same lot; not explicit). Fruit at removal already < 4 kgf."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included",
+ "notes": "Study 1 measured packing-line impacts only; Study 2 impacted fruit ripened at 23 +/- 2 C to consumption maturity but no days reported (damage % only). Study 3 14-d arm: firmness at removal and at consumption maturity per impact treatment (Fig 4) but days to consumption maturity not stated. The batch screen mentions a 'refrigeration vs none' arm; the text shows only 14 and 28 d refrigeration in Study 3, the unrefrigerated fruit being Study 2 (no days). Firmness values at removal / at ripe (Figs 4-5) not digitised: only two points per treatment and the ripe day is unknown for the 14-d arm."
+}

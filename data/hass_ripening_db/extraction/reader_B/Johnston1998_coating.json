@@ -1,0 +1,9 @@
+{
+ "source_id": "Johnston1998_coating",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Taylor & Francis returned HTTP 403 (bot block) for https://www.tandfonline.com/doi/pdf/10.1080/01140671.1998.9514051. Not bypassed. No alternative open copy searched beyond the publisher."
+}

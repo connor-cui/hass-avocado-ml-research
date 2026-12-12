@@ -151,3 +151,36 @@
 - [w2b2] Liu1999_carbohydrateII: not obtained: needs manual download (ASHS 403 to automated requests; https://journals.ashs.org/jashs/view/journals/jashs/124/6/article-p676.pdf).
 - [w2b2] wave2_batch2 index: all 21 sources have a JSON (16 included/partial, 3 duplicates flagged within, 3 not obtained: Liu1999, Undurraga2007, UES).
 - [w2b5] Eaks1966_ethylene_CAS50: included; 6 rows at 20 C no storage (early-season control 10 d, late-season control 6 d, 24-h/12-h ethylene arms, Fig-1 12-fruit range 12-19 d); Figs 1-2 missing from local PDF.
+- [w2b5] Lemmer2009_softening: included (storage firmness only); 52 points = four 65% MC series (RA 4-7 C, 50 d) digitised from Fig 2; 75/70% MC series not digitised (overlapping small markers); Table 4 softening rates in notes; no ripening times reported.
+- [w2b6] Holcroft2001_filter: included (firmness curves only, Figs 3-4 intact and flesh densimeter, 4 arms at day 0/28 d 4.5 C/+5 d 20 C; no days-to-ripe; Table 1 % edible noted).
+- [w2b5] Vorster1988_timetemp: no usable data; Hass (Exp IID) only grey pulp/vascular browning (Fig 5); days-to-ripen Fig 4 is Pinkerton only; ambient ripening.
+- [w2b5] Bower2005_coatings: no usable data; only mass loss and chilling injury after 30 d at 2 C; ripening at uncontrolled room T, no days or firmness reported.
+- [w2b6] WAC4_p365_altitude: included; 12 text rows (6 groups unstored 8-11 d at ambient; 6 groups after 28 d 5 C, 0-6 d, low confidence garbled sentence); ripening T null (ambient 20/23 C).
+- [w2b5] Lallu2005_lateseason: no usable data; 28 d 4 C then 20 C ripening, but only disorders/sugars/SSC/MRI reported, no days to ripe.
+- [w2b6] Marques2011_WAC7_rootstock: included; 19 rows (18 rootstock x site days removal-to-ripe at 20 C after 4 wk 5 C, Table 1; Childers mean 8.8 d text).
+- [w2b6] LemmerKruger2015_SAAGA38: no usable data (ripening shown only as de-greening photos, room temperature; no days/firmness series).
+- [w2b5] HerreraGonzalez2017_REMEXCA: included; 1 row (impacted fruit pooled, 28 d 5 C then 22 C, <1.2 kgf reached 3 d after transfer); 14-d arm and Study 2 give no days.
+- [w2b5] TochihuitlMartinon2018_REMEXCA: included (firmness only); 14 hedonic-score points (Cuadro 3 with/without pedicel d0-14; Cuadro 4 branch fruit d4-8); room T uncontrolled; day to score 1 not reported.
+- [w2b6] Garcia2026_UNESP_AVG_SA: included; firmness curves only (30 points: AVG table 4 arms incl. water control, SA pooled figure labels), 0-35 d at 10 C in PVC film; no days-to-ripe.
+- [w2b6] TochihuitlMartinon2026_REMEXCA: included; firmness curves (48 points, 8 arms incl. untreated TE, days 1-11 at 20 C, figure data labels) + 1 censored 1-MCP row (>11 d).
+- [w2b5] UNAM_0040643_exportacion: included (low confidence); room-T control 'vida util' 15 d + 8 penetrometer points (Grafica 15, two maturity keys, mapping uncertain); cold-storage arms are storage life of edible fruit, not extracted.
+- [w2b5] Madera2023_Biotecnia: no usable data; 13 d at 25 C coating study reports weight loss, respiration, ethylene, rots only (no firmness/days to ripe).
+- [w2b6] MorenoVelazquez2025_altitud: included (= Agroproductividad 10(8):24-28, 2017); 3 text rows (11, 11, 6 d to 1000-1500 gf at 20 C, no storage) + 21 digitised firmness points (Fig 3); immature fruit (<21% DM) flagged.
+- [w2b6] UNAM_0845485_retardantes: included (Hass confirmed); firmness only, Tabla 15, 4 arms x 12 dates (27 d 4.5-5.5 C, then 3/6 d room temp; readings capped at 12 kg/cm2 through d27); ripening T null.
+- [w2b5] Rodriguez2023_FAminerals: included; 9 rows (Fig 5 DRTE box plot means 5.7-9.0 d, 14 d at 5 C then 20 C to 8-12 N); PDF from mdpi.com.
+- [w2b5] CenobioGalindo2019_nanoemulsion: included (6 C storage firmness only); Hass confirmed (Uruapan); 28 points Fig 1b (C, N25, N50, CN, d0-60); text/legend N25-N50 swap noted. PDF from mdpi.com.
+- [w2b6] Chen2017_coldShock: included; 24 digitised firmness points (Fig 4A/B, 4 arms, 20 C, no storage) + 4 colour-based shelf-life rows (control 4 d natural / 2 d ethylene text; CST arms derived, low).
+- [w2b5] ObandoParedes2015_WAC8_biofilm: included (firmness only); 24 points (3 treatments x 0/28/35/42 d at 6 C, lbf at removal and after fixed 5 d at 20 C); no days to ripe. PDF from avocadosource.
+- [w2b6] Escobar2021_exportSim: no usable data (disorders/minerals only; ripening to <=8 N at 20 C after 0-5 wk 5 C but days not reported; Mendeley dataset may hold them).
+- [w2b6] Ogawa2026_VisNIR: no usable data (ripeness index PLS-predicted over 2 d at 15-35 C; no measured endpoint/firmness series; unknown prior storage).
+- [w2b6] Langat2022_Kenya: included; firmness only (8 points, Fig 9, outdoor ~32 C control vs charcoal cooler ~25 C, days 0-12; ripening T null, uncontrolled).
+- [w2b6] Ndirangu_JKUAT_charcoal_cooler: duplicate of Langat2022_Kenya (same paper, AgEcon 333836); no rows.
+- [w2b5] Fuentealba2016_heterogeneityStress: included (low confidence); 7 rows at 20 C from fitted-normal peaks of Fig 1 histograms (Exp 1 growers A-D 9.7-12.8 d; Exp 2 harvest 14.7, RA 30 d 4.5, CA 30 d 6.0); Exp 3 (15/20/25 C) not extractable per temperature. PDF from scielo.cl.
+- [w2b6] Burdon2017_CAhigherT: not obtained: needs manual download (journals.ashs.org 403 / JS-only loader; https://journals.ashs.org/view/journals/hortsci/52/8/article-p1107.xml).
+- [w2b6] RodriguezP2025_devAge: not obtained: needs manual download (T&F 403; https://www.tandfonline.com/doi/pdf/10.1080/15538362.2025.2480570, CC BY).
+- [w2b5] Kassim2013_UKZN_MSc: included (storage/ambient firmness only); 28 points for untreated control (Exp I 5/10 C x 85/90% RH + ambient, d0-12, Table 3.7; Exp II cold chain d0-28 + ambient d0-14, Table 4.6); no ripening endpoint. PDF from UKZN ResearchSpace.
+- [w2b5] Meyer2017_ABA: not obtained: needs manual download (Wiley pdfdirect and Cranfield dspace both Cloudflare bot check, 403; not bypassed).
+- [w2b5] Alvarez2015_UChile_rheology: not obtained: needs manual download (repositorio.uchile.cl PDF behind 'Verificando acceso' robot check; not bypassed).
+- [w2b6] Elmsly2007_timeofday: included; 15 table rows (Trial 1 2003 five harvest times 4.5-4.9 d; Trial 2 2005 four orchards x dawn/mid-pm 3.0-4.6 d + means) at 20 C after 28 d at 4 C.
+- [w2b6] Ledwaba2025_UL: included; Hass firmness curve only (7 points, Fig 4.9, 28 d 5.5 C then ambient, ripening T null); other cultivars excluded; figure/text mismatch noted.
+- [w2b6] wave2_batch6 index: all 17 sources have a JSON (11 included, 3 no usable data: Escobar2021, LemmerKruger2015, Ogawa2026; 1 duplicate: Ndirangu = Langat2022; 2 not obtained: Burdon2017 (ASHS 403), RodriguezP2025 (T&F 403)).

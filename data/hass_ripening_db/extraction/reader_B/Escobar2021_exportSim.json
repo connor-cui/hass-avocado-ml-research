@@ -1,0 +1,14 @@
+{
+ "source_id": "Escobar2021_exportSim",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and methods (2.1-2.10)",
+  "Results and discussion (searched for ripening time / days / shelf life)",
+  "Data availability statement"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Escobar et al. 2021 Horticulturae 7:77 (open PDF saved as D:/hass_ripening_db_sources/Escobar2021_exportSim/rB_escobar2021.pdf). Hass from 4 Antioquia farms at 22/26/30% DM, stored 0, 3, 4, 5 weeks at 5 C/90% RH, then ripened at 20 C/90% RH until rating 5 (White et al. manual; average firmness <= 8 N, TA.XT Plus, unpeeled fruit). The paper reports only internal disorders and minerals; no days-to-ripe or firmness time course is given. The linked Mendeley dataset (doi:10.17632/f9kzdntj38; file 'Dataset Hass Avocado internal disorders and flesh mineral content.xlsx', 89 KB) might contain ripening days, but the file download returned HTTP 403 to an automated client: not obtained: needs manual download (https://data.mendeley.com/datasets/f9kzdntj38). Dataset description mentions only internal quality and minerals."
+}

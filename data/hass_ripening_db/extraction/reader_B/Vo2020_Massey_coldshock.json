@@ -1,0 +1,9 @@
+{
+ "source_id": "Vo2020_Massey_coldshock",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Massey Research Online (https://mro.massey.ac.nz/handle/10179/16947, hdl:10179/16947) refused/timed out connections from both curl (connect timeout to mro.massey.ac.nz:443, twice) and the web fetcher (ECONNREFUSED). Not a bot check; server unreachable from this machine during the session. No local copy found under D:/hass_ripening_db_sources/Vo2020_Massey_coldshock/ (other readers' files there were not opened). Batch notes say the cultivar is 'unclear'; confirm Hass when obtained."
+}

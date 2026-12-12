@@ -1,0 +1,9 @@
+{
+ "source_id": "Fuenmayor2025_MAP",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "DOI 10.1016/j.foodres.2025.116360 resolves to https://www.sciencedirect.com/science/article/pii/S0963996925006982, which returned HTTP 403 (Cloudflare block page) to the automated client. Not bypassed. Listed as open access; a manual download is needed."
+}

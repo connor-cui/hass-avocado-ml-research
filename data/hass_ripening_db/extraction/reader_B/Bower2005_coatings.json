@@ -1,0 +1,17 @@
+{
+ "source_id": "Bower2005_coatings",
+ "reader": "B",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and Methods",
+  "Results (Limpopo, KZN Exp 1-2)",
+  "Discussion and conclusions",
+  "Figure 1-3 captions"
+ ],
+ "citation": "Bower JP. 2005. SAAGA Yearbook 28:28-31",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Hass from Limpopo and KZN; control/waxed/polypropylene bag; storage 2 C or 5.5 C for 30 d (KZN Exp 2 also 2 d at 10 C acclimation), then ripened at room temperature (uncontrolled). Results report only mass loss (%) and chilling injury / rind damage incidence (Figs 1-3, Table 1 transport air temperatures). No days to ripen, shelf life or firmness reported."
+}

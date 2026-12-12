@@ -1,0 +1,14 @@
+{
+ "source_id": "Escobar2021_exportSim",
+ "sections_read": [
+  "Abstract",
+  "2.1-2.2 (farms, Table 1)",
+  "2.7 Storage and ripening",
+  "2.8 internal defects",
+  "Results/discussion headings and all figure/table captions (text search for ripening days)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Escobar V et al. 2021. Horticulturae 7:77. Antioquia, Colombia; 4 farms (BV, LE, EB, CS; 2025-2464 m), 400 labelled fruit per farm, harvested at DM 22, 26, 30%; Prochloraz dip; stored 0, 3, 4, 5 weeks at 5 C/90% RH, then ripened at 20 C/90% RH until rating 5 (White et al. quality manual; average firmness <= 8 N, TA.XT Plus, 75 mm plate, unpeeled). Reason for no usable data: the paper reports only internal disorder severity and flesh minerals of ripe fruit; days to ripe and firmness time courses are not reported (text search for days-to-ripe/ripening time found none; no table or figure of ripening time). The design is relevant (4 storage durations x 3 maturities x 4 farms) - the linked Mendeley dataset Rodriguez 2021 (doi:10.17632/f9kzdntj38, grouped in DG_Antioquia_export_disorders) might hold ripening days; not opened here. Own copy downloaded from mdpi.com (A_escobar2021.pdf)."
+}
