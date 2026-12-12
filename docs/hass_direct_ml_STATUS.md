@@ -24,6 +24,10 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
   - Read first: `data/hass_ripening_db/README.md`, which covers the limits (endpoints differ, firmness units cannot be compared, duplicates are flagged but not removed).
   - **Next (student):** hand-check the 510 rows in `human_check.csv` (rng 20261212), and the optional manual downloads (33 sources).
   - **Next (AI):** after the hand check, build a duplicate-resolved analysis table. Do not open the sealed groups until a model is frozen against them.
+- **Analysis tables built (11 Dec, late; `8d3a1d1`, provisional until hand check):** `merged/*_analysis.csv` add `experiment_group`, `independent` and `seen_status`.
+  - Ripening times: 947 independent rows from 70 experiment groups; 288 of those rows are from unseen sources.
+  - Firmness: 2,071 independent rows.
+  - Rerun `build_analysis_table.py` after the hand check.
 - **Resume point (11 Dec, ~21:30):** wave 2 is fully double-read (`207c105`). Interim merge: 948 primary ripening rows from 70 sources, 1,927 primary firmness points.
   - **Now running:** third reads for 35 wave-2 sources (`merged/third_read_tasks_w2/batchC5-8.txt`).
   - **Then:** run `adjudicate.py`, then the 15% student spot-check list (rng 20261212), then the database README.
