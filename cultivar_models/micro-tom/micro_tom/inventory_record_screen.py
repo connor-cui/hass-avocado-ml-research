@@ -78,6 +78,24 @@ def abstract_mentions_microtom(row: dict) -> str:
         js = fetch("https://api.crossref.org/works/" + urllib.parse.quote(row["doi"]))
         failed |= bool(js.get("_failed"))
         text = js.get("message", {}).get("abstract", "") or ""
+    if not text and failed and row.get("pmid"):
+        # 2026-12-12 repair: PubMed efetch as a fallback when a fetch above failed (Europe PMC took 6-65 s or
+        # returned HTTP 500 on 2026-12-11/12). PubMed is where Europe PMC's MED abstracts come from.
+        try:
+            t0, buf = time.monotonic(), bytearray()
+            with urllib.request.urlopen(urllib.request.Request(
+                    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&tool="
+                    "research-inventory-script&id=" + row["pmid"], headers={"User-Agent": "research-inventory-script/1.0"}),
+                    timeout=30) as r:
+                while chunk := r.read(65536):
+                    buf += chunk
+                    if time.monotonic() - t0 > 60:
+                        raise TimeoutError
+            text = " ".join(re.findall(r"<AbstractText[^>]*>(.*?)</AbstractText>", buf.decode("utf-8", "replace"), re.S))
+            if text:
+                failed = False
+        except Exception:
+            pass
     if not text:
         return "fetch_failed" if failed else "no_abstract"
     return "yes" if MICROTOM.search(text) else "no"
@@ -91,6 +109,42 @@ def main() -> None:
         if c not in fields:
             fields.append(c)
     counts: dict[str, int] = {}
+    # 2026-12-12 repair: abstract checks run in parallel (6 workers) before the routing loop, with the same
+    # per-record logic; results (yes / no / no_abstract only, never text) are cached outside the repository.
+    import json
+    from concurrent.futures import ThreadPoolExecutor
+    cache_path = r"D:\Connor's_Drive\Codex_Editing_downloads\micro-tom\logs\record_screen_abstract_cache.json"
+    try:
+        cache = json.load(open(cache_path, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    def rkey(r):
+        return (r.get("doi") or "").lower() or ("pmid:" + (r.get("pmid") or "")) or r.get("title", "")
+    need = []
+    for r in rows:
+        if r["route"] != "title_screen":
+            continue
+        srcs = {s_.split(":")[0] for s_ in r["sources"].split(";")}
+        if r.get("start_id") or srcs & {"S1", "S2"}:
+            continue
+        t = r.get("title") or ""
+        if not FRUIT.search(t) and not re.search(r"tomato|lycopersic", t, re.I):
+            continue
+        if MICROTOM.search(t) or rkey(r) in cache:
+            continue
+        need.append(r)
+    print(f"abstract checks needed: {len(need)} (cached: {len(cache)})", flush=True)
+    done = 0
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for r, m in zip(need, ex.map(abstract_mentions_microtom, need)):
+            r["_m"] = m
+            if m != "fetch_failed":
+                cache[rkey(r)] = m
+            done += 1
+            if done % 25 == 0:
+                json.dump(cache, open(cache_path, "w", encoding="utf-8"))
+                print(f"{time.strftime('%H:%M:%S')} {done}/{len(need)} abstracts checked", flush=True)
+    json.dump(cache, open(cache_path, "w", encoding="utf-8"))
     for r in rows:
         route = r["route"]
         if route != "title_screen":
@@ -105,7 +159,8 @@ def main() -> None:
             elif not FRUIT.search(r.get("title") or "") and not re.search(r"tomato|lycopersic", r.get("title") or "", re.I):
                 r["final_route"], r["screen_reason"] = "exclude_R2_title", "R2: title names no fruit/quality/ethylene term"
             else:
-                m = "yes" if MICROTOM.search(r.get("title") or "") else abstract_mentions_microtom(r)
+                m = ("yes" if MICROTOM.search(r.get("title") or "")
+                     else r.pop("_m", None) or cache.get(rkey(r)) or abstract_mentions_microtom(r))
                 title = r.get("title") or ""
                 if m == "yes":
                     r["final_route"], r["screen_reason"] = "design_screen_record", "R3: Micro-Tom named in title/abstract"
