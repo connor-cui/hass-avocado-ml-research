@@ -231,3 +231,8 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
   BEATS -> fix not supported. Secondary T test (Rodriguez Alarcon): M0 loses to Q10-2. Post hoc: 40/40 stored Dixon
   lots ripened sooner than control. Audits A and B running -> `model/hass_storage_term/audit_storage_{A,B}.md`.
   Study 1 erratum committed (a7e9860). Interim results sent to the abstract session.
+- 12 Dec (late): both storage-test audits in (671639b, 07327d0); corrections appended to
+  `model/hass_storage_term/README.md`. Final reading: did not pass; too small and one coding choice decides P1.
+  Final wording sent to the abstract session. 2b/2c MCMC repairs still running (PC slept ~4 h; keep-awake request
+  was denied, student asked to keep PC awake). When `results_reference_repair/repair_2b.json` / `repair_2c.json`
+  appear: write README sections (labelled reference repair), commit, and send numbers to the abstract session.
