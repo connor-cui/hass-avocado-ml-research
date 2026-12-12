@@ -1,0 +1,26 @@
+{
+  "title": "Reference repair for Studies 2b and 2c: longer exact-ODE MCMC references; frozen networks re-compared",
+  "date": "2026-12-12",
+  "authorship": "AI-written (Claude), at the request of the Model-IT abstract session; student review pending",
+  "label": "REFERENCE REPAIR, not a new test. The 2b mixture NPE (results_study2b/mdn.pt) and the 2c design-conditioned NPE (results_study2c/mdn_2c.pt) stay frozen; their stored posteriors (results_study2b/results.json real_barrels; results_study2c/test.json eaks[*].npe_q05_med_q95) are compared unchanged. The preregistered verdicts of 2b (MET) and 2c (NOT MET) are not changed by this repair; results are reported beside them.",
+  "why": {
+    "2b": "The 2b agreement claim rests on 2 barrels (T02, T05) whose reference R-hat was 1.37-1.39 (README caveat).",
+    "2c": "Only 2 of 5 Eaks 1983 references met the 2c adequacy rule (ensemble median spread <= 0.15)."
+  },
+  "sampler": "the same stretch-move ensemble sampler and the same exact-ODE posterior (prior, likelihood, sigma range) as posthoc_mcmc.py (2b) and study2c_test.py (2c); only run length, walkers and seeds change",
+  "runs": {
+    "2b": "all 10 Gwanpua barrels; 4 ensembles x 16 walkers x 12,000 steps (6,000 burn-in); overdispersed starts N(published, 0.7) as in posthoc_mcmc.py; new seeds (ensemble index offset 100)",
+    "2c": "the 3 inadequate Eaks series (2 wk 10C, 4 wk 10C, 6 wk 10C); 4 ensembles x 32 walkers x 30,000 steps (15,000 burn-in); start rule as study2c_test.py; new seeds (ensemble index offset 100). The 2 already adequate references are kept."
+  },
+  "adequacy": {
+    "primary": "median-adequate: the 4 ensemble medians differ by <= 0.15 on every parameter (the 2c rule)",
+    "strict": "between-ensemble split R-hat < 1.1 on every parameter (reported; computed as in posthoc_mcmc.py)",
+    "stuck_walkers_secondary": "2c only: also reported after removing walkers stuck > 15 nats below the ensemble's best (study2c_posthoc.py F1 rule)"
+  },
+  "comparison": {
+    "2b": "for each median-adequate barrel: max |median gap| over the 4 parameters; counts with max gap <= 0.25 and with the 2b rule (max gap <= 0.3 and all four 90% intervals overlap)",
+    "2c": "for each median-adequate series: the 2c rule (max gap <= 0.3 and all 90% intervals overlap); report how many of 5 references are adequate and how many of those agree"
+  },
+  "no_peeking": "No new MCMC result exists before this file and the two scripts are hashed and pushed.",
+  "scripts": ["reference_repair_2b.py", "reference_repair_2c.py"]
+}
