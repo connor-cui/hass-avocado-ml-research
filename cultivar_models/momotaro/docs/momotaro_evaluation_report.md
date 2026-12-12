@@ -315,7 +315,9 @@ datasets each. For comparison, 5a gives the no-noise frozen results at the same 
 - **At low Ea (35) the random effect is close to ideal.** No bias, SD 3.9, every interval covers, and the interval
   score falls 13-fold on the mean (median 102 -> 14; better in 5/8 pairs). The frozen model at this truth covers only
   3/8.
-- **At high Ea (90) both models read about 18 kJ/mol low.** Timing noise makes the known low bias (5a: median 0.93
+- **At high Ea (90) both models read low: about 18 kJ/mol for the point estimate, which keeps the Ea prior
+  N(59, 20), and about 12-13 for the prior-free profile minimiser (-12.9 frozen, -11.7 random effect).** So about a
+  third of the shortfall in the point estimate is the prior pulling toward 59, and the rest is the model and design. Timing noise makes the known low bias (5a: median 0.93
   without noise) about three times worse. The random effect does not remove it. Its intervals still cover in 8/8,
   only because they are about 50 kJ/mol wide and reach far upward. Its interval score is not better than the frozen
   one on the median (50 against 52; better in 4/8 pairs). The cause is section 4: above about 85 the 15 C
@@ -411,7 +413,11 @@ extrapolation. Both are frozen protocol choices; a diagnostic that splits fold s
 window" and "beyond it" is planned as an exploratory metric (logged before any real score exists).
 
 ## 8. Diagnosis: what is going wrong (ranked; revised 12-11 after 5e-5h)
-All numbers synthetic. One table of every scenario: `results/evaluation/scoreboard_synthetic.csv`
+All numbers synthetic. Errors, bias and SD in sections 5b-5h use the point estimate, which keeps the Ea ~ N(59, 20)
+prior; coverage and width come from the prior-free profile. The scoreboard also gives prior-free errors (profile
+minimiser): they differ little at Ea 59 and 35 and matter at Ea 90 (item 4). Recovery runs also start the optimiser
+at the true parameter values, so they are a best case for local optima (section 6a tests starts separately).
+One table of every scenario: `results/evaluation/scoreboard_synthetic.csv`
 (`evaluation/scoreboard.py`): bias, SD, RMSE, MAD, max error, coverage with Wilson interval, misses above/below,
 width, interval score, standardised-error SD, sigma-hat.
 
@@ -431,7 +437,9 @@ width, interval score, standardised-error SD, sigma-hat.
    in either model. *Candidate fixes (untested):* a per-series lag term, a per-lot f0 random effect, or a combined
    model; which one is identifiable with 8 series is the main open question for the literature review.
 4. **High Ea is biased low, and timing noise makes it worse** (5h, 4). At truth 90 both models read low by about
-   18 on the mean (medians -23 frozen and -19 random effect); 5a without noise: median 6 low. The cause is the threshold: above about 85 the 15 C series cannot take off. The random
+   18 on the mean point estimate (medians -23 frozen and -19 random effect); about a third of that is the Ea prior,
+   since the prior-free profile minimiser is 12-13 low (`scoreboard_synthetic.csv`, `bias_prior_free`); 5a without
+   noise: median 6 low (point estimate). The cause is the threshold: above about 85 the 15 C series cannot take off. The random
    effect keeps coverage (8/8) only through very wide, upward-skewed intervals. *Consequence:* if the real estimate is
    high, report the interval, not the point.
 5. **tau must be chosen in advance, and both directions cost** (5g). tau 0.05 against a true 0.1 gave coverage 5/8

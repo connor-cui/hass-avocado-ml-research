@@ -153,7 +153,7 @@ def summarise():
         tr = ok[0]["truth"]; e = np.array([r["ea"] for r in ok]); k = int(sum(r["covers"] for r in ok))
         d = {"n": len(rs), "errors": len(rs) - len(ok), "not_converged": sum(not r["success"] for r in ok),
              "median_ratio": float(np.median(e) / tr), "mean_err": float(np.mean(e - tr)), "sd": float(e.std(ddof=1)),
-             "rmse": float(np.sqrt(np.mean((e - tr) ** 2))), "mad": float(np.median(np.abs(e - tr))),
+             "rmse": float(np.sqrt(np.mean((e - tr) ** 2))), "median_abs_err": float(np.median(np.abs(e - tr))),
              "coverage": k, "coverage_wilson95": wilson(k, len(ok)),
              "median_width": float(np.median([r["hi"] - r["lo"] for r in ok])),
              "mean_interval_score": float(np.mean([interval_score(r["lo"], r["hi"], tr) for r in ok])),

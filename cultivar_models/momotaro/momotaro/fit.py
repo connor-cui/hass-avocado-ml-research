@@ -10,8 +10,8 @@ Parameter vector x (free entries only): log theta25, log kclim25, Ea (kJ/mol), l
 
 Per-series timing random effect (added 2026-12-11; NOT part of the frozen primary analysis, off by default): with
 Spec.time_re_sd = tau, each series i gets lt_i ~ N(0, tau^2) and is predicted on the warped clock t * exp(lt_i)
-(a fruit lot whose development runs faster or slower). Rescaling time rescales every rate together, so the take-off
-threshold f*(T) and the peak height are unchanged. Series without an lt entry (new series) use lt = 0. Motivation:
+(a fruit lot whose development runs faster or slower). This is a pure clock warp: the whole curve is stretched in
+time with the same efflux magnitude, so the take-off threshold f*(T) and the peak height are unchanged. Series without an lt entry (new series) use lt = 0. Motivation:
 synthetic timing-noise recovery (docs/momotaro_evaluation_report.md 5b). Use only as a labelled sensitivity.
 
 Per-series maturity random effect (added 2026-12-11; NOT part of the frozen primary analysis, off by default): with
@@ -80,6 +80,9 @@ def logit_f0(p, s, spec):
 
 
 def layout(series, spec):
+    for nm, v in (("time_re_sd", spec.time_re_sd), ("f0_re_sd", spec.f0_re_sd)):
+        if v is not None and not v > 0:
+            raise ValueError(f"{nm} must be positive or None, got {v}")
     names = ["log_theta", "log_kclim", "ea"]
     names += [f"f0:{g}" for g in dict.fromkeys(f0_key(s, spec) for s in series)]
     names += [f"ls:{g}" for g in dict.fromkeys(scale_key(s, spec) for s in series)]
@@ -419,7 +422,11 @@ def re_logdet(p, series, spec, h=1e-3):
     only). H_i is the Gauss-Newton Hessian of series i's data term plus its random-effect prior with respect to that
     series' own random effects (lt_i, mf_i). Each random effect enters only its own series, so the joint Hessian of
     the random effects is block diagonal and these blocks give its log determinant. Derivatives of the log
-    prediction by central differences on single-series solves. Returns 0 when no random effect is on."""
+    prediction by central differences on single-series solves. Returns 0 when no random effect is on.
+    Limits (independent code review 2026-12-12): this is the Laplace term evaluated at the joint (h-likelihood) mode,
+    with sigma, f0 and scales still optimised jointly, so profile values built from it are upper bounds on the true
+    marginal profile and the known joint-mode underestimate of sigma is not corrected; near the take-off kink J can
+    jump, making the profile non-smooth. Treat laplace_re intervals as a sensitivity to be checked by simulation."""
     total = 0.0
     sig2 = np.exp(2 * p["log_sigma"])
     for s in series:
@@ -466,7 +473,11 @@ def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, se
         spv = Spec(**{**sp0.__dict__, "fixed": {**sp0.fixed, name: v}})
         centre = {k: val for k, val in res_free["params"].items() if k != name}
         r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
-        return r["objective"] + corr(r["params"]) - fmin
+        try:
+            c = corr(r["params"])
+        except RuntimeError:          # solver failure or non-PD block: treat this Ea value as outside the interval
+            return np.inf
+        return r["objective"] + c - fmin
 
     def side(edge):
         if prof(edge) <= 1.92:
