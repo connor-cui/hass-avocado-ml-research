@@ -1,6 +1,6 @@
 # Micro-Tom arm: Phase 1 inventory (metadata only)
 
-AI-written (Claude), 2026-12-11, third version (after the second independent check and the C301 snowball).
+AI-written (Claude), 2026-12-12, fourth version: after the third independent check. The fixes were a tag-stripped ethylene flag, route R4, a C442 snowball, an OpenCitations forward fallback, design-screen batches 13-14, a second cultivar recheck and corrected counts.
 Built under `docs/micro-tom_search_protocol.md`. It holds design facts only: the main session read no Micro-Tom
 ethylene value, curve shape or outcome while building it.
 
@@ -16,52 +16,72 @@ ethylene value, curve shape or outcome while building it.
   - `data/micro-tom_search_S5_regional.md`
   - `data/micro-tom_exposure_audit.md`
 - **Screening:**
-  - The design-screen inputs and outputs (batches 1-12, the paywalled batch, and the cultivar recheck) are in `results/inventory/design_screen/`.
+  - The design-screen inputs and outputs (batches 1-14, the paywalled batch, and cultivar rechecks 1 and 2) are in `results/inventory/design_screen/`. `candidates.csv` holds every key (C001-C547).
   - Merged near-duplicate titles are in `results/inventory/near_duplicates_merged.csv`.
   - Stored Crossref author lists are in `results/inventory/crossref_authors.json`.
 - **Scripts:** `micro_tom/inventory_search.py`, `inventory_snowball.py`, `inventory_screen.py`,
-  `inventory_record_screen.py`, `inventory_build.py`. Two consecutive rebuilds give byte-identical outputs.
+  `inventory_record_screen.py`, `inventory_candidates.py` (keys new candidates, writes batch and recheck inputs) and
+  `inventory_build.py`. Two consecutive rebuilds give byte-identical outputs.
 
 ## 1. Flow (PRISMA-style)
 
 | Step | Records |
 |---|---|
-| **Identified:** Europe PMC S1 (467) and S2 (101); Crossref S4 (200, top by relevance); snowballing S6. Round 1: backward 502, forward 402, from 9 seeds. Round 2: 227 / 199, from 5 more A/A-/B seeds. Round 3: 27 / 0, from C301. | 2,125 |
+| **Identified:** Europe PMC S1 (467) and S2 (101); Crossref S4 (200, top by relevance); snowballing S6. Round 1: backward 502, forward 402, from 9 seeds. Round 2: 227 / 199, from 5 more A/A-/B seeds. Round 3: 27 backward from C301. Round 4: 51 / 46 from C442, plus 22 forward citations of C301 from OpenCitations (C300: 0) | 2,244 |
 | OpenAlex S3a/S3b | **failed** (HTTP 401, anonymous rate limit; no API key without the student's OK) |
 | S5 regional and repository search (J-STAGE, KoreaScience, Zenodo, Dryad, figshare; SciELO, AGRIS and CNKI only indirectly) | leads, added by hand |
-| Unique after de-duplication (DOI, PMID, normalised title + year; then near-duplicate titles with ratio >= 0.95 and year +-1) | 1,765 |
-| **Excluded, R1:** S4/S6-only record whose title names neither tomato nor any fruit, ripening, quality or ethylene term | 337 |
-| **Excluded:** the open full text read by script lacks a Micro-Tom term or an ethylene term | 387 |
-| **Excluded, R3:** no open full text, and neither the title nor the abstract names Micro-Tom (112 of these had no abstract) | 560 |
-| **Routed to the design screen:** 268 flagged open full texts; 84 S1/S2 hits or starting rows; 14 closed records whose abstract names Micro-Tom; 115 records under R3b | 481 |
-| **R3b:** no abstract (or a fetch failure) but a tomato-fruit title. Added after the second check, so a closed record is not excluded only because no abstract was available. | (within the 481) |
-| **Design-screen candidates:** 480 keys for the 481 routed records (two records share one key); plus 4 added by hand (C298 = MT-05, C299 = MT-12, C300 = MT-17, C302 = S5-4); plus 15 records routed by an earlier screen version and kept under their keys | 499 (C001-C499) |
-| **Design screen:** 12 batches of metadata-only subagents, one on six paywalled full texts, and a cultivar-only recheck. Outcomes: excluded / unclear / included / cultivar unverified. | 399 / 19 / 47 / 34 |
+| Unique after de-duplication (DOI, PMID, normalised title + year; then near-duplicate titles with ratio >= 0.95 and year +-1) | 1,872 |
+| **Excluded, R1:** S4/S6-only record whose title names neither tomato nor any fruit, ripening, quality or ethylene term | 354 |
+| **Excluded:** the open full text read by script lacks a Micro-Tom term, or lacks an ethylene term and has no ripening, postharvest or storage title (R4) | 395 |
+| **Excluded, R3:** no open full text, and neither the title nor the abstract names Micro-Tom (135 of these had no abstract and no tomato-fruit title) | 595 |
+| **Routed to the design screen:** 274 open full texts flagged Micro-Tom + ethylene; 34 under R4; 80 S1/S2 hits or starting rows; 13 closed records whose abstract names Micro-Tom; 127 under R3b | 528 |
+| **R3b:** no abstract (or a failed fetch) but a tomato-fruit title, so a closed record is not excluded only because no abstract was available. **R4** (third check): an open Micro-Tom full text with a ripening, postharvest or storage title but no ethylene flag; the design screen decides whether ethylene was measured | (within the 528) |
+| **Design-screen candidates:** 527 keys for the 528 routed records (the two records titled "Posters" match one key by title); plus 4 added by hand (C298 = MT-05, C299 = MT-12, C300 = MT-17, C302 = S5-4); plus 16 keys from earlier screen versions | 547 (C001-C547) |
+| **Design screen:** 14 batches of metadata-only subagents, one batch on six paywalled full texts, and two cultivar-only rechecks. Outcomes: excluded / unclear / included / cultivar unverified | 444 / 19 / 47 / 37 |
 | Inventory records (included + unclear), less C272, which drops with C266 (C266 was excluded after its full text was screened) | **65 records, 71 series rows** |
 | Of which duplicate records that follow their paper: C267 (bioRxiv preprint of C114) and C390 (PhD thesis of C035) | 63 distinct studies |
 
 **Notes on the flow**
-- **Exclusion and design-routing totals.** The exclusion rows (337 + 387 + 560) and the routed row (481) add to the
-  1,765 unique records. Fifteen candidates were routed to the design screen by an earlier version of the screen and
-  are counted in the current exclusion rows. They were all design-screened, and all are excluded or held apart, so
-  this changes no inventory count. They are listed in `candidates.csv` under keys C246-C479; see
-  `docs/micro-tom_deviations_log.md`.
+- **Totals.** The exclusion rows (354 + 395 + 595) and the routed row (528) add to the 1,872 unique records. The 547
+  keys reconcile as 527 + 4 + 16.
+- **Earlier-version keys.** These 16 keys come from records an earlier screen version routed and the current one
+  does not: C218, C241, C246, C260, C265, C285, C310, C315, C318, C320, C323, C328, C329, C333, C340 and C341. All
+  were design-screened, and all are excluded or held apart, so no inventory count depends on the screen version.
+  C265 is the second "Posters" record, which the current title match folds into C242.
+- **Re-screen after the third check (2026-12-12).**
+  - The ethylene flag now runs on tag-stripped, whitespace-normalised text and accepts "C 2 H 4" spacing.
+  - Full texts now come from NCBI PMC first and Europe PMC second. Europe PMC returned HTTP 500 that night.
+    Responses without an article body are never used.
+  - No record that had a full-text read in the earlier screen lost it, and 48 gained one.
+  - Everything is in `docs/micro-tom_deviations_log.md`.
+- **Batches 13-14 (48 new candidates C500-C547).** These are 4 flag-fix records, 32 R4 records and 12 C442-snowball
+  records.
+  - Outcome: 0 included, 3 unclear and 45 excluded. 26 had no ethylene measurement in Methods. The others were not
+    Micro-Tom, another species, a review, or had no fruit-ethylene design.
+  - The 3 unclear rows (C539, C540, C547) went to a second cultivar recheck. None could be confirmed as Micro-Tom,
+    so they are held apart.
 - **Recall check.** The searches re-found 18 of the 21 starting-inventory papers. MT-05, MT-12 and MT-17 were added by hand.
 - **S5 leads.** They map to C038 (Kai 2019), C179 (Kokubo 2026), C301 (Suzuki & Nagata 2019) and C302 (Wang 2018).
   Luengwilai 2012 is C224.
 - **Paywalled full texts.** Six were obtained through the student's NCSSM ScienceDirect access: C301, C234, C235,
   C266, C252 and C208. They are stored outside the repository and were read only by a metadata-only subagent
   (Methods and captions). Only C301 qualified.
-- **Cultivar recheck.** The batch 9-12 screeners left 22 rows unclear, mostly because ScienceDirect blocked them.
-  They excluded 11 more on what cultivar the lab usually uses, not on the paper itself. A cultivar-only recheck
-  confirmed Micro-Tom for 2 (C390, C391), confirmed no other cultivar, and left 34 unverified. Its rule was fixed
-  before its output was seen:
-  - confirmed Micro-Tom: kept;
-  - confirmed other cultivar: excluded;
-  - still unverified: listed in `data/micro-tom_cultivar_unverified.csv` and **not counted** in any cluster.
-
-  Most of the 34 are paywalled 2018-2027 postharvest papers from Chinese labs. Three of them (C477, C484, C489)
-  come from labs that build transgenic lines in Micro-Tom.
+- **Cultivar rechecks.**
+  - Batches 9-12 left 27 rows unclear, mostly because ScienceDirect blocked them. 9 more were excluded on the cultivar
+    the lab usually uses, not on the paper itself.
+  - Recheck 1 confirmed Micro-Tom for 2 of these (C390, C391), confirmed no other cultivar, and left 34 unverified.
+    Recheck 2 left C539, C540 and C547 unverified.
+  - The rule:
+    - confirmed Micro-Tom: kept;
+    - confirmed other cultivar: excluded;
+    - still unverified: listed in `data/micro-tom_cultivar_unverified.csv` (37 rows) and **not counted** in any
+      cluster.
+  - The rule was decided before the recheck output was read, but it was committed in the same commit as that
+    output (ec14e24). The order therefore rests on the deviations log, not on git timestamps.
+  - Most of the 37 are paywalled 2008-2027 postharvest papers from Chinese labs. Three (C477, C484, C489) come from
+    labs that build transgenic lines in Micro-Tom.
+  - C479 (a 2023 Research Square preprint) and its 2025 published version (Biotechnol Lett, PMID 39907820, excluded
+    under R3) are one study. Neither counts.
 
 ## 2. What the 65 records hold (design grades from the starting-inventory key)
 
@@ -73,9 +93,14 @@ ethylene value, curve shape or outcome while building it.
 | C | 29 | on-vine stage series (each point a different fruit) or 2-3 points |
 | D | 19 (includes the theses C390 and C391) | support only: chilling or step temperature only, abstract only, or design not verifiable |
 
-**Point-count check (`grade_points_check`).** A and A- need at least 4 points. For C017, C022, C064a and C064b the
-screeners could not verify this from Methods or captions, because it needs a figure view. Those rows read
-"A -> B" (or "A- -> B") until Phase 4 confirms the count. For any test cluster, that check is sealed.
+**Point-count check (`grade_points_check`).** A and A- need at least 4 points, and so does any in-domain or
+conditional row (the brief's qualifying rule). The screeners could not verify the count from Methods or captions for
+these rows, because it needs a figure view:
+- C017, C022, C020, C064a, C064b, C301a and C301b read "A -> B" or "A- -> B";
+- C106a, C132a, C138 and C442 read "B: >= 4 points not verified";
+- C020's "4 (...; unv.)" is no longer accepted as verified.
+
+Phase 4 confirms the counts. For a test cluster, that check is sealed.
 
 **Claim-page domain of each series row** (claim page section 3): detached, untreated or air control, constant stated 20-26 C.
 
@@ -120,7 +145,7 @@ reason is written in `INSTITUTE_REASONS` in the build script.
 **Seed sharing.** Relatedness that is not a link under (a)-(d) is listed in the `relatedness` column and does not
 merge clusters.
 
-**Cluster counts.** 30 clusters under the primary rule and 26 under the strict rule. Both counts include clusters
+**Cluster counts.** 29 clusters under the primary rule and 25 under the strict rule. Both counts include clusters
 that hold only unverified or out-of-domain rows.
 
 **Links with consequences**
@@ -130,7 +155,7 @@ that hold only unverified or out-of-domain rows.
   - South China Agricultural University;
   - Chongqing and SUSTech;
   - the new C442 (Pelotas, through Bouzayen and Regad).
-- **Primary:** USP's two institutes join through Freschi and Purgatto, and the thesis C390 follows C035.
+- **Primary:** USP's two institutes join through Freschi and Purgatto, and the thesis C390 follows C035. The thesis C391 (USP Faculty of Pharmaceutical Sciences, Food and Nutrition) joins USP by institute key. A key mismatch had left it in a cluster of its own; the third check found this.
 - **Strict:** Toulouse and USP merge; John Innes and Shenzhen join that merged cluster (S02).
 - **Strict:** La Plata joins Tsukuba through Ezura (S05).
 
@@ -146,7 +171,7 @@ draft section 4 adopts the series rule as primary and the any-series rule as a s
 |---|---|---|---|---|---|
 | P03 (S03) | Northwest A&F Univ., Yangling | C017, C022 (A; points unverified) | - | no | no |
 | P04 (S02) | Toulouse GBF/LRSV, Pisa, Sichuan, SCAU, Chongqing, SUSTech, Pelotas | C020 (A-, mock) | C138 (B, mock), C442 (B) | yes | yes |
-| P05 (S02) | USP (IB Botanica, FCF) | C064a, C064b (A-, mock) | C035 (A-) | yes | yes |
+| P05 (S02) | USP (IB Botanica, FCF; with the theses C390, C391) | C064a, C064b (A-, mock) | C035 (A-) | yes | yes |
 | P09 (S05) | Univ. of Tsukuba | C106a (B, 20 C arm) | - | yes | yes |
 | P13 (S09) | UC Davis Plant Sciences | C132a (B, 20 C arm) | - | no | **yes** (the 12.5 C arm C132b is partly exposed) |
 | P27 (S23) | Akdeniz Univ., Antalya | C300 (A) | - | no | no |
@@ -216,10 +241,20 @@ The strict structure gives the same clusters: S03, S09 and S23 (S24 conditional)
   - Six were obtained, as listed in section 1.
   - Four were not: C201 (Wiley, HTTP 403), and C063, C289 and C293 (Springer, where the institution search froze).
     The student chose not to sign in by hand.
-  - ScienceDirect blocked automated screening of most 1990-2027 *Postharvest Biology and Technology* records. That is the main source of the 34 cultivar-unverified records.
+  - ScienceDirect blocked automated screening of most 1990-2027 *Postharvest Biology and Technology* records. That is the main source of the 37 cultivar-unverified records.
 - **Figures.** Images were not fetched, so `n_points` and units are often "unv.".
-- **R3.** 560 closed records whose title and abstract do not name Micro-Tom were excluded. 112 of them had no abstract and a title that is not about tomato fruit, which is the R3b boundary. Some may still use Micro-Tom in their Methods.
+- **R3.** 595 closed records whose title and abstract do not name Micro-Tom were excluded. 135 of them had no abstract and a title that is not about tomato fruit, which is the R3b boundary. Some may still use Micro-Tom in their Methods.
 - **Crossref S4.** Capped at the top 200 by relevance.
+- **Snowballing.**
+  - Forward citations come from Europe PMC, which needs a PMID. Seeds without one (C300, C301, C442) had no forward
+    round until the third check. The OpenCitations fallback (round 4) then found 22 citing records for C301, 0 for
+    C300 and 46 for C442. Its coverage of recent and non-Crossref-indexed citing papers is incomplete.
+  - The "0" forward records of round 3 meant "not searchable", not "none found".
+  - C442 (grade B) is now a seed (round 4), as protocol S6 requires.
+- **Europe PMC outage (2026-12-11/12).** Abstracts for the record screen fell back to PubMed; one abstract fetch
+  still failed and is counted. Full texts came from NCBI PMC.
+- **Build detail.** C301's domain is set in `domain()` both by rule and by an explicit line. This is redundant, with
+  no effect on any count (third-check minor item).
 - **C301.** Its institute of measurement is the corresponding author's address (Meijo University). The paper does not
   say outright where the fruit were grown.
 - **C442.** The department at Pelotas is not verified. The cluster assignment rests on shared authors, not on the
