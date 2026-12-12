@@ -45,11 +45,14 @@ batch), no fruit-ethylene model validated on another laboratory, no
 profile-likelihood identifiability analysis of a fruit-ethylene model, and no published tomato activation energy
 for ethylene production were found. "To our knowledge" is kept because that search was limited. Writer and humanizer
 rules applied: no staged contrasts or one-line closers, no stock AI vocabulary, active voice, varied sentences; no
-number, qualifier or claim was weakened. Earlier versions are in git history (0c1a7a4).
+number, qualifier or claim was weakened. Earlier versions are in git history (0c1a7a4). Titles (12-12, student request: glorified and attractive) were checked against the results: A's
+"beats all four competitors" is scoped to cold-start forecasting (warm start was mixed); H's "fivefold" is the 1964
+series against ignoring temperature; D's "five times" is the 3.5 to 19.0 kJ mol-1 SD change in simulation; titles avoid "first"
+because that claim needs the "to our knowledge" hedge in the body.
 
 ### A (final). Ailsa Craig
 
-**Title:** Cross-species model transfer for fruit ripening: an avocado ethylene model outperforms every competitor in a locked, one-shot multi-laboratory tomato forecasting challenge
+**Title:** Cross-species model transfer for fruit ripening: an avocado ethylene model beats all four competitors at cold-start tomato forecasting in a locked, one-shot multi-laboratory test
 
 **Abstract:**
 
@@ -73,7 +76,7 @@ two-temperature experiment are in preparation.
 
 ### H (final). Hass
 
-**Title:** Sixty years, one model: stress-testing a mechanistic avocado shelf-life predictor reveals fivefold temperature accuracy and a cold-storage blind spot
+**Title:** Sixty years, one model: stress-testing a mechanistic avocado shelf-life predictor reveals a fivefold gain in temperature accuracy and a cold-storage blind spot
 
 **Abstract:**
 
