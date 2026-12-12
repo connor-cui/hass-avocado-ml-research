@@ -11,3 +11,7 @@ S6_back_2,Europe PMC references (Crossref references when no PMID),backward snow
 S6_fwd_2,Europe PMC citations,forward snowball from the same 5 seeds (--suffix=_2),2026-12-11T04:57:29+00:00 (commit time),199
 S6_back_3,Europe PMC references (Crossref references when no PMID),backward snowball from C301 (Suzuki/Nagata 2019; added by the second check) (--suffix=_3),2026-12-11T09:30:58+00:00 (run time),27
 S6_fwd_3,Europe PMC citations,forward snowball from C301 (--suffix=_3),2026-12-11T09:30:58+00:00 (run time),0
+S6_back_4,Crossref references (no PMID),backward snowball from C442 (10.1016/j.postharvbio.2015.02.001; new A/A-/B include) (--suffix=_4),2026-12-11T15:52-05:00 approx. (run time; raw file committed 15d6da5),51
+S6_fwd_4,OpenCitations COCI v2 citing DOIs + Crossref metadata (no PMID),forward snowball from C442 (--suffix=_4),2026-12-11T15:52-05:00 approx. (run time),46
+S6_back_4oc,none (--oc-only),OpenCitations forward fallback for no-PMID seeds C300 (10.1007/s13580-025-00740-9) and C301 (10.1016/j.postharvbio.2019.03.006) (--suffix=_4oc --oc-only; backward lists already in S6_back_1/3),2026-12-11T15:52-05:00 approx. (run time),0
+S6_fwd_4oc,OpenCitations COCI v2 citing DOIs + Crossref metadata,forward citations of C300 (0) and C301 (22) (--suffix=_4oc --oc-only; third-check fix: earlier forward rounds used Europe PMC only and missed no-PMID seeds),2026-12-11T15:52-05:00 approx. (run time),22
