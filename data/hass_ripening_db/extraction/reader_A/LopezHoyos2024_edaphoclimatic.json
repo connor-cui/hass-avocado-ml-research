@@ -1,0 +1,15 @@
+{
+ "source_id": "LopezHoyos2024_edaphoclimatic",
+ "reader": "A",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and Methods (sites, harvest, ripening protocol, analyses)",
+  "Results (searched for ripening time / firmness)",
+  "Figure and table captions (XML)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Full text obtained as Europe PMC XML (PMC11305247; saved to D:/hass_ripening_db_sources/LopezHoyos2024_edaphoclimatic/A_fulltext.xml). Colombian Hass, several plots, main and secondary harvest seasons. Ripening protocol: 2 weeks at 5 +/- 2 C, 80% RH, then 20 +/- 1 C, 90% RH 'until they reached the maturity of consumption (State of maturity 5)', defined as fruit yielding no more than 2 mm to pressure at the peduncle. The paper does not report the number of days to reach that stage or any firmness values over time; all outcomes are composition at consumption ripeness (fatty acids, vitamin E, minerals, macronutrients). Nothing to record."
+}

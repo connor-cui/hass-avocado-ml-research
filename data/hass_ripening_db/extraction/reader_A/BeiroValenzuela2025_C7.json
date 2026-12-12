@@ -1,0 +1,39 @@
+{
+ "source_id": "BeiroValenzuela2025_C7",
+ "reader": "A",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Results 2.1 (stage definitions)",
+  "Materials and Methods 3 (plant material, ripening, sampling)"
+ ],
+ "ripening_times": [
+  {
+   "row_id": "BeiroValenzuela2025_C7_A01",
+   "source_id": "BeiroValenzuela2025_C7",
+   "group_label": "IHSM La Mayora orchards (Malaga, Spain), Hass harvested mid-January 2022, DM 28 +/- 2%, ripened at 22 +/- 2 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 22,
+   "ripening_RH": "ambient",
+   "treatment": "control",
+   "endpoint_definition": "'Intermediate-ripe fruits (firm but beginning to soften) were processed 4-5 days after harvest, ripe fruits (ready-to-eat stage) at 8-9 days, and overripe fruits (overly soft texture) at 12-14 days'; staging used 'a combination of days after harvest, mesocarp colour, and fruit firmness'",
+   "endpoint_type": "ready-to-eat (sampling stage; schedule shared across cultivars)",
+   "days": 8.5,
+   "pct_ripe_by_day": null,
+   "days_counted_from": "harvest",
+   "error_value": null,
+   "error_type": "none (reported as range 8-9 d)",
+   "n_fruit": 20,
+   "n_reps": 5,
+   "data_form": "text",
+   "location": "p.12 Section 3 Materials and Methods (plant material and ripening)",
+   "confidence": "low",
+   "notes": "Days given as range 8-9 (midpoint recorded). The same 4-5 / 8-9 / 12-14 d schedule is stated for Bacon, Fuerte and Hass together, so the Hass-specific ripe day may be a design schedule rather than an observed endpoint. Also: intermediate (firm, beginning to soften) at 4-5 d, overripe at 12-14 d. No firmness values reported."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included (1 low-confidence row)",
+ "notes": "Downloaded from MDPI (Plants 14:2856) to D:/hass_ripening_db_sources/BeiroValenzuela2025_C7/A_article.pdf (17 pp; 'file' reports 3 pages but pypdfium reads all). Sugar (C6/C7) study across four ripening stages for Bacon, Fuerte, Hass; fruit ripened at 22 +/- 2 C ambient RH without ethylene; ready-to-eat sampled at 8-9 d after harvest. No firmness data. Bacon and Fuerte excluded."
+}

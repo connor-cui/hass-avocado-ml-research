@@ -1,0 +1,10 @@
+{
+ "source_id": "ArancibiaGuerra2025_maturitySync",
+ "sections_read": [
+  "none (full text not obtained)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Open access (CC BY-NC-ND per Unpaywall) but every route showed a bot check: ScienceDirect (https://doi.org/10.1016/j.postharvbio.2025.113787) returned 403; the repository copy https://repositorio.uchile.cl/bitstream/handle/2250/213494/6.pdf?sequence=-1&isAllowed=y (landing https://repositorio.uchile.cl/handle/2250/213494) returned a 'Verificando acceso' robot challenge. Not bypassed. Needs manual download into D:/hass_ripening_db_sources/ArancibiaGuerra2025_maturitySync/."
+}

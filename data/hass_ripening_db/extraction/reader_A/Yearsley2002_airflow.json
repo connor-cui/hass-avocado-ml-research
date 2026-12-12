@@ -1,0 +1,287 @@
+{
+ "source_id": "Yearsley2002_airflow",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and Methods",
+  "Results (all sections)",
+  "Discussion/Conclusions",
+  "Table 1 (text)",
+  "Figures 2-3 (page image)"
+ ],
+ "ripening_times": [
+  {
+   "row_id": "Yearsley2002_airflow_A01",
+   "source_id": "Yearsley2002_airflow",
+   "group_label": "Bay of Plenty packhouse 18 Jan 2002, 4 orchards pooled, airflow 0.2 m/s during 4 wk at 5 C, then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, forced airflow 0.2 m/s (all same coolstore/RH)",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Most of the fruit reached the eating ripe stage within 3-6 days of shelf life'; Fig 2 'Accumulative number (%) of fruit at the ripe stage'; subjective firmness assessed on 0-100% scales of the AIC Avocado Assessment Manual (AIC, 2000)",
+   "endpoint_type": "cumulative % of fruit eating-ripe by day",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 0,
+     "pct": 0
+    },
+    {
+     "day": 1,
+     "pct": 0
+    },
+    {
+     "day": 2,
+     "pct": 0
+    },
+    {
+     "day": 3,
+     "pct": 1.1
+    },
+    {
+     "day": 4,
+     "pct": 79.7
+    },
+    {
+     "day": 5,
+     "pct": 92.6
+    },
+    {
+     "day": 6,
+     "pct": 100
+    }
+   ],
+   "days_counted_from": "transfer from 5 C to 20 C",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 20,
+   "n_reps": 5,
+   "data_form": "figure-digitised",
+   "location": "p.10, Figure 2",
+   "confidence": "medium",
+   "notes": "Fig 2 rendered 2.5x; y 0 and 100% ticks (3.49 px/%), x 0 and 6 d; +/-1%. Text check: day 4 ~81% for 0.2/0.5 and ~70% for 1.2/2.0 m/s (digitised means 82% / 70%). 'control' label assigned to the lowest airflow only for schema purposes; all arms are air storage differing in airflow (no true untreated arm). Mean fruit temperatures 5.03/4.90/4.85/4.80 C for 0.2/0.5/1.2/2.0 m/s."
+  },
+  {
+   "row_id": "Yearsley2002_airflow_A02",
+   "source_id": "Yearsley2002_airflow",
+   "group_label": "Bay of Plenty packhouse 18 Jan 2002, 4 orchards pooled, airflow 0.5 m/s during 4 wk at 5 C, then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, forced airflow 0.5 m/s (all same coolstore/RH)",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "airflow 0.5 m/s during storage",
+   "endpoint_definition": "'Most of the fruit reached the eating ripe stage within 3-6 days of shelf life'; Fig 2 'Accumulative number (%) of fruit at the ripe stage'; subjective firmness assessed on 0-100% scales of the AIC Avocado Assessment Manual (AIC, 2000)",
+   "endpoint_type": "cumulative % of fruit eating-ripe by day",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 0,
+     "pct": 0
+    },
+    {
+     "day": 1,
+     "pct": 0
+    },
+    {
+     "day": 2,
+     "pct": 0
+    },
+    {
+     "day": 3,
+     "pct": 0
+    },
+    {
+     "day": 4,
+     "pct": 84.2
+    },
+    {
+     "day": 5,
+     "pct": 86.8
+    },
+    {
+     "day": 6,
+     "pct": 100
+    }
+   ],
+   "days_counted_from": "transfer from 5 C to 20 C",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 20,
+   "n_reps": 5,
+   "data_form": "figure-digitised",
+   "location": "p.10, Figure 2",
+   "confidence": "medium",
+   "notes": "Fig 2 rendered 2.5x; y 0 and 100% ticks (3.49 px/%), x 0 and 6 d; +/-1%. Text check: day 4 ~81% for 0.2/0.5 and ~70% for 1.2/2.0 m/s (digitised means 82% / 70%). 'control' label assigned to the lowest airflow only for schema purposes; all arms are air storage differing in airflow (no true untreated arm). Mean fruit temperatures 5.03/4.90/4.85/4.80 C for 0.2/0.5/1.2/2.0 m/s."
+  },
+  {
+   "row_id": "Yearsley2002_airflow_A03",
+   "source_id": "Yearsley2002_airflow",
+   "group_label": "Bay of Plenty packhouse 18 Jan 2002, 4 orchards pooled, airflow 1.2 m/s during 4 wk at 5 C, then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, forced airflow 1.2 m/s (all same coolstore/RH)",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "airflow 1.2 m/s during storage",
+   "endpoint_definition": "'Most of the fruit reached the eating ripe stage within 3-6 days of shelf life'; Fig 2 'Accumulative number (%) of fruit at the ripe stage'; subjective firmness assessed on 0-100% scales of the AIC Avocado Assessment Manual (AIC, 2000)",
+   "endpoint_type": "cumulative % of fruit eating-ripe by day",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 0,
+     "pct": 0
+    },
+    {
+     "day": 1,
+     "pct": 0
+    },
+    {
+     "day": 2,
+     "pct": 0
+    },
+    {
+     "day": 3,
+     "pct": 0
+    },
+    {
+     "day": 4,
+     "pct": 64.8
+    },
+    {
+     "day": 5,
+     "pct": 75.9
+    },
+    {
+     "day": 6,
+     "pct": 100
+    }
+   ],
+   "days_counted_from": "transfer from 5 C to 20 C",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 20,
+   "n_reps": 5,
+   "data_form": "figure-digitised",
+   "location": "p.10, Figure 2",
+   "confidence": "medium",
+   "notes": "Fig 2 rendered 2.5x; y 0 and 100% ticks (3.49 px/%), x 0 and 6 d; +/-1%. Text check: day 4 ~81% for 0.2/0.5 and ~70% for 1.2/2.0 m/s (digitised means 82% / 70%). 'control' label assigned to the lowest airflow only for schema purposes; all arms are air storage differing in airflow (no true untreated arm). Mean fruit temperatures 5.03/4.90/4.85/4.80 C for 0.2/0.5/1.2/2.0 m/s."
+  },
+  {
+   "row_id": "Yearsley2002_airflow_A04",
+   "source_id": "Yearsley2002_airflow",
+   "group_label": "Bay of Plenty packhouse 18 Jan 2002, 4 orchards pooled, airflow 2.0 m/s during 4 wk at 5 C, then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, forced airflow 2.0 m/s (all same coolstore/RH)",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "airflow 2.0 m/s during storage",
+   "endpoint_definition": "'Most of the fruit reached the eating ripe stage within 3-6 days of shelf life'; Fig 2 'Accumulative number (%) of fruit at the ripe stage'; subjective firmness assessed on 0-100% scales of the AIC Avocado Assessment Manual (AIC, 2000)",
+   "endpoint_type": "cumulative % of fruit eating-ripe by day",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 0,
+     "pct": 0
+    },
+    {
+     "day": 1,
+     "pct": 0
+    },
+    {
+     "day": 2,
+     "pct": 0
+    },
+    {
+     "day": 3,
+     "pct": 0
+    },
+    {
+     "day": 4,
+     "pct": 75.4
+    },
+    {
+     "day": 5,
+     "pct": 77.4
+    },
+    {
+     "day": 6,
+     "pct": 100
+    }
+   ],
+   "days_counted_from": "transfer from 5 C to 20 C",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 20,
+   "n_reps": 5,
+   "data_form": "figure-digitised",
+   "location": "p.10, Figure 2",
+   "confidence": "medium",
+   "notes": "Fig 2 rendered 2.5x; y 0 and 100% ticks (3.49 px/%), x 0 and 6 d; +/-1%. Text check: day 4 ~81% for 0.2/0.5 and ~70% for 1.2/2.0 m/s (digitised means 82% / 70%). 'control' label assigned to the lowest airflow only for schema purposes; all arms are air storage differing in airflow (no true untreated arm). Mean fruit temperatures 5.03/4.90/4.85/4.80 C for 0.2/0.5/1.2/2.0 m/s."
+  },
+  {
+   "row_id": "Yearsley2002_airflow_A05",
+   "source_id": "Yearsley2002_airflow",
+   "group_label": "orchards O1 and O2 (pooled across airflows), 4 wk at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, forced airflow 0.2-2.0 m/s",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Most of the fruit reached the eating ripe stage within 3-6 days of shelf life'; Fig 2 'Accumulative number (%) of fruit at the ripe stage'; subjective firmness assessed on 0-100% scales of the AIC Avocado Assessment Manual (AIC, 2000)",
+   "endpoint_type": "cumulative % of fruit eating-ripe by day",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 63
+    }
+   ],
+   "days_counted_from": "transfer from 5 C to 20 C",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.4 Rates of ripening",
+   "confidence": "medium",
+   "notes": "'On day 4, approx. 63% of the fruit from O1 and O2 ... were at the ripe stage'; 'Most of the remaining fruit from these orchards then reached the ripe stage on day 6'."
+  },
+  {
+   "row_id": "Yearsley2002_airflow_A06",
+   "source_id": "Yearsley2002_airflow",
+   "group_label": "orchards O3 and O4 (pooled across airflows), 4 wk at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 28,
+   "storage_atmosphere": "air, forced airflow 0.2-2.0 m/s",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Most of the fruit reached the eating ripe stage within 3-6 days of shelf life'; Fig 2 'Accumulative number (%) of fruit at the ripe stage'; subjective firmness assessed on 0-100% scales of the AIC Avocado Assessment Manual (AIC, 2000)",
+   "endpoint_type": "cumulative % of fruit eating-ripe by day",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 88
+    }
+   ],
+   "days_counted_from": "transfer from 5 C to 20 C",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.4 Rates of ripening",
+   "confidence": "medium",
+   "notes": "'On day 4, approx. 88% of the fruit from O3 and O4 ... were at the ripe stage'; 'Most of the remaining fruit from these orchards then reached the ripe stage on day 6'."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included",
+ "notes": "NZAGA Annual Research Report 2:16 PDF (local Yearsley2002_airflow). Count 20-25 Hass from 4 Bay of Plenty orchards, packed 18 Jan 2002; 4 airflows (0.2, 0.5, 1.2, 2.0 m/s; abstract lists 0.8 instead of 0.5) for 4 wk at 5 C, then 20 C. Figure 3 (time to 50% ripe, 3.5-3.75 d, vs weight loss; 4 points on a fitted line, n=15) could not be matched to named groups (weight losses 2.35-2.60% do not match Table 1 airflow means 2.5/2.6/2.4/2.4 or orchard means) - not extracted. Firmness: only ranges of means reported (Anderson firmometer 1.87-2.00 mm after storage, 7.28-8.17 mm after 3 d at 20 C), no curves."
+}

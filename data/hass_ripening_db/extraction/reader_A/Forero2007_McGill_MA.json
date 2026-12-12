@@ -1,0 +1,36 @@
+{
+ "source_id": "Forero2007_McGill_MA",
+ "reader": "A",
+ "sections_read": [
+  "Abstract only (PHTNet record)"
+ ],
+ "ripening_times": [
+  {
+   "row_id": "Forero2007_McGill_MA_A01",
+   "source_id": "Forero2007_McGill_MA",
+   "group_label": "Hass, silicone-membrane MA storage (target 3% O2) 47 d at 7 C 90% RH, then 15 C in air (abstract only)",
+   "storage_T_C": 7,
+   "storage_days": 47,
+   "storage_atmosphere": "modified atmosphere via silicone membrane windows (target 3% O2), 90% RH",
+   "ripening_T_C": 15,
+   "ripening_RH": null,
+   "treatment": "modified atmosphere (silicone membrane system; membrane-area treatments, +/- sodium metabisulphite SO2 source)",
+   "endpoint_definition": "Abstract: 'Following this period avocados ripened normally in a course of 4-10 days at 15 C and regular atmosphere'",
+   "endpoint_type": "ripe (criterion not given in abstract)",
+   "days": 7,
+   "pct_ripe_by_day": null,
+   "days_counted_from": "removal from 47 d MA storage",
+   "error_value": null,
+   "error_type": "none (range 4-10 d across fruit/treatments)",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text (abstract)",
+   "location": "PHTNet abstract record mm302.pdf p.1",
+   "confidence": "low",
+   "notes": "Range 4-10 d, midpoint recorded. Treatments pooled in the abstract sentence; air-stored control outcome not given in abstract. Full thesis not read."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download (abstract-only row recorded)",
+ "notes": "Full text blocked by an Anubis bot check ('Making sure you're not a bot!') at both McGill repositories on 2026-12-11 (not bypassed): https://mcgill.scholaris.ca/handle/20.500.14905/116864 (doi 10.82308/35388) and https://escholarship.mcgill.ca/downloads/nz806286f. Only the 2-page PHTNet abstract record was obtained (https://www.phtnet.org/research/download/pdf/mm302.pdf, saved as A_thesis_phtnet.pdf). Abstract: Hass in silicone-membrane MA chambers vs air control at 7 C 90% RH; respiration at 7 and 15 C; MA fruit 'remained in an excellent condition for 47 days' then 'ripened normally in a course of 4-10 days at 15 C'. Part 2: vacuum-infiltrated 2,4-D, GA3, BAP delayed degreening/softening and 'the number of days to ripen' (values not in abstract). Download the thesis manually into D:/hass_ripening_db_sources/Forero2007_McGill_MA/ for full extraction (likely tables of days to ripen at 15 C for controls and hormone treatments)."
+}

@@ -1,0 +1,9 @@
+{
+ "source_id": "Matsui2026_MRI",
+ "reader": "A",
+ "sections_read": "none (full text not obtained)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "ScienceDirect returned HTTP 403 with a CAPTCHA / 'Are you a robot' bot check on 2026-12-11 (not bypassed). URL: https://www.sciencedirect.com/science/article/pii/S0925521426000062 (doi 10.1016/j.postharvbio.2026.114157). Not indexed in Europe PMC. Download manually into D:/hass_ripening_db_sources/Matsui2026_MRI/. No values recorded."
+}
