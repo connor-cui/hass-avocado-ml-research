@@ -39,6 +39,19 @@ RAW = os.path.join(ROOT, "results", "inventory", "raw")
 OUT = os.path.join(ROOT, "data", "micro-tom_screening.csv")
 UA = {"User-Agent": "research-inventory-script/1.0"}
 
+
+def _get(url: str, deadline: float = 120.0) -> bytes:
+    """Fetch url with a hard wall-clock deadline (2026-12-11 repair: a 4-hour run hung on one Europe PMC response
+    that trickled bytes, which the 60 s socket timeout does not catch). Reads in chunks; raises TimeoutError."""
+    t0 = time.monotonic()
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        buf = bytearray()
+        while chunk := r.read(65536):
+            buf += chunk
+            if time.monotonic() - t0 > deadline:
+                raise TimeoutError(url)
+    return bytes(buf)
+
 # Unicode hyphens (U+2010-U+2015, minus sign, soft hyphen, and their XML entities) are turned into "-" before
 # matching (correction 2026-12-10 after the independent check found "Micro‐Tom" missed).
 UHYPH = re.compile(r"[\u2010-\u2015\u2212\u00ad]|&#x?(?:2010|2011|2012|2013|2014|2015|2212|8208|8209|8210|8211|8212|8213|8722|xad|173);",
@@ -144,8 +157,7 @@ def pmcid_for(pmid: str) -> str:
     url = ("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:" + pmid +
            "%20AND%20SRC:MED&format=json&resultType=lite")
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-            res = __import__("json").load(r).get("resultList", {}).get("result", [])
+        res = __import__("json").loads(_get(url, 60)).get("resultList", {}).get("result", [])
         return next((x.get("pmcid", "") for x in res if x.get("pmcid")), "")
     except Exception:
         return ""
@@ -155,8 +167,7 @@ def flags_for(pmcid: str) -> dict | None:
     url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
     for k in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                txt = r.read().decode("utf-8", "replace")
+            txt = _get(url).decode("utf-8", "replace")
             break
         except Exception:
             if k == 3:
@@ -196,8 +207,8 @@ def main() -> None:
         else:
             r["route"] = "exclude_no_design"
         n += 1
-        if n % 50 == 0:
-            print(f"{n} records flagged", flush=True)
+        if n % 25 == 0:
+            print(f"{time.strftime('%H:%M:%S')} {n} records flagged", flush=True)
     for r in recs:                                     # starting-inventory rows always go to the design screen
         if r["start_id"]:
             r["route"] = "design_screen"

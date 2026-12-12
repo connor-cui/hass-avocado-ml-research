@@ -51,8 +51,14 @@ def fetch(url: str) -> dict:
     for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA} if isinstance(UA, str) else UA)
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r)
+            # 2026-12-11 repair: hard wall-clock deadline (a trickling response can outlive the socket timeout)
+            t0, buf = time.monotonic(), bytearray()
+            with urllib.request.urlopen(req, timeout=30) as r:
+                while chunk := r.read(65536):
+                    buf += chunk
+                    if time.monotonic() - t0 > 90:
+                        raise TimeoutError(url)
+            return json.loads(bytes(buf))
         except Exception:
             time.sleep(3)
     FETCH_FAILED.append(url)
