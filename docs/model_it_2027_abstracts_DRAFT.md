@@ -200,7 +200,7 @@ corrected over-claims, which this version applies:
 - The 10-vs-22 °C thesis result is left out. The audit says it is not evidence about the temperature response (one
   thesis, a colour export limit, different harvest batches).
 - The packer closing line is replaced.
-Audit A is still running. Words: 301. The title stays.
+Audit A is still running. Words: 298. The title stays.
 
 Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond calibration data. We
 asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius temperature rates
@@ -210,14 +210,14 @@ five times more accurate than ignoring temperature (log-ratio error in days to r
 % lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
 27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
 0.451), although it won at only four of six (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at five
-of six. After cold storage the model failed: assuming no storage effect was more accurate on matched groups (0.100
-against 0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with
-errors backwards at 0 to 2 °C and too strong from 8 °C (post hoc). A one-parameter storage rule fitted on those 13
-sources was then scored once on two sealed storage data sets (five lots): its error (0.151) was lower than the frozen
-model's (0.172) and than no storage effect (0.204), but with five lots neither difference was robust (frozen verdict:
-not passed). Post hoc, in all four lots of one blind data set every storage treatment ripened sooner than unstored
-fruit, while the model predicted slower ripening after 1 to 3 °C storage. Storage history, plausibly through chilling-
-accelerated ripening, is the next target for mechanistic shelf-life prediction.
+of six. After cold storage it failed: assuming no storage effect was more accurate on matched groups (0.100 against
+0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with errors
+backwards at 0 to 2 °C and too strong from 8 °C (post hoc). A one-parameter storage rule fitted on those 13 sources
+was then scored once on two sealed data sets (five lots): its error (0.151) was lower than the frozen model's (0.172)
+and than no storage effect (0.204), but with five lots neither difference was robust (frozen verdict: not passed).
+Post hoc, in all four lots of one blind data set every storage treatment ripened sooner than unstored fruit, while the
+model predicted slower ripening after 1 to 3 °C storage. Storage history, plausibly chilling-accelerated ripening, is
+the next target for mechanistic shelf-life prediction.
 
 ## A. Ailsa Craig
 
