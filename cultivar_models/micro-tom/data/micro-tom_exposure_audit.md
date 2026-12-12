@@ -135,3 +135,14 @@ outcome. Its screener contact, listed openly:
 The main session saw only the subagent's report: design facts and the axis-label text. Under protocol draft section 4
 (screener contact), no main-session exposure class changes. The screener-strict sensitivity adds C301 (Meijo); that
 affects no primary test count, because Meijo is secondary.
+
+## Addendum 2026-12-12 (e): screener contact in design-screen batches 13-14 and the second cultivar recheck
+
+- Batch 13 (33 records, all excluded): a section-title match printed one Results subsection of C502 (a VIGS study;
+  colour and H2S). It contained no ethylene content. Nothing was recorded. C502 has no claim-page series.
+- Batch 14 (15 records: 3 unclear, 12 excluded): no Results section was read. The abstracts of C538, C540, C541 and
+  C543 contained outcome sentences, met while checking the cultivar. Nothing was recorded. C541 and C543 are not
+  Micro-Tom (cv. Neang Pich).
+- The main session saw only the screeners' design rows and final reports, so no main-session exposure class changes.
+- The cultivar recheck of C539, C540 and C547 (`cultivar_check_2`) runs under the same rule as the batch 9-12
+  recheck. Its result-text count is added when it reports.
