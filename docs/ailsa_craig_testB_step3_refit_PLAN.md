@@ -1,6 +1,7 @@
 # Test B, step 3: 6-lab refits, frozen fits and pre-registered quantities (PLAN, not run)
 
-AI-written (Claude), 2026-12-12. **Status: plan only. Nothing here has been run.** It implements step 3 of
+AI-written (Claude), 2026-12-12. **Status: approved 2026-12-12 with the independent critique's fixes; every [OPEN] point below is resolved in the
+deviations log row "Test-B step 3 (6-lab refit) resolutions" (commit 8e3c19c), and this file now follows it.** It implements step 3 of
 `docs/ailsa_craig_testB_protocol_FROZEN_20261212.md` (sections 2, 3, 4, 7, 8) as amended by
 `docs/ailsa_craig_testB_AMENDMENT1_20261212.md` (A3, A5). The fits also produce test C's registered
 temperature-ratio prediction, so every setting below is copied from the frozen code. Where the frozen text does not
@@ -64,7 +65,7 @@ The worker count does not change results: starts are seeded and results are sort
 | 5 | Naive | warm baseline; cold descriptive | inline | warm: mean of the first 2 points (linear scale); cold: training mean of log(y + 0.1) |
 | 6 | Functional mean curve (flat ends) | descriptive, cold | `baseline_funcmean.build_functional(train, "flat")` | |
 | 7 | Kernel mean curve h = 2 d | descriptive, cold | `baseline_meancurve.build_curve` | |
-| 8 | Aligned mean curve h = 2 d | descriptive, cold | `baseline_aligned.build_aligned`, `tp_hat` | **[OPEN]** the frozen text names no stage rule. Plan: `nostage`, to match the comparator |
+| 8 | Aligned mean curve h = 2 d | descriptive, cold | `baseline_aligned.build_aligned`, `tp_hat` | stage rule `v1`, its development rule (resolution 9) |
 | 9 | Template, hand-set prior | descriptive, labelled "exposed to test A" | `fit_template`, `templ_cold`, `templ_warm(sd_mult=1)` | |
 | 10 | Like-for-like pair | secondary, descriptive | 1c with `groups["all"]` for every series, vs model 2 | same fits as 1 and 2; nothing extra is fitted |
 
@@ -174,10 +175,9 @@ and saves the other value beside it. Saved in `margin_D.json` with the source fi
 analysis uses d_j - D, which has the same SD).
 
 ### 3.5 Test-C inputs (section 4)
-`jar_noise_sd.json`: the "6-lab development residual SD on the log scale, the same for both models". **[OPEN]** The
-text does not name which residual. Plan: the 6-lab Gwanpua full-fit `sigma` (fit_ac's log residual SD on training).
-A LOLO residual would include lab-level offsets, which are not jar noise. The 6-lab SITAR in-sample `s` is saved
-beside as a sensitivity. Also saved: `bootbank/` (section 4), `testc_provisional/`, and seeds.
+`jar_noise_sd.json`: the "6-lab development residual SD on the log scale, the same for both models". **Resolved
+(resolution 6): headline = the 6-lab SITAR-type in-sample residual `s`** (smaller and model-neutral), the same for both
+models. The 6-lab Gwanpua full-fit `sigma` (it includes model misfit) is the sensitivity; stage B is run with both. Also saved: `bootbank/` (section 4), `testc_provisional/`, and seeds.
 
 ### 3.6 Freeze record
 `testB_step3.py freeze` writes `results/ailsa_craig_testB_step3/MANIFEST.json`. It holds the SHA-256 (LF-normalised)
@@ -197,7 +197,8 @@ the registered interval. Step 3 runs stage B with a provisional schedule only as
 1. Labs L = the 6 clusters (sorted). With `rng = default_rng(20261212)`, draw 2,000 multisets of 6 labs with
    replacement. Store them sorted, in draw order, in `bootbank/draws.csv`.
 2. Find the distinct multisets. At most C(11, 6) = 462 exist; about 384 appear in 2,000 draws (checked by simulation:
-   374-397). Each distinct multiset k is refitted once with seeds fixed by k. That is the same distribution as a refit
+   374-397). Each distinct multiset is refitted once; k = its order of first appearance in `draws.csv` (resolution
+   10), and its seeds are fixed by k. That is the same distribution as a refit
    per draw, and it makes each refit reproducible.
 3. Bootstrap sample: as in `evaluate_ac._boot_fit`, a lab drawn twice becomes two distinct labs (`lab#0`, `lab#1`;
    ids get `#k`). Stage lookups use the base id. The lab-weighted design is rebuilt on the bootstrap labs.
@@ -209,6 +210,8 @@ the registered interval. Step 3 runs stage B with a provisional schedule only as
 5. SITAR refit: `fit_sitar_rule` (df 5, rule 2r) on the bootstrap sample. Save theta, knots, tall, b_i, b_bar (no
    stage, lab-weighted) and `starts_agree`.
 6. One JSON file per multiset (`bootbank/gw_<k>.json`, `sitar_<k>.json`), written atomically, so a crash resumes.
+   Each file saves its multiset, its series ids, labs and temperatures, `AC_DEV_SET` and the data-file SHA-256;
+   stage B refuses to run if `AC_DEV_SET` or the data hash differ (resolution 10).
 
 **Stage B: simulation (`testB_step3.py testc --schedule <json> --jars J`)**
 Inputs: the reading schedule per temperature (explicit times in days from harvest, daily plus every 12 h near the
@@ -222,14 +225,13 @@ noise seed 20261213.
 2. For draw i = 1..2,000 with multiset k(i), each model and each cell: jar values
    `Y_j = max(exp(z + eps_j) - 0.1, 0)`, with `eps_j ~ N(0, sd^2)` iid over jars j = 1..J and readings. The same eps
    draws are used for both models (common random numbers).
-3. Jar-mean curve `ybar = mean_j Y_j` (arithmetic, linear scale; **[OPEN]** the text does not name the scale, and the
-   addendum must apply the same rule to the observed data). Peak index = first arg-max; `t_peak = sched_T[idx]`;
+3. Jar-mean curve `ybar = mean_j Y_j` (arithmetic, linear scale; resolution 7; the addendum applies the same rule to
+   the observed data). Peak index = first arg-max; `t_peak = sched_T[idx]`;
    censored if idx is the last reading (kept at that day, A3).
-4. `ratio_i = t_peak(15 C) / t_peak(25 C)` per stage. **[OPEN]** If the 25 C peak falls at a reading at t = 0, the
-   ratio is undefined. Plan: drop such draws and report their share. The addendum should state the same rule for the
-   observed ratio.
-5. Interval = 5th to 95th percentile of the 2,000 ratios (`np.quantile`, linear interpolation). Report per stage and
-   model: interval, median, share censored at 15 C and at 25 C, share undefined, and whether the Gwanpua and SITAR
+4. `ratio_i = t_peak(15 C) / t_peak(25 C)` per stage. **All 2,000 draws are kept (resolution 8).** If the 25 C peak
+   is at the first reading, ratio = +inf (the same rule for the observed ratio); other censoring as in A3.
+5. Interval = 5th to 95th percentile of the 2,000 ratios (linear interpolation between order statistics, as `np.quantile`; +inf if the upper order statistic used is +inf). Report per stage and
+   model: interval, median, share censored at 15 C and at 25 C, share +inf, and whether the Gwanpua and SITAR
    intervals overlap (share any value). Without discretisation, SITAR's ratio is exactly 2.0 by construction (A3).
 6. Checks: the SITAR ratio with sd = 0 and a fine schedule equals 2.0; a curve whose peak is the last reading is
    censored. Report `ref_kind` at 15 C across the bank, because a missing take-off threshold at 15 C changes the
@@ -261,7 +263,7 @@ Full 100-start multistarts per draw would cost about 50x more, which is not feas
 3. **New `scripts/ailsa_craig/run_testB_step3_<date>.sh`**, the wrapper in section 6.
 4. **New `tests/test_ailsa_craig_testB_step3.py`**: existing sets unchanged; the b6 set has 13 series, 6 labs and
    22 C for the test-A series; the SITAR rule triggers a 12-start rerun on a forced disagreement; the test-C simulator
-   gives SITAR ratio 2.0 with no noise, plus censoring, the undefined-ratio rule and the percentile; the D recomputation
+   gives SITAR ratio 2.0 with no noise, plus censoring, the +inf rule and the percentile with infinite values; the D recomputation
    equals 0.463749. Run with the 43 existing Ailsa Craig tests before any fit.
 
 No change to `evaluate_ac.py`, `simulate_ac.py`, `baseline_*.py` or `score_testA.py`. `stage5_cv.py` is not used,
@@ -309,9 +311,18 @@ Before running, one independent review of the driver against this plan (code giv
    no warm d (1, 3.2).
 6. D uses the saved 0.463749, which includes CAN09's 3-point series; the >= 4-point variant is reported beside (3.3).
 7. SD of d: ddof = 1 headline (3.2).
-8. Which "6-lab development residual SD" is the jar noise: Gwanpua full-fit sigma, with SITAR s as a sensitivity (3.5).
-9. Jar-mean scale (linear) and the undefined ratio when the 25 C peak is at t = 0 (section 4).
+8. Jar noise: SITAR-type 6-lab residual s (headline), Gwanpua full-fit sigma as sensitivity (3.5).
+9. Jar-mean scale (linear); a 25 C peak at the first reading gives ratio +inf, all draws kept (section 4).
 10. Bootstrap refits cached per distinct lab multiset, using the frozen `_boot_fit` start budget (section 4).
-11. Aligned mean curve stage rule: no stage (descriptive only) (section 1).
+11. Aligned mean curve stage rule: v1 (descriptive only) (section 1).
 12. The "every 12 h near the peak" schedule must be explicit times in the addendum, the same for both models. SITAR
     no-stage necessarily predicts the same ratio interval for both stages.
+
+## 8. Resolutions (2026-12-12)
+
+All [OPEN] points were resolved before any refit, in `docs/ailsa_craig_deviations_log.md`, row "Test-B step 3
+(6-lab refit) resolutions" (8e3c19c): 22 C primary with grid scoring of held-out test-A clusters and 19/25 C
+sensitivity; BTI one lab; early-harvest series out; registry edit = clarification; D = 0.046375; jar noise = SITAR
+s (Gwanpua sigma sensitivity); linear jar mean; all 2,000 draws kept, +inf for a first-reading 25 C peak; aligned
+curve v1; seed 1000+k with k = order of first appearance; bootstrap files carry ids, labs, temperatures, and the
+test-C step checks AC_DEV_SET and the data hash. Points 5 (warm eligibility) and 7 (ddof = 1) stand as planned.
