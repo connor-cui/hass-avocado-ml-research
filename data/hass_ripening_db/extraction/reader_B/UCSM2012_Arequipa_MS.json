@@ -1,0 +1,14 @@
+{
+ "source_id": "UCSM2012_Arequipa_MS",
+ "sections_read": [
+  "Indice (ToC)",
+  "Resumen",
+  "3.12 Evaluaciones (methods)",
+  "Results 4.1-4.3 by keyword scan",
+  "Anexos 03-06"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Local PDF D:/hass_ripening_db_sources/UCSM2012_materiaseca/src.pdf (97 pp, digital text). Design: Hass fruit (San Camilo, La Joya, Arequipa, Peru, 2012) with high/low dry matter x with/without harvest bruising, held 25 d in a cold tunnel simulating sea transport, evaluated weekly (27 Sep, 4, 11, 18 Oct 2012). Measured: weight loss, DM, oil, and ordinal scores (general appearance, physiological disorders, mechanical damage, skin colour on Munsell-type scale). No firmness measurement, no ripening temperature and no days to eating-ripe are reported; the 22.7 C value in the batch row comes from the literature review (p.41 citing another study), not this experiment. Annex headings say 'desde el almacenamiento en frio hasta la madurez para el consumo' [from cold storage to eating ripeness] but the tables only hold 4 weekly ordinal scores."
+}

@@ -85,3 +85,30 @@
 # Reader A log (wave1_batch4) - index
 
 - wave1_batch4 sources: Uarrota2022_firmnessModel, Olivares2024_delayedCA, Woolf2003_LTconditioning, EricksonYamashita1964_temperature, Sibeko2024_ripeningT, Daiuto2012_RBPA, BarrientosPriego2016_RCSH_Ca, CeraCandelilla_UNAM, Machipyane2017_UL_MSc - all 9 done (JSON saved; all obtained).
+- [w2b3] Dixon2003_fruitage: included; 28 rows (Table 1: time to ripen at 20 C after 0-42 d at 4 C, 4 harvests DM 24.2-33.2%), read from page images (garbled text layer); no firmness curves. Local PDF.
+
+# Reader A log (wave2_batch1)
+- [w2b1] EricksonKikuta1964_humidity: included; 2 eating-ripe rows (18 C, no storage, picked 17 July: high RH ripe day 18, low RH day 15, text) + 20 Fig. 2 pressure points (g, digitised, calibrated 0/600 g, 0/27 d). Local PDF CAS1964_humidity.
+- [w2b1] Mathaba2016_1MCPcolour: included; 28 groups (Tables 1-5, 5.5 C 28 d then 21 C; 1-MCP x mid/late; region x harvest x slope/canopy): 28 fully-ripe-day rows (4 from text, 24 inferred from table termination) + 28 % ripe-by-day rows + 102 firmness points (unit not stated). Source has duplicated rows between Table 4 and 5 (noted).
+
+# Reader A log (wave2_batch2)
+
+- [w2b2] OsunaGarcia2005_RFM_1MCP: included; 8 ripening rows (control/1-MCP x ambient 22 C / 6 d at 6 C: eating-ripe 10 N at 9 d ambient and 6 d after cold for controls (text); 1-MCP arms censored/author estimate; 4 %-black-by-day rows from Fig 1) and 18 firmness points (Fig 3, N, Shimpo 10 mm). Local Redalyc PDF.
+- [w2b3] Kruger2012_soilmoisture: included; 62 % ripe-by-day rows (Figure 3 table, 2011 post-storage hold-back profiles, 31 applications x control/SmartFresh, 30 d at 5 C then room temperature (T not stated)); Figures 1/5/6 not digitised. Local PDF.
+- [w2b3] Kruger2011_WAC7_holdback: included; 14 rows (Tables 1-4: M-DTR with F-DTR/L-DTR/M-STD, 3 packinghouses 2008-2010, direct vs 30 d at 5 C, control vs 1-MCP; room-temperature ripening, T not stated); profiles not digitised. Local PDF.
+- [w2b2] Glowacz2018_UKexport: included; 24 days-to-ripe rows (Fig 1 printed bar labels, 8 Tzaneen orchards x early/mid/late 2017, 28 d at unstated export T then ~18 C; 3.4-5.4 d); no firmness curves. Local SAAGA PDF.
+- [w2b1] UCSM2012_Arequipa_MS: no usable data; 25 d at 6 C shipment simulation with weekly appearance/damage/colour scores only; no ripening T, firmness or days to ripe (22.7 C was from the literature review). Local PDF UCSM2012_materiaseca.
+- [w2b1] UVG2024_recubrimientos: included (firmness only); Cuadro 23 firmness (g, FT327 3/16 in) for control + 3 coatings at days 1,22-34 (21 d at 5-10 C then shelf ~26 C from logger Fig. 15), 32 points; no days-to-ripe. Pilot 1 (chamber failure) not used. Local PDF UVG_a170dd16.
+- [w2b3] Lemmer2003_SmartFresh: included; 44 rows (Fig 4 digitised: counts 12/18 x 7 dates x control/SF at 18 C after 28 d at 4.5-5.5 C; Table 1 control/SF/CA count 12; Tables 2-3 ad hoc SF timing); Fig 13 skipped (ambiguous legend). Local PDF.
+- [w2b2] Kruger2021_CO2: included; 78 ripening rows: 51 per-day %-ripe distributions (Tables 1-3, three 2020 trials x 17 RA/BA/CO2 arms, 30 d at 5 C then 20 C, n=30), 25 first-fruit-ripe days (Table 4 incl. 2019 trial and means), 2 Day-1 CO2 trial distributions digitised from Fig 1 (0 vs 8% CO2, 2 d at 5 C); no firmness. Tables read from page images. Local SAAGA PDF.
+- [w2b1] Olivares2022_seq1MCP: included; 12 days-to-RTE rows at 20 C after 35 d at 5 C (Fig. 1B digitised, LDM/HDM x control + 4 1-MCP timings; plus text control values 3 d LDM / 4 d HDM which conflict with bars ~2.8 d) + 10 end-of-storage firmness points (Fig. 1A, low). PDF from MDPI.
+- [w2b1] Burdon2024_NSC: included; 3 days-to-eating-ripe rows at 20 C, unstored (Table 1: H1 12.8, H2 11.8, H3 13.9 d, SE; assumed unstored group) + 3 at-harvest firmness points; stored-fruit ripening time not reported. PDF from MDPI.
+- [w2b2] Lemmer2002_1MCP: included (low conf); 8 days-to-ready-to-eat rows from 3D bar Fig 1 (Hass 2000 trial: 0/225/500/1000 ppb 1-MCP applied at 5 or 10 C, then 6 C 25 d [caption says 30], room temperature unstated; controls ~4.5-5.2 d); no firmness. Local SAAGA PDF.
+- [w2b3] AV03005_harvesttemp: included (low value); full report found at Hort Innovation media URL (batch URL 404); 2 low-confidence rows (2007 Melbourne: 6 d market-floor ripening after 29 d cool chain); 2004/2005 trials give no days to ripe.
+- [w2b1] ChoqueQuispe2022_coating: included (firmness only); Fig. 9a digitised, Hass control + 2 coatings, days 0-20 at 20 C unstored (kgf/cm2, n=3), 33 points; early values capped at 23 (instrument max); no days-to-ripe. PDF from MDPI.
+- [w2b1] Munhuweyi2020_nonchemical: no usable data; review article, no original Hass measurements (cites Mathaba SAAGA 1-MCP work, extracted separately). PDF from MDPI.
+- [w2b3] Russo_EnergAgric_643: included (firmness only); 30 firmness points (Tabela 2, 5 MAP treatments x 0-25 d at 10 C, gf cm-2, Stevens LFRA); no softening, no ripening endpoint. Local PDF.
+- [w2b3] Russo2012_UNESP_thesis: included (firmness only); 30 firmness points (Tabela 6, identical to Russo_EnergAgric_643); no ripening endpoint. Local PDF.
+- [w2b2] Mathaba2017_colour: included; 47 firmness points (14 curves: Fig 1 harvest x 1-MCP, Figs 2-3 slope x girdling x harvest; 28 d at 5.5 C then 21 C; unit not stated) and 14 low-confidence 'last plotted day' ripening rows (no ripe criterion). Local SAAGA PDF.
+- [w2b1] WolteringPaillart2019_WUR1924: included (firmness only); Aweta curves after ~3 wk CA shipment: Fig. 2 (18/20/22 C protocol, 12 pts), Fig. 6 Ref batch 18/22 C (14 pts, low), Fig. 10 orchards 1-2 x 18/22 C x ethylene 0/100 ppm (48 pts), Table 2 (8 pts, T not stated); no days-to-RTE. PDF from edepot.wur.nl/503785.
+- [w2b3] Vieites2014_RBF_MAP: included (firmness only); 30 firmness points (Tabela 4, identical to Russo 2012/2013); no ripening endpoint. PDF downloaded from SciELO.

@@ -1,0 +1,3284 @@
+{
+ "source_id": "Kruger2021_CO2",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Materials and Methods",
+  "Results and Discussion",
+  "Tables 1-4 (page images)",
+  "Figure 1 caption"
+ ],
+ "ripening_times": [
+  {
+   "row_id": "Kruger2021_CO2_A001",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 10
+    },
+    {
+     "day": 3,
+     "pct": 20
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A002",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T2: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T2: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A003",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 10
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 27
+    },
+    {
+     "day": 8,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A004",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T4: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T4: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 23
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 23
+    },
+    {
+     "day": 6,
+     "pct": 10
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A005",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T5: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T5: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 10
+    },
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 13
+    },
+    {
+     "day": 5,
+     "pct": 27
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A006",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 23
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 13
+    },
+    {
+     "day": 10,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A007",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T7: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T7: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 10
+    },
+    {
+     "day": 10,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A008",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T8: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T8: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 13
+    },
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 23
+    },
+    {
+     "day": 7,
+     "pct": 10
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A009",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T9: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T9: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 13
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A010",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T10: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T10: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 20
+    },
+    {
+     "day": 10,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A011",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 20
+    },
+    {
+     "day": 9,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A012",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T12: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T12: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 23
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A013",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T13: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T13: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A014",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T14: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T14: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 27
+    },
+    {
+     "day": 9,
+     "pct": 20
+    },
+    {
+     "day": 10,
+     "pct": 13
+    },
+    {
+     "day": 11,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A015",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 10
+    },
+    {
+     "day": 7,
+     "pct": 23
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 13
+    },
+    {
+     "day": 10,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A016",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T16: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T16: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 27
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A017",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 1, mid-season Hass; T17: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T17: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 13
+    },
+    {
+     "day": 5,
+     "pct": 23
+    },
+    {
+     "day": 6,
+     "pct": 23
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.85, Table 1",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A018",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 7
+    },
+    {
+     "day": 3,
+     "pct": 13
+    },
+    {
+     "day": 4,
+     "pct": 30
+    },
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A019",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T2: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T2: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 27
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A020",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 26
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 23
+    },
+    {
+     "day": 8,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A021",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T4: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T4: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 13
+    },
+    {
+     "day": 3,
+     "pct": 13
+    },
+    {
+     "day": 4,
+     "pct": 7
+    },
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A022",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T5: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T5: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 17
+    },
+    {
+     "day": 3,
+     "pct": 13
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A023",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 10
+    },
+    {
+     "day": 10,
+     "pct": 17
+    },
+    {
+     "day": 11,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A024",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T7: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T7: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 13
+    },
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 10
+    },
+    {
+     "day": 9,
+     "pct": 17
+    },
+    {
+     "day": 10,
+     "pct": 3
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A025",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T8: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T8: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 10
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 23
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A026",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T9: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T9: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 17
+    },
+    {
+     "day": 3,
+     "pct": 13
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A027",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T10: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T10: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 3
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 23
+    },
+    {
+     "day": 10,
+     "pct": 17
+    },
+    {
+     "day": 11,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A028",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 23
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 10
+    },
+    {
+     "day": 9,
+     "pct": 20
+    },
+    {
+     "day": 10,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A029",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T12: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T12: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 7
+    },
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 23
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A030",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T13: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T13: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 23
+    },
+    {
+     "day": 3,
+     "pct": 20
+    },
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 10
+    },
+    {
+     "day": 6,
+     "pct": 10
+    },
+    {
+     "day": 7,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A031",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T14: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T14: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 7,
+     "pct": 10
+    },
+    {
+     "day": 8,
+     "pct": 20
+    },
+    {
+     "day": 9,
+     "pct": 17
+    },
+    {
+     "day": 10,
+     "pct": 17
+    },
+    {
+     "day": 11,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 84%. Row sums to only 84%: remaining fruit presumably ripened after day 11 (table ends at day 11)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A032",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 23
+    },
+    {
+     "day": 9,
+     "pct": 13
+    },
+    {
+     "day": 10,
+     "pct": 13
+    },
+    {
+     "day": 11,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 96%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A033",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T16: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T16: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 7
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 10
+    },
+    {
+     "day": 10,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A034",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 2, mid-season Hass; T17: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T17: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 7
+    },
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 7
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 10
+    },
+    {
+     "day": 9,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.86, Table 2",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A035",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 10
+    },
+    {
+     "day": 3,
+     "pct": 20
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A036",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T2: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T2: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 7
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 10
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 17
+    },
+    {
+     "day": 10,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A037",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 23
+    },
+    {
+     "day": 9,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A038",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T4: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T4: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A039",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T5: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T5: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 17
+    },
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 23
+    },
+    {
+     "day": 5,
+     "pct": 10
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A040",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 3
+    },
+    {
+     "day": 9,
+     "pct": 13
+    },
+    {
+     "day": 10,
+     "pct": 13
+    },
+    {
+     "day": 11,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 99%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A041",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T7: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T7: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 13
+    },
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 10
+    },
+    {
+     "day": 9,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A042",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T8: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T8: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 13
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 23
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A043",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T9: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T9: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 13
+    },
+    {
+     "day": 3,
+     "pct": 10
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 10
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A044",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T10: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T10: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 6,
+     "pct": 10
+    },
+    {
+     "day": 7,
+     "pct": 23
+    },
+    {
+     "day": 8,
+     "pct": 20
+    },
+    {
+     "day": 9,
+     "pct": 17
+    },
+    {
+     "day": 10,
+     "pct": 13
+    },
+    {
+     "day": 11,
+     "pct": 17
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A045",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 10
+    },
+    {
+     "day": 8,
+     "pct": 20
+    },
+    {
+     "day": 9,
+     "pct": 13
+    },
+    {
+     "day": 10,
+     "pct": 17
+    },
+    {
+     "day": 11,
+     "pct": 3
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A046",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T12: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T12: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 10
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 20
+    },
+    {
+     "day": 10,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A047",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T13: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T13: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 10
+    },
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 20
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 10
+    },
+    {
+     "day": 8,
+     "pct": 13
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A048",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T14: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T14: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 20
+    },
+    {
+     "day": 9,
+     "pct": 17
+    },
+    {
+     "day": 10,
+     "pct": 23
+    },
+    {
+     "day": 11,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A049",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 6,
+     "pct": 20
+    },
+    {
+     "day": 7,
+     "pct": 17
+    },
+    {
+     "day": 8,
+     "pct": 13
+    },
+    {
+     "day": 9,
+     "pct": 20
+    },
+    {
+     "day": 10,
+     "pct": 10
+    },
+    {
+     "day": 11,
+     "pct": 20
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 100%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A050",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T16: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 8 d; BA (passive, sealed container) 18 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T16: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 8 d and sealed balanced atmosphere (BA) 18 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 4,
+     "pct": 7
+    },
+    {
+     "day": 5,
+     "pct": 20
+    },
+    {
+     "day": 6,
+     "pct": 17
+    },
+    {
+     "day": 7,
+     "pct": 13
+    },
+    {
+     "day": 8,
+     "pct": 17
+    },
+    {
+     "day": 9,
+     "pct": 17
+    },
+    {
+     "day": 10,
+     "pct": 10
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A051",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "2020 trial 3, mid-season Hass; T17: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 12 d; BA (passive, sealed container) 14 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T17: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 12 d and sealed balanced atmosphere (BA) 14 d to day 30",
+   "endpoint_definition": "'the fruits were ripened at 20 C and the ripening period of each fruit recorded'; table heading 'Ripe fruits per day (%)'; 'ready-to-eat stage' (ripeness criterion not defined)",
+   "endpoint_type": "% of fruit reaching ready-to-eat on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 2,
+     "pct": 10
+    },
+    {
+     "day": 3,
+     "pct": 17
+    },
+    {
+     "day": 4,
+     "pct": 17
+    },
+    {
+     "day": 5,
+     "pct": 17
+    },
+    {
+     "day": 6,
+     "pct": 13
+    },
+    {
+     "day": 7,
+     "pct": 20
+    },
+    {
+     "day": 8,
+     "pct": 7
+    }
+   ],
+   "days_counted_from": "removal from 5 C storage (start of 20 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 3",
+   "confidence": "high",
+   "notes": "Per-day % of 30 fruit (values in steps of ~3.3%); row sums to 101%."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A052",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2019; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 2,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Trial 1 of 2019 is a separate 2019 trial (Kruger et al. 2020, SAAGA Yb 43) reported only here; its 2019 storage design assumed same as 2020 trials ('similar goals'). 2020 values duplicate the first non-empty day in Tables 1-3."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A053",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2020; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 2,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A054",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 2 of 2020; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 2,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A055",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 3 of 2020; T1: RA all the way (control); 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 2,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A056",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Mean of 4 trials; T1: RA all the way (control)",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "air (RA) 30 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Mean day no that first fruit ripened*' (*Student's t-test; p<0.05)",
+   "endpoint_type": "other (mean day first fruit reached ready-to-eat)",
+   "days": 2.0,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none (letters only)",
+   "n_fruit": 30,
+   "n_reps": 4,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Summary of the four rows above; not independent."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A057",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2019; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 3,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Trial 1 of 2019 is a separate 2019 trial (Kruger et al. 2020, SAAGA Yb 43) reported only here; its 2019 storage design assumed same as 2020 trials ('similar goals'). 2020 values duplicate the first non-empty day in Tables 1-3."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A058",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2020; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 3,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A059",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 2 of 2020; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 3,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A060",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 3 of 2020; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 4,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A061",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Mean of 4 trials; T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 RA; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T3: RA days 1-2; RA in truck days 3-4 without CO2 build-up ('Leaky truck + BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Mean day no that first fruit ripened*' (*Student's t-test; p<0.05)",
+   "endpoint_type": "other (mean day first fruit reached ready-to-eat)",
+   "days": 3.25,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none (letters only)",
+   "n_fruit": 30,
+   "n_reps": 4,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Summary of the four rows above; not independent."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A062",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2019; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Trial 1 of 2019 is a separate 2019 trial (Kruger et al. 2020, SAAGA Yb 43) reported only here; its 2019 storage design assumed same as 2020 trials ('similar goals'). 2020 values duplicate the first non-empty day in Tables 1-3."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A063",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2020; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A064",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 2 of 2020; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A065",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 3 of 2020; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A066",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Mean of 4 trials; T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 passive CO2 build-up; RA 0 d; BA (passive, sealed container) 26 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T6: RA days 1-2; passive CO2 build-up in airtight truck days 3-4 ('Airtight truck + BA'; T6 = 'Door to door BA'); then RA 0 d and sealed balanced atmosphere (BA) 26 d to day 30",
+   "endpoint_definition": "'Mean day no that first fruit ripened*' (*Student's t-test; p<0.05)",
+   "endpoint_type": "other (mean day first fruit reached ready-to-eat)",
+   "days": 5.0,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none (letters only)",
+   "n_fruit": 30,
+   "n_reps": 4,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Summary of the four rows above; not independent."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A067",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2019; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 4,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Trial 1 of 2019 is a separate 2019 trial (Kruger et al. 2020, SAAGA Yb 43) reported only here; its 2019 storage design assumed same as 2020 trials ('similar goals'). 2020 values duplicate the first non-empty day in Tables 1-3."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A068",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2020; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 4,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A069",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 2 of 2020; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A070",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 3 of 2020; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A071",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Mean of 4 trials; T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 4% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T11: RA days 1-2; 4% CO2 added at start of days 3-4 ('Truck 4% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Mean day no that first fruit ripened*' (*Student's t-test; p<0.05)",
+   "endpoint_type": "other (mean day first fruit reached ready-to-eat)",
+   "days": 4.5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none (letters only)",
+   "n_fruit": 30,
+   "n_reps": 4,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Summary of the four rows above; not independent."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A072",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2019; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Trial 1 of 2019 is a separate 2019 trial (Kruger et al. 2020, SAAGA Yb 43) reported only here; its 2019 storage design assumed same as 2020 trials ('similar goals'). 2020 values duplicate the first non-empty day in Tables 1-3."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A073",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 1 of 2020; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A074",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 2 of 2020; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 6,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A075",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Trial 3 of 2020; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30; 30 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Day number on which the first fruit of five treatments ... reached the ready-to-eat stage' (Table 4)",
+   "endpoint_type": "other (day first fruit of 30 reached ready-to-eat)",
+   "days": 6,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Duplicates first non-empty day of the corresponding row in Tables 1-3 (consistent)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A076",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Mean of 4 trials; T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "storage_T_C": 5,
+   "storage_days": 30,
+   "storage_atmosphere": "RA d1-2; d3-4 8% CO2 added; RA 4 d; BA (passive, sealed container) 22 d",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "T15: RA days 1-2; 8% CO2 added at start of days 3-4 ('Truck 8% CO2+BA'); then RA 4 d and sealed balanced atmosphere (BA) 22 d to day 30",
+   "endpoint_definition": "'Mean day no that first fruit ripened*' (*Student's t-test; p<0.05)",
+   "endpoint_type": "other (mean day first fruit reached ready-to-eat)",
+   "days": 5.5,
+   "days_counted_from": "removal from 5 C storage",
+   "error_value": null,
+   "error_type": "none (letters only)",
+   "n_fruit": 30,
+   "n_reps": 4,
+   "data_form": "table",
+   "location": "p.89, Table 4",
+   "confidence": "high",
+   "notes": "Summary of the four rows above; not independent."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A077",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Day-1 CO2 trial, late-season Hass, 0% CO2 (control); 2 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 2,
+   "storage_atmosphere": "slightly ventilated 25 L drum (air for control)",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "Figure 1 'Percentages of fruit that ripened per day'; y-axis 'Ripe fruit (%)' (criterion not defined)",
+   "endpoint_type": "% of fruit ripening on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 0
+    },
+    {
+     "day": 4,
+     "pct": 12.2
+    },
+    {
+     "day": 5,
+     "pct": 12.2
+    },
+    {
+     "day": 6,
+     "pct": 16.6
+    },
+    {
+     "day": 7,
+     "pct": 16.6
+    },
+    {
+     "day": 8,
+     "pct": 12.2
+    },
+    {
+     "day": 9,
+     "pct": 12.2
+    },
+    {
+     "day": 10,
+     "pct": 7.7
+    },
+    {
+     "day": 11,
+     "pct": 10.5
+    },
+    {
+     "day": 12,
+     "pct": 1.1
+    }
+   ],
+   "days_counted_from": "unclear ('Day no'; probably start of ripening at 20 C after the 2 d at 5 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "figure-digitised",
+   "location": "p.90 (PDF p.8), Figure 1",
+   "confidence": "medium",
+   "notes": "Fig 1 rendered 2.5x; y calibrated 0 and 25% gridlines (17.0 px/%), x 0 and 14 d (47.9 px/d); +/-0.5%. Blue day-4 marker not visible separately; assumed hidden under the red day-4 marker (12.2%) because the blue series otherwise sums to 89%; with it the sum is 101%. Day-3 blue zero likewise hidden under red. Only 0% vs 8% shown (2/4/6% arms not reported)."
+  },
+  {
+   "row_id": "Kruger2021_CO2_A078",
+   "source_id": "Kruger2021_CO2",
+   "group_label": "Day-1 CO2 trial, late-season Hass, 8% CO2 for 2 d at 5 C; 2 d at 5 C then 20 C",
+   "storage_T_C": 5,
+   "storage_days": 2,
+   "storage_atmosphere": "slightly ventilated 25 L drum (air for control)",
+   "ripening_T_C": 20,
+   "ripening_RH": null,
+   "treatment": "8% CO2 (dry ice) in slightly ventilated drum, 2 d at 5 C directly after packing",
+   "endpoint_definition": "Figure 1 'Percentages of fruit that ripened per day'; y-axis 'Ripe fruit (%)' (criterion not defined)",
+   "endpoint_type": "% of fruit ripening on each day (per-day distribution, not cumulative)",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct": 0
+    },
+    {
+     "day": 4,
+     "pct": 12.2
+    },
+    {
+     "day": 5,
+     "pct": 16.6
+    },
+    {
+     "day": 6,
+     "pct": 21.1
+    },
+    {
+     "day": 7,
+     "pct": 20.0
+    },
+    {
+     "day": 8,
+     "pct": 14.4
+    },
+    {
+     "day": 9,
+     "pct": 10.0
+    },
+    {
+     "day": 10,
+     "pct": 5.5
+    },
+    {
+     "day": 11,
+     "pct": 0
+    },
+    {
+     "day": 12,
+     "pct": 0
+    }
+   ],
+   "days_counted_from": "unclear ('Day no'; probably start of ripening at 20 C after the 2 d at 5 C)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": 30,
+   "n_reps": null,
+   "data_form": "figure-digitised",
+   "location": "p.90 (PDF p.8), Figure 1",
+   "confidence": "medium",
+   "notes": "Fig 1 rendered 2.5x; y calibrated 0 and 25% gridlines (17.0 px/%), x 0 and 14 d (47.9 px/d); +/-0.5%. Sum 99.8%. Only 0% vs 8% shown (2/4/6% arms not reported)."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included",
+ "notes": "SAAGA Yearbook 44:84 PDF (local SAAGA2021_p84). Three 2020 export-simulation trials (fruit from different producers, mid- to late-season; harvest dates and DM not given), 17 treatments x 30 fruit in slightly ventilated 25 L drums, 5 C for 30 d then 20 C. Ripening criterion for 'ready-to-eat' not stated. Tables 1-3 read from page images (text layer columns unreliable); each per-day row checked against Table 4 first-fruit days (all 15 consistent). Separate Day-1 CO2 trial (0-8% CO2 for 2 d at 5 C right after packing, late-season, then 20 C) shown only as Figure 1 for 8% vs 0% control; both series digitised (last two rows). Abstract improvements (63%, 150%) refer to first-fruit-day delays. No firmness data."
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "UCSM2012_Arequipa_MS",
+ "sections_read": [
+  "full text layer searched (97 pp.)",
+  "3.8 Tratamientos, materials and methods pp.39-42 and 3.12 Evaluaciones pp.51-53",
+  "Discussion 5.1-5.2 pp.69-70",
+  "Anexos 03-06"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Local PDF UCSM2012_materiaseca/src.pdf (text layer good). Design: Hass from San Camilo (La Joya, Arequipa), 2012; 4 treatments (virada/high DM ~28.8% vs verde brillante/low DM ~23.3%, x mechanical damage yes/no), 16 boxes x 14 fruit; cooled to 6 C and held 22-25 d at 6 C simulating sea shipment; weekly evaluations (4: 27 Sep? to 18 Oct 2012) of weight loss, appearance, physiological disorders, mechanical-damage score and Munsell skin colour 'desde el almacenamiento en frio hasta la madurez para el consumo' [from cold storage to eating ripeness]. No ripening temperature after storage, no firmness measurement and no days-to-ripe are reported; the 22.7 C value in the screen comes from the literature review (p.~25, citing another study). Reason: no ripening endpoint or firmness time course at a known ripening temperature."
+}
