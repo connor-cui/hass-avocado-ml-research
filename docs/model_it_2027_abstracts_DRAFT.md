@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v3 bodies, by whitespace): A 296, H 299, E 293, D 297; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v3 bodies, by whitespace): A 297, H 299, E 293, D 297; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
