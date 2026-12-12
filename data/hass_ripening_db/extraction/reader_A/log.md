@@ -148,3 +148,6 @@
 - [w2b3] Ishimado2023_Japan_1MCP: no usable data: conference abstract only (ISSAAS 2023 p.241, AGRIS record); cultivar not named; reports only a ~7 d 1-MCP delay at 20 C after ~30 d CA transit, with no absolute days.
 - [w2b2] Undurraga2007_WAC6: not obtained: needs manual download (WAC VI proceedings PDF not found on avocadosource; probed wac6/es/Extenso/4b-100..200; related Canessa thesis noted, not substituted).
 - [w2b2] UES_termicos_ElSalvador: not obtained: needs manual download (repositorio.ues.edu.sv Anubis bot check, not bypassed; candidate bitstream URLs recorded in JSON).
+- [w2b2] Liu1999_carbohydrateII: not obtained: needs manual download (ASHS 403 to automated requests; https://journals.ashs.org/jashs/view/journals/jashs/124/6/article-p676.pdf).
+- [w2b2] wave2_batch2 index: all 21 sources have a JSON (16 included/partial, 3 duplicates flagged within, 3 not obtained: Liu1999, Undurraga2007, UES).
+- [w2b5] Eaks1966_ethylene_CAS50: included; 6 rows at 20 C no storage (early-season control 10 d, late-season control 6 d, 24-h/12-h ethylene arms, Fig-1 12-fruit range 12-19 d); Figs 1-2 missing from local PDF.

@@ -1,0 +1,285 @@
+{
+ "source_id": "Dixon2004_PEbags",
+ "sections_read": "Full article NZAGA ARR 4:54-60 (text + rendered PDF pp.3-4, 6-7: Tables 1-2, Figs 1, 3)",
+ "ripening_times": [
+  {
+   "row_id": "Dixon2004_PEbags_A01",
+   "group_label": "Control: stored in trays, ripened in trays",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH",
+   "treatment": null,
+   "days": 4.7,
+   "error_value": null,
+   "error_type": "none (Tukey letters: all 'a', n.s.)",
+   "data_form": "table",
+   "location": "p.57 (PDF p.4), Table 2",
+   "confidence": "high",
+   "dry_matter_pct": 29.1,
+   "notes": "Days = average number of days at 19.5 C after removal from coolstorage until ripe. Single orchard Bay of Plenty, harvest 19 Dec 2003, DM 29.1 +/- 2.5% (SD)."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A02",
+   "group_label": "Stored in trays, ripened in perforated PE bags",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH",
+   "treatment": "perforated 25 um polyethylene bag (high humidity) during ripening only",
+   "days": 4.9,
+   "error_value": null,
+   "error_type": "none (Tukey letters: all 'a', n.s.)",
+   "data_form": "table",
+   "location": "p.57 (PDF p.4), Table 2",
+   "confidence": "high",
+   "dry_matter_pct": 29.1,
+   "notes": "Days = average number of days at 19.5 C after removal from coolstorage until ripe. Single orchard Bay of Plenty, harvest 19 Dec 2003, DM 29.1 +/- 2.5% (SD)."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A03",
+   "group_label": "Stored in perforated PE bags, ripened in trays",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH (inside perforated PE bag)",
+   "treatment": "perforated 25 um polyethylene bag (high humidity) during storage only",
+   "days": 5.0,
+   "error_value": null,
+   "error_type": "none (Tukey letters: all 'a', n.s.)",
+   "data_form": "table",
+   "location": "p.57 (PDF p.4), Table 2",
+   "confidence": "high",
+   "dry_matter_pct": 29.1,
+   "notes": "Days = average number of days at 19.5 C after removal from coolstorage until ripe. Single orchard Bay of Plenty, harvest 19 Dec 2003, DM 29.1 +/- 2.5% (SD)."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A04",
+   "group_label": "Stored and ripened in perforated PE bags",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH (inside perforated PE bag)",
+   "treatment": "perforated 25 um polyethylene bag (high humidity) during storage and ripening",
+   "days": 5.2,
+   "error_value": null,
+   "error_type": "none (Tukey letters: all 'a', n.s.)",
+   "data_form": "table",
+   "location": "p.57 (PDF p.4), Table 2",
+   "confidence": "high",
+   "dry_matter_pct": 29.1,
+   "notes": "Days = average number of days at 19.5 C after removal from coolstorage until ripe. Single orchard Bay of Plenty, harvest 19 Dec 2003, DM 29.1 +/- 2.5% (SD)."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A05",
+   "group_label": "Control: stored in trays, ripened in trays - cumulative % ripe",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH",
+   "treatment": null,
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct_ripe": 0
+    },
+    {
+     "day": 4,
+     "pct_ripe": 40
+    },
+    {
+     "day": 5,
+     "pct_ripe": 89
+    },
+    {
+     "day": 6,
+     "pct_ripe": 100
+    },
+    {
+     "day": 7,
+     "pct_ripe": 100
+    }
+   ],
+   "error_value": null,
+   "error_type": "none",
+   "data_form": "figure-digitised",
+   "location": "p.57 (PDF p.4), Figure 1",
+   "confidence": "low",
+   "notes": "Digitised from 1.6x render. Calibration: y 0% at px 731, 100% at px 483 (2.48 px/%); x day 0 at px 394, day 7 at px 681 (41 px/d). Markers overlap heavily at days 5-7; values +/- ~5%. Days 0-2 all 0%."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A06",
+   "group_label": "Stored in trays, ripened in perforated PE bags - cumulative % ripe",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH",
+   "treatment": "perforated 25 um polyethylene bag (high humidity) during ripening only",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct_ripe": 1
+    },
+    {
+     "day": 4,
+     "pct_ripe": 28
+    },
+    {
+     "day": 5,
+     "pct_ripe": 80
+    },
+    {
+     "day": 6,
+     "pct_ripe": 97
+    },
+    {
+     "day": 7,
+     "pct_ripe": 100
+    }
+   ],
+   "error_value": null,
+   "error_type": "none",
+   "data_form": "figure-digitised",
+   "location": "p.57 (PDF p.4), Figure 1",
+   "confidence": "low",
+   "notes": "Digitised from 1.6x render. Calibration: y 0% at px 731, 100% at px 483 (2.48 px/%); x day 0 at px 394, day 7 at px 681 (41 px/d). Markers overlap heavily at days 5-7; values +/- ~5%. Days 0-2 all 0%."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A07",
+   "group_label": "Stored in perforated PE bags, ripened in trays - cumulative % ripe",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH (inside perforated PE bag)",
+   "treatment": "perforated 25 um polyethylene bag (high humidity) during storage only",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct_ripe": 1
+    },
+    {
+     "day": 4,
+     "pct_ripe": 30
+    },
+    {
+     "day": 5,
+     "pct_ripe": 73
+    },
+    {
+     "day": 6,
+     "pct_ripe": 100
+    },
+    {
+     "day": 7,
+     "pct_ripe": 100
+    }
+   ],
+   "error_value": null,
+   "error_type": "none",
+   "data_form": "figure-digitised",
+   "location": "p.57 (PDF p.4), Figure 1",
+   "confidence": "low",
+   "notes": "Digitised from 1.6x render. Calibration: y 0% at px 731, 100% at px 483 (2.48 px/%); x day 0 at px 394, day 7 at px 681 (41 px/d). Markers overlap heavily at days 5-7; values +/- ~5%. Days 0-2 all 0%."
+  },
+  {
+   "row_id": "Dixon2004_PEbags_A08",
+   "group_label": "Stored and ripened in perforated PE bags - cumulative % ripe",
+   "source_id": "Dixon2004_PEbags",
+   "storage_T_C": 4,
+   "storage_days": 28,
+   "ripening_T_C": 19.5,
+   "ripening_RH": "60%",
+   "endpoint_definition": "Once the fruit had reached eating ripeness as assessed by hand squeeze, equivalent to a firmness reading of at least 85 using a firmometer with a 300 gram weight",
+   "endpoint_type": "eating-ripe (hand squeeze ~ firmometer >= 85, 300 g)",
+   "days_counted_from": "removal from storage",
+   "n_fruit": 100,
+   "n_reps": "5 trays x 20 fruit (tray means, RCBD)",
+   "storage_atmosphere": "air, commercial cool store 4 +/- 0.5 C, 85% RH (inside perforated PE bag)",
+   "treatment": "perforated 25 um polyethylene bag (high humidity) during storage and ripening",
+   "days": null,
+   "pct_ripe_by_day": [
+    {
+     "day": 3,
+     "pct_ripe": 1
+    },
+    {
+     "day": 4,
+     "pct_ripe": 17
+    },
+    {
+     "day": 5,
+     "pct_ripe": 70
+    },
+    {
+     "day": 6,
+     "pct_ripe": 92
+    },
+    {
+     "day": 7,
+     "pct_ripe": 100
+    }
+   ],
+   "error_value": null,
+   "error_type": "none",
+   "data_form": "figure-digitised",
+   "location": "p.57 (PDF p.4), Figure 1",
+   "confidence": "low",
+   "notes": "Digitised from 1.6x render. Calibration: y 0% at px 731, 100% at px 483 (2.48 px/%); x day 0 at px 394, day 7 at px 681 (41 px/d). Markers overlap heavily at days 5-7; values +/- ~5%. Days 0-2 all 0%."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included",
+ "notes": "One orchard, 400 fruit harvested 19 Dec 2003, 28 d at 4 C 85% RH, ripened 19.5 C 60% RH. Bags perforated (18 x 6 mm holes) to minimise MA; treatment = humidity. Days to ripen not significantly different. No firmness time course (daily hand squeeze only). 'Storage atmosphere' for control = air in trays."
+}
