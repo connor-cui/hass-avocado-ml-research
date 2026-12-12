@@ -325,9 +325,9 @@ def main() -> None:
                 by_key[o["key"]] = o
     # Cultivar-only recheck (batches 9-12 unclear rows and lab-habit exclusions), rule fixed before its output was seen:
     # confirmed Micro-Tom -> kept; confirmed other cultivar -> excluded; still unverified -> listed apart, not counted.
-    cc_path = os.path.join(DS, "cultivar_check_output.csv")
+    # 2026-12-12: every recheck file is read (cultivar_check_output.csv for batches 9-12, cultivar_check_2 for 13-14).
     unverified = []
-    if os.path.exists(cc_path):
+    for cc_path in sorted(glob.glob(os.path.join(DS, "cultivar_check*_output.csv"))):
         with open(cc_path, encoding="utf-8-sig") as f:
             for c in csv.DictReader(f):
                 o = by_key[c["key"]]

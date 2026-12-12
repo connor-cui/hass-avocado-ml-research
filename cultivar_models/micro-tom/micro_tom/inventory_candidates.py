@@ -70,7 +70,7 @@ def new_candidates(dry: bool) -> None:
         b += 1
 
 
-def cultivar_check(batches: list[str]) -> None:
+def cultivar_check(batches: list[str], name: str = "cultivar_check") -> None:
     inp, out = {}, []
     for b in batches:
         with open(os.path.join(DS, f"batch_{b}_input.csv"), encoding="utf-8") as f:
@@ -80,7 +80,7 @@ def cultivar_check(batches: list[str]) -> None:
     sel = [r for r in out if r["include"] == "unclear"
            or ("likely" in (r["exclude_reason"] + r["notes"]).lower() and "not micro" in r["exclude_reason"].lower())]
     fields = ["key", "doi", "title", "authors", "journal", "year", "screen_include", "screen_reason"]
-    with open(os.path.join(DS, "cultivar_check_input.csv"), "w", encoding="utf-8", newline="") as f:
+    with open(os.path.join(DS, f"{name}_input.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
         for r in sel:
@@ -88,13 +88,15 @@ def cultivar_check(batches: list[str]) -> None:
             w.writerow({"key": r["key"], "doi": i["doi"], "title": i["title"], "authors": i["authors"],
                         "journal": i["journal"], "year": i["year"], "screen_include": r["include"],
                         "screen_reason": r["exclude_reason"]})
-    print(f"cultivar_check_input.csv: {len(sel)} rows")
+    print(f"{name}_input.csv: {len(sel)} rows")
 
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     a = sys.argv[1:]
     if a and a[0] == "--cultivar-check":
-        cultivar_check(a[1:])
+        # --name=<stem> writes <stem>_input.csv (2026-12-12: the batch 13-14 recheck is cultivar_check_2)
+        nm = next((x.split("=", 1)[1] for x in a if x.startswith("--name=")), "cultivar_check")
+        cultivar_check([x for x in a[1:] if not x.startswith("--name=")], nm)
     else:
         new_candidates("--dry-run" in a)
