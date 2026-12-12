@@ -1,0 +1,8 @@
+{
+ "source_id": "AV10019_bruising",
+ "sections_read": "Hort Innovation final report AV10019 (eRA eprint 2738, 203 pp.): Summary/keywords, Methods ch.2 (text layer), keyword search of whole text layer for days-to-ripe / ripening time / softening rate; appendix slides (ripening manual contents)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data",
+ "notes": "Bruising/skin-spotting project (Joyce, Mazhar, Hofman; Gatton/UQ). Fruit were ripened (often ethephon/Ethrel dip, 20 C, 85% RH) to set hand-firmness stages and then impacted and held 48 h at various temperatures for bruise expression; firmness used as a sorting covariate (AFM, SIQFT, Anderson firmometer), not followed as a time course to ripeness. No days-to-ripe values found in the text layer; the 'Time to reach required ripeness' hit is a table-of-contents line in an appended ripener-manual slide deck (guideline, not measured data). Figures were not all rendered (203 pp.; text-layer search only), so a small firmness-vs-time figure could have been missed."
+}

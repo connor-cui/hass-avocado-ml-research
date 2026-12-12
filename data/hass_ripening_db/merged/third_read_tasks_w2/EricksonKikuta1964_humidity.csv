@@ -1,0 +1,7 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"ripening_times","(None, 0.0, 18.0, 'control')","Hass picked 17 July (California), high RH (>90%, humidified aerated jars), 18 C",""
+"ripening_times","(None, 0.0, 18.0, 'treated')","","humidified aerated jars, >90% RH (high RH), at 18 C"
+"firmness_curves","(None, 0.0, 18.0, 'control')","Hass picked 17 July, high RH (>90%), 18 C",""
+"firmness_curves","(None, 0.0, 18.0, 'control')","Hass picked 17 July, low RH (~60%), 18 C",""
+"firmness_curves","(None, 0.0, 18.0, 'control')","","open shelf ~60% RH (low RH)"
+"firmness_curves","(None, 0.0, 18.0, 'treated')","","humidified jars >90% RH (high RH)"

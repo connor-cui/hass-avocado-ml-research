@@ -1,0 +1,5 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"firmness_curves","(None, 0.0, 10.0, 'control')","T1 control: open BOPS tray, no extra packaging",""
+"firmness_curves","(None, 0.0, 10.0, 'treated')","T2: passive MAP (BOPS tray in micro-perforated 41 um LDPE bag)",""
+"firmness_curves","(None, 0.0, 10.0, 'treated')","T3: MAP + 1 small cinnamaldehyde pad (~49.7 ug CA/g fruit)",""
+"firmness_curves","(None, 0.0, 10.0, 'treated')","T4: MAP + 2 large cinnamaldehyde pads (~198.9 ug CA/g fruit)",""

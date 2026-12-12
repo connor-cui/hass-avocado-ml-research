@@ -1,0 +1,6 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"ripening_times","(None, 0.0, 20.0, 'control')","Salvador Escalante (Mich.), Hass 23.4% DM, control (0 mg/l), 20 C (no storage)",""
+"ripening_times","(None, 0.0, 20.0, 'treated')","Salvador Escalante (Mich.), Hass 23.4% DM, ethephon 500 mg/l, 20 C (no storage)",""
+"ripening_times","(None, 0.0, 20.0, 'treated')","Salvador Escalante (Mich.), Hass 23.4% DM, ethephon 1000 mg/l, 20 C (no storage)",""
+"firmness_curves","(None, 0.0, 20.0, 'control')","control (0 mg/l), 20 C",""
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Hass, ethephon 1000 mg/L dip 5 min, held at 20 C (no cold storage)"

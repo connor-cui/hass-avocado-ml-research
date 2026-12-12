@@ -1,0 +1,5 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Low humidity during inhibition phase"
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Low humidity during pre-climacteric phase"
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Low humidity during climacteric phase"
+"firmness_curves","(None, 0.0, 20.0, 'treated')","","Low humidity during post-climacteric phase"

@@ -1,0 +1,4 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"firmness_curves","(None, 0.0, None, 'treated')","","fruit on branches without leaves"
+"firmness_curves","(None, 0.0, None, 'treated')","","fruit on whole branches"
+"firmness_curves","(None, 0.0, None, 'treated')","","fruit on half branches"

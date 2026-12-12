@@ -1,0 +1,5 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"ripening_times","(5.0, 28.0, 20.0, 'control')","","stored ripe, mean over H1-H3 harvests"
+"firmness_curves","(None, 0.0, 20.0, 'control')","Te Puke NZ 'Hass' (same 3 trees), H1 early harvest 10 Oct, DM 28.9%, unstored, 20 C",""
+"firmness_curves","(None, 0.0, 20.0, 'control')","Te Puke NZ 'Hass' (same 3 trees), H2 mid harvest 9 Nov, DM 30.6%, unstored, 20 C",""
+"firmness_curves","(None, 0.0, 20.0, 'control')","Te Puke NZ 'Hass' (same 3 trees), H3 late harvest 11 Jan, DM 36.9%, unstored, 20 C",""

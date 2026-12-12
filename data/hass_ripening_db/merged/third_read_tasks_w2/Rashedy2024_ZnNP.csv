@@ -1,0 +1,7 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"firmness_curves","(None, 0.0, 7.0, 'treated')","","Chitosan (Ch)"
+"firmness_curves","(None, 0.0, 7.0, 'treated')","","Arabic gum (AG)"
+"firmness_curves","(None, 0.0, 7.0, 'treated')","","AG/Ch"
+"firmness_curves","(None, 0.0, 7.0, 'treated')","","AG/Ch + 2% ZnO-NPs"
+"firmness_curves","(None, 0.0, 7.0, 'treated')","","AG/Ch + 4% ZnO-NPs"
+"firmness_curves","(None, 0.0, 7.0, 'treated')","","AG/Ch + 8% ZnO-NPs"

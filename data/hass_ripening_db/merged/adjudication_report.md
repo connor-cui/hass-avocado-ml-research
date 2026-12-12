@@ -32,6 +32,6 @@
 | Xavier2024_deepLearning | ripening_times | 6 | 0 | 0 | 6 | 0 | 0 | 0 |
 | Xavier2024_photodataset | ripening_times | 9 | 0 | 0 | 9 | 0 | 0 | 0 |
 
-**ripening_times:** 647 rows total; 640 primary (two or three independent reads agree or median of three), from 39 sources.
+**ripening_times:** 955 rows total; 948 primary (two or three independent reads agree or median of three), from 70 sources.
 
-**firmness_curves:** 1123 rows total; 912 primary (two or three independent reads agree or median of three), from 23 sources.
+**firmness_curves:** 2138 rows total; 1927 primary (two or three independent reads agree or median of three), from 66 sources.

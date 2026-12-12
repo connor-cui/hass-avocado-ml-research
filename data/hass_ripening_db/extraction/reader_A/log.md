@@ -186,3 +186,20 @@
 - [w2b6] wave2_batch6 index: all 17 sources have a JSON (11 included, 3 no usable data: Escobar2021, LemmerKruger2015, Ogawa2026; 1 duplicate: Ndirangu = Langat2022; 2 not obtained: Burdon2017 (ASHS 403), RodriguezP2025 (T&F 403)).
 - [w2b5] wave2_batch5 done: 16/16 JSON saved (11 included [3 with ripening times only, 7 firmness-only, 1 both], 3 no usable data, 2 not obtained).
 - [w2b5] correction to the summary line above: 10 included (4 ripening times only: Eaks1966, HerreraGonzalez2017, Rodriguez2023, Fuentealba2016; 1 both: UNAM_0040643; 5 firmness-only: Lemmer2009, TochihuitlMartinon2018, CenobioGalindo2019, ObandoParedes2015_biofilm, Kassim2013), 4 no usable data (Vorster1988, Bower2005, Lallu2005, Madera2023), 2 not obtained (Meyer2017, Alvarez2015).
+- [w2b4] Ngubane2024_coatings: included; 9 firmness curves (3 maturities x control/CMC+8%MLE/CMC+16%MLE; whole-fruit compression N; d0-28 at 5.5 C then d35 after 7 d at ~23 C), Table 1. No days-to-ripe. Frontiers PDF.
+- [w2b4] Rashedy2024_ZnNP: included; control firmness curve only (continuous 7 C for 75 d; kg/cm3 as printed; text + Fig 3B digitised). No ripening endpoint; coated arms not digitised.
+- [w2b4] Hernandez2016_heterogeneity: not obtained: needs manual download (doi.org Anubis bot check; CORE https://core.ac.uk/download/288915273.pdf 403; UNAB https://repositorio.unab.cl/items/b751835c-be76-4fe4-8811-57635cdaf55f Cloudflare). Likely a review.
+- [w2b4] MeladoHerreros2021_ripeningIndex: no usable data; warehouse ripeness-class snapshot (Vis-NIR/FF/DMC), no time scale. Zenodo 18606915.
+- [w2b4] Thorp1997_mineralSurvey: not obtained: needs manual download (T&F 403 https://www.tandfonline.com/doi/pdf/10.1080/01140671.1997.9514014).
+- [w2b4] Johnston1998_coating: not obtained: needs manual download (T&F 403 https://www.tandfonline.com/doi/pdf/10.1080/01140671.1998.9514051).
+- [w2b4] Fuenmayor2025_MAP: included; 4 firmness curves (gf, ranges only; midpoints) at constant 10 C for 42 d, Table 5. PDF from INM Colombia repository (ScienceDirect 403).
+- [w2b4] Lemmer2005_ripeprotocols: included; 29 rows: Trial 1 Table 1a (21 d at 6/7/8 C x control/CA/SmartFresh x wax; ripening 20 C per Methods vs 18 C in Fig 1 caption - flagged), 6 daily %-ripe series (Fig 1, low conf.), Trial 2 Table 2 (28 d 5 C x 3 arms x 3 ripening protocols). Page range resolved 14-17 (avocadosource TOC).
+- [w2b4] Canessa_PUCV_thesis: included; 30 rows (2 maturities x 20/25/30 d at 7 C x 5 temperature-break arms); days to 50% ripe (<1 kg) are one value per trial; ripening at uncontrolled ambient T (null). avocadosource CanessaPietro0000.pdf.
+- [w2b4] Vo2020_Massey_coldshock: not obtained: needs manual download (mro.massey.ac.nz refused/timeout; bitstream https://mro.massey.ac.nz/server/api/core/bitstreams/48a9cdaf-9cf4-4d43-bbf2-df349a070b47/content).
+- [w2b4] Lallu2004_waterloss: included; 5 days-to-ripen rows at 20 C, no storage (Table 3: control 12.3 d) + control firmness by ripening phase (Table 2, days derived from phase durations).
+- [w2b4] Dixon2004_PEbags: included; 4 days-to-ripen rows (28 d 4 C, 19.5 C; Table 2: control 4.7 d) + 4 cumulative %-ripe series (Fig 1, low conf.).
+- [w2b4] BenjumeaOrozco2024_AgronColomb: included; 2 firmness curves (36 h vs 72 h phosphine exposure, pooled over 0-800 ppm) during continuous 7 C storage, Fig 1 digitised. No days-to-ripe.
+- [w2b4] UL2022_sucrose_calcium: included; Chuene 2022 MSc (ULSpace); 6 %-eating-soft-by-day series + 27 densimeter firmness points (N) after 28 d at 5.5 C; ripening T inconsistent (21/25/room) -> null. A wrong ULSpace bitstream (Ledwaba 2025) saved separately, not extracted.
+- [w2b4] Lurie1995_WAC3_heat: included; 4 Hass firmness curves (lb) at 20 C after 6 wk at 2 C (control + 3 heat pre-treatments), Fig 1a digitised from avocadosource HTML image.
+- [w2b4] AV10019_bruising: no usable data; bruising report, firmness only as a covariate, no ripening time course (text-layer search of 203 pp.).
+- [w2b4] wave2_batch4 done: 16/16 JSON saved (10 included, 2 no usable data, 4 not obtained).

@@ -1,0 +1,8 @@
+"table","conditions_storageT_storageDays_ripeningT_treatmentClass","label_reader_A","label_reader_B"
+"ripening_times","(None, 0.0, None, 'control')","Peruvian Hass, soft firmness batch (80 fruit), supply-chain simulation",""
+"ripening_times","(None, 0.0, None, 'control')","Peruvian Hass, medium firmness batch (80 fruit), supply-chain simulation",""
+"ripening_times","(None, 0.0, None, 'control')","Peruvian Hass, ref (unsorted) firmness batch (80 fruit), supply-chain simulation",""
+"firmness_curves","(None, 0.0, None, 'control')","Peruvian Hass, soft firmness batch (80 fruit), supply-chain simulation",""
+"firmness_curves","(None, 0.0, None, 'control')","Peruvian Hass, medium firmness batch (80 fruit), supply-chain simulation",""
+"firmness_curves","(None, 0.0, None, 'control')","Peruvian Hass, ref (unsorted) firmness batch (80 fruit), supply-chain simulation",""
+"firmness_curves","(None, 0.0, None, 'control')","Peruvian Hass, hard firmness batch (80 fruit), supply-chain simulation",""
