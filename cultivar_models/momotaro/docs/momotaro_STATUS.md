@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-11.
+GitHub. Last update: 2026-12-12.
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -11,6 +11,36 @@ GitHub. Last update: 2026-12-11.
 - **Instructions:** `docs/cultivar_session_brief.md` v3 (repository root, SHA-256 in `momotaro_protocol_hashes.md`)
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
+
+## STOPPED HERE (2026-12-12, paused at the student's request)
+
+Nothing is running. Everything below is committed and pushed on `claude/momotaro-054e9b`.
+Fit gate still closed: no fit on Momotaro data until Micro-Tom freezes or stops at go/no-go **and** the student confirms.
+
+**Where the work stands (all synthetic):** timing random effect built and evaluated (report 5e-5h); per-series
+maturity random effect built (`Spec.f0_re_sd`); Laplace-corrected profile option built (`profile_interval(...,
+laplace_re=True)`); deep research done (`reports/Momotaro random effect fixes.md`); two independent critiques done and
+acted on (deviations log 12-12 rows); tau = 0.3 (band 0.2/0.5), never lowered.
+
+**Interrupted job:** structure study `evaluation/eval_time_re.py struct` (timing-only `re30`, maturity-only `mf05`,
+both `both`; under scale 0.1 / 1-day lag / f0 offset 0.3, plus `both` with no perturbation). 46 of 80 fits saved in
+`results/evaluation/time_re_recovery.jsonl` (4-5 of 8 per cell); the scoreboard flags these cells INCOMPLETE. Its
+selection rule is fixed in the deviations log (12-11 maturity row) and must not change.
+
+**Resume, in order:**
+1. Restart the struct batch (resumable; skips saved rows; run alone, memory is tight; about 8-12 h, maturity fits
+   take up to 100 min each), from `cultivar_models/momotaro`:
+   `C:/Users/cslha/AppData/Local/Python/pythoncore-3.12-64/python.exe -I evaluation/eval_time_re.py struct 5`
+   Commit partial rows every few hours.
+2. When done: `python -I evaluation/eval_time_re.py summary` and `python -I evaluation/scoreboard.py`; apply the
+   pre-written selection rule; write report section 5i (paired with the earlier frozen/re10 rows on reps 0-7; report
+   prior-free errors and median interval scores too); commit.
+3. Calibration study (research report rec.): bootstrap-calibrated profile cut-off and the `laplace_re` profile for the
+   chosen structure at Ea 59 and 90; add a batch to `eval_time_re.py`, log its design first.
+4. Then: tempered sampler with 4+ spread-out ensembles (research report), and update report section 9 and this file.
+
+**Open questions for the student:** none blocking. Still waiting on you: the hypothesis file and the fit-gate
+confirmation (below).
 
 ## Step table
 
