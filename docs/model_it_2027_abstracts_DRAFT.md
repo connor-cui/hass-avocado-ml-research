@@ -167,6 +167,24 @@ data were fitted.
 
 ---
 
+## Pending refinements sent to the Hass ML session (12-12)
+
+On the student's request, the Hass Avocado ML session was asked to refine H and E using the deep-research and
+instant-prompt skills. The holes it was sent:
+1. E: the MCMC agreement rests on 2 barrels. Extend it to all 10.
+2. E: only 2 of 5 Eaks 1983 references are adequate. Repair the references; the network stays frozen.
+3. E: the UDE fails on the ethylene-dosed treatment. Try at most one researched fix, on development data only.
+4. H: the storage error depends on temperature. Build a candidate chilling term and preregister it on the 3 sealed
+   database groups.
+5. H: run the even-eligibility amendment so the ripening-temperature headline becomes testable.
+6. H: check post hoc whether the Q10 win at 25 °C is one series or a pattern.
+
+It was also asked to confirm two possible extra claims for E:
+- 24 % below the published mechanism (80.4 vs 105.6 Hz).
+- Lowest error on Chile at 12 °C (143.1 Hz), a data set viewed before.
+
+Update H and E only after its reply and a check of its commits.
+
 ## A. Ailsa Craig
 
 **Title:** Does an avocado ethylene model predict tomato ripening curves? A locked external test in 'Ailsa Craig'
