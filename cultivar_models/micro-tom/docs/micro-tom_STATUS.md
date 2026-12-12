@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; re-screen running; Phase 2 draft v0.1 started).
+from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; re-screen running; Phase 2 draft v0.2; screen rerun in progress).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -17,7 +17,7 @@ from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; r
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
 | 1. Inventory (metadata only) | **THIRD-CHECK FIXES IN PROGRESS** (code fixes committed 15d6da5; full re-screen with the fixed ethylene flag running; new candidates to key and screen): second-check fixes applied; C301 snowball and R3b re-screen (1,765 unique records); 499 candidates design-screened in 12 batches + paywalled batch + cultivar recheck; 65 records / 71 series, 30 primary / 26 strict clusters; 34 cultivar-unverified records held apart | `docs/micro-tom_inventory.md` (v3, b9ea36e), `data/micro-tom_inventory.csv` and companions |
-| 2. Protocol | **DRAFTING** v0.1 (counts marked [P1] wait for the Phase 1 close) | `docs/micro-tom_protocol_DRAFT.md` |
+| 2. Protocol | **DRAFTING** v0.2: the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). Counts marked [P1] wait for the Phase 1 close | `docs/micro-tom_protocol_DRAFT.md` |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
 
@@ -40,6 +40,21 @@ from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; r
 - Under the strict rule Toulouse and USP merge (Purgatto); La Plata joins Tsukuba (Ezura).
 
 ## How to resume
+
+**Exact resume point (2026-12-11, 22:55).**
+- Running: the full re-screen with the third-check ethylene-flag fix, then the record screen. The log is in
+  `D:\Connor's_Drive\Codex_Editing_downloads\micro-tom\logs\screen_rerun.log`.
+- Progress: the first pass over 1,518 records finished, with 44 full-text failures; they are now being retried
+  serially. If the run was lost, rerun `micro_tom/inventory_screen.py` and then `micro_tom/inventory_record_screen.py`.
+- Then:
+  1. `micro_tom/inventory_candidates.py --dry-run`, then key the new candidates (C500 and up);
+  2. design-screen them with metadata-only subagents;
+  3. rebuild with `inventory_build.py`;
+  4. add search-log rows for S6_back_4, S6_fwd_4 and S6_fwd_4oc;
+  5. correct the report against third-check items 2-8;
+  6. hash the files and close Phase 1.
+- Phase 2 draft v0.2 (`docs/micro-tom_protocol_DRAFT.md`) waits for the final Phase 1 counts (marked [P1]).
+
 
 1. Read this file, then `docs/micro-tom_deviations_log.md`, `docs/micro-tom_inventory.md` and the brief.
 2. Phase 1 close: act on the third independent check; rebuild (`micro_tom/inventory_build.py`, offline thanks to
