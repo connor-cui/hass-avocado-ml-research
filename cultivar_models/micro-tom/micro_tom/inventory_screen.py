@@ -195,6 +195,7 @@ _NCBI_LAST = [0.0]
 _CACHE_LOCK = threading.Lock()
 CACHE_PATH = r"D:\Connor's_Drive\Codex_Editing_downloads\micro-tom\logs\screen_flag_cache.json"
 SOURCE_COUNT: dict[str, int] = {}
+NO_BODY: set[str] = set()      # NCBI answered with XML but no <body> (publisher disallows full-text download)
 
 
 RIPEN_TITLE = re.compile(r"ripen|post[\s\-]?harvest|shelf[\s\-]?life|softening|climacteric|"
@@ -237,13 +238,14 @@ def _fetch_fulltext(pmcid: str) -> tuple[str, str] | None:
                        60).decode("utf-8", "replace")
             if re.search(r"<body[\s>]", txt):
                 return txt, "ncbi"
-            break                                                      # no body: try Europe PMC
+            NO_BODY.add(pmcid)
+            break                                                      # no body: try Europe PMC once
         except Exception:
             time.sleep(2 * (k + 1))
     url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
-    for k in range(2):
+    for k in range(1 if pmcid in NO_BODY else 2):
         try:
-            return _get(url).decode("utf-8", "replace"), "europepmc"
+            return _get(url, 60 if pmcid in NO_BODY else 120).decode("utf-8", "replace"), "europepmc"
         except Exception:
             time.sleep(4 * (k + 1))
     return None
@@ -303,7 +305,11 @@ def main() -> None:
             if done % 25 == 0:
                 _save_cache()
                 print(f"{time.strftime('%H:%M:%S')} {done}/{len(todo)} fetched {SOURCE_COUNT}", flush=True)
-    failed = [r for r in todo if r.get("pmcid") and r["_fl"] is None]
+    # 2026-12-12: a definite NCBI "no body" answer plus a failed Europe PMC try is final (none of these had a
+    # full text in the earlier Europe PMC screen either); only network failures at NCBI are retried serially.
+    nob = sorted(r["pmcid"] for r in todo if r.get("pmcid") and r["_fl"] is None and r["pmcid"] in NO_BODY)
+    print(f"no full text (NCBI no body, Europe PMC unavailable or none): {len(nob)} {nob}", flush=True)
+    failed = [r for r in todo if r.get("pmcid") and r["_fl"] is None and r["pmcid"] not in NO_BODY]
     print(f"full-text fetch failures after first pass: {len(failed)}; retrying serially", flush=True)
     for r in failed:
         r["_fl"] = flags_for(r["pmcid"])
