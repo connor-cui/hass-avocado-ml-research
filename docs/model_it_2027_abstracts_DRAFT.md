@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (plain): A 289, H 295, D 295 (by whitespace; if ROSA counts more, cut a parenthesis). **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v3 bodies, by whitespace): A 296, H 299, E 293, D 297; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -39,8 +39,9 @@ human (they were AI re-measurements; say so in the full paper); mechanism statem
 
 ## FINAL VERSIONS v3: novelty first, polished with the writer and humanizer rules (recommended for submission)
 
-Novelty claims now rest on the project's literature review (`reports/Ailsa Craig gaps after test A.md`, lines 38 and
-42-46): no avocado-to-tomato transfer, no fruit-ethylene model validated on an independent laboratory, no
+Novelty claims now rest on the project's literature review (`reports/Ailsa Craig gaps after test A.md`, lines 40, 44
+and 48): no avocado-to-tomato transfer (the one cross-species reuse found, apple to avocado, was checked on the same fruit
+batch), no fruit-ethylene model validated on another laboratory, no
 profile-likelihood identifiability analysis of a fruit-ethylene model, and no published tomato activation energy
 for ethylene production were found. "To our knowledge" is kept because that search was limited. Writer and humanizer
 rules applied: no staged contrasts or one-line closers, no stock AI vocabulary, active voice, varied sentences; no
@@ -48,27 +49,26 @@ number, qualifier or claim was weakened. Earlier versions are in git history (0c
 
 ### A (final). Ailsa Craig
 
-**Title:** Can an avocado ripening model predict tomato? A locked, one-shot test across independent laboratories
+**Title:** Can an avocado ripening model predict tomato? A locked, one-shot test on held-out laboratories
 
 **Abstract:**
 
 Fruit ethylene models are normally validated within one laboratory and
-cultivar, and we found no published transfer of such a model between species. We report, to our knowledge, the
-first test of a mechanistic ethylene model on independent laboratories after moving it from avocado to tomato. The
-core of a published 'Hass' avocado model, in which fruit switch on ethylene, the gas that drives
-ripening, was carried to tomato (Solanum lycopersicum 'Ailsa Craig'), keeping the avocado temperature settings and
+cultivar; the one cross-species reuse we found, apple to avocado, was checked on the same fruit batch. We report, to our knowledge, the
+first test of a mechanistic ethylene model on held-out laboratories after moving it from avocado to tomato. The
+core of a published 'Hass' avocado model, in which fruit switch on ethylene, the ripening gas, was carried to tomato (Solanum lycopersicum 'Ailsa Craig'), keeping the avocado temperature settings and
 refitting three shared parameters. Nine tomato ethylene curves from four laboratories at 20 and 25 °C were digitised
-from the literature. After development with each laboratory held out in turn, we locked the model, its
+from papers. After development with each laboratory held out in turn, we locked the model, its
 competitors and the scoring rule with a cryptographic hash and tested them once on two laboratory groups never used
-to fit the model, predicting each curve from ripeness at harvest alone. Scoring used a scale-free shape error on log
-ethylene, set before the test. The avocado model was unremarkable in development (0.58, against 0.53 for the best
+to fit the model, predicting each curve from ripeness at harvest alone. Scoring used a shape error on log ethylene, set
+before the test. The avocado model was unremarkable in development (0.58, against 0.53 for the best
 competitor), yet in the locked test it beat all four competitors in both groups. Its error was about half and
 two-thirds lower than that of the strongest development competitor (0.49 and 0.29 against 0.96 and 0.86) and 41 to
 59 % lower than the best average-curve method. Post hoc,
-this lead held in all 28,561 combinations of assumed test
+its lead over the strongest development competitor held in all 28,561 combinations of assumed test
 temperatures (19 to 25 °C) and in at least 98.5 % of simulated re-digitisations, and a decomposition credits the gain
-to the size of the ethylene burst. Two test groups give a strong direction rather than a proven effect. The switch-like
-structure of ripening, refitted for tomato, appears to carry from avocado to tomato; a second locked test and a
+to ethylene burst size. Two test groups give a strong direction, not proof. The result is
+consistent with the switch-like structure of ripening, refitted for tomato, carrying from avocado to tomato; a second locked test and a
 two-temperature experiment are in preparation.
 
 ### H (final). Hass
@@ -88,7 +88,7 @@ Across six temperatures from 9 to 27 °C, 7 °C beyond its calibration, its mean
 than ignoring temperature (0.116 against 0.451), although it won at only four of six temperatures (frozen verdict:
 fail); post hoc, it beat a fitted Arrhenius rule at five of six. Overall it beat that forecast in two of four data
 sets. Under cold storage the model failed. After 10 days at 15 instead of 6 °C it predicted 65 to 79 % shorter shelf
-life against 9 to 31 % observed. After 2 to 5 weeks at 4 to 10 °C, assuming no storage effect was more accurate on
+life against 9 to 31 % observed (frozen verdict: inconclusive). After 2 to 5 weeks at 4 to 10 °C, assuming no storage effect was more accurate on
 matched groups (0.100 against 0.277; frozen verdict: adequate), and across a provisional 13-source database the
 model did no better than that assumption (0.373 against 0.407). A post hoc audit, still under review, found the
 model got the storage effect backwards at 0 to 2 °C, too weak at 4 to 7 °C and too strong from 8 °C. That pattern
