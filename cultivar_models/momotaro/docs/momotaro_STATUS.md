@@ -12,9 +12,10 @@ GitHub. Last update: 2026-12-12.
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## STOPPED HERE (2026-12-12, paused at the student's request)
+## RESUME POINT (2026-12-12; paused, then resumed the same day)
 
-Nothing is running. Everything below is committed and pushed on `claude/momotaro-054e9b`.
+**Resumed 2026-12-12:** step 1 below is running again (struct batch restarted). If this session has stopped, restart
+it with the same command; it skips saved rows. Everything below is committed and pushed on `claude/momotaro-054e9b`.
 Fit gate still closed: no fit on Momotaro data until Micro-Tom freezes or stops at go/no-go **and** the student confirms.
 
 **Where the work stands (all synthetic):** timing random effect built and evaluated (report 5e-5h); per-series
