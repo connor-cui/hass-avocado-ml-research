@@ -33,6 +33,17 @@
 "pmcid": "PMC13159117",
 "status": "read"
 },
+"10.1002/advs.74806": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13252655",
+"status": "read"
+},
 "10.1002/biot.202400204": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -354,6 +365,28 @@
 "pmcid": "PMC12528554",
 "status": "fetch_failed"
 },
+"10.1007/s10265-019-01085-y": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7196940",
+"status": "read"
+},
+"10.1007/s10526-022-10132-y": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8993730",
+"status": "read"
+},
 "10.1007/s10531-019-01710-1": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -382,6 +415,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.1007/s10886-016-0807-7": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5331093",
+"status": "read"
+},
 "10.1007/s10886-026-01703-9": {
 "flags": {
 "f_ac": true,
@@ -396,6 +440,10 @@
 "10.1007/s10967-014-3234-7": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1007/s11032-023-01418-9": {
+"pmcid": "PMC10545654",
+"status": "fetch_failed"
 },
 "10.1007/s11032-026-01639-8": {
 "pmcid": "",
@@ -427,6 +475,17 @@
 "10.1007/s11104-023-05881-3": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1007/s11104-025-07916-3": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12789192",
+"status": "read"
 },
 "10.1007/s11306-007-0059-1": {
 "pmcid": "",
@@ -467,6 +526,10 @@
 "10.1007/s12298-025-01689-w": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1007/s13197-013-0992-0": {
+"pmcid": "PMC4288797",
+"status": "fetch_failed"
 },
 "10.1007/s13205-017-0870-y": {
 "pmcid": "PMC5507805",
@@ -516,6 +579,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC10444710",
+"status": "read"
+},
+"10.1007/s44297-024-00040-1": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12807370",
 "status": "read"
 },
 "10.1007/s44372-024-00020-3": {
@@ -638,6 +712,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.1016/j.crfs.2024.100901": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc/4.0/"
+},
+"pmcid": "PMC11565541",
+"status": "read"
+},
 "10.1016/j.cub.2013.04.072": {
 "flags": {
 "f_ac": true,
@@ -732,6 +817,17 @@
 "pmcid": "PMC8374504",
 "status": "read"
 },
+"10.1016/j.isci.2025.113384": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc/4.0/"
+},
+"pmcid": "PMC12414830",
+"status": "read"
+},
 "10.1016/j.jafr.2021.100181": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -756,6 +852,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC12536594",
+"status": "read"
+},
+"10.1016/j.jare.2025.03.040": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12766245",
+"status": "read"
+},
+"10.1016/j.jare.2025.04.035": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12869259",
 "status": "read"
 },
 "10.1016/j.jare.2026.08.004": {
@@ -899,8 +1017,15 @@
 "status": "no_pmcid"
 },
 "10.1016/j.plaphy.2011.08.003": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": ""
+},
 "pmcid": "PMC3310224",
-"status": "fetch_failed"
+"status": "read"
 },
 "10.1016/j.plaphy.2013.02.005": {
 "pmcid": "",
@@ -969,6 +1094,17 @@
 "10.1016/j.plaphy.2026.111874": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1016/j.pld.2025.03.003": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12146857",
+"status": "read"
 },
 "10.1016/j.postharvbio.2003.09.001": {
 "pmcid": "",
@@ -1494,6 +1630,28 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.1016/j.xplc.2021.100249": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8760140",
+"status": "read"
+},
+"10.1016/j.xplc.2022.100430": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC9860190",
+"status": "read"
+},
 "10.1016/j.xplc.2023.100547": {
 "flags": {
 "f_ac": true,
@@ -1536,6 +1694,17 @@
 "licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
 },
 "pmcid": "PMC13261645",
+"status": "read"
+},
+"10.1016/j.xplc.2026.101823": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC13681408",
 "status": "read"
 },
 "10.1016/j.ydbio.2016.06.023": {
@@ -1675,12 +1844,37 @@
 "status": "no_pmcid"
 },
 "10.1021/acs.biomac.5b01321": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": ""
+},
 "pmcid": "PMC4852698",
-"status": "fetch_failed"
+"status": "read"
 },
 "10.1021/acs.chemrev.4c00567": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
 "pmcid": "PMC12159196",
-"status": "fetch_failed"
+"status": "read"
+},
+"10.1021/acs.jafc.3c07504": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC10811693",
+"status": "read"
 },
 "10.1021/acs.jafc.5b00013": {
 "pmcid": "",
@@ -1707,8 +1901,15 @@
 "status": "no_pmcid"
 },
 "10.1021/jf101942x": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": ""
+},
 "pmcid": "PMC3172872",
-"status": "fetch_failed"
+"status": "read"
 },
 "10.1021/jf2021623": {
 "pmcid": "",
@@ -1783,6 +1984,17 @@
 "pmcid": "PMC6441657",
 "status": "read"
 },
+"10.1038/s41438-019-0138-2": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6510810",
+"status": "read"
+},
 "10.1038/s41438-019-0187-6": {
 "flags": {
 "f_ac": true,
@@ -1827,6 +2039,39 @@
 "pmcid": "PMC7603502",
 "status": "read"
 },
+"10.1038/s41438-020-00418-6": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7705693",
+"status": "read"
+},
+"10.1038/s41438-020-00431-9": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7775462",
+"status": "read"
+},
+"10.1038/s41438-021-00548-5": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8087829",
+"status": "read"
+},
 "10.1038/s41438-021-00563-6": {
 "flags": {
 "f_ac": true,
@@ -1836,6 +2081,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC8166902",
+"status": "read"
+},
+"10.1038/s41438-021-00656-2": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8558330",
 "status": "read"
 },
 "10.1038/s41438-021-00668-y": {
@@ -1893,6 +2149,17 @@
 "pmcid": "PMC12048548",
 "status": "read"
 },
+"10.1038/s41467-025-60717-1": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12217622",
+"status": "read"
+},
 "10.1038/s41467-025-62850-3": {
 "flags": {
 "f_ac": true,
@@ -1902,6 +2169,28 @@
 "licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
 },
 "pmcid": "PMC12343845",
+"status": "read"
+},
+"10.1038/s41467-025-63779-3": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12489108",
+"status": "read"
+},
+"10.1038/s41467-026-68832-3": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12963576",
 "status": "read"
 },
 "10.1038/s41467-026-79547-w": {
@@ -1917,8 +2206,15 @@
 "status": "no_pmcid"
 },
 "10.1038/s41477-023-01396-y": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": ""
+},
 "pmcid": "PMC10276352",
-"status": "fetch_failed"
+"status": "read"
 },
 "10.1038/s41538-025-00477-w": {
 "flags": {
@@ -1975,6 +2271,28 @@
 "pmcid": "PMC5578996",
 "status": "read"
 },
+"10.1038/s41598-018-21679-1": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5818486",
+"status": "read"
+},
+"10.1038/s41598-018-28561-0": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6033901",
+"status": "read"
+},
 "10.1038/s41598-018-38170-6": {
 "flags": {
 "f_ac": true,
@@ -1995,6 +2313,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC8024257",
+"status": "read"
+},
+"10.1038/s41598-022-13195-0": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9163140",
+"status": "read"
+},
+"10.1038/s41598-022-18301-w": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9424290",
 "status": "read"
 },
 "10.1038/s41598-023-47024-9": {
@@ -2019,6 +2359,28 @@
 "pmcid": "PMC10951199",
 "status": "read"
 },
+"10.1038/s41598-025-86191-9": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC11782529",
+"status": "read"
+},
+"10.1038/s41598-026-42699-2": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC13068927",
+"status": "read"
+},
 "10.1038/s41598-026-78992-3": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -2037,6 +2399,17 @@
 "10.1038/s44222-023-00115-8": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1038/s44318-026-00708-0": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13043847",
+"status": "read"
 },
 "10.1038/sdata.2014.29": {
 "flags": {
@@ -2080,6 +2453,28 @@
 "licence": "creativecommons.org/licenses/by-nc-sa/4.0/"
 },
 "pmcid": "PMC4297963",
+"status": "read"
+},
+"10.1038/srep09192": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4361866",
+"status": "read"
+},
+"10.1038/srep23818": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4812305",
 "status": "read"
 },
 "10.1038/srep31772": {
@@ -2163,6 +2558,17 @@
 "10.1073/pnas.1613910113": {
 "pmcid": "PMC5098663",
 "status": "fetch_failed"
+},
+"10.1073/pnas.2004384118": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC7980468",
+"status": "read"
 },
 "10.1073/pnas.2405100121": {
 "flags": {
@@ -2340,6 +2746,32 @@
 "pmcid": "PMC13220761",
 "status": "read"
 },
+"10.1093/hr/uhab045": {
+"pmcid": "PMC8788357",
+"status": "fetch_failed"
+},
+"10.1093/hr/uhab077": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8973004",
+"status": "read"
+},
+"10.1093/hr/uhab080": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8973001",
+"status": "read"
+},
 "10.1093/hr/uhac081": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -2366,6 +2798,17 @@
 "pmcid": "PMC9714257",
 "status": "read"
 },
+"10.1093/hr/uhac209": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9523458",
+"status": "read"
+},
 "10.1093/hr/uhac214": {
 "flags": {
 "f_ac": true,
@@ -2388,6 +2831,28 @@
 "pmcid": "PMC9832867",
 "status": "read"
 },
+"10.1093/hr/uhad025": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10116951",
+"status": "read"
+},
+"10.1093/hr/uhad157": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10500151",
+"status": "read"
+},
 "10.1093/hr/uhad158": {
 "flags": {
 "f_ac": true,
@@ -2397,6 +2862,39 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC10500152",
+"status": "read"
+},
+"10.1093/hr/uhad219": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10699845",
+"status": "read"
+},
+"10.1093/hr/uhae026": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10940124",
+"status": "read"
+},
+"10.1093/hr/uhae028": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10980716",
 "status": "read"
 },
 "10.1093/hr/uhae035": {
@@ -2410,6 +2908,17 @@
 "pmcid": "PMC10967692",
 "status": "read"
 },
+"10.1093/hr/uhae088": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11116822",
+"status": "read"
+},
 "10.1093/hr/uhae145": {
 "flags": {
 "f_ac": true,
@@ -2419,6 +2928,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC11233857",
+"status": "read"
+},
+"10.1093/hr/uhae197": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11387009",
+"status": "read"
+},
+"10.1093/hr/uhae255": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11630344",
 "status": "read"
 },
 "10.1093/hr/uhae284": {
@@ -2509,6 +3040,39 @@
 "pmcid": "PMC12861479",
 "status": "read"
 },
+"10.1093/hr/uhaf325": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12966011",
+"status": "read"
+},
+"10.1093/hr/uhag020": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13108456",
+"status": "read"
+},
+"10.1093/hr/uhag147": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13503963",
+"status": "read"
+},
 "10.1093/hr/uhag181": {
 "flags": {
 "f_ac": true,
@@ -2563,6 +3127,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.1093/jxb/eraa067": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7260717",
+"status": "read"
+},
 "10.1093/jxb/eraa144": {
 "flags": {
 "f_ac": true,
@@ -2581,6 +3156,17 @@
 "10.1093/jxb/eraa393": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1093/jxb/eraa518": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7904157",
+"status": "read"
 },
 "10.1093/jxb/eraa601": {
 "flags": {
@@ -2620,6 +3206,17 @@
 "pmcid": "PMC10967237",
 "status": "read"
 },
+"10.1093/jxb/erae372": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12646158",
+"status": "read"
+},
 "10.1093/jxb/erae513": {
 "flags": {
 "f_ac": true,
@@ -2642,6 +3239,17 @@
 "10.1093/jxb/eraf100": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1093/jxb/eraf209": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12646160",
+"status": "read"
 },
 "10.1093/jxb/eraf252": {
 "pmcid": "",
@@ -2839,6 +3447,17 @@
 "pmcid": "PMC3444275",
 "status": "read"
 },
+"10.1093/jxb/ers220": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/bync/3.0/uk/"
+},
+"pmcid": "PMC3444279",
+"status": "read"
+},
 "10.1093/jxb/ers229": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -2852,6 +3471,17 @@
 "licence": "creativecommons.org/licenses/by-nc/3.0/"
 },
 "pmcid": "PMC3638818",
+"status": "read"
+},
+"10.1093/jxb/ert162": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by-nc/3.0"
+},
+"pmcid": "PMC3733148",
 "status": "read"
 },
 "10.1093/jxb/ert443": {
@@ -2902,6 +3532,21 @@
 "pmcid": "PMC4339607",
 "status": "read"
 },
+"10.1093/jxb/erv027": {
+"pmcid": "PMC4986720",
+"status": "fetch_failed"
+},
+"10.1093/jxb/erv029": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/3.0"
+},
+"pmcid": "PMC4407653",
+"status": "read"
+},
 "10.1093/jxb/erv203": {
 "flags": {
 "f_ac": true,
@@ -2913,9 +3558,53 @@
 "pmcid": "PMC4507755",
 "status": "read"
 },
+"10.1093/jxb/erv221": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/3.0"
+},
+"pmcid": "PMC4507763",
+"status": "read"
+},
+"10.1093/jxb/erv382": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/3.0"
+},
+"pmcid": "PMC4623687",
+"status": "read"
+},
+"10.1093/jxb/erv435": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/3.0"
+},
+"pmcid": "PMC4765801",
+"status": "read"
+},
 "10.1093/jxb/erx265": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1093/jxb/ery212": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6054180",
+"status": "read"
 },
 "10.1093/jxb/ery439": {
 "flags": {
@@ -2994,6 +3683,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.1093/plcell/koab298": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC8894982",
+"status": "read"
+},
 "10.1093/plcell/koac104": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -3042,6 +3742,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC11684077",
+"status": "read"
+},
+"10.1093/plcell/koaf048": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12070396",
 "status": "read"
 },
 "10.1093/plphys/kiab121": {
@@ -3622,9 +4333,31 @@
 "pmcid": "PMC4265073",
 "status": "read"
 },
+"10.1111/1751-7915.13559": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7415367",
+"status": "read"
+},
 "10.1111/aab.12712": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1111/febs.70678": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13831359",
+"status": "read"
 },
 "10.1111/ijfs.14936/v1/review2": {
 "pmcid": "",
@@ -3836,6 +4569,32 @@
 "pmcid": "PMC6638872",
 "status": "fetch_failed"
 },
+"10.1111/mpp.12370": {
+"pmcid": "PMC6638242",
+"status": "fetch_failed"
+},
+"10.1111/mpp.13237": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9366063",
+"status": "read"
+},
+"10.1111/mpp.13279": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC9831283",
+"status": "read"
+},
 "10.1111/nph.12175": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -3893,6 +4652,17 @@
 "licence": "creativecommons.org/licenses/by-nc/4.0/"
 },
 "pmcid": "PMC12095972",
+"status": "read"
+},
+"10.1111/nph.70384": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12371144",
 "status": "read"
 },
 "10.1111/nph.71672": {
@@ -3962,6 +4732,17 @@
 "pmcid": "PMC6920187",
 "status": "read"
 },
+"10.1111/pbi.13272": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7061876",
+"status": "read"
+},
 "10.1111/pbi.13362": {
 "flags": {
 "f_ac": true,
@@ -3971,6 +4752,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC7540714",
+"status": "read"
+},
+"10.1111/pbi.13387": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7589248",
+"status": "read"
+},
+"10.1111/pbi.13648": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC8541786",
 "status": "read"
 },
 "10.1111/pbi.13804": {
@@ -4050,6 +4853,39 @@
 "pmcid": "PMC12906846",
 "status": "read"
 },
+"10.1111/pbi.70461": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13140349",
+"status": "read"
+},
+"10.1111/pbi.70538": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC13110176",
+"status": "read"
+},
+"10.1111/pbi.70635": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC13205744",
+"status": "read"
+},
 "10.1111/pbi.70664": {
 "flags": {
 "f_ac": true,
@@ -4116,6 +4952,17 @@
 "pmcid": "PMC12131959",
 "status": "read"
 },
+"10.1111/pce.70164": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12586909",
+"status": "read"
+},
 "10.1111/pce.70828": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -4167,6 +5014,17 @@
 "pmcid": "PMC12067365",
 "status": "read"
 },
+"10.1111/ppl.70511": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12426813",
+"status": "read"
+},
 "10.1111/ppl.70696": {
 "flags": {
 "f_ac": true,
@@ -4176,6 +5034,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC12715300",
+"status": "read"
+},
+"10.1111/ppl.70740": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12828296",
 "status": "read"
 },
 "10.1111/tpj.12109": {
@@ -4306,6 +5175,28 @@
 "pmcid": "PMC13725224",
 "status": "read"
 },
+"10.1111/tpj.71248": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13798126",
+"status": "read"
+},
+"10.1126/sciadv.adr4563": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc/4.0/"
+},
+"pmcid": "PMC11870061",
+"status": "read"
+},
 "10.1126/sciadv.ads9601": {
 "flags": {
 "f_ac": true,
@@ -4373,6 +5264,17 @@
 "10.1155/2018/5837214": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.1155/sci5/8328535": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13239027",
+"status": "read"
 },
 "10.11606/d.11.2015.tde-28092015-175150": {
 "pmcid": "",
@@ -4527,6 +5429,17 @@
 "pmcid": "PMC3146949",
 "status": "read"
 },
+"10.1186/1746-4811-8-1": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/2.0"
+},
+"pmcid": "PMC3269359",
+"status": "read"
+},
 "10.1186/1746-4811-8-11": {
 "flags": {
 "f_ac": true,
@@ -4558,6 +5471,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC4603586",
+"status": "read"
+},
+"10.1186/s12864-020-6689-7": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7140551",
 "status": "read"
 },
 "10.1186/s12864-025-12407-x": {
@@ -4593,6 +5517,28 @@
 "pmcid": "PMC8751275",
 "status": "read"
 },
+"10.1186/s12870-022-03698-3": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9251929",
+"status": "read"
+},
+"10.1186/s12870-024-04829-8": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10916060",
+"status": "read"
+},
 "10.1186/s12870-025-06749-7": {
 "flags": {
 "f_ac": true,
@@ -4602,6 +5548,50 @@
 "licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
 },
 "pmcid": "PMC12107895",
+"status": "read"
+},
+"10.1186/s12870-025-06756-8": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12117916",
+"status": "read"
+},
+"10.1186/s12870-025-07731-z": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12752265",
+"status": "read"
+},
+"10.1186/s12870-026-08166-w": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC12915017",
+"status": "read"
+},
+"10.1186/s12870-026-08456-3": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13049839",
 "status": "read"
 },
 "10.1186/s12870-026-09779-x": {
@@ -4648,6 +5638,17 @@
 "pmcid": "PMC10865548",
 "status": "read"
 },
+"10.1186/s13007-026-01511-y": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc-nd/4.0/"
+},
+"pmcid": "PMC13081301",
+"status": "read"
+},
 "10.1186/s13059-014-0548-2": {
 "flags": {
 "f_ac": true,
@@ -4686,6 +5687,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.1186/s43897-021-00022-9": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10515260",
+"status": "read"
+},
 "10.1186/s43897-024-00082-7": {
 "flags": {
 "f_ac": true,
@@ -4695,6 +5707,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC10875755",
+"status": "read"
+},
+"10.1186/s43897-024-00103-5": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11232299",
 "status": "read"
 },
 "10.1186/s43897-024-00143-x": {
@@ -4728,6 +5751,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC12326663",
+"status": "read"
+},
+"10.1186/s43897-025-00219-2": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13159324",
 "status": "read"
 },
 "10.1201/9781003261582-9": {
@@ -4805,6 +5839,17 @@
 "pmcid": "PMC7570327",
 "status": "read"
 },
+"10.1270/jsbbs.63.14": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by-nc-nd/3.0"
+},
+"pmcid": "PMC3621439",
+"status": "read"
+},
 "10.1271/bbb.70.1227": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -4830,6 +5875,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC4784954",
+"status": "read"
+},
+"10.1371/journal.pgen.1009537": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8102002",
+"status": "read"
+},
+"10.1371/journal.pgen.1010285": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9278786",
 "status": "read"
 },
 "10.1371/journal.pgen.1011587": {
@@ -4863,6 +5930,17 @@
 "licence": ""
 },
 "pmcid": "PMC3198806",
+"status": "read"
+},
+"10.1371/journal.pone.0053489": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC3538589",
 "status": "read"
 },
 "10.1371/journal.pone.0061987": {
@@ -4907,6 +5985,28 @@
 "licence": ""
 },
 "pmcid": "PMC3888382",
+"status": "read"
+},
+"10.1371/journal.pone.0106119": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4152135",
+"status": "read"
+},
+"10.1371/journal.pone.0106429": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4171367",
 "status": "read"
 },
 "10.1371/journal.pone.0130885": {
@@ -5036,6 +6136,21 @@
 "10.15168/11572_465210": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.15252/embr.202051944": {
+"pmcid": "PMC8406400",
+"status": "fetch_failed"
+},
+"10.1534/g3.114.016121": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/3.0/"
+},
+"pmcid": "PMC4426381",
+"status": "read"
 },
 "10.15506/jog.2001.27.5.286": {
 "pmcid": "",
@@ -6600,6 +7715,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.21769/bioprotoc.1723": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": ""
+},
+"pmcid": "PMC4950936",
+"status": "read"
+},
 "10.21769/bioprotoc.2278": {
 "pmcid": "PMC8410340",
 "status": "fetch_failed"
@@ -6787,9 +7913,31 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.3389/fchem.2018.00003": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5797587",
+"status": "read"
+},
 "10.3389/fenvs.2014.00067": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.3389/fgeed.2025.1537148": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11847883",
+"status": "read"
 },
 "10.3389/fgene.2019.01222": {
 "flags": {
@@ -6813,6 +7961,28 @@
 "pmcid": "PMC8258254",
 "status": "read"
 },
+"10.3389/fmicb.2018.02056": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6127243",
+"status": "read"
+},
+"10.3389/fmicb.2020.00500": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7147383",
+"status": "read"
+},
 "10.3389/fmicb.2020.01087": {
 "flags": {
 "f_ac": true,
@@ -6822,6 +7992,17 @@
 "licence": ""
 },
 "pmcid": "PMC7270193",
+"status": "read"
+},
+"10.3389/fmicb.2022.1040302": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9626516",
 "status": "read"
 },
 "10.3389/fmicb.2026.2037106": {
@@ -6872,6 +8053,28 @@
 "pmcid": "PMC4257014",
 "status": "read"
 },
+"10.3389/fpls.2015.00601": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4531246",
+"status": "read"
+},
+"10.3389/fpls.2015.00612": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4530592",
+"status": "read"
+},
 "10.3389/fpls.2015.01019": {
 "flags": {
 "f_ac": true,
@@ -6903,6 +8106,39 @@
 "licence": "http://creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC4879331",
+"status": "read"
+},
+"10.3389/fpls.2016.00807": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4905957",
+"status": "read"
+},
+"10.3389/fpls.2016.00969": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC4925719",
+"status": "read"
+},
+"10.3389/fpls.2016.01234": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5003879",
 "status": "read"
 },
 "10.3389/fpls.2016.01273": {
@@ -6960,6 +8196,28 @@
 "pmcid": "PMC5220069",
 "status": "read"
 },
+"10.3389/fpls.2017.00186": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5311036",
+"status": "read"
+},
+"10.3389/fpls.2017.00357": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5357653",
+"status": "read"
+},
 "10.3389/fpls.2017.00911": {
 "flags": {
 "f_ac": true,
@@ -7004,6 +8262,39 @@
 "pmcid": "PMC5545584",
 "status": "read"
 },
+"10.3389/fpls.2017.01343": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5534461",
+"status": "read"
+},
+"10.3389/fpls.2017.02022": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5712882",
+"status": "read"
+},
+"10.3389/fpls.2018.00305": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5864931",
+"status": "read"
+},
 "10.3389/fpls.2018.00764": {
 "flags": {
 "f_ac": true,
@@ -7013,6 +8304,17 @@
 "licence": "http://creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC6005859",
+"status": "read"
+},
+"10.3389/fpls.2018.01760": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6283909",
 "status": "read"
 },
 "10.3389/fpls.2019.00223": {
@@ -7092,6 +8394,17 @@
 "pmcid": "PMC6581714",
 "status": "read"
 },
+"10.3389/fpls.2019.00781": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6587438",
+"status": "read"
+},
 "10.3389/fpls.2019.00792": {
 "flags": {
 "f_ac": true,
@@ -7101,6 +8414,17 @@
 "licence": "http://creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC6593160",
+"status": "read"
+},
+"10.3389/fpls.2019.01452": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6874142",
 "status": "read"
 },
 "10.3389/fpls.2019.01510": {
@@ -7145,6 +8469,28 @@
 "licence": ""
 },
 "pmcid": "PMC7063471",
+"status": "read"
+},
+"10.3389/fpls.2020.00669": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7270563",
+"status": "read"
+},
+"10.3389/fpls.2020.00953": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "http://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7342040",
 "status": "read"
 },
 "10.3389/fpls.2020.00975": {
@@ -7213,6 +8559,17 @@
 "pmcid": "PMC7985349",
 "status": "read"
 },
+"10.3389/fpls.2021.649283": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8566944",
+"status": "read"
+},
 "10.3389/fpls.2021.677553": {
 "flags": {
 "f_ac": true,
@@ -7224,6 +8581,17 @@
 "pmcid": "PMC8427143",
 "status": "read"
 },
+"10.3389/fpls.2021.698525": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8287887",
+"status": "read"
+},
 "10.3389/fpls.2021.733658": {
 "flags": {
 "f_ac": true,
@@ -7233,6 +8601,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC8651563",
+"status": "read"
+},
+"10.3389/fpls.2021.743568": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8555666",
 "status": "read"
 },
 "10.3389/fpls.2021.765897": {
@@ -7290,6 +8669,17 @@
 "pmcid": "PMC8733390",
 "status": "read"
 },
+"10.3389/fpls.2021.809959": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8826648",
+"status": "read"
+},
 "10.3389/fpls.2022.1023696": {
 "flags": {
 "f_ac": true,
@@ -7299,6 +8689,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9773889",
+"status": "read"
+},
+"10.3389/fpls.2022.1065627": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9868449",
 "status": "read"
 },
 "10.3389/fpls.2022.1096493": {
@@ -7312,6 +8713,17 @@
 "pmcid": "PMC9871823",
 "status": "read"
 },
+"10.3389/fpls.2022.826954": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8965521",
+"status": "read"
+},
 "10.3389/fpls.2022.844748": {
 "flags": {
 "f_ac": true,
@@ -7323,6 +8735,28 @@
 "pmcid": "PMC8914173",
 "status": "read"
 },
+"10.3389/fpls.2022.848560": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9301137",
+"status": "read"
+},
+"10.3389/fpls.2022.949541": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9515470",
+"status": "read"
+},
 "10.3389/fpls.2022.954929": {
 "flags": {
 "f_ac": true,
@@ -7332,6 +8766,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9673247",
+"status": "read"
+},
+"10.3389/fpls.2022.968738": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9679219",
+"status": "read"
+},
+"10.3389/fpls.2022.982622": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9585276",
 "status": "read"
 },
 "10.3389/fpls.2023.1045112": {
@@ -7411,6 +8867,28 @@
 "pmcid": "PMC10203495",
 "status": "read"
 },
+"10.3389/fpls.2023.1178778": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": ""
+},
+"pmcid": "PMC10264670",
+"status": "read"
+},
+"10.3389/fpls.2023.1290937": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10848261",
+"status": "read"
+},
 "10.3389/fpls.2023.1324401": {
 "flags": {
 "f_ac": true,
@@ -7420,6 +8898,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC10850397",
+"status": "read"
+},
+"10.3389/fpls.2024.1365490": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10987753",
 "status": "read"
 },
 "10.3389/fpls.2024.1394223": {
@@ -7442,6 +8931,50 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC11250591",
+"status": "read"
+},
+"10.3389/fpls.2024.1447773": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11335661",
+"status": "read"
+},
+"10.3389/fpls.2025.1544054": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11825349",
+"status": "read"
+},
+"10.3389/fpls.2025.1546092": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11985770",
+"status": "read"
+},
+"10.3389/fpls.2025.1553057": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11897280",
 "status": "read"
 },
 "10.3389/fpls.2025.1616665": {
@@ -7475,6 +9008,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC12950712",
+"status": "read"
+},
+"10.3389/fpls.2026.1773076": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13180949",
 "status": "read"
 },
 "10.3389/fpls.2026.1888354": {
@@ -7567,6 +9111,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.3390/antiox10101622": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8533378",
+"status": "read"
+},
 "10.3390/antiox11010115": {
 "flags": {
 "f_ac": true,
@@ -7578,6 +9133,39 @@
 "pmcid": "PMC8773034",
 "status": "read"
 },
+"10.3390/antiox11030598": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8945447",
+"status": "read"
+},
+"10.3390/antiox11081467": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9404849",
+"status": "read"
+},
+"10.3390/antiox11091673": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9495317",
+"status": "read"
+},
 "10.3390/antiox12020228": {
 "flags": {
 "f_ac": true,
@@ -7587,6 +9175,50 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9952195",
+"status": "read"
+},
+"10.3390/antiox12051043": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10215430",
+"status": "read"
+},
+"10.3390/antiox13030323": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10967493",
+"status": "read"
+},
+"10.3390/antiox8090384": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6770940",
+"status": "read"
+},
+"10.3390/antiox9101017": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7590037",
 "status": "read"
 },
 "10.3390/app10051887": {
@@ -7606,6 +9238,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9028506",
+"status": "read"
+},
+"10.3390/bios15110725": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12650577",
 "status": "read"
 },
 "10.3390/biotech11040048": {
@@ -7652,6 +9295,17 @@
 "pmcid": "PMC7465501",
 "status": "read"
 },
+"10.3390/cimb45020090": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9955012",
+"status": "read"
+},
 "10.3390/cimb48121346": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -7663,6 +9317,39 @@
 "10.3390/d13060258": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.3390/foods10112601": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8620510",
+"status": "read"
+},
+"10.3390/foods12142750": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10380010",
+"status": "read"
+},
+"10.3390/foods12163137": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10453011",
+"status": "read"
 },
 "10.3390/foods13060841": {
 "flags": {
@@ -7697,6 +9384,17 @@
 "pmcid": "PMC8618811",
 "status": "read"
 },
+"10.3390/genes14091665": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10531080",
+"status": "read"
+},
 "10.3390/genes15111385": {
 "flags": {
 "f_ac": true,
@@ -7728,6 +9426,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC5748720",
+"status": "read"
+},
+"10.3390/genes9050266": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC5977206",
 "status": "read"
 },
 "10.3390/horticulturae10030256": {
@@ -7818,6 +9527,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.3390/ijms140612138": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/3.0/"
+},
+"pmcid": "PMC3709778",
+"status": "read"
+},
 "10.3390/ijms18051056": {
 "flags": {
 "f_ac": true,
@@ -7838,6 +9558,39 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC6321557",
+"status": "read"
+},
+"10.3390/ijms20020353": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6358940",
+"status": "read"
+},
+"10.3390/ijms20040806": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6412847",
+"status": "read"
+},
+"10.3390/ijms20071558": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6480547",
 "status": "read"
 },
 "10.3390/ijms20122961": {
@@ -7895,6 +9648,17 @@
 "pmcid": "PMC8348740",
 "status": "read"
 },
+"10.3390/ijms222111423": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8583707",
+"status": "read"
+},
 "10.3390/ijms222111782": {
 "flags": {
 "f_ac": true,
@@ -7939,6 +9703,17 @@
 "pmcid": "PMC9570282",
 "status": "read"
 },
+"10.3390/ijms231911774": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9569626",
+"status": "read"
+},
 "10.3390/ijms231911979": {
 "flags": {
 "f_ac": true,
@@ -7948,6 +9723,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9569937",
+"status": "read"
+},
+"10.3390/ijms232012222": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9602767",
 "status": "read"
 },
 "10.3390/ijms232415624": {
@@ -7972,6 +9758,17 @@
 "pmcid": "PMC9918255",
 "status": "read"
 },
+"10.3390/ijms24044061": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9961515",
+"status": "read"
+},
 "10.3390/ijms24054456": {
 "flags": {
 "f_ac": true,
@@ -7982,6 +9779,10 @@
 },
 "pmcid": "PMC10002527",
 "status": "read"
+},
+"10.3390/ijms24087058": {
+"pmcid": "PMC10138608",
+"status": "fetch_failed"
 },
 "10.3390/ijms24119186": {
 "flags": {
@@ -8016,6 +9817,17 @@
 "pmcid": "PMC10531278",
 "status": "read"
 },
+"10.3390/ijms241915005": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10573222",
+"status": "read"
+},
 "10.3390/ijms242316994": {
 "flags": {
 "f_ac": true,
@@ -8025,6 +9837,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC10707348",
+"status": "read"
+},
+"10.3390/ijms25010173": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10778744",
+"status": "read"
+},
+"10.3390/ijms25042374": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10888583",
 "status": "read"
 },
 "10.3390/ijms25052489": {
@@ -8038,6 +9872,17 @@
 "pmcid": "PMC10931843",
 "status": "read"
 },
+"10.3390/ijms25063331": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10970333",
+"status": "read"
+},
 "10.3390/ijms25105206": {
 "flags": {
 "f_ac": true,
@@ -8047,6 +9892,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC11121019",
+"status": "read"
+},
+"10.3390/ijms25126771": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11203479",
 "status": "read"
 },
 "10.3390/ijms25126811": {
@@ -8071,6 +9927,39 @@
 "pmcid": "PMC11395151",
 "status": "read"
 },
+"10.3390/ijms25179433": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11395450",
+"status": "read"
+},
+"10.3390/ijms251910422": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11476865",
+"status": "read"
+},
+"10.3390/ijms252111449": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11546358",
+"status": "read"
+},
 "10.3390/ijms252212325": {
 "flags": {
 "f_ac": true,
@@ -8093,6 +9982,28 @@
 "pmcid": "PMC11677128",
 "status": "read"
 },
+"10.3390/ijms26062801": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11942816",
+"status": "read"
+},
+"10.3390/ijms26136511": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12249496",
+"status": "read"
+},
 "10.3390/ijms27052238": {
 "flags": {
 "f_ac": true,
@@ -8102,6 +10013,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC12986082",
+"status": "read"
+},
+"10.3390/ijms27104412": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13207119",
 "status": "read"
 },
 "10.3390/ijms27114690": {
@@ -8124,6 +10046,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC13411439",
+"status": "read"
+},
+"10.3390/ijms27188071": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13606836",
+"status": "read"
+},
+"10.3390/ijms27209069": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13705023",
 "status": "read"
 },
 "10.3390/ijms27219478": {
@@ -8174,6 +10118,28 @@
 "pmcid": "PMC9853326",
 "status": "read"
 },
+"10.3390/metabo13121195": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10744757",
+"status": "read"
+},
+"10.3390/metabo15110701": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12654059",
+"status": "read"
+},
 "10.3390/metabo16010068": {
 "flags": {
 "f_ac": true,
@@ -8207,6 +10173,39 @@
 "pmcid": "PMC12654186",
 "status": "read"
 },
+"10.3390/microorganisms7120681": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6955909",
+"status": "read"
+},
+"10.3390/molecules23123330": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6320815",
+"status": "read"
+},
+"10.3390/molecules25143108": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7397090",
+"status": "read"
+},
 "10.3390/nu17030518": {
 "flags": {
 "f_ac": true,
@@ -8216,6 +10215,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC11821181",
+"status": "read"
+},
+"10.3390/plants10030506": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8001772",
 "status": "read"
 },
 "10.3390/plants10030573": {
@@ -8251,6 +10261,17 @@
 "pmcid": "PMC8617711",
 "status": "read"
 },
+"10.3390/plants11050672": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC8912488",
+"status": "read"
+},
 "10.3390/plants11091133": {
 "flags": {
 "f_ac": true,
@@ -8260,6 +10281,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9099731",
+"status": "read"
+},
+"10.3390/plants11223045": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9699019",
+"status": "read"
+},
+"10.3390/plants11223112": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC9697139",
 "status": "read"
 },
 "10.3390/plants11223170": {
@@ -8293,6 +10336,28 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC9965552",
+"status": "read"
+},
+"10.3390/plants12112187": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10255691",
+"status": "read"
+},
+"10.3390/plants12122306": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10303483",
 "status": "read"
 },
 "10.3390/plants12142632": {
@@ -8339,6 +10404,17 @@
 "pmcid": "PMC10459989",
 "status": "read"
 },
+"10.3390/plants12163000": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC10459318",
+"status": "read"
+},
 "10.3390/plants12203648": {
 "flags": {
 "f_ac": true,
@@ -8383,6 +10459,28 @@
 "pmcid": "PMC11207605",
 "status": "read"
 },
+"10.3390/plants13141929": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11281013",
+"status": "read"
+},
+"10.3390/plants13141942": {
+"flags": {
+"f_ac": false,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11280748",
+"status": "read"
+},
 "10.3390/plants13172443": {
 "flags": {
 "f_ac": true,
@@ -8392,6 +10490,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC11397118",
+"status": "read"
+},
+"10.3390/plants13172451": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC11397220",
 "status": "read"
 },
 "10.3390/plants13182650": {
@@ -8438,6 +10547,28 @@
 "pmcid": "PMC11819920",
 "status": "read"
 },
+"10.3390/plants14172796": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12430158",
+"status": "read"
+},
+"10.3390/plants14213259": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC12608182",
+"status": "read"
+},
 "10.3390/plants14213389": {
 "flags": {
 "f_ac": true,
@@ -8460,6 +10591,17 @@
 "pmcid": "PMC12736828",
 "status": "read"
 },
+"10.3390/plants15081188": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13120054",
+"status": "read"
+},
 "10.3390/plants15152401": {
 "flags": {
 "f_ac": true,
@@ -8469,6 +10611,17 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC13468546",
+"status": "read"
+},
+"10.3390/plants15162457": {
+"flags": {
+"f_ac": false,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC13516753",
 "status": "read"
 },
 "10.3390/plants15172715": {
@@ -8524,6 +10677,39 @@
 "licence": "creativecommons.org/licenses/by/4.0/"
 },
 "pmcid": "PMC6963220",
+"status": "read"
+},
+"10.3390/plants9010059": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7020449",
+"status": "read"
+},
+"10.3390/plants9030300": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": false,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7154849",
+"status": "read"
+},
+"10.3390/plants9091147": {
+"flags": {
+"f_ac": true,
+"f_ethylene": true,
+"f_mg": false,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC7570426",
 "status": "read"
 },
 "10.3410/f.1029261.342647": {
@@ -8588,6 +10774,18 @@
 },
 "10.4161/psb.22264": {
 "pmcid": "PMC3578905",
+"status": "fetch_failed"
+},
+"10.4161/psb.3.1.4814": {
+"pmcid": "PMC2633953",
+"status": "fetch_failed"
+},
+"10.4161/psb.3.9.6413": {
+"pmcid": "PMC2634545",
+"status": "fetch_failed"
+},
+"10.4161/psb.6.1.13880": {
+"pmcid": "PMC3121994",
 "status": "fetch_failed"
 },
 "10.4161/psb.6.5.15415": {
@@ -8696,6 +10894,17 @@
 "10.5287/ora-9rbykndx7": {
 "pmcid": "",
 "status": "no_pmcid"
+},
+"10.5423/ppj.oa.11.2019.0274": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": true,
+"f_postharv": true,
+"licence": "creativecommons.org/licenses/by-nc/4.0/"
+},
+"pmcid": "PMC7143515",
+"status": "read"
 },
 "10.5511/plantbiotechnology.25.0717a": {
 "flags": {
@@ -8912,6 +11121,17 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"10.7717/peerj.7929": {
+"flags": {
+"f_ac": true,
+"f_ethylene": false,
+"f_mg": false,
+"f_postharv": false,
+"licence": "https://creativecommons.org/licenses/by/4.0/"
+},
+"pmcid": "PMC6882421",
+"status": "read"
+},
 "10.82444/warw.33492250": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -8936,6 +11156,10 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:2016": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:abasignallinggraftingirrigationschedulingpartialrootzonedryingtomatowateruse2007": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -8944,11 +11168,63 @@
 "pmcid": "PMC2618215",
 "status": "fetch_failed"
 },
+"t:advancesinbiotechnologytomatoasaplantmodelsystem2007": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:aglutationsakapcsoldenzimrendszerekszerepeanvnyistresszvlaszbanredoxregulciban2026": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:agroforestryresearchanddevelopment19901991annualreport1991": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:anassessmentofthepotentialofirradiationasapostharvestcontroltreatmentagainstthebandedfruitweevilphlyctinuscallosuscoleop2013": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:anlisismetabolmicodiferencialenfrutodechilehabanerocapsicumchinensejacqdurantemaduracinyenrespuestaacondicionesedficassu2014": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:applicationofcontinuouslightinaplantfactorysystem4physiologicalchangesandconceptofinjuryinductioninplantleavesunderconti2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:applicationofhandheldinfraredspectrometerforscreeningqualitytraitsintomatolycopersiconesculentummillcultivars2011": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:bedeutungundregulationdesmethioninzyklusinpflanzen2009": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:caractrisationduneoxydaseterminaleplastidialeimpliquedanslabiosynthsedescarotnodesetdanslarponseaustress2003": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:caractrisationfonctionnelledesgnessliaa3etslhlschezlatomaterledansledialogueentrelauxineetlthylne2008": {
 "pmcid": "",
 "status": "no_pmcid"
 },
 "t:caractrisationfonctionnelledunfacteurdlongationmitochondrialleeftsmtchezlatomateapprochespartransgnseetprotomique2006": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:caratterizzazionefenotipicaegenotipicadivarietlocalieuropeedipomodoroperlostudiodicaratterilegatialprocessoproduttivo2019": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:characterizationofawidecollectionoftomatosolanumlycopersicumlformorphophenologicalqualityandresistancetraits2015": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:characterizationoffriable1likehomologuesinarabidopsisusingbioinformaticsandreversegenetics2009": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:characterizationofmolecularfunctionsofpolyaminesinfruitdevelopmentandripeningintomatosolanumlycopersicum2014": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -8968,7 +11244,35 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:crisprmutantstargetinggenesinvolvedintomatosofteningeffectsonfruitripeningandlocalisationofpecticpolysaccharidesinperica2018": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:decipheringhpca1sroleinogmediateddefenseandpathogenresistance2025": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:determinationofcarbonnanotubeseffectsonplantphenotypeplantphysiologyandbollwormdevelopment2018": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:developmentofimprovedmethodsforphytoplasmadiagnostics2017": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:domatestohumlarndagenetikmodifikasyontaramasverafmruzatlmdomatestohumlarnntanmlanmas2007": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:effectoftheendophyticfungusfusariumsolanistrainfskonthemainabasignalingpathwayintheguardcellsofatomatoplant2024": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:effectsofdeficitirrigationfrequencyonplantgrowthwateruseandphysiologyofpelargoniumxhortorumandtomatosolanumlycopersicuml2015": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:effectsofnaclonfermentativemetabolismofmaturegreentomatoescvailsacraiginbrine2010": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -8976,7 +11280,47 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:eldiscursoeducativoenlaauroradechile2001": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:elucidatingthegeneticsofbacterialbrownspotresistanceandagronomictraitsinadzukibeanvignaangulariswilldohwiohashi2026": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:enzymaticmechanismsandregulatorypathwaysunderlyingtheformationofthetomatosolanumlycopersicumfruitcuticle2015": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:establishmentofinvitroregenerationandtransformationprotocoltodevelopsalinitystresstoleranttomatolycopersiconesculentummi2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:etudedesmcanismesdergulationdelaformationduboisenrponseauxcontraintesdelenvironnement2023": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:evaluationofcellwallcomponentsaspotentialrecognitionfactorsinsolanaceousgraftsusingamodelsystem1994": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:evaluationofgovernmentspolicyonfoodcrisisinindonesiaacomputablegeneralequilibriumcgeapproach2011": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:explorationdespotentialsalterzwiebellandsortenfrdenkolandbauverbundvorhaben2026": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:extraccindeenzimaspcticasdelepicarpiodelulosolanumquitoenselaminvolucradasenelprocesodeablandamiento2011": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:functionalanalysisofrcdsroradicalinducedcelldeathsimilartorcdonerelatedgenesfromtomatosolanumlycopersicumlinsaltstressed2008": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:functionalgenomicsappliedtothestudyofresistanceagainstpowderymildewingrapevine2020": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -8984,7 +11328,35 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:geneticdeterminantsoftextureinstrawberryfruits2001": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:geneticengineeringofbetacaroteneproductioninhoneydewmelonscucumismelolinodorus2011": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:hightemperatureeffectsonearlydevelopmentoftomatolycopersiconesculentummill1990": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:hormonalregulationofradicalinducedprogrammedcelldeathinozonesensitivemutantsofarabidopsisthaliana2002": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:hostresponsestoinfectioninfusariumwiltoftomato1988": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:identificaciicaracteritzacideprotenesrelacionadesenlacumulacidecarotenoidesenelfruitdeltomquet2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:impactsoffloodingherbivoryandtheirinteractionontomatoplantsgrowthdevelopmentandphysiologyareview2023": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:implementationofgenomicsandbioinformaticsapproachesforidentificationandcharacterizationoftomatoripeningrelatedgenes2004": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -8992,7 +11364,15 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:insilicogenomewideidentificationandanalysisofnahantiporternhxgenesinsolanumlycopersicum2020": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:interactionsbetweenabscisicacidandethyleneinsaltstressedtomatosolanumlycopersicumlroots2008": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:isolationandcharacterizationofbacterialendophytesforgrowthpromotionofphaseolusvulgarisundersalinitystress2020": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -9001,6 +11381,14 @@
 "status": "no_pmcid"
 },
 "t:jszakaivrsfnykezelshatsaaparadicsomnvnyekgombafertzsselszembenivdekezsre2026": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:labsquedaformaldeunapldoracontraelenvejecimiento2002": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:largulationtranscriptionnelledelexpressiongniquedanslefruitdetomatecaractrisationfonctionnelledepromoteursfruitspcifique2007": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -9016,6 +11404,22 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:marcopaoloageneexpressioncompendiumandwebportalforvitisvinifera2014": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:mecanismosderespuestafrentealainfeccinporbotrytiscinereaensolanumlycopersicumestudiodelasbeta14endoglucanasasydetratamie2008": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:metabolicprofilingofshootapicesinfestedbythepeachpotatoaphidinsusceptibleandresistantpeachcultivars2006": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:metabolismoantioxidanteequalidadeduranteamaturaodefrutostropicaisproduzidospelossistemasdeproduoorgnicoeconvencional2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:molecularanalysisofethylenesignaltransductionintomato2005": {
 "pmcid": "",
 "status": "no_pmcid"
@@ -9028,11 +11432,19 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:naclregulatedgeneexpressionindistichlisspicata1994": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:newinsightsintoregulationofethyleneresponsiveness2012": {
 "pmcid": "",
 "status": "no_pmcid"
 },
 "t:newmethodsinrobustcontrol1991": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:nuevasaproximacionesalestudiodelmetabolismodelosesterolesentomate2015": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -9044,9 +11456,41 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:percambahanbijibenihdanpropagasiorkidendemikborneovandadeareisecarainvitro2008": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:physiologicalresponseofplantsgrownonporousceramictubes1997": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:physiologicalresponsestomildcadmiumstressofdifferenttomatogenotypeswithcontrastingabscisicacidlevels2010": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:plantmediatedinteractionsbetweenthepotatocystnematodegloboderapallidaandthepeachpotatoaphidmyzuspersicae2016": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:plantsundercontinuouslightareview2010": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:plastidtubulesinhigherplantsananalysisofformandfunction2004": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:pollenpolymorphisminmagnoliaceaeandconservationofplantmalegermlineregulators2015": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:posters2019": {
 "pmcid": "PMC6610278",
 "status": "fetch_failed"
+},
+"t:productionandutilizationofphytoenephytoflueneandlycopenetracersforbioavailabilityandbiodistributionstudies2011": {
+"pmcid": "",
+"status": "no_pmcid"
 },
 "t:quantitativeandqualitativecomparisonofantioxidantactivityintheflavedotissueofthreecultivarsofcitrusfruitundercoldstress2012": {
 "pmcid": "",
@@ -9056,7 +11500,67 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:relativecontributionofpreandpostanthesisphosphorusuptaketograinpindurumwheatplantsgrownundercontrastingplevels2021": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:roleofplantfattyacidelongase3ketoacylcoasynthasegeneincuticularwaxbiosynthesis2013": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:roleofrabgtpaseproteinsincellwalldepositionandpotentialuseofrabamutantsinbioenergycrops2013": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:rolesofflavonoidcompoundsindeterminingtheshelflifeoftomatofruit2013": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:rolesofmultiplemechanismsinregulatingauxinlevelsduringplantgrowthanddevelopment2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:rootsdynamicinurbanwoodylandscapeshrubsandtheirinfluenceonshootmorphology2015": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:silencingcellwallremodelingenzymesintomatoandanalysisoftheeffectsonfruitsoftening2017": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:solanumlycopersicuml2026": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:studiesofthefactorsaffectingtheyieldandqualityofsingletrusstomatoesathesispresentedinpartialfulfilmentoftherequirementsf1996": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:studiesonthedevelopmentofthegraftunioninlycopersiconesculentummill1980": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:szalicilsavindukltsstresszrezisztenciaparadicsombanakklimatizcivagyprogramozottsejthallsalicylicacidinducedimprovementof2011": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:thechemicalandgeneticbasisoftomatoflavour2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:thecombinedeffectofabiostimulantandapgpbincreasestomatoyieldundersaltstressbyincreasingthecytokinincontent2025": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:thefirstgeneralelectrontransferreductionsofcarboxylicacidderivativesusingsamariumdiiodide2014": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:theimportanceoflinoleicacidinpoultrydiets1981": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:themicrotommodelsystemasatooltodiscovernovelhormonalfunctionsandinteractions2010": {
 "pmcid": "",
 "status": "no_pmcid"
 },
@@ -9064,11 +11568,47 @@
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:thepotentialofpseudomonasbacteriaasbiocontrolagentsagainstmultipleplantpathogens2020": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:theresponseofrootsystemarchitecturetosoilcompaction2013": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:theroleofabscisicacidinfruitdevelopmentintomato2009": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:tomatoantherandpollendevelopmentunderhightemperature2017": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:tudedelargulationtranscriptionnelledelaformationduboisxylmesecondaire2023": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:tudedesinversionsthermiquesapplicationauxcoulementsatmospghriquesdansdesvallesencaisses1996": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:understandingthemechanismsbehindonionbulbdormancyinrelationtothepotentialforimprovedonionstorage2006": {
 "pmcid": "",
 "status": "no_pmcid"
 },
+"t:unravelingthefunctionofbacterialtypephosphoenolpyruvatecarboxylaseinvascularplants2016": {
+"pmcid": "",
+"status": "no_pmcid"
+},
 "t:untersuchungenzufruchtfleischfestigkeitundzellwandabbauvonapfelfrchtenwhrendderlagerungunterbesondererbercksichtigungdes2012": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:veksttranspirasjonogabsisinsyrereguleringicucumissativusbetydningenavluftfuktighetogblttlys2016": {
+"pmcid": "",
+"status": "no_pmcid"
+},
+"t:vermicomposthumicacidandureapulverizationsassustainablepracticesonthefaceofclimaticextremitiestoincreasegrapeyieldandqua2021": {
 "pmcid": "",
 "status": "no_pmcid"
 }
