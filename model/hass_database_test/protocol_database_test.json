@@ -1,0 +1,57 @@
+{
+  "title": "Database test: frozen Gwanpua temperature factor vs temperature-blind and fitted rules on the open Hass ripening database",
+  "date_frozen": "2026-12-11",
+  "authorship": "AI-written (Claude); student review pending",
+  "purpose": "Replace the 4-6 effective points of each earlier blind holdout with every usable within-lot contrast in the open database, for the paper's headline (ripening-temperature transfer) and the known weak spot (storage history).",
+  "status_of_evidence": {
+    "label": "out-of-sample, NOT fully blind",
+    "why_not_blind": [
+      "The database contains no unseen-source experiment that varies ripening temperature (value-free census, 11 Dec), so a blind test of the headline is impossible from it.",
+      "The coordinator (this Claude session) saw summary values of many sources in reader reports while the database was built, and some sources are 'seen' or 'exposed' in sources.csv."
+    ],
+    "why_still_out_of_sample": "The model was frozen on 8 Dec and has no parameter fitted to any source used here. Sources used to calibrate or test it are excluded (Xavier 2024, Erickson & Yamashita 1964, Nthai 2017 / Mathaba 2015 group; Hopkirk is not in the table). Every design choice below is a mechanical rule fixed before scoring.",
+    "blind_subanalysis": "unseen-source blocks only, reported separately and descriptive (few sources)."
+  },
+  "inputs": {
+    "outcomes": "data/hass_ripening_db/merged/ripening_times_analysis.csv, sha256 in input_hash.json (provisional: student hand check pending)",
+    "design": "lot_assignment_task.csv (value-free) -> lot_assignment.csv, filled by a separate AI agent that sees no outcome values; it is committed and hashed BEFORE scoring",
+    "eligibility_before_labels": "independent rows; source not used to build or test the model; untreated arm (treatment empty, 'control', 'none', 'untreated'); ripening temperature recorded; source has >= 2 distinct conditions",
+    "eligibility_from_labels": "endpoint_family in {eating_ripe, climacteric_peak, shelf_life}; air storage; at most one constant storage temperature then one constant ripening temperature; lot not a pooled mean"
+  },
+  "model": "M0 FACTOR: frozen mechanism, central parameters, chamber 0.0 uL/L, days from transfer to firmness <= 15 N at the ripening temperature after the storage phase (unchanged holdout machinery; freeze_database.py). 400 Table 2 draws x chambers 0.0 and 0.1 for intervals. A hung solver call (> 120 s) is an undefined draw and is counted.",
+  "competitors": {
+    "BLIND": "no effect of storage or ripening temperature within a block",
+    "FIT-LOSO": "empirical rule log(days) = a_block - b*(T_rip - 20)/10 - k*storage_days*2^((T_store - 20)/10), b and k fitted by least squares on block-centred data of all OTHER sources (leave-one-source-out, same block kind)",
+    "Q10-2": "textbook rule for temperature blocks: days halve per +10 C of ripening temperature"
+  },
+  "blocks": {
+    "T": "same lot, endpoint family and storage condition; >= 2 ripening temperatures (temperature transfer, the headline)",
+    "S": "same lot, endpoint family and ripening temperature; >= 2 storage conditions (storage history)",
+    "duplicates": "rows with identical conditions in a lot are averaged on the log scale first"
+  },
+  "metric": "within each block, centre observed and predicted log days on their block means; block error = mean absolute difference. Average blocks within a source, then sources equally (MACLE). Observations and predictions are floored at 0.5 d before logs.",
+  "matched_cells": "a block where M0 FACTOR is undefined is dropped for EVERY competitor and counted (lesson from holdout 4).",
+  "hypotheses": {
+    "H1_T_vs_BLIND": "M0 FACTOR vs BLIND on T blocks",
+    "H2_T_vs_FIT": "M0 FACTOR vs FIT-LOSO on T blocks",
+    "H3_S_vs_BLIND": "M0 FACTOR vs BLIND on S blocks",
+    "H4_S_vs_FIT": "M0 FACTOR vs FIT-LOSO on S blocks",
+    "decision_rule": "paired bootstrap over sources (10,000 resamples, seed 20261212) of the source-level difference in MACLE: BEATS if the 95% interval is entirely below 0, LOSES if entirely above 0, otherwise NO DIFFERENCE. With few sources (T: about 5) NO DIFFERENCE is expected and must be reported as inconclusive, not as parity."
+  },
+  "secondary": [
+    "M0 vs Q10-2 on T blocks",
+    "FIT-LOSO vs BLIND (does any temperature/storage rule help at all?)",
+    "share of observed centred values inside M0's 90% interval (union over chambers of 5-95% draw quantiles, block-centred per draw; blocks with < 20 defined draws skipped)",
+    "signed M0 error (positive = observed effect larger than predicted)",
+    "eating_ripe-only and unseen-only re-runs"
+  ],
+  "sensitivity_after_hand_check": "After the student's 15% hand check, any corrected re-read is applied, the analysis table rebuilt, and score_database.py rerun once. Both results are reported; the preregistered primary stays the first run. A changed verdict is stated in the README.",
+  "order": [
+    "1 hash and push this protocol, score_database.py, freeze_database.py, lot_assignment_task.csv, input_hash.json",
+    "2 run freeze_database.py; commit frozen_database.npz/.json",
+    "3 commit and hash lot_assignment.csv (value-free agent)",
+    "4 run score_database.py once; commit results",
+    "5 two independent AI audits; corrections appended, never edited in place"
+  ],
+  "dry_run": "score_database.py was run on synthetic values, synthetic lots and synthetic predictions (D:/hass_ripening_db_sources/_dryrun_dbtest/) before hashing; no real outcome was read by any script before step 4."
+}

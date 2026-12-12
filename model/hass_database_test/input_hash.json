@@ -1,0 +1,12 @@
+{
+ "analysis_csv": "merged/ripening_times_analysis.csv",
+ "sha256": "032973937a0548644574c93596d8826d49c17678efb7d7a36b98f8808e7a5e25",
+ "excluded_model_used": [
+  "EricksonYamashita1964_temperature",
+  "Mathaba2015_WAC8_abs",
+  "Mathaba2015_colour",
+  "Nthai2017_UL_MSc",
+  "Xavier2024_deepLearning",
+  "Xavier2024_photodataset"
+ ]
+}
