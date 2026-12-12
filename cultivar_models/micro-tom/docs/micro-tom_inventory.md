@@ -136,7 +136,9 @@ that hold only unverified or out-of-domain rows.
 
 ### Clusters with an in-domain or conditional series
 
-The two exposure readings are fixed in the claim page:
+The claim page fixes only one exposure case: the UC Davis 20 C arm is not exposed (claim page section 7). The two
+readings below are this report's, and the more cautious one is shown so the test count is not overstated. Protocol
+draft section 4 adopts the series rule as primary and the any-series rule as a sensitivity.
 - **Series rule:** a cluster is exposed if its own in-domain series was seen or partly exposed.
 - **Any-series rule:** a cluster is exposed if any Micro-Tom series of that cluster was seen or partly exposed.
 
@@ -157,7 +159,7 @@ temperature. Those are robustness rows only.
 
 **Test pool size** (unexposed clusters with an in-domain series, by rule; a design count, not a result):
 
-| Exposure reading | Firm unexposed test clusters | G | If the protocol admits stage-axis series (adds Meijo) |
+| Exposure reading | Unexposed test clusters (4-point count pending) | G | If the protocol admits stage-axis series (adds Meijo) |
 |---|---|---|---|
 | Series rule | Northwest A&F, UC Davis 20 C, Akdeniz | 3 | 4 |
 | Any-series rule | Northwest A&F, Akdeniz | 2 | 3 |
@@ -171,8 +173,10 @@ The strict structure gives the same clusters: S03, S09 and S23 (S24 conditional)
   no interval claim and no confirmatory verdict. The smallest attainable p is 0.25.
 
 **Two points to note**
-- **The test count may shrink.** The firm count rests on C017 and C022 (Northwest A&F). Their point count is not yet
-  verified, so either could be re-graded B in Phase 4. Under the claim-page domain, a B series with at least 4
+- **The test count may shrink.** The 4-point rule (brief, `<data_rules>`) is unconfirmed for two of the three
+  clusters: C017 and C022 (Northwest A&F) and C132a (UC Davis 20 C) all have unverified point counts, and the
+  `grade_points_check` column only covers A/A- rows. Akdeniz (C300, 5 points from Methods) is the only confirmed
+  one. The sealed Phase 4 digitisers confirm the counts. C017 or C022 could be re-graded B there. Under the claim-page domain, a B series with at least 4
   points and a stated temperature is still in domain, so the cluster stays in the test pool unless the count turns
   out to be under 4.
 - **Phase 2 decisions:** which exposure reading counts, whether stage-axis or non-mature-green series are admitted,
@@ -191,6 +195,9 @@ The strict structure gives the same clusters: S03, S09 and S23 (S24 conditional)
   recorded none of them.
 - The batch 7 screener briefly printed Results text from C316, a Northwest A&F on-vine paper. See
   `data/micro-tom_exposure_audit.md`, addenda (2026-12-11) and (c).
+- **Also in Northwest A&F (P03):** the full text of C017 was downloaded and hashed on 2026-10-25 for a wild-type
+  image queue (exposure audit addendum b). No ethylene value from it was read or recorded, but the download is
+  listed here beside the C316 contact, since both concern the same candidate test cluster.
 - The main session's exposure classes are unchanged. Phase 2 must state whether screener contact affects the split.
 
 **Exposure check of new rows** (four-source presence scan; metadata-only classification of any hit):
