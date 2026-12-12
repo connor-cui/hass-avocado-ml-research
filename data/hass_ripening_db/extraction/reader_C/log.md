@@ -58,3 +58,7 @@
 - [C5] UNAM_0040643_exportacion: 1 ripening row (1/2 sazon fruit held 6 d at ambient to reach 'maduro'; operational interval; T null).
 - [C7] MorenoVelazquez2025_altitud: 3 firmness curves (Fig 3, 3 altitudes x 7 days at 20 C, unstored, gf; d20 1957 m from text 67.4) + 3 extra low-conf ripening rows from text (1000-1500 gf at 11/11/6 d). Read from Parra2025_altitud/src.pdf.
 - [C6] Villanueva1990_LaSalle: 2 ripening rows (lot a: ripe 5 d after transfer to 21 C after ~3 wk at 4 C; lot b: 10 d at 21 C unstored) and 104 firmness points (lot a, 3 packagings x 3 samples, mesocarp Tabla V + exocarp Tabla IV, days 19-24 from start of storage, kgf).
+- [C7] Burdon2024_NSC: 4 ripening rows (Table 1 unstored H1-H3 12.8/11.8/13.9 d SEM; stored 5 C 28 d -> 20 C range 4.0-5.5 d, midpoint 4.75) + 3 at-harvest firmness points (96.1/105.9/92.2 N).
+- [C7] Eaks1966_ethylene_CAS50: 7 ripening rows from text (early season 0/6/12/24 h ethylene = 10/10/8/5 d; late 0/6/24 h = 6/5/4.5 d from harvest, 20 C). Early 12 h conflict: results -2 d vs summary -1 d (recorded 8). No firmness data in PDF.
+- [C6] Kassim2013_UKZN_MSc: 252 firmness points (exterior puncture N; Exp I Table 3.7: 9 pre-pack/pack combos x 5 holding conditions x days 0-12; Exp II Table 4.6: 9 combos x cold chain (d0-28) / ambient (d0-14)); held continuously, no ripening times.
+- [C7] BeiroValenzuela2025_C7: 2 low-conf ripening rows (sampling schedule at 22 C from harvest: ready-to-eat 8-9 d -> 8.5, overripe 12-14 d -> 13; shared by all 3 cultivars). No firmness data.
