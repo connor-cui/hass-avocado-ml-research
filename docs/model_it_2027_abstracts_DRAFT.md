@@ -49,7 +49,7 @@ number, qualifier or claim was weakened. Earlier versions are in git history (0c
 
 ### A (final). Ailsa Craig
 
-**Title:** Can an avocado ripening model predict tomato? A locked, one-shot test on held-out laboratories
+**Title:** Cross-species model transfer for fruit ripening: an avocado ethylene model outperforms every competitor in a locked, one-shot multi-laboratory tomato forecasting challenge
 
 **Abstract:**
 
@@ -73,8 +73,7 @@ two-temperature experiment are in preparation.
 
 ### H (final). Hass
 
-**Title:** Six decades of avocado data put a ripening model to the test: it handles ripening temperature but fails
-after cold storage
+**Title:** Sixty years, one model: stress-testing a mechanistic avocado shelf-life predictor reveals fivefold temperature accuracy and a cold-storage blind spot
 
 **Abstract:**
 
@@ -97,8 +96,7 @@ as the next problem for mechanistic shelf-life prediction.
 
 ### E (final). Hass hybrid machine learning
 
-**Title:** Machine learning inside a mechanistic avocado ripening model: 100,000-fold faster inference and black-box
-accuracy, and where they break
+**Title:** Hybrid scientific machine learning for avocado ripening digital twins: 100,000-fold faster Bayesian inference, black-box accuracy and the cross-study transfer frontier
 
 **Abstract:**
 
@@ -122,8 +120,7 @@ transfer across studies is the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
 
-**Title:** How reliable are temperature effects estimated from published ripening curves? A profile-likelihood
-stress test in tomato
+**Title:** Hidden uncertainty in ripening temperature kinetics: a profile-likelihood identifiability stress test shows batch timing can make tomato activation energy estimates five times less precise
 
 **Abstract:**
 
