@@ -150,6 +150,7 @@ def main() -> None:
         if route != "title_screen":
             r["final_route"], r["screen_reason"] = route, {
                 "design_screen": "open full text flags Micro-Tom and ethylene",
+                "design_screen_R4": "R4: open full text flags Micro-Tom; ripening/postharvest/storage title; no ethylene flag",
                 "exclude_no_design": "open full text lacks a Micro-Tom or ethylene flag",
                 "exclude_R1_title": "R1 (revised): S4/S6-only record, title names neither tomato nor a fruit/ripening/quality/ethylene term"}.get(route, "")
         else:

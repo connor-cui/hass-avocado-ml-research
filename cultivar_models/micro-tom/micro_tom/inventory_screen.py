@@ -197,6 +197,10 @@ CACHE_PATH = r"D:\Connor's_Drive\Codex_Editing_downloads\micro-tom\logs\screen_f
 SOURCE_COUNT: dict[str, int] = {}
 
 
+RIPEN_TITLE = re.compile(r"ripen|post[\s\-]?harvest|shelf[\s\-]?life|softening|climacteric|"
+                         r"fruit (?:quality|development|colou?r)|storage", re.I)
+
+
 def _pattern_key() -> str:
     return hashlib.sha256(json.dumps({f: p.pattern for f, p in PATS.items()}, sort_keys=True).encode()
                           + b"v2-tagstrip").hexdigest()[:16]
@@ -318,6 +322,10 @@ def main() -> None:
             r["route"] = "title_screen"
         elif fl["f_microtom"] and fl["f_ethylene"]:      # postharvest flag recorded only (on-vine series are kept)
             r["route"] = "design_screen"
+        elif fl["f_microtom"] and RIPEN_TITLE.search(dehyphen(r.get("title") or "")):
+            # R4 (third-check fix 1, 2026-12-12): a Micro-Tom full text with a ripening/postharvest/storage title but
+            # no ethylene flag goes to the metadata-only design screen, which decides whether ethylene was measured.
+            r["route"] = "design_screen_R4"
         else:
             r["route"] = "exclude_no_design"
         n += 1

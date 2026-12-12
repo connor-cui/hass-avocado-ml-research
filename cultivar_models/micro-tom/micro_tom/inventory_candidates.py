@@ -41,7 +41,7 @@ def new_candidates(dry: bool) -> None:
     dois = {c["doi"].lower() for c in cands if c["doi"]}
     pmids = {c["pmid"] for c in cands if c["pmid"]}
     titles = {norm(c["title"]) for c in cands}
-    new = [s for s in screened if s["final_route"] in ("design_screen", "design_screen_record")
+    new = [s for s in screened if s["final_route"] in ("design_screen", "design_screen_record", "design_screen_R4")
            and not ((s["doi"] and s["doi"].lower() in dois) or (s["pmid"] and s["pmid"] in pmids)
                     or norm(s["title"]) in titles)]
     last = max(int(c["key"][1:]) for c in cands)
