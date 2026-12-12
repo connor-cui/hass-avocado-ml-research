@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-10.
+GitHub. Last update: 2026-12-11.
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -45,6 +45,13 @@ Synthetic dry run only (made-up data with true Ea 70 kJ/mol on the development d
 - Timing-noise recovery done 12-11: a 10 % between-series timing spread raises the Ea SD from 3.5 to 19 kJ/mol
   and drops coverage to 4/12, with residuals barely changing. Most serious weakness found; proposed fix is a
   labelled after-gate sensitivity (per-series random time-scale). Run one study at a time (memory is tight).
+- Timing random effect built and evaluated 12-11 (synthetic only; report 5e-5h, scoreboard
+  `results/evaluation/scoreboard_synthetic.csv`): per-series log time-scale, off by default, frozen objective
+  unchanged (`tests/test_time_re.py`). At 10 % timing spread: Ea SD 19 -> 5.2, coverage 4/12 -> 11/12; at Ea 35
+  8/8 with no bias; at Ea 90 covers 8/8 but both models read ~18 low. Partial fix only for a 1-day lag (7/12,
+  -6 bias) or per-lot ripeness offset (8/12). tau too small is the costly error; provisional tau 0.2 (deviations
+  log). Ranked diagnosis rewritten (report section 8). Next: deep research on lag/ripeness random effects, tau from
+  literature, sampler; then a double independent critique.
 - Candidate methods not in the frozen protocol: `momotaro/sampler.py` (ensemble MCMC). Anything adopted for the
   real run must be logged as a deviation or labelled sensitivity before the gate opens.
 
