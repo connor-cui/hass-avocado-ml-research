@@ -1,0 +1,33 @@
+0/81804 23:23:26
+5000/81804 23:23:47
+10000/81804 23:24:14
+15000/81804 23:26:41
+20000/81804 23:29:06
+25000/81804 23:30:22
+30000/81804 23:31:16
+35000/81804 23:31:16
+40000/81804 23:31:16
+45000/81804 23:33:33
+50000/81804 23:33:33
+55000/81804 23:33:46
+60000/81804 23:35:55
+65000/81804 23:35:55
+70000/81804 23:35:55
+75000/81804 23:35:55
+80000/81804 23:36:01
+{
+ "frozen_utc": "2026-12-12T04:36:10.127487+00:00",
+ "n_conditions": 102,
+ "n_draws": 400,
+ "seed": 20261208,
+ "milestone": "firmness_below_15N_day (days from transfer to ripening temperature)",
+ "model_sha256": "ca527e671982392ab718c5e693ca137221f9b22e6a1bfdde74d6dd3fd9b7fb18",
+ "design_sha256": "d34bbdb56d3e2b23dc2ad0a3f47f44b35d55a8477f142fe8217fc189b94d2beb",
+ "npz_sha256": "83bff2932fdc08528f3e48d93f486a15833c6cd47d30bdc2afbe51e7d1fd69f9",
+ "note": "Frozen from the value-free design file only, before scoring.",
+ "failed": {
+  "c0.0": 1055,
+  "c0.1": 227
+ },
+ "timed_out_limit_s": 120.0
+} timed_out=23
