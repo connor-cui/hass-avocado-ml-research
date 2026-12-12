@@ -291,6 +291,32 @@ datasets from 5b/5e with tau 0.05, 0.1 and 0.2 (same datasets, so the rows are p
   side: 0.2 unless the literature review finds that lot-to-lot ripening-time CVs in tomato exceed 20%. This is fixed
   before any Momotaro data are fitted and is not tuned on any real score.
 
+### 5h. Does it hold at other true Ea values? (`eval_time_re.py range`)
+Timing spread s 0.1, true Ea 35 or 90 (f0 0.24, sigma 0.15), frozen and random effect (tau 0.1) on the same 8
+datasets each. For comparison, 5a gives the no-noise frozen results at the same truths.
+
+| Truth Ea | Model | Bias | Median error | SD | RMSE | Coverage (misses above / below) | Median width | Interval score |
+|---|---|---|---|---|---|---|---|---|
+| 35 | frozen, no noise (5a, 12 reps) | | median ratio 1.02 | | 2.4 | 11/12 | 9.7 | |
+| 35 | frozen | +5.4 | +3.8 | 12.0 | 12.5 | 3/8 (3 / 2) | 11.6 | 181 |
+| 35 | random effect | +0.4 | 0.0 | 3.9 | 3.7 | 8/8 | 14.0 | 14 |
+| 90 | frozen, no noise (5a, 12 reps) | | median ratio 0.93 | | 9.6 | 11/12 | 44.2 | |
+| 90 | frozen | -18.1 | -23.2 | 15.0 | 22.9 | 5/8 (0 / 3) | 46.8 | 140 |
+| 90 | random effect | -17.6 | -19.1 | 8.4 | 19.3 | 8/8 | 50.1 | 50 |
+
+**What it means.**
+- **At low Ea (35) the random effect is close to ideal.** No bias, SD 3.9, every interval covers, and the interval
+  score falls 13-fold. The frozen model at this truth covers only 3/8.
+- **At high Ea (90) both models read about 18 kJ/mol low.** Timing noise makes the known low bias (5a: median 0.93
+  without noise) about three times worse. The random effect does not remove it. Its intervals still cover in 8/8,
+  only because they are about 50 kJ/mol wide and reach far upward. The cause is section 4: above about 85 the 15 C
+  series cannot take off, so nearly all temperature information comes from 20 C against 25 C. That is exactly the
+  contrast lot timing disturbs (5c).
+- **The +3 bias at Ea 59 (5e) is not general.** It is absent at 35, and it reverses to a large negative one at 90.
+  How biased the estimate is depends on where the true Ea sits relative to the take-off threshold.
+- **So a high Momotaro estimate would need care.** If the fit lands at or above about 80, the point estimate is
+  probably too low and only the upper part of the interval is informative. Report the interval, not the point.
+
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
 Truth 90: 62.7 (genuine optimum; 16 starts agree; non-PD Hessian -> counts as failure) and 71.0 (converged after
@@ -409,7 +435,7 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 | Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
 | Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
 | Timing-noise recovery | done: s = 0.1 gives Ea SD 19 (vs 3.5) and coverage 4/12 | exploratory; never replaces criterion 4 |
-| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau too small hurts more than too large (5g), provisional tau 0.2; range batch running | labelled sensitivity after the gate; tau to be fixed before any real score |
+| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau too small hurts more than too large (5g), provisional tau 0.2; at Ea 35 near ideal (8/8, no bias), at Ea 90 covers 8/8 but both models read ~18 low (5h) | labelled sensitivity after the gate; tau to be fixed before any real score |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |
