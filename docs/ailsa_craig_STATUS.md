@@ -30,6 +30,10 @@ embargo allowed, parent decides on the name) before the metadata re-screen; sow 
 analyser (test C, the critical path); optional library copies of the 9 priority papers and sending the author emails
 (`docs/ailsa_craig_testB_author_requests_DRAFT.md`).
 
+**NEW GOAL (2026-12-12): Model-IT 2027 (ISHS, Stellenbosch, 27-30 Sep 2027).** Abstract deadline **15 Dec 2026**.
+Three fact-checked drafts in `docs/model_it_2027_abstracts_DRAFT.md` (A Ailsa Craig, H Hass, D Momotaro). The student
+edits, creates their ISHS account and submits; nothing is submitted. Full paper due 31 Jul 2027 if accepted.
+
 **All three tomato arms are stopped (2026-12-12), each with its own "STOPPED HERE" note:**
 
 | Arm | Branch | Last commit | Resume note |
