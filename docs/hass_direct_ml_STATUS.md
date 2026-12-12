@@ -19,6 +19,11 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
   - **Batches 1–3:** both readers were interrupted by a usage limit and then resumed. Their partial output is committed (`416c57d`).
   - **Batches 4–6:** not started.
   - **After wave 2:** rerun `merge_readers.py`, build third-read task lists for the wave 2 sources, run the third reads, then `adjudicate.py`. After that, produce the 15% student spot-check list (rng 20261212).
+- **Database v0.1 done (11 Dec, late):** waves 1 and 2 are double-read, and all disagreements have had a third read and adjudication.
+  - Counts: 1,051 primary ripening-time rows (78 sources) and 2,352 primary firmness points (72 sources), from 117 sources.
+  - Read first: `data/hass_ripening_db/README.md`, which covers the limits (endpoints differ, firmness units cannot be compared, duplicates are flagged but not removed).
+  - **Next (student):** hand-check the 510 rows in `human_check.csv` (rng 20261212), and the optional manual downloads (33 sources).
+  - **Next (AI):** after the hand check, build a duplicate-resolved analysis table. Do not open the sealed groups until a model is frozen against them.
 - **Resume point (11 Dec, ~21:30):** wave 2 is fully double-read (`207c105`). Interim merge: 948 primary ripening rows from 70 sources, 1,927 primary firmness points.
   - **Now running:** third reads for 35 wave-2 sources (`merged/third_read_tasks_w2/batchC5-8.txt`).
   - **Then:** run `adjudicate.py`, then the 15% student spot-check list (rng 20261212), then the database README.
