@@ -41,18 +41,19 @@ from GitHub. Last update: 2026-12-11 evening (third-check fixes being applied; r
 
 ## How to resume
 
-**Exact resume point (2026-12-11, 22:55).**
-- Running: the full re-screen with the third-check ethylene-flag fix, then the record screen. The log is in
-  `D:\Connor's_Drive\Codex_Editing_downloads\micro-tom\logs\screen_rerun.log`.
-- Progress: the first pass over 1,518 records finished, with 44 full-text failures; they are now being retried
-  serially. If the run was lost, rerun `micro_tom/inventory_screen.py` and then `micro_tom/inventory_record_screen.py`.
+**Exact resume point (2026-12-12, 05:40).**
+- The re-screen is done, with full texts from NCBI PMC and Europe PMC as the fallback: 1,872 unique records. No
+  record lost a full-text read compared with the earlier screen. Route R4 added 34 records, and 48 new candidates
+  (C500-C547) are in `results/inventory/design_screen/batch_13_input.csv` and `batch_14_input.csv`.
+- Running: two metadata-only design screeners writing `batch_13_output.csv` and `batch_14_output.csv`. If they are
+  lost, rerun them with the batch 9-12 brief plus the R4 note (the brief is in `docs/micro-tom_ai_log.md` once
+  logged).
 - Then:
-  1. `micro_tom/inventory_candidates.py --dry-run`, then key the new candidates (C500 and up);
-  2. design-screen them with metadata-only subagents;
-  3. rebuild with `inventory_build.py`;
-  4. add search-log rows for S6_back_4, S6_fwd_4 and S6_fwd_4oc;
-  5. correct the report against third-check items 2-8;
-  6. hash the files and close Phase 1.
+  1. presence-check any new includes;
+  2. rebuild with `inventory_build.py`;
+  3. correct the report against third-check items 2-8;
+  4. hash the files and close Phase 1;
+  5. fill the [P1] counts in the Phase 2 draft.
 - Phase 2 draft v0.2 (`docs/micro-tom_protocol_DRAFT.md`) waits for the final Phase 1 counts (marked [P1]).
 
 
