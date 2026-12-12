@@ -295,6 +295,26 @@
 }
 ]
 },
+"10.1016/j.postharvbio.2013.07.026": {
+"author": [
+{
+"family": "Bu",
+"given": "Jianwen"
+},
+{
+"family": "Yu",
+"given": "Yucong"
+},
+{
+"family": "Aisikaer",
+"given": "Guzhanuer"
+},
+{
+"family": "Ying",
+"given": "Tiejin"
+}
+]
+},
 "10.1016/j.postharvbio.2014.06.005": {
 "author": [
 {
@@ -364,6 +384,78 @@
 {
 "family": "Nagata",
 "given": "Yu"
+}
+]
+},
+"10.1016/j.postharvbio.2024.113243": {
+"author": [
+{
+"family": "Duan",
+"given": "Wenhui"
+},
+{
+"family": "Shan",
+"given": "Shuangshuang"
+},
+{
+"family": "Ye",
+"given": "Xiaoyun"
+},
+{
+"family": "Ni",
+"given": "Shen"
+},
+{
+"family": "Wang",
+"given": "Qing"
+},
+{
+"family": "Zhang",
+"given": "Zhengke"
+},
+{
+"family": "Meng",
+"given": "Lanhuan"
+},
+{
+"family": "Zhu",
+"given": "Lisha"
+},
+{
+"family": "Yang",
+"given": "Jiali"
+},
+{
+"family": "Song",
+"given": "Hongmiao"
+},
+{
+"family": "Xu",
+"given": "Xiangbin"
+}
+]
+},
+"10.1016/s2095-3119(16)61569-1": {
+"author": [
+{
+"family": "Mansourbahmani",
+"given": "Saeideh"
+},
+{
+"family": "Ghareyazie",
+"given": "Behzad"
+},
+{
+"family": "Kalatejari",
+"given": "Sepideh"
+},
+{
+"family": "Mohammadi",
+"given": "Reza Salehi"
+},
+{
+"family": "Zarinnia",
+"given": "Vahid"
 }
 ]
 },

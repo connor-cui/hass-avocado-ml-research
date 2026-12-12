@@ -68,6 +68,8 @@ strict,C063,C302,strict: PI of one is author of the other ezura hiroshi
 strict,C064,C117,strict: PI of one is author of the other purgatto eduardo
 primary,C064,C298,a: shared PI purgatto eduardo
 strict,C064,C298,a: shared PI purgatto eduardo
+primary,C064,C391,b: same institute BR-USP-FCF-FoodNutrition
+strict,C064,C391,b: same institute BR-USP-FCF-FoodNutrition
 primary,C077,C091,b: same institute CN-SCAU-Hort
 strict,C077,C091,b: same institute CN-SCAU-Hort
 primary,C077,C117,"c: shared authors bouzayen mondher, hu guojian"
@@ -140,4 +142,6 @@ primary,C224,C231,a: shared PI saltveit mikal e
 strict,C224,C231,a: shared PI saltveit mikal e
 primary,C225,C231,a: shared PI beckles diane m
 strict,C225,C231,a: shared PI beckles diane m
+primary,C298,C391,b: same institute BR-USP-FCF-FoodNutrition
+strict,C298,C391,b: same institute BR-USP-FCF-FoodNutrition
 strict,C299,C324,strict: PI of one is author of the other li zhengguo
