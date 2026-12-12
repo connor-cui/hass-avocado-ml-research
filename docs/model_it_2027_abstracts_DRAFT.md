@@ -188,32 +188,36 @@ confirmed and added to E; items 1-2 (MCMC repair) running, 3-4 literature passes
 known; preregistering it now would be in name only), 6 done post hoc (Q10 wins only on Nthai; temperature-blind beats
 the model in 4 of 7 warm rows).
 
-## H v5 candidate (PENDING the Hass audits; do not submit until confirmed)
+## H v5 candidate (PENDING audit A; do not submit until confirmed)
 
-The Hass session ran the storage-term blind test (preregistered in its repo at d03f791, sealed extraction 8e9f980,
-scored once at b235a35; numbers checked in `model/hass_storage_term/README.md` on main). Two audits are still
-running. If they confirm, this replaces H's body; the title stays. Words: 299. Dropped from v4 to make
-room: the 1992 hold (inconclusive), "two of four data sets", and the post hoc fitted-Arrhenius comparison. Added: the
-storage-term blind test (beats no-storage, 26 % lower error; ties the frozen model), the post hoc 40-of-40 result, and
-the secondary blind temperature test the frozen model lost to Q10 (reported, since hiding it would conceal a negative
-result). "Hash-locked" is used instead of "preregistered" (wording rule).
+The Hass session ran the storage-rule blind test (locked at d03f791, sealed extraction 8e9f980, scored once at
+b235a35). Audit B (`model/hass_storage_term/audit_storage_B.md`, corrections at 671639b) confirmed the procedure but
+corrected over-claims, which this version applies:
+- Two sealed storage data sets (five lots), not three.
+- The rule is an empirical storage rule, not a mechanism repair.
+- No "26 %" lead and no "threefold": with five lots, neither difference is robust.
+- "40 lots" is now "all four lots of one data set".
+- The 10-vs-22 °C thesis result is left out. The audit says it is not evidence about the temperature response (one
+  thesis, a colour export limit, different harvest batches).
+- The packer closing line is replaced.
+Audit A is still running. Words: 301. The title stays.
 
 Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond calibration data. We
 asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius temperature rates
-extends beyond its 5 to 20 °C calibration, and whether its storage response can be repaired. We tested it unchanged on
+extends beyond its 5 to 20 °C calibration, and whether its storage response can be improved. We tested it unchanged on
 independent experiments from 1964 to 2025, scoring each once under hash-locked rules. On the 1964 series the model was
 five times more accurate than ignoring temperature (log-ratio error in days to ripeness 0.077 against 0.387), with 45
 % lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
-27 °C its mean error stayed nearly four times lower than ignoring temperature (0.116 against 0.451), although it won
-at only four of six (frozen verdict: fail), and a secondary blind test at 10 and 22 °C favoured the Q10 rule (0.273
-against 0.400). After cold storage it failed: assuming no storage effect was more accurate on matched groups (0.100
+27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
+0.451), although it won at only four of six (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at five
+of six. After cold storage the model failed: assuming no storage effect was more accurate on matched groups (0.100
 against 0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with
-errors backwards at 0 to 2 °C and too strong from 8 °C (post hoc). We then built a one-parameter storage- ageing term
-on development data and tested it once, hash-locked, on three sealed data sets: it cut error 26 % below assuming no
-storage effect (0.151 against 0.204) but did not beat the frozen model (0.172). Post hoc, all 40 stored lots ripened
-faster than unstored fruit, whereas the frozen model predicted slower ripening after 1 to 3 °C storage in 24 lots; the
-new term cut that error threefold (0.143 against 0.463). For packers, the next gain in shelf- life prediction is
-modelling storage ageing.
+errors backwards at 0 to 2 °C and too strong from 8 °C (post hoc). A one-parameter storage rule fitted on those 13
+sources was then scored once on two sealed storage data sets (five lots): its error (0.151) was lower than the frozen
+model's (0.172) and than no storage effect (0.204), but with five lots neither difference was robust (frozen verdict:
+not passed). Post hoc, in all four lots of one blind data set every storage treatment ripened sooner than unstored
+fruit, while the model predicted slower ripening after 1 to 3 °C storage. Storage history, plausibly through chilling-
+accelerated ripening, is the next target for mechanistic shelf-life prediction.
 
 ## A. Ailsa Craig
 
