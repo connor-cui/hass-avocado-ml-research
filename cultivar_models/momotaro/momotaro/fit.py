@@ -13,6 +13,12 @@ Spec.time_re_sd = tau, each series i gets lt_i ~ N(0, tau^2) and is predicted on
 (a fruit lot whose development runs faster or slower). Rescaling time rescales every rate together, so the take-off
 threshold f*(T) and the peak height are unchanged. Series without an lt entry (new series) use lt = 0. Motivation:
 synthetic timing-noise recovery (docs/momotaro_evaluation_report.md 5b). Use only as a labelled sensitivity.
+
+Per-series maturity random effect (added 2026-12-11; NOT part of the frozen primary analysis, off by default): with
+Spec.f0_re_sd = s_f, each series i whose f0 group is shared with other series gets mf_i ~ N(0, s_f^2) added to its
+group's logit f0 (a fruit lot that starts more or less ripe). Series that already have their own f0 get no mf
+entry. For this autonomous ODE a different start on the same trajectory is equivalent to a time shift, so this term
+also stands in for a lag (reports/Momotaro random effect fixes.md). Use only as a labelled sensitivity.
 """
 from __future__ import annotations
 
@@ -34,6 +40,7 @@ F0_BOUNDS = (float(logit(0.001)), float(logit(0.999)))
 SIGMA_BOUNDS = (np.log(0.01), np.log(3.0))
 PENALTY = 1e10
 LT_BOUNDS = (-1.5, 1.5)          # log time-scale: clocks between 0.22x and 4.5x
+MF_BOUNDS = (-3.0, 3.0)          # logit-f0 maturity offset
 
 
 @dataclass
@@ -48,6 +55,7 @@ class Spec:
     kdiff25: float = M.KDIFF25
     fixed: dict = field(default_factory=dict)   # name -> value (profiles)
     time_re_sd: float | None = None        # tau of the per-series log time-scale random effect; None = frozen model
+    f0_re_sd: float | None = None          # SD of the per-series logit-f0 (maturity) random effect; None = frozen model
 
 
 def f0_key(s, spec):
@@ -58,12 +66,26 @@ def scale_key(s, spec):
     return "DEV" if spec.scale_groups == ("DEV",) else s["experiment"]
 
 
+def mf_ids(series, spec):
+    """Series that get a maturity random effect: those sharing their f0 group with at least one other series."""
+    if spec.f0_re_sd is None:
+        return []
+    keys = [f0_key(s, spec) for s in series]
+    return [s["id"] for s, k in zip(series, keys) if keys.count(k) > 1]
+
+
+def logit_f0(p, s, spec):
+    """Series logit f0: group value plus the series' maturity offset (0 when it has none)."""
+    return p[f"f0:{f0_key(s, spec)}"] + p.get(f"mf:{s['id']}", 0.0)
+
+
 def layout(series, spec):
     names = ["log_theta", "log_kclim", "ea"]
     names += [f"f0:{g}" for g in dict.fromkeys(f0_key(s, spec) for s in series)]
     names += [f"ls:{g}" for g in dict.fromkeys(scale_key(s, spec) for s in series)]
     if spec.time_re_sd is not None:
         names += [f"lt:{s['id']}" for s in series]
+    names += [f"mf:{i}" for i in mf_ids(series, spec)]
     names += ["log_sigma"]
     fixed = dict(spec.fixed)
     if spec.ea_fixed is not None:
@@ -87,6 +109,8 @@ def bounds_for(name):
         return (-LN10, LN10)
     if name.startswith("lt:"):
         return LT_BOUNDS
+    if name.startswith("mf:"):
+        return MF_BOUNDS
     if name == "log_sigma":
         return SIGMA_BOUNDS
     raise KeyError(name)
@@ -107,7 +131,7 @@ def warped_t(p, s):
 
 def predict_series(p, s, spec):
     """Predicted efflux for development series s under parameter dict p (lab-scaled)."""
-    f0 = float(expit(p[f"f0:{f0_key(s, spec)}"]))
+    f0 = float(expit(logit_f0(p, s, spec)))
     return M.efflux(warped_t(p, s), np.exp(p["log_theta"]), np.exp(p["log_kclim"]), 1000.0 * p["ea"], f0, s["temp_c"],
                     log_scale=p[f"ls:{scale_key(s, spec)}"], kdiff25=spec.kdiff25)
 
@@ -122,7 +146,7 @@ def predict_all(p, series, spec):
     for s in series:
         groups.setdefault(s["temp_c"], []).append(s)
     for temp, grp in groups.items():
-        f0s = np.array([float(expit(p[f"f0:{f0_key(s, spec)}"])) for s in grp])
+        f0s = np.array([float(expit(logit_f0(p, s, spec))) for s in grp])
         if len(grp) == 1:
             out[grp[0]["id"]] = predict_series(p, grp[0], spec)
             continue
@@ -171,6 +195,8 @@ def prior_nll(p, spec):
             out += 0.5 * (v / 0.6) ** 2
         elif k.startswith("lt:") and spec.time_re_sd is not None:
             out += 0.5 * (v / spec.time_re_sd) ** 2
+        elif k.startswith("mf:") and spec.f0_re_sd is not None:
+            out += 0.5 * (v / spec.f0_re_sd) ** 2
     return float(out)
 
 
@@ -194,11 +220,12 @@ def start_points(series, spec, n_starts=N_STARTS, seed=SEED, centre=None):
             x0.append(base[n])
         elif n.startswith("f0:"):
             x0.append(float(logit(0.24)) if centre is None or n not in centre else centre[n])
-        elif n.startswith("ls:") or n.startswith("lt:"):
+        elif n.startswith("ls:") or n.startswith("lt:") or n.startswith("mf:"):
             x0.append(0.0 if centre is None or n not in centre else centre[n])
     x0 = np.array(x0, float)
     rng = np.random.default_rng(seed)
-    sds = np.array([15.0 if n == "ea" else (spec.time_re_sd if n.startswith("lt:") else 0.5) for n in free])
+    sds = np.array([15.0 if n == "ea" else (spec.time_re_sd if n.startswith("lt:") else
+                    (spec.f0_re_sd if n.startswith("mf:") else 0.5)) for n in free])
     bnds = np.array([bounds_for(n) for n in free])
     pts = [np.clip(x0, bnds[:, 0], bnds[:, 1])]
     for _ in range(n_starts - 1):
@@ -219,6 +246,8 @@ def prior_resid(p, spec):
     out += [v / 0.6 for k, v in p.items() if k.startswith("ls:") and k not in spec.fixed]
     if spec.time_re_sd is not None:
         out += [v / spec.time_re_sd for k, v in p.items() if k.startswith("lt:") and k not in spec.fixed]
+    if spec.f0_re_sd is not None:
+        out += [v / spec.f0_re_sd for k, v in p.items() if k.startswith("mf:") and k not in spec.fixed]
     return np.array(out)
 
 
