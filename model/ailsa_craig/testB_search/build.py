@@ -133,8 +133,25 @@ def cluster(nodes: list[dict], strict: bool, links: list) -> dict[str, str]:
     return {k: tuple(sorted(m)) for m in comp.values() for k in m}
 
 
+OA_AUTH: dict[str, dict] = {}
+
+
+def load_oa_authors() -> None:
+    """Author lists of design_screen_record papers from record_oa_lookup.csv (OpenAlex display names), so the
+    cluster rule does not need one Europe PMC call per record-route paper."""
+    path = os.path.join(OUTDIR, "record_oa_lookup.csv")
+    if not os.path.exists(path):
+        return
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        if r.get("authors"):
+            OA_AUTH[r["doi"]] = {"authors": [{"family": n.split()[-1], "given": " ".join(n.split()[:-1])}
+                                             for n in r["authors"].split("; ") if n.split()]}
+
+
 def node(key: str, doi: str, last: str, corr: str, inst: str, known: bool, exposed: bool) -> dict:
-    a = authors(doi) if doi else {}
+    a = OA_AUTH.get(doi.lower()) if (doi and key.startswith("R")) else None
+    if a is None:
+        a = authors(doi) if doi else {}
     auth = [norm(f"{x.get('family', '')}|{x.get('given', '')}") for x in a.get("authors", [])]
     pis = [norm(p) for p in [last] + corr.split(";") if p and p.strip()]
     if not last and auth:
@@ -145,6 +162,7 @@ def node(key: str, doi: str, last: str, corr: str, inst: str, known: bool, expos
 
 
 def main() -> None:
+    load_oa_authors()
     known_rows = list(csv.DictReader(open(os.path.join(OUTDIR, "already_inventoried.csv"), encoding="utf-8")))
     ds = list(csv.DictReader(open(os.path.join(OUTDIR, "design_screen.csv"), encoding="utf-8")))
     cand = [r for r in ds if r["verdict"] in ("eligible", "unclear")]

@@ -1,4 +1,260 @@
 {
+"10.1007/s10068-025-01858-3": {
+"authors": [
+{
+"aff": "ICAR-Central Institute of Post Harvest Engineering and Technology, Ludhiana, Punjab India.; ICAR-Central Arid Zone Research Institute, Jodhpur, Rajasthan India.",
+"family": "Sharma",
+"given": "Rajneesh"
+},
+{
+"aff": "ICAR-Central Agroforestry Research Institute, Jhansi, Uttar Pradesh India.",
+"family": "Yadav",
+"given": "Ashok"
+},
+{
+"aff": "ICAR-Indian Institute of Wheat and Barley Research, Regional Station, Shimla, Himachal Pradesh India.",
+"family": "Lata",
+"given": "Charu"
+},
+{
+"aff": "ICAR-Central Arid Zone Research Institute, Jodhpur, Rajasthan India.",
+"family": "Verma",
+"given": "Aman"
+},
+{
+"aff": "ICAR-Central Arid Zone Research Institute, Jodhpur, Rajasthan India.",
+"family": "Singh",
+"given": "Devendra"
+},
+{
+"aff": "ICAR-Central Arid Zone Research Institute, Jodhpur, Rajasthan India.",
+"family": "Rajput",
+"given": "Laxman Singh"
+},
+{
+"aff": "ICAR-Central Agroforestry Research Institute, Jhansi, Uttar Pradesh India.; Department of Botany, University of Rajasthan, Jaipur, Rajasthan India.",
+"family": "Joshi",
+"given": "Ridhi"
+},
+{
+"aff": "ICAR-Central Institute of Post Harvest Engineering and Technology, Ludhiana, Punjab India.",
+"family": "Samota",
+"given": "Mahesh Kumar"
+},
+{
+"aff": "ICAR-Indian Agricultural Research Institute,, New Delhi, India.",
+"family": "Kumar",
+"given": "Sandeep"
+},
+{
+"aff": "ICAR-Central Agroforestry Research Institute, Jhansi, Uttar Pradesh India.; ICAR-Indian Institute of Pulses Research, , Kanpur, Uttar Pradesh India.",
+"family": "Kumar",
+"given": "Kuldeep"
+},
+{
+"aff": "ICAR-Central Agroforestry Research Institute, Jhansi, Uttar Pradesh India.",
+"family": "Ram",
+"given": "Asha"
+},
+{
+"aff": "ICAR-Central Agroforestry Research Institute, Jhansi, Uttar Pradesh India.",
+"family": "Kumar",
+"given": "Naresh"
+},
+{
+"aff": "ICAR-Central Agroforestry Research Institute, Jhansi, Uttar Pradesh India.",
+"family": "Arunachalam",
+"given": "Ayyanadar"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1007/s12298-020-00820-3": {
+"authors": [
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Integral University, Kursi Road, Lucknow, 226026 India.",
+"family": "Singh",
+"given": "Deepika"
+},
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Debnath",
+"given": "Pratima"
+},
+{
+"aff": "Integral University, Kursi Road, Lucknow, 226026 India.",
+"family": "Roohi",
+"given": ""
+},
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Sane",
+"given": "Aniruddha P"
+},
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Sane",
+"given": "Vidhu A"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1007/s12298-021-01015-0": {
+"authors": [
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Kumar",
+"given": "Vinod"
+},
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Integral University, Lucknow, 226026 India.",
+"family": "Singh",
+"given": "Deepika"
+},
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Majee",
+"given": "Adity"
+},
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.",
+"family": "Singh",
+"given": "Shikha"
+},
+{
+"aff": "Integral University, Lucknow, 226026 India.",
+"family": "Roohi",
+"given": ""
+},
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Asif",
+"given": "Mehar Hasan"
+},
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Sane",
+"given": "Aniruddha P"
+},
+{
+"aff": "Plant Gene Expression Lab, Molecular Biology and Biotechnology, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Sane",
+"given": "Vidhu A"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1007/s12298-025-01676-1": {
+"authors": [
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute (Council of Scientific and Industrial Research), Lucknow, 226001 India.; Department of Biotechnology, Bundelkhand University, Jhansi, 284128 India.",
+"family": "Prabhakar",
+"given": "Rakhi"
+},
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute (Council of Scientific and Industrial Research), Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Singh",
+"given": "Rashmi"
+},
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute (Council of Scientific and Industrial Research), Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Gupta",
+"given": "Asmita"
+},
+{
+"aff": "Department of Biotechnology, Bundelkhand University, Jhansi, 284128 India.; Present Address: Department of Horticulture, Aromatic and Medicinal Plants, Mizoram University, Aizawl, 796004 India.",
+"family": "Singh",
+"given": "Rambir"
+},
+{
+"aff": "Plant Gene Expression Lab, CSIR-National Botanical Research Institute (Council of Scientific and Industrial Research), Lucknow, 226001 India.; Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, 201002 India.",
+"family": "Sane",
+"given": "Aniruddha P"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1007/s13205-017-0870-y": {
+"authors": [
+{
+"aff": "Dr. Y.S. Parmar University of Horticulture and Forestry, Nauni, Solan, HP, 173 230, India. nehanjalibtc@gmail.com.",
+"family": "Parmar",
+"given": "Nehanjali"
+},
+{
+"aff": "ICAR-Directorate of Rapeseed-Mustard Research, Bharatpur, Rajasthan, 321 303, India.",
+"family": "Singh",
+"given": "Kunwar Harendra"
+},
+{
+"aff": "ICAR-Directorate of Rapeseed-Mustard Research, Bharatpur, Rajasthan, 321 303, India.",
+"family": "Sharma",
+"given": "Deepika"
+},
+{
+"aff": "ICAR-Directorate of Rapeseed-Mustard Research, Bharatpur, Rajasthan, 321 303, India.",
+"family": "Singh",
+"given": "Lal"
+},
+{
+"aff": "National Institute of Plant Genome Research, New Delhi, 110 067, India.",
+"family": "Kumar",
+"given": "Pankaj"
+},
+{
+"aff": "ICAR-Indian Agricultural Research Institute, Regional Station, Wellington, The Nilgiris, Tamilnadu, 643 231, India.",
+"family": "Nanjundan",
+"given": "J"
+},
+{
+"aff": "Division of Genomic Resources, ICAR-National Bureau of Plant Genetic Resources, PUSA Campus, New Delhi, 110 012, India.",
+"family": "Khan",
+"given": "Yasin Jeshima"
+},
+{
+"aff": "Division of Plant Breeding and Genetics, Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, Chatha, Jammu, J&K, 180 009, India.",
+"family": "Chauhan",
+"given": "Devendra Kumar"
+},
+{
+"aff": "ICAR-Directorate of Rapeseed-Mustard Research, Bharatpur, Rajasthan, 321 303, India.",
+"family": "Thakur",
+"given": "Ajay Kumar"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1007/s13205-017-0991-3": {
+"authors": [
+{
+"aff": "Plant Gene Expression Laboratory, CSIR-National Botanical Research Institute, Lucknow, 226001 India.; Present Address: Department of Forest Genetics and Plant Physiology, SLU, 901 83 Umeå, Sweden.",
+"family": "Singh",
+"given": "Rajesh K"
+},
+{
+"aff": "Plant Molecular Biology Lab, Jain R&D Lab, Agri Park, Jain Irrigation Systems Ltd., Jain Hills, Shirsoli Road, Jalgaon, 425001 India.",
+"family": "Chaurasia",
+"given": "Akhilesh K"
+},
+{
+"aff": "Plant Molecular Biology Lab, Jain R&D Lab, Agri Park, Jain Irrigation Systems Ltd., Jain Hills, Shirsoli Road, Jalgaon, 425001 India.",
+"family": "Bari",
+"given": "Rupesh"
+},
+{
+"aff": "Plant Gene Expression Laboratory, CSIR-National Botanical Research Institute, Lucknow, 226001 India.",
+"family": "Sane",
+"given": "Vidhu A"
+}
+],
+"licence": "",
+"source": "epmc"
+},
 "10.1016/0925-5214(93)90035-2": {
 "authors": [
 {
@@ -23,6 +279,99 @@
 }
 ],
 "licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"source": "crossref"
+},
+"10.1016/j.cub.2013.04.072": {
+"authors": [
+{
+"aff": "John Innes Centre, Norwich Research Park, Norwich, NR4 7UH, UK.",
+"family": "Zhang",
+"given": "Yang"
+},
+{
+"aff": "",
+"family": "Butelli",
+"given": "Eugenio"
+},
+{
+"aff": "",
+"family": "De Stefano",
+"given": "Rosalba"
+},
+{
+"aff": "",
+"family": "Schoonbeek",
+"given": "Henk-Jan"
+},
+{
+"aff": "",
+"family": "Magusin",
+"given": "Andreas"
+},
+{
+"aff": "",
+"family": "Pagliarani",
+"given": "Chiara"
+},
+{
+"aff": "",
+"family": "Wellner",
+"given": "Nikolaus"
+},
+{
+"aff": "",
+"family": "Hill",
+"given": "Lionel"
+},
+{
+"aff": "",
+"family": "Orzaez",
+"given": "Diego"
+},
+{
+"aff": "",
+"family": "Granell",
+"given": "Antonio"
+},
+{
+"aff": "",
+"family": "Jones",
+"given": "Jonathan D G"
+},
+{
+"aff": "",
+"family": "Martin",
+"given": "Cathie"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1034/j.1399-3054.1990.800402.x": {
+"authors": [
+{
+"aff": "",
+"family": "Tong",
+"given": "Cindy B. S."
+},
+{
+"aff": "",
+"family": "Gross",
+"given": "Kenneth C."
+}
+],
+"licence": "http://doi.wiley.com/10.1002/tdm_license_1",
+"source": "crossref"
+},
+"10.1034/j.1399-3054.1993.890130.x": {
+"authors": [
+{
+"aff": "",
+"family": "Saltveit",
+"given": "Mikal E."
+}
+],
+"licence": "http://doi.wiley.com/10.1002/tdm_license_1",
 "source": "crossref"
 },
 "10.1038/s41438-018-0093-3": {
@@ -244,6 +593,67 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1038/s41438-021-00563-6": {
+"authors": [
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Liu",
+"given": "Genzhong"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Yu",
+"given": "Huiyang"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Yuan",
+"given": "Lei"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Li",
+"given": "Changxing"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Ye",
+"given": "Jie"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Chen",
+"given": "Weifang"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Wang",
+"given": "Ying"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Ge",
+"given": "Pingfei"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Zhang",
+"given": "Junhong"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China.",
+"family": "Ye",
+"given": "Zhibiao"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan, China. yyzhang@mail.hzau.edu.cn.",
+"family": "Zhang",
+"given": "Yuyang"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
 "10.1038/s41467-017-02782-9": {
 "authors": [
 {
@@ -340,6 +750,42 @@
 "aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA. jr286@cornell.edu.",
 "family": "Rose",
 "given": "Jocelyn K C"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41598-017-06622-0": {
+"authors": [
+{
+"aff": "Sustainable Agricultural Systems Laboratory, USDA-ARS, Henry A. Wallace Beltsville Agricultural Research Center, Beltsville, MD, 20705-2350, USA.; Department of Biology, Penn State University at Harrisburg, Middletown, PA, 170-57, USA.",
+"family": "Shukla",
+"given": "Vijaya"
+},
+{
+"aff": "Sustainable Agricultural Systems Laboratory, USDA-ARS, Henry A. Wallace Beltsville Agricultural Research Center, Beltsville, MD, 20705-2350, USA.; Department of Biology, Penn State University at Harrisburg, Middletown, PA, 170-57, USA.",
+"family": "Upadhyay",
+"given": "Rakesh K"
+},
+{
+"aff": "Soybean Genomics and Improvement Laboratory, Agricultural Research Service, United States Department of Agriculture, Beltsville, MD, 20705, USA.",
+"family": "Tucker",
+"given": "Mark L"
+},
+{
+"aff": "USDA-ARS Robert W. Holley Center and Boyce Thompson Institute for Plant Research, Cornell University campus, Ithaca, NY, 14853, USA.",
+"family": "Giovannoni",
+"given": "James J"
+},
+{
+"aff": "Department of Biology, Penn State University at Harrisburg, Middletown, PA, 170-57, USA.",
+"family": "Rudrabhatla",
+"given": "Sairam V"
+},
+{
+"aff": "Sustainable Agricultural Systems Laboratory, USDA-ARS, Henry A. Wallace Beltsville Agricultural Research Center, Beltsville, MD, 20705-2350, USA. autar.mattoo@ars.usda.gov.",
+"family": "Mattoo",
+"given": "Autar K"
 }
 ],
 "licence": "cc by",
@@ -555,6 +1001,230 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1042/bj20031800": {
+"authors": [
+{
+"aff": "Department of Life Sciences and The Doris and Bertie Black Center for Bioenergetics in Life Sciences, Ben-Gurion University of the Negev, Beer-Sheva 84105, Israel.",
+"family": "Kalifa",
+"given": "Yossi"
+},
+{
+"aff": "",
+"family": "Gilad",
+"given": "Ayelet"
+},
+{
+"aff": "",
+"family": "Konrad",
+"given": "Zvia"
+},
+{
+"aff": "",
+"family": "Zaccai",
+"given": "Michele"
+},
+{
+"aff": "",
+"family": "Scolnik",
+"given": "Pablo A"
+},
+{
+"aff": "",
+"family": "Bar-Zvi",
+"given": "Dudy"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1073/pnas.0909329107": {
+"authors": [
+{
+"aff": "National Institute of Plant Genome Research, New Delhi 110067, India.",
+"family": "Meli",
+"given": "Vijaykumar S"
+},
+{
+"aff": "",
+"family": "Ghosh",
+"given": "Sumit"
+},
+{
+"aff": "",
+"family": "Prabha",
+"given": "T N"
+},
+{
+"aff": "",
+"family": "Chakraborty",
+"given": "Niranjan"
+},
+{
+"aff": "",
+"family": "Chakraborty",
+"given": "Subhra"
+},
+{
+"aff": "",
+"family": "Datta",
+"given": "Asis"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1073/pnas.1503362112": {
+"authors": [
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Liu",
+"given": "Ruie"
+},
+{
+"aff": "Laboratory for Functional Genomics, Fondation Jean Dausset-Centre d'Études du Polymorphisme Humain, F-75010 Paris, France;",
+"family": "How-Kit",
+"given": "Alexandre"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Stammitti",
+"given": "Linda"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Teyssier",
+"given": "Emeline"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Rolin",
+"given": "Dominique"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Mortain-Bertrand",
+"given": "Anne"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Halle",
+"given": "Stefanie"
+},
+{
+"aff": "Laboratoire de Génomique et Biotechnologie des Fruits, Université de Toulouse, Institut National Polytechnique-École Nationale Supérieure d'Agronomie de Toulouse, F-31326 Castanet-Tolosan, France; Laboratoire de Génomique et Biotechnologie des Fruits, Institut National de la Recherche Agronomique, F-31326 Castanet-Tolosan, France;",
+"family": "Liu",
+"given": "Mingchun"
+},
+{
+"aff": "Research Center for Plant RNA Signaling, College of Life and Environmental Sciences, Hangzhou Normal University, Hangzhou 310036, China;",
+"family": "Kong",
+"given": "Junhua"
+},
+{
+"aff": "Research Center for Plant RNA Signaling, College of Life and Environmental Sciences, Hangzhou Normal University, Hangzhou 310036, China;",
+"family": "Wu",
+"given": "Chaoqun"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Degraeve-Guibault",
+"given": "Charlotte"
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Loughborough, Leics LE12 5RD, United Kingdom;",
+"family": "Chapman",
+"given": "Natalie H"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France;",
+"family": "Maucourt",
+"given": "Mickael"
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Loughborough, Leics LE12 5RD, United Kingdom;",
+"family": "Hodgman",
+"given": "T Charlie"
+},
+{
+"aff": "Laboratory for Functional Genomics, Fondation Jean Dausset-Centre d'Études du Polymorphisme Humain, F-75010 Paris, France; Laboratory for Epigenetics and Environment, Centre National de Génotypage, Commissariat à l'Energie Atomique-Institut de Génomique, 91000 Evry, France;",
+"family": "Tost",
+"given": "Jörg"
+},
+{
+"aff": "Laboratoire de Génomique et Biotechnologie des Fruits, Université de Toulouse, Institut National Polytechnique-École Nationale Supérieure d'Agronomie de Toulouse, F-31326 Castanet-Tolosan, France; Laboratoire de Génomique et Biotechnologie des Fruits, Institut National de la Recherche Agronomique, F-31326 Castanet-Tolosan, France;",
+"family": "Bouzayen",
+"given": "Mondher"
+},
+{
+"aff": "Research Center for Plant RNA Signaling, College of Life and Environmental Sciences, Hangzhou Normal University, Hangzhou 310036, China; School of Life Science, University of Warwick, Coventry CV4 7AL, United Kingdom;",
+"family": "Hong",
+"given": "Yiguo"
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Loughborough, Leics LE12 5RD, United Kingdom;",
+"family": "Seymour",
+"given": "Graham B"
+},
+{
+"aff": "United States Department of Agriculture, Robert W. Holley Center and Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.",
+"family": "Giovannoni",
+"given": "James J"
+},
+{
+"aff": "Laboratory of Fruit Biology and Pathology, University of Bordeaux, Institut National de la Recherche Agronomique, CS20032 Villenave d'Ornon, France; philippe.gallusci@bordeaux.inra.fr.",
+"family": "Gallusci",
+"given": "Philippe"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1073/pnas.1613910113": {
+"authors": [
+{
+"aff": "Horticultural Sciences, Plant Innovation Center, Genetics Institute, University of Florida, Gainesville, FL 32611.; Laboratory of Fruit Quality Biology/Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Hangzhou 310058, People's Republic of China.",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "Horticultural Sciences, Plant Innovation Center, Genetics Institute, University of Florida, Gainesville, FL 32611.",
+"family": "Tieman",
+"given": "Denise M"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; US Department of Agriculture-Agricultural Research Service Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, NY 14853.",
+"family": "Jiao",
+"given": "Chen"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; US Department of Agriculture-Agricultural Research Service Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, NY 14853.",
+"family": "Xu",
+"given": "Yimin"
+},
+{
+"aff": "Laboratory of Fruit Quality Biology/Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Hangzhou 310058, People's Republic of China.",
+"family": "Chen",
+"given": "Kunsong"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; US Department of Agriculture-Agricultural Research Service Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, NY 14853.",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; US Department of Agriculture-Agricultural Research Service Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, NY 14853.",
+"family": "Giovannoni",
+"given": "James J"
+},
+{
+"aff": "Horticultural Sciences, Plant Innovation Center, Genetics Institute, University of Florida, Gainesville, FL 32611; hjklee@ufl.edu.",
+"family": "Klee",
+"given": "Harry J"
+}
+],
+"licence": "",
+"source": "epmc"
+},
 "10.1073/pnas.2405894122": {
 "authors": [
 {
@@ -631,6 +1301,57 @@
 "licence": "cc by-nc-nd",
 "source": "epmc"
 },
+"10.1073/pnas.241374598": {
+"authors": [
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Fraser",
+"given": "Paul D."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Romer",
+"given": "Susanne"
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Shipton",
+"given": "Cathie A."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Mills",
+"given": "Philippa B."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Kiano",
+"given": "Joy W."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Misawa",
+"given": "Norihiko"
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Drake",
+"given": "Rachel G."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Schuch",
+"given": "Wolfgang"
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Bramley",
+"given": "Peter M."
+}
+],
+"licence": "",
+"source": "crossref"
+},
 "10.1073/pnas.2422798122": {
 "authors": [
 {
@@ -695,6 +1416,344 @@
 }
 ],
 "licence": "cc by-nc-nd",
+"source": "epmc"
+},
+"10.1073/pnas.2503732122": {
+"authors": [
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "He",
+"given": "Xiaoqing"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Wu",
+"given": "Yi"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Shu",
+"given": "Peng"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Yin",
+"given": "Yanpeng"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Deng",
+"given": "Heng"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.; Laboratoire de Recherche en Sciences Végétales-Génomique et Biotechnologie des Fruits-UMR5546, Université de Toulouse, CNRS, Université Paul Sabatier, Institut Polytechnique de Toulouse, Auzeville Tolosan 31326, France.",
+"family": "Ying",
+"given": "Shiyu"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Wu",
+"given": "Mengbo"
+},
+{
+"aff": "Guangdong Provincial Key Laboratory for Plant Epigenetics, College of Life Sciences and Oceanography, Shenzhen University, Shenzhen 518060, Guangdong, China.",
+"family": "Zhao",
+"given": "Panpan"
+},
+{
+"aff": "Guangdong Provincial Key Laboratory for Plant Epigenetics, College of Life Sciences and Oceanography, Shenzhen University, Shenzhen 518060, Guangdong, China.",
+"family": "Huang",
+"given": "Tengbo"
+},
+{
+"aff": "Laboratoire de Recherche en Sciences Végétales-Génomique et Biotechnologie des Fruits-UMR5546, Université de Toulouse, CNRS, Université Paul Sabatier, Institut Polytechnique de Toulouse, Auzeville Tolosan 31326, France.",
+"family": "Pirrello",
+"given": "Julien"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Zhang",
+"given": "Yang"
+},
+{
+"aff": "School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, United Kingdom.",
+"family": "Grierson",
+"given": "Don"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Zhong",
+"given": "Zhenhui"
+},
+{
+"aff": "School of Life Sciences, University of Warwick, Warwick CV4 7AL, United Kingdom.; State Key Laboratory of North China Crop Improvement and Regulation, College of Horticulture, Hebei Agricultural University, Baoding 071000, China.",
+"family": "Hong",
+"given": "Yiguo"
+},
+{
+"aff": "Laboratoire de Recherche en Sciences Végétales-Génomique et Biotechnologie des Fruits-UMR5546, Université de Toulouse, CNRS, Université Paul Sabatier, Institut Polytechnique de Toulouse, Auzeville Tolosan 31326, France.",
+"family": "Bouzayen",
+"given": "Mondher"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu 610065, Sichuan, China.",
+"family": "Liu",
+"given": "Mingchun"
+}
+],
+"licence": "cc by-nc-nd",
+"source": "epmc"
+},
+"10.1073/pnas.94.11.5955": {
+"authors": [
+{
+"aff": "Mann Laboratory, Department of Vegetable Crops, University of California, Davis, CA 95616",
+"family": "Rose",
+"given": "Jocelyn K. C."
+},
+{
+"aff": "Mann Laboratory, Department of Vegetable Crops, University of California, Davis, CA 95616",
+"family": "Lee",
+"given": "Howard H."
+},
+{
+"aff": "Mann Laboratory, Department of Vegetable Crops, University of California, Davis, CA 95616",
+"family": "Bennett",
+"given": "Alan B."
+}
+],
+"licence": "",
+"source": "crossref"
+},
+"10.1080/15476286.2020.1721095": {
+"authors": [
+{
+"aff": "Beijing Key Laboratory of Growth and Developmental Regulation for Protected Vegetable Crops, Department of Vegetable Science, China Agricultural University, Beijing, China.; Joint Laboratory for International Cooperation in Crop Molecular Breeding, Ministry of Education of the People's Republic of China, Beijing, China.",
+"family": "Xiao",
+"given": "Yao"
+},
+{
+"aff": "Zhengzhou Fruit Research Institute, Chinese Academy of Agricultural Sciences, Zhengzhou, China.",
+"family": "Kang",
+"given": "Baoshan"
+},
+{
+"aff": "National Key Laboratory of Plant Molecular Genetics, CAS Center for Excellence in Molecular Plant Sciences, Institute of Plant Physiology and Ecology, Chinese Academy of Sciences, Shanghai, China.",
+"family": "Li",
+"given": "Meng"
+},
+{
+"aff": "Beijing Key Laboratory of Growth and Developmental Regulation for Protected Vegetable Crops, Department of Vegetable Science, China Agricultural University, Beijing, China.",
+"family": "Xiao",
+"given": "Liangjun"
+},
+{
+"aff": "National Key Laboratory of Plant Molecular Genetics, CAS Center for Excellence in Molecular Plant Sciences, Institute of Plant Physiology and Ecology, Chinese Academy of Sciences, Shanghai, China.",
+"family": "Xiao",
+"given": "Han"
+},
+{
+"aff": "Beijing Key Laboratory of Growth and Developmental Regulation for Protected Vegetable Crops, Department of Vegetable Science, China Agricultural University, Beijing, China.",
+"family": "Shen",
+"given": "Huolin"
+},
+{
+"aff": "Beijing Key Laboratory of Growth and Developmental Regulation for Protected Vegetable Crops, Department of Vegetable Science, China Agricultural University, Beijing, China.; Joint Laboratory for International Cooperation in Crop Molecular Breeding, Ministry of Education of the People's Republic of China, Beijing, China.",
+"family": "Yang",
+"given": "Wencai"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/aob/mcaa082": {
+"authors": [
+{
+"aff": "INRAE, UR1115, Unité Plantes et Systèmes de Culture Horticoles, Avignon, France.",
+"family": "Cakpo",
+"given": "Coffi Belmys"
+},
+{
+"aff": "INRAE, UR1115, Unité Plantes et Systèmes de Culture Horticoles, Avignon, France.",
+"family": "Vercambre",
+"given": "Gilles"
+},
+{
+"aff": "INRAE, UR1115, Unité Plantes et Systèmes de Culture Horticoles, Avignon, France.; Université Côte d'Azur, INRAE, CNRS, Institut Sophia Agrobiotech, Sophia-Antipolis, France.; Université Côte d'Azur, Inria, INRAE, Sorbonne Université, BIOCORE, Sophia-Antipolis, France.",
+"family": "Baldazzi",
+"given": "Valentina"
+},
+{
+"aff": "INRAE, Univ. Bordeaux, UMR1332 Biologie du Fruit et Pathologie, Villenave d'Ornon, France.",
+"family": "Roch",
+"given": "Léa"
+},
+{
+"aff": "EGFV, Bordeaux Sciences Agro, INRAE, Université de Bordeaux, Villenave d'Ornon, France.; Beijing Key Laboratory of Grape Science and Enology and Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Beijing, China.",
+"family": "Dai",
+"given": "Zhanwu"
+},
+{
+"aff": "INRAE, UR1115, Unité Plantes et Systèmes de Culture Horticoles, Avignon, France.",
+"family": "Valsesia",
+"given": "Pierre"
+},
+{
+"aff": "INRAE, UR1115, Unité Plantes et Systèmes de Culture Horticoles, Avignon, France.",
+"family": "Memah",
+"given": "Mohamed-Mahmoud"
+},
+{
+"aff": "INRAE, Univ. Bordeaux, UMR1332 Biologie du Fruit et Pathologie, Villenave d'Ornon, France.",
+"family": "Colombié",
+"given": "Sophie"
+},
+{
+"aff": "INRAE, Univ. Bordeaux, UMR1332 Biologie du Fruit et Pathologie, Villenave d'Ornon, France.; Bordeaux Metabolome Facility- MetaboHUB, Villenave d'Ornon, France.",
+"family": "Moing",
+"given": "Annick"
+},
+{
+"aff": "INRAE, Univ. Bordeaux, UMR1332 Biologie du Fruit et Pathologie, Villenave d'Ornon, France.",
+"family": "Gibon",
+"given": "Yves"
+},
+{
+"aff": "INRAE, UR1115, Unité Plantes et Systèmes de Culture Horticoles, Avignon, France.",
+"family": "Génard",
+"given": "Michel"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/aob/mcaf072": {
+"authors": [
+{
+"aff": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, 502324, Telangana, India.",
+"family": "Moin",
+"given": "Mazahar"
+},
+{
+"aff": "Post Graduate College of Agriculture, Dr Rajendra Prasad Central Agricultural University (RPCAU), Pusa, Samastipur 848125, Bihar, India.",
+"family": "Rai",
+"given": "Mayank"
+},
+{
+"aff": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, 502324, Telangana, India.",
+"family": "Tyagi",
+"given": "Wricha"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/aob/mct181": {
+"authors": [
+{
+"aff": "Department of Botany and Plant Pathology, Oregon State University, 2082 Cordley Hall, Corvallis, OR 97331, USA.",
+"family": "Ivanchenko",
+"given": "Maria G"
+},
+{
+"aff": "",
+"family": "den Os",
+"given": "Désirée"
+},
+{
+"aff": "",
+"family": "Monshausen",
+"given": "Gabriele B"
+},
+{
+"aff": "",
+"family": "Dubrovsky",
+"given": "Joseph G"
+},
+{
+"aff": "",
+"family": "Bednárová",
+"given": "Andrea"
+},
+{
+"aff": "",
+"family": "Krishnan",
+"given": "Natraj"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/aob/mcy007": {
+"authors": [
+{
+"aff": "Instituto de Biología, Universidad de Antioquia, Medellín, Colombia.; Instituto de Biología Molecular y Celular de Plantas, Consejo Superior de Investigaciones Científicas-Universidad Politécnica de Valencia, Valencia, Spain.",
+"family": "Ortiz-Ramírez",
+"given": "Clara Inés"
+},
+{
+"aff": "Instituto de Biología, Universidad de Antioquia, Medellín, Colombia.",
+"family": "Plata-Arboleda",
+"given": "Sayonara"
+},
+{
+"aff": "Instituto de Biología, Universidad de Antioquia, Medellín, Colombia.",
+"family": "Pabón-Mora",
+"given": "Natalia"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/aob/mcy178": {
+"authors": [
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Yu",
+"given": "Tongtong"
+},
+{
+"aff": "EG12 Science Centre School of Life Sciences, Chinese University of Hong Kong, Hong Kong, China.",
+"family": "Tzeng",
+"given": "David T W"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Li",
+"given": "Ran"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bio resources/Guangdong Key Laboratory for Postharvest Science, College of Horticultural Science, South China Agricultural University, Guangzhou, China.",
+"family": "Chen",
+"given": "Jianye"
+},
+{
+"aff": "EG12 Science Centre School of Life Sciences, Chinese University of Hong Kong, Hong Kong, China.",
+"family": "Zhong",
+"given": "Silin"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Fu",
+"given": "Daqi"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Zhu",
+"given": "Hongliang"
+}
+],
+"licence": "",
 "source": "epmc"
 },
 "10.1093/hr/uhab042": {
@@ -961,6 +2020,57 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1093/jxb/eraa601": {
+"authors": [
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, USA.",
+"family": "Silva",
+"given": "Christian J"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, USA.; Laboratory of Plant Physiology, Wageningen University, Wageningen, The Netherlands.",
+"family": "van den Abeele",
+"given": "Casper"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, USA.",
+"family": "Ortega-Salazar",
+"given": "Isabel"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, USA.; Ecole Nationale Supérieure Agronomique de Toulouse, Toulouse, France.",
+"family": "Papin",
+"given": "Victor"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, USA.",
+"family": "Adaskaveg",
+"given": "Jaclyn A"
+},
+{
+"aff": "School of Integrative Plant Science, Cornell University, Ithaca, NY, USA.; School of Biosciences, Plant and Crop Science Division, University of Nottingham, Sutton Bonington, Loughborough, UK.",
+"family": "Wang",
+"given": "Duoduo"
+},
+{
+"aff": "School of Integrative Plant Science, Cornell University, Ithaca, NY, USA.",
+"family": "Casteel",
+"given": "Clare L"
+},
+{
+"aff": "School of Biosciences, Plant and Crop Science Division, University of Nottingham, Sutton Bonington, Loughborough, UK.",
+"family": "Seymour",
+"given": "Graham B"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, USA.",
+"family": "Blanco-Ulate",
+"given": "Barbara"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
 "10.1093/jxb/erad300": {
 "authors": [
 {
@@ -1005,6 +2115,27 @@
 }
 ],
 "licence": "",
+"source": "epmc"
+},
+"10.1093/jxb/erp026": {
+"authors": [
+{
+"aff": "College of Agronomy and Biotechnology, China Agricultural University, Beijing 100193, PR China.",
+"family": "Zhang",
+"given": "Mei"
+},
+{
+"aff": "",
+"family": "Yuan",
+"given": "Bing"
+},
+{
+"aff": "",
+"family": "Leng",
+"given": "Ping"
+}
+],
+"licence": "cc by-nc",
 "source": "epmc"
 },
 "10.1093/jxb/erp185": {
@@ -1166,6 +2297,37 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1093/nar/15.2.731": {
+"authors": [
+{
+"aff": "",
+"family": "Holdsworth",
+"given": "M J"
+},
+{
+"aff": "",
+"family": "Bird",
+"given": "C R"
+},
+{
+"aff": "",
+"family": "Ray",
+"given": "J"
+},
+{
+"aff": "",
+"family": "Schuch",
+"given": "W"
+},
+{
+"aff": "",
+"family": "Grierson",
+"given": "D"
+}
+],
+"licence": "",
+"source": "epmc"
+},
 "10.1093/plcell/koag144": {
 "authors": [
 {
@@ -1262,6 +2424,194 @@
 "aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
 "family": "Zhao",
 "given": "Xiao-Yong"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/plphys/kiac408": {
+"authors": [
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California, USA.",
+"family": "Silva",
+"given": "Christian J"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California, USA.",
+"family": "Adaskaveg",
+"given": "Jaclyn A"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California, USA.",
+"family": "Mesquida-Pesci",
+"given": "Saskia D"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California, USA.",
+"family": "Ortega-Salazar",
+"given": "Isabel B"
+},
+{
+"aff": "Complex Carbohydrate Research Center, University of Georgia, Athens, Georgia, USA.; Mascoma LLC (Lallemand, Inc.), Lebanon, New Hampshire 03766, USA.",
+"family": "Pattathil",
+"given": "Sivakumar"
+},
+{
+"aff": "Laboratory of Phytopathology, Wageningen University, Wageningen, The Netherlands.; Center of Plant Molecular Biology (ZMBP), University of Tübingen, Tübingen, Germany.",
+"family": "Zhang",
+"given": "Lisha"
+},
+{
+"aff": "Complex Carbohydrate Research Center, University of Georgia, Athens, Georgia, USA.",
+"family": "Hahn",
+"given": "Michael G"
+},
+{
+"aff": "Laboratory of Phytopathology, Wageningen University, Wageningen, The Netherlands.",
+"family": "van Kan",
+"given": "Jan A L"
+},
+{
+"aff": "Department of Viticulture and Enology, University of California, Davis, California, USA.",
+"family": "Cantu",
+"given": "Dario"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California, USA.",
+"family": "Powell",
+"given": "Ann L T"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California, USA.",
+"family": "Blanco-Ulate",
+"given": "Barbara"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/plphys/kiad050": {
+"authors": [
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "D'Incà",
+"given": "Erica"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Foresti",
+"given": "Chiara"
+},
+{
+"aff": "Institute for Integrative Systems Biology (I2SysBio), Universitat de València-CSIC, Paterna 46908, Valencia, Spain.",
+"family": "Orduña",
+"given": "Luis"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Amato",
+"given": "Alessandra"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Vandelle",
+"given": "Elodie"
+},
+{
+"aff": "Institute for Integrative Systems Biology (I2SysBio), Universitat de València-CSIC, Paterna 46908, Valencia, Spain.",
+"family": "Santiago",
+"given": "Antonio"
+},
+{
+"aff": "Department of Agronomy, Food, Natural Resources, Animals and Environment, University of Padova, Padova 35122, Italy.",
+"family": "Botton",
+"given": "Alessandro"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Cazzaniga",
+"given": "Stefano"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Bertini",
+"given": "Edoardo"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Pezzotti",
+"given": "Mario"
+},
+{
+"aff": "USDA-ARS Robert W. Holley Center and Boyce Thompson Institute for Plant Research, Tower Road, Cornell Campus, Ithaca, NY 14853, USA.",
+"family": "Giovannoni",
+"given": "James J"
+},
+{
+"aff": "USDA-ARS Robert W. Holley Center and Boyce Thompson Institute for Plant Research, Tower Road, Cornell Campus, Ithaca, NY 14853, USA.",
+"family": "Vrebalov",
+"given": "Julia T"
+},
+{
+"aff": "Institute for Integrative Systems Biology (I2SysBio), Universitat de València-CSIC, Paterna 46908, Valencia, Spain.",
+"family": "Matus",
+"given": "José Tomás"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Tornielli",
+"given": "Giovanni Battista"
+},
+{
+"aff": "Department of Biotechnology, University of Verona, 37134 Verona, Italy.",
+"family": "Zenoni",
+"given": "Sara"
+}
+],
+"licence": "cc by-nc-nd",
+"source": "epmc"
+},
+"10.1093/plphys/kiaf291": {
+"authors": [
+{
+"aff": "Laboratory of Molecular Biology, Wageningen University, Wageningen 6700HB, The Netherlands.",
+"family": "Aprilyanto",
+"given": "Victor"
+},
+{
+"aff": "Laboratory of Molecular Biology, Wageningen University, Wageningen 6700HB, The Netherlands.",
+"family": "Wang",
+"given": "Xiaowei"
+},
+{
+"aff": "Institute of Facility Agriculture, Guangdong Academy of Agricultural Sciences, Guangzhou 510640, China.",
+"family": "Wang",
+"given": "Rufang"
+},
+{
+"aff": "Laboratory of Molecular Biology, Wageningen University, Wageningen 6700HB, The Netherlands.",
+"family": "Kronenberg",
+"given": "Stan"
+},
+{
+"aff": "Laboratory of Molecular Biology, Wageningen University, Wageningen 6700HB, The Netherlands.",
+"family": "Bos",
+"given": "Feitse"
+},
+{
+"aff": "Laboratory of Molecular Biology, Wageningen University, Wageningen 6700HB, The Netherlands.",
+"family": "Peña-Ponton",
+"given": "Cristian"
+},
+{
+"aff": "Laboratory of Molecular Biology, Wageningen University, Wageningen 6700HB, The Netherlands.; Bioscience, Wageningen Plant Research, Wageningen 6700AA, The Netherlands.",
+"family": "Angenent",
+"given": "Gerco C"
+},
+{
+"aff": "Bioscience, Wageningen Plant Research, Wageningen 6700AA, The Netherlands.",
+"family": "de Maagd",
+"given": "Ruud A"
 }
 ],
 "licence": "cc by",
@@ -1758,6 +3108,47 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1111/j.1364-3703.2011.00735.x": {
+"authors": [
+{
+"aff": "Ministry of Education Key Laboratory for Bio-resource and Eco-environment, College of Life Science, State Key Laboratory of Hydraulics and Mountain River Engineering, Sichuan University, Chengdu 610064, China.",
+"family": "Liu",
+"given": "Jikai"
+},
+{
+"aff": "",
+"family": "Li",
+"given": "Hanjing"
+},
+{
+"aff": "",
+"family": "Miao",
+"given": "Min"
+},
+{
+"aff": "",
+"family": "Tang",
+"given": "Xiaofeng"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "Jim"
+},
+{
+"aff": "",
+"family": "Xiao",
+"given": "Fangming"
+},
+{
+"aff": "",
+"family": "Liu",
+"given": "Yongsheng"
+}
+],
+"licence": "",
+"source": "epmc"
+},
 "10.1111/j.1365-313x.2007.03170.x": {
 "authors": [
 {
@@ -1820,6 +3211,52 @@
 "licence": "http://doi.wiley.com/10.1002/tdm_license_1; http://onlinelibrary.wiley.com/termsAndConditions",
 "source": "crossref"
 },
+"10.1111/mpp.12112": {
+"authors": [
+{
+"aff": "Departamento de Bioquímica y Biología Molecular, Instituto de Agroquímica y Tecnología de los Alimentos (IATA, CSIC), Universidad de Valencia, Avda. Agustín Escardino 7, 46980, Paterna, Valencia, Spain.",
+"family": "Finiti",
+"given": "Ivan"
+},
+{
+"aff": "",
+"family": "de la O Leyva",
+"given": "María"
+},
+{
+"aff": "",
+"family": "Vicedo",
+"given": "Begonya"
+},
+{
+"aff": "",
+"family": "Gómez-Pastor",
+"given": "Rocío"
+},
+{
+"aff": "",
+"family": "López-Cruz",
+"given": "Jaime"
+},
+{
+"aff": "",
+"family": "García-Agustín",
+"given": "Pilar"
+},
+{
+"aff": "",
+"family": "Real",
+"given": "Maria Dolores"
+},
+{
+"aff": "",
+"family": "González-Bosch",
+"given": "Carmen"
+}
+],
+"licence": "",
+"source": "epmc"
+},
 "10.1111/nph.16362": {
 "authors": [
 {
@@ -1866,6 +3303,67 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1111/nph.70127": {
+"authors": [
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Kumaran",
+"given": "Girishkumar"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Pathak",
+"given": "Pradeep Kumar"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.; The Robert H. Smith Faculty of Agriculture, Food and Environment, Hebrew University of Jerusalem, Rehovot, 7610001, Israel.",
+"family": "Quandoh",
+"given": "Ebenezer"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Devi",
+"given": "Jyoti"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Mursalimov",
+"given": "Sergey"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Alkalai-Tuvia",
+"given": "Sharon"
+},
+{
+"aff": "ZMBP - General Genetics, University of Tübingen, Auf der Morgenstelle 32, 72076, Tüebingen, Germany.",
+"family": "Leong",
+"given": "Jia Xuan"
+},
+{
+"aff": "ZMBP - General Genetics, University of Tübingen, Auf der Morgenstelle 32, 72076, Tüebingen, Germany.",
+"family": "Schenstnyi",
+"given": "Kyrylo"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Levin",
+"given": "Elena"
+},
+{
+"aff": "ZMBP - General Genetics, University of Tübingen, Auf der Morgenstelle 32, 72076, Tüebingen, Germany.",
+"family": "Üstün",
+"given": "Suayib"
+},
+{
+"aff": "Department of Postharvest Sciences, Institute of Postharvest and Food Sciences, Agricultural Research Organization (ARO), Volcani Institute, Rishon-LeZion, 7505101, Israel.",
+"family": "Michaeli",
+"given": "Simon"
+}
+],
+"licence": "cc by-nc",
+"source": "epmc"
+},
 "10.1111/pbi.13377": {
 "authors": [
 {
@@ -1907,6 +3405,107 @@
 "aff": "Department of Plant Biology, Cornell University, Ithaca, NY, USA.; Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.; Robert W. Holley Center for Agriculture and Health, USDA-ARS, Cornell University, Ithaca, NY, USA.",
 "family": "Giovannoni",
 "given": "James J"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1111/pbi.13804": {
+"authors": [
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Zheng",
+"given": "Xianzhe"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Yuan",
+"given": "Yujin"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Huang",
+"given": "Baowen"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Hu",
+"given": "Xiaowei"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Tang",
+"given": "Yuwei"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Xu",
+"given": "Xin"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Wu",
+"given": "Mengbo"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Gong",
+"given": "Zehao"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Luo",
+"given": "Yingqing"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Gong",
+"given": "Min"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Gao",
+"given": "Xueli"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Wu",
+"given": "Guanle"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Zhang",
+"given": "Qiongdan"
+},
+{
+"aff": "Department of Horticulture and Landscape Architecture, Oklahoma State University, Stillwater, OK, USA.",
+"family": "Zhang",
+"given": "Lu"
+},
+{
+"aff": "Department of Plant Sciences, University of California Davis, One Shields Avenue, Davis, CA, USA.",
+"family": "Chan",
+"given": "Helen"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Li",
+"given": "Zhengguo"
+},
+{
+"aff": "Department of Plant Sciences, University of California Davis, One Shields Avenue, Davis, CA, USA.",
+"family": "Ferguson",
+"given": "Louise"
+},
+{
+"aff": "Key Laboratory of Plant Hormones and Development Regulation of Chongqing, School of Life Sciences, Chongqing University, Chongqing, China.",
+"family": "Deng",
+"given": "Wei"
 }
 ],
 "licence": "cc by",
@@ -2163,6 +3762,77 @@
 "licence": "cc by",
 "source": "epmc"
 },
+"10.1371/journal.pgen.1005903": {
+"authors": [
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Breitel",
+"given": "Dario A"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Chappell-Maor",
+"given": "Louise"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Meir",
+"given": "Sagit"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Panizel",
+"given": "Irina"
+},
+{
+"aff": "Instituto de Biología Molecular y Cellular de Plantas, Consejo Superior de Investigaciones Cientificas- Universidad Politécnica de Valencia, Valencia, Spain.",
+"family": "Puig",
+"given": "Clara Pons"
+},
+{
+"aff": "University of Toulouse, INPT, Laboratory of Genomics and Biotechnology of Fruit, Castanet-Tolosan, France.; INRA, UMR990 Génomique et Biotechnologie des Fruits, Chemin de Borde Rouge, Castanet-Tolosan, France.",
+"family": "Hao",
+"given": "Yanwei"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Yifhar",
+"given": "Tamar"
+},
+{
+"aff": "Plant Stress Physiology Lab, Gilat Research Center, Agricultural Research Organization (ARO), Rural Delivery Negev, Israel.",
+"family": "Yasuor",
+"given": "Hagai"
+},
+{
+"aff": "University of Toulouse, INPT, Laboratory of Genomics and Biotechnology of Fruit, Castanet-Tolosan, France.; INRA, UMR990 Génomique et Biotechnologie des Fruits, Chemin de Borde Rouge, Castanet-Tolosan, France.",
+"family": "Zouine",
+"given": "Mohamed"
+},
+{
+"aff": "University of Toulouse, INPT, Laboratory of Genomics and Biotechnology of Fruit, Castanet-Tolosan, France.; INRA, UMR990 Génomique et Biotechnologie des Fruits, Chemin de Borde Rouge, Castanet-Tolosan, France.",
+"family": "Bouzayen",
+"given": "Mondher"
+},
+{
+"aff": "Instituto de Biología Molecular y Cellular de Plantas, Consejo Superior de Investigaciones Cientificas- Universidad Politécnica de Valencia, Valencia, Spain.",
+"family": "Granell Richart",
+"given": "Antonio"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Rogachev",
+"given": "Ilana"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Aharoni",
+"given": "Asaph"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
 "10.1371/journal.pone.0095559": {
 "authors": [
 {
@@ -2220,6 +3890,155 @@
 "aff": "Food Research Institute, National Agriculture and Food Research Organization (NARO), Tsukuba, Ibaraki, Japan.",
 "family": "Kotake-Nara",
 "given": "Eiichi"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.2139/ssrn.4786018": {
+"authors": [
+{
+"aff": "",
+"family": "Shen",
+"given": "Hui"
+},
+{
+"aff": "",
+"family": "Zhou",
+"given": "Ying"
+},
+{
+"aff": "",
+"family": "Xiao",
+"given": "Haojun"
+},
+{
+"aff": "",
+"family": "Ding",
+"given": "Yingfeng"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "",
+"family": "Yang",
+"given": "Zhengan"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "",
+"family": "Wu",
+"given": "Ting"
+}
+],
+"licence": "",
+"source": "crossref"
+},
+"10.2139/ssrn.5734782": {
+"authors": [
+{
+"aff": "",
+"family": "Huang",
+"given": "Jianghui"
+},
+{
+"aff": "",
+"family": "Wu",
+"given": "Qiong"
+},
+{
+"aff": "",
+"family": "He",
+"given": "Yanan"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Dongdong"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Yurong"
+},
+{
+"aff": "",
+"family": "Tao",
+"given": "Xiaoya"
+}
+],
+"licence": "",
+"source": "crossref"
+},
+"10.21769/bioprotoc.2278": {
+"authors": [
+{
+"aff": "Fruit Storage Research Laboratory, Israel Fruit Growers' Association, Kiryat Shmona, Israel.; Tel Hai Academic College, Tel Hai, Israel.; Migal Institute, Kiryat Shmona, Israel.",
+"family": "Dan",
+"given": "Gamrasni"
+},
+{
+"aff": "Tel Hai Academic College, Tel Hai, Israel.; Migal Institute, Kiryat Shmona, Israel.",
+"family": "Martin",
+"given": "Goldway"
+},
+{
+"aff": "RIMI, Petah Tikva, Israel.",
+"family": "Yosi",
+"given": "Stern"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Dario",
+"given": "Breitel"
+},
+{
+"aff": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Rehovot, Israel.",
+"family": "Asaph",
+"given": "Aharoni"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.3389/fpls.2014.00632": {
+"authors": [
+{
+"aff": "Laboratory of Magnetic Resonance \"Annalaura Segre\", Institute of Chemical Methodologies, National Research Council Rome, Italy.",
+"family": "Sobolev",
+"given": "Anatoly P"
+},
+{
+"aff": "Sustainable Agricultural Systems Laboratory, The Henry A. Wallace Agricultural Research Center, Agricultural Research Service, United States Department of Agriculture Beltsville, MD, USA.",
+"family": "Neelam",
+"given": "Anil"
+},
+{
+"aff": "Sustainable Agricultural Systems Laboratory, The Henry A. Wallace Agricultural Research Center, Agricultural Research Service, United States Department of Agriculture Beltsville, MD, USA.",
+"family": "Fatima",
+"given": "Tahira"
+},
+{
+"aff": "Sustainable Agricultural Systems Laboratory, The Henry A. Wallace Agricultural Research Center, Agricultural Research Service, United States Department of Agriculture Beltsville, MD, USA.",
+"family": "Shukla",
+"given": "Vijaya"
+},
+{
+"aff": "Department of Horticulture, Purdue University, West Lafayette IN, USA.",
+"family": "Handa",
+"given": "Avtar K"
+},
+{
+"aff": "Sustainable Agricultural Systems Laboratory, The Henry A. Wallace Agricultural Research Center, Agricultural Research Service, United States Department of Agriculture Beltsville, MD, USA.",
+"family": "Mattoo",
+"given": "Autar K"
 }
 ],
 "licence": "cc by",
@@ -2413,6 +4232,94 @@
 }
 ],
 "licence": "cc by",
+"source": "epmc"
+},
+"10.4161/psb.2.1.3862": {
+"authors": [
+{
+"aff": "Area de Fisiología Vegetal; Departamento de Ciencias Agrarias y del Medio Natural; Universitat Jaume I; Castellón, Spain.",
+"family": "Flors",
+"given": "Víctor"
+},
+{
+"aff": "",
+"family": "Paradís",
+"given": "Mercedes"
+},
+{
+"aff": "",
+"family": "García-Andrade",
+"given": "Javier"
+},
+{
+"aff": "",
+"family": "Cerezo",
+"given": "Miguel"
+},
+{
+"aff": "",
+"family": "González-Bosch",
+"given": "Carmen"
+},
+{
+"aff": "",
+"family": "García-Agustín",
+"given": "Pilar"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.4161/psb.22264": {
+"authors": [
+{
+"aff": "Max-Planck Institute of Molecular Plant Physiology, Potsdam, Germany.",
+"family": "Rohrmann",
+"given": "Johannes"
+},
+{
+"aff": "",
+"family": "McQuinn",
+"given": "Ryan"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James J"
+},
+{
+"aff": "",
+"family": "Fernie",
+"given": "Alisdair R"
+},
+{
+"aff": "",
+"family": "Tohge",
+"given": "Takayuki"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.4161/psb.6.9.16502": {
+"authors": [
+{
+"aff": "Department of Plant Biology; University of Szeged; Szeged, Hungary. tari@bio.u-szeged.hu",
+"family": "Tari",
+"given": "Irma"
+},
+{
+"aff": "",
+"family": "Poór",
+"given": "Péter"
+},
+{
+"aff": "",
+"family": "Gémes",
+"given": "Katalin"
+}
+],
+"licence": "",
 "source": "epmc"
 }
 }

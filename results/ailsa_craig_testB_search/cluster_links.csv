@@ -1,0 +1,1360 @@
+structure,key_a,key_b,link_reason
+primary,ADA21,PMC8006553,a: shared PI barbara blancoulate
+primary,ADA21,PMC9806607,a: shared PI barbara blancoulate
+primary,BAR05,R039,"c: >= 2 shared authors cornelius s barry, donald grierson"
+primary,BAR05,R046,"c: >= 2 shared authors donald grierson, graham b seymour"
+primary,BAR05,R070,a: shared PI james j giovannoni
+primary,BAR05,R141,"c: >= 2 shared authors donald grierson, graham b seymour"
+primary,BAR05,R157,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,BAR05,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,BAR05,R171,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,BAR05,R205,"c: >= 2 shared authors graham b seymour, james j giovannoni"
+primary,BAR12,R070,a: shared PI james j giovannoni
+primary,BAR12,R157,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,BAR12,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,BAR12,R171,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,BOD16,R107,a: shared PI rameshwar sharma
+primary,BOD16,R239,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+primary,BOD16,R291,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+primary,CAN09,PMC8006553,b: same institute US-UCDavis-PlantSci
+primary,CAN09,PMC9806607,b: same institute US-UCDavis-PlantSci
+primary,CAN09,R105,a: shared PI ann l t powell
+primary,CHU20,PMC10315316,"c: >= 2 shared authors james giovannoni, julia vrebalov"
+primary,CHU20,R070,a: shared PI james giovannoni
+primary,CHU20,R279,"c: >= 2 shared authors chang kil kim, julia vrebalov, mi young chung"
+primary,CHY24,R070,a: shared PI james j giovannoni
+primary,CHY24,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,CHY24,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,CHY25,PMC8166902,"c: >= 2 shared authors jie ye, zhibiao ye"
+primary,CHY25,R070,a: shared PI james j giovannoni
+primary,CHY25,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,CHY25,R205,"c: >= 2 shared authors james j giovannoni, mingchun liu"
+primary,CHY25,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,DON13,R130,a: shared PI guoping chen
+primary,DON13,R152,"c: >= 2 shared authors lei deng, zongli hu"
+primary,DON13,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,DON14,R130,a: shared PI zongli hu
+primary,DON14,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,GAO18,R166,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+primary,GAO18,R257,"c: >= 2 shared authors benzhong zhu, hongliang zhu, jianye chen, yunbo luo"
+primary,GAO20,R166,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+primary,GAO20,R257,"c: >= 2 shared authors benzhong zhu, hongliang zhu, jianye chen, yunbo luo"
+primary,GUO17,R130,a: shared PI guoping chen
+primary,GUO17,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,HU23,R130,a: shared PI zongli hu
+primary,HU23,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,KEV07,R053,a: shared PI harry j klee
+primary,KEV07,R217,a: shared PI harry j klee
+primary,KIL13,R107,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+primary,KIL13,R239,a: shared PI yellamaraju sreelakshmi
+primary,KIL13,R291,a: shared PI yellamaraju sreelakshmi
+primary,KIL17,R107,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+primary,KIL17,R239,a: shared PI yellamaraju sreelakshmi
+primary,KIL17,R291,a: shared PI yellamaraju sreelakshmi
+primary,LI20,PMC12184660,"c: >= 2 shared authors julien pirrello, mondher bouzayen"
+primary,LI20,R027,a: shared PI donald grierson
+primary,LI20,R039,a: shared PI donald grierson
+primary,LI20,R042,a: shared PI donald grierson
+primary,LI20,R046,a: shared PI donald grierson
+primary,LI20,R054,a: shared PI donald grierson
+primary,LI20,R073,a: shared PI donald grierson
+primary,LI20,R141,a: shared PI donald grierson
+primary,LI20,R217,"c: >= 2 shared authors bo zhang, kunsong chen"
+primary,LI20,R269,"c: >= 2 shared authors bo zhang, kunsong chen"
+primary,LI20,R307,"c: >= 2 shared authors bo zhang, mondher bouzayen"
+primary,LI20,R330,"c: >= 2 shared authors julien pirrello, mondher bouzayen"
+primary,LIL17,R328,"c: >= 2 shared authors ling li, xinhua zhang"
+primary,LIS18,R166,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+primary,LIS18,R257,"c: >= 2 shared authors benzhong zhu, daqi fu, hongliang zhu, yunbo luo"
+primary,LU01,R078,"c: >= 2 shared authors g a tucker, g w lycett"
+primary,LU01,R175,a: shared PI g w lycett
+primary,LUE10,PMC8006553,b: same institute US-UCDavis-PlantSci
+primary,LUE10,PMC9806607,b: same institute US-UCDavis-PlantSci
+primary,MCQ20,R070,a: shared PI james j giovannoni
+primary,MCQ20,R157,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,MCQ20,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn, takayuki tohge, zhangjun fei"
+primary,MCQ20,R171,"c: >= 2 shared authors alisdair r fernie, james j giovannoni, ryan p mcquinn, takayuki tohge"
+primary,MCQ20,R192,"c: >= 2 shared authors james j giovannoni, takayuki tohge"
+primary,MCQ20,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,MUR93,R020,"c: >= 2 shared authors c r bird, w schuch"
+primary,MUR93,R049,a: shared PI c r bird
+primary,NIU25,R307,"c: >= 2 shared authors bo zhang, zhaobo lang"
+primary,PMC10315316,R359,a: shared PI sara zenoni
+primary,PMC12184660,R205,"c: >= 2 shared authors mingchun liu, mondher bouzayen, yiguo hong"
+primary,PMC12184660,R330,a: shared PI mingchun liu
+primary,PMC4257014,R135,"c: >= 2 shared authors avtar k handa, tahira fatima"
+primary,PMC4784954,R123,"c: >= 2 shared authors mohamed zouine, mondher bouzayen"
+primary,PMC5527083,PMC4257014,a: shared PI autar k mattoo
+primary,PMC8006553,PMC9806607,a: shared PI barbara blancoulate
+primary,PMC8166902,R165,"c: >= 2 shared authors junhong zhang, zhibiao ye"
+primary,PMC8166902,R295,a: shared PI yuyang zhang
+primary,QIN16,R159,a: shared PI shiping tian
+primary,QIN16,R244,"c: >= 2 shared authors guozheng qin, jianghua cai, shiping tian"
+primary,QIN16,R284,"c: >= 2 shared authors guozheng qin, shiping tian, weihao wang"
+primary,R004,R022,b: same institute OA:The Open University
+primary,R006,R013,"c: >= 2 shared authors graeme e hobson, r h nichols"
+primary,R007,R034,b: same institute OA:Agricultural Research Service
+primary,R007,R060,a: shared PI robert a saftner
+primary,R007,R091,b: same institute OA:Agricultural Research Service
+primary,R007,R093,b: same institute OA:Agricultural Research Service
+primary,R007,R104,b: same institute OA:Agricultural Research Service
+primary,R007,R253,b: same institute OA:Agricultural Research Service
+primary,R008,R047,b: same institute OA:Ben-Gurion University of the Negev
+primary,R012,R023,"c: >= 2 shared authors donald scott grierson, wolfgang schuch"
+primary,R012,R027,"c: >= 2 shared authors donald scott grierson, wolfgang schuch"
+primary,R012,R046,"c: >= 2 shared authors donald scott grierson, gregory a tucker, wolfgang schuch"
+primary,R012,R059,"c: >= 2 shared authors gregory a tucker, wolfgang schuch"
+primary,R014,R040,b: same institute OA:University of Bristol
+primary,R014,R058,b: same institute OA:University of Bristol
+primary,R014,R067,b: same institute OA:University of Bristol
+primary,R015,R089,b: same institute OA:University of Florida
+primary,R015,R090,b: same institute OA:University of Florida
+primary,R015,R137,b: same institute OA:University of Florida
+primary,R015,R138,b: same institute OA:University of Florida
+primary,R018,R019,"c: >= 2 shared authors adel s elbeltagy, z a el s"
+primary,R019,R036,a: shared PI adel s elbeltagy
+primary,R019,R079,a: shared PI adel s elbeltagy
+primary,R023,R027,"c: >= 2 shared authors donald scott grierson, wolfgang schuch"
+primary,R023,R046,"c: >= 2 shared authors christopher j s smith, colin r bird, donald scott grierson, john a ray, wolfgang schuch"
+primary,R023,R049,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R023,R052,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R023,R059,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R027,R039,a: shared PI donald scott grierson
+primary,R027,R041,b: same institute OA:University of Nottingham
+primary,R027,R042,a: shared PI donald scott grierson
+primary,R027,R046,a: shared PI donald scott grierson
+primary,R027,R050,b: same institute OA:University of Nottingham
+primary,R027,R054,a: shared PI donald scott grierson
+primary,R027,R073,a: shared PI donald scott grierson
+primary,R027,R075,b: same institute OA:University of Nottingham
+primary,R027,R078,b: same institute OA:University of Nottingham
+primary,R027,R087,b: same institute OA:University of Nottingham
+primary,R027,R092,b: same institute OA:University of Nottingham
+primary,R027,R095,b: same institute OA:University of Nottingham
+primary,R027,R130,b: same institute OA:University of Nottingham
+primary,R027,R141,a: shared PI donald scott grierson
+primary,R027,R175,b: same institute OA:University of Nottingham
+primary,R028,R029,a: shared PI francisco sabater
+primary,R034,R091,b: same institute OA:Agricultural Research Service
+primary,R034,R093,b: same institute OA:Agricultural Research Service
+primary,R034,R104,b: same institute OA:Agricultural Research Service
+primary,R034,R253,b: same institute OA:Agricultural Research Service
+primary,R035,R036,a: shared PI mordy a attaaly
+primary,R035,R079,b: same institute OA:Ain Shams University
+primary,R035,R089,a: shared PI mordy a attaaly
+primary,R035,R090,a: shared PI mordy a attaaly
+primary,R036,R079,a: shared PI adel s elbeltagy
+primary,R036,R089,a: shared PI mordy a attaaly
+primary,R036,R090,a: shared PI mordy a attaaly
+primary,R039,R041,b: same institute OA:University of Nottingham
+primary,R039,R042,a: shared PI donald scott grierson
+primary,R039,R046,a: shared PI donald scott grierson
+primary,R039,R050,b: same institute OA:University of Nottingham
+primary,R039,R054,a: shared PI donald scott grierson
+primary,R039,R073,a: shared PI donald scott grierson
+primary,R039,R075,b: same institute OA:University of Nottingham
+primary,R039,R078,b: same institute OA:University of Nottingham
+primary,R039,R087,b: same institute OA:University of Nottingham
+primary,R039,R092,b: same institute OA:University of Nottingham
+primary,R039,R095,b: same institute OA:University of Nottingham
+primary,R039,R130,b: same institute OA:University of Nottingham
+primary,R039,R141,a: shared PI donald scott grierson
+primary,R039,R175,b: same institute OA:University of Nottingham
+primary,R040,R058,a: shared PI michael b jackson
+primary,R040,R067,a: shared PI michael b jackson
+primary,R040,R081,a: shared PI michael b jackson
+primary,R041,R042,b: same institute OA:University of Nottingham
+primary,R041,R046,b: same institute OA:University of Nottingham
+primary,R041,R050,b: same institute OA:University of Nottingham
+primary,R041,R054,b: same institute OA:University of Nottingham
+primary,R041,R059,"c: >= 2 shared authors graham b seymour, gregory a tucker"
+primary,R041,R073,b: same institute OA:University of Nottingham
+primary,R041,R075,b: same institute OA:University of Nottingham
+primary,R041,R078,a: shared PI gregory a tucker
+primary,R041,R087,b: same institute OA:University of Nottingham
+primary,R041,R092,b: same institute OA:University of Nottingham
+primary,R041,R095,a: shared PI gregory a tucker
+primary,R041,R130,b: same institute OA:University of Nottingham
+primary,R041,R141,b: same institute OA:University of Nottingham
+primary,R041,R175,b: same institute OA:University of Nottingham
+primary,R042,R046,a: shared PI donald scott grierson
+primary,R042,R050,b: same institute OA:University of Nottingham
+primary,R042,R054,a: shared PI donald scott grierson
+primary,R042,R073,a: shared PI donald scott grierson
+primary,R042,R075,b: same institute OA:University of Nottingham
+primary,R042,R078,b: same institute OA:University of Nottingham
+primary,R042,R087,b: same institute OA:University of Nottingham
+primary,R042,R092,b: same institute OA:University of Nottingham
+primary,R042,R095,b: same institute OA:University of Nottingham
+primary,R042,R130,b: same institute OA:University of Nottingham
+primary,R042,R141,a: shared PI donald scott grierson
+primary,R042,R175,b: same institute OA:University of Nottingham
+primary,R043,R116,a: shared PI mikal e saltveit
+primary,R043,R190,a: shared PI mikal e saltveit
+primary,R046,R049,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R046,R050,b: same institute OA:University of Nottingham
+primary,R046,R052,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R046,R054,a: shared PI donald scott grierson
+primary,R046,R059,"c: >= 2 shared authors colin r bird, graham b seymour, gregory a tucker, wolfgang schuch"
+primary,R046,R073,a: shared PI donald scott grierson
+primary,R046,R075,b: same institute OA:University of Nottingham
+primary,R046,R078,b: same institute OA:University of Nottingham
+primary,R046,R087,b: same institute OA:University of Nottingham
+primary,R046,R092,b: same institute OA:University of Nottingham
+primary,R046,R095,b: same institute OA:University of Nottingham
+primary,R046,R130,b: same institute OA:University of Nottingham
+primary,R046,R141,a: shared PI donald scott grierson
+primary,R046,R175,b: same institute OA:University of Nottingham
+primary,R049,R052,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R049,R059,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R050,R054,b: same institute OA:University of Nottingham
+primary,R050,R073,b: same institute OA:University of Nottingham
+primary,R050,R075,a: shared PI jeremy alan roberts
+primary,R050,R078,b: same institute OA:University of Nottingham
+primary,R050,R087,a: shared PI jeremy alan roberts
+primary,R050,R092,a: shared PI jeremy alan roberts
+primary,R050,R095,b: same institute OA:University of Nottingham
+primary,R050,R130,b: same institute OA:University of Nottingham
+primary,R050,R141,b: same institute OA:University of Nottingham
+primary,R050,R175,b: same institute OA:University of Nottingham
+primary,R051,R072,a: shared PI n lallu
+primary,R052,R059,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+primary,R052,R094,"c: >= 2 shared authors paul david fraser, peter m bramley"
+primary,R052,R100,a: shared PI peter m bramley
+primary,R052,R121,a: shared PI peter m bramley
+primary,R053,R217,a: shared PI harry j klee
+primary,R054,R073,a: shared PI donald scott grierson
+primary,R054,R075,b: same institute OA:University of Nottingham
+primary,R054,R078,b: same institute OA:University of Nottingham
+primary,R054,R087,b: same institute OA:University of Nottingham
+primary,R054,R092,b: same institute OA:University of Nottingham
+primary,R054,R095,b: same institute OA:University of Nottingham
+primary,R054,R130,b: same institute OA:University of Nottingham
+primary,R054,R141,a: shared PI donald scott grierson
+primary,R054,R175,b: same institute OA:University of Nottingham
+primary,R056,R242,b: same institute OA:University of Guelph
+primary,R058,R067,a: shared PI michael b jackson
+primary,R058,R081,a: shared PI michael b jackson
+primary,R059,R094,a: shared PI graham b seymour
+primary,R059,R095,"c: >= 2 shared authors annette t carey, colin r bird, graham b seymour, gregory a tucker"
+primary,R060,R101,b: same institute OA:United States Department of Agriculture
+primary,R060,R279,b: same institute OA:United States Department of Agriculture
+primary,R062,R065,a: shared PI f romojaro
+primary,R065,R086,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R065,R126,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R065,R168,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R065,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R067,R081,a: shared PI michael b jackson
+primary,R070,R084,b: same institute OA:Texas A&M University
+primary,R073,R075,b: same institute OA:University of Nottingham
+primary,R073,R078,b: same institute OA:University of Nottingham
+primary,R073,R087,b: same institute OA:University of Nottingham
+primary,R073,R092,b: same institute OA:University of Nottingham
+primary,R073,R095,b: same institute OA:University of Nottingham
+primary,R073,R130,b: same institute OA:University of Nottingham
+primary,R073,R141,a: shared PI donald scott grierson
+primary,R073,R175,b: same institute OA:University of Nottingham
+primary,R074,R105,a: shared PI alan b bennett
+primary,R075,R078,b: same institute OA:University of Nottingham
+primary,R075,R087,a: shared PI jeremy alan roberts
+primary,R075,R092,a: shared PI jeremy alan roberts
+primary,R075,R095,b: same institute OA:University of Nottingham
+primary,R075,R130,b: same institute OA:University of Nottingham
+primary,R075,R141,b: same institute OA:University of Nottingham
+primary,R075,R175,b: same institute OA:University of Nottingham
+primary,R076,R088,a: shared PI lucille marr
+primary,R078,R087,b: same institute OA:University of Nottingham
+primary,R078,R092,b: same institute OA:University of Nottingham
+primary,R078,R095,a: shared PI gregory a tucker
+primary,R078,R130,b: same institute OA:University of Nottingham
+primary,R078,R141,b: same institute OA:University of Nottingham
+primary,R078,R175,b: same institute OA:University of Nottingham
+primary,R086,R126,a: shared PI javier vioque
+primary,R086,R168,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R086,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R087,R092,a: shared PI jeremy alan roberts
+primary,R087,R095,b: same institute OA:University of Nottingham
+primary,R087,R130,b: same institute OA:University of Nottingham
+primary,R087,R141,b: same institute OA:University of Nottingham
+primary,R087,R175,b: same institute OA:University of Nottingham
+primary,R089,R090,"a: shared PI donald john huber, mordy a attaaly"
+primary,R089,R137,a: shared PI donald john huber
+primary,R089,R138,a: shared PI donald john huber
+primary,R089,R143,a: shared PI donald john huber
+primary,R090,R137,a: shared PI donald john huber
+primary,R090,R138,a: shared PI donald john huber
+primary,R090,R143,a: shared PI donald john huber
+primary,R091,R093,b: same institute OA:Agricultural Research Service
+primary,R091,R104,b: same institute OA:Agricultural Research Service
+primary,R091,R253,b: same institute OA:Agricultural Research Service
+primary,R092,R095,b: same institute OA:University of Nottingham
+primary,R092,R130,b: same institute OA:University of Nottingham
+primary,R092,R141,b: same institute OA:University of Nottingham
+primary,R092,R175,b: same institute OA:University of Nottingham
+primary,R093,R101,a: shared PI mark l tucker
+primary,R093,R104,b: same institute OA:Agricultural Research Service
+primary,R093,R253,b: same institute OA:Agricultural Research Service
+primary,R094,R121,"c: >= 2 shared authors paul david fraser, peter m bramley"
+primary,R095,R130,b: same institute OA:University of Nottingham
+primary,R095,R141,b: same institute OA:University of Nottingham
+primary,R095,R175,b: same institute OA:University of Nottingham
+primary,R099,R103,a: shared PI frank a hoeberichts
+primary,R099,R115,b: same institute OA:Wageningen University & Research
+primary,R099,R117,b: same institute OA:Wageningen University & Research
+primary,R099,R127,a: shared PI ernst j woltering
+primary,R099,R260,b: same institute OA:Wageningen University & Research
+primary,R100,R121,a: shared PI peter m bramley
+primary,R101,R279,b: same institute OA:United States Department of Agriculture
+primary,R103,R115,b: same institute OA:Wageningen University & Research
+primary,R103,R117,b: same institute OA:Wageningen University & Research
+primary,R103,R127,b: same institute OA:Wageningen University & Research
+primary,R103,R260,b: same institute OA:Wageningen University & Research
+primary,R104,R253,b: same institute OA:Agricultural Research Service
+primary,R107,R239,b: same institute OA:University of Hyderabad
+primary,R107,R291,b: same institute OA:University of Hyderabad
+primary,R108,R139,"c: >= 2 shared authors jiping sheng, lin shen"
+primary,R108,R313,"c: >= 2 shared authors jiping sheng, lin shen"
+primary,R108,R327,"c: >= 2 shared authors jiping sheng, lin shen"
+primary,R108,R340,"c: >= 2 shared authors jiping sheng, lin shen"
+primary,R115,R117,b: same institute OA:Wageningen University & Research
+primary,R115,R127,b: same institute OA:Wageningen University & Research
+primary,R115,R260,b: same institute OA:Wageningen University & Research
+primary,R116,R182,"b: same institute OA:University of California, Davis"
+primary,R116,R190,a: shared PI mikal e saltveit
+primary,R116,R289,"b: same institute OA:University of California, Davis"
+primary,R117,R127,b: same institute OA:Wageningen University & Research
+primary,R117,R260,b: same institute OA:Wageningen University & Research
+primary,R118,R124,a: shared PI carolina a torres
+primary,R123,R201,"c: >= 2 shared authors alain latche, jeanclaude pech, mondher bouzayen"
+primary,R126,R168,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R126,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R127,R260,b: same institute OA:Wageningen University & Research
+primary,R128,R205,"c: >= 2 shared authors anne mortainbertrand, dominique d rolin, mickael m maucourt, philippe gallusci"
+primary,R130,R141,b: same institute OA:University of Nottingham
+primary,R130,R175,b: same institute OA:University of Nottingham
+primary,R130,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,R131,R188,a: shared PI william john davies
+primary,R131,R219,b: same institute OA:Lancaster University
+primary,R131,R259,b: same institute OA:Lancaster University
+primary,R131,R353,b: same institute OA:Lancaster University
+primary,R133,R193,"c: >= 2 shared authors carmen gonzalezbosch, pilar garciaagustin"
+primary,R133,R207,a: shared PI pilar garciaagustin
+primary,R137,R138,a: shared PI donald john huber
+primary,R137,R143,a: shared PI donald john huber
+primary,R138,R143,a: shared PI donald john huber
+primary,R139,R313,a: shared PI lin shen
+primary,R139,R327,a: shared PI lin shen
+primary,R139,R340,a: shared PI lin shen
+primary,R141,R175,b: same institute OA:University of Nottingham
+primary,R143,R270,b: same institute OA:Northwest A&F University
+primary,R144,R186,b: same institute OA:University of Pisa
+primary,R157,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,R157,R171,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+primary,R157,R251,b: same institute OA:Cornell University
+primary,R158,R243,a: shared PI bart m nicolai
+primary,R158,R254,a: shared PI bart m nicolai
+primary,R158,R285,a: shared PI bart m nicolai
+primary,R158,R324,a: shared PI bart m nicolai
+primary,R158,R357,b: same institute OA:KU Leuven
+primary,R159,R241,b: same institute OA:Chinese Academy of Sciences
+primary,R159,R244,b: same institute OA:Chinese Academy of Sciences
+primary,R159,R284,b: same institute OA:Chinese Academy of Sciences
+primary,R159,R338,b: same institute OA:Chinese Academy of Sciences
+primary,R160,R211,b: same institute OA:Universidad de Sevilla
+primary,R162,R171,"c: >= 2 shared authors james j giovannoni, johannes rohrmann, ryan p mcquinn, takayuki tohge"
+primary,R162,R192,b: same institute OA:Max Planck Institute of Molecular Plant Physiology
+primary,R162,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,R163,R200,"c: >= 2 shared authors irma tari, peter poor"
+primary,R163,R214,"c: >= 2 shared authors irma tari, peter poor"
+primary,R163,R240,"c: >= 2 shared authors irma tari, peter poor"
+primary,R163,R267,"c: >= 2 shared authors irma tari, peter poor"
+primary,R165,R203,b: same institute OA:Huazhong Agricultural University
+primary,R165,R295,b: same institute OA:Huazhong Agricultural University
+primary,R166,R257,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+primary,R166,R327,b: same institute OA:China Agricultural University
+primary,R166,R332,b: same institute OA:China Agricultural University
+primary,R166,R340,b: same institute OA:China Agricultural University
+primary,R166,R343,b: same institute OA:China Agricultural University
+primary,R167,R278,a: shared PI r stikic
+primary,R168,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+primary,R169,R174,a: shared PI yongsheng liu
+primary,R171,R192,"c: >= 2 shared authors james j giovannoni, takayuki tohge"
+primary,R174,R299,"c: >= 2 shared authors jikai liu, yongfeng gao"
+primary,R174,R344,b: same institute OA:Hefei University of Technology
+primary,R177,R201,a: shared PI cesar valmor rombaldi
+primary,R178,R212,b: same institute OA:Zhejiang University
+primary,R178,R227,a: shared PI tiejin ying
+primary,R178,R245,a: shared PI tiejin ying
+primary,R178,R269,b: same institute OA:Zhejiang University
+primary,R178,R287,a: shared PI tiejin ying
+primary,R178,R288,a: shared PI tiejin ying
+primary,R178,R300,a: shared PI tiejin ying
+primary,R178,R301,a: shared PI tiejin ying
+primary,R182,R190,"b: same institute OA:University of California, Davis"
+primary,R182,R289,"b: same institute OA:University of California, Davis"
+primary,R185,R215,a: shared PI hiroshi ezura
+primary,R186,R216,"c: >= 2 shared authors francesco mignolli, maria laura vidoz"
+primary,R186,R360,"c: >= 2 shared authors francesco mignolli, maria laura vidoz"
+primary,R188,R219,b: same institute OA:Lancaster University
+primary,R188,R259,b: same institute OA:Lancaster University
+primary,R188,R353,a: shared PI andrey a belimov
+primary,R190,R289,a: shared PI diane m beckles
+primary,R191,R234,a: shared PI matthew l mcdowell
+primary,R193,R207,"c: >= 2 shared authors begonya vicedo, carmen gonzalezbosch, pilar garciaagustin"
+primary,R200,R214,a: shared PI irma tari
+primary,R200,R240,a: shared PI irma tari
+primary,R200,R267,a: shared PI irma tari
+primary,R200,R293,b: same institute OA:University of Szeged
+primary,R200,R319,b: same institute OA:University of Szeged
+primary,R202,R312,a: shared PI mijeong jeong
+primary,R203,R295,b: same institute OA:Huazhong Agricultural University
+primary,R203,R305,"c: >= 2 shared authors elsayed nishawy, mohamed ewas"
+primary,R205,R330,"c: >= 2 shared authors mingchun liu, mondher bouzayen"
+primary,R208,R231,b: same institute OA:Universidade de São Paulo
+primary,R208,R258,b: same institute OA:Universidade de São Paulo
+primary,R212,R227,a: shared PI zisheng luo
+primary,R212,R245,b: same institute OA:Zhejiang University
+primary,R212,R269,b: same institute OA:Zhejiang University
+primary,R212,R287,b: same institute OA:Zhejiang University
+primary,R212,R288,b: same institute OA:Zhejiang University
+primary,R212,R300,b: same institute OA:Zhejiang University
+primary,R212,R301,b: same institute OA:Zhejiang University
+primary,R213,R297,b: same institute OA:Yulin Normal University
+primary,R214,R240,a: shared PI irma tari
+primary,R214,R267,a: shared PI irma tari
+primary,R214,R293,b: same institute OA:University of Szeged
+primary,R214,R319,b: same institute OA:University of Szeged
+primary,R215,R256,"c: >= 2 shared authors hiroshi ezura, syariful mubarok"
+primary,R216,R218,b: same institute OA:Consejo Nacional de Investigaciones Científicas y Técnicas
+primary,R216,R360,a: shared PI maria laura vidoz
+primary,R217,R269,"c: >= 2 shared authors bo zhang, kunsong chen"
+primary,R219,R259,b: same institute OA:Lancaster University
+primary,R219,R353,a: shared PI ian charles dodd
+primary,R220,R226,a: shared PI stanley lutts
+primary,R220,R237,a: shared PI stanley lutts
+primary,R225,R264,a: shared PI vidhu a sane
+primary,R225,R280,a: shared PI vidhu a sane
+primary,R226,R237,a: shared PI stanley lutts
+primary,R227,R245,a: shared PI tiejin ying
+primary,R227,R269,b: same institute OA:Zhejiang University
+primary,R227,R287,a: shared PI tiejin ying
+primary,R227,R288,a: shared PI tiejin ying
+primary,R227,R300,a: shared PI tiejin ying
+primary,R227,R301,a: shared PI tiejin ying
+primary,R231,R258,b: same institute OA:Universidade de São Paulo
+primary,R239,R291,a: shared PI yellamaraju sreelakshmi
+primary,R240,R267,a: shared PI irma tari
+primary,R240,R293,b: same institute OA:University of Szeged
+primary,R240,R319,b: same institute OA:University of Szeged
+primary,R241,R244,b: same institute OA:Chinese Academy of Sciences
+primary,R241,R284,b: same institute OA:Chinese Academy of Sciences
+primary,R241,R338,b: same institute OA:Chinese Academy of Sciences
+primary,R243,R254,"a: shared PI bart m nicolai, maarten hertog"
+primary,R243,R285,a: shared PI bart m nicolai
+primary,R243,R324,"a: shared PI bart m nicolai, maarten hertog"
+primary,R243,R357,b: same institute OA:KU Leuven
+primary,R244,R284,a: shared PI guozheng qin
+primary,R244,R338,b: same institute OA:Chinese Academy of Sciences
+primary,R245,R269,b: same institute OA:Zhejiang University
+primary,R245,R287,a: shared PI tiejin ying
+primary,R245,R288,a: shared PI tiejin ying
+primary,R245,R300,a: shared PI tiejin ying
+primary,R245,R301,a: shared PI tiejin ying
+primary,R245,R350,"c: >= 2 shared authors qiong hua wu, xiaoya tao"
+primary,R254,R285,a: shared PI bart m nicolai
+primary,R254,R324,"a: shared PI bart m nicolai, maarten hertog"
+primary,R254,R357,b: same institute OA:KU Leuven
+primary,R256,R320,"c: >= 2 shared authors kusumiyati kusumiyati, syariful mubarok"
+primary,R257,R332,a: shared PI hongliang zhu
+primary,R259,R353,b: same institute OA:Lancaster University
+primary,R264,R280,a: shared PI vidhu a sane
+primary,R267,R293,b: same institute OA:University of Szeged
+primary,R267,R319,b: same institute OA:University of Szeged
+primary,R269,R287,b: same institute OA:Zhejiang University
+primary,R269,R288,b: same institute OA:Zhejiang University
+primary,R269,R300,b: same institute OA:Zhejiang University
+primary,R269,R301,b: same institute OA:Zhejiang University
+primary,R284,R338,b: same institute OA:Chinese Academy of Sciences
+primary,R285,R324,a: shared PI bart m nicolai
+primary,R285,R357,b: same institute OA:KU Leuven
+primary,R287,R288,"a: shared PI qiong wu, tiejin ying"
+primary,R287,R300,"a: shared PI qiong wu, tiejin ying"
+primary,R287,R301,a: shared PI tiejin ying
+primary,R287,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+primary,R288,R300,"a: shared PI qiong wu, tiejin ying"
+primary,R288,R301,a: shared PI tiejin ying
+primary,R288,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+primary,R293,R319,b: same institute OA:University of Szeged
+primary,R300,R301,a: shared PI tiejin ying
+primary,R300,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+primary,R301,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+primary,R307,R325,a: shared PI qing wang
+primary,R307,R331,a: shared PI mondher bouzayen
+primary,R311,R325,a: shared PI xiangbin xu
+primary,R311,R339,a: shared PI xiangbin xu
+primary,R311,R356,b: same institute OA:Hainan University
+primary,R313,R327,"a: shared PI jiping sheng, lin shen"
+primary,R313,R340,a: shared PI lin shen
+primary,R324,R357,b: same institute OA:KU Leuven
+primary,R325,R339,a: shared PI xiangbin xu
+primary,R326,R328,a: shared PI xinhua zhang
+primary,R326,R342,a: shared PI xinhua zhang
+primary,R327,R332,b: same institute OA:China Agricultural University
+primary,R327,R340,a: shared PI lin shen
+primary,R327,R343,b: same institute OA:China Agricultural University
+primary,R328,R342,a: shared PI xinhua zhang
+primary,R332,R340,b: same institute OA:China Agricultural University
+primary,R332,R343,b: same institute OA:China Agricultural University
+primary,R339,R356,b: same institute OA:Hainan University
+primary,R340,R343,b: same institute OA:China Agricultural University
+primary,R341,R345,a: shared PI xiaolin zheng
+primary,SAL07,R151,"c: >= 2 shared authors jocelyn k c rose, matthew a jenks, tal isaacson"
+primary,SAL07,R251,a: shared PI jocelyn k c rose
+primary,SHI18,R157,"c: >= 2 shared authors james j giovannoni, jocelyn k c rose"
+primary,SHI18,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,SHI18,R217,"c: >= 2 shared authors james j giovannoni, kunsong chen, yimin xu, zhangjun fei"
+primary,SHI18,R251,a: shared PI jocelyn k c rose
+primary,THO99,R059,a: shared PI gb seymour
+primary,THO99,R094,a: shared PI gb seymour
+primary,THO99,R205,"c: >= 2 shared authors gb seymour, jj giovannoni"
+primary,VRE09,PMC10315316,"c: >= 2 shared authors james giovannoni, julia vrebalov"
+primary,VRE09,R157,"c: >= 2 shared authors james giovannoni, jocelyn rose, ryan mcquinn"
+primary,VRE09,R162,"c: >= 2 shared authors james giovannoni, ryan mcquinn"
+primary,VRE09,R171,"c: >= 2 shared authors james giovannoni, ryan mcquinn"
+primary,VRE09,R205,"c: >= 2 shared authors graham seymour, james giovannoni"
+primary,WAN14,PMC8166902,b: same institute CN-HZAU-Hort
+primary,WAN14,R165,a: shared PI zhibiao ye
+primary,WAN17,R159,"c: >= 2 shared authors guozheng qin, shiping tian"
+primary,WAN17,R244,a: shared PI guozheng qin
+primary,WAN17,R284,a: shared PI guozheng qin
+primary,WAN19,R070,a: shared PI james j giovannoni
+primary,WAN19,R157,"c: >= 2 shared authors james j giovannoni, jocelyn k c rose"
+primary,WAN19,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,WAN19,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+primary,WAN21A,R159,"c: >= 2 shared authors guozheng qin, shiping tian, yuying wang"
+primary,WAN21A,R244,a: shared PI guozheng qin
+primary,WAN21A,R284,a: shared PI guozheng qin
+primary,WAN21B,R159,"c: >= 2 shared authors guozheng qin, shiping tian, yuying wang"
+primary,WAN21B,R244,a: shared PI guozheng qin
+primary,WAN21B,R284,a: shared PI guozheng qin
+primary,WU26,R217,"c: >= 2 shared authors bo zhang, kun song chen"
+primary,WU26,R269,"c: >= 2 shared authors bo zhang, kun song chen"
+primary,WU26,R307,"c: >= 2 shared authors bo zhang, zhi ping deng"
+primary,XIE14,R130,a: shared PI guoping chen
+primary,XIE14,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,YIN18,R130,a: shared PI zongli hu
+primary,YIN18,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,YOK09,R125,"c: >= 2 shared authors masayasu nagata, shunsuke imanishi"
+primary,YOK09,R176,a: shared PI yasutaka kubo
+primary,ZHA18,R130,a: shared PI guoping chen
+primary,ZHA18,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+primary,ZHA18B,R130,a: shared PI zongli hu
+primary,ZHA18B,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,ADA21,PMC8006553,a: shared PI barbara blancoulate
+strict,ADA21,PMC9806607,a: shared PI barbara blancoulate
+strict,BAR05,PMC10315316,strict: PI of one is an author of the other james j giovannoni
+strict,BAR05,PMC5527083,strict: PI of one is an author of the other james j giovannoni
+strict,BAR05,R027,strict: PI of one is an author of the other donald scott grierson
+strict,BAR05,R039,"c: >= 2 shared authors cornelius s barry, donald grierson"
+strict,BAR05,R042,strict: PI of one is an author of the other donald scott grierson
+strict,BAR05,R046,"c: >= 2 shared authors donald grierson, graham b seymour"
+strict,BAR05,R053,strict: PI of one is an author of the other james j giovannoni
+strict,BAR05,R054,strict: PI of one is an author of the other donald scott grierson
+strict,BAR05,R059,strict: PI of one is an author of the other graham b seymour
+strict,BAR05,R070,a: shared PI james j giovannoni
+strict,BAR05,R073,strict: PI of one is an author of the other donald scott grierson
+strict,BAR05,R094,strict: PI of one is an author of the other graham b seymour
+strict,BAR05,R141,"c: >= 2 shared authors donald grierson, graham b seymour"
+strict,BAR05,R157,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,BAR05,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,BAR05,R171,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,BAR05,R192,strict: PI of one is an author of the other james j giovannoni
+strict,BAR05,R205,"c: >= 2 shared authors graham b seymour, james j giovannoni"
+strict,BAR05,R217,strict: PI of one is an author of the other james j giovannoni
+strict,BAR12,PMC10315316,strict: PI of one is an author of the other james j giovannoni
+strict,BAR12,PMC5527083,strict: PI of one is an author of the other james j giovannoni
+strict,BAR12,R053,strict: PI of one is an author of the other james j giovannoni
+strict,BAR12,R070,a: shared PI james j giovannoni
+strict,BAR12,R157,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,BAR12,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,BAR12,R171,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,BAR12,R192,strict: PI of one is an author of the other james j giovannoni
+strict,BAR12,R205,strict: PI of one is an author of the other james j giovannoni
+strict,BAR12,R217,strict: PI of one is an author of the other james j giovannoni
+strict,BOD16,R107,a: shared PI rameshwar sharma
+strict,BOD16,R239,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+strict,BOD16,R291,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+strict,CAN09,PMC8006553,b: same institute US-UCDavis-PlantSci
+strict,CAN09,PMC9806607,b: same institute US-UCDavis-PlantSci
+strict,CAN09,R074,strict: PI of one is an author of the other alan b bennett
+strict,CAN09,R105,a: shared PI ann l t powell
+strict,CHH22,R185,strict: PI of one is an author of the other hiroshi ezura
+strict,CHH22,R215,strict: PI of one is an author of the other hiroshi ezura
+strict,CHU20,PMC10315316,"c: >= 2 shared authors james giovannoni, julia vrebalov"
+strict,CHU20,PMC5527083,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R053,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R070,a: shared PI james giovannoni
+strict,CHU20,R084,strict: PI of one is an author of the other julia vrebalov
+strict,CHU20,R157,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R162,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R171,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R192,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R205,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R217,strict: PI of one is an author of the other james giovannoni
+strict,CHU20,R279,"c: >= 2 shared authors chang kil kim, julia vrebalov, mi young chung"
+strict,CHY24,PMC10315316,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,PMC5527083,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,R053,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,R070,a: shared PI james j giovannoni
+strict,CHY24,R157,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,CHY24,R171,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,R192,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,R205,strict: PI of one is an author of the other james j giovannoni
+strict,CHY24,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,CHY25,PMC10315316,strict: PI of one is an author of the other james j giovannoni
+strict,CHY25,PMC12184660,strict: PI of one is an author of the other mingchun liu
+strict,CHY25,PMC5527083,strict: PI of one is an author of the other james j giovannoni
+strict,CHY25,PMC8166902,"c: >= 2 shared authors jie ye, zhibiao ye"
+strict,CHY25,R053,strict: PI of one is an author of the other james j giovannoni
+strict,CHY25,R070,a: shared PI james j giovannoni
+strict,CHY25,R157,strict: PI of one is an author of the other james j giovannoni
+strict,CHY25,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,CHY25,R165,strict: PI of one is an author of the other zhibiao ye
+strict,CHY25,R169,strict: PI of one is an author of the other yongsheng liu
+strict,CHY25,R171,strict: PI of one is an author of the other james j giovannoni
+strict,CHY25,R174,strict: PI of one is an author of the other yongsheng liu
+strict,CHY25,R192,strict: PI of one is an author of the other james j giovannoni
+strict,CHY25,R205,"c: >= 2 shared authors james j giovannoni, mingchun liu"
+strict,CHY25,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,CHY25,R330,strict: PI of one is an author of the other mingchun liu
+strict,CIG22,R164,strict: PI of one is an author of the other luigi frusciante
+strict,DON13,R130,a: shared PI guoping chen
+strict,DON13,R152,"c: >= 2 shared authors lei deng, zongli hu"
+strict,DON13,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,DON14,R130,a: shared PI zongli hu
+strict,DON14,R152,strict: PI of one is an author of the other zongli hu
+strict,DON14,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,GAM20,PMC4784954,strict: PI of one is an author of the other asaph aharoni
+strict,GAO18,R027,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R039,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R042,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R046,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R054,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R073,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R141,strict: PI of one is an author of the other donald scott grierson
+strict,GAO18,R166,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+strict,GAO18,R257,"c: >= 2 shared authors benzhong zhu, hongliang zhu, jianye chen, yunbo luo"
+strict,GAO18,R332,strict: PI of one is an author of the other hongliang zhu
+strict,GAO20,R027,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R039,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R042,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R046,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R054,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R073,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R141,strict: PI of one is an author of the other donald scott grierson
+strict,GAO20,R166,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+strict,GAO20,R257,"c: >= 2 shared authors benzhong zhu, hongliang zhu, jianye chen, yunbo luo"
+strict,GAO20,R332,strict: PI of one is an author of the other hongliang zhu
+strict,GUO17,R130,a: shared PI guoping chen
+strict,GUO17,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,HU23,R130,a: shared PI zongli hu
+strict,HU23,R152,strict: PI of one is an author of the other zongli hu
+strict,HU23,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,KEV07,R053,a: shared PI harry j klee
+strict,KEV07,R217,a: shared PI harry j klee
+strict,KIL13,R107,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+strict,KIL13,R239,a: shared PI yellamaraju sreelakshmi
+strict,KIL13,R291,a: shared PI yellamaraju sreelakshmi
+strict,KIL17,R107,"c: >= 2 shared authors rameshwar sharma, yellamaraju sreelakshmi"
+strict,KIL17,R239,a: shared PI yellamaraju sreelakshmi
+strict,KIL17,R291,a: shared PI yellamaraju sreelakshmi
+strict,LI20,PMC12184660,"c: >= 2 shared authors julien pirrello, mondher bouzayen"
+strict,LI20,R012,strict: PI of one is an author of the other donald grierson
+strict,LI20,R023,strict: PI of one is an author of the other donald grierson
+strict,LI20,R027,a: shared PI donald grierson
+strict,LI20,R039,a: shared PI donald grierson
+strict,LI20,R042,a: shared PI donald grierson
+strict,LI20,R046,a: shared PI donald grierson
+strict,LI20,R054,a: shared PI donald grierson
+strict,LI20,R073,a: shared PI donald grierson
+strict,LI20,R113,strict: PI of one is an author of the other donald grierson
+strict,LI20,R141,a: shared PI donald grierson
+strict,LI20,R217,"c: >= 2 shared authors bo zhang, kunsong chen"
+strict,LI20,R269,"c: >= 2 shared authors bo zhang, kunsong chen"
+strict,LI20,R307,"c: >= 2 shared authors bo zhang, mondher bouzayen"
+strict,LI20,R330,"c: >= 2 shared authors julien pirrello, mondher bouzayen"
+strict,LI20,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,LIL17,R326,strict: PI of one is an author of the other xinhua zhang
+strict,LIL17,R328,"c: >= 2 shared authors ling li, xinhua zhang"
+strict,LIL17,R342,strict: PI of one is an author of the other xinhua zhang
+strict,LIS18,PMC9129080,strict: PI of one is an author of the other benzhong zhu
+strict,LIS18,R027,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R039,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R042,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R046,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R054,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R073,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R141,strict: PI of one is an author of the other donald scott grierson
+strict,LIS18,R166,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+strict,LIS18,R244,strict: PI of one is an author of the other guozheng qin
+strict,LIS18,R257,"c: >= 2 shared authors benzhong zhu, daqi fu, hongliang zhu, yunbo luo"
+strict,LIS18,R284,strict: PI of one is an author of the other guozheng qin
+strict,LIS18,R332,strict: PI of one is an author of the other hongliang zhu
+strict,LU01,R040,strict: PI of one is an author of the other g w lycett
+strict,LU01,R041,strict: PI of one is an author of the other gregory a tucker
+strict,LU01,R078,"c: >= 2 shared authors g a tucker, g w lycett"
+strict,LU01,R095,strict: PI of one is an author of the other gregory a tucker
+strict,LU01,R175,a: shared PI g w lycett
+strict,LUE10,PMC8006553,b: same institute US-UCDavis-PlantSci
+strict,LUE10,PMC9806607,b: same institute US-UCDavis-PlantSci
+strict,MCQ20,PMC10315316,strict: PI of one is an author of the other james j giovannoni
+strict,MCQ20,PMC5527083,strict: PI of one is an author of the other james j giovannoni
+strict,MCQ20,R053,strict: PI of one is an author of the other james j giovannoni
+strict,MCQ20,R070,a: shared PI james j giovannoni
+strict,MCQ20,R157,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,MCQ20,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn, takayuki tohge, zhangjun fei"
+strict,MCQ20,R171,"c: >= 2 shared authors alisdair r fernie, james j giovannoni, ryan p mcquinn, takayuki tohge"
+strict,MCQ20,R192,"c: >= 2 shared authors james j giovannoni, takayuki tohge"
+strict,MCQ20,R205,strict: PI of one is an author of the other james j giovannoni
+strict,MCQ20,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,MUR93,R017,strict: PI of one is an author of the other g e hobson
+strict,MUR93,R020,"c: >= 2 shared authors c r bird, w schuch"
+strict,MUR93,R023,strict: PI of one is an author of the other c r bird
+strict,MUR93,R046,strict: PI of one is an author of the other c r bird
+strict,MUR93,R049,a: shared PI c r bird
+strict,MUR93,R052,strict: PI of one is an author of the other c r bird
+strict,MUR93,R059,strict: PI of one is an author of the other c r bird
+strict,MUR93,R095,strict: PI of one is an author of the other c r bird
+strict,NIU25,R221,strict: PI of one is an author of the other ruie liu
+strict,NIU25,R269,strict: PI of one is an author of the other bo zhang
+strict,NIU25,R307,"c: >= 2 shared authors bo zhang, zhaobo lang"
+strict,PMC10315316,R070,strict: PI of one is an author of the other james j giovannoni
+strict,PMC10315316,R084,strict: PI of one is an author of the other julia vrebalov
+strict,PMC10315316,R359,a: shared PI sara zenoni
+strict,PMC12184660,R205,"c: >= 2 shared authors mingchun liu, mondher bouzayen, yiguo hong"
+strict,PMC12184660,R209,strict: PI of one is an author of the other yiguo hong
+strict,PMC12184660,R307,strict: PI of one is an author of the other mondher bouzayen
+strict,PMC12184660,R330,a: shared PI mingchun liu
+strict,PMC12184660,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,PMC4257014,R032,strict: PI of one is an author of the other avtar k handa
+strict,PMC4257014,R135,"c: >= 2 shared authors avtar k handa, tahira fatima"
+strict,PMC4784954,R123,"c: >= 2 shared authors mohamed zouine, mondher bouzayen"
+strict,PMC4784954,R307,strict: PI of one is an author of the other mondher bouzayen
+strict,PMC4784954,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,PMC5527083,PMC4257014,a: shared PI autar k mattoo
+strict,PMC5527083,R070,strict: PI of one is an author of the other james j giovannoni
+strict,PMC5527083,R093,strict: PI of one is an author of the other mark l tucker
+strict,PMC5527083,R101,strict: PI of one is an author of the other mark l tucker
+strict,PMC8006553,PMC9806607,a: shared PI barbara blancoulate
+strict,PMC8006553,R059,strict: PI of one is an author of the other graham b seymour
+strict,PMC8006553,R094,strict: PI of one is an author of the other graham b seymour
+strict,PMC8006553,R297,strict: PI of one is an author of the other duoduo wang
+strict,PMC8166902,R165,"c: >= 2 shared authors junhong zhang, zhibiao ye"
+strict,PMC8166902,R295,a: shared PI yuyang zhang
+strict,PMC9806607,R105,strict: PI of one is an author of the other ann l t powell
+strict,QIN16,R159,a: shared PI shiping tian
+strict,QIN16,R244,"c: >= 2 shared authors guozheng qin, jianghua cai, shiping tian"
+strict,QIN16,R245,strict: PI of one is an author of the other li li
+strict,QIN16,R284,"c: >= 2 shared authors guozheng qin, shiping tian, weihao wang"
+strict,R003,R017,strict: PI of one is an author of the other g e hobson
+strict,R004,R022,b: same institute OA:The Open University
+strict,R006,R013,"c: >= 2 shared authors graeme e hobson, r h nichols"
+strict,R006,R017,strict: PI of one is an author of the other g e hobson
+strict,R007,R034,b: same institute OA:Agricultural Research Service
+strict,R007,R060,a: shared PI robert a saftner
+strict,R007,R091,b: same institute OA:Agricultural Research Service
+strict,R007,R093,b: same institute OA:Agricultural Research Service
+strict,R007,R104,b: same institute OA:Agricultural Research Service
+strict,R007,R253,b: same institute OA:Agricultural Research Service
+strict,R008,R047,b: same institute OA:Ben-Gurion University of the Negev
+strict,R012,R023,"c: >= 2 shared authors donald scott grierson, wolfgang schuch"
+strict,R012,R027,"c: >= 2 shared authors donald scott grierson, wolfgang schuch"
+strict,R012,R039,strict: PI of one is an author of the other donald scott grierson
+strict,R012,R041,strict: PI of one is an author of the other gregory a tucker
+strict,R012,R042,strict: PI of one is an author of the other donald scott grierson
+strict,R012,R046,"c: >= 2 shared authors donald scott grierson, gregory a tucker, wolfgang schuch"
+strict,R012,R054,strict: PI of one is an author of the other donald scott grierson
+strict,R012,R059,"c: >= 2 shared authors gregory a tucker, wolfgang schuch"
+strict,R012,R073,strict: PI of one is an author of the other donald scott grierson
+strict,R012,R078,strict: PI of one is an author of the other gregory a tucker
+strict,R012,R095,strict: PI of one is an author of the other gregory a tucker
+strict,R012,R141,strict: PI of one is an author of the other donald scott grierson
+strict,R013,R017,strict: PI of one is an author of the other g e hobson
+strict,R014,R040,b: same institute OA:University of Bristol
+strict,R014,R058,b: same institute OA:University of Bristol
+strict,R014,R067,b: same institute OA:University of Bristol
+strict,R015,R089,b: same institute OA:University of Florida
+strict,R015,R090,b: same institute OA:University of Florida
+strict,R015,R137,b: same institute OA:University of Florida
+strict,R015,R138,b: same institute OA:University of Florida
+strict,R015,R143,strict: PI of one is an author of the other donald john huber
+strict,R017,R049,strict: PI of one is an author of the other g e hobson
+strict,R018,R019,"c: >= 2 shared authors adel s elbeltagy, z a el s"
+strict,R018,R036,strict: PI of one is an author of the other adel s elbeltagy
+strict,R018,R079,strict: PI of one is an author of the other adel s elbeltagy
+strict,R019,R036,a: shared PI adel s elbeltagy
+strict,R019,R079,a: shared PI adel s elbeltagy
+strict,R020,R049,strict: PI of one is an author of the other colin r bird
+strict,R023,R027,"c: >= 2 shared authors donald scott grierson, wolfgang schuch"
+strict,R023,R039,strict: PI of one is an author of the other donald scott grierson
+strict,R023,R042,strict: PI of one is an author of the other donald scott grierson
+strict,R023,R046,"c: >= 2 shared authors christopher j s smith, colin r bird, donald scott grierson, john a ray, wolfgang schuch"
+strict,R023,R049,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R023,R052,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R023,R054,strict: PI of one is an author of the other donald scott grierson
+strict,R023,R059,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R023,R073,strict: PI of one is an author of the other donald scott grierson
+strict,R023,R100,strict: PI of one is an author of the other wolfgang schuch
+strict,R023,R141,strict: PI of one is an author of the other donald scott grierson
+strict,R027,R039,a: shared PI donald scott grierson
+strict,R027,R041,b: same institute OA:University of Nottingham
+strict,R027,R042,a: shared PI donald scott grierson
+strict,R027,R046,a: shared PI donald scott grierson
+strict,R027,R050,b: same institute OA:University of Nottingham
+strict,R027,R054,a: shared PI donald scott grierson
+strict,R027,R073,a: shared PI donald scott grierson
+strict,R027,R075,b: same institute OA:University of Nottingham
+strict,R027,R078,b: same institute OA:University of Nottingham
+strict,R027,R087,b: same institute OA:University of Nottingham
+strict,R027,R092,b: same institute OA:University of Nottingham
+strict,R027,R095,b: same institute OA:University of Nottingham
+strict,R027,R113,strict: PI of one is an author of the other donald scott grierson
+strict,R027,R130,b: same institute OA:University of Nottingham
+strict,R027,R141,a: shared PI donald scott grierson
+strict,R027,R175,b: same institute OA:University of Nottingham
+strict,R028,R029,a: shared PI francisco sabater
+strict,R030,R031,strict: PI of one is an author of the other kenneth c gross
+strict,R030,R095,strict: PI of one is an author of the other kenneth c gross
+strict,R032,R047,strict: PI of one is an author of the other avtar k handa
+strict,R032,R135,strict: PI of one is an author of the other avtar k handa
+strict,R034,R091,b: same institute OA:Agricultural Research Service
+strict,R034,R093,b: same institute OA:Agricultural Research Service
+strict,R034,R104,b: same institute OA:Agricultural Research Service
+strict,R034,R253,b: same institute OA:Agricultural Research Service
+strict,R035,R036,a: shared PI mordy a attaaly
+strict,R035,R079,b: same institute OA:Ain Shams University
+strict,R035,R089,a: shared PI mordy a attaaly
+strict,R035,R090,a: shared PI mordy a attaaly
+strict,R036,R079,a: shared PI adel s elbeltagy
+strict,R036,R089,a: shared PI mordy a attaaly
+strict,R036,R090,a: shared PI mordy a attaaly
+strict,R039,R041,b: same institute OA:University of Nottingham
+strict,R039,R042,a: shared PI donald scott grierson
+strict,R039,R046,a: shared PI donald scott grierson
+strict,R039,R050,b: same institute OA:University of Nottingham
+strict,R039,R054,a: shared PI donald scott grierson
+strict,R039,R073,a: shared PI donald scott grierson
+strict,R039,R075,b: same institute OA:University of Nottingham
+strict,R039,R078,b: same institute OA:University of Nottingham
+strict,R039,R087,b: same institute OA:University of Nottingham
+strict,R039,R092,b: same institute OA:University of Nottingham
+strict,R039,R095,b: same institute OA:University of Nottingham
+strict,R039,R113,strict: PI of one is an author of the other donald scott grierson
+strict,R039,R130,b: same institute OA:University of Nottingham
+strict,R039,R141,a: shared PI donald scott grierson
+strict,R039,R175,b: same institute OA:University of Nottingham
+strict,R039,R307,strict: PI of one is an author of the other mondher bouzayen
+strict,R039,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,R040,R050,strict: PI of one is an author of the other jeremy alan roberts
+strict,R040,R058,a: shared PI michael b jackson
+strict,R040,R067,a: shared PI michael b jackson
+strict,R040,R075,strict: PI of one is an author of the other jeremy alan roberts
+strict,R040,R081,a: shared PI michael b jackson
+strict,R040,R087,strict: PI of one is an author of the other jeremy alan roberts
+strict,R040,R092,strict: PI of one is an author of the other jeremy alan roberts
+strict,R040,R175,strict: PI of one is an author of the other grantley w lycett
+strict,R041,R042,b: same institute OA:University of Nottingham
+strict,R041,R046,b: same institute OA:University of Nottingham
+strict,R041,R050,b: same institute OA:University of Nottingham
+strict,R041,R054,b: same institute OA:University of Nottingham
+strict,R041,R059,"c: >= 2 shared authors graham b seymour, gregory a tucker"
+strict,R041,R073,b: same institute OA:University of Nottingham
+strict,R041,R075,b: same institute OA:University of Nottingham
+strict,R041,R078,a: shared PI gregory a tucker
+strict,R041,R087,b: same institute OA:University of Nottingham
+strict,R041,R092,b: same institute OA:University of Nottingham
+strict,R041,R094,strict: PI of one is an author of the other graham b seymour
+strict,R041,R095,a: shared PI gregory a tucker
+strict,R041,R130,b: same institute OA:University of Nottingham
+strict,R041,R141,b: same institute OA:University of Nottingham
+strict,R041,R175,b: same institute OA:University of Nottingham
+strict,R042,R046,a: shared PI donald scott grierson
+strict,R042,R050,b: same institute OA:University of Nottingham
+strict,R042,R054,a: shared PI donald scott grierson
+strict,R042,R073,a: shared PI donald scott grierson
+strict,R042,R075,b: same institute OA:University of Nottingham
+strict,R042,R078,b: same institute OA:University of Nottingham
+strict,R042,R087,b: same institute OA:University of Nottingham
+strict,R042,R092,b: same institute OA:University of Nottingham
+strict,R042,R095,b: same institute OA:University of Nottingham
+strict,R042,R113,strict: PI of one is an author of the other donald scott grierson
+strict,R042,R130,b: same institute OA:University of Nottingham
+strict,R042,R141,a: shared PI donald scott grierson
+strict,R042,R175,b: same institute OA:University of Nottingham
+strict,R043,R079,strict: PI of one is an author of the other mikal e saltveit
+strict,R043,R116,a: shared PI mikal e saltveit
+strict,R043,R190,a: shared PI mikal e saltveit
+strict,R044,R112,strict: PI of one is an author of the other pablo a scolnik
+strict,R046,R049,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R046,R050,b: same institute OA:University of Nottingham
+strict,R046,R052,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R046,R054,a: shared PI donald scott grierson
+strict,R046,R059,"c: >= 2 shared authors colin r bird, graham b seymour, gregory a tucker, wolfgang schuch"
+strict,R046,R073,a: shared PI donald scott grierson
+strict,R046,R075,b: same institute OA:University of Nottingham
+strict,R046,R078,b: same institute OA:University of Nottingham
+strict,R046,R087,b: same institute OA:University of Nottingham
+strict,R046,R092,b: same institute OA:University of Nottingham
+strict,R046,R094,strict: PI of one is an author of the other graham b seymour
+strict,R046,R095,b: same institute OA:University of Nottingham
+strict,R046,R113,strict: PI of one is an author of the other donald scott grierson
+strict,R046,R130,b: same institute OA:University of Nottingham
+strict,R046,R141,a: shared PI donald scott grierson
+strict,R046,R175,b: same institute OA:University of Nottingham
+strict,R049,R052,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R049,R059,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R049,R095,strict: PI of one is an author of the other colin r bird
+strict,R050,R054,b: same institute OA:University of Nottingham
+strict,R050,R073,b: same institute OA:University of Nottingham
+strict,R050,R075,a: shared PI jeremy alan roberts
+strict,R050,R078,b: same institute OA:University of Nottingham
+strict,R050,R087,a: shared PI jeremy alan roberts
+strict,R050,R092,a: shared PI jeremy alan roberts
+strict,R050,R095,b: same institute OA:University of Nottingham
+strict,R050,R130,b: same institute OA:University of Nottingham
+strict,R050,R141,b: same institute OA:University of Nottingham
+strict,R050,R175,b: same institute OA:University of Nottingham
+strict,R051,R072,a: shared PI n lallu
+strict,R052,R059,"c: >= 2 shared authors colin r bird, wolfgang schuch"
+strict,R052,R094,"c: >= 2 shared authors paul david fraser, peter m bramley"
+strict,R052,R100,a: shared PI peter m bramley
+strict,R052,R121,a: shared PI peter m bramley
+strict,R053,R070,strict: PI of one is an author of the other james j giovannoni
+strict,R053,R217,a: shared PI harry j klee
+strict,R054,R073,a: shared PI donald scott grierson
+strict,R054,R075,b: same institute OA:University of Nottingham
+strict,R054,R078,b: same institute OA:University of Nottingham
+strict,R054,R087,b: same institute OA:University of Nottingham
+strict,R054,R092,b: same institute OA:University of Nottingham
+strict,R054,R095,b: same institute OA:University of Nottingham
+strict,R054,R113,strict: PI of one is an author of the other donald scott grierson
+strict,R054,R130,b: same institute OA:University of Nottingham
+strict,R054,R141,a: shared PI donald scott grierson
+strict,R054,R175,b: same institute OA:University of Nottingham
+strict,R056,R242,b: same institute OA:University of Guelph
+strict,R058,R067,a: shared PI michael b jackson
+strict,R058,R081,a: shared PI michael b jackson
+strict,R058,R113,strict: PI of one is an author of the other william j davies
+strict,R058,R131,strict: PI of one is an author of the other william john davies
+strict,R058,R188,strict: PI of one is an author of the other william john davies
+strict,R059,R078,strict: PI of one is an author of the other gregory a tucker
+strict,R059,R094,a: shared PI graham b seymour
+strict,R059,R095,"c: >= 2 shared authors annette t carey, colin r bird, graham b seymour, gregory a tucker"
+strict,R059,R141,strict: PI of one is an author of the other graham b seymour
+strict,R059,R205,strict: PI of one is an author of the other graham b seymour
+strict,R060,R101,b: same institute OA:United States Department of Agriculture
+strict,R060,R279,b: same institute OA:United States Department of Agriculture
+strict,R061,R125,strict: PI of one is an author of the other masayasu nagata
+strict,R062,R065,a: shared PI f romojaro
+strict,R065,R086,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R065,R126,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R065,R168,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R065,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R067,R081,a: shared PI michael b jackson
+strict,R067,R131,strict: PI of one is an author of the other william john davies
+strict,R067,R188,strict: PI of one is an author of the other william john davies
+strict,R070,R084,b: same institute OA:Texas A&M University
+strict,R070,R157,strict: PI of one is an author of the other james j giovannoni
+strict,R070,R162,strict: PI of one is an author of the other james j giovannoni
+strict,R070,R171,strict: PI of one is an author of the other james j giovannoni
+strict,R070,R192,strict: PI of one is an author of the other james j giovannoni
+strict,R070,R205,strict: PI of one is an author of the other james j giovannoni
+strict,R070,R217,strict: PI of one is an author of the other james j giovannoni
+strict,R073,R075,b: same institute OA:University of Nottingham
+strict,R073,R078,b: same institute OA:University of Nottingham
+strict,R073,R087,b: same institute OA:University of Nottingham
+strict,R073,R092,b: same institute OA:University of Nottingham
+strict,R073,R095,b: same institute OA:University of Nottingham
+strict,R073,R113,strict: PI of one is an author of the other donald scott grierson
+strict,R073,R130,b: same institute OA:University of Nottingham
+strict,R073,R141,a: shared PI donald scott grierson
+strict,R073,R175,b: same institute OA:University of Nottingham
+strict,R074,R105,a: shared PI alan b bennett
+strict,R074,R251,strict: PI of one is an author of the other jocelyn k c rose
+strict,R075,R078,b: same institute OA:University of Nottingham
+strict,R075,R087,a: shared PI jeremy alan roberts
+strict,R075,R092,a: shared PI jeremy alan roberts
+strict,R075,R095,b: same institute OA:University of Nottingham
+strict,R075,R130,b: same institute OA:University of Nottingham
+strict,R075,R141,b: same institute OA:University of Nottingham
+strict,R075,R175,b: same institute OA:University of Nottingham
+strict,R076,R088,a: shared PI lucille marr
+strict,R078,R087,b: same institute OA:University of Nottingham
+strict,R078,R092,b: same institute OA:University of Nottingham
+strict,R078,R095,a: shared PI gregory a tucker
+strict,R078,R130,b: same institute OA:University of Nottingham
+strict,R078,R141,b: same institute OA:University of Nottingham
+strict,R078,R175,b: same institute OA:University of Nottingham
+strict,R079,R089,strict: PI of one is an author of the other mordy a attaaly
+strict,R079,R090,strict: PI of one is an author of the other mordy a attaaly
+strict,R079,R116,strict: PI of one is an author of the other mikal e saltveit
+strict,R079,R190,strict: PI of one is an author of the other mikal e saltveit
+strict,R084,R279,strict: PI of one is an author of the other julia vrebalov
+strict,R086,R126,a: shared PI javier vioque
+strict,R086,R168,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R086,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R087,R092,a: shared PI jeremy alan roberts
+strict,R087,R095,b: same institute OA:University of Nottingham
+strict,R087,R130,b: same institute OA:University of Nottingham
+strict,R087,R141,b: same institute OA:University of Nottingham
+strict,R087,R175,b: same institute OA:University of Nottingham
+strict,R089,R090,"a: shared PI donald john huber, mordy a attaaly"
+strict,R089,R137,a: shared PI donald john huber
+strict,R089,R138,a: shared PI donald john huber
+strict,R089,R143,a: shared PI donald john huber
+strict,R090,R137,a: shared PI donald john huber
+strict,R090,R138,a: shared PI donald john huber
+strict,R090,R143,a: shared PI donald john huber
+strict,R091,R093,b: same institute OA:Agricultural Research Service
+strict,R091,R104,b: same institute OA:Agricultural Research Service
+strict,R091,R253,b: same institute OA:Agricultural Research Service
+strict,R092,R095,b: same institute OA:University of Nottingham
+strict,R092,R130,b: same institute OA:University of Nottingham
+strict,R092,R141,b: same institute OA:University of Nottingham
+strict,R092,R175,b: same institute OA:University of Nottingham
+strict,R093,R101,a: shared PI mark l tucker
+strict,R093,R104,b: same institute OA:Agricultural Research Service
+strict,R093,R253,b: same institute OA:Agricultural Research Service
+strict,R094,R095,strict: PI of one is an author of the other graham b seymour
+strict,R094,R100,strict: PI of one is an author of the other peter m bramley
+strict,R094,R121,"c: >= 2 shared authors paul david fraser, peter m bramley"
+strict,R094,R141,strict: PI of one is an author of the other graham b seymour
+strict,R094,R205,strict: PI of one is an author of the other graham b seymour
+strict,R095,R130,b: same institute OA:University of Nottingham
+strict,R095,R141,b: same institute OA:University of Nottingham
+strict,R095,R175,b: same institute OA:University of Nottingham
+strict,R099,R103,a: shared PI frank a hoeberichts
+strict,R099,R115,b: same institute OA:Wageningen University & Research
+strict,R099,R117,b: same institute OA:Wageningen University & Research
+strict,R099,R127,a: shared PI ernst j woltering
+strict,R099,R260,b: same institute OA:Wageningen University & Research
+strict,R100,R121,a: shared PI peter m bramley
+strict,R101,R135,strict: PI of one is an author of the other autar krishen mattoo
+strict,R101,R279,b: same institute OA:United States Department of Agriculture
+strict,R103,R115,b: same institute OA:Wageningen University & Research
+strict,R103,R117,b: same institute OA:Wageningen University & Research
+strict,R103,R127,b: same institute OA:Wageningen University & Research
+strict,R103,R260,b: same institute OA:Wageningen University & Research
+strict,R104,R253,b: same institute OA:Agricultural Research Service
+strict,R107,R239,b: same institute OA:University of Hyderabad
+strict,R107,R291,b: same institute OA:University of Hyderabad
+strict,R108,R139,"c: >= 2 shared authors jiping sheng, lin shen"
+strict,R108,R313,"c: >= 2 shared authors jiping sheng, lin shen"
+strict,R108,R327,"c: >= 2 shared authors jiping sheng, lin shen"
+strict,R108,R340,"c: >= 2 shared authors jiping sheng, lin shen"
+strict,R113,R141,strict: PI of one is an author of the other donald scott grierson
+strict,R115,R117,b: same institute OA:Wageningen University & Research
+strict,R115,R127,b: same institute OA:Wageningen University & Research
+strict,R115,R260,b: same institute OA:Wageningen University & Research
+strict,R116,R182,"b: same institute OA:University of California, Davis"
+strict,R116,R190,a: shared PI mikal e saltveit
+strict,R116,R289,"b: same institute OA:University of California, Davis"
+strict,R117,R127,b: same institute OA:Wageningen University & Research
+strict,R117,R260,b: same institute OA:Wageningen University & Research
+strict,R118,R124,a: shared PI carolina a torres
+strict,R123,R201,"c: >= 2 shared authors alain latche, jeanclaude pech, mondher bouzayen"
+strict,R123,R307,strict: PI of one is an author of the other mondher bouzayen
+strict,R123,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,R126,R168,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R126,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R127,R260,b: same institute OA:Wageningen University & Research
+strict,R128,R205,"c: >= 2 shared authors anne mortainbertrand, dominique d rolin, mickael m maucourt, philippe gallusci"
+strict,R128,R273,strict: PI of one is an author of the other annick moing
+strict,R130,R141,b: same institute OA:University of Nottingham
+strict,R130,R152,strict: PI of one is an author of the other zongli hu
+strict,R130,R175,b: same institute OA:University of Nottingham
+strict,R130,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,R131,R188,a: shared PI william john davies
+strict,R131,R219,b: same institute OA:Lancaster University
+strict,R131,R259,b: same institute OA:Lancaster University
+strict,R131,R353,b: same institute OA:Lancaster University
+strict,R133,R193,"c: >= 2 shared authors carmen gonzalezbosch, pilar garciaagustin"
+strict,R133,R207,a: shared PI pilar garciaagustin
+strict,R137,R138,a: shared PI donald john huber
+strict,R137,R143,a: shared PI donald john huber
+strict,R137,R268,strict: PI of one is an author of the other pavlos tsouvaltzis
+strict,R138,R143,a: shared PI donald john huber
+strict,R139,R313,a: shared PI lin shen
+strict,R139,R327,a: shared PI lin shen
+strict,R139,R340,a: shared PI lin shen
+strict,R141,R175,b: same institute OA:University of Nottingham
+strict,R143,R270,b: same institute OA:Northwest A&F University
+strict,R144,R186,b: same institute OA:University of Pisa
+strict,R151,R251,strict: PI of one is an author of the other jocelyn k c rose
+strict,R156,R255,strict: PI of one is an author of the other andrea mazzucato
+strict,R157,R162,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,R157,R171,"c: >= 2 shared authors james j giovannoni, ryan p mcquinn"
+strict,R157,R251,b: same institute OA:Cornell University
+strict,R157,R283,strict: PI of one is an author of the other christopher brian watkins
+strict,R158,R243,a: shared PI bart m nicolai
+strict,R158,R254,a: shared PI bart m nicolai
+strict,R158,R285,a: shared PI bart m nicolai
+strict,R158,R324,a: shared PI bart m nicolai
+strict,R158,R357,b: same institute OA:KU Leuven
+strict,R159,R241,b: same institute OA:Chinese Academy of Sciences
+strict,R159,R244,b: same institute OA:Chinese Academy of Sciences
+strict,R159,R284,b: same institute OA:Chinese Academy of Sciences
+strict,R159,R338,b: same institute OA:Chinese Academy of Sciences
+strict,R160,R211,b: same institute OA:Universidad de Sevilla
+strict,R161,R251,strict: PI of one is an author of the other jocelyn k c rose
+strict,R162,R171,"c: >= 2 shared authors james j giovannoni, johannes rohrmann, ryan p mcquinn, takayuki tohge"
+strict,R162,R192,b: same institute OA:Max Planck Institute of Molecular Plant Physiology
+strict,R162,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,R163,R200,"c: >= 2 shared authors irma tari, peter poor"
+strict,R163,R214,"c: >= 2 shared authors irma tari, peter poor"
+strict,R163,R240,"c: >= 2 shared authors irma tari, peter poor"
+strict,R163,R267,"c: >= 2 shared authors irma tari, peter poor"
+strict,R163,R293,strict: PI of one is an author of the other peter poor
+strict,R165,R203,b: same institute OA:Huazhong Agricultural University
+strict,R165,R295,b: same institute OA:Huazhong Agricultural University
+strict,R166,R257,"c: >= 2 shared authors benzhong zhu, yunbo luo"
+strict,R166,R327,b: same institute OA:China Agricultural University
+strict,R166,R332,b: same institute OA:China Agricultural University
+strict,R166,R340,b: same institute OA:China Agricultural University
+strict,R166,R343,b: same institute OA:China Agricultural University
+strict,R167,R278,a: shared PI r stikic
+strict,R168,R266,b: same institute OA:Consejo Superior de Investigaciones Científicas
+strict,R169,R174,a: shared PI yongsheng liu
+strict,R169,R299,strict: PI of one is an author of the other jikai liu
+strict,R171,R192,"c: >= 2 shared authors james j giovannoni, takayuki tohge"
+strict,R174,R299,"c: >= 2 shared authors jikai liu, yongfeng gao"
+strict,R174,R344,b: same institute OA:Hefei University of Technology
+strict,R177,R201,a: shared PI cesar valmor rombaldi
+strict,R178,R212,b: same institute OA:Zhejiang University
+strict,R178,R227,a: shared PI tiejin ying
+strict,R178,R245,a: shared PI tiejin ying
+strict,R178,R269,b: same institute OA:Zhejiang University
+strict,R178,R287,a: shared PI tiejin ying
+strict,R178,R288,a: shared PI tiejin ying
+strict,R178,R300,a: shared PI tiejin ying
+strict,R178,R301,a: shared PI tiejin ying
+strict,R182,R190,"b: same institute OA:University of California, Davis"
+strict,R182,R289,"b: same institute OA:University of California, Davis"
+strict,R185,R215,a: shared PI hiroshi ezura
+strict,R185,R256,strict: PI of one is an author of the other hiroshi ezura
+strict,R186,R216,"c: >= 2 shared authors francesco mignolli, maria laura vidoz"
+strict,R186,R360,"c: >= 2 shared authors francesco mignolli, maria laura vidoz"
+strict,R188,R219,b: same institute OA:Lancaster University
+strict,R188,R259,b: same institute OA:Lancaster University
+strict,R188,R353,a: shared PI andrey a belimov
+strict,R190,R289,a: shared PI diane m beckles
+strict,R191,R234,a: shared PI matthew l mcdowell
+strict,R193,R207,"c: >= 2 shared authors begonya vicedo, carmen gonzalezbosch, pilar garciaagustin"
+strict,R200,R214,a: shared PI irma tari
+strict,R200,R240,a: shared PI irma tari
+strict,R200,R267,a: shared PI irma tari
+strict,R200,R293,b: same institute OA:University of Szeged
+strict,R200,R319,b: same institute OA:University of Szeged
+strict,R201,R307,strict: PI of one is an author of the other mondher bouzayen
+strict,R201,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,R202,R312,a: shared PI mijeong jeong
+strict,R203,R295,b: same institute OA:Huazhong Agricultural University
+strict,R203,R305,"c: >= 2 shared authors elsayed nishawy, mohamed ewas"
+strict,R205,R209,strict: PI of one is an author of the other yiguo hong
+strict,R205,R221,strict: PI of one is an author of the other ruie liu
+strict,R205,R307,strict: PI of one is an author of the other mondher bouzayen
+strict,R205,R330,"c: >= 2 shared authors mingchun liu, mondher bouzayen"
+strict,R205,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,R208,R231,b: same institute OA:Universidade de São Paulo
+strict,R208,R258,b: same institute OA:Universidade de São Paulo
+strict,R212,R227,a: shared PI zisheng luo
+strict,R212,R245,b: same institute OA:Zhejiang University
+strict,R212,R269,b: same institute OA:Zhejiang University
+strict,R212,R287,b: same institute OA:Zhejiang University
+strict,R212,R288,b: same institute OA:Zhejiang University
+strict,R212,R300,b: same institute OA:Zhejiang University
+strict,R212,R301,b: same institute OA:Zhejiang University
+strict,R213,R297,b: same institute OA:Yulin Normal University
+strict,R214,R240,a: shared PI irma tari
+strict,R214,R267,a: shared PI irma tari
+strict,R214,R293,b: same institute OA:University of Szeged
+strict,R214,R319,b: same institute OA:University of Szeged
+strict,R215,R256,"c: >= 2 shared authors hiroshi ezura, syariful mubarok"
+strict,R216,R218,b: same institute OA:Consejo Nacional de Investigaciones Científicas y Técnicas
+strict,R216,R360,a: shared PI maria laura vidoz
+strict,R217,R269,"c: >= 2 shared authors bo zhang, kunsong chen"
+strict,R219,R259,b: same institute OA:Lancaster University
+strict,R219,R266,strict: PI of one is an author of the other ian charles dodd
+strict,R219,R353,a: shared PI ian charles dodd
+strict,R220,R226,a: shared PI stanley lutts
+strict,R220,R237,a: shared PI stanley lutts
+strict,R225,R264,a: shared PI vidhu a sane
+strict,R225,R280,a: shared PI vidhu a sane
+strict,R226,R237,a: shared PI stanley lutts
+strict,R227,R245,a: shared PI tiejin ying
+strict,R227,R269,b: same institute OA:Zhejiang University
+strict,R227,R287,a: shared PI tiejin ying
+strict,R227,R288,a: shared PI tiejin ying
+strict,R227,R300,a: shared PI tiejin ying
+strict,R227,R301,a: shared PI tiejin ying
+strict,R227,R350,strict: PI of one is an author of the other xiaoya tao
+strict,R230,R253,strict: PI of one is an author of the other jinhe bai
+strict,R231,R258,b: same institute OA:Universidade de São Paulo
+strict,R233,R281,strict: PI of one is an author of the other akimasa nakano
+strict,R239,R291,a: shared PI yellamaraju sreelakshmi
+strict,R240,R267,a: shared PI irma tari
+strict,R240,R293,b: same institute OA:University of Szeged
+strict,R240,R319,b: same institute OA:University of Szeged
+strict,R241,R244,b: same institute OA:Chinese Academy of Sciences
+strict,R241,R284,b: same institute OA:Chinese Academy of Sciences
+strict,R241,R338,b: same institute OA:Chinese Academy of Sciences
+strict,R243,R254,"a: shared PI bart m nicolai, maarten hertog"
+strict,R243,R285,a: shared PI bart m nicolai
+strict,R243,R324,"a: shared PI bart m nicolai, maarten hertog"
+strict,R243,R357,b: same institute OA:KU Leuven
+strict,R244,R284,a: shared PI guozheng qin
+strict,R244,R338,b: same institute OA:Chinese Academy of Sciences
+strict,R245,R269,b: same institute OA:Zhejiang University
+strict,R245,R287,a: shared PI tiejin ying
+strict,R245,R288,a: shared PI tiejin ying
+strict,R245,R300,a: shared PI tiejin ying
+strict,R245,R301,a: shared PI tiejin ying
+strict,R245,R350,"c: >= 2 shared authors qiong hua wu, xiaoya tao"
+strict,R254,R285,a: shared PI bart m nicolai
+strict,R254,R324,"a: shared PI bart m nicolai, maarten hertog"
+strict,R254,R357,b: same institute OA:KU Leuven
+strict,R256,R320,"c: >= 2 shared authors kusumiyati kusumiyati, syariful mubarok"
+strict,R257,R332,a: shared PI hongliang zhu
+strict,R259,R353,b: same institute OA:Lancaster University
+strict,R264,R280,a: shared PI vidhu a sane
+strict,R264,R337,strict: PI of one is an author of the other aniruddha p sane
+strict,R266,R353,strict: PI of one is an author of the other ian charles dodd
+strict,R267,R293,b: same institute OA:University of Szeged
+strict,R267,R319,b: same institute OA:University of Szeged
+strict,R269,R287,b: same institute OA:Zhejiang University
+strict,R269,R288,b: same institute OA:Zhejiang University
+strict,R269,R300,b: same institute OA:Zhejiang University
+strict,R269,R301,b: same institute OA:Zhejiang University
+strict,R269,R307,strict: PI of one is an author of the other bo zhang
+strict,R280,R337,strict: PI of one is an author of the other aniruddha p sane
+strict,R284,R338,b: same institute OA:Chinese Academy of Sciences
+strict,R285,R324,a: shared PI bart m nicolai
+strict,R285,R357,b: same institute OA:KU Leuven
+strict,R287,R288,"a: shared PI qiong wu, tiejin ying"
+strict,R287,R300,"a: shared PI qiong wu, tiejin ying"
+strict,R287,R301,a: shared PI tiejin ying
+strict,R287,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+strict,R288,R300,"a: shared PI qiong wu, tiejin ying"
+strict,R288,R301,a: shared PI tiejin ying
+strict,R288,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+strict,R293,R319,b: same institute OA:University of Szeged
+strict,R300,R301,a: shared PI tiejin ying
+strict,R300,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+strict,R301,R350,"c: >= 2 shared authors qiong wu, xiaoya tao"
+strict,R303,R315,strict: PI of one is an author of the other eunice lingeera
+strict,R307,R311,strict: PI of one is an author of the other qing wang
+strict,R307,R325,a: shared PI qing wang
+strict,R307,R330,strict: PI of one is an author of the other mondher bouzayen
+strict,R307,R331,a: shared PI mondher bouzayen
+strict,R307,R339,strict: PI of one is an author of the other qing wang
+strict,R311,R325,a: shared PI xiangbin xu
+strict,R311,R339,a: shared PI xiangbin xu
+strict,R311,R356,b: same institute OA:Hainan University
+strict,R313,R327,"a: shared PI jiping sheng, lin shen"
+strict,R313,R340,a: shared PI lin shen
+strict,R324,R357,b: same institute OA:KU Leuven
+strict,R325,R331,strict: PI of one is an author of the other qing wang
+strict,R325,R339,a: shared PI xiangbin xu
+strict,R326,R328,a: shared PI xinhua zhang
+strict,R326,R342,a: shared PI xinhua zhang
+strict,R327,R332,b: same institute OA:China Agricultural University
+strict,R327,R340,a: shared PI lin shen
+strict,R327,R343,b: same institute OA:China Agricultural University
+strict,R328,R342,a: shared PI xinhua zhang
+strict,R330,R331,strict: PI of one is an author of the other mondher bouzayen
+strict,R332,R340,b: same institute OA:China Agricultural University
+strict,R332,R343,b: same institute OA:China Agricultural University
+strict,R339,R356,b: same institute OA:Hainan University
+strict,R340,R343,b: same institute OA:China Agricultural University
+strict,R341,R345,a: shared PI xiaolin zheng
+strict,SAL07,R074,strict: PI of one is an author of the other jocelyn k c rose
+strict,SAL07,R151,"c: >= 2 shared authors jocelyn k c rose, matthew a jenks, tal isaacson"
+strict,SAL07,R157,strict: PI of one is an author of the other jocelyn k c rose
+strict,SAL07,R161,strict: PI of one is an author of the other jocelyn k c rose
+strict,SAL07,R251,a: shared PI jocelyn k c rose
+strict,SHI18,R070,strict: PI of one is an author of the other james j giovannoni
+strict,SHI18,R074,strict: PI of one is an author of the other jocelyn k c rose
+strict,SHI18,R151,strict: PI of one is an author of the other jocelyn k c rose
+strict,SHI18,R157,"c: >= 2 shared authors james j giovannoni, jocelyn k c rose"
+strict,SHI18,R161,strict: PI of one is an author of the other jocelyn k c rose
+strict,SHI18,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,SHI18,R217,"c: >= 2 shared authors james j giovannoni, kunsong chen, yimin xu, zhangjun fei"
+strict,SHI18,R251,a: shared PI jocelyn k c rose
+strict,THO99,PMC8006553,strict: PI of one is an author of the other gb seymour
+strict,THO99,R020,strict: PI of one is an author of the other d grierson
+strict,THO99,R041,strict: PI of one is an author of the other gb seymour
+strict,THO99,R046,strict: PI of one is an author of the other gb seymour
+strict,THO99,R059,a: shared PI gb seymour
+strict,THO99,R070,strict: PI of one is an author of the other james j giovannoni
+strict,THO99,R094,a: shared PI gb seymour
+strict,THO99,R095,strict: PI of one is an author of the other gb seymour
+strict,THO99,R141,strict: PI of one is an author of the other gb seymour
+strict,THO99,R205,"c: >= 2 shared authors gb seymour, jj giovannoni"
+strict,VRE09,PMC10315316,"c: >= 2 shared authors james giovannoni, julia vrebalov"
+strict,VRE09,R059,strict: PI of one is an author of the other graham b seymour
+strict,VRE09,R070,strict: PI of one is an author of the other james j giovannoni
+strict,VRE09,R084,strict: PI of one is an author of the other julia vrebalov
+strict,VRE09,R094,strict: PI of one is an author of the other graham b seymour
+strict,VRE09,R157,"c: >= 2 shared authors james giovannoni, jocelyn rose, ryan mcquinn"
+strict,VRE09,R162,"c: >= 2 shared authors james giovannoni, ryan mcquinn"
+strict,VRE09,R171,"c: >= 2 shared authors james giovannoni, ryan mcquinn"
+strict,VRE09,R205,"c: >= 2 shared authors graham seymour, james giovannoni"
+strict,VRE09,R251,strict: PI of one is an author of the other jocelyn k c rose
+strict,WAN14,PMC8166902,b: same institute CN-HZAU-Hort
+strict,WAN14,R165,a: shared PI zhibiao ye
+strict,WAN17,R159,"c: >= 2 shared authors guozheng qin, shiping tian"
+strict,WAN17,R244,a: shared PI guozheng qin
+strict,WAN17,R284,a: shared PI guozheng qin
+strict,WAN19,PMC10315316,strict: PI of one is an author of the other james j giovannoni
+strict,WAN19,PMC5527083,strict: PI of one is an author of the other james j giovannoni
+strict,WAN19,R053,strict: PI of one is an author of the other james j giovannoni
+strict,WAN19,R070,a: shared PI james j giovannoni
+strict,WAN19,R157,"c: >= 2 shared authors james j giovannoni, jocelyn k c rose"
+strict,WAN19,R162,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,WAN19,R169,strict: PI of one is an author of the other yongsheng liu
+strict,WAN19,R171,strict: PI of one is an author of the other james j giovannoni
+strict,WAN19,R174,strict: PI of one is an author of the other yongsheng liu
+strict,WAN19,R192,strict: PI of one is an author of the other james j giovannoni
+strict,WAN19,R205,strict: PI of one is an author of the other james j giovannoni
+strict,WAN19,R217,"c: >= 2 shared authors james j giovannoni, zhangjun fei"
+strict,WAN19,R251,strict: PI of one is an author of the other jocelyn k c rose
+strict,WAN21A,R159,"c: >= 2 shared authors guozheng qin, shiping tian, yuying wang"
+strict,WAN21A,R244,a: shared PI guozheng qin
+strict,WAN21A,R284,a: shared PI guozheng qin
+strict,WAN21B,R159,"c: >= 2 shared authors guozheng qin, shiping tian, yuying wang"
+strict,WAN21B,R244,a: shared PI guozheng qin
+strict,WAN21B,R284,a: shared PI guozheng qin
+strict,WU26,R027,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R039,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R042,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R046,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R054,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R073,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R141,strict: PI of one is an author of the other donald scott grierson
+strict,WU26,R217,"c: >= 2 shared authors bo zhang, kun song chen"
+strict,WU26,R269,"c: >= 2 shared authors bo zhang, kun song chen"
+strict,WU26,R307,"c: >= 2 shared authors bo zhang, zhi ping deng"
+strict,XIE14,R130,a: shared PI guoping chen
+strict,XIE14,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,YIN18,R130,a: shared PI zongli hu
+strict,YIN18,R152,strict: PI of one is an author of the other zongli hu
+strict,YIN18,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,YIN18,R356,strict: PI of one is an author of the other xiaohui yu
+strict,YOK09,R125,"c: >= 2 shared authors masayasu nagata, shunsuke imanishi"
+strict,YOK09,R176,a: shared PI yasutaka kubo
+strict,ZHA18,R130,a: shared PI guoping chen
+strict,ZHA18,R333,"c: >= 2 shared authors guoping chen, zongli hu"
+strict,ZHA18B,R130,a: shared PI zongli hu
+strict,ZHA18B,R152,strict: PI of one is an author of the other zongli hu
+strict,ZHA18B,R333,"c: >= 2 shared authors guoping chen, zongli hu"

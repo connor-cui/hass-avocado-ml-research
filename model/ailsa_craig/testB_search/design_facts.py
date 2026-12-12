@@ -14,6 +14,7 @@ Run from the repository root:  .venv/Scripts/python.exe -I model/ailsa_craig/tes
 from __future__ import annotations
 
 import csv
+import re
 import os
 import sys
 
@@ -110,6 +111,58 @@ def add_full_facts() -> None:
         f.update({k: v for k, v in row.items() if v and k not in ("doi", "title", "year", "journal")})
 
 
+HTML_READ = {   # design_screen_record papers whose Methods were read from an open HTML copy (html_methods.py)
+    "10.1007/s11756-022-01229-x": ("unclear", "fail", "unclear", "fail", "cultivar Fen Gui Fei 455, not Ailsa Craig; no ethylene assay"),
+    "10.3390/agronomy13123069": ("fail", "fail", "unclear", "fail", "root/irrigation plant study"),
+    "10.3390/crops5060077": ("fail", "fail", "unclear", "fail", "leaf photosynthesis study"),
+    "10.3390/horticulturae8010045": ("fail", "fail", "unclear", "fail", "leaf and root ethylene; no fruit series"),
+    "10.5772/58239": ("fail", "unclear", "unclear", "fail", "organic production fruit quality; no ethylene assay"),
+    "10.1007/s10725-022-00863-4": ("unclear", "unclear", "unclear", "unclear", "Methods heading found in open HTML but its text is not in the page (not readable by script)"),
+    "10.5010/jpb.2020.47.2.172": ("unclear", "unclear", "unclear", "unclear", "Methods heading found in open HTML but its text is not in the page (not readable by script)"),
+}
+ACCESS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "record_route_access.tsv")
+
+
+def add_record_route() -> None:
+    """design_screen_record papers (no open JATS): Methods read from an open HTML copy where possible (HTML_READ);
+    all others are 'unclear' with their access status (protocol 5.2: needs paywalled access, DOI recorded)."""
+    scr = [r for r in csv.DictReader(open(os.path.join(OUTDIR, "screening.csv"), encoding="utf-8"))
+           if r.get("final_route") == "design_screen_record"]
+    look = {r["doi"]: r for r in csv.DictReader(open(os.path.join(OUTDIR, "record_oa_lookup.csv"), encoding="utf-8"))}
+    acc = {}
+    if os.path.exists(ACCESS):
+        for row in csv.DictReader((l for l in open(ACCESS, encoding="utf-8") if not l.startswith("#")), delimiter=chr(9)):
+            acc[row["doi"]] = row["access"]
+    for i, r in enumerate(scr, 1):
+        doi = (r.get("doi") or "").lower()
+        lk = look.get(doi, {})
+        if r.get("pmcid"):
+            access = "PMC website copy, not in the PMC open-access subset (not retrieved by script)"
+        elif not doi:
+            access = "no DOI (thesis, chapter or report); full text not located"
+        elif doi in acc:
+            access = acc[doi]
+        elif lk.get("is_oa") == "False" or lk.get("lookup") == "ok":
+            access = "no open copy: needs paywalled access"
+        else:
+            access = "not found in OpenAlex: needs paywalled access"
+        x = HTML_READ.get(doi, ("unclear", "unclear", "unclear", "unclear", access))
+        x6 = "pass"
+        if re.search(r"/v\d+/(?:review|decision|author-response)", doi):
+            x6, x = "fail", (x[0], x[1], x[2], x[3], "peer-review record attached to another DOI, not a paper")
+        FACTS.append({"key": f"R{i:03d}", "doi": doi, "pmcid": r.get("pmcid", ""), "year": r.get("year", ""),
+                      "title": r.get("title", ""), "journal": r.get("journal", ""),
+                      "screened_from": ("Methods (open HTML, script-extracted)" if doi in HTML_READ else
+                                        "record only (" + r.get("screen_reason", "")[:60] + ")"),
+                      "institute_of_measurement": lk.get("last_author_institutions", ""),
+                      "institute_key": ("OA:" + lk["last_author_institutions"].split(";")[0].strip())
+                                       if lk.get("last_author_institutions") else "",
+                      "last_author": lk.get("last_author", ""), "corresponding_authors": lk.get("corresponding_authors", ""),
+                      "open_access": {"True": "yes", "False": "no"}.get(lk.get("is_oa", ""), "unknown"),
+                      "licence": lk.get("oa_licence", ""),
+                      "X1": x[0], "X2": x[1], "X3": x[2], "X5": x[3], "X6": x6, "reason": x[4], "notes": access})
+
+
 def verdict(f: dict) -> str:
     rules = [f[k] for k in ("X1", "X2", "X3", "X5", "X6")]
     if "fail" in rules:
@@ -119,7 +172,14 @@ def verdict(f: dict) -> str:
 
 def main() -> None:
     expand()
+    add_record_route()
     add_full_facts()
+    pc = os.path.join(OUTDIR, "presence_check.csv")       # written by presence_check.py from a previous run
+    if os.path.exists(pc):
+        st = {r["key"]: r["status"] for r in csv.DictReader(open(pc, encoding="utf-8"))}
+        for f in FACTS:
+            if not f.get("exposure") and st.get(f["key"], "").endswith("treated as exposed"):
+                f["exposure"] = "prior contact (presence check: DOI or title in project files near value/curve wording), treated as exposed"
     rows = []
     for f in FACTS:
         r = {c: f.get(c, "") for c in COLS}

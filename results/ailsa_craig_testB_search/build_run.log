@@ -1,0 +1,8 @@
+  [retry 1/4: TimeoutError]
+  [retry 1/4: TimeoutError]
+  [retry 1/4: TimeoutError]
+  [retry 1/4: TimeoutError]
+  [retry 1/4: TimeoutError]
+primary clusters with a new candidate: 196 | new & unexposed with an eligible paper: 1 | new & unexposed, unclear only: 168
+strict clusters with a new candidate: 163 | new & unexposed with an eligible paper: 1 | new & unexposed, unclear only: 142
+candidates: 369 eligible: 1 unclear: 368 | author lookups failed: ['10.1079/pwkb.species.88757522', '10.1111/ijfs.14936/v1/review2', '10.1111/ijfs.14936/v2/decision1', '10.1111/ijfs.16971/v1/decision1', '10.1111/ijfs.16971/v2/decision1', '10.1111/ijfs.16971/v2/review1', '10.1201/9781420007398.ax5', '10.1201/9781420049190.ax3', '10.1201/9781482280012-28']

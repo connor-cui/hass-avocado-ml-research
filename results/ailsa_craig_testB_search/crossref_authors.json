@@ -27,6 +27,37 @@
 "title": "Reduced ethylene synthesis in EFE antisense tomatoes has differential effects on fruit ripening processes",
 "year": "1993"
 },
+"10.1034/j.1399-3054.1990.800402.x": {
+"author": [
+{
+"aff": "",
+"family": "Tong",
+"given": "Cindy B. S."
+},
+{
+"aff": "",
+"family": "Gross",
+"given": "Kenneth C."
+}
+],
+"journal": "Physiologia Plantarum",
+"license": "http://doi.wiley.com/10.1002/tdm_license_1",
+"title": "Stimulation of ethylene production by a cell wall component from mature green tomato fruit",
+"year": "1990"
+},
+"10.1034/j.1399-3054.1993.890130.x": {
+"author": [
+{
+"aff": "",
+"family": "Saltveit",
+"given": "Mikal E."
+}
+],
+"journal": "Physiologia Plantarum",
+"license": "http://doi.wiley.com/10.1002/tdm_license_1",
+"title": "Internal carbon dioxide and ethylene levels in ripening tomato fruit attached to or detached from the plant",
+"year": "1993"
+},
 "10.1038/s41438-018-0093-3": {
 "author": [
 {
@@ -655,6 +686,59 @@
 "title": "Ethylene response factor SlERF.D6 promotes ripening in part through transcription factors SlDEAR2 and SlTCP12",
 "year": "2025"
 },
+"10.1073/pnas.241374598": {
+"author": [
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Fraser",
+"given": "Paul D."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Romer",
+"given": "Susanne"
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Shipton",
+"given": "Cathie A."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Mills",
+"given": "Philippa B."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Kiano",
+"given": "Joy W."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Misawa",
+"given": "Norihiko"
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Drake",
+"given": "Rachel G."
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Schuch",
+"given": "Wolfgang"
+},
+{
+"aff": "School of Biological Sciences, Royal Holloway, University of London, Egham, Surrey TW20 OEX, United Kingdom; Syngenta, Jealott's Hill Research Station, Bracknell, Berks RG42 6EY, United Kingdom; Kirin Brewery, Central Laboratories for Key Technology, 1-13-5 Fukuura, Kanazawa-ku, Yokohama-shi 236, Japan; and Syngenta Wheat Improvement Centre, Norwich Research Park, Norwich NR4 7UH, United Kingdom",
+"family": "Bramley",
+"given": "Peter M."
+}
+],
+"journal": "Proceedings of the National Academy of Sciences",
+"license": "",
+"title": "Evaluation of transgenic tomato plants expressing an additional phytoene synthase in a fruit-specific manner",
+"year": "2002"
+},
 "10.1073/pnas.2422798122": {
 "author": [
 {
@@ -722,6 +806,36 @@
 "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
 "title": "Two transcription factors play critical roles in mediating epigenetic regulation of fruit ripening in tomato",
 "year": "2025"
+},
+"10.1073/pnas.94.11.5955": {
+"author": [
+{
+"aff": "Mann Laboratory, Department of Vegetable Crops, University of California, Davis, CA 95616",
+"family": "Rose",
+"given": "Jocelyn K. C."
+},
+{
+"aff": "Mann Laboratory, Department of Vegetable Crops, University of California, Davis, CA 95616",
+"family": "Lee",
+"given": "Howard H."
+},
+{
+"aff": "Mann Laboratory, Department of Vegetable Crops, University of California, Davis, CA 95616",
+"family": "Bennett",
+"given": "Alan B."
+}
+],
+"journal": "Proceedings of the National Academy of Sciences",
+"license": "",
+"title": "Expression of a divergent expansin gene is fruit-specific and ripening-regulated",
+"year": "1997"
+},
+"10.1079/pwkb.species.88757522": {
+"author": [],
+"journal": "PlantwisePlus Knowledge Bank",
+"license": "",
+"title": "Tomato brown rugose fruit virus (Tomato brown rugose fruit virus)",
+"year": "2022"
 },
 "10.1093/hr/uhab042": {
 "author": [
@@ -1826,6 +1940,41 @@
 "title": "Fleshy Fruit Expansion and Ripening Are Regulated by the Tomato\n                    <i>SHATTERPROOF</i>\n                    Gene\n                    <i>TAGL1</i>\n                     \n ",
 "year": "2009"
 },
+"10.1111/ijfs.14936/v1/review2": {
+"author": [],
+"journal": "",
+"license": "",
+"title": "Review for \"Impact of exogenous salicylic acid treatment on the cell wall metabolism and ripening process in postharvest tomato fruit stored at ambient temperature\"",
+"year": "2020"
+},
+"10.1111/ijfs.14936/v2/decision1": {
+"author": [],
+"journal": "",
+"license": "",
+"title": "Decision letter for \"Impact of exogenous salicylic acid treatment on the cell wall metabolism and ripening process in postharvest tomato fruit stored at ambient temperature\"",
+"year": "2020"
+},
+"10.1111/ijfs.16971/v1/decision1": {
+"author": [],
+"journal": "",
+"license": "",
+"title": "Decision letter for \"Metabolomics reveals how ethylene‐auxin interaction delays tomato ripening maintaining fruit nutritional and sensorial quality\"",
+"year": "2023"
+},
+"10.1111/ijfs.16971/v2/decision1": {
+"author": [],
+"journal": "",
+"license": "",
+"title": "Decision letter for \"Metabolomics reveals how ethylene‐auxin interaction delays tomato ripening maintaining fruit nutritional and sensorial quality\"",
+"year": "2024"
+},
+"10.1111/ijfs.16971/v2/review1": {
+"author": [],
+"journal": "",
+"license": "",
+"title": "Review for \"Metabolomics reveals how ethylene‐auxin interaction delays tomato ripening maintaining fruit nutritional and sensorial quality\"",
+"year": "2023"
+},
 "10.1111/j.1365-313x.2007.03170.x": {
 "author": [
 {
@@ -2251,6 +2400,27 @@
 "title": "Genome-wide binding analysis of the tomato transcription factor SlDof1 reveals its regulatory impacts on fruit ripening",
 "year": "2021"
 },
+"10.1201/9781420007398.ax5": {
+"author": [],
+"journal": "Tomato Plant Culture",
+"license": "",
+"title": "Characteristics of the Six Major Essential Elements and the Seven Micronutrients Related to Tomato Plant/Fruit Production",
+"year": "2007"
+},
+"10.1201/9781420049190.ax3": {
+"author": [],
+"journal": "Tomato Plant Culture In the Field, Greenhouse, and Home Garden",
+"license": "",
+"title": "Characteristics of the Six Major Essential Elements and the Seven Micronutrients Related to Tomato Plant/Fruit Production",
+"year": "1998"
+},
+"10.1201/9781482280012-28": {
+"author": [],
+"journal": "Environment and Crop Production",
+"license": "",
+"title": "Field diseases of cucumber and tomato fruit —Tamara Zherdetskaya",
+"year": "2002"
+},
 "10.1371/journal.pone.0095559": {
 "author": [
 {
@@ -2316,6 +2486,92 @@
 "license": "http://creativecommons.org/licenses/by/4.0/",
 "title": "Semi-dominant effects of a novel ripening inhibitor (rin) locus allele on tomato fruit ripening",
 "year": "2021"
+},
+"10.2139/ssrn.4786018": {
+"author": [
+{
+"aff": "",
+"family": "Shen",
+"given": "Hui"
+},
+{
+"aff": "",
+"family": "Zhou",
+"given": "Ying"
+},
+{
+"aff": "",
+"family": "Xiao",
+"given": "Haojun"
+},
+{
+"aff": "",
+"family": "Ding",
+"given": "Yingfeng"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "",
+"family": "Yang",
+"given": "Zhengan"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "",
+"family": "Wu",
+"given": "Ting"
+}
+],
+"journal": "",
+"license": "",
+"title": "Slfsr Positively Regulates Ethylene Biosynthesis and Lycopene Accumulation During Fruit Ripening in Tomato",
+"year": "2024"
+},
+"10.2139/ssrn.5734782": {
+"author": [
+{
+"aff": "",
+"family": "Huang",
+"given": "Jianghui"
+},
+{
+"aff": "",
+"family": "Wu",
+"given": "Qiong"
+},
+{
+"aff": "",
+"family": "He",
+"given": "Yanan"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Dongdong"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Yurong"
+},
+{
+"aff": "",
+"family": "Tao",
+"given": "Xiaoya"
+}
+],
+"journal": "",
+"license": "",
+"title": "SlAREB1-mediated the regulation of abscisic acid on ethylene biosynthesis during postharvest ripening of tomato fruit",
+"year": "2025"
 },
 "10.3389/fpls.2016.01714": {
 "author": [
