@@ -192,7 +192,7 @@ the model in 4 of 7 warm rows).
 
 The Hass session ran the storage-term blind test (preregistered in its repo at d03f791, sealed extraction 8e9f980,
 scored once at b235a35; numbers checked in `model/hass_storage_term/README.md` on main). Two audits are still
-running. If they confirm, this replaces H's body; the title stays. Words: 300. Dropped from v4 to make
+running. If they confirm, this replaces H's body; the title stays. Words: 299. Dropped from v4 to make
 room: the 1992 hold (inconclusive), "two of four data sets", and the post hoc fitted-Arrhenius comparison. Added: the
 storage-term blind test (beats no-storage, 26 % lower error; ties the frozen model), the post hoc 40-of-40 result, and
 the secondary blind temperature test the frozen model lost to Q10 (reported, since hiding it would conceal a negative
@@ -206,14 +206,14 @@ five times more accurate than ignoring temperature (log-ratio error in days to r
 % lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
 27 °C its mean error stayed nearly four times lower than ignoring temperature (0.116 against 0.451), although it won
 at only four of six (frozen verdict: fail), and a secondary blind test at 10 and 22 °C favoured the Q10 rule (0.273
-against 0.400). After cold storage the model failed: assuming no storage effect was more accurate on matched groups
-(0.100 against 0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against
-0.407), with errors backwards at 0 to 2 °C and too strong from 8 °C (post hoc). We then built a one-parameter storage-
-ageing term on development data and tested it once, hash-locked, on three sealed data sets: it cut error by 26 %
-against assuming no storage effect (0.151 against 0.204) but did not beat the frozen model (0.172). Post hoc, all 40
-stored lots ripened faster than unstored fruit, whereas the frozen model predicted slower ripening after 1 to 3 °C
-storage in 24 lots; the new term cut that error threefold (0.143 against 0.463). For packers, the next gain in shelf-
-life prediction lies in modelling storage ageing.
+against 0.400). After cold storage it failed: assuming no storage effect was more accurate on matched groups (0.100
+against 0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with
+errors backwards at 0 to 2 °C and too strong from 8 °C (post hoc). We then built a one-parameter storage- ageing term
+on development data and tested it once, hash-locked, on three sealed data sets: it cut error 26 % below assuming no
+storage effect (0.151 against 0.204) but did not beat the frozen model (0.172). Post hoc, all 40 stored lots ripened
+faster than unstored fruit, whereas the frozen model predicted slower ripening after 1 to 3 °C storage in 24 lots; the
+new term cut that error threefold (0.143 against 0.463). For packers, the next gain in shelf- life prediction is
+modelling storage ageing.
 
 ## A. Ailsa Craig
 
