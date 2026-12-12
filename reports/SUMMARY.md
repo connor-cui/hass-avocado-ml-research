@@ -177,3 +177,16 @@ Source: `reports/combined_results_table.md` (`a345d9d`), where every number is t
    - `score.json` prints "FALSIFIED" for the 30–33 °C check, which the protocol says is not a test.
    - `score3.json` lists numbers for void S1 rows.
    - `score4.json` says "ADEQUATE" (not adequate on matched cells).
+
+**Addendum to correction 4 (12 Dec, after both database-test audits).** The database-test clause "found the observed storage effect larger than predicted on average" is withdrawn. That average counted blocks, not sources. Counting sources equally it is near zero (+0.015).
+
+The audited pattern depends on storage temperature:
+- **0–2 °C:** the direction is wrong (fruit ripen sooner after storage; the model says later).
+- **4–7 °C:** the effect is too weak.
+- **8 °C and above:** too strong.
+
+Against the alternatives:
+- **vs "no storage effect":** INCONCLUSIVE.
+- **vs a one-parameter rule fitted on other papers:** a narrow, fragile loss.
+
+The ripening-temperature headline could not be tested under the database test's preregistered rules. See `model/hass_database_test/README.md` (corrections section).
