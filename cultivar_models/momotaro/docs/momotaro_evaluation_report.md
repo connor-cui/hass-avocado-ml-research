@@ -399,30 +399,42 @@ reliably from two series; (2) SITAR has no information beyond its training windo
 extrapolation. Both are frozen protocol choices; a diagnostic that splits fold scores into "inside the training
 window" and "beyond it" is planned as an exploratory metric (logged before any real score exists).
 
-## 8. Diagnosis: what is going wrong (ranked)
+## 8. Diagnosis: what is going wrong (ranked; revised 12-11 after 5e-5h)
+All numbers synthetic. One table of every scenario: `results/evaluation/scoreboard_synthetic.csv`
+(`evaluation/scoreboard.py`): bias, SD, RMSE, MAD, max error, coverage with Wilson interval, misses above/below,
+width, interval score, standardised-error SD, sigma-hat.
 
-1. **Ea rests on very few series, and its error comes from the 20 vs 25 C contrast** (corrected 12-11, section 5c).
-   The 15 C trace dominates information conditional on f0. Under realistic timing noise, though, the fitted Ea moves
-   by -122 kJ/mol per unit log time-scale of the 20 C series and +89 for A3 25 C, but only -21 for 15 C, because the
-   shared f0 absorbs the 15 C timing near its threshold. Original wording, kept for the record: 99 % of the Ea
-   information is the A3 15 C trace. Any problem with that series
-   (digitisation, an atypical fruit lot, the window ending before the climacteric) decides the E1/E2 outcome.
-2. **Threshold mechanics make Ea fragile.** Timing depends on a tiny gap above f*; above about 85 kJ/mol no 15 C
-   climacteric is possible, so high Ea values are unidentifiable and criterion 4 may fail at truth 90 (the report
-   estimates a 38-78 % chance of tripping the ">5 of 50 failures" rule if 10-15 % of replicates land on a kink).
-3. **The priors put most mass on "no climacteric"** at 15 C; the Ea prior SD (20) equals the realistic data SD.
-4. **Laplace is overconfident** (1.5-3x) where it works and meaningless at kinks. The MCMC test (6b) shows that
-   the posterior can also sit far from the likelihood optimum: median about 80 against a mode at 63, with mass
-   leaking onto the high-Ea ridge. A plain ensemble sampler does not converge there.
-5. **Precision is badly overstated if fruit lots vary in timing** (section 5b; arguably the most serious item for
-   the real run). The Fisher analysis and the frozen recovery simulator both ignore between-lot timing spread. A 10 %
-   spread raises the Ea SD from 3.5 to 19 kJ/mol and drops interval coverage to 4/12, while the fit residuals barely
-   change. Real-data Ea intervals should be read as lower bounds on the uncertainty until a timing random effect is
-   tested.
-6. **The comparator is fragile** in two folds (2-series fit; time extrapolation), which makes those folds weak
-   tests of the model.
-7. **Statistical power is tiny by design:** 3 LOTO folds cannot give a sign-test p below 0.125 even if the model
-   wins all three; judge per-fold differences against the 10 % margin.
+1. **The frozen model's intervals are far too narrow whenever lots differ, and the residuals do not show it.**
+   Standardised-error SD is 3.1-5.0 under every kind of lot difference tested (should be 1); coverage 3/8-6/12.
+   sigma-hat only rises from 0.15 to 0.17-0.22, so a good-looking fit says nothing about this. This is the most
+   serious problem for the real run. *Fix in hand:* the per-series timing random effect (5e) brings the
+   standardised-error SD to 0.7-1.5 in every scenario and coverage to 7/8-8/8 or 10-11/12 when lots differ in rate.
+2. **Ea is carried by the 20 C vs 25 C contrast, which lot timing disturbs** (5c). One lot per temperature means one
+   unlucky lot moves Ea by about 12 kJ/mol per 10 % timing error. *Fix:* the random effect (statistical), and, for any
+   future data, more lots or a colder series that still ripens (5d design table).
+3. **Lot differences that are not a change of rate are only partly absorbed** (5f). A 1-day lag: coverage 7/12 and
+   a -6 kJ/mol bias. A per-lot ripeness (f0) offset: coverage 8/12, and the new-lot 15 C peak is off by about a week
+   in either model. *Candidate fixes (untested):* a per-series lag term, a per-lot f0 random effect, or a combined
+   model; which one is identifiable with 8 series is the main open question for the literature review.
+4. **High Ea is biased low, and timing noise makes it worse** (5h, 4). At truth 90 both models read about 18 low
+   (5a without noise: 7 low). The cause is the threshold: above about 85 the 15 C series cannot take off. The random
+   effect keeps coverage (8/8) only through very wide, upward-skewed intervals. *Consequence:* if the real estimate is
+   high, report the interval, not the point.
+5. **tau must be chosen in advance, and too small is the costly error** (5g). tau 0.05 against a true 0.1 gives
+   coverage 5/8 and +7.6 bias; tau at or above the truth works. *Decision:* provisional tau 0.2, logged.
+6. **Bayesian sampling is not usable yet** (6b): R-hat 1.55, posterior mass leaking onto the high-Ea ridge, median
+   about 80 against a mode at 63. Laplace SDs are 1.3-2.2x too small (5a). *Fix:* profile intervals stay primary; a
+   sampler suited to ridges/kinks or a reparameterisation is a research topic.
+7. **The priors put most mass on "no climacteric" at 15 C** (section 3); the Ea prior SD (20) equals the data SD.
+8. **The comparator is fragile** in two folds (2-series fit; time extrapolation), so those folds are weak tests.
+9. **Statistical power is tiny by design:** 3 LOTO folds cannot give a sign-test p below 0.125 even if the model wins
+   all three; judge per-fold differences against the 10 % margin.
+10. **Small simulation sizes.** 8-12 replicates per scenario give Wilson coverage intervals about 0.3-0.4 wide; the
+    paired sign tests in 5e/5f are not significant. Claims above are about large effects only (for example interval
+    score 3-13x lower), not about small differences.
+
+Earlier wording kept for the record: item 1 of the 12-10 diagnosis said 99 % of the Ea information is the A3 15 C
+trace; 5c showed that is the conditional share only, and the timing error comes from 20 C vs 25 C.
 
 ## 9. Refinements: done, running, planned
 

@@ -1,0 +1,89 @@
+"""One scoreboard for every synthetic Ea-recovery scenario (frozen and timing random effect).
+
+Synthetic only; reads existing result rows, fits nothing.  Writes
+results/evaluation/scoreboard_synthetic.csv and .json with, per scenario:
+n, bias, median error, SD, RMSE, MAD, max |error|, coverage with Wilson 95 %, misses above/below the truth,
+median width, mean Gneiting-Raftery interval score (alpha 0.05), SD of the standardised error, median sigma-hat.
+
+Usage:  python -I evaluation/scoreboard.py
+"""
+import csv
+import json
+import math
+import os
+import sys
+
+ARM = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ARM)
+import momotaro  # noqa: F401,E402
+import numpy as np  # noqa: E402
+
+RES = os.path.join(ARM, "results", "evaluation")
+
+
+def wilson(k, n, z=1.96):
+    if n == 0:
+        return (float("nan"), float("nan"))
+    p = k / n; d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d; h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return (c - h, c + h)
+
+
+def iscore(lo, hi, x, a=0.05):
+    return (hi - lo) + (2 / a) * max(lo - x, 0) + (2 / a) * max(x - hi, 0)
+
+
+def metrics(rows, truth):
+    rows = [r for r in rows if r.get("success") and r.get("lo") is not None]
+    if not rows:
+        return None
+    e = np.array([r["ea"] - truth for r in rows])
+    hw = np.array([(r["hi"] - r["lo"]) / 3.92 for r in rows])
+    cov = int(sum(bool(r["covers"]) for r in rows)); n = len(rows)
+    lo95, hi95 = wilson(cov, n)
+    sig = [r["sigma_hat"] for r in rows if r.get("sigma_hat") is not None]
+    return {
+        "n": n, "bias": float(e.mean()), "median_err": float(np.median(e)),
+        "sd": float(e.std(ddof=1)) if n > 1 else float("nan"), "rmse": float(np.sqrt(np.mean(e ** 2))),
+        "mad": float(np.median(np.abs(e - np.median(e)))), "max_abs_err": float(np.abs(e).max()),
+        "coverage": cov, "coverage_rate": cov / n, "wilson_lo": lo95, "wilson_hi": hi95,
+        "misses_above": int(sum((not r["covers"]) and r["lo"] > truth for r in rows)),
+        "misses_below": int(sum((not r["covers"]) and r["hi"] < truth for r in rows)),
+        "median_width": float(np.median([r["hi"] - r["lo"] for r in rows])),
+        "mean_interval_score": float(np.mean([iscore(r["lo"], r["hi"], truth) for r in rows])),
+        "sd_z": float(np.std(e / hw, ddof=1)) if n > 1 else float("nan"),
+        "median_sigma_hat": float(np.median(sig)) if sig else float("nan"),
+    }
+
+
+def main():
+    out = []
+    # frozen model, timing scale noise at Ea 59 (eval_timing_noise.py)
+    tn = [json.loads(l) for l in open(os.path.join(RES, "timing_noise_recovery.jsonl"), encoding="utf-8") if l.strip()]
+    for s in sorted({r["s_time"] for r in tn}):
+        m = metrics([r for r in tn if r["s_time"] == s], 59.0)
+        if m:
+            out.append({"source": "timing_noise", "kind": "scale", "s": s, "truth": 59.0, "model": "frozen", **m})
+    # random-effect study (eval_time_re.py)
+    tr = [json.loads(l) for l in open(os.path.join(RES, "time_re_recovery.jsonl"), encoding="utf-8") if l.strip()]
+    for sc in sorted({r["scenario"] for r in tr}):
+        kind, s, truth, model = sc.split("|")
+        m = metrics([r for r in tr if r["scenario"] == sc], float(truth))
+        if m:
+            out.append({"source": "time_re", "kind": kind, "s": float(s), "truth": float(truth), "model": model, **m})
+    keys = list(out[0].keys())
+    with open(os.path.join(RES, "scoreboard_synthetic.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=keys); w.writeheader()
+        for r in out:
+            w.writerow({k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()})
+    with open(os.path.join(RES, "scoreboard_synthetic.json"), "w", encoding="utf-8") as fh:
+        json.dump({"note": "synthetic recovery only; no Momotaro data; alpha 0.05 interval score", "rows": out}, fh, indent=1)
+    for r in out:
+        print(f"{r['kind']:6s} s={r['s']:<4} Ea={r['truth']:<4} {r['model']:6s} n={r['n']:2d} bias {r['bias']:+6.1f} "
+              f"sd {r['sd']:5.1f} rmse {r['rmse']:5.1f} cov {r['coverage']}/{r['n']} "
+              f"({r['wilson_lo']:.2f}-{r['wilson_hi']:.2f}) width {r['median_width']:5.1f} IS {r['mean_interval_score']:6.1f} "
+              f"sd_z {r['sd_z']:.2f}")
+
+
+if __name__ == "__main__":
+    main()
