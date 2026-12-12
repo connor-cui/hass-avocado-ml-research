@@ -66,3 +66,39 @@ it does not change the preregistered verdict.
 `frozen_sealed.json`, `score_sealed.py`, `extraction_task.md`, `extraction_A/`, `extraction_B/`,
 `adjudicate_sealed.py`, `extracted_sealed.csv`, `results/score_sealed.json`, `deviations_storage_term.json`,
 `posthoc/`.
+
+## Corrections after audit B (appended 12 Dec 2026; `audit_storage_B.md`). These supersede the wording above.
+
+1. **Counting.** The storage test used **two** sealed data sets (Dixon 2008, 4 lots; Vazquez-Lopez 2022, 1 lot); the
+   third sealed group was the temperature test. "40 of 40 stored rows" means **40 storage treatments within 4 lots**,
+   not 40 lots; "24 of 40" means 6 conditions × 4 lots.
+2. **What E-AGE is in this test.** Every storage block has one ripening temperature, so M0's contribution cancels when
+   blocks are centred. Here E-AGE is a one-parameter empirical storage rule using the same feature as FIT-ALL, not a
+   repair of the mechanism's equations.
+3. **Power.** In each 11-row Dixon block the storage effect enters only through the single control row (about 1/11
+   weight); the whole Dixon P1 gap (−0.033) comes from that row (−0.029). This was foreseeable from Methods before the
+   freeze and is a design weakness of the preregistered metric.
+4. **Five blocks cannot carry a verdict.** No exact paired test on 5 blocks reaches two-sided p < 0.05 (P2 sign-flip and
+   Wilcoxon p = 0.125; t interval [−0.129, 0.024]). P2's BEATS turns into NO DIFFERENCE if the poorly constrained
+   Vazquez control is set at ≤ 1.0 d or Vazquez is dropped; P1 turns into BEATS if Vazquez is dropped or the censored
+   32 d row is kept. **Neither verdict is robust: report "did not pass; too small to separate the models".**
+5. **Balancing post hoc result.** On the same Dixon data, E-AGE predicted the 28-vs-14-day difference about 2.6 times too
+   large (observed −0.10 log units, E-AGE −0.27, M0 +0.02). This is the risk logged before extraction (linear growth vs
+   the literature's plateau), and it happened. So E-AGE got the direction and most of the size of the storage effect,
+   but overstated its growth with duration.
+6. **Development forms tried** (disclosed in the protocol, now here too): linear-in-days × temperature, log-duration,
+   chilling threshold (Tc grid 4-8 °C), equivalent age with Q10 1.5 / 2 / 2.5; a band-pass chilling state was
+   considered and rejected. Q10 = 2 was kept although 2.5 scored marginally better. E-AGE only tied the FIT rule in
+   development (0.250 vs 0.248). The development LOSO numbers came from interactive runs; only `dev_residuals.py`,
+   `fit_kappa.py` and `fit_fitall.py` are saved scripts.
+7. **Temperature test caveats.** The endpoint is an external-colour export limit scored on 2 fruit every 2 days; the
+   22 °C runs were at room temperature; in 7 of 9 blocks the 10 °C and 22 °C runs come from different harvest batches;
+   the 4 °C runs reached the colour limit although M0 never ripens at 4 °C, and the rule drops them. Quote it only as
+   "one thesis using a colour-based export limit found a smaller 10-vs-22 °C difference than the model predicted",
+   never as a failure of the model's temperature response.
+8. **Sentences allowed in an abstract** (audit B): "A one-parameter storage rule fitted on 13 development sources,
+   replacing the model's storage dynamics, was scored once on two sealed storage data sets (five lots). It did not
+   pass: its error (0.151) was lower than the frozen model's (0.172) and than no storage effect (0.204), but with five
+   lots from two sources neither difference was robust." Post hoc, labelled: "in all four lots of one blind data set,
+   every storage treatment ripened sooner than the unstored control, while the model predicted slower ripening after
+   1-3 °C storage."
