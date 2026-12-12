@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): see the v4 section; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 295, H 296, E 292, D 296; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -99,7 +99,7 @@ series the model was five times more accurate than ignoring temperature (log-rat
 % lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
 27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
 0.451), although it won at only four of six temperatures (frozen verdict: fail); post hoc, it beat a fitted Arrhenius
-rule at five of six. Overall it won in two of four data sets. Under cold storage the model failed.
+rule at five of six. Overall it beat ignoring temperature in two of four data sets. Under cold storage the model failed.
 After 10 days at 15 instead of 6 °C it predicted 65 to 79 % shorter shelf life against 9 to 31 % observed (frozen
 verdict: inconclusive). After 2 to 5 weeks at 4 to 10 °C, assuming no storage effect was more accurate on matched
 groups (0.100 against 0.277; frozen verdict: adequate), and across a provisional 13-source database the model did no
