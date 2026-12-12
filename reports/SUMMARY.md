@@ -146,3 +146,34 @@ This is about 4–6 effective data points from one season. It counts as evidence
 - **Gaps:** home-made samplers and diagnostics; no human reviewer yet; equivalence not testable with 10 barrels; no reproduction package yet.
 
 **Evidence: exploratory beyond one harvest per question.** No external Hass result is confirmatory yet.
+
+## Corrections (12 Dec 2026, AI-written, Claude), from the combined results table
+
+Source: `reports/combined_results_table.md` (`a345d9d`), where every number is traced to its score file. Earlier text above is left as written, and these corrections supersede it.
+
+1. **Headline count (lines about "3 of 4 data sets").** Under the preregistered scoring, the frozen factor beats a temperature-blind forecast on **2 of 4** external data sets:
+   - Erickson & Yamashita 1964: 0.077 vs 0.387.
+   - Nthai 2017 at 25 °C: 0.170 vs 0.324, better in 3 of 3 batches. At 16 °C its error is lower (0.265 vs 0.384), but that is NO CLEAR DIFFERENCE by the rule.
+
+   It loses on the other 2:
+   - Hopkirk 1991: 0.272 vs 0.224.
+   - Hopkirk 1992: 0.20 vs 0.11.
+
+   "3 of 4" holds only if 30 °C is dropped from Hopkirk 1991 after scoring (post hoc: 0.166 vs 0.304).
+2. **Simple rules.** The factor beat Q10 = 2 and the fitted Arrhenius rules on Erickson 1964 and Hopkirk 1991. On Nthai at 25 °C it was slightly worse than both (0.170 vs 0.141 and 0.150). The fair summary is "ties simple rules": they do as well on average, with no consistent winner.
+3. **Warm side (above about 20 °C).** The data sets disagree:
+   - At 25 °C on Nthai, the original factor beat the capped version.
+   - In both Hopkirk seasons, 25 °C was never faster than 20 °C.
+
+   Treat this as unresolved. Do not say the factor "over-predicts the speed-up" as a general finding.
+4. **Storage history.** The model's storage response is wrong in size, and the **direction is not consistent** across tests:
+   - Holdout 3 (6 °C hold) suggested too little ripening during the hold.
+   - Holdout 4 found the model over-predicting storage loss at 6–10 °C. Its README withdrew the link to holdout 3 as a finding.
+   - The database test (13 sources, scored 12 Dec, audits pending) found the observed storage effect larger than predicted on average. There, the model was no better than "no storage effect" and worse than a two-parameter rule fitted on other papers.
+
+   Do not state "too little ripening at cold-storage temperatures" as an established finding.
+5. **Holdout 1, 8-day reference.** At an 8 d reference the factor *ties* FIT-T3 (0.2600 vs 0.2603) rather than losing. It loses only to MATCHED-SLOPE, the in-sample oracle, and FIT-T3 on the 12–18 °C subset (`results/posthoc_baseline_checks.json`).
+6. **Stale labels in score files.** These files are kept unchanged as records. Their README corrections supersede them:
+   - `score.json` prints "FALSIFIED" for the 30–33 °C check, which the protocol says is not a test.
+   - `score3.json` lists numbers for void S1 rows.
+   - `score4.json` says "ADEQUATE" (not adequate on matched cells).
