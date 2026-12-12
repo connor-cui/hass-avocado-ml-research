@@ -28,6 +28,42 @@ COLS = ["key", "doi", "pmcid", "year", "title", "journal", "screened_from", "ins
 # One dict per screened paper; filled in by hand from the Methods extracts (design facts only).
 FACTS: list[dict] = []
 
+# Short form for papers that fail on design facts: (pmcid, doi, X1, X2, X3, X5, reason). Read 2026-12-11.
+INELIGIBLE_SHORT = [
+    ("PMC13046590", "10.1007/s10886-026-01703-9", "fail", "pass", "unclear", "fail", "flooding study; leaves/plant volatiles; no fruit ethylene time course in Methods"),
+    ("PMC10444710", "10.1007/s44154-023-00106-0", "fail", "fail", "unclear", "fail", "detached leaves inoculated with Botrytis; no fruit ethylene assay"),
+    ("PMC7459340", "10.1038/s41438-020-00353-6", "fail", "unclear", "unclear", "fail", "genotyping study; no fruit ethylene assay"),
+    ("PMC7603502", "10.1038/s41438-020-00397-8", "fail", "unclear", "unclear", "fail", "review (no Methods, no own data)"),
+    ("PMC10409745", "10.1038/s41467-023-40472-x", "fail", "fail", "unclear", "fail", "nematode/root study; no fruit ethylene assay"),
+    ("PMC10556095", "10.1038/s41467-023-41916-0", "fail", "unclear", "unclear", "fail", "Brassica male sterility; Ailsa Craig only as a transformation host"),
+    ("PMC12343845", "10.1038/s41467-025-62850-3", "unclear", "fail", "unclear", "fail", "apple genomics; tomato ethylene only after infection at 2 time points"),
+    ("PMC12177070", "10.1038/s41538-025-00477-w", "fail", "unclear", "unclear", "fail", "review (no Methods, no own data)"),
+    ("PMC5561264", "10.1038/s41598-017-08806-0", "fail", "unclear", "unclear", "fail", "circRNA study; no ethylene assay in Methods"),
+    ("PMC5578996", "10.1038/s41598-017-10399-7", "fail", "fail", "unclear", "fail", "leaf stress study; no fruit ethylene assay"),
+    ("PMC6368595", "10.1038/s41598-018-38170-6", "fail", "pass", "pass", "fail", "fruit harvested at Br and Br+5 for 3 h jar assays (stage series, 2 points)"),
+    ("PMC7713427", "10.1038/s42003-020-01474-3", "fail", "unclear", "unclear", "fail", "carotenoid study; fruit harvested at stages; no ethylene assay in Methods"),
+    ("PMC9714257", "10.1093/hr/uhac198", "fail", "fail", "unclear", "fail", "drought study; no fruit ethylene assay"),
+    ("PMC9832867", "10.1093/hr/uhac236", "fail", "pass", "pass", "fail", "ethylene measured on fruit harvested at B+4 only (single time point, 3 h open-bottle/jar assay)"),
+    ("PMC10500152", "10.1093/hr/uhad158", "fail", "unclear", "unclear", "fail", "peach study; Ailsa Craig only as a transformation host; no tomato ethylene assay"),
+    ("PMC11233857", "10.1093/hr/uhae145", "pass", "unclear", "unclear", "fail", "cell-wall study; fruit stored 23 C after B+3 but no ethylene assay in Methods"),
+]
+# Unclear after the Methods read (design facts that the Methods do not settle): full rows filled in build step.
+UNCLEAR_SHORT = [
+    ("PMC3688073", "10.1016/j.cub.2013.04.072", "unclear", "unclear", "unclear", "unclear", "no Methods section in the main text (Methods in the supplement, not read); cultivar not confirmed"),
+    ("PMC8166902", "10.1038/s41438-021-00563-6", "unclear", "unclear", "unclear", "unclear", "fruit ethylene 'based on previous methods'; detachment, storage and time points not stated in Methods"),
+    ("PMC5527083", "10.1038/s41598-017-06622-0", "unclear", "unclear", "unclear", "unclear", "MG fruit in sealed jars for ethylene/1-MCP treatment; whether an air control's ethylene production is followed over time not stated in kept Methods"),
+    ("PMC12184660", "10.1073/pnas.2503732122", "unclear", "unclear", "unclear", "unclear", "ethylene methods only in the supplement (not read); Micro-Tom and Ailsa Craig; stage sampling"),
+]
+# Read but awaiting a re-extraction with dropped-sentence counts (first extractor version had no counts).
+RECHECK = ["PMC8374504", "PMC9788949", "PMC12536594", "PMC12785153", "PMC6370854"]
+
+
+def expand() -> None:
+    for group, items in (("ineligible", INELIGIBLE_SHORT), ("unclear", UNCLEAR_SHORT)):
+        for pmcid, doi, x1, x2, x3, x5, why in items:
+            FACTS.append({"key": pmcid, "pmcid": pmcid, "doi": doi, "screened_from": "Methods (script-extracted, compact)",
+                          "X1": x1, "X2": x2, "X3": x3, "X5": x5, "X6": "pass", "reason": why})
+
 
 def verdict(f: dict) -> str:
     rules = [f[k] for k in ("X1", "X2", "X3", "X5", "X6")]
@@ -37,6 +73,7 @@ def verdict(f: dict) -> str:
 
 
 def main() -> None:
+    expand()
     rows = []
     for f in FACTS:
         r = {c: f.get(c, "") for c in COLS}
