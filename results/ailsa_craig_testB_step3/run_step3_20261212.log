@@ -1,0 +1,2 @@
+[T22] fit start 2026-12-12T05:56:04-05:00
+[T22] PARTIAL: fit STOPPED 2026-12-12T06:01:16-05:00 at the student's request (stopping point) before it finished; no fit_qss_k15_lw_b6*.json was written; lolo never started. Resume by rerunning: bash scripts/ailsa_craig/run_testB_step3_20261212.sh T22 fit lolo sitar baselines directions margin bootbank testc
