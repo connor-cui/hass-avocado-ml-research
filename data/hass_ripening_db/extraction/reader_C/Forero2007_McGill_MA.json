@@ -1,0 +1,38 @@
+{
+ "source_id": "Forero2007_McGill_MA",
+ "reader": "C",
+ "batch": "C8",
+ "sections_read": "Abstract record only (A_thesis_phtnet.pdf, 2 pp); full thesis not available locally",
+ "ripening_times": [
+  {
+   "source_id": "Forero2007_McGill_MA",
+   "group": "Hass, silicone-membrane MA storage (target 3% O2) 47 d at 7 C 90% RH, then ripened at 15 C in air (abstract only; membrane areas pooled)",
+   "storage_T_C": 7.0,
+   "storage_days": 47,
+   "storage_atmosphere": "modified atmosphere via silicone membrane windows (target 3% O2), 90% RH",
+   "ripening_T_C": 15.0,
+   "ripening_RH": null,
+   "treatment": "silicone-membrane modified atmosphere storage (target 3% O2); some chambers with sodium metabisulphite (SO2)",
+   "endpoint_definition": "'avocados ripened normally in a course of 4-10 days at 15 C and regular atmosphere'",
+   "endpoint_type": "days to ripe (range)",
+   "days": 7.0,
+   "days_min": 4,
+   "days_max": 10,
+   "days_counted_from": "removal from storage",
+   "error_value": null,
+   "error_type": "range 4-10 d (days = midpoint, not a mean)",
+   "n_fruit": null,
+   "n_reps": null,
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "data_form": "text (abstract)",
+   "location": "Thesis abstract (A_thesis_phtnet.pdf p1)",
+   "confidence": "low",
+   "notes": "Only the abstract record (2 pp) is available locally; full 78-p thesis not read. Range pooled over MA treatments; no separate value for the regular-atmosphere control at 7 C."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included (abstract-level range only; low confidence)",
+ "notes": "Forero 2007 MSc McGill. Part 2 (plant growth regulator infiltration) gives no numbers in abstract. Full thesis would be needed for per-treatment days to ripen."
+}

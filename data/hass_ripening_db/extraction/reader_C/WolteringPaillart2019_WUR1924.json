@@ -1,0 +1,688 @@
+{
+ "source_id": "WolteringPaillart2019_WUR1924",
+ "reader": "C",
+ "third_read_batch": "C7",
+ "sections_read": "Summary, Materials and methods (pdf p8), 3.1 Fig 2, 3.2.1 Figs 5-7, 3.2.3 Fig 10 + Table 2, 3.3, Conclusions; own renders/crops in C_pages",
+ "ripening_times": [],
+ "firmness_curves": [
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc001",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "3 pooled batches (Chile/Peru), ripening protocol 4 d at 18 C (85% RH) + 2 d buffer 7 C + 4 d shelf 18 C (60% RH)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 18.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); then 4 d ripening at 18 C, 2 d buffer at 7 C, 4 d shelf at 18 C",
+   "phase": "ripening (d0-4) then buffer 7 C (d4-6) then shelf 18 C (d6-10)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 60.4
+    },
+    {
+     "day": 4,
+     "firmness_value": 44.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 41.2
+    },
+    {
+     "day": 10,
+     "firmness_value": 23.1
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p10 (report p8), Figure 2",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 100,
+   "notes": "Fig 2 own render C_pages/C_p010.png (3x): y 0 at px 1766 and 70 at 1233 (displayed scale), x 0 at 324, 10 at 1052. Points read visually at marker centres; day-0 point shared by all three lines. ripening_T_C = protocol temperature of the first 4 days only (multi-step schedule)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc002",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "3 pooled batches (Chile/Peru), ripening protocol 4 d at 20 C (85% RH) + 2 d buffer 7 C + 4 d shelf 18 C (60% RH)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); then 4 d ripening at 20 C, 2 d buffer at 7 C, 4 d shelf at 18 C",
+   "phase": "ripening (d0-4) then buffer 7 C (d4-6) then shelf 18 C (d6-10)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 60.4
+    },
+    {
+     "day": 4,
+     "firmness_value": 36.2
+    },
+    {
+     "day": 6,
+     "firmness_value": 33.5
+    },
+    {
+     "day": 10,
+     "firmness_value": 17.9
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p10 (report p8), Figure 2",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 100,
+   "notes": "Fig 2 own render C_pages/C_p010.png (3x): y 0 at px 1766 and 70 at 1233 (displayed scale), x 0 at 324, 10 at 1052. Points read visually at marker centres; day-0 point shared by all three lines. ripening_T_C = protocol temperature of the first 4 days only (multi-step schedule)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc003",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "3 pooled batches (Chile/Peru), ripening protocol 4 d at 22 C (85% RH) + 2 d buffer 7 C + 4 d shelf 18 C (60% RH)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 22.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); then 4 d ripening at 22 C, 2 d buffer at 7 C, 4 d shelf at 18 C",
+   "phase": "ripening (d0-4) then buffer 7 C (d4-6) then shelf 18 C (d6-10)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 60.4
+    },
+    {
+     "day": 4,
+     "firmness_value": 31.0
+    },
+    {
+     "day": 6,
+     "firmness_value": 28.9
+    },
+    {
+     "day": 10,
+     "firmness_value": 15.4
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p10 (report p8), Figure 2",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 100,
+   "notes": "Fig 2 own render C_pages/C_p010.png (3x): y 0 at px 1766 and 70 at 1233 (displayed scale), x 0 at 324, 10 at 1052. Points read visually at marker centres; day-0 point shared by all three lines. ripening_T_C = protocol temperature of the first 4 days only (multi-step schedule)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc004",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Reference batch (unsorted), 4 d ripening at 18 C then shelf life 18 C (60% RH)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 18.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); ripened 4 d at 18 C then shelf 18 C (no firmness sorting)",
+   "phase": "ripening 4 d then shelf life at 18 C",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 40.9
+    },
+    {
+     "day": 2,
+     "firmness_value": 35.9
+    },
+    {
+     "day": 3,
+     "firmness_value": 32.2
+    },
+    {
+     "day": 4,
+     "firmness_value": 25.0
+    },
+    {
+     "day": 5,
+     "firmness_value": 21.1
+    },
+    {
+     "day": 6,
+     "firmness_value": 19.9
+    },
+    {
+     "day": 10,
+     "firmness_value": 13.8
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p13 (report p11), Figure 6 left panel, 'Ref' (yellow)",
+   "confidence": "low",
+   "reader": "C",
+   "n_fruit": 80,
+   "notes": "Fig 6 crops C_pages/C_p013_fig6_18C.png / _22C.png (5x): gridlines 0..60 every 10.13 px/unit (0 at px 651), x 58.3-58.4 px/day. Yellow (Ref) pixels located by colour; many Ref markers hidden under Medium/Hard/Soft lines - hidden days omitted, partly hidden ones low confidence. Days 7-9 and 11-13 hidden."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc005",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Reference batch (unsorted), 4 d ripening at 22 C then shelf life 18 C (60% RH)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 22.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); ripened 4 d at 22 C then shelf 18 C (no firmness sorting)",
+   "phase": "ripening 4 d at 22 C then shelf life at 18 C",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 40.9
+    },
+    {
+     "day": 2,
+     "firmness_value": 35.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 27.7
+    },
+    {
+     "day": 4,
+     "firmness_value": 22.3
+    },
+    {
+     "day": 5,
+     "firmness_value": 19.3
+    },
+    {
+     "day": 6,
+     "firmness_value": 14.6
+    },
+    {
+     "day": 7,
+     "firmness_value": 14.6
+    },
+    {
+     "day": 13,
+     "firmness_value": 11.4
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p13 (report p11), Figure 6 right panel, 'Ref' (yellow)",
+   "confidence": "low",
+   "reader": "C",
+   "n_fruit": 80,
+   "notes": "Fig 6 crops C_pages/C_p013_fig6_18C.png / _22C.png (5x): gridlines 0..60 every 10.13 px/unit (0 at px 651), x 58.3-58.4 px/day. Yellow (Ref) pixels located by colour; many Ref markers hidden under Medium/Hard/Soft lines - hidden days omitted, partly hidden ones low confidence. Day 2 hidden under Medium (red) line, read at red marker (35.0). Days 8-12 hidden."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc006",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 1 batch, ripened at 18 C, ethylene 0 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 18.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); no exogenous ethylene (0 ppm)",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 58.2
+    },
+    {
+     "day": 2,
+     "firmness_value": 54.8
+    },
+    {
+     "day": 3,
+     "firmness_value": 42.6
+    },
+    {
+     "day": 4,
+     "firmness_value": 31.6
+    },
+    {
+     "day": 5,
+     "firmness_value": 22.7
+    },
+    {
+     "day": 6,
+     "firmness_value": 18.2
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 1 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Cross-check: mean of 18 and 22 C curves matches Table 2 (farm 1) within 0.5 units."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc007",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 1 batch, ripened at 18 C, ethylene 100 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 18.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); exogenous ethylene 100 ppm during first 48 h of ripening",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 60.0
+    },
+    {
+     "day": 2,
+     "firmness_value": 50.9
+    },
+    {
+     "day": 3,
+     "firmness_value": 38.2
+    },
+    {
+     "day": 4,
+     "firmness_value": 26.2
+    },
+    {
+     "day": 5,
+     "firmness_value": 19.9
+    },
+    {
+     "day": 6,
+     "firmness_value": 16.6
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 1 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Cross-check: mean of 18 and 22 C curves matches Table 2 (farm 1) within 0.5 units."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc008",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 1 batch, ripened at 22 C, ethylene 0 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 22.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); no exogenous ethylene (0 ppm)",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 59.5
+    },
+    {
+     "day": 2,
+     "firmness_value": 47.2
+    },
+    {
+     "day": 3,
+     "firmness_value": 32.3
+    },
+    {
+     "day": 4,
+     "firmness_value": 22.9
+    },
+    {
+     "day": 5,
+     "firmness_value": 19.5
+    },
+    {
+     "day": 6,
+     "firmness_value": 16.6
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 1 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Cross-check: mean of 18 and 22 C curves matches Table 2 (farm 1) within 0.5 units."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc009",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 1 batch, ripened at 22 C, ethylene 100 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 22.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); exogenous ethylene 100 ppm during first 48 h of ripening",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 59.3
+    },
+    {
+     "day": 2,
+     "firmness_value": 41.6
+    },
+    {
+     "day": 3,
+     "firmness_value": 27.8
+    },
+    {
+     "day": 4,
+     "firmness_value": 17.8
+    },
+    {
+     "day": 5,
+     "firmness_value": 14.9
+    },
+    {
+     "day": 6,
+     "firmness_value": 12.8
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 1 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Cross-check: mean of 18 and 22 C curves matches Table 2 (farm 1) within 0.5 units."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc010",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 2 batch, ripened at 18 C, ethylene 0 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 18.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); no exogenous ethylene (0 ppm)",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 48.1
+    },
+    {
+     "day": 2,
+     "firmness_value": 47.0
+    },
+    {
+     "day": 3,
+     "firmness_value": 38.3
+    },
+    {
+     "day": 4,
+     "firmness_value": 22.5
+    },
+    {
+     "day": 5,
+     "firmness_value": 15.7
+    },
+    {
+     "day": 6,
+     "firmness_value": 12.8
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 2 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Day-0 markers coincide at 48.1. Days 5-6 lines overlap (medium-low confidence)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc011",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 2 batch, ripened at 18 C, ethylene 100 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 18.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); exogenous ethylene 100 ppm during first 48 h of ripening",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 48.1
+    },
+    {
+     "day": 2,
+     "firmness_value": 45.4
+    },
+    {
+     "day": 3,
+     "firmness_value": 30.9
+    },
+    {
+     "day": 4,
+     "firmness_value": 20.4
+    },
+    {
+     "day": 5,
+     "firmness_value": 15.9
+    },
+    {
+     "day": 6,
+     "firmness_value": 14.2
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 2 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Day-0 markers coincide at 48.1. Days 5-6 lines overlap (medium-low confidence)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc012",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 2 batch, ripened at 22 C, ethylene 0 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 22.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); no exogenous ethylene (0 ppm)",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 48.1
+    },
+    {
+     "day": 2,
+     "firmness_value": 39.8
+    },
+    {
+     "day": 3,
+     "firmness_value": 25.6
+    },
+    {
+     "day": 4,
+     "firmness_value": 18.0
+    },
+    {
+     "day": 5,
+     "firmness_value": 15.8
+    },
+    {
+     "day": 6,
+     "firmness_value": 14.5
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 2 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Day-0 markers coincide at 48.1. Days 5-6 lines overlap (medium-low confidence)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc013",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 2 batch, ripened at 22 C, ethylene 100 ppm first 48 h",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": 22.0,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); exogenous ethylene 100 ppm during first 48 h of ripening",
+   "phase": "ripening (ethylene window d0-2)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 48.1
+    },
+    {
+     "day": 2,
+     "firmness_value": 36.5
+    },
+    {
+     "day": 3,
+     "firmness_value": 22.1
+    },
+    {
+     "day": 4,
+     "firmness_value": 16.9
+    },
+    {
+     "day": 5,
+     "firmness_value": 15.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 15.0
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "figure-digitised",
+   "location": "pdf p17 (report p15), Figure 10, Orchard 2 panel",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Fig 10 crops C_pages/C_p017_fig10_orch1.png / _orch2.png (5x). Orchard 1: y 0 at px 876, 70 at 48 (11.83 px/unit), x 0 at 133, 7 at 1068. Orchard 2: y 0 at 869, 70 at 31 (11.97 px/unit), x 0 at 108, 7 at 1045. Marker centres by colour mask + visual check. Error bars = SE. Ripening temperature held for whole 6 d (shelf at 18 C 'followed' per Fig 11 caption; 18 C arms constant). Day-0 markers coincide at 48.1. Days 5-6 lines overlap (medium-low confidence)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc014",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 1 (farm 1) batch, ethylene 0 ppm first 48 h, Table 2 (pooled 18 and 22 C)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": null,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); no exogenous ethylene (0 ppm)",
+   "phase": "ripening (pooled over 18 and 22 C)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 58.9
+    },
+    {
+     "day": 2,
+     "firmness_value": 51.1
+    },
+    {
+     "day": 4,
+     "firmness_value": 27.3
+    },
+    {
+     "day": 6,
+     "firmness_value": 17.2
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "table",
+   "location": "pdf p17 (report p15), Table 2",
+   "confidence": "high",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Printed values. SD per day 4.00/4.29/4.48/5.08. Table does not state ripening temperature; digitised Fig 10 shows it equals the mean of the 18 and 22 C curves, so ripening_T_C null (pooled)."
+  },
+  {
+   "curve_id": "WolteringPaillart2019_WUR1924_C_fc015",
+   "source_id": "WolteringPaillart2019_WUR1924",
+   "group": "Chile Orchard 1 (farm 1) batch, ethylene 100 ppm first 48 h, Table 2 (pooled 18 and 22 C)",
+   "storage_T_C": 6.0,
+   "storage_days": 21,
+   "storage_atmosphere": "CA approx. 5% O2 / 5% CO2 (reefer container, ethylene removal)",
+   "ripening_T_C": null,
+   "ripening_RH": null,
+   "treatment": "CA reefer transport ~3 wk at 5-7 C (~5% O2 / 5% CO2, ethylene removal); exogenous ethylene 100 ppm during first 48 h",
+   "phase": "ripening (pooled over 18 and 22 C)",
+   "days_counted_from": "arrival / start of ripening (after ~3 wk transport)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 59.6
+    },
+    {
+     "day": 2,
+     "firmness_value": 46.2
+    },
+    {
+     "day": 4,
+     "firmness_value": 21.8
+    },
+    {
+     "day": 6,
+     "firmness_value": 14.6
+    }
+   ],
+   "firmness_unit": "Aweta acoustic firmness units (Hz2 g2/3); RTE ~11-20",
+   "instrument": "Aweta acoustic firmness sensor (non-destructive)",
+   "data_form": "table",
+   "location": "pdf p17 (report p15), Table 2",
+   "confidence": "high",
+   "reader": "C",
+   "n_fruit": 90,
+   "notes": "Printed values. SD per day 3.81/3.94/3.74/2.91. Table does not state ripening temperature; digitised Fig 10 shows it equals the mean of the 18 and 22 C curves, so ripening_T_C null (pooled)."
+  }
+ ],
+ "status": "extracted",
+ "notes": "Hass from Chile/Peru after ~3 wk CA reefer transport at 5-7 C (storage recorded as 6 C, 21 d, CA -> all arms 'treated' per CA rule). Firmness in Aweta units. No days-to-ripe values reported (only 'about 0.5 day earlier' with ethylene). Fig 6 Soft/Medium/Hard curves and Figs 9/13/17 not extracted (outside task list; heavy overlap); task items all covered."
+}

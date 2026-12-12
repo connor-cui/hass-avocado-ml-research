@@ -1,0 +1,246 @@
+{
+ "source_id": "Russo2012_UNESP_thesis",
+ "reader": "C",
+ "third_read_batch": "C7",
+ "sections_read": "Material e metodos (pdf pp27-33, Tabela 1), Resultados 6.9 Firmeza with Tabela 6 (pdf pp44-45); read from text layer of UNESP2012_MAPHassFuerte/src.pdf (same thesis)",
+ "ripening_times": [],
+ "firmness_curves": [
+  {
+   "curve_id": "Russo2012_UNESP_thesis_C_fc001",
+   "source_id": "Russo2012_UNESP_thesis",
+   "group": "Hass 2010 harvest (Jaguacy, Bauru SP; oil 21.6%), treatment I: 0.03% CO2 / 21% O2 (control, bag sealed without gas injection), 3 fruit per nylon+PE bag, held at 10 C 90% RH",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "0.03% CO2 / 21% O2",
+   "ripening_T_C": 10.0,
+   "ripening_RH": "90+/-5%",
+   "treatment": "control",
+   "phase": "during cold storage at 10+/-1 C (no separate ripening period); destructive samples every 5 d",
+   "days_counted_from": "start of cold storage (packing day)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 1018.5
+    },
+    {
+     "day": 5,
+     "firmness_value": 1000.5
+    },
+    {
+     "day": 10,
+     "firmness_value": 956.3
+    },
+    {
+     "day": 15,
+     "firmness_value": 1018.9
+    },
+    {
+     "day": 20,
+     "firmness_value": 1015.1
+    },
+    {
+     "day": 25,
+     "firmness_value": 1017.7
+    }
+   ],
+   "firmness_unit": "gf cm-2 as printed in Tabela 6 caption (methods say 'Kgf cm-2'; values ~1000 consistent with gf)",
+   "instrument": "Stevens LFRA Texture Analyser, probe TA 9/1000, 20 mm depth, 2.0 mm/s, 2 points per fruit",
+   "holding_T_C": 10.0,
+   "data_form": "table",
+   "location": "pdf p45 (printed p35), Tabela 6, 'Hass' block",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Day 0 value (1018.5) is the shared initial value for all treatments. Treatment mean over days 1004.5+/-24.61 (mean+/-SD). 3 bags x 3 fruit per treatment per day. No significant differences for Hass. No days-to-ripe reported; fruit apparently did not soften within 25 d at 10 C. Following the during-storage convention: storage_T null / 0 d with holding T in ripening_T_C; equivalently each point = firmness at removal after d days at 10 C."
+  },
+  {
+   "curve_id": "Russo2012_UNESP_thesis_C_fc002",
+   "source_id": "Russo2012_UNESP_thesis",
+   "group": "Hass 2010 harvest (Jaguacy, Bauru SP; oil 21.6%), treatment II: 5% CO2 / 4% O2 (active MAP), 3 fruit per nylon+PE bag, held at 10 C 90% RH",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "5% CO2 / 4% O2",
+   "ripening_T_C": 10.0,
+   "ripening_RH": "90+/-5%",
+   "treatment": "active modified atmosphere 5% CO2 / 4% O2 injected into nylon+polyethylene bag",
+   "phase": "during cold storage at 10+/-1 C (no separate ripening period); destructive samples every 5 d",
+   "days_counted_from": "start of cold storage (packing day)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 1018.5
+    },
+    {
+     "day": 5,
+     "firmness_value": 1004.8
+    },
+    {
+     "day": 10,
+     "firmness_value": 1021.2
+    },
+    {
+     "day": 15,
+     "firmness_value": 987.0
+    },
+    {
+     "day": 20,
+     "firmness_value": 1019.1
+    },
+    {
+     "day": 25,
+     "firmness_value": 993.8
+    }
+   ],
+   "firmness_unit": "gf cm-2 as printed in Tabela 6 caption (methods say 'Kgf cm-2'; values ~1000 consistent with gf)",
+   "instrument": "Stevens LFRA Texture Analyser, probe TA 9/1000, 20 mm depth, 2.0 mm/s, 2 points per fruit",
+   "holding_T_C": 10.0,
+   "data_form": "table",
+   "location": "pdf p45 (printed p35), Tabela 6, 'Hass' block",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Day 0 value (1018.5) is the shared initial value for all treatments. Treatment mean over days 1007.4+/-14.55 (mean+/-SD). 3 bags x 3 fruit per treatment per day. No significant differences for Hass. No days-to-ripe reported; fruit apparently did not soften within 25 d at 10 C. Following the during-storage convention: storage_T null / 0 d with holding T in ripening_T_C; equivalently each point = firmness at removal after d days at 10 C."
+  },
+  {
+   "curve_id": "Russo2012_UNESP_thesis_C_fc003",
+   "source_id": "Russo2012_UNESP_thesis",
+   "group": "Hass 2010 harvest (Jaguacy, Bauru SP; oil 21.6%), treatment III: 6% CO2 / 4% O2 (active MAP), 3 fruit per nylon+PE bag, held at 10 C 90% RH",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "6% CO2 / 4% O2",
+   "ripening_T_C": 10.0,
+   "ripening_RH": "90+/-5%",
+   "treatment": "active modified atmosphere 6% CO2 / 4% O2 injected into nylon+polyethylene bag",
+   "phase": "during cold storage at 10+/-1 C (no separate ripening period); destructive samples every 5 d",
+   "days_counted_from": "start of cold storage (packing day)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 1018.5
+    },
+    {
+     "day": 5,
+     "firmness_value": 1013.9
+    },
+    {
+     "day": 10,
+     "firmness_value": 1022.4
+    },
+    {
+     "day": 15,
+     "firmness_value": 1019.5
+    },
+    {
+     "day": 20,
+     "firmness_value": 1017.2
+    },
+    {
+     "day": 25,
+     "firmness_value": 1022.5
+    }
+   ],
+   "firmness_unit": "gf cm-2 as printed in Tabela 6 caption (methods say 'Kgf cm-2'; values ~1000 consistent with gf)",
+   "instrument": "Stevens LFRA Texture Analyser, probe TA 9/1000, 20 mm depth, 2.0 mm/s, 2 points per fruit",
+   "holding_T_C": 10.0,
+   "data_form": "table",
+   "location": "pdf p45 (printed p35), Tabela 6, 'Hass' block",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Day 0 value (1018.5) is the shared initial value for all treatments. Treatment mean over days 1019.0+/-3.27 (mean+/-SD). 3 bags x 3 fruit per treatment per day. No significant differences for Hass. No days-to-ripe reported; fruit apparently did not soften within 25 d at 10 C. Following the during-storage convention: storage_T null / 0 d with holding T in ripening_T_C; equivalently each point = firmness at removal after d days at 10 C."
+  },
+  {
+   "curve_id": "Russo2012_UNESP_thesis_C_fc004",
+   "source_id": "Russo2012_UNESP_thesis",
+   "group": "Hass 2010 harvest (Jaguacy, Bauru SP; oil 21.6%), treatment IV: 7% CO2 / 4% O2 (active MAP), 3 fruit per nylon+PE bag, held at 10 C 90% RH",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "7% CO2 / 4% O2",
+   "ripening_T_C": 10.0,
+   "ripening_RH": "90+/-5%",
+   "treatment": "active modified atmosphere 7% CO2 / 4% O2 injected into nylon+polyethylene bag",
+   "phase": "during cold storage at 10+/-1 C (no separate ripening period); destructive samples every 5 d",
+   "days_counted_from": "start of cold storage (packing day)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 1018.5
+    },
+    {
+     "day": 5,
+     "firmness_value": 1015.7
+    },
+    {
+     "day": 10,
+     "firmness_value": 1021.1
+    },
+    {
+     "day": 15,
+     "firmness_value": 1028.8
+    },
+    {
+     "day": 20,
+     "firmness_value": 1015.0
+    },
+    {
+     "day": 25,
+     "firmness_value": 965.0
+    }
+   ],
+   "firmness_unit": "gf cm-2 as printed in Tabela 6 caption (methods say 'Kgf cm-2'; values ~1000 consistent with gf)",
+   "instrument": "Stevens LFRA Texture Analyser, probe TA 9/1000, 20 mm depth, 2.0 mm/s, 2 points per fruit",
+   "holding_T_C": 10.0,
+   "data_form": "table",
+   "location": "pdf p45 (printed p35), Tabela 6, 'Hass' block",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Day 0 value (1018.5) is the shared initial value for all treatments. Treatment mean over days 1010.7+/-22.93 (mean+/-SD). 3 bags x 3 fruit per treatment per day. No significant differences for Hass. No days-to-ripe reported; fruit apparently did not soften within 25 d at 10 C. Following the during-storage convention: storage_T null / 0 d with holding T in ripening_T_C; equivalently each point = firmness at removal after d days at 10 C."
+  },
+  {
+   "curve_id": "Russo2012_UNESP_thesis_C_fc005",
+   "source_id": "Russo2012_UNESP_thesis",
+   "group": "Hass 2010 harvest (Jaguacy, Bauru SP; oil 21.6%), treatment V: 8% CO2 / 4% O2 (active MAP), 3 fruit per nylon+PE bag, held at 10 C 90% RH",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "8% CO2 / 4% O2",
+   "ripening_T_C": 10.0,
+   "ripening_RH": "90+/-5%",
+   "treatment": "active modified atmosphere 8% CO2 / 4% O2 injected into nylon+polyethylene bag",
+   "phase": "during cold storage at 10+/-1 C (no separate ripening period); destructive samples every 5 d",
+   "days_counted_from": "start of cold storage (packing day)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 1018.5
+    },
+    {
+     "day": 5,
+     "firmness_value": 1009.4
+    },
+    {
+     "day": 10,
+     "firmness_value": 1014.3
+    },
+    {
+     "day": 15,
+     "firmness_value": 879.3
+    },
+    {
+     "day": 20,
+     "firmness_value": 1018.3
+    },
+    {
+     "day": 25,
+     "firmness_value": 1014.4
+    }
+   ],
+   "firmness_unit": "gf cm-2 as printed in Tabela 6 caption (methods say 'Kgf cm-2'; values ~1000 consistent with gf)",
+   "instrument": "Stevens LFRA Texture Analyser, probe TA 9/1000, 20 mm depth, 2.0 mm/s, 2 points per fruit",
+   "holding_T_C": 10.0,
+   "data_form": "table",
+   "location": "pdf p45 (printed p35), Tabela 6, 'Hass' block",
+   "confidence": "high",
+   "reader": "C",
+   "notes": "Day 0 value (1018.5) is the shared initial value for all treatments. Treatment mean over days 992.4+/-55.50 (mean+/-SD). 3 bags x 3 fruit per treatment per day. No significant differences for Hass. No days-to-ripe reported; fruit apparently did not soften within 25 d at 10 C. Following the during-storage convention: storage_T null / 0 d with holding T in ripening_T_C; equivalently each point = firmness at removal after d days at 10 C."
+  }
+ ],
+ "status": "extracted",
+ "notes": "Russo 2012 UNESP thesis (Hass and Fuerte; only Hass recorded). 5 atmospheres x 6 sampling days during 25 d at 10 C. Recorded as 5 during-storage curves (6 points each) rather than 25 separate storage-duration rows; same numbers either way. No ripening-time endpoint in the thesis."
+}
