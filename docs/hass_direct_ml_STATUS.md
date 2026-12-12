@@ -14,7 +14,14 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
   - H4 is a narrow, fragile loss.
   - The ripening-temperature headline was not testable under the preregistered rules.
   - The combined table is in `reports/combined_results_table.md` (`a345d9d`). SUMMARY corrections are appended (the preregistered count vs temperature-blind is 2 of 4).
-- **Resume point (12 Dec):** the remaining steps are below. Steps 1–2 are done.
+- **Reproduction package done (`399963f`):** `scripts/reproduce_hass_tests.py`, documented in `docs/hass_reproduction.md`. All preregistration hashes match, all frozen predictions match, and all 5 blind-test scorers reproduce exactly.
+- **Resume point (12 Dec, ~05:00 UTC):** the AI-side submission-readiness work is done.
+  - **Next (student):**
+    1. Hand-check `data/hass_ripening_db/human_check.csv` (510 rows). After that, rerun `build_analysis_table.py` and a versioned scorer (guard the blank-storage-T bug first), and report the result as a sensitivity analysis.
+    2. Write the paper draft and the AI disclosure in your own words.
+  - **Then (AI):** run the claim check and the referee-style review on the student's draft. Both need a draft to review.
+  - **Optional (AI, needs a new preregistered amendment):** apply the eligibility rules evenly so the ripening-temperature headline becomes testable on the database.
+  - **Housekeeping:** `D:/hass_repro/` holds about 0.5 GB of scratch copies from the reproduction runs. The student may delete them; the AI never deletes files.
   1. append corrections to the README;
   2. build the combined results table across all blind tests;
   3. run the claim check and referee review;
