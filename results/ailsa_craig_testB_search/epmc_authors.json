@@ -1,0 +1,2418 @@
+{
+"10.1016/0925-5214(93)90035-2": {
+"authors": [
+{
+"aff": "",
+"family": "Murray",
+"given": "A.J."
+},
+{
+"aff": "",
+"family": "Hobson",
+"given": "G.E."
+},
+{
+"aff": "",
+"family": "Schuch",
+"given": "W."
+},
+{
+"aff": "",
+"family": "Bird",
+"given": "C.R."
+}
+],
+"licence": "https://www.elsevier.com/tdm/userlicense/1.0/",
+"source": "crossref"
+},
+"10.1038/s41438-018-0093-3": {
+"authors": [
+{
+"aff": "1School of Biotechnology and Food Engineering, Hefei University of Technology, Hefei, 230009 China.; 2Boyce Thompson Institute, Cornell University, Ithaca, NY 14853 USA.",
+"family": "Wang",
+"given": "Anquan"
+},
+{
+"aff": "1School of Biotechnology and Food Engineering, Hefei University of Technology, Hefei, 230009 China.",
+"family": "Chen",
+"given": "Danyang"
+},
+{
+"aff": "2Boyce Thompson Institute, Cornell University, Ithaca, NY 14853 USA.",
+"family": "Ma",
+"given": "Qiyue"
+},
+{
+"aff": "3Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY 14853 USA.",
+"family": "Rose",
+"given": "Jocelyn K C"
+},
+{
+"aff": "2Boyce Thompson Institute, Cornell University, Ithaca, NY 14853 USA.; 4United States Department of Agriculture, Robert W. Holley Center, Cornell University, Ithaca, NY 14853 USA.",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "1School of Biotechnology and Food Engineering, Hefei University of Technology, Hefei, 230009 China.",
+"family": "Liu",
+"given": "Yongsheng"
+},
+{
+"aff": "2Boyce Thompson Institute, Cornell University, Ithaca, NY 14853 USA.; 4United States Department of Agriculture, Robert W. Holley Center, Cornell University, Ithaca, NY 14853 USA.",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41438-018-0111-5": {
+"authors": [
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Gao",
+"given": "Ying"
+},
+{
+"aff": "2College of Horticulture, South China Agricultural University, 510642 Guangzhou, China.",
+"family": "Wei",
+"given": "Wei"
+},
+{
+"aff": "3College of Food Science, Beijing Technology and Business University, 100037 Beijing, China.",
+"family": "Zhao",
+"given": "Xiaodan"
+},
+{
+"aff": "2College of Horticulture, South China Agricultural University, 510642 Guangzhou, China.",
+"family": "Tan",
+"given": "Xiaoli"
+},
+{
+"aff": "2College of Horticulture, South China Agricultural University, 510642 Guangzhou, China.",
+"family": "Fan",
+"given": "Zhongqi"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Zhang",
+"given": "Yiping"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Jing",
+"given": "Yuan"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Meng",
+"given": "Lanhuan"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Zhu",
+"given": "Hongliang"
+},
+{
+"aff": "2College of Horticulture, South China Agricultural University, 510642 Guangzhou, China.",
+"family": "Chen",
+"given": "Jianye"
+},
+{
+"aff": "4Department of Plant Sciences, University of California, Davis, CA 95616 USA.; 5Crops Pathology and Genetics Research Unit, United States Department of Agriculture, Agricultural Research Service, Davis, CA 95616 USA.",
+"family": "Jiang",
+"given": "Cai-Zhong"
+},
+{
+"aff": "6Plant Sciences Division, School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD UK.; 7College of Agriculture & Biotechnology, Zhejiang University, 310058 Hangzhou, China.",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "1Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, 100083 Beijing, China.",
+"family": "Fu",
+"given": "Da-Qi"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41438-020-00383-0": {
+"authors": [
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Hu",
+"given": "Songshen"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Liu",
+"given": "Lihong"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Li",
+"given": "Shuo"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Shao",
+"given": "Zhiyong"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Meng",
+"given": "Fanliang"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Liu",
+"given": "Haoran"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Duan",
+"given": "Wenyi"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Liang",
+"given": "Dongyi"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Zhu",
+"given": "Changqing"
+},
+{
+"aff": "Key Laboratory of Protected Horticulture of Ministry of Education, College of Horticulture, Shenyang Agricultural University, Shenyang, 110866 China.",
+"family": "Xu",
+"given": "Tao"
+},
+{
+"aff": "State Agricultural Ministry Laboratory of Horticultural Crop Growth and Development, Department of Horticulture, Zhejiang University, Hangzhou, 310058 China.",
+"family": "Wang",
+"given": "Qiaomei"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41438-021-00523-0": {
+"authors": [
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, the Innovative Academy of Seed Design, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, 100093, Beijing, China.",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, the Innovative Academy of Seed Design, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, 100093, Beijing, China.; University of Chinese Academy of Sciences, 100049, Beijing, China.",
+"family": "Wang",
+"given": "Peiwen"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, the Innovative Academy of Seed Design, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, 100093, Beijing, China.; University of Chinese Academy of Sciences, 100049, Beijing, China.",
+"family": "Li",
+"given": "Xiaojing"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, the Innovative Academy of Seed Design, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, 100093, Beijing, China.",
+"family": "Wang",
+"given": "Yuying"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, the Innovative Academy of Seed Design, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, 100093, Beijing, China.; University of Chinese Academy of Sciences, 100049, Beijing, China.",
+"family": "Tian",
+"given": "Shiping"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, the Innovative Academy of Seed Design, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, 100093, Beijing, China. gzqin@ibcas.ac.cn.; University of Chinese Academy of Sciences, 100049, Beijing, China. gzqin@ibcas.ac.cn.",
+"family": "Qin",
+"given": "Guozheng"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41467-017-02782-9": {
+"authors": [
+{
+"aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA.",
+"family": "Shinozaki",
+"given": "Yoshihito"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Nicolas",
+"given": "Philippe"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Fernandez-Pozo",
+"given": "Noe"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Ma",
+"given": "Qiyue"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Evanich",
+"given": "Daniel J"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.; Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.",
+"family": "Shi",
+"given": "Yanna"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Xu",
+"given": "Yimin"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Zheng",
+"given": "Yi"
+},
+{
+"aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA.",
+"family": "Snyder",
+"given": "Stephen I"
+},
+{
+"aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA.",
+"family": "Martin",
+"given": "Laetitia B B"
+},
+{
+"aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA.",
+"family": "Ruiz-May",
+"given": "Eliel"
+},
+{
+"aff": "U.S. Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY, 14853, USA.",
+"family": "Thannhauser",
+"given": "Theodore W"
+},
+{
+"aff": "Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.",
+"family": "Chen",
+"given": "Kunsong"
+},
+{
+"aff": "Department of Biology and Skidmore Microscopy Imaging Center, Skidmore College, Saratoga Springs, NY, 12866, USA.",
+"family": "Domozych",
+"given": "David S"
+},
+{
+"aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA.; Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Catalá",
+"given": "Carmen"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.; U.S. Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY, 14853, USA.",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.",
+"family": "Mueller",
+"given": "Lukas A"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14853, USA.; U.S. Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY, 14853, USA.",
+"family": "Giovannoni",
+"given": "James J"
+},
+{
+"aff": "Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY, 14853, USA. jr286@cornell.edu.",
+"family": "Rose",
+"given": "Jocelyn K C"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41598-017-08512-x": {
+"authors": [
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China.",
+"family": "Guo",
+"given": "Jun-E"
+},
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China.",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China.",
+"family": "Zhu",
+"given": "Mingku"
+},
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China.",
+"family": "Li",
+"given": "Fenfen"
+},
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China.",
+"family": "Zhu",
+"given": "Zhiguo"
+},
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China.",
+"family": "Lu",
+"given": "Yu"
+},
+{
+"aff": "Laboratory of molecular biology of tomato (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, 400044, People's Republic of China. chenguoping@cqu.edu.cn.",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41598-018-21672-8": {
+"authors": [
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Zhang",
+"given": "Jianling"
+},
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Yao",
+"given": "Qiyuan"
+},
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Guo",
+"given": "Xuhu"
+},
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Nguyen",
+"given": "Vanluc"
+},
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Li",
+"given": "Fenfen"
+},
+{
+"aff": "Laboratory of molecular biology of tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China. chenguoping@cqu.edu.cn.",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1038/s41598-024-71792-7": {
+"authors": [
+{
+"aff": "School of Integrative Plant Science, Cornell University, 135 Plant Science Building, Ithaca, NY, 14850, USA.",
+"family": "Garcia",
+"given": "J"
+},
+{
+"aff": "School of Integrative Plant Science, Cornell University, 135 Plant Science Building, Ithaca, NY, 14850, USA.",
+"family": "Moravek",
+"given": "M"
+},
+{
+"aff": "USDA Robert W. Holley Center for Agriculture & Health, Ithaca, NY, 14850, USA.",
+"family": "Fish",
+"given": "T"
+},
+{
+"aff": "USDA Robert W. Holley Center for Agriculture & Health, Ithaca, NY, 14850, USA.",
+"family": "Thannhauser",
+"given": "T"
+},
+{
+"aff": "Boyce Thompson Institute, Ithaca, NY, 14850, USA.",
+"family": "Fei",
+"given": "Z"
+},
+{
+"aff": "Department of Ecology and Evolutionary Biology, Cornell University, Ithaca, NY, 14850, USA.",
+"family": "Sparks",
+"given": "J P"
+},
+{
+"aff": "USDA Robert W. Holley Center for Agriculture & Health, Ithaca, NY, 14850, USA.; Boyce Thompson Institute, Ithaca, NY, 14850, USA.",
+"family": "Giovannoni",
+"given": "J"
+},
+{
+"aff": "School of Integrative Plant Science, Cornell University, 135 Plant Science Building, Ithaca, NY, 14850, USA. jtk57@cornell.edu.",
+"family": "Kao-Kniffin",
+"given": "J"
+}
+],
+"licence": "cc by-nc-nd",
+"source": "epmc"
+},
+"10.1038/srep04367": {
+"authors": [
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Xie",
+"given": "Qiaoli"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Zhu",
+"given": "Zhiguo"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Dong",
+"given": "Tingting"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Zhao",
+"given": "Zhiping"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Cui",
+"given": "Baolu"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Campus A, 174 Shapingba Main Street, Chongqing 400044, People's Republic of China.",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"licence": "cc by-nc-sa",
+"source": "epmc"
+},
+"10.1038/srep31806": {
+"authors": [
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Agriculture, Yunnan University, Kunming, Yunnan 650091, China.",
+"family": "Liu",
+"given": "Dan-Dan"
+},
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.",
+"family": "Zhou",
+"given": "Li-Jie"
+},
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.",
+"family": "Fang",
+"given": "Mou-Jing"
+},
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.",
+"family": "Dong",
+"given": "Qing-Long"
+},
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.",
+"family": "An",
+"given": "Xiu-Hong"
+},
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.",
+"family": "You",
+"given": "Chun-Xiang"
+},
+{
+"aff": "National Key Laboratory of Crop Biology, Shandong Agricultural University, Tai-An, Shandong 271018, China.; College of Horticulture Science and Engineering, Shandong Agricultural University, Tai-An, Shandong 271018, China.",
+"family": "Hao",
+"given": "Yu-Jin"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1073/pnas.2405894122": {
+"authors": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, Sichuan 610065, People's Republic of China.",
+"family": "Chen",
+"given": "Yao"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Hubei Hongshan Laboratory, College of Horticulture and Forestry Sciences, Huazhong Agricultural University, Wuhan 430070, People's Republic of China.",
+"family": "Wang",
+"given": "Xin"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; United States Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY 14853.",
+"family": "Colantonio",
+"given": "Vincent"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, Sichuan 610065, People's Republic of China.",
+"family": "Gao",
+"given": "Zhuo"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, Sichuan 610065, People's Republic of China.",
+"family": "Pei",
+"given": "Yangang"
+},
+{
+"aff": "United States Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY 14853.",
+"family": "Fish",
+"given": "Tara"
+},
+{
+"aff": "National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Huazhong Agricultural University, Wuhan 430070, People's Republic of China.",
+"family": "Ye",
+"given": "Jie"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY 14853.",
+"family": "Courtney",
+"given": "Lance"
+},
+{
+"aff": "United States Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY 14853.",
+"family": "Thannhauser",
+"given": "Theodore W"
+},
+{
+"aff": "National Key Laboratory for Germplasm Innovation & Utilization of Horticultural Crops, Huazhong Agricultural University, Wuhan 430070, People's Republic of China.",
+"family": "Ye",
+"given": "Zhibiao"
+},
+{
+"aff": "School of Horticulture, Anhui Agricultural University, Hefei 230036, People's Republic of China.",
+"family": "Liu",
+"given": "Yongsheng"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, Sichuan 610065, People's Republic of China.",
+"family": "Liu",
+"given": "Mingchun"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; United States Department of Agriculture-Agricultural Research Service, Robert W. Holley Center for Agriculture and Health, Ithaca, NY 14853.; Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY 14853.",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"licence": "cc by-nc-nd",
+"source": "epmc"
+},
+"10.1073/pnas.2422798122": {
+"authors": [
+{
+"aff": "National Engineering Laboratory of Crop Stress Resistance Breeding, School of Life Sciences, Anhui Agricultural University, Hefei 230036, China.; Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology, Shenzhen 518055, China.; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Niu",
+"given": "Qingfeng"
+},
+{
+"aff": "National Engineering Laboratory of Crop Stress Resistance Breeding, School of Life Sciences, Anhui Agricultural University, Hefei 230036, China.; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Xu",
+"given": "Yaping"
+},
+{
+"aff": "Chinese Academy of Sciences Key Laboratory of Tissue Microenvironment and Tumor, Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences, Shanghai 200031, China.",
+"family": "Huang",
+"given": "Huan"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Li",
+"given": "Linzhu"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Tang",
+"given": "Dengguo"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology, Shenzhen 518055, China.; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Wu",
+"given": "Siqun"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Liu",
+"given": "Ping"
+},
+{
+"aff": "Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Liu",
+"given": "Ruie"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology, Shenzhen 518055, China.; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Ma",
+"given": "Yu"
+},
+{
+"aff": "Department of Horticulture, Zhejiang University, Hangzhou, Zhejiang 310058, China.",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology, Shenzhen 518055, China.; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Zhu",
+"given": "Jian-Kang"
+},
+{
+"aff": "Institute of Advanced Biotechnology, Institute of Homeostatic Medicine, and School of Medicine, Southern University of Science and Technology, Shenzhen 518055, China.; Shanghai Center for Plant Stress Biology, National Key Laboratory of Plant Molecular Genetics, Center for Excellence in Molecular Plant Sciences, Chinese Academy of Sciences, Shanghai 201602, China.",
+"family": "Lang",
+"given": "Zhaobo"
+}
+],
+"licence": "cc by-nc-nd",
+"source": "epmc"
+},
+"10.1093/hr/uhab042": {
+"authors": [
+{
+"aff": "Sequentia Biotech SL, Carrer de Valencia, 08009, Barcelona, Spain.",
+"family": "Aiese Cigliano",
+"given": "Riccardo"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "Aversano",
+"given": "Riccardo"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "Di Matteo",
+"given": "Antonio"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Palombieri",
+"given": "Samuela"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Termolino",
+"given": "Pasquale"
+},
+{
+"aff": "Institute for Applied Calculus, National Research Council of Italy, Via P. Castellino 111, 80131, Napoli.",
+"family": "Angelini",
+"given": "Claudia"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "Bostan",
+"given": "Hamed"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Cammareri",
+"given": "Maria"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Consiglio",
+"given": "Federica Maria"
+},
+{
+"aff": "Institute of Genetics and Biophysics \"Adriano Buzzati Traverso\", National Research Council of Italy, Via P. Castellino 111, 80131, Napoli.",
+"family": "Della Ragione",
+"given": "Floriana"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Paparo",
+"given": "Rosa"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via P. Castellino 111, 80131 Napoli, Italy.",
+"family": "Valkov",
+"given": "Vladimir Totev"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Vitiello",
+"given": "Antonella"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "Carputo",
+"given": "Domenico"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "Chiusano",
+"given": "Maria Luisa"
+},
+{
+"aff": "Institute of Genetics and Biophysics \"Adriano Buzzati Traverso\", National Research Council of Italy, Via P. Castellino 111, 80131, Napoli.",
+"family": "D'Esposito",
+"given": "Maurizio"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Grandillo",
+"given": "Silvana"
+},
+{
+"aff": "Institute of Genetics and Biophysics \"Adriano Buzzati Traverso\", National Research Council of Italy, Via P. Castellino 111, 80131, Napoli.",
+"family": "Matarazzo",
+"given": "Maria Rosaria"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "Frusciante",
+"given": "Luigi"
+},
+{
+"aff": "Department of Agricultural Sciences, University of Naples Federico II, Via Universita' 100, 80055 Portici, Italy.",
+"family": "D'Agostino",
+"given": "Nunzio"
+},
+{
+"aff": "Institute of Biosciences and Bioresources, National Research Council of Italy, Via Universita` 133, 80055 Portici, Italy.",
+"family": "Conicella",
+"given": "Clara"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/hr/uhae199": {
+"authors": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.",
+"family": "Chen",
+"given": "Yao"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.",
+"family": "Tang",
+"given": "Xuemei"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; US Department of Agriculture-Agricultural Research Service Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, NY 14853.",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY 14853.; Plant Biology Section, School of Integrative Plant Science, Cornell University, Ithaca, NY 14853.; US Department of Agriculture-Agricultural Research Service Robert W. Holley Center for Agriculture and Health, Cornell University, Ithaca, NY 14853.",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/hr/uhae234": {
+"authors": [
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; Guangdong AIB Polytechnic, Guangzhou 510507, China.",
+"family": "Zhou",
+"given": "Yijie"
+},
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; South China National Botanical Garden, Guangzhou 510650, China.; University of Chinese Academy of Sciences, Beijing 100049, China.",
+"family": "Li",
+"given": "Zhiwei"
+},
+{
+"aff": "Guangdong AIB Polytechnic, Guangzhou 510507, China.",
+"family": "Su",
+"given": "Xinguo"
+},
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; South China National Botanical Garden, Guangzhou 510650, China.",
+"family": "Hou",
+"given": "Huiyu"
+},
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; South China National Botanical Garden, Guangzhou 510650, China.; University of Chinese Academy of Sciences, Beijing 100049, China.",
+"family": "Jiang",
+"given": "Yueming"
+},
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; South China National Botanical Garden, Guangzhou 510650, China.; University of Chinese Academy of Sciences, Beijing 100049, China.",
+"family": "Duan",
+"given": "Xuewu"
+},
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; South China National Botanical Garden, Guangzhou 510650, China.; University of Chinese Academy of Sciences, Beijing 100049, China.",
+"family": "Qu",
+"given": "Hongxia"
+},
+{
+"aff": "State Key Laboratory of Plant Diversity and Specialty Crops & Guangdong Provincial Key Laboratory of Applied Botany, South China Botanical Garden, Chinese Academy of Sciences, Guangzhou 510650, China.; South China National Botanical Garden, Guangzhou 510650, China.; University of Chinese Academy of Sciences, Beijing 100049, China.",
+"family": "Jiang",
+"given": "Guoxiang"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/jxb/eraa131": {
+"authors": [
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.; College of Agriculture & Biotechnology, Zhejiang University, Hangzhou, China.",
+"family": "Gao",
+"given": "Ying"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China.",
+"family": "Wei",
+"given": "Wei"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China.",
+"family": "Fan",
+"given": "Zhongqi"
+},
+{
+"aff": "School of Food and Chemical Engineering, Beijing Technology and Business University, Beijing, China.",
+"family": "Zhao",
+"given": "Xiaodan"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Zhang",
+"given": "Yiping"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Jing",
+"given": "Yuan"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Zhu",
+"given": "Hongliang"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China.",
+"family": "Shan",
+"given": "Wei"
+},
+{
+"aff": "State Key Laboratory for Conservation and Utilization of Subtropical Agro-bioresources/Guangdong Provincial Key Laboratory of Postharvest Science of Fruits and Vegetables, College of Horticulture, South China Agricultural University, Guangzhou, China.",
+"family": "Chen",
+"given": "Jianye"
+},
+{
+"aff": "College of Agriculture & Biotechnology, Zhejiang University, Hangzhou, China.; Plant Sciences Division, School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, UK.",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "Department of Pomology, Faculty of Agriculture, University of Zagreb, Zagreb, Croatia.",
+"family": "Jemrić",
+"given": "Tomislav"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, CA, USA.; Crops Pathology and Genetics Research Unit, United States Department of Agriculture, Agricultural Research Service, Davis, CA, USA.",
+"family": "Jiang",
+"given": "Cai-Zhong"
+},
+{
+"aff": "Laboratory of Fruit Biology, College of Food Science & Nutritional Engineering, China Agricultural University, Beijing, China.",
+"family": "Fu",
+"given": "Da-Qi"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/jxb/erad300": {
+"authors": [
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Fu",
+"given": "Mengjie"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Li",
+"given": "Fenfen"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Zhou",
+"given": "Shengen"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Guo",
+"given": "Pengyu"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Chen",
+"given": "Yanan"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Xie",
+"given": "Qiaoli"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1093/jxb/erp185": {
+"authors": [
+{
+"aff": "Research Institute for Biological Sciences, 7549-1 Yoshikawa, Kibichuo-cho, Okayama, 716-1241 Japan.",
+"family": "Yokotani",
+"given": "Naoki"
+},
+{
+"aff": "",
+"family": "Nakano",
+"given": "Ryohei"
+},
+{
+"aff": "",
+"family": "Imanishi",
+"given": "Shunsuke"
+},
+{
+"aff": "",
+"family": "Nagata",
+"given": "Masayasu"
+},
+{
+"aff": "",
+"family": "Inaba",
+"given": "Akitsugu"
+},
+{
+"aff": "",
+"family": "Kubo",
+"given": "Yasutaka"
+}
+],
+"licence": "cc by-nc",
+"source": "epmc"
+},
+"10.1093/jxb/eru137": {
+"authors": [
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China.",
+"family": "Wang",
+"given": "Shufen"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China.",
+"family": "Lu",
+"given": "Gang"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China.",
+"family": "Hou",
+"given": "Zheng"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China.",
+"family": "Luo",
+"given": "Zhidan"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China.",
+"family": "Wang",
+"given": "Taotao"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China.",
+"family": "Li",
+"given": "Hanxia"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China zbye@mail.hzau.edu.cn zhangjunhng@mail.hzau.edu.cn.",
+"family": "Zhang",
+"given": "Junhong"
+},
+{
+"aff": "Key Laboratory of Horticultural Plant Biology, Ministry of Education, Huazhong Agricultural University, Wuhan 430070, China zbye@mail.hzau.edu.cn zhangjunhng@mail.hzau.edu.cn.",
+"family": "Ye",
+"given": "Zhibiao"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/jxb/erx288": {
+"authors": [
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Kilambi",
+"given": "Himabindu Vasuki"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Manda",
+"given": "Kalyani"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Rai",
+"given": "Avanish"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Charakana",
+"given": "Chaitanya"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Bagri",
+"given": "Jayram"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Sharma",
+"given": "Rameshwar"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, University of Hyderabad, Hyderabad-500046, India.",
+"family": "Sreelakshmi",
+"given": "Yellamaraju"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/jxb/ery116": {
+"authors": [
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Zhang",
+"given": "Lincheng"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Zhu",
+"given": "Mingku"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Ren",
+"given": "Lijun"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Li",
+"given": "Anzhou"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "Key Laboratory of Biorheological Science and Technology (Chongqing University), Ministry of Education, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1093/plcell/koag144": {
+"authors": [
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Wu",
+"given": "Yu-Di"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Ou",
+"given": "Ruo-Han"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Yang",
+"given": "Can"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Cui",
+"given": "Tong-Hao"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Wang",
+"given": "Qian-Yu"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Mei",
+"given": "Yu-Yang"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Qian",
+"given": "Jia-Fei"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Liu",
+"given": "Yi-Long"
+},
+{
+"aff": "Department of Chemistry, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Pan",
+"given": "Yuan-Jiang"
+},
+{
+"aff": "Institute of Virology and Biotechnology, Zhejiang Academy of Agricultural Sciences, Hangzhou 310021, P.R. China.",
+"family": "Deng",
+"given": "Zhi-Ping"
+},
+{
+"aff": "School of Life Sciences and Biotechnology, Shanghai Jiao Tong University, Shanghai 200240, P.R. China.",
+"family": "Gong",
+"given": "Qing-Qiu"
+},
+{
+"aff": "College of Chemical and Biological Engineering, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Li",
+"given": "Jing"
+},
+{
+"aff": "Agricultural Experiment Station of Zhejiang University, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Qi",
+"given": "Zhen-Yu"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Shi",
+"given": "Yan-Na"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.; Plant and Crop Sciences Division, School of Biosciences, University of Nottingham, Loughborough LE12 5RD  United Kingdom.",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Chen",
+"given": "Kun-Song"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Li",
+"given": "Xian"
+},
+{
+"aff": "Zhejiang Key Laboratory of Horticultural Crop Quality Improvement, Zhejiang University, Hangzhou 310058, P.R. China.",
+"family": "Zhao",
+"given": "Xiao-Yong"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1104/pp.104.057745": {
+"authors": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Ithaca, New York 14853, USA.",
+"family": "Barry",
+"given": "Cornelius S"
+},
+{
+"aff": "",
+"family": "McQuinn",
+"given": "Ryan P"
+},
+{
+"aff": "",
+"family": "Thompson",
+"given": "Andrew J"
+},
+{
+"aff": "",
+"family": "Seymour",
+"given": "Graham B"
+},
+{
+"aff": "",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1104/pp.107.097477": {
+"authors": [
+{
+"aff": "Department of Plant Biology , Cornell University, Ithaca, New York 14853, USA.",
+"family": "Saladié",
+"given": "Montserrat"
+},
+{
+"aff": "",
+"family": "Matas",
+"given": "Antonio J"
+},
+{
+"aff": "",
+"family": "Isaacson",
+"given": "Tal"
+},
+{
+"aff": "",
+"family": "Jenks",
+"given": "Matthew A"
+},
+{
+"aff": "",
+"family": "Goodwin",
+"given": "S Mark"
+},
+{
+"aff": "",
+"family": "Niklas",
+"given": "Karl J"
+},
+{
+"aff": "",
+"family": "Xiaolin",
+"given": "Ren"
+},
+{
+"aff": "",
+"family": "Labavitch",
+"given": "John M"
+},
+{
+"aff": "",
+"family": "Shackel",
+"given": "Kenneth A"
+},
+{
+"aff": "",
+"family": "Fernie",
+"given": "Alisdair R"
+},
+{
+"aff": "",
+"family": "Lytovchenko",
+"given": "Anna"
+},
+{
+"aff": "",
+"family": "O'Neill",
+"given": "Malcolm A"
+},
+{
+"aff": "",
+"family": "Watkins",
+"given": "Chris B"
+},
+{
+"aff": "",
+"family": "Rose",
+"given": "Jocelyn K C"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1104/pp.109.138701": {
+"authors": [
+{
+"aff": "Department of Plant Sciences, University of California, Davis, California 95616, USA.",
+"family": "Cantu",
+"given": "Dario"
+},
+{
+"aff": "",
+"family": "Blanco-Ulate",
+"given": "Barbara"
+},
+{
+"aff": "",
+"family": "Yang",
+"given": "Liya"
+},
+{
+"aff": "",
+"family": "Labavitch",
+"given": "John M"
+},
+{
+"aff": "",
+"family": "Bennett",
+"given": "Alan B"
+},
+{
+"aff": "",
+"family": "Powell",
+"given": "Ann L T"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1104/pp.112.197483": {
+"authors": [
+{
+"aff": "Department of Horticulture, Michigan State University, East Lansing, Michigan 48824, USA. barrycs@msu.edu",
+"family": "Barry",
+"given": "Cornelius S"
+},
+{
+"aff": "",
+"family": "Aldridge",
+"given": "Georgina M"
+},
+{
+"aff": "",
+"family": "Herzog",
+"given": "Gal"
+},
+{
+"aff": "",
+"family": "Ma",
+"given": "Qian"
+},
+{
+"aff": "",
+"family": "McQuinn",
+"given": "Ryan P"
+},
+{
+"aff": "",
+"family": "Hirschberg",
+"given": "Joseph"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1104/pp.112.212191": {
+"authors": [
+{
+"aff": "Department of Plant Sciences, School of Life Sciences, University of Hyderabad, Hyderabad 500046, India.",
+"family": "Kilambi",
+"given": "Himabindu Vasuki"
+},
+{
+"aff": "",
+"family": "Kumar",
+"given": "Rakesh"
+},
+{
+"aff": "",
+"family": "Sharma",
+"given": "Rameshwar"
+},
+{
+"aff": "",
+"family": "Sreelakshmi",
+"given": "Yellamaraju"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1104/pp.113.224436": {
+"authors": [
+{
+"aff": "Key Laboratory of Biorheological Science and Technology, Ministry of Education, Bioengineering College, Chongqing University, Chongqing 400044, People's Republic of China.",
+"family": "Dong",
+"given": "Tingting"
+},
+{
+"aff": "",
+"family": "Hu",
+"given": "Zongli"
+},
+{
+"aff": "",
+"family": "Deng",
+"given": "Lei"
+},
+{
+"aff": "",
+"family": "Wang",
+"given": "Yi"
+},
+{
+"aff": "",
+"family": "Zhu",
+"given": "Mingku"
+},
+{
+"aff": "",
+"family": "Zhang",
+"given": "Jianling"
+},
+{
+"aff": "",
+"family": "Chen",
+"given": "Guoping"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1104/pp.120.2.383": {
+"authors": [
+{
+"aff": "Horticulture Research International, Wellesbourne, Warwick CV35 9EF, United Kingdom (A.J.T., M.T., G.B.S.).",
+"family": "Thompson",
+"given": "AJ"
+},
+{
+"aff": "",
+"family": "Tor",
+"given": "M"
+},
+{
+"aff": "",
+"family": "Barry",
+"given": "CS"
+},
+{
+"aff": "",
+"family": "Vrebalov",
+"given": "J"
+},
+{
+"aff": "",
+"family": "Orfila",
+"given": "C"
+},
+{
+"aff": "",
+"family": "Jarvis",
+"given": "MC"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "JJ"
+},
+{
+"aff": "",
+"family": "Grierson",
+"given": "D"
+},
+{
+"aff": "",
+"family": "Seymour",
+"given": "GB"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1104/pp.16.01269": {
+"authors": [
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.).; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.).",
+"family": "Qin",
+"given": "Guozheng"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.).; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.).",
+"family": "Zhu",
+"given": "Zhu"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.).; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.).",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.).; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.).",
+"family": "Cai",
+"given": "Jianghua"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.).; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.).",
+"family": "Chen",
+"given": "Yong"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.).; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.).",
+"family": "Li",
+"given": "Li"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Xiangshan, Haidian District, Beijing 100093, China (G.Q., Z.Z., W.W., J.C., Y.C., S.T.); tsp@ibcas.ac.cn.; University of Chinese Academy of Sciences, Yuquanlu, Beijing 100049, China (W.W., J.C., Y.C., S.T.); and tsp@ibcas.ac.cn.; Robert W. Holley Center for Agriculture and Health, Agricultural Research Service, United States Department of Agriculture, Ithaca, New York 14853 (L.L.) tsp@ibcas.ac.cn.",
+"family": "Tian",
+"given": "Shiping"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1104/pp.17.01449": {
+"authors": [
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China.; Hubei Provincial Research Center of Engineering Technology for Utilization of Botanical Functional Ingredients, Hubei Engineering University, Xiaogan 432000, People's Republic of China.",
+"family": "Li",
+"given": "Shan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China.",
+"family": "Xu",
+"given": "Huijinlan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China.",
+"family": "Ju",
+"given": "Zheng"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China.",
+"family": "Cao",
+"given": "Dongyan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China.",
+"family": "Zhu",
+"given": "Hongliang"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China.",
+"family": "Fu",
+"given": "Daqi"
+},
+{
+"aff": "Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Zijingang Campus, Hangzhou 310058, People's Republic of China.; Division of Plant and Crop Sciences, School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, United Kingdom.",
+"family": "Grierson",
+"given": "Donald"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, Beijing 100093, People's Republic of China.",
+"family": "Qin",
+"given": "Guozheng"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China lyb@cau.edu.cn zbz@cau.edu.cn.",
+"family": "Luo",
+"given": "Yunbo"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing 100083, People's Republic of China lyb@cau.edu.cn zbz@cau.edu.cn.",
+"family": "Zhu",
+"given": "Benzhong"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1105/tpc.010069": {
+"authors": [
+{
+"aff": "School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, United Kingdom.",
+"family": "Lu",
+"given": "C"
+},
+{
+"aff": "",
+"family": "Zainal",
+"given": "Z"
+},
+{
+"aff": "",
+"family": "Tucker",
+"given": "G A"
+},
+{
+"aff": "",
+"family": "Lycett",
+"given": "G W"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1105/tpc.109.066936": {
+"authors": [
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York 14853, USA.",
+"family": "Vrebalov",
+"given": "Julia"
+},
+{
+"aff": "",
+"family": "Pan",
+"given": "Irvin L"
+},
+{
+"aff": "",
+"family": "Arroyo",
+"given": "Antonio Javier Matas"
+},
+{
+"aff": "",
+"family": "McQuinn",
+"given": "Ryan"
+},
+{
+"aff": "",
+"family": "Chung",
+"given": "Miyoung"
+},
+{
+"aff": "",
+"family": "Poole",
+"given": "Mervin"
+},
+{
+"aff": "",
+"family": "Rose",
+"given": "Jocelyn"
+},
+{
+"aff": "",
+"family": "Seymour",
+"given": "Graham"
+},
+{
+"aff": "",
+"family": "Grandillo",
+"given": "Silvana"
+},
+{
+"aff": "",
+"family": "Giovannoni",
+"given": "James"
+},
+{
+"aff": "",
+"family": "Irish",
+"given": "Vivian F"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1111/j.1365-313x.2007.03170.x": {
+"authors": [
+{
+"aff": "Plant Molecular and Cellular Biology Program, University of Florida, Gainesville, FL 32611-0690, USA.",
+"family": "Kevany",
+"given": "Brian M"
+},
+{
+"aff": "",
+"family": "Tieman",
+"given": "Denise M"
+},
+{
+"aff": "",
+"family": "Taylor",
+"given": "Mark G"
+},
+{
+"aff": "",
+"family": "Cin",
+"given": "Valeriano Dal"
+},
+{
+"aff": "",
+"family": "Klee",
+"given": "Harry J"
+}
+],
+"licence": "",
+"source": "epmc"
+},
+"10.1111/jfpp.12883": {
+"authors": [
+{
+"aff": "College of Food Science and Biotechnology; Tianjin Agricultural University; No. 22 Jinjing Road Tianjin 300384 China",
+"family": "Li",
+"given": "Ling"
+},
+{
+"aff": "College of Food Science and Biotechnology; Tianjin Agricultural University; No. 22 Jinjing Road Tianjin 300384 China",
+"family": "Guo",
+"given": "Mei"
+},
+{
+"aff": "Institute of Microbiology Chinese Academy of Sciences; No. 1 Beichen West Road Chaoyang District Beijing 100101 China",
+"family": "Wang",
+"given": "Xiaoguang"
+},
+{
+"aff": "School of Agricultural Engineering and Food Science; Shandong University of Technology; No. 266 Xincun West Road Zibo 255049 China",
+"family": "Zhang",
+"given": "Xinhua"
+},
+{
+"aff": "College of Food Science and Biotechnology; Tianjin Agricultural University; No. 22 Jinjing Road Tianjin 300384 China",
+"family": "Liu",
+"given": "Tieling"
+}
+],
+"licence": "http://doi.wiley.com/10.1002/tdm_license_1; http://onlinelibrary.wiley.com/termsAndConditions",
+"source": "crossref"
+},
+"10.1111/nph.16362": {
+"authors": [
+{
+"aff": "College of Agriculture & Biotechnology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.; Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.",
+"family": "Li",
+"given": "Shan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, 100083, China.",
+"family": "Zhu",
+"given": "Benzhong"
+},
+{
+"aff": "GBF Laboratory, University of Toulouse, INRA, Castanet-Tolosan, 31320, France.",
+"family": "Pirrello",
+"given": "Julien"
+},
+{
+"aff": "College of Agriculture & Biotechnology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.",
+"family": "Xu",
+"given": "Changjie"
+},
+{
+"aff": "College of Agriculture & Biotechnology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.",
+"family": "Zhang",
+"given": "Bo"
+},
+{
+"aff": "GBF Laboratory, University of Toulouse, INRA, Castanet-Tolosan, 31320, France.",
+"family": "Bouzayen",
+"given": "Mondher"
+},
+{
+"aff": "College of Agriculture & Biotechnology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.",
+"family": "Chen",
+"given": "Kunsong"
+},
+{
+"aff": "Zhejiang Provincial Key Laboratory of Horticultural Plant Integrative Biology, Zhejiang University, Zijingang Campus, Hangzhou, 310058, China.; Plant and Crop Sciences Division, School of Biosciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, UK.",
+"family": "Grierson",
+"given": "Donald"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1111/pbi.13377": {
+"authors": [
+{
+"aff": "Department of Plant Biology, Cornell University, Ithaca, NY, USA.; Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.",
+"family": "McQuinn",
+"given": "Ryan P"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.",
+"family": "Gapper",
+"given": "Nigel E"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.",
+"family": "Gray",
+"given": "Amanda G"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.",
+"family": "Zhong",
+"given": "Silin"
+},
+{
+"aff": "Max-Planck-Institut fur Molekulare Pflanzenphysiologie, Potsdam-Golm, Germany.",
+"family": "Tohge",
+"given": "Takayuki"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.",
+"family": "Fei",
+"given": "Zhangjun"
+},
+{
+"aff": "Max-Planck-Institut fur Molekulare Pflanzenphysiologie, Potsdam-Golm, Germany.",
+"family": "Fernie",
+"given": "Alisdair R"
+},
+{
+"aff": "Department of Plant Biology, Cornell University, Ithaca, NY, USA.; Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, NY, USA.; Robert W. Holley Center for Agriculture and Health, USDA-ARS, Cornell University, Ithaca, NY, USA.",
+"family": "Giovannoni",
+"given": "James J"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1111/pbi.14548": {
+"authors": [
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Xu",
+"given": "Dawei"
+},
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Lin",
+"given": "Li"
+},
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Liu",
+"given": "Xiaorui"
+},
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Wangzha",
+"given": "MeLongying"
+},
+{
+"aff": "Institute of Biology/Plant Physiology, Humboldt-Universität zu Berlin, Berlin, Germany.",
+"family": "Pang",
+"given": "Xiaoqing"
+},
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Feng",
+"given": "Liping"
+},
+{
+"aff": "Key Laboratory of Systems Biomedicine (Ministry of Education), Shanghai Center for Systems Biomedicine, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Wan",
+"given": "Bingbing"
+},
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Wu",
+"given": "Guo-Zhang"
+},
+{
+"aff": "Department of Horticulture, Zhejiang University, Hangzhou, China.; Hainan Institute, Zhejiang University, Yazhou Bay Science and Technology City, Sanya, China.",
+"family": "Yu",
+"given": "Jingquan"
+},
+{
+"aff": "Department of Molecular Biology, University of Geneva, Geneva, Switzerland.; Department of Plant Biology, University of Geneva, Geneva, Switzerland.",
+"family": "Rochaix",
+"given": "Jean-David"
+},
+{
+"aff": "Institute of Biology/Plant Physiology, Humboldt-Universität zu Berlin, Berlin, Germany.",
+"family": "Grimm",
+"given": "Bernhard"
+},
+{
+"aff": "School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai, China.",
+"family": "Yin",
+"given": "Ruohe"
+}
+],
+"licence": "cc by-nc",
+"source": "epmc"
+},
+"10.1186/s12870-015-0634-y": {
+"authors": [
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, 100083, People's Republic of China. mayingxuan@cau.edu.cn.",
+"family": "Ma",
+"given": "Yingxuan"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, 100083, People's Republic of China. 1696298378@qq.com.",
+"family": "Zhou",
+"given": "Leilei"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, 100083, People's Republic of China. 879402585@qq.com.",
+"family": "Wang",
+"given": "Zhichao"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, 100083, People's Republic of China. 125600733@qq.com.",
+"family": "Chen",
+"given": "Jianting"
+},
+{
+"aff": "College of Food Science and Nutritional Engineering, China Agricultural University, Beijing, 100083, People's Republic of China. quguiqin2000@sina.com.",
+"family": "Qu",
+"given": "Guiqin"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1186/s12870-016-0746-z": {
+"authors": [
+{
+"aff": "Department of Plant Agriculture, University of Guelph, Vineland Station, ON, Canada. ielshark@uoguelph.ca.; Damanhour University, Faculty of Agriculture, Damanhour, Egypt. ielshark@uoguelph.ca.",
+"family": "El-Sharkawy",
+"given": "I"
+},
+{
+"aff": "Department of Plant Agriculture, University of Guelph, Vineland Station, ON, Canada. ssherif@uoguelph.ca.; Damanhour University, Faculty of Agriculture, Damanhour, Egypt. ssherif@uoguelph.ca.",
+"family": "Sherif",
+"given": "S"
+},
+{
+"aff": "Department of Plant Agriculture, University of Guelph, Vineland Station, ON, Canada. welkayal@uoguelph.ca.",
+"family": "El Kayal",
+"given": "W"
+},
+{
+"aff": "The University of Sydney, Faculty of Agriculture, Sydney, Australia. brian.jones@sydney.edu.au.",
+"family": "Jones",
+"given": "B"
+},
+{
+"aff": "Chongqing University, Genetic Engineering Research Center, Bioengineering College, Chongqing, China. zhengguoli@cqu.edu.cn.",
+"family": "Li",
+"given": "Z"
+},
+{
+"aff": "Department of Plant Agriculture, University of Guelph, Guelph, ON, Canada. asulliva@uoguelph.ca.",
+"family": "Sullivan",
+"given": "A J"
+},
+{
+"aff": "Department of Plant Agriculture, University of Guelph, Vineland Station, ON, Canada. jsubrama@uoguelph.ca.",
+"family": "Jayasankar",
+"given": "Subramanian"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1186/s12870-020-02489-y": {
+"authors": [
+{
+"aff": "Department of Agricultural Education, Sunchon National University, Suncheon, South Korea.",
+"family": "Chung",
+"given": "Mi-Young"
+},
+{
+"aff": "Department of Genetics and Plant Breeding, Bangladesh Agricultural University, Mymensingh, 2202, Bangladesh.",
+"family": "Nath",
+"given": "Ujjal Kumar"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York, USA.",
+"family": "Vrebalov",
+"given": "Julia"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York, USA.",
+"family": "Gapper",
+"given": "Nigel"
+},
+{
+"aff": "Department of Horticulture, Kyungpook National University, Daegu, Korea.",
+"family": "Lee",
+"given": "Je Min"
+},
+{
+"aff": "Department of Agricultural Education, Sunchon National University, Suncheon, South Korea.",
+"family": "Lee",
+"given": "Do-Jin"
+},
+{
+"aff": "Department of Horticulture, Kyungpook National University, Daegu, Korea. ckkim@knu.ac.kr.",
+"family": "Kim",
+"given": "Chang Kil"
+},
+{
+"aff": "Boyce Thompson Institute for Plant Research, Cornell University, Ithaca, New York, USA. jjg33@cornell.edu.; US Department of Agriculture/Agriculture Research Service, Robert W. Holley Centre for Agriculture and Health, Ithaca, New York, USA. jjg33@cornell.edu.",
+"family": "Giovannoni",
+"given": "James"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1186/s13059-017-1178-2": {
+"authors": [
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, Beijing, 100093, China.",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, Beijing, 100093, China.; University of Chinese Academy of Sciences, Yuquanlu, Beijing, 100049, China.",
+"family": "Cai",
+"given": "Jianghua"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, Beijing, 100093, China.; University of Chinese Academy of Sciences, Yuquanlu, Beijing, 100049, China.",
+"family": "Wang",
+"given": "Peiwen"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, Beijing, 100093, China.; University of Chinese Academy of Sciences, Yuquanlu, Beijing, 100049, China.",
+"family": "Tian",
+"given": "Shiping"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Chinese Academy of Sciences, No. 20 Nanxincun, Xiangshan, Haidian District, Beijing, 100093, China. gzqin@ibcas.ac.cn.",
+"family": "Qin",
+"given": "Guozheng"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1186/s43897-021-00011-y": {
+"authors": [
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Innovation Academy for Seed Design, Chinese Academy of Sciences, Beijing, 100093, China.",
+"family": "Wang",
+"given": "Yuying"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Innovation Academy for Seed Design, Chinese Academy of Sciences, Beijing, 100093, China.; University of Chinese Academy of Sciences, Beijing, 100049, China.",
+"family": "Wang",
+"given": "Peiwen"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Innovation Academy for Seed Design, Chinese Academy of Sciences, Beijing, 100093, China.",
+"family": "Wang",
+"given": "Weihao"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Innovation Academy for Seed Design, Chinese Academy of Sciences, Beijing, 100093, China.; University of Chinese Academy of Sciences, Beijing, 100049, China.",
+"family": "Kong",
+"given": "Lingxi"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Innovation Academy for Seed Design, Chinese Academy of Sciences, Beijing, 100093, China.; University of Chinese Academy of Sciences, Beijing, 100049, China.",
+"family": "Tian",
+"given": "Shiping"
+},
+{
+"aff": "Key Laboratory of Plant Resources, Institute of Botany, Innovation Academy for Seed Design, Chinese Academy of Sciences, Beijing, 100093, China. gzqin@ibcas.ac.cn.; University of Chinese Academy of Sciences, Beijing, 100049, China. gzqin@ibcas.ac.cn.",
+"family": "Qin",
+"given": "Guozheng"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1371/journal.pone.0095559": {
+"authors": [
+{
+"aff": "Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Dong",
+"given": "Tingting"
+},
+{
+"aff": "Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "The Institute of Vegetable Research, Chongqing Academy of Agricultural Sciences, Chongqing, People's Republic of China.",
+"family": "Tian",
+"given": "Shibing"
+},
+{
+"aff": "Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Xie",
+"given": "Qiaoli"
+},
+{
+"aff": "Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Yin",
+"given": "Wencheng"
+},
+{
+"aff": "Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Zhang",
+"given": "Yanjie"
+},
+{
+"aff": "Bioengineering College, Chongqing University, Chongqing, People's Republic of China.",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.1371/journal.pone.0249575": {
+"authors": [
+{
+"aff": "Food Research Institute, National Agriculture and Food Research Organization (NARO), Tsukuba, Ibaraki, Japan.",
+"family": "Ito",
+"given": "Yasuhiro"
+},
+{
+"aff": "Food Research Institute, National Agriculture and Food Research Organization (NARO), Tsukuba, Ibaraki, Japan.",
+"family": "Nakamura",
+"given": "Nobutaka"
+},
+{
+"aff": "Food Research Institute, National Agriculture and Food Research Organization (NARO), Tsukuba, Ibaraki, Japan.",
+"family": "Kotake-Nara",
+"given": "Eiichi"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.3389/fpls.2016.01714": {
+"authors": [
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Bodanapu",
+"given": "Reddaiah"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Gupta",
+"given": "Suresh K"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Basha",
+"given": "Pinjari O"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Sakthivel",
+"given": "Kannabiran"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Sadhana",
+"given": ""
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Sreelakshmi",
+"given": "Yellamaraju"
+},
+{
+"aff": "Repository of Tomato Genomics Resources, Department of Plant Sciences, School of Life Sciences, University of Hyderabad Hyderabad, India.",
+"family": "Sharma",
+"given": "Rameshwar"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.3389/fpls.2018.00938": {
+"authors": [
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Yin",
+"given": "Wencheng"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Yu",
+"given": "Xiaohui"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Chen",
+"given": "Guoping"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Tang",
+"given": "Boyan"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Wang",
+"given": "Yunshu"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Liao",
+"given": "Changguang"
+},
+{
+"aff": "School of Life Sciences, Zhengzhou University, Zhengzhou, China.",
+"family": "Zhang",
+"given": "Yanjie"
+},
+{
+"aff": "Laboratory of Molecular Biology of Tomato, Bioengineering College, Chongqing University, Chongqing, China.",
+"family": "Hu",
+"given": "Zongli"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.3389/fpls.2021.647035": {
+"authors": [
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, United States.",
+"family": "Adaskaveg",
+"given": "Jaclyn A"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, United States.",
+"family": "Silva",
+"given": "Christian J"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, United States.",
+"family": "Huang",
+"given": "Peng"
+},
+{
+"aff": "Department of Plant Sciences, University of California, Davis, Davis, CA, United States.",
+"family": "Blanco-Ulate",
+"given": "Barbara"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+},
+"10.3390/agronomy10111669": {
+"authors": [
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Gamrasni",
+"given": "Dan"
+},
+{
+"aff": "Weizmann Institute of Science, Rehovot 761000, Israel",
+"family": "Feldmesser",
+"given": "Ester"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel",
+"family": "Ben-Arie",
+"given": "Ruth"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Raz",
+"given": "Amir"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Tabatznik Asiag",
+"given": "Amit"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Glikman",
+"given": "Michal"
+},
+{
+"aff": "Weizmann Institute of Science, Rehovot 761000, Israel",
+"family": "Aharoni",
+"given": "Asaph"
+},
+{
+"aff": "MIGAL–Galilee Research Institute, Kiryat Shmona 11016, Israel; Department of Biotechnology, Faculty of Life Sciences, Tel-Hai College, Upper Galilee 12210, Israel",
+"family": "Goldway",
+"given": "Martin"
+}
+],
+"licence": "https://creativecommons.org/licenses/by/4.0/",
+"source": "crossref"
+},
+"10.3390/ijms231810788": {
+"authors": [
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.",
+"family": "Chen",
+"given": "Haoting"
+},
+{
+"aff": "Department of Horticulture, Zhejiang University, Hangzhou 310058, China.",
+"family": "Bai",
+"given": "Songling"
+},
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.; RIKEN Center for Sustainable Resource Science, Yokohama 230-0045, Kanagawa, Japan.; Tsukuba Plant Innovation Research Center, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.",
+"family": "Kusano",
+"given": "Miyako"
+},
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.; Tsukuba Plant Innovation Research Center, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.",
+"family": "Ezura",
+"given": "Hiroshi"
+},
+{
+"aff": "Graduate School of Life and Environmental Sciences, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.; Tsukuba Plant Innovation Research Center, University of Tsukuba, Tsukuba 305-8572, Ibaraki, Japan.",
+"family": "Wang",
+"given": "Ning"
+}
+],
+"licence": "cc by",
+"source": "epmc"
+}
+}

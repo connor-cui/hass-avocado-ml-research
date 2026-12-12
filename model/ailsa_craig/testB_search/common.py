@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -35,37 +36,68 @@ def normalise(t: str) -> str:
     return USPACE.sub(" ", UHYPH.sub("-", t or ""))
 
 
-def get_json(url: str, tries: int = 8, wait: float = 6.0) -> dict:
-    """GET JSON with back-off retries; raises after the last try."""
+def _get(url: str, deadline: float = 120.0) -> bytes:
+    """Fetch url with a hard wall-clock deadline (fix copied from the Micro-Tom arm, commit 90a1867): the socket
+    timeout only limits each read, so a response that trickles in could run for hours (a 5-hour hang on
+    2026-12-11). Reads in chunks; raises TimeoutError once the deadline is passed."""
+    t0 = time.monotonic()
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        buf = bytearray()
+        while chunk := r.read(65536):
+            buf += chunk
+            if time.monotonic() - t0 > deadline:
+                raise TimeoutError(url)
+    return bytes(buf)
+
+
+def get_json(url: str, tries: int = 8, wait: float = 6.0, timeout: float = 60) -> dict:
+    """GET JSON with back-off retries and a wall-clock deadline of `timeout` s per try; raises after the last try."""
     for k in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                return json.load(r)
+            return json.loads(_get(url, timeout))
         except urllib.error.HTTPError as e:
-            if e.code == 404:
+            print(f"  [retry {k + 1}/{tries}: HTTP {e.code}]", file=sys.stderr, flush=True)
+            if e.code == 404 or k == tries - 1:
                 raise
-            if k == tries - 1:
-                raise
-        except Exception:
+        except Exception as e:
+            print(f"  [retry {k + 1}/{tries}: {type(e).__name__}]", file=sys.stderr, flush=True)
             if k == tries - 1:
                 raise
         time.sleep(wait * (k + 1))
     return {}
 
 
-def get_text(url: str, tries: int = 4) -> str | None:
-    """GET text into memory (never saved). None after the last failed try."""
+class FetchFailed(Exception):
+    """Raised by get_text when every try failed (never read as 'no full text')."""
+
+
+def get_text(url: str, tries: int = 4, timeout: float = 120) -> str | None:
+    """GET text into memory (never saved). None for 403/404 (no open full text); FetchFailed after the last
+    failed try (timeouts, 5xx), so an outage is reported rather than read as 'not available'."""
     for k in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
+            return _get(url, timeout).decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code in (403, 404):
                 return None
         except Exception:
             pass
         time.sleep(4 * (k + 1))
-    return None
+    raise FetchFailed(url)
+
+
+def save_json(path: str, obj) -> None:
+    """Write JSON via a temporary file and os.replace, retrying (Windows can briefly lock a file being rewritten)."""
+    tmp = path + ".tmp"
+    for k in range(6):
+        try:
+            with open(tmp, "w", encoding="utf-8") as f:
+                json.dump(obj, f, ensure_ascii=False, indent=0, sort_keys=True)
+            os.replace(tmp, path)
+            return
+        except OSError:
+            time.sleep(1 + k)
+    raise OSError(f"could not write {path}")
 
 
 CR_FILE = os.path.join(OUTDIR, "crossref_authors.json")
@@ -93,10 +125,10 @@ def crossref_meta(doi: str) -> dict:
                            for a in msg.get("author", [])],
                 "license": "; ".join(sorted({x.get("URL", "") for x in msg.get("license", []) or []}))}
     os.makedirs(OUTDIR, exist_ok=True)
-    with open(CR_FILE, "w", encoding="utf-8") as f:
-        json.dump(_CR, f, ensure_ascii=False, indent=0, sort_keys=True)
+    save_json(CR_FILE, _CR)
     return _CR[doi]
 
 
 def norm_title(t: str) -> str:
-    return re.sub(r"[^a-z0-9]", "", normalise(t or "").lower())[:120]
+    t = re.sub(r"<[^>]+>", "", normalise(t or ""))            # drop markup such as <i>...</i>
+    return re.sub(r"[^a-z0-9]", "", t.lower())[:120]

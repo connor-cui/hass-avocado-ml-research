@@ -1,0 +1,7 @@
+tag,source,query,run_utc,records
+S1,Europe PMC REST (lite),"(""Ailsa Craig"" OR ""Alisa Craig"" OR ""Ailsa-Craig"") AND ethylene AND (fruit OR ripening) AND (postharvest OR ""post-harvest"" OR storage OR stored OR ""after harvest"" OR detached OR harvested OR ""shelf life"") AND PUB_YEAR:[1980 TO 2026]",2026-12-11T19:47:41+00:00,330
+S2,Europe PMC REST (lite),"TITLE_ABS:(""Ailsa Craig"" OR ""Alisa Craig"") AND TITLE_ABS:(ethylene OR ripening OR postharvest OR storage OR fruit) AND PUB_YEAR:[1980 TO 2026]",2026-12-11T19:47:53+00:00,104
+S3a,OpenAlex API,Ailsa Craig ethylene,2026-12-11T19:49:28+00:00,1240
+S3b,OpenAlex API,Ailsa Craig tomato postharvest storage,2026-12-11T19:50:11+00:00,598
+S4a,Crossref REST (top 200 by relevance),Ailsa Craig tomato ethylene postharvest storage ripening,2026-12-11T19:50:30+00:00,200
+S4b,Crossref REST (top 200 by relevance),Ailsa Craig tomato fruit ethylene production detached,2026-12-11T19:50:30+00:00,200
