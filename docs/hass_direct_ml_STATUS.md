@@ -215,3 +215,15 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 
 1 UDE met (non-inferiority; fails unseen ethylene treatment) · 2 Gaussian NPE not met · 2b bounded mixture NPE met
 (designed after 2 failed) · 3 emulator + hierarchical Bayes not met.
+
+## 12 Dec 2026 (evening): refinement requests from the Model-IT abstract session
+
+- Triage and reasons: `docs/hass_refinement_triage_20261212.md`.
+- Running in background: 2b/2c MCMC reference repair (protocol pushed first, 25cd14b). Outputs go to
+  `model/hass_direct_ml/results_reference_repair/`; logs are `repair_2b.log` and `repair_2c.log`.
+- Done: post hoc warm-row check (c100310). Item 5 is reported as post hoc (Audit B V5′), not re-preregistered.
+- In progress: literature pass (`research_notes/Hass chilling storage and UDE fixes/`), then a storage term built on
+  seen data only, preregistered against the sealed groups Dixon 2008 / Vazquez-Lopez 2022 (+ Rodriguez Alarcon 2021
+  for temperature) before any sealed value is extracted.
+- RESUME HERE if interrupted: check whether `results_reference_repair/repair_2b.json` and `repair_2c.json` exist; if
+  not and no python process is running, rerun `reference_repair_2b.py` / `reference_repair_2c.py` (same hashed code).
