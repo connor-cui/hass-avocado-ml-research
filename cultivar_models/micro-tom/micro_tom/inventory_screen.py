@@ -163,27 +163,95 @@ def pmcid_for(pmid: str) -> str:
         return ""
 
 
-def flags_for(pmcid: str) -> dict | None:
-    url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
-    for k in range(4):
+import hashlib
+import json
+import threading
+
+# 2026-12-11 repair (Europe PMC returned HTTP 500 after ~65 s per call that night):
+# - source order: NCBI PMC efetch (the same PMC JATS XML; throttled to <= 3 requests/s, NCBI's keyless limit),
+#   then Europe PMC fullTextXML. An NCBI response without an article <body> (publisher does not allow full-text
+#   download) is NOT used, so abstract-only XML can never count as a full text; Europe PMC is tried instead.
+# - a cache of the boolean flags only (no text) per PMCID, keyed by a hash of this file's flag patterns, kept
+#   outside the repository, so a crash or rerun does not refetch finished records.
+_NCBI_LOCK = threading.Lock()
+_NCBI_LAST = [0.0]
+_CACHE_LOCK = threading.Lock()
+CACHE_PATH = r"D:\Connor's_Drive\Codex_Editing_downloads\micro-tom\logs\screen_flag_cache.json"
+SOURCE_COUNT: dict[str, int] = {}
+
+
+def _pattern_key() -> str:
+    return hashlib.sha256(json.dumps({f: p.pattern for f, p in PATS.items()}, sort_keys=True).encode()
+                          + b"v2-tagstrip").hexdigest()[:16]
+
+
+def _load_cache() -> dict:
+    try:
+        c = json.load(open(CACHE_PATH, encoding="utf-8"))
+        return c["flags"] if c.get("key") == _pattern_key() else {}
+    except Exception:
+        return {}
+
+
+_CACHE: dict = {}
+
+
+def _save_cache() -> None:
+    with _CACHE_LOCK:
+        tmp = CACHE_PATH + ".tmp"
+        json.dump({"key": _pattern_key(), "flags": _CACHE}, open(tmp, "w", encoding="utf-8"))
+        os.replace(tmp, CACHE_PATH)
+
+
+def _fetch_fulltext(pmcid: str) -> tuple[str, str] | None:
+    num = pmcid.upper().removeprefix("PMC")
+    for k in range(3):
+        with _NCBI_LOCK:
+            wait = 0.34 - (time.monotonic() - _NCBI_LAST[0])
+            if wait > 0:
+                time.sleep(wait)
+            _NCBI_LAST[0] = time.monotonic()
         try:
-            txt = _get(url).decode("utf-8", "replace")
-            break
+            txt = _get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=" + num,
+                       60).decode("utf-8", "replace")
+            if re.search(r"<body[\s>]", txt):
+                return txt, "ncbi"
+            break                                                      # no body: try Europe PMC
         except Exception:
-            if k == 3:
-                return None
+            time.sleep(2 * (k + 1))
+    url = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML"
+    for k in range(2):
+        try:
+            return _get(url).decode("utf-8", "replace"), "europepmc"
+        except Exception:
             time.sleep(4 * (k + 1))
+    return None
+
+
+def flags_for(pmcid: str) -> dict | None:
+    if pmcid in _CACHE:
+        SOURCE_COUNT["cache"] = SOURCE_COUNT.get("cache", 0) + 1
+        return _CACHE[pmcid]
+    got = _fetch_fulltext(pmcid)
+    if got is None:
+        return None
+    txt, src = got
+    SOURCE_COUNT[src] = SOURCE_COUNT.get(src, 0) + 1
     txt = dehyphen(re.sub(r"<ref-list.*?</ref-list>", " ", txt, flags=re.S))   # ignore reference lists
     # Third-check fix (2026-12-11): match on text, not raw XML. Tags and line breaks inside phrases such as
     # "ethylene <italic>production</italic>" or a line break between "ethylene" and "production" blocked the flag.
     txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", txt)))
     out = {f: bool(p.search(txt)) for f, p in PATS.items()}
     del txt                                                               # nothing is kept
+    with _CACHE_LOCK:
+        _CACHE[pmcid] = out
     return out
 
 
 def main() -> None:
     recs = merge()
+    _CACHE.update(_load_cache())
+    print(f"flag cache: {len(_CACHE)} PMCIDs reused", flush=True)
     todo = []
     for r in recs:
         r["start_id"] = START.get(r.get("doi", "").lower(), "")
@@ -212,13 +280,16 @@ def main() -> None:
             r["_fl"] = fl
             done += 1
             if done % 25 == 0:
-                print(f"{time.strftime('%H:%M:%S')} {done}/{len(todo)} fetched", flush=True)
+                _save_cache()
+                print(f"{time.strftime('%H:%M:%S')} {done}/{len(todo)} fetched {SOURCE_COUNT}", flush=True)
     failed = [r for r in todo if r.get("pmcid") and r["_fl"] is None]
     print(f"full-text fetch failures after first pass: {len(failed)}; retrying serially", flush=True)
     for r in failed:
         r["_fl"] = flags_for(r["pmcid"])
     still = [r["pmcid"] for r in failed if r["_fl"] is None]
     print(f"full-text fetch failures after retry: {len(still)} {still}", flush=True)
+    _save_cache()
+    print(f"full-text sources: {SOURCE_COUNT}", flush=True)
 
     n = 0
     for r in todo:
