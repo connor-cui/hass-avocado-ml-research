@@ -409,15 +409,56 @@ def laplace_sd(res, series, spec, name="ea", k=0.05):
     return (float(np.sqrt(var)) if pd_ok and var > 0 else float("nan")), pd_ok
 
 
-def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, seed=SEED):
+def re_names(p, s):
+    """Random-effect entries of series s present in parameter dict p (lt then mf)."""
+    return [k for k in (f"lt:{s['id']}", f"mf:{s['id']}") if k in p]
+
+
+def re_logdet(p, series, spec, h=1e-3):
+    """Laplace correction 0.5 * sum_i log det H_i for the per-series random effects (added 2026-12-12; sensitivity
+    only). H_i is the Gauss-Newton Hessian of series i's data term plus its random-effect prior with respect to that
+    series' own random effects (lt_i, mf_i). Each random effect enters only its own series, so the joint Hessian of
+    the random effects is block diagonal and these blocks give its log determinant. Derivatives of the log
+    prediction by central differences on single-series solves. Returns 0 when no random effect is on."""
+    total = 0.0
+    sig2 = np.exp(2 * p["log_sigma"])
+    for s in series:
+        names = re_names(p, s)
+        if not names:
+            continue
+        w = s["v"] * s["w"]
+        sd2 = sig2 + s["sd_dig"] ** 2
+        J = []
+        for n in names:
+            up, dn = dict(p), dict(p)
+            up[n] += h; dn[n] -= h
+            yu = np.log(np.clip(predict_series(up, s, spec), 0, None) + C_LOG)
+            yd = np.log(np.clip(predict_series(dn, s, spec), 0, None) + C_LOG)
+            J.append((yu - yd) / (2 * h))
+        J = np.array(J)
+        H = (J * (w / sd2)) @ J.T
+        for k, n in enumerate(names):
+            H[k, k] += 1.0 / (spec.time_re_sd if n.startswith("lt:") else spec.f0_re_sd) ** 2
+        sign, ld = np.linalg.slogdet(H)
+        if sign <= 0 or not np.isfinite(ld):
+            raise RuntimeError("random-effect Hessian block not positive definite")
+        total += 0.5 * ld
+    return float(total)
+
+
+def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, seed=SEED, laplace_re=False):
     """95 % profile interval of `name` with its own prior removed: re-optimised minimum + 1.92 (protocol sections
     7, D1). Bisection on each side from the prior-free minimiser, warm-started. Returns (lo, hi, minimiser,
-    cut_lo, cut_hi); a side cut at the bound returns the bound and cut_* = True."""
+    cut_lo, cut_hi); a side cut at the bound returns the bound and cut_* = True.
+    laplace_re=True (sensitivity, 2026-12-12): each profile value is the joint-MAP objective plus re_logdet at its
+    optimum, i.e. a Laplace-marginal profile over the random effects evaluated at the joint mode (the fixed effects
+    are still optimised jointly with the random effects; the minimiser reported is the joint-MAP one)."""
     pname = {"ea": "ea", "log_theta": "theta", "log_kclim": "kclim"}[name]
     sp0 = Spec(**{**spec.__dict__, "drop_prior": tuple(set(spec.drop_prior) | {pname})})
     if res_free is None:
         res_free = fit(series, sp0, n_starts=n_starts, seed=seed)
-    fmin, xhat = res_free["objective"], res_free["params"][name]
+    corr = (lambda q: re_logdet(q, series, sp0)) if laplace_re else (lambda q: 0.0)
+    fmin, xhat = res_free["objective"] + corr(res_free["params"]), res_free["params"][name]
     tol = tol if tol is not None else (0.5 if name == "ea" else 0.01)
     lo_b, hi_b = bounds_for(name)
 
@@ -425,7 +466,7 @@ def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, se
         spv = Spec(**{**sp0.__dict__, "fixed": {**sp0.fixed, name: v}})
         centre = {k: val for k, val in res_free["params"].items() if k != name}
         r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
-        return r["objective"] - fmin
+        return r["objective"] + corr(r["params"]) - fmin
 
     def side(edge):
         if prof(edge) <= 1.92:
