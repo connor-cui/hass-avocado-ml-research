@@ -1,0 +1,29 @@
+2785 unique records; 502 need a Europe PMC lookup (1981 cached)
+  23:50:56 batch 1/10
+  23:50:59 batch 2/10
+  23:51:01 batch 3/10
+  [retry 1/4: TimeoutError]
+  23:51:54 batch 4/10
+  23:52:12 batch 5/10
+  23:52:13 batch 6/10
+  23:52:31 batch 7/10
+  [retry 1/4: TimeoutError]
+  23:53:31 batch 8/10
+  23:53:32 batch 9/10
+  23:53:55 batch 10/10
+after batched lookup: 287 records need a full-text fetch or a single lookup
+  00:06:32 25/287 looked up
+  00:15:09 50/287 looked up
+  00:16:35 75/287 looked up
+  00:16:53 100/287 looked up
+  00:17:07 125/287 looked up
+  00:17:18 150/287 looked up
+  00:17:43 175/287 looked up
+  00:19:29 200/287 looked up
+  00:19:37 225/287 looked up
+  00:19:45 250/287 looked up
+  00:19:54 275/287 looked up
+  00:22:10 287/287 looked up
+lookups or full-text fetches that failed after retries (sent to the record screen): 52
+unique records: 2785 {'title_screen': 1692, 'exclude_no_design': 527, 'design_screen': 165, 'already_inventoried': 48, 'exclude_X1_programmatic': 57, 'exclude_R1_title': 296}
+already-inventoried papers found by the search: ['ADA21', 'BAR05', 'BAR12', 'BOD16', 'CAN09', 'CHH22', 'CHU20', 'CHY24', 'CHY25', 'CIG22', 'DON14', 'ELS16', 'GAM20', 'GAO18', 'GAO20', 'GAR24', 'GUO17', 'HU20', 'HU23', 'ITO21', 'KEV07', 'KIL13', 'KIL17', 'LI20', 'LIL17', 'LIS18', 'LIU16', 'MA16', 'MCQ20', 'MUR93', 'NIU25', 'SAL07', 'SHI18', 'THO99', 'VRE09', 'WAN14', 'WAN17', 'WAN19', 'WAN21A', 'WAN21B', 'WU26', 'XIE14', 'XU25', 'YIN18', 'YOK09S', 'ZHA18', 'ZHA18B', 'ZHO24']

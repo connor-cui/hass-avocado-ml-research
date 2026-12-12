@@ -1,0 +1,251 @@
+853 records need an abstract flag; batched Europe PMC first
+  00:23:06 abstract batch 1/29
+  00:23:19 abstract batch 2/29
+  00:23:36 abstract batch 3/29
+  00:23:59 abstract batch 4/29
+  [retry 1/3: TimeoutError]
+  00:24:49 abstract batch 5/29
+  00:25:07 abstract batch 6/29
+  00:25:33 abstract batch 7/29
+  00:26:03 abstract batch 8/29
+  [retry 1/3: TimeoutError]
+  00:26:44 abstract batch 9/29
+  00:26:58 abstract batch 10/29
+  00:27:20 abstract batch 11/29
+  00:27:42 abstract batch 12/29
+  [retry 1/3: TimeoutError]
+  00:28:26 abstract batch 13/29
+  [retry 1/3: TimeoutError]
+  00:29:12 abstract batch 14/29
+  00:29:19 abstract batch 15/29
+  00:29:31 abstract batch 16/29
+  00:29:48 abstract batch 17/29
+  [retry 1/3: TimeoutError]
+  00:30:36 abstract batch 18/29
+  00:31:01 abstract batch 19/29
+  00:31:23 abstract batch 20/29
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 3/3: TimeoutError]
+  00:33:08 abstract batch 21/29
+  00:33:32 abstract batch 22/29
+  [retry 1/3: TimeoutError]
+  00:34:07 abstract batch 23/29
+  00:34:17 abstract batch 24/29
+  00:34:26 abstract batch 25/29
+  00:34:45 abstract batch 26/29
+  00:35:09 abstract batch 27/29
+  [retry 1/3: TimeoutError]
+  00:36:05 abstract batch 28/29
+  00:36:25 abstract batch 29/29
+  00:36:25 25/2785 records
+  00:36:25 50/2785 records
+  00:36:25 75/2785 records
+  00:36:25 100/2785 records
+  00:36:25 125/2785 records
+  00:36:25 150/2785 records
+  00:36:25 175/2785 records
+  00:36:25 200/2785 records
+  00:36:25 225/2785 records
+  00:36:25 250/2785 records
+  00:36:25 275/2785 records
+  00:36:25 300/2785 records
+  00:36:25 325/2785 records
+  00:36:25 350/2785 records
+  00:36:25 375/2785 records
+  00:36:25 400/2785 records
+  00:36:25 425/2785 records
+  00:36:25 450/2785 records
+  00:36:25 475/2785 records
+  00:36:25 500/2785 records
+  00:36:25 525/2785 records
+  00:36:25 550/2785 records
+  00:36:25 575/2785 records
+  00:36:25 600/2785 records
+  00:36:25 625/2785 records
+  00:36:25 650/2785 records
+  00:36:25 675/2785 records
+  00:36:25 700/2785 records
+  00:36:25 725/2785 records
+  00:36:25 750/2785 records
+  00:36:25 775/2785 records
+  00:36:25 800/2785 records
+  00:36:25 825/2785 records
+  00:36:25 850/2785 records
+  00:36:25 875/2785 records
+  00:36:25 900/2785 records
+  00:36:26 925/2785 records
+  00:36:26 950/2785 records
+  00:36:26 975/2785 records
+  00:36:26 1000/2785 records
+  00:36:26 1025/2785 records
+  00:36:26 1050/2785 records
+  00:36:26 1075/2785 records
+  00:36:27 1100/2785 records
+  00:36:29 1125/2785 records
+  00:37:20 1150/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: HTTP 404]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  00:40:16 1175/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  00:42:33 1200/2785 records
+  00:43:57 1225/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 2/3: HTTP 503]
+  [retry 3/3: HTTP 503]
+  00:45:11 1250/2785 records
+  00:45:45 1275/2785 records
+  00:46:52 1300/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  00:49:03 1325/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  00:50:55 1350/2785 records
+  00:51:01 1375/2785 records
+  00:51:35 1400/2785 records
+  00:51:43 1425/2785 records
+  00:52:49 1450/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  00:55:34 1475/2785 records
+  [retry 1/3: TimeoutError]
+  00:56:24 1500/2785 records
+  [retry 1/3: HTTP 429]
+  00:56:29 1525/2785 records
+  00:56:31 1550/2785 records
+  00:56:31 1575/2785 records
+  [retry 1/3: HTTP 429]
+  00:56:36 1600/2785 records
+  00:57:12 1625/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  00:58:39 1650/2785 records
+  [retry 1/3: HTTP 404]
+  00:58:42 1675/2785 records
+  00:58:44 1700/2785 records
+  00:59:57 1725/2785 records
+  [retry 1/3: HTTP 503]
+  [retry 1/3: TimeoutError]
+  01:00:56 1750/2785 records
+  01:01:00 1775/2785 records
+  [retry 1/3: HTTP 404]
+  01:01:14 1800/2785 records
+  01:01:37 1825/2785 records
+  [retry 1/3: HTTP 404]
+  01:01:59 1850/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:04:43 1875/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 3/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 3/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:10:27 1900/2785 records
+  [retry 1/3: HTTP 404]
+  [retry 1/3: HTTP 502]
+  [retry 2/3: HTTP 503]
+  [retry 1/3: TimeoutError]
+  01:11:56 1925/2785 records
+  01:11:59 1950/2785 records
+  [retry 1/3: HTTP 404]
+  01:13:05 1975/2785 records
+  01:13:07 2000/2785 records
+  [retry 1/3: TimeoutError]
+  01:15:25 2025/2785 records
+  [retry 1/3: HTTP 404]
+  01:15:28 2050/2785 records
+  01:17:53 2075/2785 records
+  [retry 1/3: HTTP 404]
+  01:17:58 2100/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:20:38 2125/2785 records
+  01:20:41 2150/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 1/3: URLError]
+  [retry 1/3: HTTP 502]
+  [retry 2/3: TimeoutError]
+  [retry 3/3: TimeoutError]
+  [retry 1/3: HTTP 503]
+  [retry 2/3: HTTP 503]
+  [retry 1/3: TimeoutError]
+  01:26:29 2175/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:29:51 2200/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:31:52 2225/2785 records
+  [retry 1/3: HTTP 404]
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:35:04 2250/2785 records
+  01:35:18 2275/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 1/3: HTTP 503]
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:41:13 2300/2785 records
+  01:41:24 2325/2785 records
+  [retry 1/3: HTTP 404]
+  [retry 1/3: URLError]
+  01:42:14 2350/2785 records
+  [retry 1/3: TimeoutError]
+  01:44:45 2375/2785 records
+  01:44:47 2400/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  01:49:52 2425/2785 records
+  01:49:56 2450/2785 records
+  01:49:59 2475/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:54:19 2500/2785 records
+  01:54:26 2525/2785 records
+  01:54:31 2550/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  01:57:38 2575/2785 records
+  01:57:40 2600/2785 records
+  [retry 1/3: HTTP 404]
+  01:57:41 2625/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  02:03:25 2650/2785 records
+  [retry 1/3: TimeoutError]
+  02:04:28 2675/2785 records
+  [retry 1/3: HTTP 404]
+  02:04:33 2700/2785 records
+  [retry 1/3: TimeoutError]
+  02:05:28 2725/2785 records
+  [retry 1/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  [retry 1/3: TimeoutError]
+  [retry 2/3: TimeoutError]
+  02:10:08 2750/2785 records
+  [retry 1/3: HTTP 429]
+  02:10:15 2775/2785 records
+  [retry 1/3: HTTP 404]
+{'already_inventoried': 48, 'design_screen': 165, 'exclude_R1_title': 296, 'exclude_X1_programmatic': 57, 'exclude_no_design': 527, 'exclude_R3_closed': 890, 'exclude_R2_title': 441, 'design_screen_record': 361}
+abstract fetches failed after retry: 18

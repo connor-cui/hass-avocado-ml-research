@@ -5,3 +5,5 @@ S3a,OpenAlex API,Ailsa Craig ethylene,2026-12-11T19:49:28+00:00,1240
 S3b,OpenAlex API,Ailsa Craig tomato postharvest storage,2026-12-11T19:50:11+00:00,598
 S4a,Crossref REST (top 200 by relevance),Ailsa Craig tomato ethylene postharvest storage ripening,2026-12-11T19:50:30+00:00,200
 S4b,Crossref REST (top 200 by relevance),Ailsa Craig tomato fruit ethylene production detached,2026-12-11T19:50:30+00:00,200
+S6back,Europe PMC references / Crossref reference,seeds: 10.1093/jxb/erp026 10.1016/j.cub.2013.04.072 10.1038/s41598-017-06622-0 10.3389/fpls.2014.00632 10.1093/plphys/kiad050 10.1111/pbi.13804 10.1038/s41438-021-00563-6,2026-12-12T04:46:38+00:00,308
+S6fwd,Europe PMC citations,seeds: 10.1093/jxb/erp026 10.1016/j.cub.2013.04.072 10.1038/s41598-017-06622-0 10.3389/fpls.2014.00632 10.1093/plphys/kiad050 10.1111/pbi.13804 10.1038/s41438-021-00563-6,2026-12-12T04:46:38+00:00,539

@@ -42,12 +42,19 @@ def fetch(url: str) -> dict:
 
 
 PREFLAG: dict[str, str] = {}
+BATCHED: set[str] = set()
+FLAGFILE = os.path.join(OUTDIR, "record_screen_ac_flags.json")   # yes/no/no_abstract flags only, never text
 
 
 def batch_epmc_flags(dois: list[str]) -> None:
     """Batched Europe PMC 'core' lookups (25 DOIs per OR-query). The abstract is held in memory only; only the
     yes/no flag 'names Ailsa Craig' is kept. DOIs without an abstract in Europe PMC are left for the single path."""
+    import json
     import time
+    from common import save_json
+    if os.path.exists(FLAGFILE):
+        PREFLAG.update(json.load(open(FLAGFILE, encoding="utf-8")))
+    dois = [d for d in dois if d not in PREFLAG]
     for i in range(0, len(dois), 25):
         ch = dois[i:i + 25]
         js = fetch(f"{EPMC}/search?" + urllib.parse.urlencode(
@@ -58,6 +65,9 @@ def batch_epmc_flags(dois: list[str]) -> None:
             if d in ch and text:
                 PREFLAG[d] = "yes" if AC_RE.search(normalise(text)) else PREFLAG.get(d, "no")
             del text
+        if not js.get("_failed"):
+            BATCHED.update(ch)
+        save_json(FLAGFILE, PREFLAG)
         print(f"  {time.strftime('%H:%M:%S')} abstract batch {i // 25 + 1}/{(len(dois) + 24) // 25}", flush=True)
 
 
@@ -66,7 +76,7 @@ def abstract_names_ac(row: dict) -> str:
         return PREFLAG[row["doi"].lower()]
     q = f'DOI:"{row["doi"]}"' if row.get("doi") else (f"EXT_ID:{row['pmid']} AND SRC:MED" if row.get("pmid") else "")
     text, failed = "", False
-    if q:
+    if q and not (row.get("doi") and row["doi"].lower() in BATCHED):   # batch already asked Europe PMC
         js = fetch(f"{EPMC}/search?" + urllib.parse.urlencode({"query": q, "format": "json", "resultType": "core"}))
         failed |= bool(js.get("_failed"))
         text = " ".join(x.get("abstractText", "") or "" for x in js.get("resultList", {}).get("result", []))
@@ -78,6 +88,8 @@ def abstract_names_ac(row: dict) -> str:
         return "fetch_failed" if failed else "no_abstract"
     flag = "yes" if AC_RE.search(normalise(text)) else "no"
     del text                                                     # nothing is kept
+    if row.get("doi"):
+        PREFLAG[row["doi"].lower()] = flag
     return flag
 
 
@@ -95,6 +107,8 @@ def main() -> None:
     for i, r in enumerate(rows, 1):
         if i % 25 == 0:
             print(f"  {time.strftime('%H:%M:%S')} {i}/{len(rows)} records", flush=True)
+            from common import save_json
+            save_json(FLAGFILE, PREFLAG)
         route, title = r["route"], normalise(r.get("title") or "")
         if route != "title_screen":
             r["final_route"] = route
