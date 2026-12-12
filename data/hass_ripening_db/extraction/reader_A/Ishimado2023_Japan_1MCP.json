@@ -1,0 +1,11 @@
+{
+ "source_id": "Ishimado2023_Japan_1MCP",
+ "reader": "A",
+ "sections_read": [
+  "AGRIS record and abstract (summary only; read through a web fetch)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data (abstract only)",
+ "notes": "Only a conference summary exists: Ishimado H, Saito S, Yoshida M, Baba T 2023, ISSAAS International Scientific Congress, Alabang, Philippines, 8-10 Nov 2023, p.241 (AGRIS record https://agris.fao.org/search/en/records/688718b27fd4d06c32a88eee; no full text or PDF linked). Abstract as read through the fetch tool (garbled characters in the AGRIS text; values need checking): Mexican avocados shipped to Japan in CA reefers (about 5 C, 4-5% O2, 5% CO2), arriving about 30 d after harvest; 1-MCP 0.3 uL/L for 18 h at 20 C before the climacteric, then 20 C until ripe; 1-MCP delayed ripening by 'about 7 days' and increased stem-end rot. Cultivar not named (presumably Hass). No absolute days to ripe for the control or the 1-MCP arm, and no firmness data, so nothing was recorded."
+}

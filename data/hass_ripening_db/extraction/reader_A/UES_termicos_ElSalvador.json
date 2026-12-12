@@ -1,0 +1,8 @@
+{
+ "source_id": "UES_termicos_ElSalvador",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "repositorio.ues.edu.sv serves an Anubis 'Making sure you're not a bot!' check (the existing local file UES_termicos/src.pdf is that 7 kB HTML page; reader A's own attempts returned the same page). Not bypassed. Probable item: Aleman de Dominguez KY. 2025. 'Evaluacion de tratamientos termicos en el proceso de maduracion de aguacate (Persea americana)', tesina, Facultad de Ciencias Agronomicas, Universidad de El Salvador. Candidate URLs from web search (which one is the avocado tesina is not confirmed): https://repositorio.ues.edu.sv/bitstreams/ebf18485-bf56-4583-b598-686e04b14c3a/download ; https://repositorio.ues.edu.sv/bitstreams/8e7200b2-8508-45fa-8836-6cba2b6ee1a8/download ; https://repositorio.ues.edu.sv/bitstreams/08635913-46e0-4ad7-b804-d66f646c71de/download (the others are a plantain heat-treatment tesina 2023 and a loroco thesis 2024). Source is marked 'exposed' (a search snippet stated 40 C for 10 min preserved quality to day 6)."
+}

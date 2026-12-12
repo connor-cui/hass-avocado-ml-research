@@ -117,3 +117,4 @@
 - [w2b3] 2026-12-11 | AV03005_harvesttemp | status: not obtained: needs manual download | rows 0/0 | local file is HTML; report URL 404 to curl; try https://horticulture.com.au/Information-Hub/Our-Projects/Historical-Reports/AV03005 manually
 - [w2b2] 2026-12-11 | Liu1999_carbohydrateII | status: not obtained: needs manual download | ripening_times rows: 0 | firmness rows: 0 | ASHS serves JS shell/403 to bots: https://journals.ashs.org/downloadpdf/journals/jashs/124/6/article-p676.pdf (doi 10.21273/JASHS.124.6.676)
 - [w2b2] 2026-12-11 | Undurraga2007_WAC6 | status: not obtained: full text not located | ripening_times rows: 0 | firmness rows: 0 | WAC VI paper not found online; related Canessa thesis (Undurraga advisor) noted, not extracted
+- [w2b4] 2026-12-11 | Lallu2004_waterloss | status: included | rows 5/8 | Table 3 days to ripen at 20 C (control 12.3 d), no storage; firmness Table 2 with days derived from phase durations

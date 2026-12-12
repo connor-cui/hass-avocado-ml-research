@@ -144,3 +144,7 @@
 - [w2b1] ArancibiaGuerra2025_maturitySync: not obtained: needs manual download (ScienceDirect 403; repositorio.uchile.cl/handle/2250/213494 PDF behind 'Verificando acceso' robot challenge; not bypassed).
 - [w2b1] Hutchinson2024_1MCPdose: not obtained: needs manual download (doi 10.1504/IJPTI.2024.144950 -> inderscience.com Incapsula bot check; not bypassed).
 - [w2b1] wave2_batch1 done: 18/18 JSON saved (11 included, 3 no usable data, 4 not obtained).
+- [w2b3] UL2022_MeJA_SA_ultralow: included (firmness only); 35 points (Figs 3.6/4.3 digitised, MeJA and SA dips + controls, 31 d at 2 C then 25 C, days 0-8; unit inconsistency densimeter vs N); no ripe-day. PDF via ULSpace REST API.
+- [w2b3] Ishimado2023_Japan_1MCP: no usable data: conference abstract only (ISSAAS 2023 p.241, AGRIS record); cultivar not named; reports only a ~7 d 1-MCP delay at 20 C after ~30 d CA transit, with no absolute days.
+- [w2b2] Undurraga2007_WAC6: not obtained: needs manual download (WAC VI proceedings PDF not found on avocadosource; probed wac6/es/Extenso/4b-100..200; related Canessa thesis noted, not substituted).
+- [w2b2] UES_termicos_ElSalvador: not obtained: needs manual download (repositorio.ues.edu.sv Anubis bot check, not bypassed; candidate bitstream URLs recorded in JSON).
