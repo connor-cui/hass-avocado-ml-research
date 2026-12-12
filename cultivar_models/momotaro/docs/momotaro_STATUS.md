@@ -52,6 +52,12 @@ Synthetic dry run only (made-up data with true Ea 70 kJ/mol on the development d
   -6 bias) or per-lot ripeness offset (8/12). tau too small is the costly error; provisional tau 0.2 (deviations
   log). Ranked diagnosis rewritten (report section 8). Next: deep research on lag/ripeness random effects, tau from
   literature, sampler; then a double independent critique.
+- Deep research 12-11 done: `reports/Momotaro random effect fixes.md` (notes in
+  `research_notes/Momotaro random effect fixes/`). tau raised to 0.3 (band 0.2/0.5; deviations log). Built a
+  per-series maturity (logit-f0) random effect (`Spec.f0_re_sd`, off by default, tests pass). Running: structure study
+  `evaluation/eval_time_re.py struct` (80 fits, resumable; selection rule logged before it ran). Still to do from the
+  report: Laplace-marginal profile, bootstrap-calibrated profile cut-off at Ea 59/90, tempered sampler with 4+
+  ensembles, double independent critique; check from the A3 source's methods whether its three series are one split lot.
 - Candidate methods not in the frozen protocol: `momotaro/sampler.py` (ensemble MCMC). Anything adopted for the
   real run must be logged as a deviation or labelled sensitivity before the gate opens.
 
