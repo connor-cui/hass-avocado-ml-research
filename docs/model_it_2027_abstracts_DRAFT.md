@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 295, H 296, E 292, D 296; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 293, D 293; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -58,7 +58,7 @@ novelty claims are kept.
 
 **Title:** Cross-species model transfer for fruit ripening: an avocado ethylene model beats all four competitors at cold-start tomato forecasting in a locked, one-shot multi-laboratory test
 
-**Keywords:** Solanum lycopersicum, 'Ailsa Craig', Persea americana, climacteric, external validation, mechanistic modelling, leave-one-laboratory-out
+**Keywords:** Solanum lycopersicum, 'Ailsa Craig', climacteric, external validation, postharvest physiology, digitised literature data
 
 **Preference:** Oral
 
@@ -67,19 +67,20 @@ novelty claims are kept.
 Forecasting the ethylene burst of harvested fruit guides storage and ripening, yet fruit ethylene models are normally
 validated within one laboratory and cultivar; the one cross-species reuse we found, apple to avocado, was checked on
 the same fruit batch. We asked whether an avocado model can forecast tomato ethylene in unseen laboratories: to our
-knowledge, the first such cross-species test. The core of a published 'Hass' avocado model, in which fruit switch on ethylene, was carried to tomato (Solanum lycopersicum 'Ailsa Craig'), keeping the avocado
-temperature settings and refitting three shared parameters. Nine ethylene curves from four laboratories at 20
-and 25 °C were digitised from papers. After development with each laboratory held out in turn, we locked the model,
-its competitors and a log-ethylene shape score with a cryptographic hash and tested them once on two laboratory groups
+knowledge, the first such cross-species test. The core of a published 'Hass' avocado (Persea americana) model, in
+which fruit switch on ethylene, was carried to tomato (Solanum lycopersicum 'Ailsa Craig'), keeping the avocado
+temperature settings and refitting three shared parameters. Nine ethylene curves from four laboratories at 20 and 25
+°C were digitised from papers. After development with each laboratory held out in turn, we locked the model, its
+competitors and a log-ethylene shape score with a cryptographic hash and tested them once on two laboratory groups
 never used for fitting, predicting each curve from ripeness at harvest alone. The avocado model was unremarkable in
 development (0.58, against 0.53 for the best competitor), yet in the locked test it beat all four competitors in both
-groups. Its error was about half and two-thirds lower than the strongest development competitor (0.49 and 0.29
-against 0.96 and 0.86) and 41 to 59 % lower than the best average-curve method. Post hoc, its lead over the strongest
+groups. Its error was about half and two-thirds lower than the strongest development competitor (0.49 and 0.29 against
+0.96 and 0.86) and 41 to 59 % lower than the best average-curve method. Post hoc, its lead over the strongest
 development competitor held in all 28,561 combinations of assumed test temperatures (19 to 25 °C) and in at least 98.5
 % of simulated re-digitisations, and a decomposition credits the gain to ethylene burst size. Two test groups give a
 strong direction, not proof. The result is consistent with the switch-like structure of ripening carrying from avocado
-to tomato, which would let an existing model forecast a new crop after refitting three parameters; a second locked
-test is in preparation.
+to tomato, which would let an existing model forecast a new crop after refitting three shared rates and setting each
+batch's ripeness at harvest.
 
 ### H (final). Hass
 
@@ -91,76 +92,77 @@ test is in preparation.
 
 **Abstract:**
 
-Avocado packers must know how temperature and storage shift ripening, yet models are rarely tested beyond
-their calibration data. We asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with
-Arrhenius temperature rates extends beyond its 5 to 20 °C calibration. We tested it unchanged on independent
-experiments from 1964 to 2025, scoring each once under hash-locked rules; later comparisons are post hoc. On the 1964
-series the model was five times more accurate than ignoring temperature (log-ratio error 0.077 against 0.387), with 45
-% lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
-27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
-0.451), although it won at only four of six temperatures (frozen verdict: fail); post hoc, it beat a fitted Arrhenius
-rule at five of six. Overall it beat ignoring temperature in two of four data sets. Under cold storage the model failed.
-After 10 days at 15 instead of 6 °C it predicted 65 to 79 % shorter shelf life against 9 to 31 % observed (frozen
-verdict: inconclusive). After 2 to 5 weeks at 4 to 10 °C, assuming no storage effect was more accurate on matched
-groups (0.100 against 0.277; frozen verdict: adequate), and across a provisional 13-source database the model did no
-better (0.373 against 0.407). A post hoc audit, still under review, found the model got the storage effect backwards
-at 0 to 2 °C, too weak at 4 to 7 °C and too strong from 8 °C, pointing to a missing temperature-specific process,
-plausibly chilling-triggered ripening. For packers, the temperature response can inform ripening rooms; shelf life after cold storage needs this process.
+Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond their
+calibration data. We asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius
+temperature rates extends beyond its 5 to 20 °C calibration. We tested it unchanged on independent experiments from
+1964 to 2025, scoring each once under hash-locked rules. On the 1964 series the model was five times more accurate
+than ignoring temperature (log-ratio error in days to ripeness 0.077 against 0.387), with 45 % lower error
+than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to 27 °C, 7 °C
+beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against 0.451),
+although it won at only four of six temperatures (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at
+five of six. Overall it beat ignoring temperature in two of four data sets. Under cold storage the model failed. After
+10 days at 15 instead of 6 °C it predicted 65 to 79 % shorter shelf life against 9 to 31 % observed (frozen verdict:
+inconclusive). After 2 to 5 weeks at 4 to 10 °C, assuming no storage effect was more accurate on matched groups (0.100
+against 0.277; frozen verdict: adequate), and across a provisional 13-source database the model did no better (0.373
+against 0.407). A provisional post hoc audit found the model got the storage effect backwards at 0 to 2 °C, too weak
+at 4 to 7 °C and too strong from 8 °C, pointing to a missing temperature-specific process, plausibly chilling-
+triggered ripening. For packers, the temperature response can inform ripening-room schedules between 9 and 27 °C;
+shelf life after cold storage needs this process.
 
 ### E (final). Hass hybrid machine learning
 
 **Title:** Hybrid scientific machine learning for avocado ripening digital twins: 100,000-fold faster Bayesian inference, black-box accuracy and the cross-study transfer frontier
 
-**Keywords:** Persea americana, 'Hass', neural posterior estimation, simulation-based inference, Markov chain Monte Carlo, fruit firmness, ethylene
+**Keywords:** Persea americana, 'Hass', neural posterior estimation, uncertainty quantification, Markov chain Monte Carlo, fruit firmness, ethylene
 
 **Preference:** Poster (or oral in the computational session)
 
 **Abstract:**
 
 Digital twins of fruit ripening need mechanistic models that run in real time and match machine learning on accuracy,
-but calibrating these models is slow and their fixed equations can trail black-box methods. We asked whether neural
-networks placed inside a published mechanistic 'Hass' avocado (Persea americana) ripening model deliver both, and
-whether the gains survive a new study, judging each hybrid against criteria fixed before training. An amortised neural
-posterior estimator, our second design after a Gaussian version failed, returns the full uncertainty distribution of
-the model's ethylene parameters for one storage barrel of fruit. It met its criterion: calibrated on 1,000 held-out
-simulations, within 0.25 of exact Markov chain Monte Carlo sampling on the two barrels checked, and about 100,000
-times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's firmness
-equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a Gaussian-
-process black box (78.8 Hz) and 14 % lower than the original mechanism (93.9 Hz), with the mechanism left intact.
-Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact posterior by about 1.3 on the
-log scale of the ethylene diffusion parameter (limit 0.3) on both series with an adequate reference, and its forecasts
-from the first four readings were worse than published parameters in four of four series. The neural firmness term
-failed on an unseen ethylene treatment (226.7 Hz). An identifiability check showed that the diffusion parameter cannot
-be pinned down from a single barrel. Hybrid machine learning therefore delivers real-time inference and black-box
-accuracy within a study, which suits monitoring fruit from a known supply chain, and transfer across studies is the
-problem ripening digital twins must now solve.
+but calibration is slow and their fixed equations can trail black-box methods. We asked whether neural networks placed
+inside a published mechanistic 'Hass' avocado (Persea americana) ripening model deliver both, and whether the gains
+survive a new study, judging each hybrid against criteria fixed before training. An amortised neural posterior
+estimator, our second design after a Gaussian version failed, returns the full uncertainty distribution of the model's
+ethylene parameters for one of the original study's 10 experimental barrels of fruit. It met its criterion: calibrated
+on 1,000 held-out simulations, within 0.25 of exact Markov chain Monte Carlo sampling on the two barrels checked, and
+about 100,000 times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's
+firmness equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a
+Gaussian- process black box (78.8 Hz) and 14 % lower than the original mechanism (93.9 Hz), with the mechanism left
+intact. Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact posterior by about 1.3
+on the log scale of the ethylene diffusion parameter (limit 0.3) on both series with an adequate reference, and its
+forecasts from the first four readings were worse than published parameters in four of four series. The neural
+firmness term failed on an unseen ethylene treatment (226.7 Hz). An identifiability check showed the diffusion
+parameter cannot be fixed from one barrel. Hybrids therefore deliver real-time inference and black-box accuracy within
+a study, which could suit monitoring fruit grown and stored like the calibration batch, and transfer across studies is
+the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
 
 **Title:** Hidden uncertainty in ripening temperature kinetics: a profile-likelihood identifiability stress test shows batch timing can make tomato activation energy estimates five times less precise
 
-**Keywords:** Solanum lycopersicum, 'Momotaro', ethylene, Arrhenius, experimental design, parameter estimation, random effects
+**Keywords:** Solanum lycopersicum, 'Momotaro', ethylene, Arrhenius, experimental design, model calibration, random effects
 
 **Preference:** Poster
 
 **Abstract:**
 
-Ripening models use the activation energy to set how much faster fruit ripen when warmer, which drives shelf-life
-predictions along the cold chain. We found no published tomato value for ethylene production, so values are borrowed
-or fitted without checking that data can pin them down. We asked whether published tomato curves can identify this
-parameter, presenting, to our knowledge, the first profile-likelihood identifiability analysis of a fruit ethylene
-model. Using the sampling plan of eight published tomato curves (Solanum lycopersicum 'Momotaro'; 154 measurements at
-15, 20 and 25 °C), we simulated data sets from a ripening model with known activation energies (35, 59 and 90 kJ
-mol-1) and recovered them. Ideally, estimates were close to the truth (median ratios 1.02, 0.99 and 0.93), but
-curvature-based error bars were up to 2.2 times narrower than profile intervals. The two cooler temperatures carried
-the information: dropping 15 °C erased 78 % of the precision and dropping 20 °C, 56 %. At the assumed settings, above
-about 85 kJ mol-1 the model allows no ethylene burst at 15 °C, so high values are underestimated. A 10 % spread in
-batch timing made the estimate more than five times less precise (standard deviation 3.5 to 19.0 kJ mol-1) and cut
-interval coverage from 11 of 12 in a matched control to 4 of 12. A batch timing term cut the standard deviation
-3.7-fold (to 5.2 kJ mol-1) and restored coverage to 11 of 12 when batches differed in speed, though not when they
-differed by a delay (7 of 12; bias -6 kJ mol-1). Temperature effects from sparse literature data are far less certain
-than single fits suggest; reliable values for cold-chain planning need several cool temperatures, batch timing terms
-and profile intervals. No real Momotaro data were fitted.
+Ripening models use the activation energy to set how much faster fruit ripen when warmer, yet we found no published
+tomato value for ethylene production; values are borrowed or fitted without checking that data can pin them down. We
+asked whether published tomato curves can identify this parameter, presenting, to our knowledge, the first profile-
+likelihood identifiability analysis of a fruit ethylene model. Using the sampling plan of eight published tomato
+curves (Solanum lycopersicum 'Momotaro'; 154 measurements at 15, 20 and 25 °C), we simulated data sets from a ripening
+model with known activation energies (35, 59 and 90 kJ mol-1) and recovered them. With ideal data, estimates were
+close to the truth (median ratios 1.02, 0.99 and 0.93), but curvature-based error bars were up to 2.2 times narrower
+than profile intervals. The two cooler temperatures carried the information: dropping 15 °C erased 78 % of the
+precision and dropping 20 °C, 56 %. At the assumed settings, above about 85 kJ mol-1 the model allows no ethylene
+burst at 15 °C, so high values are underestimated. A 10 % spread in batch timing made the estimate more than five
+times less precise (standard deviation 3.5 to 19.0 kJ mol-1) and cut interval coverage from 11 of 12 in a matched
+control to 4 of 12. A batch timing term cut the standard deviation 3.7-fold (to 5.2 kJ mol-1) and restored coverage to
+11 of 12 when batches differed in speed, though not when they differed by a delay (7 of 12; bias -6 kJ mol-1).
+Temperature effects from sparse literature data are far less certain than single fits suggest; reliable values for
+ripening and handling plans need several cool temperatures, batch timing terms and profile intervals. No real Momotaro
+data were fitted.
 
 ---
 
