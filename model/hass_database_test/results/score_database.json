@@ -1,0 +1,1459 @@
+{
+ "protocol": "protocol_database_test.json",
+ "analysis_csv": "D:\\Connor's_Drive\\Codex_Editing\\data\\hass_ripening_db\\merged\\ripening_times_analysis.csv",
+ "analysis_sha256": "032973937a0548644574c93596d8826d49c17678efb7d7a36b98f8808e7a5e25",
+ "excluded": {
+  "pooled over lots": 55,
+  "family:pct_ripe": 3,
+  "not single constant storage": 10,
+  "not air storage": 74,
+  "family:fixed_day_or_bound": 25
+ },
+ "n_condition_rows": 186,
+ "T": {
+  "blocks": [
+   {
+    "source": "Donadon2009_UNESP_thesis",
+    "seen": "exposed",
+    "lot": "Donadon2009_UNESP_thesis__ExpI_24Sep2005",
+    "fam": "shelf_life",
+    "n": 3,
+    "conditions": [
+     "none_0_22",
+     "none_0_10",
+     "none_0_15"
+    ],
+    "fit_coef": [
+     0.0,
+     0.0
+    ],
+    "err": {
+     "M0 FACTOR": 0.2460285459977296,
+     "BLIND": 0.14531699275703636,
+     "FIT-LOSO": 0.14531699275703636,
+     "Q10-2": 0.15079052493182163
+    },
+    "signed_M0": -0.2460285459977296,
+    "inside90": [
+     false,
+     false,
+     true
+    ],
+    "share_draws_undefined": 0.09624999999999995
+   }
+  ],
+  "summary": {
+   "M0 FACTOR": {
+    "mean": 0.2460285459977296,
+    "n_sources": 1
+   },
+   "BLIND": {
+    "mean": 0.14531699275703636,
+    "n_sources": 1
+   },
+   "FIT-LOSO": {
+    "mean": 0.14531699275703636,
+    "n_sources": 1
+   },
+   "Q10-2": {
+    "mean": 0.15079052493182163,
+    "n_sources": 1
+   },
+   "M0_inside90": {
+    "share": 0.3333333333333333,
+    "n": 3
+   },
+   "M0_signed_mean": -0.2460285459977296,
+   "blocks_total": 1,
+   "blocks_model_undefined": 0
+  },
+  "H_vs_BLIND": {
+   "n_sources": 1,
+   "n_blocks": 1,
+   "mean_a": 0.2460285459977296,
+   "mean_b": 0.14531699275703636,
+   "diff": 0.10071155324069325,
+   "ci95": [
+    0.10071155324069325,
+    0.10071155324069325
+   ],
+   "sources_a_better": 0,
+   "verdict": "M0 FACTOR LOSES to BLIND"
+  },
+  "H_vs_FIT": {
+   "n_sources": 1,
+   "n_blocks": 1,
+   "mean_a": 0.2460285459977296,
+   "mean_b": 0.14531699275703636,
+   "diff": 0.10071155324069325,
+   "ci95": [
+    0.10071155324069325,
+    0.10071155324069325
+   ],
+   "sources_a_better": 0,
+   "verdict": "M0 FACTOR LOSES to FIT-LOSO"
+  },
+  "FIT_vs_BLIND": {
+   "n_sources": 1,
+   "n_blocks": 1,
+   "mean_a": 0.14531699275703636,
+   "mean_b": 0.14531699275703636,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sources_a_better": 0,
+   "verdict": "NO DIFFERENCE"
+  },
+  "M0_vs_Q10": {
+   "n_sources": 1,
+   "n_blocks": 1,
+   "mean_a": 0.2460285459977296,
+   "mean_b": 0.15079052493182163,
+   "diff": 0.09523802106590798,
+   "ci95": [
+    0.09523802106590798,
+    0.09523802106590798
+   ],
+   "sources_a_better": 0,
+   "verdict": "M0 FACTOR LOSES to Q10-2"
+  },
+  "unseen_only": {
+   "summary": {
+    "M0 FACTOR": {
+     "mean": null,
+     "n_sources": 0
+    },
+    "BLIND": {
+     "mean": null,
+     "n_sources": 0
+    },
+    "FIT-LOSO": {
+     "mean": null,
+     "n_sources": 0
+    },
+    "Q10-2": {
+     "mean": null,
+     "n_sources": 0
+    },
+    "M0_inside90": {
+     "share": null,
+     "n": 0
+    },
+    "M0_signed_mean": null,
+    "blocks_total": 0,
+    "blocks_model_undefined": 0
+   },
+   "H_vs_BLIND": {
+    "n_sources": 0
+   },
+   "H_vs_FIT": {
+    "n_sources": 0
+   }
+  },
+  "eating_ripe_only": {
+   "H_vs_BLIND": {
+    "n_sources": 0
+   },
+   "H_vs_FIT": {
+    "n_sources": 0
+   }
+  }
+ },
+ "S": {
+  "blocks": [
+   {
+    "source": "Arpaia1993_CAS77",
+    "seen": "seen",
+    "lot": "Arpaia1993_CAS77__S2_18Mar",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "5_21_20",
+     "5_42_20",
+     "none_0_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.1441741182464285
+    ],
+    "err": {
+     "M0 FACTOR": 0.34156927746665394,
+     "BLIND": 0.4187982565710064,
+     "FIT-LOSO": 0.4244831188113707,
+     "Q10-2": 0.4187982565710064
+    },
+    "signed_M0": 0.210104199852571,
+    "inside90": [
+     false,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.01375000000000004
+   },
+   {
+    "source": "Arpaia1993_CAS77",
+    "seen": "seen",
+    "lot": "Arpaia1993_CAS77__S2_15Jul",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "5_21_20",
+     "5_42_20",
+     "none_0_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.1441741182464285
+    ],
+    "err": {
+     "M0 FACTOR": 0.25778071084070536,
+     "BLIND": 0.3350096899450578,
+     "FIT-LOSO": 0.3973582642701498,
+     "Q10-2": 0.3350096899450578
+    },
+    "signed_M0": 0.2372290543937919,
+    "inside90": [
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.01375000000000004
+   },
+   {
+    "source": "Arpaia1993_CAS77",
+    "seen": "seen",
+    "lot": "Arpaia1993_CAS77__S2_17Sep",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "5_21_20",
+     "5_42_20",
+     "none_0_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.1441741182464285
+    ],
+    "err": {
+     "M0 FACTOR": 0.04206808905659817,
+     "BLIND": 0.07032178009550842,
+     "FIT-LOSO": 0.6784645867377309,
+     "Q10-2": 0.07032178009550842
+    },
+    "signed_M0": -0.008716378026035162,
+    "inside90": [
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.01375000000000004
+   },
+   {
+    "source": "Arpaia1993_CAS77",
+    "seen": "seen",
+    "lot": "Arpaia1993_CAS77__S2_5May",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "5_21_20",
+     "5_42_20",
+     "none_0_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.1441741182464285
+    ],
+    "err": {
+     "M0 FACTOR": 0.1747155814949235,
+     "BLIND": 0.2519445605992759,
+     "FIT-LOSO": 0.4754957842787762,
+     "Q10-2": 0.2519445605992759
+    },
+    "signed_M0": 0.15909153438516546,
+    "inside90": [
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.01375000000000004
+   },
+   {
+    "source": "Chaplin1984_UNSW_PhD",
+    "seen": "unseen",
+    "lot": "Chaplin1984_UNSW_PhD__late_Mareeba",
+    "fam": "climacteric_peak",
+    "n": 10,
+    "conditions": [
+     "10_14_20",
+     "7_14_20",
+     "7_28_20",
+     "7_42_20",
+     "4_14_20",
+     "4_28_20",
+     "4_42_20",
+     "1_14_20",
+     "1_28_20",
+     "1_42_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.13775134962012384
+    ],
+    "err": {
+     "M0 FACTOR": 0.37503971365005395,
+     "BLIND": 0.37327013649051755,
+     "FIT-LOSO": 0.4012096552734069,
+     "Q10-2": 0.37327013649051755
+    },
+    "signed_M0": -0.19230457231934633,
+    "inside90": [
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.015000000000000013
+   },
+   {
+    "source": "Chaplin1984_UNSW_PhD",
+    "seen": "unseen",
+    "lot": "Chaplin1984_UNSW_PhD__early_CoffsHarbour",
+    "fam": "climacteric_peak",
+    "n": 8,
+    "conditions": [
+     "10_28_20",
+     "10_42_20",
+     "7_28_20",
+     "4_28_20",
+     "1_28_20",
+     "7_42_20",
+     "4_42_20",
+     "1_42_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.13775134962012384
+    ],
+    "err": {
+     "M0 FACTOR": 0.9272528403895227,
+     "BLIND": 0.41486469343514365,
+     "FIT-LOSO": 0.354638495028778,
+     "Q10-2": 0.41486469343514365
+    },
+    "signed_M0": -0.9272528403895227,
+    "inside90": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.015000000000000013
+   },
+   {
+    "source": "Chaplin1984_UNSW_PhD",
+    "seen": "unseen",
+    "lot": "Chaplin1984_UNSW_PhD__mid_CoffsHarbour",
+    "fam": "climacteric_peak",
+    "n": 13,
+    "conditions": [
+     "10_14_20",
+     "10_28_20",
+     "10_42_20",
+     "7_14_20",
+     "7_28_20",
+     "7_42_20",
+     "4_14_20",
+     "4_28_20",
+     "4_42_20",
+     "1_14_20",
+     "1_28_20",
+     "1_42_20",
+     "none_0_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.13775134962012384
+    ],
+    "err": {
+     "M0 FACTOR": 0.8492887157183395,
+     "BLIND": 0.6859888964761314,
+     "FIT-LOSO": 0.44246242053282064,
+     "Q10-2": 0.6859888964761314
+    },
+    "signed_M0": -0.5655846278442775,
+    "inside90": [
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.015000000000000013
+   },
+   {
+    "source": "Chirinos2022_coldAOX",
+    "seen": "unseen",
+    "lot": "Chirinos2022_coldAOX__LaMolina",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "7_10_20",
+     "7_20_20",
+     "7_30_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12826651809686937
+    ],
+    "err": {
+     "M0 FACTOR": 0.09673120867467973,
+     "BLIND": 0.27964845021749185,
+     "FIT-LOSO": 0.12271368441801563,
+     "Q10-2": 0.27964845021749185
+    },
+    "signed_M0": 0.09673120867467973,
+    "inside90": [
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.008750000000000036
+   },
+   {
+    "source": "Donadon2009_UNESP_thesis",
+    "seen": "exposed",
+    "lot": "Donadon2009_UNESP_thesis__ExpI_24Sep2005",
+    "fam": "shelf_life",
+    "n": 10,
+    "conditions": [
+     "none_0_22",
+     "5_14_22",
+     "5_21_22",
+     "10_7_22",
+     "15_7_22",
+     "5_7_22",
+     "10_14_22",
+     "10_21_22",
+     "15_14_22",
+     "15_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12334593355368449
+    ],
+    "err": {
+     "M0 FACTOR": 0.5142949691565698,
+     "BLIND": 0.6775618586049099,
+     "FIT-LOSO": 0.3938087265733591,
+     "Q10-2": 0.6775618586049099
+    },
+    "signed_M0": -0.3660268002417954,
+    "inside90": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Donadon2009_UNESP_thesis",
+    "seen": "exposed",
+    "lot": "Donadon2009_UNESP_thesis__ExpII_12Aug2006",
+    "fam": "shelf_life",
+    "n": 7,
+    "conditions": [
+     "4_15_22",
+     "1_15_22",
+     "1_30_22",
+     "1_45_22",
+     "4_30_22",
+     "4_45_22",
+     "none_0_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12334593355368449
+    ],
+    "err": {
+     "M0 FACTOR": 0.8127968886323925,
+     "BLIND": 0.7594538022716993,
+     "FIT-LOSO": 0.6931345643326627,
+     "Q10-2": 0.7594538022716993
+    },
+    "signed_M0": -0.7435638505967983,
+    "inside90": [
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.011249999999999982
+   },
+   {
+    "source": "Fuentealba2016_heterogeneityStress",
+    "seen": "unseen",
+    "lot": "Fuentealba2016_heterogeneityStress__Exp2_midseason",
+    "fam": "eating_ripe",
+    "n": 2,
+    "conditions": [
+     "none_0_20",
+     "5_30_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12806197450307286
+    ],
+    "err": {
+     "M0 FACTOR": 0.5382850131493208,
+     "BLIND": 0.6191056889275286,
+     "FIT-LOSO": 0.06004549044693319,
+     "Q10-2": 0.6191056889275286
+    },
+    "signed_M0": 0.5382850131493208,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.008750000000000036
+   },
+   {
+    "source": "Lemmer2005_ripeprotocols",
+    "seen": "seen",
+    "lot": "Lemmer2005_ripeprotocols__Trial1_early_c18",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "6_21_20",
+     "7_21_20",
+     "8_21_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12783008537045248
+    ],
+    "err": {
+     "M0 FACTOR": 0.09062740965632547,
+     "BLIND": 0.04406578708376226,
+     "FIT-LOSO": 0.04427436134643322,
+     "Q10-2": 0.04406578708376226
+    },
+    "signed_M0": -0.0659584378775051,
+    "inside90": [
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.006249999999999978
+   },
+   {
+    "source": "Lemmer2010_coldchainbreaks",
+    "seen": "seen",
+    "lot": "Lemmer2010_coldchainbreaks__MC70pct",
+    "fam": "eating_ripe",
+    "n": 5,
+    "conditions": [
+     "6_30_20",
+     "8_30_20",
+     "5_30_20",
+     "4_30_20",
+     "7_30_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12815535664922154
+    ],
+    "err": {
+     "M0 FACTOR": 0.42988833012341326,
+     "BLIND": 0.07937717092008398,
+     "FIT-LOSO": 0.04851248239652328,
+     "Q10-2": 0.07937717092008398
+    },
+    "signed_M0": -0.4267251029455254,
+    "inside90": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.008750000000000036
+   },
+   {
+    "source": "Lemmer2010_coldchainbreaks",
+    "seen": "seen",
+    "lot": "Lemmer2010_coldchainbreaks__MC65pct",
+    "fam": "eating_ripe",
+    "n": 5,
+    "conditions": [
+     "8_30_20",
+     "7_30_20",
+     "4_30_20",
+     "5_30_20",
+     "6_30_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12815535664922154
+    ],
+    "err": {
+     "M0 FACTOR": 0.41516667520508843,
+     "BLIND": 0.10044687505768465,
+     "FIT-LOSO": 0.03967939941752063,
+     "Q10-2": 0.10044687505768465
+    },
+    "signed_M0": -0.4056553988079248,
+    "inside90": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.008750000000000036
+   },
+   {
+    "source": "Lemmer2010_coldchainbreaks",
+    "seen": "seen",
+    "lot": "Lemmer2010_coldchainbreaks__MC75pct",
+    "fam": "eating_ripe",
+    "n": 5,
+    "conditions": [
+     "5_30_20",
+     "7_30_20",
+     "8_30_20",
+     "6_30_20",
+     "4_30_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12815535664922154
+    ],
+    "err": {
+     "M0 FACTOR": 0.4420308805418941,
+     "BLIND": 0.06516280857462897,
+     "FIT-LOSO": 0.05770806286086052,
+     "Q10-2": 0.06516280857462897
+    },
+    "signed_M0": -0.4409394652909805,
+    "inside90": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.008750000000000036
+   },
+   {
+    "source": "MenaChacon2025_DMstorage",
+    "seen": "seen",
+    "lot": "MenaChacon2025_DMstorage__DMhigh_25Nov2021",
+    "fam": "eating_ripe",
+    "n": 2,
+    "conditions": [
+     "5_7_20",
+     "5_14_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12783814779177644
+    ],
+    "err": {
+     "M0 FACTOR": 0.23698376463301463,
+     "BLIND": 0.2529002279196202,
+     "FIT-LOSO": 0.09470859082330713,
+     "Q10-2": 0.2529002279196202
+    },
+    "signed_M0": 0.23698376463301463,
+    "inside90": [
+     false,
+     false
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "MenaChacon2025_DMstorage",
+    "seen": "seen",
+    "lot": "MenaChacon2025_DMstorage__DMlow_7Oct2021",
+    "fam": "eating_ripe",
+    "n": 2,
+    "conditions": [
+     "5_7_20",
+     "5_14_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12783814779177644
+    ],
+    "err": {
+     "M0 FACTOR": 0.021342431503516446,
+     "BLIND": 0.03725889479012201,
+     "FIT-LOSO": 0.12093274230619105,
+     "Q10-2": 0.03725889479012201
+    },
+    "signed_M0": 0.021342431503516446,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Quezada2005_UChile_CA",
+    "seen": "seen",
+    "lot": "Quezada2005_UChile_CA__Pomaire_28Oct2003",
+    "fam": "eating_ripe",
+    "n": 6,
+    "conditions": [
+     "4_20_20",
+     "4_30_20",
+     "4_45_20",
+     "6_20_20",
+     "6_30_20",
+     "6_45_20"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.13038522439810593
+    ],
+    "err": {
+     "M0 FACTOR": 0.13218439029652496,
+     "BLIND": 0.33399761704090514,
+     "FIT-LOSO": 0.3542493739750981,
+     "Q10-2": 0.33399761704090514
+    },
+    "signed_M0": 0.12182891616302831,
+    "inside90": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.012499999999999956
+   },
+   {
+    "source": "Villanueva1990_LaSalle",
+    "seen": "unseen",
+    "lot": "Villanueva1990_LaSalle__Tacambaro_265kg",
+    "fam": "eating_ripe",
+    "n": 2,
+    "conditions": [
+     "none_0_21",
+     "4_21_21"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12807582079382696
+    ],
+    "err": {
+     "M0 FACTOR": 0.3262179977514661,
+     "BLIND": 0.3465735902799728,
+     "FIT-LOSO": 0.09704368885001602,
+     "Q10-2": 0.3465735902799728
+    },
+    "signed_M0": 0.3262179977514661,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Woolf2003_LTconditioning",
+    "seen": "seen",
+    "lot": "Woolf2003_LTconditioning__Nov1998",
+    "fam": "eating_ripe",
+    "n": 2,
+    "conditions": [
+     "none_0_15",
+     "0_21_15"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12805155893943088
+    ],
+    "err": {
+     "M0 FACTOR": 0.3199340645162265,
+     "BLIND": 0.21989492532461963,
+     "FIT-LOSO": 0.11624041689138642,
+     "Q10-2": 0.21989492532461963
+    },
+    "signed_M0": -0.3199340645162265,
+    "inside90": [
+     false,
+     false
+    ],
+    "share_draws_undefined": 0.02749999999999997
+   },
+   {
+    "source": "CamposGutierrez2020_UNALM",
+    "seen": "unseen",
+    "lot": "CamposGutierrez2020_UNALM__H1_May2017",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "7_22_19.5",
+     "7_37_19.5",
+     "7_57_19.5"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12619042701325037
+    ],
+    "err": {
+     "M0 FACTOR": 0.4637223715205729,
+     "BLIND": 0.5166000153909529,
+     "FIT-LOSO": 0.22940030830063887,
+     "Q10-2": 0.5166000153909529
+    },
+    "signed_M0": -0.3159402343761451,
+    "inside90": [
+     true,
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.016249999999999987
+   },
+   {
+    "source": "CamposGutierrez2020_UNALM",
+    "seen": "unseen",
+    "lot": "CamposGutierrez2020_UNALM__H2_Jun2017",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "7_22_19.5",
+     "7_37_19.5",
+     "7_57_19.5"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12619042701325037
+    ],
+    "err": {
+     "M0 FACTOR": 0.4013051782912335,
+     "BLIND": 0.9853689797894365,
+     "FIT-LOSO": 0.37314378476838556,
+     "Q10-2": 0.9853689797894365
+    },
+    "signed_M0": 0.15282873002233846,
+    "inside90": [
+     true,
+     false,
+     true
+    ],
+    "share_draws_undefined": 0.016249999999999987
+   },
+   {
+    "source": "CamposGutierrez2020_UNALM",
+    "seen": "unseen",
+    "lot": "CamposGutierrez2020_UNALM__H3_Jul2017",
+    "fam": "eating_ripe",
+    "n": 3,
+    "conditions": [
+     "7_22_19.5",
+     "7_37_19.5",
+     "7_57_19.5"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.12619042701325037
+    ],
+    "err": {
+     "M0 FACTOR": 0.3797613829880229,
+     "BLIND": 0.9334794853348004,
+     "FIT-LOSO": 0.35159998946517496,
+     "Q10-2": 0.9334794853348004
+    },
+    "signed_M0": 0.10093923556770228,
+    "inside90": [
+     true,
+     false,
+     true
+    ],
+    "share_draws_undefined": 0.016249999999999987
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__LockyerValley_E",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.9558019105065224,
+     "BLIND": 1.1067757353118242,
+     "FIT-LOSO": 0.6673719363371396,
+     "Q10-2": 1.1067757353118242
+    },
+    "signed_M0": 0.9558019105065224,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__LockyerValley_M",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.6212853583620908,
+     "BLIND": 0.7722591831673924,
+     "FIT-LOSO": 0.33285538419270805,
+     "Q10-2": 0.7722591831673924
+    },
+    "signed_M0": 0.6212853583620908,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__LockyerValley_L",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.7671317910941428,
+     "BLIND": 0.9181056158994444,
+     "FIT-LOSO": 0.47870181692476005,
+     "Q10-2": 0.9181056158994444
+    },
+    "signed_M0": 0.7671317910941428,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Childers_E",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.5266280622196282,
+     "BLIND": 0.6776018870249298,
+     "FIT-LOSO": 0.23819808805024545,
+     "Q10-2": 0.6776018870249298
+    },
+    "signed_M0": 0.5266280622196282,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Childers_M",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.9387886753131076,
+     "BLIND": 1.0897625001184092,
+     "FIT-LOSO": 0.6503587011437248,
+     "Q10-2": 1.0897625001184092
+    },
+    "signed_M0": 0.9387886753131076,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Childers_L",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.5201433608576284,
+     "BLIND": 0.67111718566293,
+     "FIT-LOSO": 0.23171338668824565,
+     "Q10-2": 0.67111718566293
+    },
+    "signed_M0": 0.5201433608576284,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__SunshineCoast_E",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.3400654114007774,
+     "BLIND": 0.49103923620607903,
+     "FIT-LOSO": 0.05163543723139469,
+     "Q10-2": 0.49103923620607903
+    },
+    "signed_M0": 0.3400654114007774,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__SunshineCoast_M",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 1.2827172950304315,
+     "BLIND": 1.433691119835733,
+     "FIT-LOSO": 0.9942873208610487,
+     "Q10-2": 1.433691119835733
+    },
+    "signed_M0": 1.2827172950304315,
+    "inside90": [
+     false,
+     false
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__SunshineCoast_L",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.7469849148830576,
+     "BLIND": 0.8979587396883593,
+     "FIT-LOSO": 0.458554940713675,
+     "Q10-2": 0.8979587396883593
+    },
+    "signed_M0": 0.7469849148830576,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Maleny_E",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.160759805155676,
+     "BLIND": 0.31173362996097764,
+     "FIT-LOSO": 0.1276701690137067,
+     "Q10-2": 0.31173362996097764
+    },
+    "signed_M0": 0.160759805155676,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Maleny_M",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 1.1349851885835132,
+     "BLIND": 1.285959013388815,
+     "FIT-LOSO": 0.8465552144141305,
+     "Q10-2": 1.285959013388815
+    },
+    "signed_M0": 1.1349851885835132,
+    "inside90": [
+     false,
+     false
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Maleny_L",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 1.1415212293671897,
+     "BLIND": 1.2924950541724913,
+     "FIT-LOSO": 0.8530912551978069,
+     "Q10-2": 1.2924950541724913
+    },
+    "signed_M0": 1.1415212293671897,
+    "inside90": [
+     false,
+     false
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Toowoomba_E",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.79990635741589,
+     "BLIND": 0.9508801822211916,
+     "FIT-LOSO": 0.5114763832465073,
+     "Q10-2": 0.9508801822211916
+    },
+    "signed_M0": 0.79990635741589,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Toowoomba_M",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 1.0551941536712808,
+     "BLIND": 1.2061679784765824,
+     "FIT-LOSO": 0.766764179501898,
+     "Q10-2": 1.2061679784765824
+    },
+    "signed_M0": 1.0551941536712808,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   },
+   {
+    "source": "Vuthapanich1995_WAC3_location",
+    "seen": "seen",
+    "lot": "Vuthapanich1995_WAC3_location__Toowoomba_L",
+    "fam": "climacteric_peak",
+    "n": 2,
+    "conditions": [
+     "none_0_22",
+     "7_21_22"
+    ],
+    "fit_coef": [
+     0.0,
+     -0.10304181567813625
+    ],
+    "err": {
+     "M0 FACTOR": 0.7566711585138228,
+     "BLIND": 0.9076449833191245,
+     "FIT-LOSO": 0.4682411843444401,
+     "Q10-2": 0.9076449833191245
+    },
+    "signed_M0": 0.7566711585138228,
+    "inside90": [
+     true,
+     true
+    ],
+    "share_draws_undefined": 0.0050000000000000044
+   }
+  ],
+  "summary": {
+   "M0 FACTOR": {
+    "mean": 0.3727010410274135,
+    "n_sources": 13
+   },
+   "BLIND": {
+    "mean": 0.40730444968642926,
+    "n_sources": 13
+   },
+   "FIT-LOSO": {
+    "mean": 0.24751997376991908,
+    "n_sources": 13
+   },
+   "Q10-2": {
+    "mean": 0.40730444968642926,
+    "n_sources": 13
+   },
+   "M0_inside90": {
+    "share": 0.8529411764705882,
+    "n": 136
+   },
+   "M0_signed_mean": 0.2413569732957703,
+   "blocks_total": 38,
+   "blocks_model_undefined": 0
+  },
+  "H_vs_BLIND": {
+   "n_sources": 13,
+   "n_blocks": 38,
+   "mean_a": 0.3727010410274135,
+   "mean_b": 0.40730444968642926,
+   "diff": -0.0346034086590158,
+   "ci95": [
+    -0.13164859055444939,
+    0.06608786433277059
+   ],
+   "sources_a_better": 9,
+   "verdict": "NO DIFFERENCE"
+  },
+  "H_vs_FIT": {
+   "n_sources": 13,
+   "n_blocks": 38,
+   "mean_a": 0.3727010410274135,
+   "mean_b": 0.24751997376991908,
+   "diff": 0.12518106725749442,
+   "ci95": [
+    0.00718471256234469,
+    0.23803409243933127
+   ],
+   "sources_a_better": 3,
+   "verdict": "M0 FACTOR LOSES to FIT-LOSO"
+  },
+  "FIT_vs_BLIND": {
+   "n_sources": 13,
+   "n_blocks": 38,
+   "mean_a": 0.24751997376991908,
+   "mean_b": 0.40730444968642926,
+   "diff": -0.15978447591651018,
+   "ci95": [
+    -0.28028979681787175,
+    -0.0454548115844247
+   ],
+   "sources_a_better": 10,
+   "verdict": "FIT-LOSO BEATS BLIND"
+  },
+  "unseen_only": {
+   "summary": {
+    "M0 FACTOR": {
+     "mean": 0.4186715240856097,
+     "n_sources": 5
+    },
+    "BLIND": {
+     "mean": 0.5097036930127975,
+     "n_sources": 5
+    },
+    "FIT-LOSO": {
+     "mean": 0.19945754963427328,
+     "n_sources": 5
+    },
+    "Q10-2": {
+     "mean": 0.5097036930127975,
+     "n_sources": 5
+    },
+    "M0_inside90": {
+     "share": 0.8723404255319149,
+     "n": 47
+    },
+    "M0_signed_mean": -0.08734223219597605,
+    "blocks_total": 9,
+    "blocks_model_undefined": 0
+   },
+   "H_vs_BLIND": {
+    "n_sources": 5,
+    "n_blocks": 9,
+    "mean_a": 0.41867152408560965,
+    "mean_b": 0.5097036930127975,
+    "diff": -0.09103216892718781,
+    "ci95": [
+     -0.2704601798543552,
+     0.09483694185696094
+    ],
+    "sources_a_better": 4,
+    "verdict": "NO DIFFERENCE"
+   },
+   "H_vs_FIT": {
+    "n_sources": 5,
+    "n_blocks": 9,
+    "mean_a": 0.41867152408560965,
+    "mean_b": 0.19945754963427328,
+    "diff": 0.2192139744513364,
+    "ci95": [
+     0.07230879825550082,
+     0.3698714169006686
+    ],
+    "sources_a_better": 1,
+    "verdict": "M0 FACTOR LOSES to FIT-LOSO"
+   }
+  },
+  "eating_ripe_only": {
+   "H_vs_BLIND": {
+    "n_sources": 10,
+    "n_blocks": 18,
+    "mean_a": 0.2681134869717604,
+    "mean_b": 0.31508626370543924,
+    "diff": -0.04697277673367882,
+    "ci95": [
+     -0.16019803569878982,
+     0.06993700394352695
+    ],
+    "sources_a_better": 7,
+    "verdict": "NO DIFFERENCE"
+   },
+   "H_vs_FIT": {
+    "n_sources": 10,
+    "n_blocks": 18,
+    "mean_a": 0.2681134869717604,
+    "mean_b": 0.1763019463420173,
+    "diff": 0.09181154062974313,
+    "ci95": [
+     -0.048478592923872826,
+     0.23448866114881345
+    ],
+    "sources_a_better": 3,
+    "verdict": "NO DIFFERENCE"
+   }
+  }
+ }
+}

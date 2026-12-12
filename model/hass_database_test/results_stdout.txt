@@ -1,0 +1,132 @@
+T {
+ "summary": {
+  "M0 FACTOR": {
+   "mean": 0.2460285459977296,
+   "n_sources": 1
+  },
+  "BLIND": {
+   "mean": 0.14531699275703636,
+   "n_sources": 1
+  },
+  "FIT-LOSO": {
+   "mean": 0.14531699275703636,
+   "n_sources": 1
+  },
+  "Q10-2": {
+   "mean": 0.15079052493182163,
+   "n_sources": 1
+  },
+  "M0_inside90": {
+   "share": 0.3333333333333333,
+   "n": 3
+  },
+  "M0_signed_mean": -0.2460285459977296,
+  "blocks_total": 1,
+  "blocks_model_undefined": 0
+ },
+ "H_vs_BLIND": {
+  "n_sources": 1,
+  "n_blocks": 1,
+  "mean_a": 0.2460285459977296,
+  "mean_b": 0.14531699275703636,
+  "diff": 0.10071155324069325,
+  "ci95": [
+   0.10071155324069325,
+   0.10071155324069325
+  ],
+  "sources_a_better": 0,
+  "verdict": "M0 FACTOR LOSES to BLIND"
+ },
+ "H_vs_FIT": {
+  "n_sources": 1,
+  "n_blocks": 1,
+  "mean_a": 0.2460285459977296,
+  "mean_b": 0.14531699275703636,
+  "diff": 0.10071155324069325,
+  "ci95": [
+   0.10071155324069325,
+   0.10071155324069325
+  ],
+  "sources_a_better": 0,
+  "verdict": "M0 FACTOR LOSES to FIT-LOSO"
+ },
+ "FIT_vs_BLIND": {
+  "n_sources": 1,
+  "n_blocks": 1,
+  "mean_a": 0.14531699275703636,
+  "mean_b": 0.14531699275703636,
+  "diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "sources_a_better": 0,
+  "verdict": "NO DIFFERENCE"
+ }
+}
+S {
+ "summary": {
+  "M0 FACTOR": {
+   "mean": 0.3727010410274135,
+   "n_sources": 13
+  },
+  "BLIND": {
+   "mean": 0.40730444968642926,
+   "n_sources": 13
+  },
+  "FIT-LOSO": {
+   "mean": 0.24751997376991908,
+   "n_sources": 13
+  },
+  "Q10-2": {
+   "mean": 0.40730444968642926,
+   "n_sources": 13
+  },
+  "M0_inside90": {
+   "share": 0.8529411764705882,
+   "n": 136
+  },
+  "M0_signed_mean": 0.2413569732957703,
+  "blocks_total": 38,
+  "blocks_model_undefined": 0
+ },
+ "H_vs_BLIND": {
+  "n_sources": 13,
+  "n_blocks": 38,
+  "mean_a": 0.3727010410274135,
+  "mean_b": 0.40730444968642926,
+  "diff": -0.0346034086590158,
+  "ci95": [
+   -0.13164859055444939,
+   0.06608786433277059
+  ],
+  "sources_a_better": 9,
+  "verdict": "NO DIFFERENCE"
+ },
+ "H_vs_FIT": {
+  "n_sources": 13,
+  "n_blocks": 38,
+  "mean_a": 0.3727010410274135,
+  "mean_b": 0.24751997376991908,
+  "diff": 0.12518106725749442,
+  "ci95": [
+   0.00718471256234469,
+   0.23803409243933127
+  ],
+  "sources_a_better": 3,
+  "verdict": "M0 FACTOR LOSES to FIT-LOSO"
+ },
+ "FIT_vs_BLIND": {
+  "n_sources": 13,
+  "n_blocks": 38,
+  "mean_a": 0.24751997376991908,
+  "mean_b": 0.40730444968642926,
+  "diff": -0.15978447591651018,
+  "ci95": [
+   -0.28028979681787175,
+   -0.0454548115844247
+  ],
+  "sources_a_better": 10,
+  "verdict": "FIT-LOSO BEATS BLIND"
+ }
+}
