@@ -74,6 +74,11 @@ CRIT = re.compile(r"ethylene|C2H4|detach|after harvest|stored|storage|harvested|
                   r"headspace|incubat|°C|ºC|1-MCP|ailsa|alisa|vine|ventilat|scrub|KOH|flow", re.I)
 
 
+FOCUS = False
+CRIT_F = re.compile(r"control|untreated|mock|wild[\s\-]type|\bWT\b|\bdays?\b|interval|every|daily|sampled|"
+                    r"measured|\bnl\b|µl|μl|\bh-1|per hour|g-1|kg", re.I)
+
+
 def compact(pmcid: str) -> None:
     """Short design view: title, PI, first affiliation, licence, and up to 12 Methods sentences that name an
     ethylene assay, harvest/detachment, storage, enclosure or temperature (outcome sentences dropped unseen)."""
@@ -86,22 +91,34 @@ def compact(pmcid: str) -> None:
         print(f"## {pmcid}: NO FULL TEXT")
         return
     txt = normalise(txt)
-    front = (re.search(r"<front>(.*?)</front>", txt, re.S) or re.search(r"(.*)", "")).group(1)
-    body = (re.search(r"<body>(.*?)</body>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+    front = (re.search(r"<front\b[^>]*>(.*?)</front>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+    body = (re.search(r"<body\b[^>]*>(.*?)</body>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+    back = re.sub(r"<ref-list\b.*?</ref-list>", " ", (re.search(r"<back\b[^>]*>(.*?)</back>", txt, re.S) or re.search(r"(.*)", "")).group(1), flags=re.S)
     del txt
     title = strip((re.search(r"<article-title>(.*?)</article-title>", front, re.S) or re.search(r"(.*)", "")).group(1))
-    contribs = re.findall(r'<contrib[^>]*contrib-type="author"[^>]*>.*?</contrib>', front, re.S)
+    contribs = re.findall(r'<contrib\b[^>]*contrib-type="author"[^>]*>.*?</contrib>', front, re.S)
     def nm(c):
         sn = re.search(r"<surname>(.*?)</surname>", c, re.S)
         gn = re.search(r"<given-names[^>]*>(.*?)</given-names>", c, re.S)
         return (strip(gn.group(1)) + " " if gn else "") + (strip(sn.group(1)) if sn else "")
     corr = [nm(c) for c in contribs if 'corresp="yes"' in c or 'ref-type="corresp"' in c]
-    affs = [strip(a) for a in re.findall(r"<aff[^>]*>(.*?)</aff>", front, re.S)]
+    affs = [strip(a) for a in re.findall(r"<aff\b[^>]*>(.*?)</aff>", front, re.S)]
     lic = re.search(r'<license[^>]*xlink:href="([^"]+)"', front) or re.search(r"(creativecommons\.org/[a-z/.\-0-9]+)", front)
     print(f"## {pmcid} | {title[:110]}")
     print(f"   last={nm(contribs[-1]) if contribs else ''} | corr={'; '.join(corr)} | lic={lic.group(1) if lic else 'none'}")
     print(f"   aff1={(affs[0] if affs else '')[:150]}")
     secs = [(h, sx) for h, sx in top_sections(body) if METHODS_HEAD.search(h) and not BAD_HEAD.search(h)]
+    if not secs:
+        # fallback: Methods-titled <sec> at any depth in body or back matter (only the matched heading is printed)
+        for m in re.finditer(r"<sec\b[^>]*>\s*(?:<label>.*?</label>\s*)?<title>(.*?)</title>", body + back, re.S):
+            h = strip(m.group(1))
+            if re.match(r"\s*(?:\d+\.?\s*)?(?:materials?\s+and\s+methods|methods|online methods|experimental procedures|"
+                        r"star\W*methods|materials? and experimental)", h, re.I) and not BAD_HEAD.search(h):
+                rest = (body + back)[m.start():]
+                secs = [x for x in top_sections(rest)[:1]]
+                if secs:
+                    secs = [(h + " [nested/back fallback]", secs[0][1])]
+                    break
     if not secs:
         print("   NO METHODS HEADING")
         return
@@ -115,7 +132,7 @@ def compact(pmcid: str) -> None:
                 if OUTCOME.search(s_):
                     dropped += 1
                     drop_eth += bool(re.search(r"ethylene|C2H4", s_, re.I))
-                elif CRIT.search(s_):
+                elif CRIT.search(s_) or (FOCUS and CRIT_F.search(s_)):
                     kept.append(s_[:230])
     print(f"   [Methods: '{secs[0][0][:40]}'; {len(kept)} design sentences, {dropped} dropped unseen, of which {drop_eth} name ethylene; "
           f"kept ethylene sentences: {sum(bool(re.search(r'ethylene|C2H4', k, re.I)) for k in kept)}]")
@@ -131,6 +148,9 @@ def main(ids: list[str]) -> None:
     if ids and ids[0].startswith("--compact"):
         if "=" in ids[0]:
             LIMIT = int(ids[0].split("=")[1])
+        global FOCUS
+        if len(ids) > 1 and ids[1] == "--focus":
+            FOCUS, ids = True, ids[:1] + ids[2:]
         for pmcid in ids[1:]:
             compact(pmcid)
         return
@@ -144,8 +164,8 @@ def main(ids: list[str]) -> None:
             print(pmcid, "FULL TEXT NOT AVAILABLE")
             continue
         txt = normalise(txt)
-        front = (re.search(r"<front>(.*?)</front>", txt, re.S) or re.search(r"(.*)", "")).group(1)
-        body = (re.search(r"<body>(.*?)</body>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+        front = (re.search(r"<front\b[^>]*>(.*?)</front>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+        body = (re.search(r"<body\b[^>]*>(.*?)</body>", txt, re.S) or re.search(r"(.*)", "")).group(1)
         del txt
         title = strip((re.search(r"<article-title>(.*?)</article-title>", front, re.S) or re.search(r"(.*)", "")).group(1))
         journal = strip((re.search(r"<journal-title>(.*?)</journal-title>", front, re.S) or re.search(r"(.*)", "")).group(1))

@@ -58,11 +58,56 @@ UNCLEAR_SHORT = [
 RECHECK = ["PMC8374504", "PMC9788949", "PMC12536594", "PMC12785153", "PMC6370854"]
 
 
+NOTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "design_screen_notes.tsv")
+
+
 def expand() -> None:
+    """Short rows from the lists above plus design_screen_notes.tsv (pmcid, doi, X1, X2, X3, X5, reason);
+    later rows for the same PMCID override earlier ones; full FACTS rows override short rows."""
+    short = {}
+    for items in (INELIGIBLE_SHORT, UNCLEAR_SHORT):
+        for it in items:
+            short[it[0]] = it
+    if os.path.exists(NOTES):
+        for row in csv.reader(open(NOTES, encoding="utf-8"), delimiter="	"):
+            if row and not row[0].startswith("#"):
+                short[row[0]] = tuple(row[:7])
+    full = {f["key"] for f in FACTS}
+    scr = {r["pmcid"]: r for r in csv.DictReader(open(os.path.join(OUTDIR, "screening.csv"), encoding="utf-8"))
+           if r.get("pmcid")}
+    for pmcid, doi, x1, x2, x3, x5, why in short.values():
+        # the DOI, year, title and journal always come from screening.csv (typed DOIs are only placeholders)
+        meta = scr.get(pmcid, {})
+        doi = meta.get("doi") or ("" if doi.startswith("PMC") else doi)
+        if pmcid in full:
+            continue
+        FACTS.append({"key": pmcid, "pmcid": pmcid, "doi": doi, "year": meta.get("year", ""),
+                      "title": meta.get("title", ""), "journal": meta.get("journal", ""),
+                      "screened_from": "Methods (script-extracted, compact)",
+                      "X1": x1, "X2": x2, "X3": x3, "X5": x5, "X6": "pass", "reason": why})
+
+
+def _old_expand() -> None:
     for group, items in (("ineligible", INELIGIBLE_SHORT), ("unclear", UNCLEAR_SHORT)):
         for pmcid, doi, x1, x2, x3, x5, why in items:
             FACTS.append({"key": pmcid, "pmcid": pmcid, "doi": doi, "screened_from": "Methods (script-extracted, compact)",
                           "X1": x1, "X2": x2, "X3": x3, "X5": x5, "X6": "pass", "reason": why})
+
+
+FULL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "design_facts_candidates.tsv")
+
+
+def add_full_facts() -> None:
+    """Design facts for eligible/unclear papers (design_facts_candidates.tsv, header = COLS names); non-empty
+    fields override the short rows. Bibliographic fields (DOI, title, year) are never typed here."""
+    if not os.path.exists(FULL):
+        return
+    by = {f["key"]: f for f in FACTS}
+    for row in csv.DictReader((l for l in open(FULL, encoding="utf-8") if not l.startswith("#")), delimiter=chr(9)):
+        f = by.get(row["key"])
+        if f is None:
+            raise SystemExit(f"design_facts_candidates.tsv: unknown key {row['key']}")
+        f.update({k: v for k, v in row.items() if v and k not in ("doi", "title", "year", "journal")})
 
 
 def verdict(f: dict) -> str:
@@ -74,6 +119,7 @@ def verdict(f: dict) -> str:
 
 def main() -> None:
     expand()
+    add_full_facts()
     rows = []
     for f in FACTS:
         r = {c: f.get(c, "") for c in COLS}

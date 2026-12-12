@@ -41,7 +41,29 @@ def fetch(url: str) -> dict:
         return {"_failed": True}
 
 
+PREFLAG: dict[str, str] = {}
+
+
+def batch_epmc_flags(dois: list[str]) -> None:
+    """Batched Europe PMC 'core' lookups (25 DOIs per OR-query). The abstract is held in memory only; only the
+    yes/no flag 'names Ailsa Craig' is kept. DOIs without an abstract in Europe PMC are left for the single path."""
+    import time
+    for i in range(0, len(dois), 25):
+        ch = dois[i:i + 25]
+        js = fetch(f"{EPMC}/search?" + urllib.parse.urlencode(
+            {"query": " OR ".join(f'DOI:"{d}"' for d in ch), "format": "json", "resultType": "core",
+             "pageSize": 100}))
+        for x in js.get("resultList", {}).get("result", []):
+            d, text = (x.get("doi") or "").lower(), x.get("abstractText") or ""
+            if d in ch and text:
+                PREFLAG[d] = "yes" if AC_RE.search(normalise(text)) else PREFLAG.get(d, "no")
+            del text
+        print(f"  {time.strftime('%H:%M:%S')} abstract batch {i // 25 + 1}/{(len(dois) + 24) // 25}", flush=True)
+
+
 def abstract_names_ac(row: dict) -> str:
+    if row.get("doi") and row["doi"].lower() in PREFLAG:
+        return PREFLAG[row["doi"].lower()]
     q = f'DOI:"{row["doi"]}"' if row.get("doi") else (f"EXT_ID:{row['pmid']} AND SRC:MED" if row.get("pmid") else "")
     text, failed = "", False
     if q:
@@ -61,6 +83,12 @@ def abstract_names_ac(row: dict) -> str:
 
 def main() -> None:
     rows = list(csv.DictReader(open(PATH, encoding="utf-8")))
+    need = sorted({r["doi"].lower() for r in rows if r["route"] == "title_screen" and r.get("doi")
+                   and not ({s.split(":")[0] for s in r["sources"].split(";")} & {"S1", "S2"})
+                   and (FRUIT.search(normalise(r.get("title") or "")) or TOMATO.search(r.get("title") or ""))
+                   and not AC_RE.search(normalise(r.get("title") or ""))})
+    print(f"{len(need)} records need an abstract flag; batched Europe PMC first", flush=True)
+    batch_epmc_flags(need)
     fields = list(rows[0].keys()) + [c for c in ("final_route", "screen_reason") if c not in rows[0]]
     counts: dict[str, int] = {}
     import time

@@ -1,0 +1,152 @@
+# pmcid	doi	X1	X2	X3	X5	reason (design facts only; read from script-extracted Methods, 2026-12-11/12)
+PMC194401	10.1186/1471-2229-3-4	fail	unclear	unclear	fail	gene-expression study; fruit harvested at stages; no ethylene assay in Methods
+PMC2440563	10.1111/j.1365-313x.2008.03481.x	unclear	fail	unclear	fail	ethylene measured on leaves and seedlings; detached fruit used for pathogen inoculation
+PMC2651456	10.1093/jxb/ern322	unclear	unclear	unclear	fail	fruit treatments (Ethrel, wounding, cold, heat, hypoxia) for gene expression; no ethylene production assay in Methods
+PMC2755025	10.1093/jxb/erp236	fail	fail	unclear	fail	grafting study; detached-leaf ethylene only
+PMC3172872	PMC3172872	fail	fail	unclear	fail	cell-culture study; no fruit ethylene
+PMC2837265	10.1093/jxb/erq017	unclear	fail	unclear	fail	banana fruit ethylene; tomato only rin complementation lines (no wild-type Ailsa Craig ethylene series in Methods)
+PMC3095317	10.1186/1471-2229-10-229	fail	fail	unclear	fail	apple fruit study
+PMC3444275	10.1093/jxb/ers213	fail	unclear	unclear	fail	fruit development study; no ethylene assay in Methods
+PMC3266637	10.1186/1471-2164-13-7	unclear	unclear	unclear	fail	MG fruit ethylene/1-MCP/control groups for RNA only; no ethylene production assay
+PMC3292969	10.1186/1471-2229-12-19	unclear	fail	unclear	fail	cultivar Rutgers, not Ailsa Craig
+PMC3337791	10.1186/1746-4811-8-11	fail	fail	unclear	fail	xylem sap methods; no fruit ethylene
+PMC3733148	PMC3733148	fail	fail	unclear	fail	leaf/stomata study; no fruit ethylene assay
+PMC3840736	10.1186/1471-2164-14-781	fail	fail	unclear	fail	watermelon study
+PMC3759434	10.1371/journal.pone.0073034	fail	fail	unclear	fail	pathogen-inoculated fruit at stages; no ethylene assay in Methods
+PMC4203122	10.1093/jxb/eru324	fail	unclear	unclear	fail	mutant expression study; no ethylene assay in Methods
+PMC3903769	10.1186/1471-2229-14-36	fail	fail	unclear	fail	whole-plant ethylene in sealed cylinders; no fruit series
+PMC4269173	10.1186/s13059-014-0548-2	fail	unclear	unclear	fail	proteome; fruit harvested at stages; no ethylene assay
+PMC4339607	10.1093/jxb/eru516	unclear	fail	unclear	fail	wounding/VOC study; no ethylene production series in Methods
+PMC4507763	PMC4507763	fail	fail	unclear	fail	Arabidopsis WRKY33 study; tomato plants only
+PMC4524616	10.1371/journal.pone.0133849	fail	fail	unclear	fail	seedling stress study
+PMC5156437	10.1371/journal.pone.0168287	unclear	fail	unclear	fail	VIGS fruit RNA study; no ethylene assay in Methods
+PMC4720780	10.3389/fpls.2016.00010	fail	unclear	unclear	fail	promoter/expression study; no ethylene assay
+PMC5043491	10.1111/pbi.12563	unclear	unclear	unclear	unclear	no Methods heading in the main text (Methods not read); fruit/strawberry ripening study
+PMC4879331	10.3389/fpls.2016.00709	fail	fail	unclear	fail	whole-plant/branch ethylene after Botrytis inoculation; no fruit series
+PMC4993810	10.3389/fpls.2016.01273	fail	fail	unclear	fail	mycorrhiza/root study
+PMC5083918	10.3390/genes7100079	fail	fail	unclear	fail	gene-family expression in vegetative tissues
+PMC5311036	PMC5311036	fail	unclear	unclear	fail	transporter study; no ethylene assay
+PMC5462977	10.3389/fpls.2017.00911	fail	fail	unclear	fail	rootstock cooling study
+PMC5545584	10.3389/fpls.2017.01302	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC5712882	PMC5712882	fail	fail	unclear	fail	rhizosphere/plant study
+PMC5454968	10.3390/ijms18051056	fail	fail	unclear	fail	gene-family expression in seedlings
+PMC5787826	10.1111/pbi.12781	unclear	unclear	unclear	unclear	no Methods heading in the main text (Methods not read); GABA engineering
+PMC5997326	10.1371/journal.pone.0199083	fail	unclear	unclear	fail	VIGS fruit metabolomics; no ethylene assay
+PMC5797587	PMC5797587	fail	fail	unclear	fail	seedling study
+PMC7196940	PMC7196940	fail	fail	unclear	fail	leaf/mitochondria study
+PMC6370854	10.1038/s41438-019-0122-x	fail	unclear	unclear	fail	red-ripe fruit RNA only; no ethylene assay in Methods
+PMC6405687	10.3389/fpls.2019.00223	unclear	fail	unclear	fail	fungal infection of fruit; no ethylene assay
+PMC6581714	10.3389/fpls.2019.00770	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC6965163	10.3389/fpls.2019.01651	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC6963220	10.3390/plants8120601	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC7342040	PMC7342040	fail	fail	unclear	fail	biostimulant root study
+PMC7344320	10.3389/fpls.2020.00975	unclear	fail	unclear	fail	fruit treatments in cv. Ohio8245 lines; Ailsa Craig only leaves
+PMC7644509	10.3389/fpls.2020.577313	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC7500313	10.3389/fpls.2020.577980	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC7570426	PMC7570426	fail	fail	unclear	fail	drought leaf study
+PMC8374504	10.1016/j.isci.2021.102926	unclear	unclear	unclear	fail	softening study; no ethylene sentence in Methods (none dropped)
+PMC8006553	10.1093/jxb/eraa601	pass	unclear	unclear	unclear	MG/RR fruit ethylene from harvest through 3 days post-inoculation; whether the control is mock-inoculated/wounded not settled; UC Davis (Blanco-Ulate) lab already in project
+PMC8258254	10.3389/fgene.2021.671300	unclear	fail	unclear	fail	apple fruit series; tomato line is a nor mutant in Ailsa Craig background
+PMC7973378	10.3389/fpls.2021.613059	fail	fail	unclear	fail	soil flooding study
+PMC7985349	10.3389/fpls.2021.635962	fail	unclear	unclear	fail	leaf ethylene and fruit ACC only
+PMC8651563	10.3389/fpls.2021.733658	fail	fail	unclear	fail	ABA priming water relations
+PMC8304285	10.3390/cells10071739	fail	unclear	unclear	fail	RIN isoforms; fruit harvested in planta; no ethylene assay
+PMC8618811	10.3390/genes12111745	fail	fail	unclear	fail	bacterial canker stem study
+PMC7827871	10.3390/ijms22020682	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC8584006	10.3390/ijms222111794	fail	unclear	unclear	fail	proteome of staged fruit; no ethylene assay
+PMC8303867	10.3390/metabo11070465	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9788949	10.1093/hr/uhac219	fail	unclear	unclear	fail	methylation proteome; no ethylene assay
+PMC8973001	10.1093/hr/uhac064	fail	fail	unclear	fail	trichome/leaf study
+PMC8722279	10.1186/s12870-021-03374-8	fail	fail	unclear	fail	leaf development study
+PMC9871823	10.3389/fpls.2022.1068596	fail	unclear	unclear	fail	ascorbate transgenic study; no ethylene assay
+PMC8773034	10.3390/foods11010136	pass	unclear	unclear	fail	cold storage chilling study; no ethylene sentence in Methods (none dropped)
+PMC9404849	10.3390/antiox11081467	fail	fail	unclear	fail	heat tolerance leaf study
+PMC9028506	10.3390/ijms23073873	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9624322	10.3390/plants11152007	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9406635	10.3390/plants11152007-r	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9569937	PMC9569937	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9602767	PMC9602767	fail	fail	unclear	fail	drought leaf expression study
+PMC9853326	PMC9853326	fail	unclear	unclear	fail	fruit metabolomics; no ethylene assay
+PMC9099731	PMC9099731	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9806607	10.1093/plphys/kiac581	pass	unclear	unclear	unclear	MG/RR fruit inoculated with Botrytis; daily ethylene in airtight containers; whether a mock/uninoculated wild-type series exists not settled; UC Davis (Blanco-Ulate) lab already in project
+PMC10315316	10.1093/plphys/kiad050	unclear	unclear	unclear	unclear	ethylene methods only in a supplement (not read); grapevine NAC lines in Ailsa Craig
+PMC10019595	PMC10019595	fail	fail	unclear	fail	low night temperature stomata study
+PMC9911886	10.3389/fpls.2022.1086089	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9995852	PMC9995852	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC10200928	PMC10200928	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC10214965	PMC10214965	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC9952195	PMC9952195	fail	fail	unclear	fail	gene family / seedling study
+PMC9918255	PMC9918255	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC10002527	PMC10002527	fail	fail	unclear	fail	heat exposure plant study
+PMC10421356	PMC10421356	fail	unclear	unclear	fail	omics of staged fruit; no ethylene sentence in Methods (none dropped)
+PMC10459318	PMC10459318	fail	fail	unclear	fail	low light photosynthesis study
+PMC10610232	PMC10610232	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC10811693	PMC10811693	fail	fail	unclear	fail	seedling ethylene under cadmium stress
+PMC10967237	PMC10967237	fail	fail	unclear	fail	pepper fruit study
+PMC10896287	PMC10896287	unclear	unclear	unclear	fail	ethylene measured at one stage (B3) only
+PMC11606422	PMC11606422	fail	unclear	unclear	fail	apple softening study (no Methods heading in main text)
+PMC10875755	PMC10875755	fail	unclear	unclear	fail	ac4C acetylation of staged fruit; no ethylene production assay
+PMC10848261	PMC10848261	fail	fail	unclear	fail	mutant resource paper
+PMC11250591	PMC11250591	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC10931843	PMC10931843	fail	unclear	unclear	fail	sepal development; no ethylene assay
+PMC11121019	PMC11121019	fail	unclear	unclear	fail	septum development; no ethylene sentence in Methods (none dropped)
+PMC11204163	PMC11204163	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC11395151	PMC11395151	fail	fail	unclear	fail	heat stress plant study
+PMC11281013	PMC11281013	fail	fail	unclear	fail	low light leaf study
+PMC11434899	PMC11434899	unclear	unclear	unclear	fail	VIGS fruit; ethylene only as gene primers; no ethylene production assay
+PMC12789192	PMC12789192	fail	fail	unclear	fail	root/soil review section (no Methods)
+PMC12536594	PMC12536594	fail	fail	unclear	fail	artificial light growth study; no ethylene assay
+PMC12785153	PMC12785153	fail	unclear	unclear	fail	flavonoid study; no ethylene assay
+PMC12217622	PMC12217622	fail	fail	unclear	fail	mycorrhiza study
+PMC12489108	PMC12489108	fail	fail	unclear	fail	nematode root study
+PMC11758708	PMC11758708	fail	fail	unclear	fail	apple gene study; tomato for transgenics only, no ethylene assay
+PMC12010879	PMC12010879	fail	fail	unclear	fail	peach study; tomato transgenics, no ethylene assay
+PMC12064952	PMC12064952	fail	unclear	unclear	fail	fruit size study; no ethylene assay
+PMC12528652	PMC12528652	fail	fail	unclear	fail	flower drop ethylene, not fruit
+PMC12574544	PMC12574544	fail	fail	unclear	fail	flower bud heat study
+PMC12404730	PMC12404730	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC12646159	PMC12646159	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC11933844	PMC11933844	fail	fail	unclear	fail	apple study (no Methods heading in main text)
+PMC12131959	PMC12131959	fail	fail	unclear	fail	salt stress polyamine study
+PMC12067365	PMC12067365	fail	fail	unclear	fail	guard cell review
+PMC11870061	PMC11870061	fail	fail	unclear	fail	virus/insect study
+PMC11837996	PMC11837996	fail	unclear	unclear	fail	glycoalkaloid study; no ethylene production assay
+PMC12346351	PMC12346351	fail	fail	unclear	fail	Arabidopsis study
+PMC12107895	PMC12107895	fail	fail	unclear	fail	cultivar M82 softening study
+PMC11819568	PMC11819568	fail	fail	unclear	fail	bacterial ethylene receptor study
+PMC11825349	PMC11825349	fail	fail	unclear	fail	saffron study
+PMC12650577	PMC12650577	fail	fail	unclear	fail	xylem sap ABA method
+PMC11821181	PMC11821181	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC12736828	PMC12736828	fail	fail	unclear	fail	grape gene study
+PMC12781902	PMC12781902	fail	fail	unclear	fail	volatile study of ripe fruit; no ethylene assay
+PMC12966011	PMC12966011	fail	fail	unclear	fail	salt tolerance study
+PMC13600432	PMC13600432	unclear	unclear	unclear	fail	ethylene measured at one stage (B3) only
+PMC13723082	PMC13723082	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC13529339	PMC13529339	fail	fail	unclear	fail	peach study
+PMC13387890	PMC13387890	fail	fail	unclear	fail	pear study (no Methods heading in main text)
+PMC13817227	PMC13817227	fail	fail	unclear	fail	leaf ethylene emission; no fruit series
+PMC13728493	PMC13728493	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC12986082	PMC12986082	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC13568163	PMC13568163	fail	unclear	unclear	fail	review (review methodology only)
+PMC13666765	PMC13666765	fail	unclear	unclear	fail	review (no Methods, no own data)
+PMC10969607	10.3390/foods13071045	pass	unclear	pass	fail	respiration (CO2) only; no ethylene production assay in Methods (the ethylene-word hits are polyethylene bags)
+PMC11213253	PMC11213253	unclear	unclear	unclear	fail	ethylene measured on fruit harvested at one age (46 DPA); no storage time course in Methods
+PMC12596273	PMC12596273	unclear	unclear	unclear	fail	no ethylene production assay in Methods (respiration and metabolites only)
+PMC8702562	10.3389/fpls.2021.765897	pass	fail	unclear	unclear	cultivars Micro-Tom and Sweet Grape; Ailsa Craig not used
+PMC4257014	10.3389/fpls.2014.00672	unclear	unclear	unclear	unclear	plant material named as Ohio 8245 transgenic lines; Ailsa Craig not named in readable Methods sentences; ethylene schedule not stated
+# re-extraction after the <body attributes> fix (2026-12-12); later rows override earlier rows
+PMC12095972	10.1111/nph.70127	unclear	unclear	pass	unclear	harvested fruit sealed 2 h for assay; cultivars Micro-Tom, Moneymaker and Ailsa Craig named; cultivar and schedule of the ethylene series not settled in Methods
+PMC5043491	10.1111/pbi.12563	fail	unclear	unclear	unclear	staged fruit collected at days after anthesis (on-plant stage series); ethylene method cited only
+PMC6920187	10.1111/tpj.14526	unclear	fail	unclear	fail	off-vine fruit are cv. M82 treated with ethylene; no ethylene production assay in Methods
+PMC9129080	PMC9129080	unclear	unclear	unclear	unclear	postharvest life at 25 C; three ethylene sentences dropped unseen by the outcome filter, so the ethylene assay is not settled; cultivars Micro-Tom and Ailsa Craig named
+PMC11933844	PMC11933844	fail	fail	unclear	fail	apple fruit ethylene; tomato used for transformation only
+PMC12392975	PMC12392975	pass	fail	unclear	fail	Botrytis-inoculated fruit; no ethylene production assay in Methods
+PMC5787826	10.1111/pbi.12781	fail	unclear	unclear	fail	staged fruit (DPA) for GABA; no ethylene assay
+PMC7540714	PMC7540714	fail	unclear	unclear	fail	staged fruit; no ethylene assay
+PMC11606422	PMC11606422	fail	fail	unclear	fail	apple study
+PMC12067365	PMC12067365	fail	fail	unclear	fail	guard cell study
+PMC13387890	PMC13387890	fail	fail	unclear	fail	pear study
+PMC12968970	PMC12968970	fail	unclear	unclear	fail	review (no Methods section after fix)
+PMC12305540	10.3389/fpls.2025.0000-wur	unclear	pass	pass	unclear	Ailsa Craig WT and nor plus Moneyberg; ethylene measured on harvested fruit (1 h open air, 2 h jar); water-dipped mock repeated every 3 d, open air to 14 d; ethylene sampling schedule not settled in Methods
+PMC4784954	10.1371/journal.pgen.1005903	pass	unclear	pass	pass	MG fruit in 250 ml flasks, sealed 4 h per day (flag F1), ethylene every 1-3 d for 16 d; transgenics in cv. M82 and the cultivar of the emission series is not named (Ailsa Craig used for 1-MCP samples)
+PMC2671613	10.1093/jxb/erp026	pass	pass	pass	pass	MG fruit detached; water-injected control group (flag F2); sampled every 2 d after treatment; 1 h assay in 1.5 l containers at 20 C; nl g-1 h-1
