@@ -1,0 +1,526 @@
+{
+ "source_id": "Lemmer2009_softening",
+ "reader": "C",
+ "third_read_batch": "C7",
+ "sections_read": "Full 4-page article: abstract, methods (Table 1), Figures 2-6 (own 6x crops in C_pages), Tables 2-4, results bullets",
+ "ripening_times": [],
+ "firmness_curves": [
+  {
+   "curve_id": "Lemmer2009_softening_C_fc001",
+   "source_id": "Lemmer2009_softening",
+   "group": "75% MC (early season), RA 7 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 7,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 7 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 2,
+     "firmness_value": 88.6
+    },
+    {
+     "day": 14,
+     "firmness_value": 87.3
+    },
+    {
+     "day": 22,
+     "firmness_value": 83.7
+    },
+    {
+     "day": 26,
+     "firmness_value": 80.6
+    },
+    {
+     "day": 30,
+     "firmness_value": 72.7
+    },
+    {
+     "day": 46,
+     "firmness_value": 59.6
+    },
+    {
+     "day": 50,
+     "firmness_value": 53.9
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "figure-digitised",
+   "location": "p.33 (pdf p2), Figure 3 (7 C), 'Firmness 75% MC' (red triangles)",
+   "confidence": "low",
+   "reader": "C",
+   "notes": "Fig 3 crop C_pages/C_p002_fig3_7C_s6.png (6x): y 90 at px 28, 40 at 621 (11.86 px/unit); x categorical '1' at 183, '49' at 1301 (23.29 px/day); firmness markers every 4 d at days 2,6,...,50. Raster figure is blurry; markers overlap respiration squares. Days 6, 10, 18, 34-42 not resolvable (hidden). End value agrees with text ('between 55 iQ units (75 and 70% MC)')."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc002",
+   "source_id": "Lemmer2009_softening",
+   "group": "70% MC (mid season), RA 7 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 7,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 7 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 2,
+     "firmness_value": 89.4
+    },
+    {
+     "day": 6,
+     "firmness_value": 88.4
+    },
+    {
+     "day": 10,
+     "firmness_value": 87.5
+    },
+    {
+     "day": 14,
+     "firmness_value": 82.4
+    },
+    {
+     "day": 18,
+     "firmness_value": 77.8
+    },
+    {
+     "day": 22,
+     "firmness_value": 74.1
+    },
+    {
+     "day": 26,
+     "firmness_value": 71.1
+    },
+    {
+     "day": 34,
+     "firmness_value": 61.0
+    },
+    {
+     "day": 38,
+     "firmness_value": 60.5
+    },
+    {
+     "day": 42,
+     "firmness_value": 58.6
+    },
+    {
+     "day": 46,
+     "firmness_value": 55.9
+    },
+    {
+     "day": 50,
+     "firmness_value": 53.6
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "figure-digitised",
+   "location": "p.33 (pdf p2), Figure 3 (7 C), 'Firmness 70% MC' (pale yellow triangles)",
+   "confidence": "low",
+   "reader": "C",
+   "notes": "Fig 3 crop C_pages/C_p002_fig3_7C_s6.png (6x): y 90 at px 28, 40 at 621 (11.86 px/unit); x categorical '1' at 183, '49' at 1301 (23.29 px/day); firmness markers every 4 d at days 2,6,...,50. Raster figure is blurry; markers overlap respiration squares. Day 30 hidden; pale markers hard to separate from 70% respiration squares near days 34-38."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc003",
+   "source_id": "Lemmer2009_softening",
+   "group": "65% MC (late season), RA 7 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 7,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 7 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 2,
+     "firmness_value": 80.6
+    },
+    {
+     "day": 6,
+     "firmness_value": 82.1
+    },
+    {
+     "day": 10,
+     "firmness_value": 78.9
+    },
+    {
+     "day": 14,
+     "firmness_value": 77.4
+    },
+    {
+     "day": 18,
+     "firmness_value": 73.3
+    },
+    {
+     "day": 22,
+     "firmness_value": 69.8
+    },
+    {
+     "day": 26,
+     "firmness_value": 66.6
+    },
+    {
+     "day": 30,
+     "firmness_value": 63.9
+    },
+    {
+     "day": 34,
+     "firmness_value": 62.7
+    },
+    {
+     "day": 38,
+     "firmness_value": 54.8
+    },
+    {
+     "day": 42,
+     "firmness_value": 53.2
+    },
+    {
+     "day": 46,
+     "firmness_value": 45.1
+    },
+    {
+     "day": 50,
+     "firmness_value": 40.1
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "figure-digitised",
+   "location": "p.33 (pdf p2), Figure 3 (7 C), 'Firmness 65% MC' (dark triangles)",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Fig 3 crop C_pages/C_p002_fig3_7C_s6.png (6x): y 90 at px 28, 40 at 621 (11.86 px/unit); x categorical '1' at 183, '49' at 1301 (23.29 px/day); firmness markers every 4 d at days 2,6,...,50. Raster figure is blurry; markers overlap respiration squares. End value agrees with text (40 iQ units)."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc004",
+   "source_id": "Lemmer2009_softening",
+   "group": "65% MC (late season), RA 6 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 6,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 6 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 2,
+     "firmness_value": 84.8
+    },
+    {
+     "day": 6,
+     "firmness_value": 85.3
+    },
+    {
+     "day": 10,
+     "firmness_value": 80.1
+    },
+    {
+     "day": 14,
+     "firmness_value": 85.0
+    },
+    {
+     "day": 18,
+     "firmness_value": 79.2
+    },
+    {
+     "day": 22,
+     "firmness_value": 80.6
+    },
+    {
+     "day": 26,
+     "firmness_value": 79.2
+    },
+    {
+     "day": 30,
+     "firmness_value": 79.9
+    },
+    {
+     "day": 34,
+     "firmness_value": 72.5
+    },
+    {
+     "day": 38,
+     "firmness_value": 75.2
+    },
+    {
+     "day": 42,
+     "firmness_value": 74.3
+    },
+    {
+     "day": 46,
+     "firmness_value": 71.4
+    },
+    {
+     "day": 50,
+     "firmness_value": 71.4
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "figure-digitised",
+   "location": "p.33 (pdf p2), Figure 4 (6 C), 'Firmness 65%MC' (blue circles, upper series)",
+   "confidence": "low",
+   "reader": "C",
+   "notes": "Fig 4 crop C_pages/C_p002_fig4_6C_s6.png (6x): y 90 at px 75, 40 at 633 (11.16 px/unit); x '1' at 200, '49' at 1342. Same blue-circle symbol is used for 65% respiration (right axis, plateau ~19 mg CO2/kg/h at the same height as ~71.5 iQ from day 34): days 34, 46, 50 may be confused with respiration markers."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc005",
+   "source_id": "Lemmer2009_softening",
+   "group": "65% MC (late season), RA 5 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 5,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 5 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 2,
+     "firmness_value": 86.7
+    },
+    {
+     "day": 6,
+     "firmness_value": 87.2
+    },
+    {
+     "day": 10,
+     "firmness_value": 83.4
+    },
+    {
+     "day": 14,
+     "firmness_value": 85.5
+    },
+    {
+     "day": 18,
+     "firmness_value": 83.4
+    },
+    {
+     "day": 22,
+     "firmness_value": 80.2
+    },
+    {
+     "day": 26,
+     "firmness_value": 78.8
+    },
+    {
+     "day": 30,
+     "firmness_value": 79.6
+    },
+    {
+     "day": 34,
+     "firmness_value": 77.0
+    },
+    {
+     "day": 38,
+     "firmness_value": 73.8
+    },
+    {
+     "day": 42,
+     "firmness_value": 75.1
+    },
+    {
+     "day": 46,
+     "firmness_value": 69.7
+    },
+    {
+     "day": 50,
+     "firmness_value": 61.5
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "figure-digitised",
+   "location": "p.33 (pdf p2), Figure 5 (5 C), 'Firmness 65% MC' (dark blue triangles)",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Fig 5 crop C_pages/C_p002_fig5_5C_s6.png (6x): y 90 at px 96, 40 at 656 (11.2 px/unit); x '1' at 205, '49' at 1350."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc006",
+   "source_id": "Lemmer2009_softening",
+   "group": "65% MC (late season), RA 4 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 4,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 4 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 2,
+     "firmness_value": 86.9
+    },
+    {
+     "day": 6,
+     "firmness_value": 86.0
+    },
+    {
+     "day": 10,
+     "firmness_value": 84.8
+    },
+    {
+     "day": 14,
+     "firmness_value": 86.9
+    },
+    {
+     "day": 18,
+     "firmness_value": 85.1
+    },
+    {
+     "day": 22,
+     "firmness_value": 81.8
+    },
+    {
+     "day": 26,
+     "firmness_value": 81.0
+    },
+    {
+     "day": 30,
+     "firmness_value": 80.2
+    },
+    {
+     "day": 34,
+     "firmness_value": 78.6
+    },
+    {
+     "day": 38,
+     "firmness_value": 77.0
+    },
+    {
+     "day": 42,
+     "firmness_value": 77.0
+    },
+    {
+     "day": 46,
+     "firmness_value": 70.7
+    },
+    {
+     "day": 50,
+     "firmness_value": 64.2
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "figure-digitised",
+   "location": "p.33 (pdf p2), Figure 6 (4 C), blue triangles",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Fig 6 crop C_pages/C_p002_fig6_4C_s6.png (6x): y 90 at px 53, 40 at 647 (11.88 px/unit); x '1' at 200, '49' at 1350. Fig 6 legend is mislabelled ('Firmness 75% MC', 'Firmness 65% MC', 'Firmness'); blue assigned to 65% MC because it is the 65% colour in Figs 3-5 and the text says 75/70% MC at 4 C stayed at 75-80 iQ (blue ends at 64)."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc007",
+   "source_id": "Lemmer2009_softening",
+   "group": "75% MC, RA 7 C (text end-of-storage value)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 7,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 7 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 90
+    },
+    {
+     "day": 50,
+     "firmness_value": 55
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "text",
+   "location": "p.34 (pdf p3), Results bullet points",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Text: 'The firmness of all samples was around 90 iQ units before storage' and 7 C fruit 'At the end of storage ... were between 55 iQ units (75 and 70% MC treatments) and 40 iQ units (65% MC treatment)'. Approximate values; storage period 50 d."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc008",
+   "source_id": "Lemmer2009_softening",
+   "group": "70% MC, RA 7 C (text end-of-storage value)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 7,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 7 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 90
+    },
+    {
+     "day": 50,
+     "firmness_value": 55
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "text",
+   "location": "p.34 (pdf p3), Results bullet points",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Text: 'The firmness of all samples was around 90 iQ units before storage' and 7 C fruit 'At the end of storage ... were between 55 iQ units (75 and 70% MC treatments) and 40 iQ units (65% MC treatment)'. Approximate values; storage period 50 d."
+  },
+  {
+   "curve_id": "Lemmer2009_softening_C_fc009",
+   "source_id": "Lemmer2009_softening",
+   "group": "65% MC, RA 7 C (text end-of-storage value)",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": null,
+   "holding_T_C": 7,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "during cold storage at 7 C, regular atmosphere (RA), 50 d export simulation",
+   "days_counted_from": "start of cold storage",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 90
+    },
+    {
+     "day": 50,
+     "firmness_value": 40
+    }
+   ],
+   "firmness_unit": "iQ units (Sinclair iQ desktop firmness meter; higher = firmer)",
+   "instrument": "Sinclair iQ desktop electronic firmness meter, 4 readings/fruit, mean of 72 fruit",
+   "data_form": "text",
+   "location": "p.34 (pdf p3), Results bullet points",
+   "confidence": "medium",
+   "reader": "C",
+   "notes": "Text: 'The firmness of all samples was around 90 iQ units before storage' and 7 C fruit 'At the end of storage ... were between 55 iQ units (75 and 70% MC treatments) and 40 iQ units (65% MC treatment)'. Approximate values; storage period 50 d."
+  }
+ ],
+ "status": "extracted",
+ "notes": "Hass, Nelspruit SA, 2008; 3 moisture contents (75/70/65%) x 4 RA storage temperatures (7/6/5/4 C) for 50 d; firmness (iQ) every 4 d during storage. No post-storage ripening data. Recorded the task-list curves (75/70% MC at 7 C, 65% MC at 6/5/4 C), the 65% MC 7 C curve, and the text end-of-storage values; other combinations (75/70% at 6/5/4 C) not digitised. Figures are low-resolution rasters with overlapping symbols: low-medium confidence. During-storage convention: storage_T null / 0 d, holding temperature in holding_T_C, ripening_T_C null. Table 4 gives linear softening rates (iQ/day) for all 12 combinations, e.g. 65% MC: 0.85 (7 C), 0.48 (6 C), 0.44 (5 C), 0.40 (4 C)."
+}

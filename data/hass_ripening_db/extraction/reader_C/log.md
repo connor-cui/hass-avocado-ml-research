@@ -45,3 +45,16 @@
 - [C8] Elmsly2007_timeofday: 15 ripening rows (Trial 2 means dawn 4.1 / mid pm 3.6 d as listed, plus per-orchard Trial 2 and Trial 1 extras); 28 d 4 C then 20 C.
 - [C8] Forero2007_McGill_MA: 1 ripening row (abstract only: ripened in 4-10 d at 15 C after 47 d MA at 7 C; days 7 = range midpoint, low conf); full thesis not available.
 - [C7] WolteringPaillart2019_WUR1924: 0 ripening rows; 15 firmness curves (Fig 2 three protocols 18/20/22 C; Fig 6 Ref batch 18/22 C low conf; Fig 10 2 orchards x 18/22 C x 0/100 ppm ethylene, digitised; Table 2 printed, pooled 18+22 C, ripening T null). Storage 6 C 21 d CA transport -> treated.
+- [C6] Rashedy2024_ZnNP: 42 firmness points (7 series incl. control x days 0-75 at 7 C, Fig 3B own render, kg/cm3 as printed); no ripening times.
+- [C6] Vieites2014_RBF_MAP: 30 firmness points (Table 4, 5 MAP treatments x days 0-25 held at 10 C, gf cm-2); coded as curves with storage null/0, holding T 10 C; no ripening times.
+- [C7] Lemmer2009_softening: 0 ripening rows; 9 during-storage firmness curves (Fig 3 75/70/65% MC at 7 C; Figs 4-6 65% MC at 6/5/4 C, digitised low-medium conf; + 3 text end-of-storage curves 90->55/55/40 iQ at 7 C). Storage null/0 d, holding T separate. Fig 6 legend mislabelled (noted).
+- [C5] Marques2011_partlyRipe: 36 ripening rows (Tables 1-2, days from removal to soft-ripe at 20 C); storage = holding T/days of partly ripened fruit; transport sim + ethylene in treatment; Nil/No-storage coded null/0.
+- [C5] Kruger2021_CO2: 20 ripening rows (T1/T3/T6/T11/T15 x trials 1-3 of 2020 as cumulative % ripe by day from Tables 1-3, plus Table 4 mean first-fruit day); 30 d at 5 C, 20 C. Local folder SAAGA2021_p84.
+- [C5] Olivares2022_seq1MCP: 2 ripening rows (UTC LDM/HDM from Fig 1B, 2.9 d; text says 3/4 d, HDM conflict flagged) and 32 firmness points (harvest, Fig 3A storage, Fig 1A after 35 d at 5 C).
+- [C5] WestraPaillart2018_WUR1858: 3 ripening rows (soft/medium/ref RTE day 8/9/10 from start, multi-step T null) and 32 firmness points (4 batches, Fig 10 digitised, AWETA units).
+- [C5] RosasFlores2021_TrendsHortic: 3 ripening rows (proxy = respiratory climacteric peak day 10/9/8; low confidence) and 16 firmness points (Fig 2B, control/500/1000 mg/L, 20 C).
+- [C5] Lallu2004_waterloss: 0 ripening rows (no absolute days to ripe) and 8 firmness points (Table 2 kgf; days from phase durations 4/7/11/14 d).
+- [C5] Marquez2014_TemasAgrarios: 2 ripening rows (eating ripe day 14 at 23 C, both municipalities) and 6 text firmness points. Local folder TemasAgrarios2016_Antioquia; journal is 2014.
+- [C5] UNAM_0040643_exportacion: 1 ripening row (1/2 sazon fruit held 6 d at ambient to reach 'maduro'; operational interval; T null).
+- [C7] MorenoVelazquez2025_altitud: 3 firmness curves (Fig 3, 3 altitudes x 7 days at 20 C, unstored, gf; d20 1957 m from text 67.4) + 3 extra low-conf ripening rows from text (1000-1500 gf at 11/11/6 d). Read from Parra2025_altitud/src.pdf.
+- [C6] Villanueva1990_LaSalle: 2 ripening rows (lot a: ripe 5 d after transfer to 21 C after ~3 wk at 4 C; lot b: 10 d at 21 C unstored) and 104 firmness points (lot a, 3 packagings x 3 samples, mesocarp Tabla V + exocarp Tabla IV, days 19-24 from start of storage, kgf).

@@ -1,0 +1,35 @@
+{
+ "source_id": "UNAM_0040643_exportacion",
+ "reader": "C",
+ "batch": "C5",
+ "sections_read": "Methodology phase I and II (thesis pp.59, 66-71; PDF pp.72, 79-84) via own text extraction and page renders C_pages/p72.png, p82.png",
+ "ripening_times": [
+  {
+   "row_id": "C_UNAM_0040643_exportacion_01",
+   "source_id": "UNAM_0040643_exportacion",
+   "group": "Mexican Hass (FES Cuautitlan thesis, phase II), part of the 1/2 sazon lot ripened at ambient temperature to reach the 'maduro' (climacteric) stage before refrigeration",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": "air",
+   "ripening_T_C": null,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'Otra parte de la fruta se dejó madurar por 6 días a temperatura ambiente para lograr el tercer estado de madurez a estudiar, el climatérico o maduro.' [Another part of the fruit was left to ripen for 6 days at ambient temperature to reach the third maturity stage studied, the climacteric or ripe stage.] (p.69); Diagram 4: 'Parte del lote a 1/2 sazón se llevó a estado maduro a temperatura ambiente en un intervalo de 6 días' [part of the 1/2-sazon lot was brought to the ripe stage at ambient temperature over 6 days] (p.59)",
+   "endpoint_type": "days at ambient to reach 'maduro' (climacteric) stage (fixed operational interval)",
+   "days": 6.0,
+   "days_counted_from": "start of ambient holding after selection/classification (harvest date not given; no storage)",
+   "pct_ripe_by_day": null,
+   "error_value": null,
+   "error_type": null,
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "thesis p.69 (PDF p.82, rendered C_pages/p82.png) and Diagram 4 p.59 (PDF p.72, C_pages/p72.png)",
+   "confidence": "medium",
+   "notes": "Starting stage: 1/2 sazon (half-mature) fruit. 6 d is the preparation interval used to obtain ripe fruit for the phase II refrigeration study (2, 4, 6 C), not a measured mean time-to-ripe. Ambient temperature not stated for this step (phase I ambient chamber averaged 18 C / 65% RH, p.68), so ripening_T_C null."
+  }
+ ],
+ "firmness_curves": [],
+ "status": "included (single operational row)",
+ "notes": "Local folder UNAM_0040643 (src.pdf, scanned thesis c. 1987). Only the listed item recorded. The thesis mainly studies refrigerated storage of 1/2, 3/4 sazon and ripe fruit (texture, sensory) and is not a time-to-ripe study. Reader C AI-written (Claude)."
+}

@@ -1,0 +1,246 @@
+{
+ "source_id": "MorenoVelazquez2025_altitud",
+ "reader": "C",
+ "third_read_batch": "C7",
+ "sections_read": "Full article (Parra2025_altitud/src.pdf; AgroProductividad vol 10 no 8, Aug 2017 per running header): abstract, methods, results incl. Figura 3 (own render C_pages/C_p003.png)",
+ "ripening_times": [
+  {
+   "row_id": "MorenoVelazquez2025_altitud_C_rt001",
+   "source_id": "MorenoVelazquez2025_altitud",
+   "group": "orchard at 1957 m altitude, Teziutlan, Puebla; unstored, held at 20 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'los frutos cultivados a 1957 y 1447 m alcanzaron firmeza entre 1000 y 1500 gf a los 11 dias de almacenamiento, y los frutos a 1800 m despues de los seis dias' [reached 1000-1500 gf flesh firmness; cited eating ripeness ~10 N = 1020 gf]",
+   "endpoint_type": "firmness threshold (1000-1500 gf)",
+   "days": 11,
+   "days_counted_from": "harvest (start of 20 C holding)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.26 (pdf p3), Results text after Figura 3",
+   "confidence": "low",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Authors' interpolated statement; no measurement on those days (sampling at 0,4,8,12,15,18,20 d). 1800 m given as 'despues de los seis dias' (after 6 d). Not in the task list; added as extra rows."
+  },
+  {
+   "row_id": "MorenoVelazquez2025_altitud_C_rt002",
+   "source_id": "MorenoVelazquez2025_altitud",
+   "group": "orchard at 1447 m altitude, Teziutlan, Puebla; unstored, held at 20 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'los frutos cultivados a 1957 y 1447 m alcanzaron firmeza entre 1000 y 1500 gf a los 11 dias de almacenamiento, y los frutos a 1800 m despues de los seis dias' [reached 1000-1500 gf flesh firmness; cited eating ripeness ~10 N = 1020 gf]",
+   "endpoint_type": "firmness threshold (1000-1500 gf)",
+   "days": 11,
+   "days_counted_from": "harvest (start of 20 C holding)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.26 (pdf p3), Results text after Figura 3",
+   "confidence": "low",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Authors' interpolated statement; no measurement on those days (sampling at 0,4,8,12,15,18,20 d). 1800 m given as 'despues de los seis dias' (after 6 d). Not in the task list; added as extra rows."
+  },
+  {
+   "row_id": "MorenoVelazquez2025_altitud_C_rt003",
+   "source_id": "MorenoVelazquez2025_altitud",
+   "group": "orchard at 1800 m altitude, Teziutlan, Puebla; unstored, held at 20 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "endpoint_definition": "'los frutos cultivados a 1957 y 1447 m alcanzaron firmeza entre 1000 y 1500 gf a los 11 dias de almacenamiento, y los frutos a 1800 m despues de los seis dias' [reached 1000-1500 gf flesh firmness; cited eating ripeness ~10 N = 1020 gf]",
+   "endpoint_type": "firmness threshold (1000-1500 gf)",
+   "days": 6,
+   "days_counted_from": "harvest (start of 20 C holding)",
+   "error_value": null,
+   "error_type": "none",
+   "n_fruit": null,
+   "n_reps": null,
+   "data_form": "text",
+   "location": "p.26 (pdf p3), Results text after Figura 3",
+   "confidence": "low",
+   "pct_ripe_by_day": null,
+   "pct_firm_by_day": null,
+   "pct_changing_by_day": null,
+   "reader": "C",
+   "notes": "Authors' interpolated statement; no measurement on those days (sampling at 0,4,8,12,15,18,20 d). 1800 m given as 'despues de los seis dias' (after 6 d). Not in the task list; added as extra rows."
+  }
+ ],
+ "firmness_curves": [
+  {
+   "curve_id": "MorenoVelazquez2025_altitud_C_fc001",
+   "source_id": "MorenoVelazquez2025_altitud",
+   "group": "orchard at 1957 m altitude, Teziutlan, Puebla; unstored, held at 20 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "ripening at 20+/-2 C from harvest ('almacenados a 20 C')",
+   "days_counted_from": "harvest (start of 20 C holding)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 5497
+    },
+    {
+     "day": 4,
+     "firmness_value": 4688
+    },
+    {
+     "day": 8,
+     "firmness_value": 4128
+    },
+    {
+     "day": 12,
+     "firmness_value": 270
+    },
+    {
+     "day": 15,
+     "firmness_value": 193
+    },
+    {
+     "day": 18,
+     "firmness_value": 77
+    },
+    {
+     "day": 20,
+     "firmness_value": 67.4
+    }
+   ],
+   "firmness_unit": "gf (text and methods; Figure 3 axis is labelled 'Firmeza (Kgf)' - axis label inconsistent)",
+   "instrument": "Brookfield texture analyser, 2 mm flat probe, 5 mm compression at 0.5 mm/s, 2 points per fruit",
+   "data_form": "figure-digitised",
+   "location": "p.26 (pdf p3), Figura 3",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 106,
+   "notes": "Own render C_pages/C_p003.png (3x; read at displayed 1680x2188 scale): y 0 at px 1590, 6000 at 1279 (19.3 units/px); x axis categorical, equally spaced ticks 0,4,8,12,15,18,20 (0 at 945, 20 at 1391). Values below ~300 are within a few px of the axis (low precision). Day-20 value 67.4 gf taken from text ('al finalizar los 20 dias, los frutos cultivados a 1957 m mostraron 67.4 gf'); figure reads ~40."
+  },
+  {
+   "curve_id": "MorenoVelazquez2025_altitud_C_fc002",
+   "source_id": "MorenoVelazquez2025_altitud",
+   "group": "orchard at 1447 m altitude, Teziutlan, Puebla; unstored, held at 20 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "ripening at 20+/-2 C from harvest ('almacenados a 20 C')",
+   "days_counted_from": "harvest (start of 20 C holding)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 5500
+    },
+    {
+     "day": 4,
+     "firmness_value": 5382
+    },
+    {
+     "day": 8,
+     "firmness_value": 4726
+    },
+    {
+     "day": 12,
+     "firmness_value": 309
+    },
+    {
+     "day": 15,
+     "firmness_value": 231
+    },
+    {
+     "day": 18,
+     "firmness_value": 77
+    },
+    {
+     "day": 20,
+     "firmness_value": 58
+    }
+   ],
+   "firmness_unit": "gf (text and methods; Figure 3 axis is labelled 'Firmeza (Kgf)' - axis label inconsistent)",
+   "instrument": "Brookfield texture analyser, 2 mm flat probe, 5 mm compression at 0.5 mm/s, 2 points per fruit",
+   "data_form": "figure-digitised",
+   "location": "p.26 (pdf p3), Figura 3",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 106,
+   "notes": "Own render C_pages/C_p003.png (3x; read at displayed 1680x2188 scale): y 0 at px 1590, 6000 at 1279 (19.3 units/px); x axis categorical, equally spaced ticks 0,4,8,12,15,18,20 (0 at 945, 20 at 1391). Values below ~300 are within a few px of the axis (low precision). Day 0: text says all altitudes >5500 gf."
+  },
+  {
+   "curve_id": "MorenoVelazquez2025_altitud_C_fc003",
+   "source_id": "MorenoVelazquez2025_altitud",
+   "group": "orchard at 1800 m altitude, Teziutlan, Puebla; unstored, held at 20 C",
+   "storage_T_C": null,
+   "storage_days": 0,
+   "storage_atmosphere": null,
+   "ripening_T_C": 20.0,
+   "ripening_RH": null,
+   "treatment": "control",
+   "phase": "ripening at 20+/-2 C from harvest ('almacenados a 20 C')",
+   "days_counted_from": "harvest (start of 20 C holding)",
+   "points": [
+    {
+     "day": 0,
+     "firmness_value": 5500
+    },
+    {
+     "day": 4,
+     "firmness_value": 2778
+    },
+    {
+     "day": 8,
+     "firmness_value": 135
+    },
+    {
+     "day": 12,
+     "firmness_value": 96
+    },
+    {
+     "day": 15,
+     "firmness_value": 58
+    },
+    {
+     "day": 18,
+     "firmness_value": 58
+    },
+    {
+     "day": 20,
+     "firmness_value": 58
+    }
+   ],
+   "firmness_unit": "gf (text and methods; Figure 3 axis is labelled 'Firmeza (Kgf)' - axis label inconsistent)",
+   "instrument": "Brookfield texture analyser, 2 mm flat probe, 5 mm compression at 0.5 mm/s, 2 points per fruit",
+   "data_form": "figure-digitised",
+   "location": "p.26 (pdf p3), Figura 3",
+   "confidence": "medium",
+   "reader": "C",
+   "n_fruit": 106,
+   "notes": "Own render C_pages/C_p003.png (3x; read at displayed 1680x2188 scale): y 0 at px 1590, 6000 at 1279 (19.3 units/px); x axis categorical, equally spaced ticks 0,4,8,12,15,18,20 (0 at 945, 20 at 1391). Values below ~300 are within a few px of the axis (low precision). Day 0: text says all altitudes >5500 gf."
+  }
+ ],
+ "status": "extracted",
+ "notes": "Hass from 3 orchards (1957, 1447, 1800 m), Teziutlan, Puebla; 106 fruit each, held at 20+/-2 C for 20 d from harvest with no cold storage. Figure captions 1 and 2 appear swapped (Fig 1 plot shows weight loss). Firmness axis says Kgf but text uses gf. Running header says 2017 although source id says 2025."
+}
