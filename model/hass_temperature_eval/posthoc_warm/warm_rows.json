@@ -1,0 +1,64 @@
+{
+ "rows": [
+  {
+   "data": "Erickson & Yamashita 1964 (constant T, unstored)",
+   "unit": "24 C",
+   "M0": 0.16866818659538374,
+   "Q10": 0.20592497125075343,
+   "BLIND": 0.0020191829172301586
+  },
+  {
+   "data": "Erickson & Yamashita 1964 (constant T, unstored)",
+   "unit": "27 C",
+   "M0": 0.2922749238835067,
+   "Q10": 0.41336369199882883,
+   "BLIND": 0.002524616337138356
+  },
+  {
+   "data": "Hopkirk 1991 (10 d at 6 C, then T)",
+   "unit": "25 C",
+   "M0": 0.19934043977868127,
+   "Q10": 0.2791323094844401,
+   "BLIND": 0.06744128079553253
+  },
+  {
+   "data": "Nthai 2017 (28 d at 5.5 C, then T)",
+   "unit": "25 C, early batch",
+   "M0": 0.05459064365342917,
+   "Q10": 0.14165390265254668,
+   "BLIND": 0.1356049695714314,
+   "FIT_T3": 0.21128846729250855
+  },
+  {
+   "data": "Nthai 2017 (28 d at 5.5 C, then T)",
+   "unit": "25 C, mid batch",
+   "M0": 0.10790685258786983,
+   "Q10": 0.020843593588752492,
+   "BLIND": 0.2981024658127305,
+   "FIT_T3": 0.04879097105120945
+  },
+  {
+   "data": "Nthai 2017 (28 d at 5.5 C, then T)",
+   "unit": "25 C, late batch",
+   "M0": 0.347414602747265,
+   "Q10": 0.26035134374814756,
+   "BLIND": 0.5376102159721257,
+   "FIT_T3": 0.19071677910818566
+  },
+  {
+   "data": "Hopkirk 1992 (10 d at 6 C, then T)",
+   "unit": "25 C",
+   "M0": 0.3060024337274951,
+   "Q10": 0.38579430343325394,
+   "BLIND": 0.03922071315328133,
+   "FIT_T3": 0.474316672787974
+  }
+ ],
+ "summary": {
+  "n_rows": 7,
+  "Q10_better_than_M0": 2,
+  "M0_better_than_Q10": 5,
+  "BLIND_better_than_M0": 4,
+  "note": "Post hoc re-tabulation of committed per-row errors (|ln ratio error|); no new scoring."
+ }
+}
