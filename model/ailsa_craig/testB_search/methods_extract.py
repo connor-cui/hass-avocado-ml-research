@@ -23,7 +23,7 @@ import sys
 import os
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import EPMC, get_text, normalise  # noqa: E402
+from common import EPMC, fulltext_xml, get_text, normalise  # noqa: E402
 
 METHODS_HEAD = re.compile(r"method|material|experimental (?:procedure|section|design)|plant growth|"
                           r"plant material", re.I)
@@ -69,11 +69,77 @@ def top_sections(body: str) -> list[tuple[str, str]]:
     return out
 
 
+LIMIT = 9
+CRIT = re.compile(r"ethylene|C2H4|detach|after harvest|stored|storage|harvested|harvest at|jar|container|seal|"
+                  r"headspace|incubat|°C|ºC|1-MCP|ailsa|alisa|vine|ventilat|scrub|KOH|flow", re.I)
+
+
+def compact(pmcid: str) -> None:
+    """Short design view: title, PI, first affiliation, licence, and up to 12 Methods sentences that name an
+    ethylene assay, harvest/detachment, storage, enclosure or temperature (outcome sentences dropped unseen)."""
+    try:
+        txt = fulltext_xml(pmcid)
+    except Exception:
+        print(f"## {pmcid}: FETCH FAILED")
+        return
+    if not txt:
+        print(f"## {pmcid}: NO FULL TEXT")
+        return
+    txt = normalise(txt)
+    front = (re.search(r"<front>(.*?)</front>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+    body = (re.search(r"<body>(.*?)</body>", txt, re.S) or re.search(r"(.*)", "")).group(1)
+    del txt
+    title = strip((re.search(r"<article-title>(.*?)</article-title>", front, re.S) or re.search(r"(.*)", "")).group(1))
+    contribs = re.findall(r'<contrib[^>]*contrib-type="author"[^>]*>.*?</contrib>', front, re.S)
+    def nm(c):
+        sn = re.search(r"<surname>(.*?)</surname>", c, re.S)
+        gn = re.search(r"<given-names[^>]*>(.*?)</given-names>", c, re.S)
+        return (strip(gn.group(1)) + " " if gn else "") + (strip(sn.group(1)) if sn else "")
+    corr = [nm(c) for c in contribs if 'corresp="yes"' in c or 'ref-type="corresp"' in c]
+    affs = [strip(a) for a in re.findall(r"<aff[^>]*>(.*?)</aff>", front, re.S)]
+    lic = re.search(r'<license[^>]*xlink:href="([^"]+)"', front) or re.search(r"(creativecommons\.org/[a-z/.\-0-9]+)", front)
+    print(f"## {pmcid} | {title[:110]}")
+    print(f"   last={nm(contribs[-1]) if contribs else ''} | corr={'; '.join(corr)} | lic={lic.group(1) if lic else 'none'}")
+    print(f"   aff1={(affs[0] if affs else '')[:150]}")
+    secs = [(h, sx) for h, sx in top_sections(body) if METHODS_HEAD.search(h) and not BAD_HEAD.search(h)]
+    if not secs:
+        print("   NO METHODS HEADING")
+        return
+    kept, dropped, drop_eth = [], 0, 0
+    for h, sx in secs:
+        inner = sx[sx.index(">") + 1:sx.rindex("</sec>")]
+        for sh, sub in (top_sections(inner) or [(h, sx)]):
+            if BAD_HEAD.search(sh):
+                continue
+            for s_ in re.split(r"(?<=[.;])\s+(?=[A-Z(])", strip(sub)):
+                if OUTCOME.search(s_):
+                    dropped += 1
+                    drop_eth += bool(re.search(r"ethylene|C2H4", s_, re.I))
+                elif CRIT.search(s_):
+                    kept.append(s_[:230])
+    print(f"   [Methods: '{secs[0][0][:40]}'; {len(kept)} design sentences, {dropped} dropped unseen, of which {drop_eth} name ethylene; "
+          f"kept ethylene sentences: {sum(bool(re.search(r'ethylene|C2H4', k, re.I)) for k in kept)}]")
+    pri = lambda x: (0 if re.search(r"ailsa|alisa", x, re.I) else 1 if re.search(r"ethylene|C2H4", x, re.I)
+                     else 2 if re.search(r"detach|after harvest|stored|storage|harvested", x, re.I) else 3)
+    for s_ in sorted(kept, key=pri)[:LIMIT]:
+        print("   *", s_)
+
+
 def main(ids: list[str]) -> None:
     sys.stdout.reconfigure(encoding="utf-8")
+    global LIMIT
+    if ids and ids[0].startswith("--compact"):
+        if "=" in ids[0]:
+            LIMIT = int(ids[0].split("=")[1])
+        for pmcid in ids[1:]:
+            compact(pmcid)
+        return
     for pmcid in ids:
         print("=" * 100)
-        txt = get_text(f"{EPMC}/{pmcid}/fullTextXML")
+        try:
+            txt = fulltext_xml(pmcid)
+        except Exception:
+            txt = None
         if not txt:
             print(pmcid, "FULL TEXT NOT AVAILABLE")
             continue

@@ -30,7 +30,7 @@ import urllib.parse
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import AC_RE, EPMC, OUTDIR, RAW, FetchFailed, get_json, get_text, norm_title, normalise, save_json  # noqa: E402
+from common import AC_RE, EPMC, OUTDIR, RAW, FetchFailed, fulltext_xml, get_json, get_text, norm_title, normalise, save_json  # noqa: E402
 
 OUT = os.path.join(OUTDIR, "screening.csv")
 
@@ -127,7 +127,7 @@ def pmcid_for(pmid: str, doi: str = "") -> str:
 
 
 def flags_for(pmcid: str) -> dict | None:
-    txt = get_text(f"{EPMC}/{pmcid}/fullTextXML")
+    txt = fulltext_xml(pmcid)
     if not txt or "<body" not in txt:
         return None                                            # no body (abstract-only XML) counts as not read
     txt = normalise(re.sub(r"<ref-list.*?</ref-list>", " ", txt, flags=re.S))

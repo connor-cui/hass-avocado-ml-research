@@ -132,3 +132,24 @@ def crossref_meta(doi: str) -> dict:
 def norm_title(t: str) -> str:
     t = re.sub(r"<[^>]+>", "", normalise(t or ""))            # drop markup such as <i>...</i>
     return re.sub(r"[^a-z0-9]", "", t.lower())[:120]
+
+
+PMC_OAI = "https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&metadataPrefix=pmc&identifier=oai:pubmedcentral.nih.gov:"
+
+
+def fulltext_xml(pmcid: str) -> str | None:
+    """JATS full text held in memory only: PMC OAI-PMH first (fast; open-access subset), then Europe PMC
+    fullTextXML (added 2026-12-11 because Europe PMC served each full text in about 20 s). None if neither has a
+    body; FetchFailed if both failed after retries."""
+    failed = False
+    for url in (PMC_OAI + pmcid.upper().replace("PMC", ""), f"{EPMC}/{pmcid}/fullTextXML"):
+        try:
+            txt = get_text(url, tries=3, timeout=120)
+        except FetchFailed:
+            failed = True
+            continue
+        if txt and "<body" in txt:
+            return txt
+    if failed:
+        raise FetchFailed(pmcid)
+    return None
