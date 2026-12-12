@@ -4,6 +4,16 @@ AI-maintained (Claude). Updated and committed with every change so any session o
 stopped. Branch: `main` (committed with `scripts/hass_commit.sh` while a tomato session holds the shared
 working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full write-up: its `README.md`.
 
+## Latest (12 Dec): database test scored once; audits running
+- `model/hass_database_test/` (protocol `df941e5`, then predictions `a440b70`, then lot labels `27d490f`, then scored once `07004f1`; README `c2a4ad6`).
+- **Storage history** (13 sources, 38 blocks): the frozen mechanism shows NO DIFFERENCE from "no storage effect" and LOSES to a 2-parameter rule fitted on other papers. Its storage effect is too weak, which agrees with holdouts 3–4.
+- **Ripening temperature:** only 1 eligible block, so this is untestable on the database.
+- **Resume point:** audits A and B are running. They write `audit_database_A.md` and `audit_database_B.md`. Then:
+  1. append corrections to the README;
+  2. build the combined results table across all blind tests;
+  3. run the claim check and referee review;
+  4. build the reproduction package.
+
 ## Latest (11 Dec, evening): blind holdout 4 scored; open ripening database wave 1 extracted
 - **Blind holdout 4** (`model/hass_blind_holdout4/`): Hopkirk 1990 storage series, scored once.
   - On matched cells the model **loses** to "no storage effect" (0.28 vs 0.10 on duration, 0.35 vs 0.15 on temperature). The pre-registered "ADEQUATE" came from unequal cell sets.
