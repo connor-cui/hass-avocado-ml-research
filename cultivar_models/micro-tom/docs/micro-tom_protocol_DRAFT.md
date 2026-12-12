@@ -1,6 +1,6 @@
 # Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-11, v0.1. It binds nothing until the student approves it together with the test list
+AI-drafted (Claude), 2026-12-11, v0.3 (Phase 1 counts filled 2026-12-12). It binds nothing until the student approves it together with the test list
 (Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
 `docs/micro-tom_protocol_hashes.md`. Written **before any Micro-Tom ethylene value is digitised or viewed** in this
 arm. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
@@ -71,8 +71,8 @@ A series is one ethylene production time course on one fruit lot under one condi
 **Reasons for the two (C) rules.**
 - *Breaker and immature-green starts.* The cold-start forecast takes f0 from the development series of the same
   start stage. Under the Ailsa Craig rule (`evaluate_ac.gap_groups`), a stage group is used only with at least 3
-  training series from at least 2 labs. Development has one breaker series (C442, Toulouse) and one immature-green
-  series (C138, Toulouse) [P1]. So a breaker-start test series would be forecast with the all-series f0, which is
+  training series from at least 2 labs. Development has two breaker series (C442, Toulouse cluster; C114, Valencia)
+  and one immature-green series (C138, Toulouse cluster). So a breaker-start test series would be forecast with the all-series f0, which is
   mis-specified by construction for both the model and the comparator. Scoring it would test the fallback, not the
   model.
 - *Stage axes.* The model forecasts rate against time. Mapping stages to days needs a stage-duration model, which
@@ -97,7 +97,8 @@ A series is one ethylene production time course on one fruit lot under one condi
   - Reason: the main session's knowledge is what could steer model choices. The subagent text was not seen by the
     main session, and C316 is not a test series.
   - Named sensitivity **screener-strict:** every cluster with any recorded screener contact is treated as exposed.
-    This currently affects Northwest A&F only [P1]. It is reported beside the primary result.
+    This affects Northwest A&F (C316; test) and Meijo (C301; secondary, so no test count changes). It is reported
+    beside the primary result.
 - Seen series (four-source check) may be used for development, never as primary tests. Earlier digitisations
   may serve as one of the two digitisation passes, labelled as such, never alone.
 
@@ -115,8 +116,15 @@ A series is one ethylene production time course on one fruit lot under one condi
   - Every other cluster with an eligible series goes to **development**.
   - An unexposed cluster with only secondary-class series (breaker start, stage axis) goes to the **secondary test
     list** (descriptive, never in G). It does not go to development, so a possible future test lab is not spent.
-- **Expected split under this rule (design count; final list in Phase 3) [P1]:**
-  - Development: Toulouse cluster P04, USP cluster P05, Tsukuba P09.
+- **Scoring folds (C):** a development cluster is a leave-one-lab-out scoring fold, and counts towards "fewer than 4
+  development clusters" and the 75 % rule, only if it has a primary-class series. A development cluster with only
+  secondary-class series enters the fit, but is not scored as a fold. Reason: its held-out forecast would use the
+  all-series f0 fallback (section 3).
+- **Expected split under this rule (Phase 1 inventory v4, 29 primary clusters; the final list comes in Phase 3):**
+  - Development scoring folds: Toulouse cluster P04 (C020 mock at 26 C; C018a, C111, C117 unstated temperature;
+    C138 and C442 fit only), USP P05 (C064a, C064b mock at 22 C; C035 stage axis, secondary), Tsukuba P09 (C106a,
+    20 C).
+  - Development, fit only: Valencia P10 (C114, breaker start, unstated temperature, partly exposed).
   - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17. Volcani's temperature
     is unstated, so it enters under section 11.4. Its wild type is Micro-Tom under the background rule of section 1:
     Methods says the RNAi lines were "generated in a Micro-Tom background", and no seed source is stated, so it drops
@@ -124,7 +132,8 @@ A series is one ethylene production time course on one fruit lot under one condi
     ethylene fruit stay "unstated" (the Ailsa Craig rule X4: a stated temperature must be for the ethylene fruit).
   - Expected G: 4 under the series rule and 3 under the any-series rule, if every test series passes the
     4-point check in Phase 4. Both are in the estimation tier (G 3-5).
-  - Secondary: Meijo P28 (stage axis), Valencia P10 (breaker start, partly exposed).
+  - Secondary test list: Meijo P28 (C301a, C301b, stage axes).
+  - UC Davis C132b (12.5 C, partly exposed): secondary extrapolation check (section 11.7).
 - **Go/no-go:** go if there are at least 3 qualifying clusters, at least 2 development clusters and at least 2 test
   clusters. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
   Toulouse and USP merge (S02), so development has 2 clusters. That still passes, but leave-one-lab-out then has a
@@ -144,8 +153,9 @@ A series is one ethylene production time course on one fruit lot under one condi
 
 - Within a lab, series weights are equal before the labels are applied. Labs are equally weighted: point j of
   series i in lab l has weight w_i / (L n_l n_i), as in the Ailsa Craig code.
-- Reason for 0.5 rather than 0: two of the three development clusters have only mock-injected primary series
-  [P1], so dropping them would leave one development lab. The weight is fixed now, before any value is seen.
+- Reason for 0.5 rather than 0: the only stated-temperature primary series of two of the three development
+  scoring folds are mock-injected (C020 in P04; C064a and C064b in P05). Dropping them would leave Tsukuba as the
+  only stated-temperature development lab. The weight is fixed now, before any value is seen.
 
 ## 7. Units, offset and error model
 
@@ -180,7 +190,7 @@ A series is one ethylene production time course on one fruit lot under one condi
 | f0 | per series (gap scale), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
 | lab scale, sigma | refit | — | section 7 |
 
-- **No tuning:** development has fewer than 4 clusters [P1], so there is no inner cross-validation and no tuned
+- **No tuning:** development has 3 scoring folds (section 5), fewer than 4, so there is no inner cross-validation and no tuned
   prior strength. The prior SD of 1.0 is fixed now.
 - **Fit acceptance:**
   - at least 100 Latin-hypercube starts, and at least 5 reaching the best objective;
@@ -341,11 +351,12 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 | 8 | Published figure primary over author data | author data primary | checkable; avoids selective replies |
 | 9 | Scoring date 2027-06-01 (fallback to 2027-11-30) | a later date | leaves time for Phases 4-7 and for new labs to appear |
 | 11 | Wild type of a transgenic study taken as its stated Micro-Tom background | require the wild type to be named | the field's convention; the strict cultivar set drops such rows |
+| 12 | Development clusters with only secondary-class series are fit-only, not scoring folds | score them with the fallback f0 | the held-out forecast would test the fallback |
 | 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |
 
-## 16. Open items before the freeze [P1]
+## 16. Open items before the freeze
 
-- Phase 1 close: the final counts, clusters and exposure after the third-check fixes.
+- Phase 1 close: inventory v4 is in; a read-only verification of the third-check fixes, then hashing.
 - Done 2026-12-11: the Volcani cultivar check (section 5), the axis-type check (section 3) and the Scott & Harbaugh record (section 1).
 - The independent inclusion check (section 14).
 - The student's hypothesis sentence (claim page section 1), added by addendum before the freeze.
