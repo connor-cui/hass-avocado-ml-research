@@ -102,3 +102,35 @@ it does not change the preregistered verdict.
    lots from two sources neither difference was robust." Post hoc, labelled: "in all four lots of one blind data set,
    every storage treatment ripened sooner than the unstored control, while the model predicted slower ripening after
    1-3 °C storage."
+
+## Further corrections after audit A (appended 12 Dec 2026; `audit_storage_A.md`). These also supersede the text above.
+
+1. **Undisclosed coding rule that decides P1.** The hashed protocol says only "not reached = censored". The extraction
+   task (written minutes after the hash, before extraction) also counted "ripe at removal" as censored, and this was
+   not logged. It dropped the Vazquez 8 °C / 32 d row. Scored as 0 d instead, P1 becomes BEATS (−0.051
+   [−0.093, −0.012]) and fix_supported would be true. Keeping the 24 d row (0.09 d, floored to 0.5) while dropping the
+   32 d row is inconsistent. The rule was fixed before extraction and went *against* the candidate, so the
+   preregistered verdict (not passed) is kept; it is logged as a deviation and must be reported with the result.
+2. **Dixon-only reverses the pattern.** Without the single Vazquez block, P1 is BEATS and P2 NO DIFFERENCE. With it,
+   P1 is NO DIFFERENCE and P2 BEATS. The test's outcome rests on one 4-row, figure-read block whose values fall inside
+   the first one or two 2-day sampling intervals.
+3. **"E-AGE beats FIT-ALL" is not a claim.** The protocol lists it as secondary, "reported, no claim". It is removed
+   from the verdict.
+4. **Development LOSO numbers.** Audit A's saved re-check (`audit_scripts/loso_check.py`, finer kappa grid) gives
+   E-AGE 0.255 (I had reported 0.250 from an interactive run with a 0.05 grid), kappa range 0.35-0.39, and 0.255-0.256
+   for Q10 1.5-2.5. M0 0.373 and BLIND 0.407 reproduce exactly. Use 0.255. The conclusions are unchanged.
+5. **Post hoc section.** Each lot's 10 stored rows share one control value, so the 40 ratios are not independent; M0 is
+   no better than BLIND on that metric (0.463 vs 0.451).
+6. **Temperature test, more caveats.** The colour endpoint does not behave like ripening: 4 °C lots reached the limit
+   as early as 10 °C lots, and 22 °C outlasted 10 °C in 2 of 9 blocks. The 9 blocks come from about 4 harvest batches.
+   The direction (M0 worst) holds under both alternative endpoints audit A tried.
+7. **Hashes.** The four JSON outputs were hashed as Windows (CRLF) working-tree files; git stores LF. A Linux
+   reproducer must convert line endings before comparing.
+8. **Database oddity (not this test).** CamposGutierrez2020 is "full text never obtained" in `sealed.json` but is a
+   development source in the analysis table. To be checked in the database README.
+
+**Final wording for the abstract (both audits):** "A one-parameter storage rule fitted on 13 development sources was
+scored once on two sealed storage data sets (five lots). It did not pass its preregistered test; with five lots from two
+sources and one decisive coding choice, the comparison was too small to separate it from the frozen model or from no
+storage effect." Post hoc, labelled: "in all four lots of one blind data set, every storage treatment ripened sooner
+than the unstored control, while the model predicted slower ripening after 1-3 °C storage."

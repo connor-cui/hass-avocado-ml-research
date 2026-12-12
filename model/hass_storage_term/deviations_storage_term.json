@@ -11,6 +11,10 @@
   {
    "logged_utc": "2026-12-12 (after scoring, from audit B)",
    "what": "Timing check: kappa and frozen predictions were fixed at about 14:08; the Hopkirk 1994 notes were written about 14:10 and committed after the preregistration commit, so the exposure could not influence the candidate. The risk logged before extraction (E-AGE over-predicting the 28 vs 14 d shortening) occurred: observed -0.10, E-AGE -0.27, M0 +0.02 log units."
+  },
+  {
+   "logged_utc": "2026-12-12 (after scoring, from audit A)",
+   "what": "Censoring definition: the hashed protocol says 'not reached = censored'; extraction_task.md (written after the hash, before extraction) added 'ripe at removal = censored'. This dropped the Vazquez 8 C / 32 d row. Scoring it as 0 d would make P1 BEATS and fix_supported true. Verdict kept as preregistered-and-extracted (not passed), because the rule was fixed before extraction and went against the candidate; disclosed in README."
   }
  ]
 }
