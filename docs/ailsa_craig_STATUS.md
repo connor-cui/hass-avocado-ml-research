@@ -30,6 +30,17 @@ embargo allowed, parent decides on the name) before the metadata re-screen; sow 
 analyser (test C, the critical path); optional library copies of the 9 priority papers and sending the author emails
 (`docs/ailsa_craig_testB_author_requests_DRAFT.md`).
 
+**All three tomato arms are stopped (2026-12-12), each with its own "STOPPED HERE" note:**
+
+| Arm | Branch | Last commit | Resume note |
+|---|---|---|---|
+| Ailsa Craig (main focus) | `ailsa-craig-tomato` | dee13a7 | this box |
+| Micro-Tom | `claude/micro-tom-f6191f` | 9f54173 | `cultivar_models/micro-tom/docs/micro-tom_STATUS.md` (Phase 1 one step from closing: rerun the saved verification check, hash the inventory; protocol freeze needs the student's yes) |
+| Momotaro | `claude/momotaro-054e9b` | ba56e4a | `cultivar_models/momotaro/docs/momotaro_STATUS.md` (struct batch stopped at 46/80 fits; fit gate stays closed until Micro-Tom freezes and the student confirms) |
+
+The side branches are not merged into `ailsa-craig-tomato`; read their notes with
+`git show origin/<branch>:<path>`. Merge only with the student's OK.
+
 ## Where things stand
 
 | Step | State | Output |
