@@ -3,6 +3,33 @@
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
 session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-12 EST.
 
+## STOPPED HERE (2026-12-12, at the student's request) - resume from this box
+
+Everything is committed and pushed on `ailsa-craig-tomato` (last Ailsa Craig commit before this note: 96b15fb). Nothing
+is running. No test-B or test-C value exists or has been opened.
+
+Done today: test B frozen (224fa30) + Amendment 1 (59d1c9c), hashes in `docs/ailsa_craig_protocol_hashes.md`; sealed
+search finished (1 new eligible unseen lab, Zhang/Leng 2009; 9-paper priority access list
+`results/ailsa_craig_testB_search/access_shortlist.csv`); author-request and OSF drafts written; step-3 refit plan
+(`docs/ailsa_craig_testB_step3_refit_PLAN.md`) critiqued, its resolutions logged before any fit (deviations log 12-12,
+8e3c19c); step-3 code and 9 tests committed (365c954; 43 existing AC tests pass).
+
+**Where it stopped:** step 3 (6-lab refits). The first fit was stopped after about 1 minute and wrote no outputs
+(`results/ailsa_craig_testB_step3/PARTIAL_stopped_fit_lw_b6_20261212.out`). Not started: LOLO, SITAR, baselines,
+directions, D, bootstrap bank, test-C intervals, 19/25 C sensitivity, freezing the fits and their hash section.
+
+**Next AI step (about 8-11 h, run in the background):**
+
+    cd "D:/Connor's_Drive/Codex_Editing" && nohup bash scripts/ailsa_craig/run_testB_step3_20261212.sh T22 fit lolo sitar baselines directions margin bootbank testc > /dev/null 2>&1 &
+
+then the 19 C / 25 C sensitivity, hash every frozen fit output into a "Test B: step 3 fits" section of the hashes file,
+and write the test-C addendum (both models' predicted 15/25 C ratio intervals, overlap stated) before any harvest.
+
+**Waiting on the student (not blocking the refit):** OSF registration (`docs/ailsa_craig_testB_OSF_registration_DRAFT.md`,
+embargo allowed, parent decides on the name) before the metadata re-screen; sow Ailsa Craig seed and find an ethylene
+analyser (test C, the critical path); optional library copies of the 9 priority papers and sending the author emails
+(`docs/ailsa_craig_testB_author_requests_DRAFT.md`).
+
 ## Where things stand
 
 | Step | State | Output |
