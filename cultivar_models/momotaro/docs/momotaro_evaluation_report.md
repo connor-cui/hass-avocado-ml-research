@@ -264,6 +264,33 @@ Regressing the Ea error on the per-series perturbations (output not saved; numbe
   lots probably differ in all three ways (rate, lag, ripeness). Deep research should ask which of these dominates
   between-lot variation in tomato and whether a lag or f0 random effect is identifiable with this design.
 
+### 5g. What if tau is set wrong? (`eval_time_re.py tau`)
+The random effect needs tau, the assumed lot-to-lot SD of log time-scale, fixed in advance. Refits of the first 8
+datasets from 5b/5e with tau 0.05, 0.1 and 0.2 (same datasets, so the rows are paired). True spread s is 0.1 or 0.2.
+
+| True spread s | Model (tau) | Bias | SD | RMSE | Coverage | Misses above / below | Median width | Interval score |
+|---|---|---|---|---|---|---|---|---|
+| 0.1 | frozen | +8.2 | 19.1 | 19.7 | 2/8 | 5 / 1 | 15.7 | 425 |
+| 0.1 | 0.05 (half the truth) | +7.6 | 5.1 | 9.0 | 5/8 | 3 / 0 | 18.8 | 82 |
+| 0.1 | 0.1 (matched) | +5.0 | 5.8 | 7.4 | 7/8 | 1 / 0 | 22.7 | 38 |
+| 0.1 | 0.2 (twice the truth) | +2.5 | 7.9 | 7.8 | 7/8 | 1 / 0 | 25.2 | 51 |
+| 0.2 | frozen | +8.8 | 29.6 | 29.1 | 3/8 | 3 / 2 | 20.2 | 699 |
+| 0.2 | 0.1 (half the truth) | +3.6 | 7.6 | 8.0 | 7/8 | 1 / 0 | 22.0 | 70 |
+| 0.2 | 0.2 (matched) | +2.4 | 8.1 | 7.9 | 7/8 | 1 / 0 | 24.3 | 63 |
+
+(8 datasets per row, so each coverage count has a wide Wilson interval; for 7/8 it is about 0.53-0.98.)
+
+**What it means.**
+- **Setting tau too small is worse than setting it too large.** At s 0.1, tau 0.05 keeps the upward bias (+7.6) and
+  covers 5/8; tau 0.2 covers 7/8 with the smallest bias (+2.5) for about 10% more width. The upward bias seen in 5e
+  shrinks as tau grows. That fits the shrinkage explanation: a small tau pulls lot timing toward zero and the
+  leftover is credited to temperature.
+- **Any tau at or above the true spread works about equally well.** Matched and doubled tau give the same coverage and
+  similar interval scores.
+- **Decision (provisional, logged):** if the random effect is used as a sensitivity model, set tau on the generous
+  side: 0.2 unless the literature review finds that lot-to-lot ripening-time CVs in tomato exceed 20%. This is fixed
+  before any Momotaro data are fitted and is not tuned on any real score.
+
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
 Truth 90: 62.7 (genuine optimum; 16 starts agree; non-PD Hessian -> counts as failure) and 71.0 (converged after
@@ -382,7 +409,7 @@ window" and "beyond it" is planned as an exploratory metric (logged before any r
 | Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
 | Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
 | Timing-noise recovery | done: s = 0.1 gives Ea SD 19 (vs 3.5) and coverage 4/12 | exploratory; never replaces criterion 4 |
-| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau/range batches running | labelled sensitivity after the gate; tau to be fixed before any real score |
+| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau too small hurts more than too large (5g), provisional tau 0.2; range batch running | labelled sensitivity after the gate; tau to be fixed before any real score |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |
