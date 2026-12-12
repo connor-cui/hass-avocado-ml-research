@@ -3,7 +3,8 @@
 Synthetic only; reads existing result rows, fits nothing.  Writes
 results/evaluation/scoreboard_synthetic.csv and .json with, per scenario:
 n, bias, median error, SD, RMSE, MAD, max |error|, coverage with Wilson 95 %, misses above/below the truth,
-median width, mean Gneiting-Raftery interval score (alpha 0.05), SD of the standardised error, median sigma-hat.
+median width, mean and median Gneiting-Raftery interval score (alpha 0.05; the mean is driven by a few large
+misses, so read both), SD of the standardised error, median sigma-hat.
 
 Usage:  python -I evaluation/scoreboard.py
 """
@@ -51,6 +52,7 @@ def metrics(rows, truth):
         "misses_below": int(sum((not r["covers"]) and r["hi"] < truth for r in rows)),
         "median_width": float(np.median([r["hi"] - r["lo"] for r in rows])),
         "mean_interval_score": float(np.mean([iscore(r["lo"], r["hi"], truth) for r in rows])),
+        "median_interval_score": float(np.median([iscore(r["lo"], r["hi"], truth) for r in rows])),
         "sd_z": float(np.std(e / hw, ddof=1)) if n > 1 else float("nan"),
         "median_sigma_hat": float(np.median(sig)) if sig else float("nan"),
     }
@@ -81,7 +83,7 @@ def main():
     for r in out:
         print(f"{r['kind']:6s} s={r['s']:<4} Ea={r['truth']:<4} {r['model']:6s} n={r['n']:2d} bias {r['bias']:+6.1f} "
               f"sd {r['sd']:5.1f} rmse {r['rmse']:5.1f} cov {r['coverage']}/{r['n']} "
-              f"({r['wilson_lo']:.2f}-{r['wilson_hi']:.2f}) width {r['median_width']:5.1f} IS {r['mean_interval_score']:6.1f} "
+              f"({r['wilson_lo']:.2f}-{r['wilson_hi']:.2f}) width {r['median_width']:5.1f} IS {r['mean_interval_score']:6.1f} medIS {r['median_interval_score']:6.1f} "
               f"sd_z {r['sd_z']:.2f}")
 
 

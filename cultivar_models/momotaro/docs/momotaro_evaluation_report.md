@@ -181,8 +181,9 @@ tau 0.1. At Ea 70, 15 C no longer takes off at f0 0.24, and every design except 
   frozen model's estimate actually scatters by. Ea keeps information that a pure time-scale cannot imitate: kclim
   carries Ea_clim while kdiff has its own fixed activation energy, so temperature changes the shape and height of the
   peak, not just its timing.
-- **So the random effect should help a lot, if it works as the linear theory says.** The simulations in 5e confirm
-  this: observed SD 5.2 at s 0.1 against the predicted 5.4.
+- **So the random effect should help a lot, if it works as the linear theory says.** The simulations in 5e are
+  consistent with this: observed SD 5.2 at s 0.1 against the predicted 5.4 (with 12 replicates the 95 % interval for
+  the observed SD is about 3.7-8.8, so the close agreement is partly luck).
 - **Most extra data helps little once timing noise is admitted.** The exception is a series cold enough to sit far from
   the existing ones in 1/T and still ripen. Extra lots at existing temperatures average down the lot noise only
   slowly, because each lot brings its own time-scale.
@@ -211,8 +212,10 @@ No run failed to converge; no interval hit a bound.
 **What it means.**
 - **The random effect does what the linear theory predicted.** At s 0.1 the Ea SD falls from 19 to 5.2. The Fisher
   calculation in 5d predicted 5.4. Coverage goes from 4/12 to 11/12, and the worst error falls from 31 to 12 kJ/mol.
-  The paired sign tests are not significant with 12 pairs (p 0.15 to 0.39). The size of the change is still large:
-  the mean interval score falls about 11-fold at s 0.1 and 8-fold at s 0.2.
+  The paired sign tests are not significant with 12 pairs (p 0.15 to 0.39). The mean interval score falls about
+  11-fold at s 0.1 and 8-fold at s 0.2; the mean is driven by a few large frozen misses, so the robust version is
+  the median: 285 -> 22.5 at s 0.1 and 342 -> 22 at s 0.2 (`scoreboard_synthetic.csv`). Per pair the random effect
+  has the better interval score in 8/12 at s 0.1.
 - **It has a cost when there is no timing noise.** At s 0 the frozen model is better: SD 3.5 against 5.3, interval
   1.8 times narrower, and its interval score is lower on 11 of 12 paired datasets (sign test p 0.006). The two mean
   interval scores are almost equal (19.3 against 20.9), so the price is wider intervals, not missed coverage.
@@ -234,12 +237,12 @@ each simulated dataset (paired). 12 replicates each; truth Ea 59, f0 0.24, sigma
 - **f0lot**: each series has its own ripeness at the start (logit f0 offset ~ N(0, 0.3)), while the fit makes the A3
   series share one f0.
 
-| Lot difference | Model | Bias | Median error | SD | RMSE | Coverage (misses below / above) | Median width | Interval score |
+| Lot difference | Model | Bias | Median error | SD | RMSE | Coverage (misses above / below) | Median width | Interval score |
 |---|---|---|---|---|---|---|---|---|
 | 1-day lag | frozen | +0.7 | +2.5 | 11.6 | 11.2 | 4/12 (4 / 4) | 13.3 | 168 |
-| 1-day lag | random effect | -5.8 | -7.6 | 7.7 | 9.4 | 7/12 (4 / 1) | 21.1 | 63 |
-| f0 offset 0.3 | frozen | +4.0 | -1.3 | 17.0 | 16.8 | 6/12 (2 / 4) | 20.8 | 233 |
-| f0 offset 0.3 | random effect | +4.5 | +3.8 | 8.4 | 9.2 | 8/12 (0 / 4) | 24.3 | 78 |
+| 1-day lag | random effect | -5.8 | -7.6 | 7.7 | 9.4 | 7/12 (1 / 4) | 21.1 | 63 |
+| f0 offset 0.3 | frozen | +4.0 | -1.3 | 17.0 | 16.8 | 6/12 (4 / 2) | 20.8 | 233 |
+| f0 offset 0.3 | random effect | +4.5 | +3.8 | 8.4 | 9.2 | 8/12 (4 / 0) | 24.3 | 78 |
 
 Standardised-error SD: lag 3.28 (frozen) and 1.47 (random effect); f0 offset 3.10 and 1.38. Median |15 C peak-time
 error| for a new lot is about 7.5 days under f0 offsets with either model, against 0.4-0.7 days in every other case.
@@ -250,7 +253,8 @@ Regressing the Ea error on the per-series perturbations (output not saved; numbe
 
 **What it means.**
 - **The random effect still helps when it is the wrong shape, but it no longer gives honest intervals.** Interval
-  scores fall about 3-fold. The SD falls from 11.6 to 7.7 (lag) and from 17 to 8.4 (f0 offset). Coverage reaches only 7/12 and 8/12, below the
+  scores fall about 3-fold on the mean, but on the median only for the lag (60 -> 23; f0 offset 44 -> 34), and per
+  pair the random effect has the better score in only 6/12 (lag) and 7/12 (f0 offset). The SD falls from 11.6 to 7.7 (lag) and from 17 to 8.4 (f0 offset). Coverage reaches only 7/12 and 8/12, below the
   nominal 95%. Per pair the random effect is not reliably better: it has the smaller error in 5/12 (lag) and 6/12
   (f0 offset) pairs.
 - **A lag produces a downward bias of about 6 kJ/mol under the random effect.** That is about 2.6 standard errors from
@@ -281,15 +285,18 @@ datasets from 5b/5e with tau 0.05, 0.1 and 0.2 (same datasets, so the rows are p
 (8 datasets per row, so each coverage count has a wide Wilson interval; for 7/8 it is about 0.53-0.98.)
 
 **What it means.**
-- **Setting tau too small is worse than setting it too large.** At s 0.1, tau 0.05 keeps the upward bias (+7.6) and
-  covers 5/8; tau 0.2 covers 7/8 with the smallest bias (+2.5) for about 10% more width. The upward bias seen in 5e
-  shrinks as tau grows. That fits the shrinkage explanation: a small tau pulls lot timing toward zero and the
-  leftover is credited to temperature.
-- **Any tau at or above the true spread works about equally well.** Matched and doubled tau give the same coverage and
-  similar interval scores.
-- **Decision (provisional, logged):** if the random effect is used as a sensitivity model, set tau on the generous
-  side: 0.2 unless the literature review finds that lot-to-lot ripening-time CVs in tomato exceed 20%. This is fixed
-  before any Momotaro data are fitted and is not tuned on any real score.
+- **Too small a tau loses coverage; too large a tau costs width.** At s 0.1, tau 0.05 keeps the upward bias (+7.6)
+  and covers 5/8 against 7/8 for tau 0.1: a difference of two datasets, so suggestive, not shown (per pair tau 0.1
+  has the better interval score in 6/8, p 0.29). Doubling tau also has a cost, and it is the one clear paired result
+  here: at s 0.1, tau 0.2 has a worse interval score than tau 0.1 on 8 of 8 datasets (p 0.008; means 51 against 38).
+  At s 0.2, half the true spread (tau 0.1) did about as well as matched (7/8 both; 70 against 63).
+- **The upward bias falls as tau grows** (+7.6, +5.0, +2.5), but each step is only about 1.6-1.8 paired SE. It fits
+  the shrinkage explanation (a small tau pulls lot timing toward zero and the leftover is credited to temperature);
+  it is not established.
+- **Decision trail (deviations log):** provisional tau 0.2 on this evidence; raised to 0.3 on 12-11 from the
+  literature review (band 0.2 and 0.5), never lowered. Since the A3 series are one split harvest lot (12-12 row),
+  tau 0.3 is likely on the wide side for this design, and the paired result above says that costs interval
+  score. The 0.2 end of the band is reported alongside. Nothing here is tuned on any real score.
 
 ### 5h. Does it hold at other true Ea values? (`eval_time_re.py range`)
 Timing spread s 0.1, true Ea 35 or 90 (f0 0.24, sigma 0.15), frozen and random effect (tau 0.1) on the same 8
@@ -306,16 +313,20 @@ datasets each. For comparison, 5a gives the no-noise frozen results at the same 
 
 **What it means.**
 - **At low Ea (35) the random effect is close to ideal.** No bias, SD 3.9, every interval covers, and the interval
-  score falls 13-fold. The frozen model at this truth covers only 3/8.
+  score falls 13-fold on the mean (median 102 -> 14; better in 5/8 pairs). The frozen model at this truth covers only
+  3/8.
 - **At high Ea (90) both models read about 18 kJ/mol low.** Timing noise makes the known low bias (5a: median 0.93
   without noise) about three times worse. The random effect does not remove it. Its intervals still cover in 8/8,
-  only because they are about 50 kJ/mol wide and reach far upward. The cause is section 4: above about 85 the 15 C
+  only because they are about 50 kJ/mol wide and reach far upward. Its interval score is not better than the frozen
+  one on the median (50 against 52; better in 4/8 pairs). The cause is section 4: above about 85 the 15 C
   series cannot take off, so nearly all temperature information comes from 20 C against 25 C. That is exactly the
   contrast lot timing disturbs (5c).
-- **The +3 bias at Ea 59 (5e) is not general.** It is absent at 35, and it reverses to a large negative one at 90.
+- **The +3 bias at Ea 59 (5e) is not general.** It is not detected at 35 (+0.4; the difference from Ea 59 is
+  3.9 +- 2.0 SE with 8 replicates), and it reverses to a large negative one at 90.
   How biased the estimate is depends on where the true Ea sits relative to the take-off threshold.
-- **So a high Momotaro estimate would need care.** If the fit lands at or above about 80, the point estimate is
-  probably too low and only the upper part of the interval is informative. Report the interval, not the point.
+- **So a high Momotaro estimate would need care.** These runs show that a true Ea of 90 is read low; they do not
+  show the reverse (what the truth is, given a high estimate), which needs a simulation over a range of truths.
+  Until then, if the fit is high, report the interval (and its upper part) rather than the point.
 
 ### Earlier dry runs (made-up daily design, true Ea 70; 2 replicates per truth)
 Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, does not cover), 59.2 (covers).
@@ -405,9 +416,12 @@ All numbers synthetic. One table of every scenario: `results/evaluation/scoreboa
 width, interval score, standardised-error SD, sigma-hat.
 
 1. **The frozen model's intervals are far too narrow whenever lots differ, and the residuals do not show it.**
-   Standardised-error SD is 3.1-5.0 under every kind of lot difference tested (should be 1); coverage 3/8-6/12.
+   Standardised-error SD is 3.1-5.0 in the 12-replicate cells at Ea 59 and at Ea 35 (should be 1); coverage
+   3/8-6/12. The exception is Ea 90 (sd_z 1.44, coverage 5/8), where the intervals are wide anyway.
    sigma-hat only rises from 0.15 to 0.17-0.22, so a good-looking fit says nothing about this. This is the most
-   serious problem for the real run. *Fix in hand:* the per-series timing random effect (5e) brings the
+   serious problem for the real run, with one caveat: the A3 series are one harvest lot split across temperatures
+   (12-12 log row), so the real lot-vs-temperature confounding is probably weaker than in these simulations, which
+   draw an independent perturbation per series (a hypothesis, not tested). *Fix in hand:* the per-series timing random effect (5e) brings the
    standardised-error SD to 0.7-1.5 in every scenario and coverage to 7/8-8/8 or 10-11/12 when lots differ in rate.
 2. **Ea is carried by the 20 C vs 25 C contrast, which lot timing disturbs** (5c). One lot per temperature means one
    unlucky lot moves Ea by about 12 kJ/mol per 10 % timing error. *Fix:* the random effect (statistical), and, for any
@@ -416,22 +430,27 @@ width, interval score, standardised-error SD, sigma-hat.
    a -6 kJ/mol bias. A per-lot ripeness (f0) offset: coverage 8/12, and the new-lot 15 C peak is off by about a week
    in either model. *Candidate fixes (untested):* a per-series lag term, a per-lot f0 random effect, or a combined
    model; which one is identifiable with 8 series is the main open question for the literature review.
-4. **High Ea is biased low, and timing noise makes it worse** (5h, 4). At truth 90 both models read about 18 low
-   (5a without noise: 7 low). The cause is the threshold: above about 85 the 15 C series cannot take off. The random
+4. **High Ea is biased low, and timing noise makes it worse** (5h, 4). At truth 90 both models read low by about
+   18 on the mean (medians -23 frozen and -19 random effect); 5a without noise: median 6 low. The cause is the threshold: above about 85 the 15 C series cannot take off. The random
    effect keeps coverage (8/8) only through very wide, upward-skewed intervals. *Consequence:* if the real estimate is
    high, report the interval, not the point.
-5. **tau must be chosen in advance, and too small is the costly error** (5g). tau 0.05 against a true 0.1 gives
-   coverage 5/8 and +7.6 bias; tau at or above the truth works. *Decision:* provisional tau 0.2, logged.
+5. **tau must be chosen in advance, and both directions cost** (5g). tau 0.05 against a true 0.1 gave coverage 5/8
+   and +7.6 bias (suggestive); doubling tau gave a worse interval score on 8/8 datasets (p 0.008). *Decision:*
+   tau 0.3 from the literature (band 0.2 and 0.5), logged 12-11, never lowered; likely on the wide side for the
+   split A3 lot.
 6. **Bayesian sampling is not usable yet** (6b): R-hat 1.55, posterior mass leaking onto the high-Ea ridge, median
-   about 80 against a mode at 63. Laplace SDs are 1.3-2.2x too small (5a). *Fix:* profile intervals stay primary; a
+   about 80 against a mode at 63. Laplace SDs are 1.3-2.2x too small at the real design (5a; 1.5-3x in the earlier
+   dry run, section 6). *Fix:* profile intervals stay primary; a
    sampler suited to ridges/kinks or a reparameterisation is a research topic.
 7. **The priors put most mass on "no climacteric" at 15 C** (section 3); the Ea prior SD (20) equals the data SD.
 8. **The comparator is fragile** in two folds (2-series fit; time extrapolation), so those folds are weak tests.
 9. **Statistical power is tiny by design:** 3 LOTO folds cannot give a sign-test p below 0.125 even if the model wins
    all three; judge per-fold differences against the 10 % margin.
-10. **Small simulation sizes.** 8-12 replicates per scenario give Wilson coverage intervals about 0.3-0.4 wide; the
-    paired sign tests in 5e/5f are not significant. Claims above are about large effects only (for example interval
-    score 3-13x lower), not about small differences.
+10. **Small simulation sizes.** 8-12 replicates per scenario give Wilson coverage intervals 0.32-0.56 wide. Most
+    paired sign tests are not significant; the exceptions are 5e at s 0 (frozen better on 11/12, p 0.006) and 5g
+    (tau 0.2 worse than 0.1 on 8/8, p 0.008). Mean interval scores are driven by a few large misses (each miss is
+    multiplied by 40), so read the medians in `scoreboard_synthetic.csv` too: the random effect's advantage is large
+    on the median under rate differences and lags, and roughly a tie at Ea 90 and under f0 offsets.
 
 Earlier wording kept for the record: item 1 of the 12-10 diagnosis said 99 % of the Ea information is the A3 15 C
 trace; 5c showed that is the conditional share only, and the timing error comes from 20 C vs 25 C.
@@ -447,7 +466,7 @@ trace; 5c showed that is the conditional share only, and the timing error comes 
 | Ensemble MCMC sampler | 3000-step test: not converged (R-hat 1.55) | candidate only; needs log-gap parameterisation or tempering before use |
 | Starts study (160 LHS starts) | done: 8 starts found the best basin 6/6; no deviation | exploratory |
 | Timing-noise recovery | done: s = 0.1 gives Ea SD 19 (vs 3.5) and coverage 4/12 | exploratory; never replaces criterion 4 |
-| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau too small hurts more than too large (5g), provisional tau 0.2; at Ea 35 near ideal (8/8, no bias), at Ea 90 covers 8/8 but both models read ~18 low (5h) | labelled sensitivity after the gate; tau to be fixed before any real score |
+| Per-series random time-scale (or simulation-calibrated interval inflation) | built and tested on synthetic data (5e): Ea SD 19 -> 5.2 and coverage 4/12 -> 11/12 at s 0.1; costs 1.8x width when there is no timing noise; under a lag or per-lot ripeness offset (5f) it helps (interval score 3x lower) but covers only 7/12 and 8/12; tau must be fixed in advance and both directions cost (5g), tau 0.3 from the literature; at Ea 35 near ideal (8/8, no bias), at Ea 90 covers 8/8 but both models read ~18 low (5h) | labelled sensitivity after the gate; tau to be fixed before any real score |
 | Timing metrics (onset, peak time, peak-height ratio) | to log before any real score | secondary metrics |
 | Extra baselines (log-normal/Gompertz peak with Arrhenius time; nearest-temperature Q10 curve) | planned | exploratory, "also reported, no test" |
 | Inside/beyond training window split of fold scores | planned | exploratory diagnostic |

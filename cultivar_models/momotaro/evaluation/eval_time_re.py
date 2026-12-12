@@ -7,8 +7,9 @@ f0 0.24, sigma 0.15, lab scale 1), with one of three between-series perturbation
   scale  - each series' clock runs at exp(e), e ~ N(0, s)  (the effect the random effect models)
   shift  - each series is delayed/advanced by d ~ N(0, s) days  (misspecified: a lag, not a rate)
   f0lot  - each series' logit f0 is offset by N(0, s), while A3 shares one f0 in the fit  (misspecified: maturity)
-For kind = scale and truth 59 the random streams equal evaluation/eval_timing_noise.py, so the frozen rows
-reproduce that study exactly (a reproducibility check).
+For kind = scale and truth 59 the random streams equal evaluation/eval_timing_noise.py, so its frozen rows are the
+paired frozen fits for these datasets (no frozen scale/59 refit is run here; an independent check replayed the seed
+key and reproduced all 504 stored time-scale perturbations exactly, 2026-12-12).
 
 Replicates: 12 for core and mech, 8 for tau and range (compute: one fit plus profile takes 10-30 min on one core).
 Fits: frozen (Spec()) or random effect with tau = 0.05 / 0.1 / 0.2; 4 starts centred at the truth (as in
@@ -42,8 +43,7 @@ SEEDS = {"scale": 20261212, "shift": 20261213, "f0lot": 20261214}
 
 # scenario = (kind, s, truth Ea, model)
 BATCHES = {
-    # frozen rows for scale/59 already exist (eval_timing_noise.py, identical data); only one is refitted here, as a
-    # reproducibility check (frozen, s = 0.1, rep 0 must give Ea 77.6)
+    # frozen rows for scale/59 already exist (eval_timing_noise.py, identical data); none is refitted here
     "core": [("scale", s, 59.0, "re10") for s in (0.0, 0.1, 0.2)],
     "mech": [("shift", 1.0, 59.0, m) for m in ("frozen", "re10")] + [("f0lot", 0.3, 59.0, m) for m in ("frozen", "re10")],
     "tau": [("scale", 0.1, 59.0, "re05"), ("scale", 0.1, 59.0, "re20"), ("scale", 0.2, 59.0, "re20")],
