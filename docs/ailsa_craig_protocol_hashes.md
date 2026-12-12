@@ -80,3 +80,25 @@ AI-written (Claude), after the research-grade audit. Nothing above is edited; th
   (`docs/ailsa_craig_protocol_screen.md`, "Result (2026-12-05)"). The values were therefore seen during data
   checking, before the freeze, though not used in model choice. A reader should weigh test A as pre-registered
   with disclosed prior exposure of the data checkers (Weston et al. 2019, doi:10.1177/2515245919848684).
+
+## Test B: protocol freeze (2026-12-12)
+
+Frozen at commit `224fa30` after the student's approval in chat (2026-12-12). Hashes are of the committed bytes,
+reproducible with `git show 224fa30:<path> | sha256sum`. They fix the protocol, the sealed-search protocol and the
+candidate list as they stood at the freeze, before any test-B value was opened (none has been: the search recorded
+design facts only; `results/ailsa_craig_testB_search/exposure_log.md`).
+
+| File (at 224fa30) | SHA-256 |
+|---|---|
+| `docs/ailsa_craig_testB_protocol_FROZEN_20261212.md` | `f146cffadebd6e2419a470063aacb2db3004ea8674d2b49443490a963a0be363` |
+| `docs/ailsa_craig_testB_search_protocol.md` | `e95670904d25296fcbedc5b2f23b68084eb30d60c134b541682544664cf892bb` |
+| `results/ailsa_craig_testB_search/candidates.csv` | `43fd0f14511ed033152e5c810c21ce0629933ac1a65911479103bbffc275643e` |
+| `results/ailsa_craig_testB_search/clusters.csv` | `8a6ce6deed9f16b51e9dc87186675ac6e29a2b4f471f15e55ffde802f5488d21` |
+| `results/ailsa_craig_testB_search/needs_access.csv` | `0e2b22efd8ed1a83c34b86d039a038f29416be55f767599fe920e952c7e572e0` |
+| `results/ailsa_craig_testB_search/exposure_log.md` | `09324db7d34470d249a44bc8b77a71f468d7fc832ab8586f968bfa58edb335e1` |
+| `results/ailsa_craig_testB_search/already_inventoried.csv` | `a4ee6e890a6388ec1f7e35b3a74ce6b9893ad45f5c16fbbe464f0c5694b689ac` |
+| `results/ailsa_craig_testB_search/search_deviations.md` | `d9af826f921cdd8b2beac06522d4ccb77f76cfb8f9dbf4178d7143467039ab20` |
+
+Next (protocol section 7): OSF registration of the frozen protocol and search protocol (the student's action;
+embargo allowed) before step 2 (metadata re-screen), then 6-lab refits frozen by hash before any sealed digitisation.
+The GitHub push of 224fa30 is the interim timestamp until the OSF registration exists.
