@@ -1,5 +1,30 @@
 {
- "deviations": [],
+ "deviations": [
+  {
+   "logged_utc": "2026-12-12T04:50:16.566005+00:00",
+   "what": "Order: lot labels were pushed (27d490f, 04:32 UTC) before the frozen predictions (a440b70, 04:36), and the runs overlapped; the protocol lists the freeze first. Harmless: the freezer reads only the value-free task file. Logged after audit A."
+  },
+  {
+   "logged_utc": "2026-12-12T04:50:16.566005+00:00",
+   "what": "Coverage definition: score_database.py pools both chambers' draws; the protocol says union of per-chamber 5-95% intervals (86.0% vs 85.3%). Logged after audit A."
+  },
+  {
+   "logged_utc": "2026-12-12T04:50:16.566005+00:00",
+   "what": "Task file: the hashed lot_assignment_task.csv did not apply the protocol's untreated-arm filter fully (79 extra rows, 77 controlled-atmosphere arms). All 77 were labelled non-air and dropped, so there is no effect on any result. Logged after audit A."
+  },
+  {
+   "logged_utc": "2026-12-12T04:50:16.566005+00:00",
+   "what": "Reporting: the README treats the one-source T verdicts (H1/H2 'LOSES') as uninformative instead of quoting them, because a one-cluster bootstrap has zero width. Logged after audit A."
+  },
+  {
+   "logged_utc": "2026-12-12T04:50:16.566005+00:00",
+   "what": "Latent bug (not triggered in any scored row): a row with storage days but a blank storage temperature is treated as unstored (freezer and scorer). It must be guarded in a versioned scorer before the post-hand-check rerun."
+  },
+  {
+   "logged_utc": "2026-12-12T04:50:16.566005+00:00",
+   "what": "Hashes in protocol_database_test_hashes.json are of the Windows (CRLF) working-tree copies; git blobs are LF. Verify with the working tree or with CRLF conversion."
+  }
+ ],
  "notes": [
   {
    "utc": "2026-12-12T04:32:32.347880+00:00",

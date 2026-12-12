@@ -72,3 +72,50 @@ The evidence is **out-of-sample but not fully blind**:
 - `lot_assignment_task.csv` (value-free) → `lot_assignment.csv`
 - `score_database.py` → `results/score_database.json`
 - `deviations_database_test.json`
+
+## Corrections after the two AI audits (12 Dec 2026, appended; text above left as first written)
+
+Both audits (`audit_database_A.md`, `audit_database_B.md`) returned **CONFIRMED WITH CORRECTIONS**.
+- Every number reproduced independently.
+- The order of events was confirmed (GitHub push log).
+- The scorer was unchanged after hashing.
+
+These corrections supersede the text above:
+
+1. **Storage direction: withdrawn.** "Signed error +0.24 … too little ripening progress during cold storage" and "storage response is too weak" do not hold up.
+   - The +0.24 averages over *blocks*, and Vuthapanich 1995 supplies 15 of the 38. Counting sources equally, as the main metric does, it is +0.015 (7 of 13 sources positive), and −0.11 without Vuthapanich.
+   - The error depends on storage temperature:
+     - At 0–2 °C the model gets the direction wrong: it predicts storage lengthens the time to ripe, but fruit ripen sooner.
+     - At 4–7 °C its effect is too weak.
+     - At 8 °C and above it predicts too much ripening.
+   - The model has no chilling-driven ripening pathway, which is a plausible reason for the cold-end error (a hypothesis, not tested).
+2. **H3 (vs "no storage effect") is INCONCLUSIVE, not parity.** It was robust to every alternative labelling audit B tried.
+3. **H4 (loses to the fitted rule) is a narrow, fragile loss.**
+   - The direction was the same in every variant (+0.085 to +0.165).
+   - The verdict flips to NO DIFFERENCE under any of these:
+     - a 0.25 d floor;
+     - eating-ripe endpoints only;
+     - pooled-composite lots;
+     - dropping any one of 5–6 of the 13 sources.
+   - A sign test on 3 of 13 sources gives p ≈ 0.09.
+   - The fitted rule has **one** usable parameter per block type (k for storage), not two. Its LOSO estimates are stable (−0.10 to −0.14).
+4. **The unseen-only sub-analysis is "coordinator-unseen", not blind.** The lot-labelling agent saw outcome numbers in 3 of its 5 sources (Chaplin 1984, Chirinos 2022, Villanueva 1990).
+5. **Ripening temperature was not testable under the preregistered eligibility rules.** The data themselves don't rule out a test. The protocol expected about 5 temperature sources and got 1.
+   - **The one block (Donadon 2009) is a weak test.** Its endpoint is how long the skin looks acceptable, not softening, and its 10 °C value is cut off by the 21-day observation window.
+   - **Benitez 2021 and WUR 2005 Exp 2 were excluded under unevenly applied rules.** Audit B found uneven handling of brief pre-storage steps, transport and "pooled" lots.
+   - **Post hoc and descriptive only (not to be quoted as a result):** on those excluded temperature series, the mechanism did clearly better than "no effect" and than Q10 = 2. Both sources are seen or exposed, and 2–3 sources are too few for any verdict.
+6. "Cold storage really does shorten the remaining time" should read "on average across these sources".
+7. Coverage was computed by pooling both chambers' draws. The protocol's union-of-intervals definition gives **86.0%**, not 85.3%.
+8. The commit message of `a440b70` says 106 conditions. The frozen files hold **102** (unstored rows collapse to one condition per ripening temperature).
+
+**What a referee would still attack:**
+- only 13 clusters for S and 1 for T;
+- mixed endpoints, though audit B found that shifting the peak endpoints made the model look worse, not better;
+- the 0.5 d floor on 0-day values;
+- coordinator exposure;
+- the pending student hand check.
+
+**Fixes for any rerun:**
+- A versioned, preregistered amendment that applies the eligibility rules evenly, or a test on sealed/unseen temperature data.
+- Effect sizes with intervals, plus leave-one-source-out results, endpoint strata and a mixed-model check.
+- A figure of errors by storage temperature.
