@@ -15,7 +15,11 @@ working tree on `ailsa-craig-tomato`). Folder: `model/hass_direct_ml/`. Full wri
   4. Wave 1: all 61 A-grade sources double-read.
   5. Merge so far (`99d3612`): 382 agreed ripening-time rows from 31 sources; about 1,800 items queued for a third read, many of them format mismatches.
   6. Still to do: improve the merge, run the third reads, then wave 2 (107 B-grade rows).
-- **Needs the student:** 12 sources are behind bot checks or failing servers and need a manual browser download (list in `data/hass_ripening_db/extraction/*/log.md`; "not obtained").
+- **Resume point (11 Dec, 19:55):** wave 1 + third reads are complete (`adjudicate.py` -> `merged/*_final.csv`: 640 primary ripening rows from 39 sources, 912 primary firmness points). Wave 2 (`extraction_batches/wave2_batch1-6.csv`) is in progress:
+  - **Batches 1–3:** both readers were interrupted by a usage limit and then resumed. Their partial output is committed (`416c57d`).
+  - **Batches 4–6:** not started.
+  - **After wave 2:** rerun `merge_readers.py`, build third-read task lists for the wave 2 sources, run the third reads, then `adjudicate.py`. After that, produce the 15% student spot-check list (rng 20261212).
+- **Needs the student:** 11 sources (see `data/hass_ripening_db/MANUAL_DOWNLOADS.md`) are behind bot checks or failing servers and need a manual browser download (list in `data/hass_ripening_db/extraction/*/log.md`; "not obtained").
 
 ## Latest (11 Dec): temperature-model evaluation, refinements, blind holdout 3
 
