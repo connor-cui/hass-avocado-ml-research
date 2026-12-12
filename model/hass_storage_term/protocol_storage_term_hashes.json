@@ -1,0 +1,16 @@
+{
+ "hashed_utc": "2026-12-12T19:11:08.870934+00:00",
+ "note": "hashed before any sealed value was extracted",
+ "sha256": {
+  "protocol_storage_term.json": "a6ee7f984d5478a59adb042fa5a63bd4ffec120ea99a50f6f724d8491ad3ec57",
+  "score_sealed.py": "1989a6128291c6e1aafbafc84782b4edcb2fd4fc5f8176bb813a4e2b570dfe24",
+  "freeze_sealed.py": "61b84ca8ed2c1976da109322471eaad43f3e6a248cb6fe8c0772509f841fcd2c",
+  "frozen_sealed.json": "ef81c18c026df797e7d120f13f0f5d35295666f0f623fed0b611bb5296b30fc4",
+  "fit_kappa.py": "ee66f6a57a40db37bdd0c25d98b929ce74d090d2f71345785aac026990c86ed4",
+  "kappa.json": "2a758a38c8547100d693e7d0357c9849b9f63b62851c8eb172a2749292e2cbce",
+  "fit_fitall.py": "364dd3508095cda35a982b8702edd2cad54b08948b6497c993d0af1273eff5ec",
+  "fitall.json": "e6a5aeb85f2fdbb60637db14edadd0fb12450fbc2a949736ba698923eee3e6d7",
+  "dev_residuals.py": "7b6d01c7cdffadc3a71b8c983d95fc9d7ae29e41e669bcbb1e2f39f32f0ce074",
+  "dev_residuals.json": "04e387173742d2b6bcdd23eb8a6d667af7e8aa66ce2a330430f2159d8564c02a"
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Blind test of a candidate storage term (E-AGE) on the sealed database groups, plus a secondary blind ripening-temperature test",
+  "date": "2026-12-12",
+  "authorship": "AI-written (Claude) at the request of the Model-IT abstract session (item 4; item 5's honest replacement). Student review pending.",
+  "status": "Written, frozen and pushed BEFORE any sealed value is extracted. The sealed groups were drawn on 11 Dec (data/hass_ripening_db/sealed.json, commit d9815bf, seed 20261211) and have not been opened beyond Methods. The coordinator has seen only the design fields in data/hass_ripening_db/sources.csv.",
+  "sealed_groups": {
+    "DG_Dixon2008_lowtemplimits": "primary S test: air storage 1/2/3/4/5 C x 14/28 d (+ unstored), ripening 19.5 C, 2 orchards x 2 harvests",
+    "DG_VazquezLopez2022_Agrociencia": "S test, included only if it reports days to a ripe endpoint after transfer from 8 C AIR storage to a constant ripening temperature (MAP arms are excluded by the air rule)",
+    "DG_RodriguezAlarcon2021_UVG": "secondary T test: constant 4, 10, 22 C (unstored); endpoint is export acceptability, so family shelf_life"
+  },
+  "development": {
+    "data": "only the 13 database sources already scored in the database test (S blocks; data/hass_ripening_db/merged/ripening_times_analysis.csv with lot_assignment.csv). No sealed value is used.",
+    "finding": "Frozen M0's centred residual by storage band (dev_residuals.py): 0-2 C -0.60 (3 sources), 3-7 C -0.17 (12), 8 C+ +0.51 (4). Terms added ON TOP of M0's in-storage dynamics (linear, log-duration, chilling-threshold Tc 4-8 C) reached LOSO 0.30-0.35; replacing M0's in-storage dynamics with an equivalent age reached 0.250 (M0 0.373, FIT-LOSO 0.248, BLIND 0.407). A band-pass chilling state from the literature pass (research_notes/Hass chilling storage and UDE fixes/storage_term_forms.md) was not chosen: its band edges would be read off the same residuals, and the dev threshold surrogates gave no gain.",
+    "candidate": "E-AGE. During storage, the mechanism's in-storage ODE is replaced by an equivalent age t_eq = KAPPA * storage_days * 2**((storage_T - 20)/10) days at 20 C. Post-storage days = M0_unstored(ripening_T) * max(1 - t_eq / M0_unstored(20 C), 0). One fitted parameter: KAPPA = 0.35 (fit_kappa.py, all 13 dev sources; LOSO range 0.35-0.40). Q10 fixed at 2. M0 itself (central parameters, chamber 0.0) is unchanged and still supplies the ripening-temperature effect.",
+    "biological_reading": "Fruit age during cold storage at a rate that follows temperature smoothly (Q10 = 2), instead of the mechanism's in-storage dynamics, which predict that 1-3 C storage delays later ripening."
+  },
+  "frozen_predictions": "frozen_sealed.json (freeze_sealed.py; same freeze machinery and 120 s limit as the database test). Conditions outside the frozen grid are excluded and counted, never computed after extraction.",
+  "competitors": {
+    "S": ["E-AGE (candidate)", "M0 FACTOR (frozen, central, chamber 0.0)", "BLIND (storage has no effect)", "FIT-ALL (database FIT form refitted on all dev blocks, fitall.json; frozen)"],
+    "T_secondary": ["M0 FACTOR", "BLIND", "Q10-2", "FIT-ALL"]
+  },
+  "extraction": {
+    "who": "two independent AI readers per sealed source; each sees only the source PDF/text and this extraction schema, never any prediction, the other reader, or this protocol's competitors' values",
+    "schema": "extracted_sealed.csv: source_id, lot_id, endpoint_family, storage_T_C, storage_days, ripening_T_C, value_days, censored (yes/no), air_yes_no, rh_pct, drop_m, note. value_days = days after transfer to the ripening temperature (unstored: days from the start of ripening). lot = orchard x harvest (Dixon), harvest/consignment (others). Values read from figures are marked in note.",
+    "agreement": "as protocol_database.json: within 10% or 0.3 d agree -> mean; otherwise a third blind reader decides by median and the row is flagged",
+    "endpoint_rules": "Dixon: eating ripe as the paper defines it (family eating_ripe). Vazquez: days at the ripening temperature until mean firmness first reaches 15 N or the paper's own ripe criterion, linearly interpolated between sampling days; family eating_ripe; not reached = censored. Rodriguez Alarcon: days to the thesis's export-acceptability limit (family shelf_life); not reached within the observation window = censored. A paper's mean over lots is used only if lots are not reported separately (then lot_id = 'all').",
+    "untreated_rule": "Rodriguez Alarcon: every RH x drop combination is its own T block (the factors are held fixed within a block); no arm is dropped."
+  },
+  "scoring": {
+    "script": "score_sealed.py (hashed with this file)",
+    "error": "block-centred log days, observations and predictions floored at 0.5 d; mean absolute centred error per block",
+    "blocks": "S: same source, lot, endpoint family and ripening T, >= 2 storage conditions. T: same source, lot, family, storage and RH x drop, >= 2 ripening temperatures. Censored rows and rows where any competitor is undefined are dropped from the block for all competitors (matched cells); a block needs >= 2 remaining rows.",
+    "inference": "paired bootstrap over BLOCKS (the sealed draw leaves 1-2 sources per test, so the database test's source bootstrap is impossible), 10,000 resamples, seed 20261212; BEATS if the 95% interval of (a - b) is below 0, LOSES if above, otherwise NO DIFFERENCE. Per-source mean differences are reported beside it. Blocks within one source are not independent experiments, so any verdict generalises only to that source's conditions.",
+    "primary": {
+      "P1": "E-AGE vs M0 FACTOR on S blocks",
+      "P2": "E-AGE vs BLIND on S blocks",
+      "fix_supported": "only if P1 and P2 are both BEATS"
+    },
+    "secondary": ["E-AGE vs FIT-ALL on S blocks (expected close; reported, no claim)", "M0 vs BLIND on S blocks", "errors by storage band 1-2 C / 3-5 C / 8 C", "T test (Rodriguez Alarcon): M0 vs BLIND, M0 vs Q10-2, M0 vs FIT-ALL; a T verdict is quoted only with >= 3 blocks and a non-zero-width interval, otherwise descriptive. M0 is undefined at constant 4 C (never ripens at chamber 0.0), so 4 C rows drop out by the matched-cell rule."]
+  },
+  "what_counts_as_failure": "Any outcome other than fix_supported is reported as 'the candidate storage term did not pass its blind test', with the numbers. No second candidate will be scored on these sealed groups.",
+  "no_peeking": "No sealed value exists in any file before this protocol, the scripts, kappa.json, fitall.json and frozen_sealed.json are hashed and pushed. Extraction starts only after that commit."
+}
