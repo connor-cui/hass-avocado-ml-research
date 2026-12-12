@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import csv
 import glob
+import html
 import os
 import re
 import sys
@@ -56,8 +57,8 @@ PATS = {
                              r"laser[\s\-]based|ethylene (?:production|emission|evolution|release|content|"
                              r"concentration|rate|level|measurement|determination|analys[ie]s)|"
                              r"(?:production|emission|evolution|release|rate) of ethylene|"
-                             r"ethylene (?:was|were) (?:measured|determined|quantified|analy[sz]ed|detected)|C2H4|"
-                             r"[nµμu]L\s*[·./]?\s*(?:C2H4\s*)?(?:g|kg)", re.I),
+                             r"ethylene (?:was|were) (?:measured|determined|quantified|analy[sz]ed|detected)|C ?2 ?H ?4|"
+                             r"[nµμu]L\s*[·./]?\s*(?:C ?2 ?H ?4\s*)?(?:g|kg)", re.I),
     "f_postharv": re.compile(r"after harvest|days? of storage|stored at|post[\s\-]?harvest|detached|\bDAH\b|"
                              r"shelf[\s\-]life|storage at", re.I),
     "f_mg": re.compile(r"mature[\s\-]green|\bMG\b|breaker", re.I),
@@ -162,6 +163,9 @@ def flags_for(pmcid: str) -> dict | None:
                 return None
             time.sleep(4 * (k + 1))
     txt = dehyphen(re.sub(r"<ref-list.*?</ref-list>", " ", txt, flags=re.S))   # ignore reference lists
+    # Third-check fix (2026-12-11): match on text, not raw XML. Tags and line breaks inside phrases such as
+    # "ethylene <italic>production</italic>" or a line break between "ethylene" and "production" blocked the flag.
+    txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", txt)))
     out = {f: bool(p.search(txt)) for f, p in PATS.items()}
     del txt                                                               # nothing is kept
     return out

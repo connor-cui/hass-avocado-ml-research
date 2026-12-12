@@ -67,7 +67,7 @@ INSTITUTE = {
     "C235": "MX-Sinaloa", "C252": "CN-HZAU-Hort",   # C252: Europe PMC affiliation = MOE Key Lab of Horticultural Plant Biology (HZAU)
     "C299": "CN-SUSTech-Biology", "C300": "TR-Akdeniz-Hort", "C301": "JP-Meijo-Agr",   # C301 from the paywalled full text (corresponding address)
     "C316": "CN-NWAFU-Hort", "C324": "CN-Chongqing-LifeSci", "C350": "CN-ZJU-Hort",   # batches 7-8
-    "C390": "BR-USP-IB-Botanica", "C391": "BR-USP-FCF",   # batch 9 theses (C390 = thesis of C035)
+    "C390": "BR-USP-IB-Botanica", "C391": "BR-USP-FCF-FoodNutrition",   # batch 9 theses (C390 = thesis of C035)
     "C442": "BR-UFPel",   # batch 11: screener could not verify the department; Toulouse co-authors (links by authors, not by key)
 }
 DUPLICATES = {"C267": ("C114", "bioRxiv preprint of the published paper"),
@@ -390,14 +390,21 @@ def main() -> None:
                 s_["harvest_stage"] = SERIES_STAGE[s_["series_id"]]
             s_["domain"] = "duplicate record" if r["duplicate_of"] else domain(r, temp, s_["harvest_stage"])
             m_pts = re.match(r"\s*(\d+)\b", r["n_points"] or "")
-            ok_pts = bool(m_pts) and int(m_pts.group(1)) >= 4 and "~" not in (r["n_points"] or "")
-            s_["grade_points_check"] = (f"{r['grade']} -> B: >= 4 points not verified" if r["grade"] in ("A", "A-")
-                                        and not ok_pts else r["grade"])
+            ok_pts = (bool(m_pts) and int(m_pts.group(1)) >= 4 and "~" not in (r["n_points"] or "")
+                      and "unv" not in (r["n_points"] or "").lower())
+            # Third check: the 4-point rule applies to every claim-domain series, not only to A/A- rows.
+            claim_row = s_["domain"].startswith(("in domain", "conditional"))
+            if ok_pts or not (r["grade"] in ("A", "A-") or claim_row):
+                s_["grade_points_check"] = r["grade"]
+            elif r["grade"] in ("A", "A-"):
+                s_["grade_points_check"] = f"{r['grade']} -> B: >= 4 points not verified"
+            else:
+                s_["grade_points_check"] = f"{r['grade']}: >= 4 points not verified"
             cells = " ".join((r["units"], r["notes"], r["replicates_and_error"])).lower()
             s_["basis"] = ("fresh weight" if re.search(r"\bfw\b|fresh", cells) else
                            "dry weight" if re.search(r"\bdw\b|dry weight", cells) else "unv. (Phase 4)")
             s_["enclosure"] = ("closed container (screener cells)" if re.search(r"jar|sealed|container|airtight|"
-                               r"closed|chamber|vial|bag", cells) else "unv. (Phase 4)")
+                               r"closed(?!\s*access)|chamber|vial|bag", cells) else "unv. (Phase 4)")
             s_["colour_metric"] = r["colour_measured_same_expt"]
             series.append(s_)
 

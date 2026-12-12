@@ -5,8 +5,11 @@ Forward: papers citing each seed (Europe PMC /citations by PMID). OpenAlex was u
 not used. Bibliographic fields only; no abstracts. Seeds are given as DOIs on the command line (the A, A- and B
 rows of the inventory). Writes results/inventory/raw/S6_back.csv and S6_fwd.csv in the search-CSV format.
 
-Run:  python -I micro_tom/inventory_snowball.py [--suffix=_2] DOI [DOI ...]
+Run:  python -I micro_tom/inventory_snowball.py [--suffix=_2] [--oc-only] DOI [DOI ...]
 (2026-12-10: second run with --suffix=_2 from the A/A-/B papers that were not seeds in the first run.)
+(2026-12-11, third independent check: forward snowballing had no source for seeds without a PMID. Those seeds now
+use OpenCitations (COCI, open data) for citing DOIs, with Crossref for their bibliographic fields. --oc-only runs
+only that forward fallback, for earlier-round seeds whose backward round is already done.)
 """
 from __future__ import annotations
 
@@ -59,16 +62,38 @@ def crossref_refs(doi: str, tag: str) -> list[dict]:
     return rows
 
 
-def main(seeds: list[str], suffix: str = "") -> None:
+def oc_citations(doi: str, tag: str) -> list[dict]:
+    js = get_json("https://api.opencitations.net/index/v2/citations/doi:" + doi) or []
+    rows = []
+    for c in js:
+        m = [t[4:] for t in c.get("citing", "").split() if t.startswith("doi:")]
+        if not m:
+            continue
+        cr = get_json("https://api.crossref.org/works/" + urllib.parse.quote(m[0])).get("message", {})
+        auth = "; ".join(" ".join(x for x in (a.get("given", ""), a.get("family", "")) if x)
+                         for a in cr.get("author", []) or [])
+        year = ((cr.get("issued") or {}).get("date-parts") or [[""]])[0][0] or ""
+        rows.append({"source_query": f"{tag}:{doi}", "doi": m[0].lower(), "pmid": "", "pmcid": "", "openalex": "",
+                     "title": (cr.get("title") or [""])[0], "authors": auth,
+                     "journal": (cr.get("container-title") or [""])[0], "year": str(year), "type": cr.get("type", ""),
+                     "open_access": ""})
+    return rows
+
+
+def main(seeds: list[str], suffix: str = "", oc_only: bool = False) -> None:
     back, fwd = [], []
     for doi in seeds:
         pmid = pmid_for(doi)
-        if pmid:
+        if oc_only:
+            if not pmid:
+                fwd += oc_citations(doi, "S6fwdOC")
+        elif pmid:
             b = epmc_links(pmid, "references", "S6back", doi)
             back += b if b else crossref_refs(doi, "S6back")
             fwd += epmc_links(pmid, "citations", "S6fwd", doi)
         else:
             back += crossref_refs(doi, "S6back")
+            fwd += oc_citations(doi, "S6fwdOC")
         print(f"{doi}: pmid={pmid or '-'} back={len(back)} fwd={len(fwd)}", flush=True)
     for name, rows in ((f"S6_back{suffix}.csv", back), (f"S6_fwd{suffix}.csv", fwd)):
         with open(os.path.join(OUT, name), "w", newline="", encoding="utf-8") as f:
@@ -80,7 +105,9 @@ def main(seeds: list[str], suffix: str = "") -> None:
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    sfx = ""
+    sfx, oc = "", False
     if args and args[0].startswith("--suffix="):
         sfx, args = args[0].split("=", 1)[1], args[1:]
-    main(args, sfx)
+    if args and args[0] == "--oc-only":
+        oc, args = True, args[1:]
+    main(args, sfx, oc)
