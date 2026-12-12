@@ -1,0 +1,9 @@
+{
+ "source_id": "Liu1999_carbohydrateII",
+ "reader": "B",
+ "sections_read": [],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Full text not reachable automatically: journals.ashs.org returns a JavaScript app shell instead of the PDF (download URL https://journals.ashs.org/downloadpdf/journals/jashs/124/6/article-p676.pdf; DOI https://doi.org/10.21273/JASHS.124.6.676); batch notes say ASHS gives 403 to bots. No other open copy found (AGRIS record has abstract only). Abstract (search summary) concerns sugars/starch during growth, low-temperature storage and ripening - unknown whether ripening days are reported. Student should download in a browser into D:/hass_ripening_db_sources/Liu1999_carbohydrateII/ for a re-read."
+}

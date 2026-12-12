@@ -1,0 +1,12 @@
+{
+ "source_id": "AV03005_harvesttemp",
+ "sections_read": [
+  "none (full text not obtained)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "Local folder file source.pdf is a Next.js HTML error page, not the report. Re-try of https://www.horticulture.com.au/globalassets/hort-innovation/historic-reports/harvest-temperature-effects-on-postharvest-avocado-quality-av03005.pdf returned HTTP 404 (HTML). Report by McCarthy & Considine, May 2008 (per search listing). Needs manual download, e.g. via https://horticulture.com.au/Information-Hub/Our-Projects/Historical-Reports/AV03005. Search snippets gave only qualitative conclusions (source already marked exposed).",
+ "reader": "B",
+ "batch": "wave2_batch3"
+}

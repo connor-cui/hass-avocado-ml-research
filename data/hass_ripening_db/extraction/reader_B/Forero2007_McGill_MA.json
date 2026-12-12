@@ -1,0 +1,12 @@
+{
+ "source_id": "Forero2007_McGill_MA",
+ "sections_read": [
+  "none (full text not obtained)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "DOI 10.82308/35388 resolves to https://mcgill.scholaris.ca/handle/20.500.14905/116864; the repository (and its REST API) serves an Anubis 'Making sure you're not a bot!' check to automated clients. Not bypassed; needs manual download.",
+ "reader": "B",
+ "batch": "wave2_batch3"
+}

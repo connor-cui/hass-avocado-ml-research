@@ -1,0 +1,12 @@
+{
+ "source_id": "Ishimado2023_Japan_1MCP",
+ "sections_read": [
+  "Abstract (AGRIS record 688718b27fd4d06c32a88eee)"
+ ],
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "no usable data (abstract only)",
+ "notes": "Only the abstract was found (AGRIS https://agris.fao.org/search/en/records/688718b27fd4d06c32a88eee; ISSAAS venue not confirmed). Imported (Mexican, ~30 d CA reefer) avocados treated with 1-MCP (dose garbled, '0.3 ... 18 hours') and ripened at 20 C; 1-MCP 'was effective about 7 days delay of the ripening'. Only a relative delay is given, no absolute days for control or treated fruit; cultivar not named in abstract (presumably Hass). No full text located.",
+ "reader": "B",
+ "batch": "wave2_batch3"
+}
