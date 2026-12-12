@@ -105,14 +105,26 @@ DEV_SETS = {"screened_x4_20261205": (dict(_X3, **{"ITO21-F3C-WT": "X4: no stated
                 "MA16-F1-MG1": "20 C-only sensitivity set: MA16 is the only 25 C lab",
                 "MA16-AF1-MG2": "20 C-only sensitivity set: MA16 is the only 25 C lab",
                 "MA16-AF1-MG3": "20 C-only sensitivity set: MA16 is the only 25 C lab"}), "_20c")}
+# Test-B step 3 (2026-12-12; additive training-set registry only, logged as a clarification in the deviations log
+# row "Test-B step 3 (6-lab refit) resolutions"; plan docs/ailsa_craig_testB_step3_refit_PLAN.md). Training set = the
+# 4 primary development labs (x4 exclusions) plus the 4 test-A headline series, which have no stated temperature and
+# are fitted at an assumed temperature (22 C primary; 19 and 25 C sensitivity). The 3 BTI-network papers are one lab.
+TESTB_TRAIN_EXTRA = ["BAR12-F4B-AC", "CHY24-F1F-30H", "GAR24-F4B-C", "WAN14-F5B-AC"]
+TESTB_CLUSTER_OF = {"BAR12": "BTI", "CHY24": "BTI", "GAR24": "BTI", "WAN14": "HZAU"}
+ASSUMED_TEMP = {}
+for _T, _sfx in ((22, "_b6"), (19, "_b6t19"), (25, "_b6t25")):
+    DEV_SETS[f"testB_train6_T{_T}_20261212"] = (DEV_SETS["screened_x4_20261205"][0], _sfx)
+    ASSUMED_TEMP[f"testB_train6_T{_T}_20261212"] = {s: float(_T) for s in TESTB_TRAIN_EXTRA}
 DEV_SET_ID = os.environ.get("AC_DEV_SET", "screened_x4_20261205")   # recorded in every fit's options
 EXCLUDED, RUN_SUFFIX = DEV_SETS[DEV_SET_ID]   # suffix is appended to tags and untagged outputs
-DEV_SERIES = [s for s in DEV_SERIES_PRE_SCREEN if s not in EXCLUDED]
+DEV_SERIES = [s for s in DEV_SERIES_PRE_SCREEN if s not in EXCLUDED] + (
+    TESTB_TRAIN_EXTRA if DEV_SET_ID in ASSUMED_TEMP else [])
 TEST_A = ["BAR12-F4B-AC", "CHY24-F1F-30H", "GAR24-F4B-C", "WAN14-F5B-AC"]
 
 
 def lab_of(dataset_id: str) -> str:
-    return dataset_id.split("-")[0]
+    prefix = dataset_id.split("-")[0]
+    return TESTB_CLUSTER_OF.get(prefix, prefix) if DEV_SET_ID in ASSUMED_TEMP else prefix
 
 
 # Stage 1 digitisation floor (bug fix 11, 2026-12-02): 3% of value plus max(point tolerance, 1% of the
@@ -157,9 +169,10 @@ def load_series(ids, default_temp=None):
         g = g.dropna(subset=["t", "y"]).sort_values("t")
         temp = pd.to_numeric(g[TEMP], errors="coerce").median()
         if np.isnan(temp):
-            if default_temp is None:
+            dflt = default_temp if default_temp is not None else ASSUMED_TEMP.get(DEV_SET_ID, {}).get(ds)  # test-B step 3
+            if dflt is None:
                 raise ValueError(f"{ds} has no temperature")
-            temp = default_temp
+            temp = dflt
         tol = pd.to_numeric(g.get("Extraction tolerance"), errors="coerce").fillna(0).to_numpy()
         y = g["y"].to_numpy()
         sd_dig = digitisation_sd(ds, g["t"].to_numpy(), y, tol) / (y + C_LOG)
