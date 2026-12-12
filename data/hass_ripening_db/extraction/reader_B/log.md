@@ -163,3 +163,6 @@
 - [w2b4] 2026-12-11 | Vo2020_Massey_coldshock | status: not obtained: needs manual download | rows 0/0 | mro.massey.ac.nz unreachable (timeout/ECONNREFUSED): https://mro.massey.ac.nz/handle/10179/16947
 - [w2b6] 2026-12-11 | Elmsly2007_timeofday | status: included | rows 13/0 | NZAGA ARR 7:91-96; 28 d at 4 C then 20 C; Table 1 (2003, 5 harvest times, 4.5-4.9 d) and Table 2 (2005, 4 orchards x dawn/mid-pm, 3.0-4.6 d)
 - [w2b6] 2026-12-11 | Ledwaba2025_UL | status: firmness curve only | rows 0/7 | ULspace 10386/5017 PDF via DSpace API; Hass 28 d at 5.5 C then ambient (T null), Fig 4.9 firmness days 0-12; Carmen/Maluma omitted
+- [w2b5] 2026-12-11 | Kassim2013_UKZN_MSc | status: included (firmness only) | rows 0/180 | Exp I Table 3.7 firmness N d0-12, 9 treatment combos x 5,10 C/ambient ~24 C; Exp II table 4.6 not extracted
+- [w2b5] 2026-12-11 | Alvarez2015_UChile_rheology | status: not obtained: needs manual download | rows 0/0 | UChile repository Anubis bot check: https://repositorio.uchile.cl/handle/2250/137812
+- [w2b4] 2026-12-11 | UL2022_sucrose_calcium | status: included | rows 6/27 | pct ripe by day (Figs 3.6, 4.3) + densimeter firmness N (Figs 3.4, 4.1), 28 d 5.5 C, ripening T conflict 21/25 C -> null

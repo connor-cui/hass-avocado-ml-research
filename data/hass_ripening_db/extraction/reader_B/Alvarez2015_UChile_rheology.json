@@ -1,0 +1,10 @@
+{
+ "source_id": "Alvarez2015_UChile_rheology",
+ "reader": "B",
+ "sections_read": [],
+ "citation": "Alvarez Carvajal AA. 2015. Relacion entre propiedades reologicas y de calidad durante la maduracion de palta Hass. Memoria, Universidad de Chile (hdl:2250/137812)",
+ "ripening_times": [],
+ "firmness_curves": [],
+ "status": "not obtained: needs manual download",
+ "notes": "repositorio.uchile.cl returned an Anubis 'Verificando acceso' bot-check page for both the handle page fetch and the bitstream URL (https://repositorio.uchile.cl/bitstream/handle/2250/137812/Relacion-entre-propiedades-reologicas-y-de-calidad-durante-la-maduracion-de-palta-Hass.pdf?sequence=1&isAllowed=y). Not bypassed."
+}
