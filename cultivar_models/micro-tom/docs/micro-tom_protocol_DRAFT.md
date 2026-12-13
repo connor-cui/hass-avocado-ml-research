@@ -48,14 +48,16 @@ A series is one ethylene production time course on one fruit lot under one condi
    solvent only.
 4. A measured ethylene production rate (not internal concentration, not cumulative release) on one time axis in days
    or hours after harvest or treatment.
-5. At least 2 points. Series with 2-3 points are kept and labelled `sparse` (memory rule: sparse series are kept
+5. At least 2 points. Series with 2-3 points are kept and labelled `sparse` (the project rule: sparse series are kept
    and labelled, not dropped). A **qualifying** series needs at least 4 points.
 
 **Exclusions (design facts only; never triggered by fit, residuals or unit plausibility):**
 - X1 transgenic or treated fruit (other than the eligible controls above).
 - X2 on-vine stage series (each point a different fruit at a different stage).
 - X3 fruit kept sealed for the whole storage period without ethylene scrubbing, so the reading is accumulation, not
-  production (the Ailsa Craig screen rule).
+  production (the Ailsa Craig screen rule). Sealing fruit in a jar only for the measurement incubation (minutes to a
+  few hours), then opening it, is **not** X3. That is the normal static-headspace method (for example C132a and
+  C117, which are labelled "closed container").
 - X4 chilling or step-temperature arms (for example 5 C, 2.5 C, 5 then 20 C).
 - X5 the same measurements published twice: the first full publication is kept and the duplicate follows it
   (for example, the thesis C390 follows C035; the preprint C267 follows C114).
@@ -71,10 +73,15 @@ full text was closed.
 - **Conflicting sources within a paper (C).** Where Methods and a figure legend disagree on a design fact, Methods
   governs, and the conflict is logged (for example C022: 25 +- 1 C in Methods, "room temperature" in a legend).
   Reason: Methods is where a paper specifies its conditions; legends abbreviate.
-- **Design facts found in Phase 4.** If a digitiser finds that a series fails item 4 or X3 (for example the rate is
-  internal concentration, or the fruit were sealed throughout), the series is excluded as a design fact, as for
-  the 4-point rule of section 5. It is logged, and G shrinks if a test cluster stops qualifying. Unresolved units
-  or basis only add the `units-unresolved` label (section 6).
+- **Design facts checked in Phase 4 (C).** Item 4, X3, the stage, the time axis and the storage temperature of a
+  series are decided from the paper's Methods and caption text only, by a metadata-only subagent that never sees
+  values. Never by a digitiser, who sees values.
+  - If the text shows the series fails a rule, it is excluded as a design fact, as for the 4-point rule of section
+    5. It is logged, and G shrinks if a test cluster stops qualifying.
+  - If the text is ambiguous, the series is kept, with a label naming the doubt, and a "without labelled series"
+    set is reported.
+  - Results with an excluded series included are also reported (claim page section 5).
+  - Unresolved units or basis only add the `units-unresolved` label (section 6).
 - **Order of the rules.** X5 (duplicates) is applied first: a duplicate record follows its paper whatever its own
   full-text status (C390 follows C035; C267 follows C114). The unverified-design test is then applied to the rest.
 - Reason for the unverified-design rule: as for unverified cultivars (section 1). A row whose design is unknown cannot be classed by rule, and
@@ -84,11 +91,12 @@ full text was closed.
 
 | Class | Definition | Use |
 |---|---|---|
-| **Primary** | eligible, MG start (the paper's own stage words: "mature green", "MG", "early MG" or "late MG"; days after anthesis alone do not set a stage), days or hours axis, constant stated storage temperature 20-26 C | development fit and scoring; test primary |
+| **Primary** | eligible, MG start (the paper's own stage label decides: "mature green", "MG", "early MG", "late MG", or the paper's own definition of MG in days after anthesis; days after anthesis with no stage label do not make a series MG), days or hours axis, constant stated storage temperature 20-26 C | development fit and scoring; test primary |
 | **Primary, unstated temperature** | as primary, but temperature unstated or "room temperature" | development fit at the grid's centre (22 C), and scored in its development fold by the section 11.4 grid rule, as in the test; test primary **under the temperature-grid rule** (section 11.4) |
-| **Breaker or immature-green start (C)** | as primary but the start stage is breaker, or immature green (for example 32 DPA) | development fit only, with its own f0, never scored; in test, secondary and descriptive |
+| **Breaker or immature-green start (C)** | as primary but the start stage is breaker, or immature green by the paper's own label (for example C138, "immature green", 32 DPA) | development fit only, with its own f0, never scored; in test, secondary and descriptive |
 | **Stage axis (C)** | the x-axis is ripening stages, not time | never fit and never scored; secondary and descriptive only, unless the axis-type check (below) finds a time axis |
 | **12.5 C arm (UC Davis C132b)** | partly exposed (claim page section 7) | secondary extrapolation check (section 11.7) |
+| **Other constant temperature outside 20-26 C** | eligible but a constant storage temperature outside 20-26 C, other than 12.5 C (none at the freeze); X4 still excludes chilling and step arms | secondary and descriptive only |
 
 **Axis-type check (done 2026-12-11, metadata-only subagent, label text only).**
 - C035 (Fig. 3A): the x-axis is labelled "Ripening stages".
@@ -148,15 +156,15 @@ full text was closed.
 - **Clusters:** the primary structure of the search protocol, section 4: shared PI (last or corresponding author),
   same institute of measurement, at least 2 shared authors, or a shared seed lot or chamber. The strict structure
   is a sensitivity. Built by `micro_tom/inventory_build.py` and hashed at Phase 1 close.
-- **Qualifying cluster:** at least one primary-class series with at least 4 points and the cultivar confirmed under
-  section 1. A cluster qualifying only through unstated-temperature series counts for the test only under section
-  11.4. The point count of a test series is confirmed in Phase 4 by the sealed digitisers, who report the row count
+- **Qualifying cluster:** at least one primary or primary-unstated series with at least 4 points whose cultivar is
+  Micro-Tom under section 1 (including the transformation-background rule). A cluster whose only such series have
+  unstated temperatures is scored by the grid rule of section 11.3. The point count of a test series is confirmed in Phase 4 by the sealed digitisers, who report the row count
   only.
 - **Split rule:**
   - A qualifying cluster goes to **test** if it is not exposed under section 4.
   - Every other cluster with an eligible series goes to **development**.
-  - An unexposed cluster with only secondary-class series (breaker start, stage axis) goes to the **secondary test
-    list** (descriptive, never in G). It does not go to development, so a possible future test lab is not spent.
+  - An unexposed cluster with only secondary-class series (breaker start, stage axis), or whose primary series all
+    have fewer than 4 points, goes to the **secondary test list** (descriptive, never in G). It does not go to development, so a possible future test lab is not spent.
 - **Scoring folds (C):** a development cluster is a leave-one-lab-out scoring fold, and counts towards "fewer than 4
   development clusters" and the 75 % rule, only if it has a scored series: a primary or primary-unstated series
   with at least 4 points (a sparse series is fit only, section 6). If Phase 4 finds that a fold's scored series all
@@ -169,6 +177,8 @@ full text was closed.
   - Development scoring folds: Toulouse cluster P04 (C020 mock at 26 C; C018a, C117 and C111 (water-spray mock)
     unstated temperature, scored by the grid rule; C138 fit only; C442 unverified design), USP P05 (C064a, C064b mock at 22 C; C035 stage axis, secondary), Tsukuba P09 (C106a,
     20 C).
+  - Pisa (C111) is linked into P04 by cluster rule (c), at least 2 shared authors, so it is development. The claim
+    page 6e row for Pisa "if not admitted to the test" therefore does not arise.
   - Development, fit only: Valencia P10 (C114, breaker start, unstated temperature). C114 was partly exposed, so P10
     is exposed for the secondary list (section 4) and goes to development by the split rule.
   - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17. Volcani's temperature
@@ -180,8 +190,10 @@ full text was closed.
     4-point check in Phase 4. Both are in the estimation tier (G 3-5).
   - Secondary test list: Meijo P28 (C301a, C301b, stage axes).
   - UC Davis C132b (12.5 C, partly exposed): secondary extrapolation check (section 11.7).
-- **Go/no-go:** go if there are at least 3 qualifying clusters, at least 2 development clusters and at least 2 test
-  clusters. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
+- **Go/no-go,** assessed once, at the Phase 3 freeze: go if there are at least 3 qualifying clusters, at least 2
+  development scoring folds and at least 2 test clusters. If Phase 4 later leaves fewer than 2 folds, claim page 6d
+  applies (development reported as incomplete; the test still runs). If it leaves fewer than 3 test clusters, the
+  claim page row for the realised G applies. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
   Toulouse and USP merge (S02), so development has 2 clusters. That still passes, but leave-one-lab-out then has a
   single training lab per fold (claim page 6d).
 - **If a test series has fewer than 4 points in Phase 4:** the cluster stops qualifying. This is a design fact. It is
@@ -192,11 +204,13 @@ full text was closed.
 | Label | Meaning | Primary weight | Sensitivity |
 |---|---|---|---|
 | `mock` | mock control (section 2, item 3) | 0.5 | set without mock series |
-| `sparse` | 2-3 points | 0.5 (development fit only; never a qualifying series) | set without sparse series |
+| `sparse` | 2-3 points | 0.5 in development fits; never scored and never a qualifying series | set without sparse series |
 | `T-unstated` | temperature unstated | 1 (grid rule) | set without them |
 | `dig-disagree` | the two digitisation passes still disagree beyond tolerance after the re-digitisation pass | 0.5 | set without them |
 | `units-unresolved` | rate units or basis could not be resolved to a rate per mass | 1 (scale-free score) | set without them |
 
+- The weights apply in development fits, in development scoring and in the test lab score (section 11.1). Sparse
+  series are never scored.
 - Within a lab, series weights are equal before the labels are applied. Labs are equally weighted: point j of
   series i in lab l has weight w_i / (L n_l n_i), as in the Ailsa Craig code.
 - Reason for 0.5 rather than 0: the only stated-temperature primary series of two of the three development
@@ -233,7 +247,7 @@ full text was closed.
 | kdiff | fixed at 15 d^-1 at 25 C; 10 and 25 as sensitivities | Ailsa Craig registered spec | not identifiable together with Km_clim (Ailsa Craig Stage 2) |
 | rho | 1000 kg m^-3 | Ailsa Craig | approximate fruit density, as in the Ailsa Craig fit |
 | kclim at 25 C, theta | **refit** on Micro-Tom development data, with a fixed prior N(parent, 1.0^2) on the log scale | **Ailsa Craig refit primary** (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json`, SHA-256 `97996484...495c`); avocado values as a sensitivity | brief: Micro-Tom's dwarf (d) mutation means the climacteric-trigger terms are refitted, not transferred; Ailsa Craig is the same species and used the same parameterisation |
-| f* (take-off threshold) | refit, with the same fixed prior N(parent, 1.0^2) on the logit scale | Ailsa Craig refit | as for kclim and theta |
+| f* (take-off threshold) | refit, with a fixed prior N(parent, 1.0^2) on the logit scale; the parent value is derived from the parent file's shared values by the parameterisation's transform, by code committed before any Micro-Tom fit | Ailsa Craig refit (derived) | as for kclim and theta |
 | f0 | per series (gap scale), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
 | lab scale, sigma | refit | — | section 7 |
 
@@ -445,8 +459,9 @@ step.
 2. **Repair research:** the deep-research skill is given only the development diagnostics summary (no test-cluster
    names, values or outcomes). It is asked which known causes and published fixes match the failure pattern.
 3. **What can follow:**
-   - a fix that is one of V1-V5 is evaluated by the section 10 rule;
-   - a fix outside V1-V5 is exploratory, reported, and never replaces the primary package, unless the student
+   - a fix that is one of V1-V4 is evaluated by the section 10 rule, and if it passes it is a labelled secondary on
+     the test (section 10);
+   - a fix outside V1-V4 is exploratory, reported, and never replaces the primary package, unless the student
      approves a dated protocol change before Phase 8 (brief: a fix that changes the frozen protocol needs approval);
    - such a change is labelled E (claim page section 8).
 
