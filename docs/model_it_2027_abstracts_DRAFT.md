@@ -206,7 +206,13 @@ is excluded from the counts (gap 0.154, reported only); T06 is adequate and miss
 two-barrel references) and the repair tally are separate: "longer runs so far confirm it on three of five barrels
 (misses: 0.32, 0.91)". Trims to stay at 298: "the full ethylene-parameter posterior for any of the source study's 10
 barrels", "neural networks inside", "which may suit fruit grown", "cross-study transfer".
-The miss is reported, not dropped. E is updated after every batch (B3-B5, then C1-C3); no unrun result is claimed.
+The miss is reported, not dropped.
+**Placeholder warning (12-12, after B3):** E's "three of five barrels so far" tally is an interim draft. The Hass
+session pointed out that Amendment 2 allows no pooled count until all batches exist; it logged its own early tally as
+a deviation. The abstract has not been submitted. Before submission, replace this clause with the 10-barrel summary
+from `reference_repair_combine.py` (after B5). If B5 cannot run before 15 Dec, report the per-barrel results without
+pooling them (for example "missed the longer reference on T01 and T06"), so the known misses are not hidden.
+ E is updated after every batch (B3-B5, then C1-C3); no unrun result is claimed.
 To stay under 300 words: "Digital twins of fruit ripening" became "Fruit-ripening digital twins", and "It also had"
 became "It had", and "the model's ethylene parameters" became "the ethylene parameters".
 
