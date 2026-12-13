@@ -181,8 +181,25 @@ class VProblem(F.Problem):
 
 
 # ------------------------------------------------------------------ fold
-def fit(prob, n_starts, seed):
-    cands = F.starts(prob, n_starts, seed=seed)
+NEST = {"k_lag": 50.0 * 0.999, "m_cap": 0.01 * 1.001, "n_hill": 1.0 * 1.001, "Ea_clim": EA0}
+
+
+def base_seed(prob, held):
+    """Start at the base fold optimum with the extra parameters at their nesting values (base = limit case).
+    Optimiser fix 2026-12-13: without it, nested variants ended with a higher training cost than base."""
+    f = OUT / "summary_base.json"
+    fold = next(x for x in json.loads(f.read_text(encoding="utf-8"))["folds"] if x["held"] == held)
+    sh = dict(fold["shared"])
+    x = [np.log(sh[k]) if k in sh and k not in NEST else np.log(NEST.get(k, sh.get(k))) for k in prob.free_shared]
+    f0 = np.array([fold["f0"][s["id"]] for s in prob.series])
+    x += list(np.log(f0 / (1 - f0)))
+    x += list(np.log([fold["lab_scale"][lab] for lab in prob.labs]))
+    lo, hi = prob.bounds()
+    return np.clip(np.array(x), lo + 1e-6, hi - 1e-6)
+
+
+def fit(prob, n_starts, seed, extra=None):
+    cands = ([extra] if extra is not None else []) + F.starts(prob, n_starts, seed=seed)
     best = min((F._one_start((prob, x0, i)) for i, x0 in enumerate(cands)), key=lambda r: r["cost"])
     for rnd in range(4):
         old = prob.sigma
@@ -195,14 +212,14 @@ def fit(prob, n_starts, seed):
 
 
 def fold(args):
-    variant, held, n_starts = args
+    variant, held, n_starts, seeded = (args + (False,))[:4]
     t0 = time.time()
     series = F.load_series(F.DEV_SERIES)
     train = [s for s in series if s["lab"] != held]
     test = [s for s in series if s["lab"] == held]
     prob = VProblem(train, variant)
     seed = sum(map(ord, held)) * 7 + 11
-    best = fit(prob, n_starts, seed)
+    best = fit(prob, n_starts, seed, extra=base_seed(prob, held) if seeded else None)
     shared, f0, s_lab = prob.unpack(np.asarray(best["x"]))
     lf = np.log(f0 / (1 - f0))
     sd_lab = float(np.std(s_lab, ddof=1)) if len(s_lab) > 1 else 0.6
@@ -269,20 +286,24 @@ def main():
     ap.add_argument("variant", choices=list(VARIANTS))
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--starts", type=int, default=8)
+    ap.add_argument("--seed-base", action="store_true",
+                    help="add a start at the base fold optimum (nesting values); outputs get the suffix _seeded")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     labs = sorted({F.lab_of(s) for s in F.DEV_SERIES})
     t0 = time.time()
     with ProcessPoolExecutor(max_workers=a.workers) as ex:
-        res = list(ex.map(fold, [(a.variant, h, a.starts) for h in labs]))
+        res = list(ex.map(fold, [(a.variant, h, a.starts, a.seed_base) for h in labs]))
     rows = [r for f in res for r in f["rows"]]
     summ, d = summarise(rows)
     summ.update({"variant": a.variant, "starts": a.starts, "minutes": round((time.time() - t0) / 60, 1),
                  "dev_set": F.DEV_SET_ID,
                  "folds": [{k: f[k] for k in ("held", "shared", "sigma", "cost", "secs", "f0", "lab_scale", "sd_log_lab")}
                            for f in res]})
-    d.to_csv(OUT / f"points_{a.variant}.csv", index=False)
-    (OUT / f"summary_{a.variant}.json").write_text(json.dumps(summ, indent=1, default=float), encoding="utf-8")
+    tag = a.variant + ("_seeded" if a.seed_base else "")
+    summ["seeded_from_base"] = bool(a.seed_base)
+    d.to_csv(OUT / f"points_{tag}.csv", index=False)
+    (OUT / f"summary_{tag}.json").write_text(json.dumps(summ, indent=1, default=float), encoding="utf-8")
     print(json.dumps({k: v for k, v in summ.items() if k != "folds"}, indent=1, default=float))
 
 
