@@ -1,0 +1,64 @@
+# Phase 6 primary fit: first result and diagnosis (development data only)
+
+AI-written (Claude), 2026-12-13, after the primary fit finished (`results/phase6/primary_fit.json`). Post hoc
+diagnosis of a protocol fit; nothing here changes the frozen model or the E1/E2 rule.
+
+## Primary fit (frozen protocol section 7)
+
+| Quantity | Value |
+|---|---|
+| Ea_clim (posterior mode, prior N(59, 20^2), bounds 20-150) | **20.3 kJ/mol, at the lower bound** |
+| Starts reaching the best objective | 4 of 8 (best objective 13.031; others 90-195) |
+| theta25 / kclim25 | 0.053 / 0.69 d-1 |
+| f0 (A3 lot) / f*(15, 20, 25 C) | 0.100 / 0.086, 0.085, 0.084 (all take off) |
+| sigma (log scale) | **0.64** (synthetic studies assumed 0.15) |
+| Laplace SD of Ea | not available (Hessian not positive definite at the bound) |
+
+**E1/E2:** criterion 3 (estimate more than 1 kJ/mol from a bound) fails, so the outcome is **E2** whatever the
+profile interval and recovery show (section 7: E1 needs all four). Under E2 the primary model is refitted with
+Ea_clim = 59 kJ/mol and D1-D3 apply to that fit. Section 7 still requires the fitted value and all four checks to
+be reported, so the profile interval and criterion-4 recovery are still run and reported.
+
+## Why the estimate goes to the bound: the A3 curves peak on the same day
+
+A3 (Suga et al. 2014, one mature-green harvest lot split across 15, 20 and 25 C, untreated air):
+
+| | 15 C | 20 C | 25 C |
+|---|---|---|---|
+| observed onset (first clearly non-zero point) | day 2 | day 2 | day 2 |
+| observed peak day | 7 | 7 | 6 |
+| model peak day (primary fit) | 10 | 9 | 7 |
+
+Within this lot, onset timing hardly changes over 15-25 C, so the data favour the weakest temperature dependence
+the bounds allow. For comparison, handbook values give mature-green tomato about 18 d to full red at 12.5 C against
+about 7 d at 25 C (UC Davis; snippet-level in the research notes). Possible reasons, none tested: the fruit were
+further along than mature green; ethylene accumulated in the desiccator (sealing time unstated, the quality-B
+weakness already recorded for A3) and drove ripening at all temperatures; or the fruit were committed to ripening
+before storage. These are hypotheses for the report, not findings.
+
+## Which part of the model fails: residuals by curve phase
+
+Weighted squared residuals on the log(y + 0.1) scale (all 8 series, 154 points):
+
+| Curve phase | Points | Share of weighted SSE | Mean residual (obs - pred) |
+|---|---|---|---|
+| Before the burst (observed < 0.15 before the peak) | 28 | 38.9 % | -0.65 (model too high) |
+| Rise | 42 | 15.5 % | +0.28 |
+| Peak +- 1 point | 24 | 4.7 % | +0.17 |
+| Decline and tail | 60 | 41.0 % | +0.09 (A1 tails: model near 0 by day 20-27, observed 0.2-1.0) |
+
+Two components carry 80 % of the misfit:
+1. **Pre-climacteric baseline and onset sharpness.** Observed rates sit at about 0 (often on the axis) and then jump
+   within a day; the model's autocatalytic rise is gradual and cannot be near zero before take-off. Part of this
+   may be an observation-model issue (points at the detection floor treated as exact values on the log scale).
+2. **Post-climacteric decline.** The Gwanpua decline (f -> 1, production stops) sends ethylene to about zero, while
+   tomato keeps producing at a lower rate for weeks (A1, days 16-27).
+The peak itself is fitted well (5 % of SSE).
+
+## Next steps (exploratory, labelled; never change E1/E2)
+
+- Profile intervals (running), E2 refit and fallback (added to the runner), criterion-4 recovery (reported).
+- Deep research on the two failing components and on temperature-insensitive onset in mature-green tomato.
+- Candidate labelled extensions already in the shared simulator: `p_ripe` (sustained ripe-tissue production) and
+  `b_tail` (slower approach to f = 1), tested in the Ailsa Craig arm as variants; a left-censored observation model
+  for points at the detection floor would be new code.
