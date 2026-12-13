@@ -792,3 +792,32 @@ AI-written (Claude). **Reference repair, not a new test.** The 2b mixture NPE is
   1.37-1.39), and T02's k_clim is 1.18. Chains 2.4x longer did not lower it, so the k_diff tail is still not pinned
   down by this sampler; the "within 0.25" statement is about medians, and the tails of the reference stay uncertain.
 - **Still deferred.** The other 8 barrels and the 2c Eaks repair (declared batch schedule: Amendment 2).
+
+### Reference repair, all 10 barrels (batches B1-B5, 12-13 Dec 2026): pooled result
+
+AI-written (Claude). **Reference repair, not a new test**; the frozen 2b network's stored posteriors were compared
+unchanged and the declared 2b verdict (met) does not change. Rules: `protocol_reference_repair.json` + Amendments 1-2
+(b2daf6b, a365963; both pushed before their batches ran). Pooled by `reference_repair_combine.py` only after every
+batch existed (`results_reference_repair/repair_2b_all.json`). Batch log: `results_reference_repair/batch_log.md`.
+
+| Barrel | Batch | Median-adequate (spread) | Split R-hat (Vmax, k_diff, k_clim, fclim0) | Max gap vs frozen NPE | All 90% intervals overlap | 2b rule |
+|---|---|---|---|---|---|---|
+| T01 | B2 | yes (0.042) | 1.50, 1.08, 1.19, 1.07 | 0.315 | yes | not met |
+| T02 | B1 | yes (0.137) | 1.02, 1.40, 1.18, 1.02 | 0.244 | yes | met |
+| T03 | B2 | yes (0.043) | 1.02, 1.04, 1.04, 1.02 | 0.015 | yes | met |
+| T04 | B3 | NO (0.211) | 1.15, 1.60, 1.22, 1.15 | 0.154 | yes | excluded |
+| T05 | B1 | yes (0.117) | 1.06, 1.40, 1.08, 1.10 | 0.140 | yes | met |
+| T06 | B3 | yes (0.120) | 1.03, 1.12, 1.05, 1.08 | 0.909 | yes | not met |
+| T08 | B4 | NO (0.167) | 1.03, 1.02, 1.09, 1.07 | 0.199 | yes | excluded |
+| T09 | B4 | yes (0.095) | 1.01, 1.01, 1.02, 1.03 | 0.051 | yes | met |
+| T10 | B5 | yes (0.081) | 1.04, 1.32, 1.16, 1.10 | 0.322 | yes | not met |
+| T11 | B5 | yes (0.119) | 1.02, 1.05, 1.04, 1.02 | 0.080 | yes | met |
+
+- **Pooled (declared counting rules):** 8 of 10 barrels have a median-adequate reference
+  (4 also strict, R-hat < 1.1). Of the 8 adequate barrels, 5 are within 0.25 and
+  5 meet the 2b rule (max gap <= 0.3, all intervals overlap). The misses are T01 (0.315), T10 (0.322) and
+  T06 (0.909), all on k_diff; every adequate barrel's intervals overlap.
+- **Reading.** The original claim rested on T02/T05 only; on the full set the network matches the exact reference's
+  medians on 5 of 8 assessable barrels and misses k_diff on 3. k_diff is also the parameter whose reference R-hat stays
+  high (up to 1.60), so part of the disagreement may be reference uncertainty, not network error.
+- **2c (Eaks) repair:** batches C1-C3 not yet run (each ~3 h).
