@@ -8,3 +8,7 @@ AI-written (Claude). Rules: `protocol_reference_repair.json` + `protocol_referen
   saved; repair_2b.log printed acceptance rates for 7 chains only. Logs kept unedited (committed in b2daf6b).
 - 2026-12-12 ~19:55: B1 (Amendment 1 subset, GWA18-T02 + GWA18-T05, 8 jobs / 8 workers) started after b2daf6b was pushed.
 - 2026-12-12 20:48: B1 finished without interruption (chains 1,691-2,135 s each). Output repair_2b_subset.json + draws.
+- 2026-12-12 20:50: Amendment 2 pushed (a365963). B2 (GWA18-T01 + GWA18-T03, 8 jobs / 8 workers) started.
+- Correction (appended 20:52): the two B1-era times above were estimates. From file timestamps: full runs killed between 19:31 (last repair_2b.log write) and 20:12; B1 started 20:13 (repair_2b_subset.log created) and ran ~35 min.
+- 2026-12-12 21:18: B2 finished without interruption (chains 1,602-1,685 s). T01 adequate, max gap 0.315 (k_diff), all overlap -> 2b rule NOT met (0.315 > 0.3); k_clim... see JSON. T03 adequate, max gap 0.015, rule met. Seed check: T01 acceptance rates 0.38/0.35/0.41/0.35 equal the aborted full run's log for barrel 0, as expected from identical seeds.
+- 2026-12-12 21:18: B3 (GWA18-T04 + GWA18-T06, 8 jobs / 8 workers) started.
