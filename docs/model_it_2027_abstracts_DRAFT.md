@@ -120,23 +120,23 @@ for mechanistic shelf-life prediction.
 
 **Abstract:**
 
-Fruit-ripening digital twins need mechanistic models that run in real time and match machine learning on accuracy,
-but calibration is slow and their fixed equations can trail black-box methods. We asked whether neural networks placed
-inside a published mechanistic 'Hass' avocado (Persea americana) ripening model deliver both, and whether the gains
-survive a new study, judging each hybrid against criteria fixed before training. An amortised neural posterior
-estimator, our second design after a Gaussian version failed, returns the full posterior of the ethylene
-parameters for one of the original study's 10 experimental barrels. It met its criterion: calibrated on 1,000 held-out
-simulations, within 0.25 of longer exact Markov chain Monte Carlo runs on three of four barrels so far (0.32 on one), and about 100,000
-times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's firmness
-equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a
-Gaussian-process black box (78.8 Hz) and 14 to 24 % lower than the refitted and published mechanism (93.9 and 105.6
-Hz), with the mechanism left intact. It had the lowest error of all models on a previously viewed Chilean data
-set at 12 °C (143.1 Hz). Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact
+Fruit-ripening digital twins need mechanistic models that run in real time and match machine learning on accuracy, but
+calibration is slow and their fixed equations can trail black-box methods. We asked whether neural networks inside a
+published mechanistic 'Hass' avocado (Persea americana) ripening model deliver both, and whether the gains survive a
+new study, judging each hybrid against criteria fixed before training. An amortised neural posterior estimator, our
+second design after a Gaussian version failed, returns the full ethylene-parameter posterior for any of the source
+study's 10 barrels. It met its criterion (calibrated on 1,000 held-out simulations, within 0.25 of exact Markov chain
+Monte Carlo sampling on two barrels) at about 100,000 times the speed (8 milliseconds against 14 to 17 minutes);
+longer runs so far confirm it on three of five barrels (misses: 0.32, 0.91). A neural softening-rate term inside the
+model's firmness equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit,
+matching a Gaussian-process black box (78.8 Hz) and 14 to 24 % lower than the refitted and published mechanism (93.9
+and 105.6 Hz), with the mechanism left intact. It had the lowest error of all models on a previously viewed Chilean
+data set at 12 °C (143.1 Hz). Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact
 posterior by about 1.3 on the log scale of the ethylene diffusion parameter (limit 0.3) on both series with an
 adequate reference, and its four-reading forecasts trailed published parameters in all four series. The neural
 firmness term failed on an unseen ethylene treatment (226.7 Hz). Hybrids therefore deliver real-time inference and
-black-box accuracy within a study, which could suit monitoring fruit grown and stored like the calibration batch, and
-transfer across studies is the problem ripening digital twins must now solve.
+black-box accuracy within a study, which may suit fruit grown and stored like the calibration batch, and cross-study
+transfer is the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
 
@@ -200,6 +200,12 @@ batch is declared before it runs (Amendment 1: b2daf6b) and saved on its own. B1
 B2 (60529da, checked in `repair_B2.json`): T03 met the rule (max gap 0.015; strictly converged, R-hat at most 1.04);
 T01 missed it (max gap 0.315 > 0.3, on k_diff; intervals still overlap; R-hat 1.50 on Vmax).
 E now says "within 0.25 of longer exact Markov chain Monte Carlo runs on three of four barrels so far (0.32 on one)".
+B3 (d3d1796, checked in `repair_B3.json`): T04's reference is not median-adequate (spread 0.211), so by rule it
+is excluded from the counts (gap 0.154, reported only); T06 is adequate and misses badly (max gap 0.909 on k_diff,
+0.60 on k_clim; intervals overlap). E's sentence was rewritten so the 2b criterion (met on the original
+two-barrel references) and the repair tally are separate: "longer runs so far confirm it on three of five barrels
+(misses: 0.32, 0.91)". Trims to stay at 298: "the full ethylene-parameter posterior for any of the source study's 10
+barrels", "neural networks inside", "which may suit fruit grown", "cross-study transfer".
 The miss is reported, not dropped. E is updated after every batch (B3-B5, then C1-C3); no unrun result is claimed.
 To stay under 300 words: "Digital twins of fruit ripening" became "Fruit-ripening digital twins", and "It also had"
 became "It had", and "the model's ethylene parameters" became "the ethylene parameters".
