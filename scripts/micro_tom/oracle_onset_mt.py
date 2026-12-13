@@ -57,7 +57,7 @@ def main():
             funs = {"model": lambda s2, T_, gap=gap: E.mech_cold(prob, shared, gap, s2, T_),
                     "sitar": lambda s2, T_: E.sitar_cold(sit, trax, s2, T_)[0]}
             for name, f in funs.items():
-                base = shifted(f, ser, T)
+                base = shifted(f, ser, T, allow_negative=(name == "sitar"))
                 pk = peak_day(base, float(ser["t"].max()))
                 sh = obs_peak - pk
                 cold = E.shape(ser["y"], base(ser["t"]), ser["c"])

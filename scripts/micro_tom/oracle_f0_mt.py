@@ -21,7 +21,7 @@ from model.micro_tom import fit_mt as F  # noqa: E402
 from model.micro_tom import sets_mt  # noqa: E402
 
 OUT = ROOT / "results" / "micro_tom_fit"
-GAPS = np.geomspace(0.01, 8.0, 400)
+GAPS = np.geomspace(0.05, 8.0, 400)
 TEMPS = np.linspace(10.0, 35.0, 251)
 
 
@@ -31,14 +31,18 @@ def model_peak(prob, shared, gap, ser, T, t_max, pad=15.0):
         v = E.mech_cold(prob, shared, gap, E.ser_at(ser, T, times=tt), T)
     except (RuntimeError, ValueError):
         return np.nan
-    return float(tt[int(np.nanargmax(v))]) if np.all(np.isfinite(v)) else np.nan
+    if not np.all(np.isfinite(v)) or np.ptp(v) <= 1e-9 * max(np.max(np.abs(v)), 1e-12):
+        return np.nan
+    return float(tt[int(np.nanargmax(v))])
 
 
 def nearest(values, peak_of, target, prefer):
     """Grid search, then bisection inside the first bracket that straddles the target."""
     peaks = np.array([peak_of(v) for v in values])
     d = peaks - target
-    best_i = int(np.nanargmin(np.abs(d)))
+    ad = np.abs(d)
+    ties = np.where(np.isclose(ad, np.nanmin(ad)))[0]
+    best_i = int(ties[np.argmin(np.abs(values[ties] - prefer))])
     best_v, best_miss = values[best_i], abs(d[best_i])
     for i in range(len(values) - 1):
         if np.isfinite(d[i]) and np.isfinite(d[i + 1]) and d[i] * d[i + 1] < 0:

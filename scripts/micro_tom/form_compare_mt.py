@@ -25,9 +25,15 @@ from model.micro_tom import sets_mt  # noqa: E402
 OUT = ROOT / "results" / "micro_tom_fit"
 
 
-def shifted(fun, ser, T):
+def shifted(fun, ser, T, allow_negative=False):
+    """fun evaluated on arbitrary times. With allow_negative (SITAR: the template is defined on its own axis) times
+    are passed as they are; otherwise (the ODE starts at t = 0) earlier times take the t = 0 value."""
     def f(tt):
         tt = np.asarray(tt, float)
+        if allow_negative:
+            s2 = dict(ser)
+            s2["t"] = tt
+            return np.asarray(fun(s2, T), float)
         ok = tt >= 0
         s2 = dict(ser)
         s2["t"] = np.r_[0.0, tt[ok]]
@@ -60,7 +66,7 @@ def main():
             r = frows[len(frows) // 2]
             T, gap = r["T"], r["pooled_gap"]
             mech = shifted(lambda s2, T_, gap=gap: E.mech_cold(prob, shared, gap, s2, T_), ser, T)
-            sitf = shifted(lambda s2, T_: E.sitar_cold(sit, trax, s2, T_)[0], ser, T)
+            sitf = shifted(lambda s2, T_: E.sitar_cold(sit, trax, s2, T_)[0], ser, T, allow_negative=True)
             out = {"held": fold["held"], "series": sid, "T": T}
             for name, fun in [("mech", mech), ("sitar", sitf)]:
                 total = E.shape(ser["y"], fun(ser["t"]), ser["c"])
