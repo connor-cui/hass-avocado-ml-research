@@ -50,3 +50,8 @@ that a Model-IT referee would rate as a clear, new contribution. "Done" means al
 
 Sealed sets stay sealed; dev or already-viewed data only; method-evaluation process for every method; commit and
 push after every step; nothing public or submitted without the student's OK.
+
+**Wording correction (13 Dec, from the deep-research report).** The 59 kJ/mol is the activation energy of k_clim, the
+climacteric-switch rate; Gwanpua et al. fixed the biosynthesis activation energy at 0. Read "production Ea" above as
+"climacteric-switch (k_clim) Ea". T* = 3.9 C lies 1.1 C below the 5 C lower calibration temperature, so it is an
+extrapolation of the published fit; it is a property of the model, not a measured physiological threshold.

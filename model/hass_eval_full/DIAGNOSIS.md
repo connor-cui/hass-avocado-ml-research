@@ -144,3 +144,8 @@ cannot both be had; the storage memory has to enter somewhere other than R or ga
 - **What would remove it.** With other parameters central, Ea_diff of 35.3 kJ/mol puts T* at 0 C and 37.6 kJ/mol at
   -1 C (about 1.7-1.9 published SDs above the estimate). Measured skin-permeance activation energies are being checked
   in the deep research (note threshold_novelty.md).
+
+**Wording correction (13 Dec, from the deep-research report).** The 59 kJ/mol is the activation energy of k_clim, the
+climacteric-switch rate; Gwanpua et al. fixed the biosynthesis activation energy at 0. Read "production Ea" above as
+"climacteric-switch (k_clim) Ea". T* = 3.9 C lies 1.1 C below the 5 C lower calibration temperature, so it is an
+extrapolation of the published fit; it is a property of the model, not a measured physiological threshold.
