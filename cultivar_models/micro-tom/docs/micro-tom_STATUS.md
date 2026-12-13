@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 12:50 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-13 14:35 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -43,22 +43,23 @@ from GitHub. Last update: 2026-12-13 12:50 (Phase 7 development running; see "Ex
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~12:50 EST; working).**
-- **Phase 4 complete; Phase 5 fit and identifiability profile pass** (`profile_dev_full_mt.json`).
-- **Phase 7 primary:** 1 tie (P04), 2 losses (P05, P09); the package FAILS the section 10 rule on the primary set.
-  Now computed in code: `python -I scripts/micro_tom/summarise_dev_mt.py lolo_primary_mt --variant V2_mt`
-  (`results/micro_tom_fit/summary_dev_rule_mt.json`). V2 fails vs the package (2 ties, 1 loss).
-- **Repair research report:** `results/phase7_repair_research.md` (copy of `reports/Micro Tom model repair research.md`).
-  Root cause (derived): the Gwanpua structure can only make a symmetric peak; tomato shuts ethylene off quickly
-  after the peak (ACC oxidase loss). V1 (free kdiff) is not expected to help.
-- **Added (post hoc, reported only; deviations log 12-13):** `--gap-stat median|wmedian`, `--unres-scale S`;
-  queue steps gap_median, gap_wmedian, scale_0p1, scale_10 (fits reused, minutes each).
-- **Exploratory E1 (never the verdict):** production capacity Vmax (1 - f)^cap dF/dt (`model/micro_tom/capacity_mt.py`,
-  `--e1-cap`); queue steps e1_cap (LOLO, seeded at the primary fold optimum) and e1_full (full development fit).
-  If E1 helps, it can only enter the test as a dated protocol change the student approves before Phase 8.
-- **Queue order (one at a time, 2 workers):** sens_grid (running) -> e1_cap -> gap/scale sensitivities -> e1_full ->
-  sens_sd0, sens_sd2, sens_kd10, sens_kd25, sens_avo, sens_t4 -> var_V4, var_V1 (`--seed-from lolo_primary_mt`),
-  fallback -> identify recovery. After each: `summarise_dev_mt.py`, commit, update this block.
+**Exact resume point (2026-12-13, ~14:35 EST; working).**
+- **Phase 7 primary:** 1 tie (P04), 2 losses (P05, P09); the package FAILS the section 10 rule. Computed in code by
+  `scripts/micro_tom/summarise_dev_mt.py`. Record: `results/phase7_dev_results.md`.
+- **Verdict sets done:** temperature grid (agrees). **Running** (one at a time, 2 workers, background queue started
+  13:58): var_V4 -> var_V1 -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 -> fallback.
+  If interrupted, rerun the remaining steps with `bash scripts/micro_tom/run_dev_queue.sh <step>` (finished folds
+  are skipped). After each: summarise, record in `phase7_dev_results.md`, commit.
+- **Repair research report:** `results/phase7_repair_research.md`.
+- **Exploratory (never the verdict), done:** E1 capacity loss (does not help; P09 fit fails bounds), E3 per-series
+  scale (3 ties vs the package). Post-hoc gap-pooling and scale sensitivities, matched versions: all fail; the pooling
+  rule moves scores more than any model change.
+- **Diagnostics addenda** (`results/phase7_diagnostics_summary_dev.md`): timing-free residuals still show a peak too
+  flat on both sides; model vs SITAR form scores (P04/P05 close; P09 form loss real); figure
+  `results/micro_tom_fit/fig_cold_lolo_primary_mt.png`.
+- **Critique C** (`results/phase7_critique_C.md`): all fixed (commit d392e5b).
+- **Still to do after the queue:** identify recovery (`--reps 20`); a double critique of the variant/verdict-set
+  record; STATUS and record updates.
 - **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
   hypothesis sentence.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
