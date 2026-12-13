@@ -62,7 +62,7 @@ def design(ax):
     for dname, key, lab, c, ls in styles:
         ax.plot(eas, [r[f"{ea}|{dname}"][key] for ea in eas], "o", color=c, ls=ls, label=lab)
     ax.set_xlabel("true Ea (kJ/mol)"); ax.set_ylabel("expected SD of Ea (Fisher + prior)")
-    ax.set_title("(c) Split lots at 17.5-25 C narrow Ea; one clock per lot\nkeeps the temperature contrast (local, synthetic)", fontsize=9)
+    ax.set_title("(c) Riper lots (f0 0.35) split across 17.5-25 C narrow Ea;\none clock per lot keeps most of the contrast (local, synthetic)", fontsize=9)
     ax.set_ylim(0, 12.5); ax.legend(fontsize=7)
 
 

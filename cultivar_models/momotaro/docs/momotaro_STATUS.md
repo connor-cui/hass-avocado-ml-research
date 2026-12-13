@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-13 (04:10).
+GitHub. Last update: 2026-12-13 (05:00).
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -37,7 +37,7 @@ and one clock per lot keeps most of the Ea precision that per-series clocks lose
 
 **Queue after struct (in order, one study at a time, max 4 workers):** (a) struct summary + scoreboard + metrics
 sweep, apply the logged rule, write report 5i; (b) `eval_time_re.py lag 4` then `lag2 4`, apply the lag rule;
-(c) `eval_calib.py run <struct winner> scale59 4` (no fallback model), then `shift59`, then `scale90`; (d) `eval_time_re.py lotclk 4`
+(c) `eval_calib.py run <struct winner> scale59 4` (no fallback model), then `shift59`, then `scale90`; (d) `eval_time_re.py lotclk 4` then `lotref:<chosen model> 4`
 (rule logged); (e) delta band `sh10`/`sh30`.
 
 **Where the work stands (all synthetic):** timing random effect built and evaluated (report 5e-5h); per-series
