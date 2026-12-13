@@ -8,7 +8,7 @@ arm. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the
 
 Choices marked **(C)** were made by Claude under the student's 2026-12-11 instruction "don't ask me for choices, just
 do the best one", each with its reason. They are listed in section 15 so the student can review them before the
-freeze. Counts that depend on the Phase 1 close are marked [P1].
+freeze. (The [P1] markers were filled at the Phase 1 close.)
 
 ## 1. Cultivar definition
 
@@ -324,6 +324,13 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
    stays a draft until the student approves it.
 7. **UC Davis 12.5 C (secondary):** "peak-free" means the forecast over 0-14 d has no interior local maximum higher
    than 1.5 x its day-0 value. Reported with the claim page 6e wording.
+   - Chilling source (the claim page, section 3, asked for one in Phase 2): 12.5 C is the lower edge of the
+     recommended storage range for mature-green tomato. UC Davis Postharvest Center, "Tomato: Recommendations for
+     Maintaining Postharvest Quality", gives 12.5-15 C, with chilling injury after several days below it. USDA
+     Agriculture Handbook 66 (tomato chapter) says storage below 13 C retards ripening and can cause chilling
+     injury, especially at mature green. So "near the chilling range" is supported; 12.5 C is at its edge.
+   - Both were read from search excerpts on 2026-12-13. The archived HB-66 PDF returned an empty page, and the full
+     pages were not opened. These sources are general-tomato, not Micro-Tom-specific.
 8. **Scoring date (C): 2027-06-01**, fixed, with no early stop. If on that date Phase 7 is incomplete, the pooling
    protocol is not frozen, or the student has not approved scoring, scoring happens on the first day all three
    hold, and no later than 2027-11-30. Clusters can join the test list only by a dated, hashed addendum written
@@ -409,7 +416,9 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 
 ## 16. Open items before the freeze
 
-- Phase 1 close: inventory v4 is in; a read-only verification of the third-check fixes, then hashing.
+- Done 2026-12-13: Phase 1 closed (fourth check; inventory hashed at 691a967).
 - Done 2026-12-11: the Volcani cultivar check (section 5), the axis-type check (section 3) and the Scott & Harbaugh record (section 1).
-- The independent inclusion check (section 14).
+- Done 2026-12-13: the independent inclusion check (section 14), two rounds. Round 2 matches the main list row for
+  row (`results/protocol/inclusion_check_differences.md`).
+- Done 2026-12-13: the chilling source the claim page asked for (section 11.7).
 - The student's hypothesis sentence (claim page section 1), added by addendum before the freeze.
