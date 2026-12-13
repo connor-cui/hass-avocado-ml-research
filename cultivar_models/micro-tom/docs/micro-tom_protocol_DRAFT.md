@@ -298,27 +298,67 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
 
 ## 11. External test
 
-1. **Hypotheses, fixed sequence:** (H1) cold-start superiority of the model package over the SITAR-type comparator on
-   the lab-mean shape score; (H2) only if H1 passes, warm non-inferiority against the SITAR-type warm forecast with
-   margin D = 10 % of that comparator's development warm score. One-sided alpha 0.05 each.
-2. **Per-lab margin:** m = 10 % of the comparator's mean development leave-one-lab-out shape score. The formula is
-   fixed now; the number is computed after Phase 7 and committed before scoring.
-3. **Analysis by G** (claim page sections 4-6):
-   - G < 3: descriptive only;
-   - G 3-5: 90 % t interval (df G - 1), with the Bayesian normal-normal summary: prior N(0, 0.5^2) on the mean
-     d, and a half-normal prior on the between-lab SD at 0.5, 1 and 2 x the development between-lab SD;
-   - G >= 6: exact one-sided sign-flip test on the mean d.
-   - E = product over labs of (1 + 0.5 s_j) is reported every time.
-   - Power at G = 6 and 8: 0.64 and 0.79 for an effect of 1 between-lab SD. These are recomputed from the
-     development between-lab SD and reported with the detectable effect at the realised G.
-4. **Temperature grid (unstated temperatures):**
-   - forecast at T = 19.0, 19.5, ..., 25.0 C, weighted by N(22, 1.5^2);
-   - forecast = weighted mean of z over the grid;
-   - d_j uses that forecast;
-   - the lab counts as a win or loss only if the sign of d_j holds at every grid temperature, otherwise a tie;
-   - sensitivity grid: uniform 18-26 C.
-5. **Model failure:** the lab's category is a loss, and its substitute d_j = max(naive, comparator) - comparator.
-   Results are reported with and without the lab.
+1. **Scores per test lab (restating claim page section 5).**
+   - Scored series in a test cluster: every primary or primary-unstated series with at least 4 points. Sparse,
+     secondary-class, excluded and unverified series are not scored. They are reported descriptively.
+   - Series score: the shape score of section 10 (natural log; z = ln(y + c), centred), for the model and the
+     comparator alike.
+   - Lab score S: the weighted mean of its scored series' scores, with the section 6 weights (mock and dig-disagree
+     0.5, others 1).
+   - **d_j = S_model,j - S_comparator,j.** Lower scores are better, so d_j < 0 favours the model.
+2. **Margin and categories.**
+   - m = 10 % of the comparator's mean development leave-one-lab-out lab score. The formula is fixed now; the
+     number is computed after Phase 7 and committed before scoring.
+   - Win if d_j < -m; loss if d_j > +m; tie otherwise. s_j = +1 for a win, -1 for a loss, 0 for a tie.
+   - E = product over test labs of (1 + 0.5 s_j), reported every time and never a claim on its own (its largest
+     value is 1.5^G).
+3. **Unstated temperatures: the grid (both models).**
+   - Model and comparator are both evaluated at every grid temperature T = 19.0, 19.5, ..., 25.0 C. A series with a
+     stated temperature uses that temperature at every T; a series with an unstated temperature uses T.
+   - This gives d_j(T) at each T, and **d_j = sum over T of w_T d_j(T)**, with w_T proportional to the N(22, 1.5^2)
+     density (normalised).
+   - Category: a win only if d_j(T) < -m at every T, a loss only if d_j(T) > +m at every T, otherwise a tie. This
+     covers mixed labs (stated and unstated series) and development folds alike ("labs improved" in section 10
+     uses the same rule).
+   - Sensitivity grid: uniform weights on 18-26 C.
+4. **Analysis by G.** G is the number of evaluable test clusters, committed before the scoring run.
+   - **G < 3:** descriptive only (claim page 6a rows for G = 1 and 2; 6c for G = 0).
+   - **G 3-5: estimation, no hypothesis test.**
+     - The 90 % two-sided t interval for the mean of d_j (df G - 1).
+     - The claim page 6a row is chosen by where the interval lies: entirely below 0, including 0, or entirely
+       above 0. An interval below 0 is **not** reported as H1 passing.
+     - Bayesian summary, reported in every row with the claim page's fixed wording; it never changes the row:
+       - d_j ~ N(mu, tau^2), so within-lab error is absorbed in tau;
+       - prior mu ~ N(0, 0.5^2), in the natural-log shape-score units of d;
+       - tau ~ half-normal with scale k s_dev, for k = 0.5, 1 (primary, gives the single P) and 2;
+       - s_dev = the sample SD of the development leave-one-lab-out d_j (model package vs comparator), floored at
+         0.05;
+       - P(mu < 0 | data) by numerical integration on a fixed grid (mu from -3 to 3 in steps of 0.001; tau over
+         200 quantiles of its prior).
+       - The code is written, reviewed and hashed with the scorer (item 9).
+     - Detectable effect: the smallest mean effect with 80 % power for a one-sided 0.05 one-sample t test at the
+       realised G and SD s_dev (noncentral t). It fills the "[detectable effect]" of the claim page row.
+   - **G >= 6: H1 is tested.** An exact one-sided sign-flip test of H0: mean d >= 0, on the mean of d_j over all 2^G
+     sign patterns. There is no margin. H1 passes if p <= 0.05.
+   - **H2 (warm non-inferiority), only if H1 passes:**
+     - d_j^w = S_model,warm - S_comparator,warm;
+     - D = 10 % of the comparator's mean development warm leave-one-lab-out score;
+     - an exact one-sided sign-flip test on d_j^w - D, with H0: mean(d^w - D) >= 0; it passes if p <= 0.05.
+     - Otherwise the warm task is descriptive (claim page 6b).
+   - Power at G = 6 and 8 (0.64 and 0.79 for an effect of 1 between-lab SD) is from claim page section 4. It is
+     recomputed from s_dev and reported.
+5. **Failures.**
+   - **Transfer failure** (the full-development fit fails the acceptance rules of section 8): the primary result is
+     a loss in every test lab (claim page 6c). The fallback package of section 8 is scored by this section as a
+     labelled secondary.
+   - **Model failure in a test lab:** the solver fails or returns a non-finite forecast for any scored series of
+     the lab, at any grid temperature. The lab is a loss whatever its value. Its substitute d_j =
+     max(S_naive, S_comparator) - S_comparator, used only in the mean, the interval and the tests. Results are
+     reported with and without the lab.
+   - **Comparator failure:** the named fallback comparator of section 9 is used and reported.
+   - **Not evaluable:** only for design or eligibility facts (section 2), never for fit, residuals, unit
+     plausibility or digitisation disagreement. Where values exist for an excluded cluster, results with it
+     included are also reported.
 6. **Author-supplied data (C):** the digitised published figure is primary. Author data, if any arrive, are a
    sensitivity. Reason: everyone can check a published figure, and replies to requests are selective. Any request
    stays a draft until the student approves it.
@@ -331,10 +371,16 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
      injury, especially at mature green. So "near the chilling range" is supported; 12.5 C is at its edge.
    - Both were read from search excerpts on 2026-12-13. The archived HB-66 PDF returned an empty page, and the full
      pages were not opened. These sources are general-tomato, not Micro-Tom-specific.
-8. **Scoring date (C): 2027-06-01**, fixed, with no early stop. If on that date Phase 7 is incomplete, the pooling
-   protocol is not frozen, or the student has not approved scoring, scoring happens on the first day all three
-   hold, and no later than 2027-11-30. Clusters can join the test list only by a dated, hashed addendum written
-   before any of their values are viewed. G is committed before the scoring run.
+8. **Scoring date (C): 2027-06-01**, fixed, with no early stop.
+   - If on that date Phase 7 is incomplete, the pooling protocol (the project's cross-cultivar analysis plan) is
+     not frozen, or the student has not approved scoring, scoring happens on the first day all three hold.
+   - It happens no later than 2027-11-30. If the conditions still do not hold then, the arm is "stopped before
+     scoring" (claim page 6c).
+   - **Late test clusters (not discretionary).** On 2027-05-01 the frozen search (`micro_tom/inventory_*.py`, the
+     same queries) is rerun once. New records are screened by metadata-only subagents. Every new cluster that
+     qualifies and is unexposed under sections 4-5 joins the test automatically, by a dated, hashed addendum
+     written before any of its values are viewed. No other route adds a test cluster.
+   - G is committed before the scoring run.
 9. **Scoring:** a scorer written from the frozen protocol alone, reviewed independently, hashed, dry-run on
    development data, and run once under a lock, as `model/ailsa_craig/score_testA.py` is.
 
