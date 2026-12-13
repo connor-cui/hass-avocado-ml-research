@@ -27,12 +27,12 @@ def iscore(lo, hi, x, a=0.05):
 
 
 def load():
-    rows = []
+    rows, seen = [], set()
     for l in open(os.path.join(RES, "time_re_recovery.jsonl")):
         if l.strip():
             r = json.loads(l)
-            if "ea" in r:
-                rows.append(r)
+            if "ea" in r and (r["scenario"], r["rep"]) not in seen:  # first result per (scenario, rep)
+                seen.add((r["scenario"], r["rep"])); rows.append(r)
     for l in open(os.path.join(RES, "timing_noise_recovery.jsonl")):
         if l.strip():
             r = json.loads(l)

@@ -145,9 +145,19 @@ def job(args):
     return row
 
 
+def dedupe(rows):
+    """One row per (scenario, rep): the first with a result, else the first error row (12-13 lot-clock rule)."""
+    keep = {}
+    for r in rows:
+        k = (r["scenario"], r["rep"]); old = keep.get(k)
+        if old is None or ("ea" not in old and "ea" in r):
+            keep[k] = r
+    return list(keep.values())
+
+
 def load_rows():
     if not os.path.exists(ROWS): return []
-    return [json.loads(l) for l in open(ROWS) if l.strip()]
+    return dedupe([json.loads(l) for l in open(ROWS) if l.strip()])
 
 
 def wilson(k, n, z=1.96):

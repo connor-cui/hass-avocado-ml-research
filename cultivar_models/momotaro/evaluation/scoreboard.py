@@ -87,7 +87,12 @@ def main():
             out.append({"source": "timing_noise", "kind": "scale", "s": s, "truth": 59.0, "model": "frozen",
                         "complete": m["n"] >= 12, **m})
     # random-effect study (eval_time_re.py)
-    tr = [json.loads(l) for l in open(os.path.join(RES, "time_re_recovery.jsonl"), encoding="utf-8") if l.strip()]
+    tr, keep = [json.loads(l) for l in open(os.path.join(RES, "time_re_recovery.jsonl"), encoding="utf-8") if l.strip()], {}
+    for r in tr:  # one row per (scenario, rep): first with a result, else first error (12-13)
+        k = (r["scenario"], r["rep"])
+        if k not in keep or ("ea" not in keep[k] and "ea" in r):
+            keep[k] = r
+    tr = list(keep.values())
     for sc in sorted({r["scenario"] for r in tr}):
         kind, s, truth, model = sc.split("|")
         m = metrics([r for r in tr if r["scenario"] == sc], float(truth))
