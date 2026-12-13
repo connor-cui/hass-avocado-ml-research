@@ -94,6 +94,21 @@ def stage_group(train, sid_stage):
     return name, grp, w / w.sum()
 
 
+def group_gap(train, gaps, grp, w, temp, v2=False):
+    """Pooled cold-start gap. Primary: lab-weighted mean over the group. V2 (protocol section 10): lab-weighted
+    least-squares line of the gap on (storage temperature - 22 C) over the group, evaluated at temp; the slope is
+    set to 0 when the group's temperatures do not vary."""
+    g = np.array([gaps[i] for i in grp])
+    if not v2:
+        return float(np.sum(w * g))
+    x = np.array([train[i]["temp"] for i in grp]) - 22.0
+    xm = float(np.sum(w * x))
+    sxx = float(np.sum(w * (x - xm) ** 2))
+    gm = float(np.sum(w * g))
+    b = float(np.sum(w * (x - xm) * (g - gm)) / sxx) if sxx > 1e-9 else 0.0
+    return gm + b * ((temp - 22.0) - xm)
+
+
 def cold_f0(shared, temp_c, gap, floor=0.05):
     lfs = fstar(shared, temp_c)
     if lfs is None:
@@ -282,8 +297,8 @@ def run_fold(held, series, opts, starts, workers):
     grid = GRID_SENS if opts.get("grid") == "sens" else GRID
     for ser in test:
         gname, grp, w = stage_group(train, ser["stage"])
-        gap = float(np.sum(w * np.array([gaps[i] for i in grp])))
         for T in temps_for(ser, grid):
+            gap = group_gap(train, gaps, grp, w, T, v2=opts.get("v2", False))
             r = {"held": held, "series": ser["id"], "T": float(T), "temp_stated": ser["temp_stated"],
                  "weight": ser["weight"], "labels": ser["labels"], "n": len(ser["t"]), "stage_group": gname,
                  "pooled_gap": gap}
@@ -372,12 +387,13 @@ def main():
     ap.add_argument("--sitar-df", type=int, default=5)
     ap.add_argument("--grid", default="primary", choices=["primary", "sens"])
     ap.add_argument("--no-rerun", action="store_true")
+    ap.add_argument("--v2", action="store_true", help="variant V2: stage-group gap + linear temperature covariate")
     ap.add_argument("--tag", required=True)
     a = ap.parse_args()
     opts = {"kdiff25": a.kdiff25, "free_kdiff": a.free_kdiff, "parent": a.parent, "lab_sd": a.lab_sd,
             "likelihood": a.likelihood, "fixed_parent": a.fixed_parent, "q10": a.q10, "sitar_df": a.sitar_df,
             "grid": a.grid, "no_rerun": a.no_rerun, "set": a.set, "sd_mult": a.sd_mult,
-            "offset_rule": a.offset_rule}
+            "offset_rule": a.offset_rule, "v2": a.v2}
     series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule)
     folds = a.folds.split(",") if a.folds else sets_mt.folds()
     OUT.mkdir(parents=True, exist_ok=True)

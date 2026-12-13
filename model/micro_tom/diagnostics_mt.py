@@ -122,17 +122,12 @@ def coverage_for_fold(fold, series_all, n_draws=200):
     if draws is None:
         return []
     k = len(prob.free_shared)
-    shared0, f0, _ = prob.unpack(x)
-    gaps = fold["gaps"]
-    train = [s for s in series_all if s["id"] in fold["train"]]
     out = []
     for sid in fold["test"]:
         ser = next(s for s in series_all if s["id"] == sid)
         rows = [r for r in fold["rows"] if r["series"] == sid]
         T = rows[len(rows) // 2]["T"]     # middle grid temperature (22 C for unstated series)
-        _, grp, w = E.stage_group(train, ser["stage"])
-        gv = np.array([gaps[train[i]["id"]] for i in grp])
-        gap = float(np.sum(w * gv))
+        gap = rows[len(rows) // 2]["pooled_gap"]
         sims = []
         for d in draws:
             xx = x.copy()
