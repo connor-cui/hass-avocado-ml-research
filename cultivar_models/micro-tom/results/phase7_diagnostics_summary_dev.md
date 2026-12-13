@@ -137,13 +137,15 @@ shifts are tuned on the scored points themselves, so the form scores are optimis
 | mean over labs | 0.937 | 0.742 | 0.582 / 0.541 | 0.435 / 0.358 |
 
 - **P04:** once each forecast is shifted to its best time, the model's form score equals SITAR's (0.33 vs 0.33 with
-  ±10 d). Here the model's extra error is onset timing.
+  ±10 d). Timing is 62 % of the model's P04 score with ±10 d and 50 % with ±6 d.
 - **P05:** both forecasts peak 5-9 d too early for C064a/b. With timing removed, SITAR's form is better (0.49 vs
   0.69), though the model's number carries the t = 0 fill handicap. With the fill-free oracle f0 the model scores
   0.38 against SITAR's 0.49 (`phase7_dev_results.md`), so P05 cannot be read either way from this table.
 - **P09:** the model's loss is form (best shift about 0): its cold peak is broader than C106a's narrow peak (one
   5-point series, 20 C, 28 d).
-- With ±6 d, C064b's shifts sit at the edge; with ±10 d, C111's do (a 4-point series whose shape is uninformative).
+- With ±6 d, the shifts for C064b, C111 (model) and C064a (SITAR) sit at the edge; with ±10 d, C111's do (a 4-point
+  series whose shape is uninformative). Addendum 1's best shifts (C111 +4.1, C064a +5.0) predate the fill fix; this
+  table's file gives +6.0 and +5.5.
 - **Reading (development only, 7 scored series from 3 held-out labs):** onset timing is most of the model's loss
   in P04, P09's loss is form, and P05 is unresolved. This does not show that the transferred shape is as good as a
   data-driven template. The onset depends on harvest maturity within "mature green", which the source papers do
@@ -153,5 +155,5 @@ Figure: `results/micro_tom_fit/fig_cold_lolo_primary_mt.png` (held-out cold fore
 - in P05 the SITAR template has two humps, a biologically implausible spline wiggle (critique B noted that only 2 of
   its 4 starts agree). Its second hump happens to fall near C064a/b's late peak, so SITAR scores better there than
   its form would suggest;
-- in P05 both forecasts peak about 5-6 d before the data;
+- in P05 both forecasts peak before the data: the model about 5-6 d and SITAR 8-9 d early (oracle file);
 - for C106a (P09) the SITAR template follows the measured narrow peak, while the model's peak is broader and lower.
