@@ -49,6 +49,10 @@ This is single-laboratory calibration, not validation; [one exploratory external
 - [ ] External clause only if the scorer was reviewed, hashed and run once (protocol section 10); else omit.
 - [ ] "12 kJ mol⁻¹ at 90", "2.2 times", "more than halve" (10.0 -> 4.5), "39 %", "8 of 8", "32-45 %": trace to
       result files; replace "about 85" with the identifiability-map value (`results/evaluation/cliff_curve.json`).
-- [ ] "Not, to our knowledge, estimated with an interval": recheck against the Sanders & de Wild-derived value
-      (`research_notes/Momotaro abstract novelty and gaps/tomato_ea_prior_values.md`).
+- [x] "Not, to our knowledge, estimated with an interval": checked 12-13 (`research_notes/Momotaro abstract novelty
+      and gaps/tomato_ea_prior_values.md`): no published tomato Ea or Q10 for ethylene found; the claimed Sanders & de
+      Wild-derived value could not be traced (the candidate SciRP 2023 paper is on moisture sorption; exact-phrase
+      search found nothing). Sanders & de Wild 2003 full text not seen (abstract only). Nearest value: Hass avocado
+      ethylene production 63.8 ± 4.9 kJ/mol (Sonawane et al. 2024). Keep "to our knowledge"; a Scopus query before
+      submission is still advised.
 - [ ] Word count ≤ 300 (title excluded); independent fact-check; humanizer pass on the final text.
