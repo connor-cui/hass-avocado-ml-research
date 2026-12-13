@@ -16,3 +16,4 @@
 [T22] bootbank start 2026-12-13T01:13:32-05:00
 [T19/T25] sensitivity (plan step f) started alongside bootbank at reduced workers 4 (plan section 6 allows sharing cores with d) 2026-12-13T01:24:47-05:00
 [T19] fit start 2026-12-13T01:24:50-05:00
+[T19] fit rc=0 2026-12-13T02:26:17-05:00
