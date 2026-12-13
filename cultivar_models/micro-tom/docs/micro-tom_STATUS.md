@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 14:35 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-13 15:20 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -43,23 +43,21 @@ from GitHub. Last update: 2026-12-13 14:35 (Phase 7 development running; see "Ex
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~14:35 EST; working).**
-- **Phase 7 primary:** 1 tie (P04), 2 losses (P05, P09); the package FAILS the section 10 rule. Computed in code by
-  `scripts/micro_tom/summarise_dev_mt.py`. Record: `results/phase7_dev_results.md`.
-- **Verdict sets done:** temperature grid (agrees). **Running** (one at a time, 2 workers, background queue started
-  13:58): var_V4 -> var_V1 -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 -> fallback.
-  If interrupted, rerun the remaining steps with `bash scripts/micro_tom/run_dev_queue.sh <step>` (finished folds
-  are skipped). After each: summarise, record in `phase7_dev_results.md`, commit.
-- **Repair research report:** `results/phase7_repair_research.md`.
-- **Exploratory (never the verdict), done:** E1 capacity loss (does not help; P09 fit fails bounds), E3 per-series
-  scale (3 ties vs the package). Post-hoc gap-pooling and scale sensitivities, matched versions: all fail; the pooling
-  rule moves scores more than any model change.
-- **Diagnostics addenda** (`results/phase7_diagnostics_summary_dev.md`): timing-free residuals still show a peak too
-  flat on both sides; model vs SITAR form scores (P04/P05 close; P09 form loss real); figure
-  `results/micro_tom_fit/fig_cold_lolo_primary_mt.png`.
-- **Critique C** (`results/phase7_critique_C.md`): all fixed (commit d392e5b).
-- **Still to do after the queue:** identify recovery (`--reps 20`); a double critique of the variant/verdict-set
-  record; STATUS and record updates.
+**Exact resume point (2026-12-13, ~15:20 EST; working).**
+- **Student's new goal (13 Dec, daytime):** results for the strongest honest Model-IT abstract. End goal:
+  `docs/micro-tom_model_it_end_goal.md`. Deep-research report with ranked paths:
+  `reports/Model IT abstract deficits and paths.md` (path 1: two-cultivar scorecard sentences inside abstract A;
+  the abstract text is the student's to write).
+- **Phase 7 primary:** 1 tie, 2 losses; package fails (`scripts/micro_tom/summarise_dev_mt.py`).
+- **Done today:** verdict set grid (agrees); V4 (P05 win, fails the rule: 1 of 3 folds); exploratory E1, E3 (no help);
+  matched post-hoc pooling/scale sensitivities (all fail); onset-spread intervals (model 90 % coverage 0.61 -> 0.83,
+  CRPS still behind SITAR); early points k = 1-3 (worse than cold); **oracle onset** (model 0.937 -> 0.684, matches
+  SITAR's 0.694: the cold-start onset carries most of the extra error). All in `results/phase7_dev_results.md`.
+- **Running:** queue var_V1 -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 -> fallback
+  (started 13:58; restart any unfinished step with `bash scripts/micro_tom/run_dev_queue.sh <step>`). Critique D
+  (new analyses) and a forward-citation novelty check are running.
+- **Next:** record each queue step; critique E of the verdict-set record; ask the student which abstract path to
+  take and whether they can do a human WebPlotDigitizer check on 2-3 development series.
 - **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
   hypothesis sentence.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
