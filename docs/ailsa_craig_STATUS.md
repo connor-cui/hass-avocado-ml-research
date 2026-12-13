@@ -1,7 +1,7 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 04:10 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 04:55 EST.
 
 ## OVERNIGHT 2026-12-13: diagnostics, research and fix study (development data only)
 
@@ -19,7 +19,9 @@ start fixing). Nothing here touches test B or re-scores test A.
    time, each auto-committed: base, lag, cap, ea_prior, hill, hill_lag (hier and conformal are computed from the same fits).
    **If the PC stopped:** rerun the missing variants with
    `.venv/Scripts/python.exe -I model/ailsa_craig/fixes_lolo.py <variant> --workers 3 --starts 8`.
-   Then: compare to base with the plan's decision rule, run an independent critique, write the results note.
+   **Done (04:50):** all variants run; results note `docs/ailsa_craig_fix_study_RESULTS_20261213.md` (3dc9c16). No variant
+   adopted: lag/hill/ea_prior collapse to base; `cap` (capacity f^m) cuts training log-RMS 26 % and fixes the 25 C rise, but
+   is not better per lab out of sample (+0.028, CI -0.15 to +0.21). Two independent critiques running; fixes from them next.
 
 ## TEST-B STEP 3 COMPLETE (2026-12-13 04:02)
 
