@@ -61,9 +61,10 @@ KDIFF25 = 15.0
 EA0 = 59000.0
 EA_PRIOR_MU, EA_PRIOR_SD = np.log(55000.0), 0.30
 VARIANTS = {"base": [], "ea_prior": ["Ea_clim"], "lag": ["k_lag"], "hill": ["n_hill"], "hill_lag": ["n_hill", "k_lag"],
-            "cap": ["m_cap"]}
+            "cap": ["m_cap"], "anticap": ["m_anti"], "sym": ["m_sym"], "cap_kmfix": ["m_cap"]}
 BOUNDS = {"Vmax": (1e-3, 2.0), "kdiff_ref": (0.1, 100.0), "kclim_ref": (0.01, 20.0), "Km_clim": (1e-7, 0.05),
-          "Ea_clim": (2.0e4, 1.5e5), "k_lag": (0.05, 50.0), "n_hill": (1.0, 8.0), "m_cap": (0.01, 8.0)}
+          "Ea_clim": (2.0e4, 1.5e5), "k_lag": (0.05, 50.0), "n_hill": (1.0, 8.0), "m_cap": (0.01, 8.0),
+          "m_anti": (0.01, 8.0), "m_sym": (0.01, 8.0)}
 
 
 # ------------------------------------------------------------------ simulator (hill / lag aware)
@@ -75,14 +76,21 @@ def _gate(c, km, n):
     return r / (1.0 + r)
 
 
+def _cap(f, m):
+    """Production multiplier: f^m_cap (1-f)^m_anti (f(1-f))^m_sym; m is a float (m_cap) or a 3-tuple."""
+    mc, ma, ms = (m, 0.0, 0.0) if np.isscalar(m) else m
+    f = min(max(f, 0.0), 1.0)
+    return f ** mc * (1.0 - f) ** ma * (f * (1.0 - f)) ** ms
+
+
 def _rhs(t, y, vmax, kdiff, kclim, km, n, k_lag, m):
     if k_lag is None:
         c, f = y
         dfdt = kclim * _gate(c, km, n) * f * (1.0 - f)
-        return [vmax * max(f, 0.0) ** m * dfdt - kdiff * c, dfdt]
+        return [vmax * _cap(f, m) * dfdt - kdiff * c, dfdt]
     c, f, a = y
     dfdt = kclim * _gate(c, km, n) * f * (1.0 - f)
-    return [a - kdiff * c, dfdt, k_lag * (vmax * max(f, 0.0) ** m * dfdt - a)]
+    return [a - kdiff * c, dfdt, k_lag * (vmax * _cap(f, m) * dfdt - a)]
 
 
 def qss_c0_hill(vmax, kdiff, kclim, km, f, n):
@@ -112,7 +120,7 @@ def simulate(times, sh, f0, temp_c, n=1.0, k_lag=None, m=0.0):
     kdiff = arrhenius(sh["kdiff_ref"], EA_DIFF, tk)
     kclim = arrhenius(sh["kclim_ref"], sh.get("Ea_clim", EA0), tk)
     vmax, km = sh["Vmax"], sh["Km_clim"]
-    veff = vmax * f0 ** m
+    veff = vmax * _cap(f0, m)
     c0 = max(PHI0_NMOL * 86400.0 * RHO_TOMATO / (kdiff * 1e9), qss_c0_hill(veff, kdiff, kclim, km, f0, n))
     order = np.argsort(times)
     grid = np.unique(np.r_[0.0, times[order]])
@@ -159,7 +167,7 @@ class VProblem(F.Problem):
 
     def _sim(self, shared, f0_i, ser, t):
         return simulate(t, shared, float(f0_i), ser["temp"], n=shared.get("n_hill", 1.0), k_lag=shared.get("k_lag"),
-                        m=shared.get("m_cap", 0.0))
+                        m=(shared.get("m_cap", 0.0), shared.get("m_anti", 0.0), shared.get("m_sym", 0.0)))
 
     def predict(self, shared, f0_i, s_lab, ser, times=None):
         return np.exp(s_lab) * self._sim(shared, f0_i, ser, ser["t"] if times is None else times)
@@ -181,7 +189,8 @@ class VProblem(F.Problem):
 
 
 # ------------------------------------------------------------------ fold
-NEST = {"k_lag": 50.0 * 0.999, "m_cap": 0.01 * 1.001, "n_hill": 1.0 * 1.001, "Ea_clim": EA0}
+NEST = {"k_lag": 50.0 * 0.999, "m_cap": 0.01 * 1.001, "m_anti": 0.01 * 1.001, "m_sym": 0.01 * 1.001,
+        "n_hill": 1.0 * 1.001, "Ea_clim": EA0}
 
 
 def base_seed(prob, held):
