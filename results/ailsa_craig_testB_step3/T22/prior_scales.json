@@ -1,0 +1,18 @@
+{
+ "mu_prior": "N(0, 0.5^2) on the score scale (frozen text)",
+ "cold": {
+  "between_lab_sd_d": 0.32245008969078987,
+  "tau_halfnormal_scale_headline_1x": 0.32245008969078987,
+  "sens_0.5x": 0.16122504484539493,
+  "sens_2x": 0.6449001793815797,
+  "labs": 6
+ },
+ "warm": {
+  "between_lab_sd_d": 0.32148131943261726,
+  "tau_halfnormal_scale_headline_1x": 0.32148131943261726,
+  "sens_0.5x": 0.16074065971630863,
+  "sens_2x": 0.6429626388652345,
+  "labs": 5,
+  "note": "warm analysis uses d_j - D"
+ }
+}
