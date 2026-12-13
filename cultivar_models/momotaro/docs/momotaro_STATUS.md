@@ -13,7 +13,7 @@ GitHub. Last update: 2026-12-13 (08:30).
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
 ## 08:30 UPDATE: struct batch finished, rule applied, lag batch running
-Lag batch: 8 of 32 fits saved by 09:16. Struct batch complete at about 08:15 (80/80 fits, no errors). Logged rule applied: **W = "both"** (timing tau 0.3 plus
+Lag batch: 13 of 32 fits saved by 10:12. Struct batch complete at about 08:15 (80/80 fits, no errors). Logged rule applied: **W = "both"** (timing tau 0.3 plus
 maturity s_f 0.5; worst-case coverage 8/8 vs 5/8 and 4/8). Report 5i written. Running now: `eval_time_re.py lag 4`
 (log `Codex_Editing_downloads/momotaro/lag_run_20261213.log`; rows saved as each fit finishes). Next: `lag2 4`, then
 apply the lag rule, then `eval_calib.py run both scale59 4` etc. (queue below, with "<struct winner>" = both).
