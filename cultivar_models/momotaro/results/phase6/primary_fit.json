@@ -96,5 +96,13 @@
  "laplace_sd_ea": {
   "sd": NaN,
   "hessian_pd": false
+ },
+ "profile_ea": {
+  "lo": 20.0,
+  "hi": 23.708335362580016,
+  "prior_free_min": 20.027472775157722,
+  "cut_lo": true,
+  "cut_hi": false,
+  "runtime_s": 746
  }
 }
