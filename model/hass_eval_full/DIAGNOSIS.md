@@ -110,3 +110,17 @@ basal-only 0.646 / 0.629. The selected creep is always the smallest non-zero val
 storage moves the fruit toward the autocatalytic take-off, so any gain at cold temperatures is paid for by earlier
 ripening in warmer storage. Within this loop structure, more storage progress and a flat temperature response
 cannot both be had; the storage memory has to enter somewhere other than R or gas (research pass pending).
+
+## 9. Notes added 13 Dec (overnight)
+
+- Weighting: the source-weighted MAEs in section 1 (0.371 / 0.409 / 0.246) average rows within each source; the
+  database test (0.373 / 0.407 / 0.248) averages block means within each source. Both are reproducible; the
+  preregistered numbers are the database test's.
+- Figure `figures/fig_threshold.png` (+ .svg and the plotted data `fig_threshold_data.csv`; `make_fig_threshold.py`):
+  A, loop gain G(T) with the 5-95% band over parameter draws; B, the model's storage effect after 14/28 d vs the
+  observed band means.
+- `SCORECARD.md`: every scored evaluation of M0 with corrected numbers (compiled by a subagent from committed files;
+  rows D-1/D-2 for tonight's work are post hoc and unaudited).
+- Deep research (3 of 4 notes in): no physiological evidence that Hass loses internal ethylene in cold storage; the
+  model's 19 kJ/mol diffusion activation energy has no measured basis; ripening competence advances without softening
+  (Arpaia 2015); a powered new literature blind test (about 12+ sources) is not available.
