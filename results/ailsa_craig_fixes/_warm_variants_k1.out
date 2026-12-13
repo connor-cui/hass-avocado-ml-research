@@ -1,0 +1,28 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+variant   base  cap_seeded
+held                      
+BTI      0.713       0.374
+CAN09    0.234       0.111
+GAM20    1.064       1.046
+HZAU     0.871       0.733
+MA16     1.322       0.744
+SAL07    1.087       0.559
+variant
+base          0.882
+cap_seeded    0.594
+cap - base per lab: mean -0.287, labs better 6/6
