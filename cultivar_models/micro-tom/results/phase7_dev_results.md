@@ -349,6 +349,27 @@ training-shift spread (floor 0.5 d). Same scored points as before (index >= 3).
 - Cautions: 5 series with at least 5 points (P04: C018a, C117; P05: C064a, C064b; P09: C106a), so P04 rests on
   2 series; P09 is one series scored on 2 points.
 
+### Level-free early points: test of the level-onset confound (exploratory; design logged before running)
+
+Same informed onset priors, but the level prior SD is 3.0 for both methods (model lab scale 0.6 to 3.0; SITAR size
+1.0 to 3.0), so the starting level and the onset can be fitted separately (`--level-sd 3.0`; lab-scale bounds
+widened from ±3 to ±8 in the same edit, which was not binding before). Lab means (P04 / P05 / P09 in brackets):
+
+| k | model, level prior 0.6 | model, level prior 3.0 | SITAR, level prior 3.0 | flat |
+|---|---|---|---|---|
+| 0 (cold) | 0.653 (0.687 / 1.255 / 0.018) | same | 0.617 | 0.613 |
+| 1 | 1.126 | 1.031 (1.178 / 1.263 / 0.653) | 0.616 | 0.613 |
+| 2 | 0.962 | 0.806 (0.985 / 1.235 / 0.197) | 0.614 | 0.613 |
+| 3 | 0.927 | 0.782 (0.838 / 1.256 / 0.252) | 0.558 | 0.613 |
+
+- **The confound is part of the story, not all of it.** Freeing the level cuts the model's early-points error at
+  every k (k = 3: 0.927 to 0.782; P04 1.167 to 0.838), so the level-onset coupling did cause part of the damage.
+- The model still does not beat its own cold start (0.653), and in P04 it stays worse (0.838 vs 0.687). In P05,
+  freeing the level removes the earlier small gain. SITAR is almost unchanged.
+- **Reading:** with the transferred initial condition, early ethylene readings cannot place the onset as well as
+  the stage-group pool does. Decoupling the starting level helps only partly. The onset information has to come
+  from elsewhere. 5 series; P09 rests on 2 scored points.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
