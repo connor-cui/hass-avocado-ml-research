@@ -156,6 +156,32 @@
    "covers": true,
    "success": true,
    "runtime_s": 704.209853887558
+  },
+  "45.0": {
+   "truth": 45.0,
+   "takeoff_truth": {
+    "15.0": {
+     "fstar": 0.17269573825488382,
+     "takes_off": true
+    },
+    "20.0": {
+     "fstar": 0.13768613156592535,
+     "takes_off": true
+    },
+    "25.0": {
+     "fstar": 0.11177291633636671,
+     "takes_off": true
+    }
+   },
+   "mode_with_prior": 45.38958864455006,
+   "prior_free_min": 45.000000036563115,
+   "prof_lo": 38.55468752713668,
+   "prof_hi": 51.76757815920651,
+   "open_lo": false,
+   "open_hi": false,
+   "covers": true,
+   "success": true,
+   "runtime_s": 772.3931457996368
   }
  }
 }
