@@ -1,6 +1,6 @@
 # Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-11, v0.7 (Phase 1 counts filled 2026-12-12; unverified-design rule, section 14 rewording rounds 1-2 and the two pre-freeze reviews' fixes, 2026-12-13). It binds nothing until the student approves it together with the test list
+AI-drafted (Claude), 2026-12-11, v0.8 (Phase 1 counts filled 2026-12-12; unverified-design rule, section 14 rewording rounds 1-2, the two pre-freeze reviews' fixes and the confirmation review's fixes, 2026-12-13). It binds nothing until the student approves it together with the test list
 (Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
 `docs/micro-tom_protocol_hashes.md`. Written before any Micro-Tom ethylene value is digitised in this arm. Some
 development series were seen or partly exposed in earlier project work (section 4); no test series was. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
@@ -92,7 +92,7 @@ full text was closed.
 | Class | Definition | Use |
 |---|---|---|
 | **Primary** | eligible, MG start (the paper's own stage label decides: "mature green", "MG", "early MG", "late MG", or the paper's own definition of MG in days after anthesis; days after anthesis with no stage label do not make a series MG), days or hours axis, constant stated storage temperature 20-26 C | development fit and scoring; test primary |
-| **Primary, unstated temperature** | as primary, but temperature unstated or "room temperature" | development fit at the grid's centre (22 C), and scored in its development fold by the section 11.4 grid rule, as in the test; test primary **under the temperature-grid rule** (section 11.4) |
+| **Primary, unstated temperature** | as primary, but temperature unstated or "room temperature" | development fit at the grid's centre (22 C), and scored in its development fold by the section 11.3 grid rule, as in the test; test primary **under the temperature-grid rule** (section 11.3) |
 | **Breaker or immature-green start (C)** | as primary but the start stage is breaker, or immature green by the paper's own label (for example C138, "immature green", 32 DPA) | development fit only, with its own f0, never scored; in test, secondary and descriptive |
 | **Stage axis (C)** | the x-axis is ripening stages, not time | never fit and never scored; secondary and descriptive only, unless the axis-type check (below) finds a time axis |
 | **12.5 C arm (UC Davis C132b)** | partly exposed (claim page section 7) | secondary extrapolation check (section 11.7) |
@@ -193,7 +193,7 @@ full text was closed.
   - Development, fit only: Valencia P10 (C114, breaker start, unstated temperature). C114 was partly exposed, so P10
     is exposed for the secondary list (section 4) and goes to development by the split rule.
   - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17. Volcani's temperature
-    is unstated, so it enters under section 11.4. Its wild type is Micro-Tom under the background rule of section 1:
+    is unstated, so it enters under the grid rule of section 11.3. Its wild type is Micro-Tom under the background rule of section 1:
     Methods says the RNAi lines were "generated in a Micro-Tom background", and no seed source is stated, so it drops
     out under the strict definition. The only temperature in its Methods (22 C) is for the hue fruit after 1-MCP. The
     ethylene fruit stay "unstated" (the Ailsa Craig rule X4: a stated temperature must be for the ethylene fruit).
@@ -201,13 +201,18 @@ full text was closed.
     4-point check in Phase 4. Both are in the estimation tier (G 3-5).
   - Secondary test list: Meijo P28 (C301a, C301b, stage axes).
   - UC Davis C132b (12.5 C, partly exposed): secondary extrapolation check (section 11.7).
-- **Go/no-go,** assessed once, at the Phase 3 freeze: go if there are at least 3 qualifying clusters, at least 2
-  development scoring folds and at least 2 test clusters. (The claim page, 6c, says "2 development clusters".
-  Counting scoring folds is stricter, because every fold is a cluster; the difference is logged.) If Phase 4 later leaves fewer than 2 folds, claim page 6d
-  applies (development reported as incomplete; the test still runs). If it leaves fewer than 3 test clusters, the
-  claim page row for the realised G applies. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
-  Toulouse and USP merge (S02), so development has 2 clusters. That still passes, but leave-one-lab-out then has a
-  single training lab per fold (claim page 6d).
+- **Go/no-go, assessed once, at the Phase 3 freeze.**
+  - **Go** if there are at least 3 qualifying clusters, at least 2 development scoring folds and at least 2 test
+    clusters.
+  - Otherwise the arm stops after Phase 2 with the claim page's section 6c wording.
+  - The claim page (6c) says "2 development clusters". Counting scoring folds is stricter, because every fold is a
+    cluster; the difference is logged.
+  - Under the strict structure, Toulouse and USP merge (S02), so there are 2 folds. That still passes, but
+    leave-one-lab-out then has a single training lab per fold (claim page 6d).
+- **After the freeze** (no new go/no-go):
+  - if Phase 4 leaves fewer than 2 folds, claim page 6d applies: development is reported as incomplete and the test
+    still runs;
+  - if it leaves fewer than 3 test clusters, the claim page row for the realised G applies.
 - **If a test series has fewer than 4 points in Phase 4:** the cluster stops qualifying. This is a design fact. It is
   logged and G shrinks; the series is reported descriptively.
 
