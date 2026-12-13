@@ -43,6 +43,12 @@ This is single-laboratory calibration, not validation; [one exploratory external
 
 ## To fill and check before the student submits
 
+- [ ] **Correction pending (identifiability map, 12-13):** with noise-free data at true Ea 90 (15 C cannot take off)
+      the prior-free minimiser is 90.0 and the profile interval 66.9-112.3 is closed; the mode under the frozen
+      N(59, 20^2) prior is 82.1. So at this design the underestimate is prior pull where cold data are flat, not an
+      open interval. Rewrite the "open upper interval" clause once all truths in `results/evaluation/cliff_curve.json`
+      are in (e.g. "the estimate leans on the prior and its interval widens ~[k]-fold").
+
 - [ ] Phase 6 numbers (`results/phase6/primary_fit.json`); pick A/B/C by the rule above.
 - [ ] E1/E2 status (`results/phase6/recovery_criterion4_summary.json`).
 - [ ] Within-lab clause (`results/phase6/within_lab_checks.json`, the block matching E1/E2).

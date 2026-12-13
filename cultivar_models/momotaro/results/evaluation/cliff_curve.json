@@ -1,0 +1,31 @@
+{
+ "note": "Identifiability map of Ea_clim along the true value (synthetic, noise-free; added 2026-12-13 after the abstract\nresearch report asked for a bias-versus-true-Ea curve). AI-written (Claude).\n\nFor each true Ea the development design (times, weights, sd_dig) is filled with the model's exact prediction at the\nsame reference parameters as eval_time_re.py (Ailsa Craig theta and kclim, A3/A1 f0 0.24, scale 1). The frozen\noptimiser needs sigma free, so a realistic noise level is put in the known per-point SD instead: sd_dig is replaced by\nsqrt(0.15^2 + sd_dig^2) and sigma (free) falls to its 0.01 floor on exact data (the expected-data approach of Raue et\nal. 2009). Reported per\ntruth: the posterior mode under the frozen Spec (Ea prior N(59, 20^2)), the Ea-prior-free 95 % profile interval and\nits open sides, and whether the 15/20/25 C A3 series can take off. With noise-free data any gap between estimate and\ntruth is structural (prior pull where the data are flat), not sampling error. Sensitivity only; changes no rule.\nUsage: python -I evaluation/eval_cliff_curve.py [truth ...]\nOutput: results/evaluation/cliff_curve.json (one entry per truth, saved as each finishes).\n",
+ "rows": {
+  "90.0": {
+   "truth": 90.0,
+   "takeoff_truth": {
+    "15.0": {
+     "fstar": null,
+     "takes_off": false
+    },
+    "20.0": {
+     "fstar": 0.20304596739149483,
+     "takes_off": true
+    },
+    "25.0": {
+     "fstar": 0.11177291633636671,
+     "takes_off": true
+    }
+   },
+   "mode_with_prior": 82.1094863901453,
+   "prior_free_min": 90.00000002754574,
+   "prof_lo": 66.8945312684535,
+   "prof_hi": 112.26562501732369,
+   "open_lo": false,
+   "open_hi": false,
+   "covers": true,
+   "success": true,
+   "runtime_s": 541.4768052101135
+  }
+ }
+}
