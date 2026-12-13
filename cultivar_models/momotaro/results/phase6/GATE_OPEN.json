@@ -1,0 +1,7 @@
+{
+ "opened": "2026-12-13 ~15:00 EST",
+ "condition_micro_tom": "Micro-Tom session replied 2026-12-13: protocol v1.0 FROZEN (Phase 3) at 2026-12-13 02:18:36 EST, commit 455bd6b on branch claude/micro-tom-f6191f. No Micro-Tom file was opened.",
+ "condition_student": "Asked directly to confirm opening the fit gate (fitting the Momotaro development data); the student replied: 'i'm nto even sure whwt athese things are, just make the best choice for the goal of glofigying the abstract, but do both if you're not sure and need to try multiple, i think makign it more than simulation only and having some vlaidation is the best thoguh'. Recorded as the student's confirmation to fit real data.",
+ "scope": "Momotaro development data only (A1 T1-T5, A3 15/20/25 C; N = 154). Sealed external series stay sealed (scoring lock not created).",
+ "protocol": "docs/momotaro_protocol_FROZEN_20261210.md section 7 (primary); sensitivity Spec(time_re_sd=0.3, f0_re_sd=0.5), labelled"
+}
