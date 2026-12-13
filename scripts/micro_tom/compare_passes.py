@@ -29,10 +29,23 @@ def sha(p: Path) -> str:
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def load(p: Path, basis: str):
+def stage_keys(d):
+    """Category key for stage-axis series: curve label + stage (column `stage`, else `time_value`)."""
+    st = d["stage"] if "stage" in d.columns else d["time_value"]
+    cl = d["curve_label"] if "curve_label" in d.columns else pd.Series([""] * len(d))
+    return (cl.fillna("").astype(str).str.strip() + " | " + st.fillna("").astype(str).str.strip()).tolist()
+
+
+KEYMAP = {}
+
+
+def load(p: Path, basis: str, key: str = "time"):
     d = pd.read_csv(p, encoding="utf-8-sig")
     col = "ethylene_uL_kg_h" if basis == "fresh" else "value_original"
-    t = pd.to_numeric(d["time_days"], errors="coerce").to_numpy(float)
+    if key == "stage":
+        t = np.array([float(KEYMAP.setdefault(k, len(KEYMAP))) for k in stage_keys(d)])
+    else:
+        t = pd.to_numeric(d["time_days"], errors="coerce").to_numpy(float)
     y = pd.to_numeric(d[col], errors="coerce").to_numpy(float)
     tol = pd.to_numeric(d.get("tolerance_original", pd.Series([0.0] * len(d))), errors="coerce").fillna(0.0)
     tol = tol.to_numpy(float)
@@ -82,10 +95,16 @@ def main():
     ap.add_argument("--passC", default=None)
     ap.add_argument("--basis", choices=["fresh", "other"], default="fresh")
     ap.add_argument("--json", default=None)
+    ap.add_argument("--key", choices=["time", "stage"], default="time",
+                    help="stage: pair rows on curve label + stage (categorical axes; exact match)")
     a = ap.parse_args()
     pA, pB = Path(a.passA), Path(a.passB)
-    tA, yA, tolA, dA = load(pA, a.basis)
-    tB, yB, tolB, _ = load(pB, a.basis)
+    if a.key == "stage":    # one shared, order-free category code for both passes
+        for k in sorted(set(stage_keys(pd.read_csv(pA, encoding="utf-8-sig"))) |
+                        set(stage_keys(pd.read_csv(pB, encoding="utf-8-sig")))):
+            KEYMAP.setdefault(k, len(KEYMAP))
+    tA, yA, tolA, dA = load(pA, a.basis, a.key)
+    tB, yB, tolB, _ = load(pB, a.basis, a.key)
     c = offset(yA, yB, a.basis)
     pairs, t_tol = pair(tA, tB)
     zA, zB = z(yA, c), z(yB, c)
@@ -107,7 +126,7 @@ def main():
 
     still = 0
     if a.passC and n_disp_before:
-        tC, yC, tolC, _ = load(Path(a.passC), a.basis)
+        tC, yC, tolC, _ = load(Path(a.passC), a.basis, a.key)
         zC, sC = z(yC, c), ztol(yC, tolC, c)
         for dsp in disputed:
             tm = 0.5 * (dsp["tA"] + dsp["tB"])
@@ -148,6 +167,10 @@ def main():
                          "tol": float(max(tolA[dsp["i"]], tolB[dsp["j"]]))})
 
     out = pd.DataFrame(rows).sort_values("time_days")
+    if a.key == "stage":
+        inv = {v: k for k, v in KEYMAP.items()}
+        out.insert(0, "stage_key", [inv.get(int(round(v)), "") for v in out["time_days"]])
+        out["time_days"] = np.nan
     out.insert(0, "basis", a.basis)
     out["offset_c"] = c
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
