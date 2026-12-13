@@ -499,15 +499,18 @@ Research on these four points (W1-W4): `reports/Momotaro bias lag and threshold 
 
 ### 8c. Why the new-lot 15 C peak is unstable (W4; `evaluation/eval_newlot.py`, `results/evaluation/newlot_peak.json`)
 Synthetic only; model solves at the prior centre (f0 0.24), no fitting. "No peak" means no interior maximum within
-120 days (a lot so ripe that it peaks on day 0 also counts, which is rare at these spreads).
+120 days; it also includes a lot so ripe that its maximum is on day 0 (this is most of the 4.9 % "no peak" at 25 C
+with spread SD 0.5). Numbers corrected 12-13 after the code review (finding 1: draws next to the take-off boundary
+had been interpolated towards a placeholder value; they are now solved directly).
 
 - At Ea 59 the prior-centre lot sits just above the 15 C take-off threshold: its 15 C peak is on day 20.8, a lot
   0.25 logit units riper peaks on day 11.6, and one 0.25 units less ripe never takes off. At 20 and 25 C the same
   change moves the peak by about a day.
-- With between-lot maturity spread SD 0.3 (logit f0), a new lot at 15 C has a 42 % chance of no peak within 120 days;
-  lots that do peak have median day 13.6 (90 % range 6.4-27.0). At SD 0.5: 51 % no peak, median 10.2. At 20 C the
-  no-peak chance is 4 % (SD 0.3) and at 25 C under 1 %.
-- At Ea 35 the 15 C threshold is far away (2 % no peak, median 5.9 days); at Ea 90 no 15 C lot peaks at all.
+- With between-lot maturity spread SD 0.3 (logit f0), a new lot at 15 C has a 39 % chance of no peak within 120 days;
+  lots that do peak have median day 14.0 (90 % range 6.5-32.7). At SD 0.5: 44 % no peak, median 11.1 (2.5-29.4).
+  At 20 C the no-peak chance is 4 % (SD 0.3) and 16 % (SD 0.5); at 25 C 0.1 % (SD 0.3).
+- At Ea 35 the 15 C threshold is far away (2 % no peak at SD 0.3, median 5.9 days); at Ea 90 no 15 C lot peaks at
+  all, and at 20 C 24 % do not (SD 0.3).
 
 So W4 is not an estimation failure: near the threshold a point forecast of the 15 C peak day is not meaningful. The
 honest output for a new lot is a mixed one (chance of take-off within the horizon, then the peak-day distribution

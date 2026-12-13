@@ -35,10 +35,18 @@ def main():
         for s in (0.3, 0.5):
             pr = {}
             for T in (15.0, 20.0, 25.0):
-                # peak day is monotone in the offset, so evaluate on a fine grid and interpolate per draw
-                g = np.linspace(-4 * s, 4 * s, 41)
+                # peak day is monotone in the offset: interpolate between grid nodes that both peak; a draw whose
+                # bracketing nodes differ in peak/no-peak is solved directly (code review 12-13, finding 1)
+                g = np.linspace(-4 * s, 4 * s, 81)
                 pk = np.array([E.peak_time(p, T, l0 + o, HORIZON) for o in g])
-                draws = np.interp(np.clip(s * z, g[0], g[-1]), g, np.where(np.isfinite(pk), pk, 1e9))
+                x = np.clip(s * z, g[0], g[-1])
+                j = np.clip(np.searchsorted(g, x) - 1, 0, g.size - 2)
+                both = np.isfinite(pk[j]) & np.isfinite(pk[j + 1]); neither = ~np.isfinite(pk[j]) & ~np.isfinite(pk[j + 1])
+                draws = np.full(x.size, np.nan)
+                draws[both] = np.interp(x[both], g, np.where(np.isfinite(pk), pk, 0.0))
+                for k in np.flatnonzero(~both & ~neither):
+                    draws[k] = E.peak_time(p, T, l0 + x[k], HORIZON)
+                draws = np.where(np.isfinite(draws), draws, 1e9)
                 peaked = draws < 1e8
                 q = np.quantile(draws[peaked], [0.05, 0.25, 0.5, 0.75, 0.95]).tolist() if peaked.any() else None
                 pr[str(int(T))] = {"p_no_peak": float(1 - peaked.mean()), "quantiles_5_25_50_75_95": q,

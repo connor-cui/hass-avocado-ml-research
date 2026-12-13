@@ -16,7 +16,9 @@ Per dataset it stores the curves and the profile value at the truth, W = 2 * dev
 Metrics (summary): coverage at the chi-square cut; bias of the joint and of the Laplace-profile grid minimiser
 (W1 diagnostic) and the random effects' effective degrees of freedom with a REML-type sigma; the 95th percentile of W per cell and pooled; leave-one-out
 calibrated coverage (cut for dataset i = the 95 % order statistic of W over the other datasets of the same cell,
-i.e. their maximum when n <= 20, a deliberately conservative choice); widths and interval scores under each cut;
+i.e. their maximum when n <= 20; with 12 datasets the 95 % rank is not reachable, so the maximum of the other 11
+guarantees only 11/12 = 91.7 % under exchangeability and the result is judged against that, not 95 %; code review
+12-13, finding 2); widths and interval scores under each cut;
 curve shape (one-sided at the upper bound, number of separate dips below the cut).
 
 Usage:  python -I evaluation/eval_calib.py run <model> <cell|all> [workers]
@@ -67,8 +69,15 @@ def job(args):
 
 
 def load_rows():
+    """All rows; a repeated (cell, model, rep) keeps the first (a double launch must not count twice)."""
     if not os.path.exists(ROWS): return []
-    return [json.loads(l) for l in open(ROWS) if l.strip()]
+    out, seen = [], set()
+    for l in open(ROWS):
+        if l.strip():
+            r = json.loads(l); k = (r.get("cell"), r.get("model"), r.get("rep"), "curve" in r)
+            if k not in seen:
+                seen.add(k); out.append(r)
+    return out
 
 
 def n_dips(dev, cut):
@@ -77,11 +86,14 @@ def n_dips(dev, cut):
 
 
 def summarise():
-    rows = [r for r in load_rows() if "curve" in r]
+    allrows = load_rows()
+    rows = [r for r in allrows if "curve" in r]
     out = {}
     for key in sorted({(r["cell"], r["model"]) for r in rows}):
         rs = sorted([r for r in rows if (r["cell"], r["model"]) == key], key=lambda r: r["rep"])
-        tr = rs[0]["truth"]; d = {"n": len(rs)}
+        tr = rs[0]["truth"]
+        d = {"n": len(rs), "n_errors": sum(1 for r in allrows if (r.get("cell"), r.get("model")) == key and "curve" not in r),
+             "n_free_fit_not_converged": int(sum(not r["success"] for r in rs))}
         for ver in ("joint", "laplace"):
             W = np.array([r[f"W_{ver}"] for r in rs], float)
             fin = np.isfinite(W)
@@ -102,7 +114,7 @@ def summarise():
                 if np.isfinite(lo2):
                     wid_chi.append(hi2 - lo2); isc_chi.append(E.interval_score(lo2, hi2, tr)); one_sided += int(chi2)
                 dips.append(n_dips(dev, CHI))
-            d[f"{ver}_coverage_loo_calibrated"] = loo_cov
+            d[f"{ver}_coverage_loo_calibrated"] = loo_cov; d[f"{ver}_n_loo_intervals"] = len(widths)
             d[f"{ver}_median_width_chi2"] = float(np.median(wid_chi)) if wid_chi else None
             d[f"{ver}_median_width_calibrated"] = float(np.median(widths)) if widths else None
             d[f"{ver}_mean_IS_chi2"] = float(np.mean(isc_chi)) if isc_chi else None

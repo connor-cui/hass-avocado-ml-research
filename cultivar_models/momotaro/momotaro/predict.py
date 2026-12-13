@@ -20,18 +20,28 @@ HORIZON = 120.0
 DT = 0.05
 
 
-def peak_day(p, temp_c, logit_f0, lt=0.0, sh=0.0, horizon=HORIZON, kdiff25=M.KDIFF25):
-    """Peak day of efflux on the lot's clock max(t exp(lt) + sh, 0); NaN if there is no interior maximum within the
-    horizon (no take-off, a peak at day 0, or a solver failure)."""
+def peak_status(p, temp_c, logit_f0, lt=0.0, sh=0.0, horizon=HORIZON, kdiff25=M.KDIFF25):
+    """(peak day, status) of efflux on the lot's clock max(t exp(lt) + sh, 0). status: 'peak' (interior maximum
+    within the horizon), 'no_peak' (still rising or flat at the horizon: no take-off yet), 'past_peak' (maximum at
+    day 0: the lot was already past its peak), 'solver_fail'. The day is NaN unless status is 'peak'."""
     t = np.arange(0.0, horizon, DT)
     tc = np.clip(t * np.exp(lt) + sh, 0.0, None)
     try:
         y = M.efflux(tc, np.exp(p["log_theta"]), np.exp(p["log_kclim"]), 1000.0 * p["ea"], float(expit(logit_f0)),
                      temp_c, log_scale=0.0, kdiff25=kdiff25)
     except Exception:
-        return float("nan")
+        return float("nan"), "solver_fail"
+    if not np.all(np.isfinite(y)):
+        return float("nan"), "solver_fail"
     i = int(np.argmax(y))
-    return float(t[i]) if 0 < i < t.size - 1 else float("nan")
+    if 0 < i < t.size - 1:
+        return float(t[i]), "peak"
+    return float("nan"), ("past_peak" if i == 0 and y[0] > y[-1] else "no_peak")
+
+
+def peak_day(p, temp_c, logit_f0, lt=0.0, sh=0.0, horizon=HORIZON, kdiff25=M.KDIFF25):
+    """Peak day of efflux (see peak_status); NaN if there is no interior maximum within the horizon."""
+    return peak_status(p, temp_c, logit_f0, lt, sh, horizon, kdiff25)[0]
 
 
 def new_lot_peak(param_sets, temp_c, spec, f0_group="A3", n_draws=400, seed=20261213, horizon=HORIZON,
@@ -43,15 +53,17 @@ def new_lot_peak(param_sets, temp_c, spec, f0_group="A3", n_draws=400, seed=2026
     sets = [param_sets] if isinstance(param_sets, dict) else list(param_sets)
     rng = np.random.default_rng(seed)
     per = max(1, n_draws // len(sets))
-    days = []
+    days, stat = [], []
     for p in sets:
         for _ in range(per):
             lt = rng.normal(0, spec.time_re_sd) if spec.time_re_sd else 0.0
             mf = rng.normal(0, spec.f0_re_sd) if spec.f0_re_sd else 0.0
             sh = rng.normal(0, spec.shift_re_sd) if spec.shift_re_sd else 0.0
-            days.append(peak_day(p, temp_c, p[f"f0:{f0_group}"] + mf, lt, sh, horizon, spec.kdiff25))
-    days = np.array(days)
+            dd, st = peak_status(p, temp_c, p[f"f0:{f0_group}"] + mf, lt, sh, horizon, spec.kdiff25)
+            days.append(dd); stat.append(st)
+    days = np.array(days); stat = np.array(stat)
     ok = np.isfinite(days)
     return {"p_peak": float(ok.mean()), "n_draws": int(days.size),
+            "shares": {k: float(np.mean(stat == k)) for k in ("peak", "no_peak", "past_peak", "solver_fail")},
             "quantiles": dict(zip([str(q) for q in quantiles], np.quantile(days[ok], quantiles).tolist())) if ok.any() else None,
             "typical_lot_peak": peak_day(sets[0], temp_c, sets[0][f"f0:{f0_group}"], horizon=horizon, kdiff25=spec.kdiff25)}

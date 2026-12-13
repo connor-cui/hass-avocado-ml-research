@@ -444,7 +444,7 @@ def re_names(p, s):
 def re_logdet(p, series, spec, h=1e-3):
     """Laplace correction 0.5 * sum_i log det H_i for the per-series random effects (added 2026-12-12; sensitivity
     only). H_i is the Gauss-Newton Hessian of series i's data term plus its random-effect prior with respect to that
-    series' own random effects (lt_i, mf_i). Each random effect enters only its own series, so the joint Hessian of
+    series' own random effects (lt_i, mf_i, sh_i). Each random effect enters only its own series, so the joint Hessian of
     the random effects is block diagonal and these blocks give its log determinant. Derivatives of the log
     prediction by central differences on single-series solves. Returns 0 when no random effect is on.
     Limits (independent code review 2026-12-12): this is the Laplace term evaluated at the joint (h-likelihood) mode,
@@ -482,7 +482,9 @@ def re_effective_df(p, series, spec, h=1e-3):
     sigma shortfall, research note joint_map_bias.md): sum over series of tr[G (G + P)^-1], G the Gauss-Newton data
     Hessian block of that series' random effects and P their prior precision. Also returns the residual count N and
     a REML-type corrected sigma, sigma * sqrt(N / (N - p_fixed - df)), with p_fixed the free non-random parameters
-    other than sigma. Diagnostic only: it does not change any fit."""
+    other than sigma. Diagnostic only: it does not change any fit. Indicative only (code review 12-13): the scaling
+    ignores the fixed digitisation SD (under-corrects where sd_dig is comparable to sigma) and counts
+    prior-constrained fixed effects as full degrees of freedom (over-corrects)."""
     df = 0.0
     sig2 = np.exp(2 * p["log_sigma"])
     n_obs = 0
@@ -643,6 +645,19 @@ def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED
             centre = {k: v for k, v in prev.items() if k != name}
             r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
             obj[i] = r["objective"]; cor[i] = corr(r["params"]); prev = r["params"]; pars[i] = r["params"]
+    # guard against a bad warm-start chain (code review 12-13, finding 3): every failed point, and every point near
+    # the interval (provisional deviation < 8), is refitted from the free fit (as profile_interval does) and the
+    # lower objective is kept
+    dev0 = obj - np.nanmin(obj)
+    for i in range(g.size):
+        if i == i0 or not (obj[i] >= PENALTY or not np.isfinite(obj[i]) or dev0[i] < 8.0):
+            continue
+        spv = Spec(**{**sp0.__dict__, "fixed": {**sp0.fixed, name: float(g[i])}})
+        centre = {k: v for k, v in res_free["params"].items() if k != name}
+        r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
+        if np.isfinite(r["objective"]) and r["objective"] < obj[i]:
+            obj[i] = r["objective"]; cor[i] = corr(r["params"]); pars[i] = r["params"]
+    obj[obj >= PENALTY] = np.nan
     # the grid fits can find a lower objective than the free fit (another basin); keep the true minimum
     dev_j = obj - np.nanmin(obj)
     tot = obj + cor
@@ -666,7 +681,8 @@ def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED
 def interval_from_curve(grid, dev, cut=1.92):
     """Interval {x : dev(x) <= cut} from a profile on a grid, linear interpolation at the crossings, taken as the
     hull of the points below the cut (a sensitivity reading; a curve with two separate dips gives the hull).
-    Returns (lo, hi, cut_lo, cut_hi); a side still below the cut at the grid edge returns the edge and True."""
+    Returns (lo, hi, cut_lo, cut_hi); a side still below the cut at the grid edge, or next to a missing (NaN) value,
+    returns that last point and True (unresolved on that side; code review 12-13, finding 4)."""
     g = np.asarray(grid, float); d = np.asarray(dev, float)
     ok = np.isfinite(d) & (d <= cut)
     if not ok.any():
@@ -675,8 +691,8 @@ def interval_from_curve(grid, dev, cut=1.92):
 
     def cross(i, j):
         if not np.isfinite(d[j]):
-            return g[i]
-        return g[i] + (cut - d[i]) * (g[j] - g[i]) / (d[j] - d[i])
-    lo = g[0] if a == 0 else cross(a, a - 1)
-    hi = g[-1] if b == g.size - 1 else cross(b, b + 1)
-    return float(lo), float(hi), bool(a == 0), bool(b == g.size - 1)
+            return g[i], True
+        return g[i] + (cut - d[i]) * (g[j] - g[i]) / (d[j] - d[i]), False
+    lo, ulo = (g[0], True) if a == 0 else cross(a, a - 1)
+    hi, uhi = (g[-1], True) if b == g.size - 1 else cross(b, b + 1)
+    return float(lo), float(hi), bool(ulo), bool(uhi)
