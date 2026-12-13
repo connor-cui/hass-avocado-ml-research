@@ -12,13 +12,16 @@ priors removed (D1); derived take-off thresholds f*(T) and A3 gaps. E1 criteria 
 labelled; never changes E1/E2): Spec(time_re_sd=0.3, f0_re_sd=0.5) fit and Ea-prior-free profile interval.
 Added 12-13 for the external check (the scorer never fits; review_20261213_score_external item 2): the E2 refit
 (Ea_clim 59 kJ/mol) with theta and kclim profile intervals (D1), the calibration fallback (Ea_clim 59, theta at the
-Ailsa Craig value) with its kclim interval, and the per-series A3 f0 fit (section 8 sensitivity). Which of
-primary / e2_refit / fallback is the primary model is written later to results/phase6/e1e2_decision.json.
+Ailsa Craig value) with its kclim interval, and the per-series A3 f0 fits (section 8 sensitivity): free Ea
+(`per_series_f0`, for E1 and the development report) and with the fixed terms of the E2 refit and of the fallback
+(`per_series_f0_e2_refit`, `per_series_f0_fallback`; second scorer review item 1). Which of primary / e2_refit /
+fallback is the primary model is written later to results/phase6/e1e2_decision.json.
 Usage: python -I evaluation/phase6_primary.py [workers]
 Output: results/phase6/primary_fit.json
 """
-import sys, json, os, time
-ARM = r"D:\Connor's_Drive\Codex_Editing\.claude\worktrees\momotaro-054e9b\cultivar_models\momotaro"
+import sys, json, os, time, tempfile
+from pathlib import Path
+ARM = str(Path(__file__).resolve().parents[1])
 sys.path.insert(0, ARM)
 import momotaro  # noqa: F401
 import numpy as np
@@ -38,8 +41,18 @@ def jsonable(v):
     return v
 
 
+def read_json(path):
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
 def save(res):
-    json.dump(jsonable(res), open(OUT, "w"), indent=1)
+    fd, tmp = tempfile.mkstemp(dir=OUT_DIR, prefix="primary_fit.json.", suffix=".tmp")
+    with os.fdopen(fd, "w", encoding="utf-8") as fh:
+        json.dump(jsonable(res), fh, indent=1)
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp, OUT)
 
 
 def thresholds(p):
@@ -58,7 +71,7 @@ def main():
         raise SystemExit(f"fit gate closed: {GATE} does not exist")
     workers = int(sys.argv[1]) if len(sys.argv) > 1 else 4
     ser = D.load_development()
-    res = json.load(open(OUT)) if os.path.exists(OUT) else {"note": __doc__, "gate": json.load(open(GATE))}
+    res = read_json(OUT) if os.path.exists(OUT) else {"note": __doc__, "gate": read_json(GATE)}
     spec = FT.Spec()
 
     if "primary" not in res:
@@ -132,12 +145,17 @@ def main():
                                   "recovery_bias": "not computed (section 7: E2 refit and fallback)"}
             save(res)
 
-    if "per_series_f0" not in res:
-        t0 = time.time(); r = FT.fit(ser, FT.Spec(per_series_f0=True), workers=workers)
-        res["per_series_f0"] = {"label": "sensitivity (section 11 per-series A3 f0; section 8 external cold start)",
-                                "params": r["params"], "weights": r["weights"], "objective": r["objective"],
-                                "success": r["success"], "at_bound": r["at_bound"], "runtime_s": round(time.time() - t0)}
-        save(res); print("per_series_f0", r["params"]["ea"], r["success"], flush=True)
+    per_series = (("per_series_f0", FT.Spec(per_series_f0=True), "Ea_clim free"),
+                  ("per_series_f0_e2_refit", FT.Spec(per_series_f0=True, ea_fixed=59.0), "fixed terms of e2_refit"),
+                  ("per_series_f0_fallback", FT.Spec(per_series_f0=True, ea_fixed=59.0, theta_fixed=M.AC["theta25"]),
+                   "fixed terms of the fallback"))
+    for key, sp, terms in per_series:
+        if key in res: continue
+        t0 = time.time(); r = FT.fit(ser, sp, workers=workers)
+        res[key] = {"label": f"sensitivity (section 11 per-series A3 f0; section 8 external cold start); {terms}",
+                    "params": r["params"], "weights": r["weights"], "objective": r["objective"],
+                    "success": r["success"], "at_bound": r["at_bound"], "runtime_s": round(time.time() - t0)}
+        save(res); print(key, r["params"]["ea"], r["success"], flush=True)
     print("done")
 
 
