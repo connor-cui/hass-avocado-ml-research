@@ -52,10 +52,10 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
   - Both independent critiques: all numbers reproduce, nothing blocking.
   - Record: `results/phase7_dev_results.md`. Diagnostics: `results/phase7_diagnostics_summary_dev.md`.
 - **Running or unfinished when stopped:**
-  - the identifiability profile on `dev_full_mt` (background; may or may not have finished: check for
+  - DONE: identifiability profile on `dev_full_mt` PASSES (all three profile intervals close inside bounds; symmetry check as expected) -- see
     `results/micro_tom_fit/profile_dev_full_mt.json`);
   - deep research: 2 of 3 research notes are in `research_notes/Micro Tom model repair research/`, and the
-    peak-shape notes may still be arriving. The report writer has NOT been run.
+    all 3 research notes are saved; the report writer was started and may have written `reports/Micro Tom model repair research.md`: check, then copy it to `results/phase7_repair_research.md`. Key finding: the model can only make a symmetric peak; tomato shuts ethylene off fast after the peak (ACO loss), and freeing kdiff will not sharpen it.
 - **Next, in order:**
   1. Run the deep-research report writer on those notes, saving to `reports/` (wording rule: never write
      "pre-registered").

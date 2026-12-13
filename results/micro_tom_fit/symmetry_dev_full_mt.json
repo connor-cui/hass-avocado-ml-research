@@ -1,0 +1,20 @@
+{
+ "tag": "dev_full_mt",
+ "rows": [
+  {
+   "lambda": 0.5,
+   "data_ssr_base": 3.885707232839562,
+   "data_ssr": 3.8857073541729044,
+   "penalty_base": 0.7665430170246056,
+   "penalty": 4811.969673876526
+  },
+  {
+   "lambda": 2.0,
+   "data_ssr_base": 3.885707232839562,
+   "data_ssr": 3.885707384541454,
+   "penalty_base": 0.7665430170246056,
+   "penalty": 4811.9696075748325
+  }
+ ],
+ "note": "C, Vmax, Km_clim x lambda with lab scales / lambda: data residuals unchanged (structural); the lab-scale priors and sum-to-zero fix the direction. Reported only."
+}
