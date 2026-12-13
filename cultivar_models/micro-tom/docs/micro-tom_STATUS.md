@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-13 12:50 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -19,7 +19,9 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 | 1. Inventory (metadata only) | **CLOSED 2026-12-13** after four independent checks (last: research-grade, no blocking items). 2,244 identified, 1,872 unique, 528 routed; 547 candidates design-screened; 65 records / 71 series; 29 primary / 25 strict clusters; 37 cultivar-unverified held apart; files hashed at 691a967 | `docs/micro-tom_inventory.md` (v4), `data/micro-tom_inventory.csv` and companions; hashes in `docs/micro-tom_protocol_hashes.md` |
 | 2. Protocol | **READY FOR FREEZE** v0.9 (8ac1208; section 14 satisfied; four review rounds fixed; waiting on the student's hypothesis sentence and yes): the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). | `docs/micro-tom_protocol_DRAFT.md` |
 | 3. Test lock-away (approval point) | **FROZEN by delegation 2026-12-13** (protocol v1.0, test clusters) | `docs/micro-tom_protocol_FROZEN_20261213.md`, `docs/micro-tom_test_clusters.md` |
-| 4-10 | not started | — |
+| 4. Digitisation | **COMPLETE** (two agreeing passes for every series) | `results/sealed_digitisation/ledger.md` |
+| 5-7 | **Phase 7 development running** (primary: package fails; verdict sets, variants and exploratory E1 in progress) | `results/phase7_dev_results.md` |
+| 8-10 | locked (student approval, hypothesis sentence) | — |
 
 ## Waiting on the student
 
@@ -41,36 +43,22 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~05:10 EST; stopped: usage limit reached).**
-- **Phase 4 complete.** All test series (6 primary plus C301a/b) and all 10 development series have two agreeing
-  passes; none is dig-disagree. Hashes are in `results/sealed_digitisation/ledger.md`.
-- **Phase 5.** The official development fit `dev_full_mt` passes acceptance (41 of 100 starts within 0.1 NLL, no
-  parameter at a bound, f0 > f*). Figure: `results/micro_tom_fit/fig_fit_dev_full_mt.png`.
-- **Phase 7.** The primary LOLO is done. Result: 1 tie (P04), 2 losses (P05, P09), 0 folds improved. The package
-  FAILS the section 10 rule on the primary set, pending the verdict-set runs.
-  - V2 is worse than the package in every fold.
-  - Both independent critiques: all numbers reproduce, nothing blocking.
-  - Record: `results/phase7_dev_results.md`. Diagnostics: `results/phase7_diagnostics_summary_dev.md`.
-- **Running or unfinished when stopped:**
-  - DONE: identifiability profile on `dev_full_mt` PASSES (all three profile intervals close inside bounds; symmetry check as expected) -- see
-    `results/micro_tom_fit/profile_dev_full_mt.json`);
-  - deep research: 2 of 3 research notes are in `research_notes/Micro Tom model repair research/`, and the
-    all 3 research notes are saved; the report writer was started and may have written `reports/Micro Tom model repair research.md`: check, then copy it to `results/phase7_repair_research.md`. Key finding: the model can only make a symmetric peak; tomato shuts ethylene off fast after the peak (ACO loss), and freeing kdiff will not sharpen it.
-- **Next, in order:**
-  1. Run the deep-research report writer on those notes, saving to `reports/` (wording rule: never write
-     "pre-registered").
-  2. Add critique A's items to `phase7_dev_results.md`:
-     - gap pooling: primary is the lab-weighted mean, declared before results; the parent used the plain median.
-       Add median / lab-weighted median as named sensitivities (`--reuse-fit`; they need a `--gap-stat` option);
-     - cold-start scale sensitivity (scales 0.1-10; P05 d runs from +0.02 to +0.41);
-     - SITAR warm single start;
-     - multiplied label weights (C138 = 0.25).
-  3. Add m and the category computation to a summary script.
-  4. Run the verdict sets and variants with `bash scripts/micro_tom/run_dev_queue.sh <step>` (2 workers, ~40 min
-     each): sens_grid, sens_sd0, sens_sd2, sens_kd10, sens_kd25, sens_avo, sens_t4, var_V1 (add `--seed-from
-     lolo_primary_mt`), var_V4, fallback; then identify recovery.
-  5. Exploratory repairs suggested by the research (outside V1-V4, never the verdict): an AR(1) error model and a
-     lab-level random time shift.
+**Exact resume point (2026-12-13, ~12:50 EST; working).**
+- **Phase 4 complete; Phase 5 fit and identifiability profile pass** (`profile_dev_full_mt.json`).
+- **Phase 7 primary:** 1 tie (P04), 2 losses (P05, P09); the package FAILS the section 10 rule on the primary set.
+  Now computed in code: `python -I scripts/micro_tom/summarise_dev_mt.py lolo_primary_mt --variant V2_mt`
+  (`results/micro_tom_fit/summary_dev_rule_mt.json`). V2 fails vs the package (2 ties, 1 loss).
+- **Repair research report:** `results/phase7_repair_research.md` (copy of `reports/Micro Tom model repair research.md`).
+  Root cause (derived): the Gwanpua structure can only make a symmetric peak; tomato shuts ethylene off quickly
+  after the peak (ACC oxidase loss). V1 (free kdiff) is not expected to help.
+- **Added (post hoc, reported only; deviations log 12-13):** `--gap-stat median|wmedian`, `--unres-scale S`;
+  queue steps gap_median, gap_wmedian, scale_0p1, scale_10 (fits reused, minutes each).
+- **Exploratory E1 (never the verdict):** production capacity Vmax (1 - f)^cap dF/dt (`model/micro_tom/capacity_mt.py`,
+  `--e1-cap`); queue steps e1_cap (LOLO, seeded at the primary fold optimum) and e1_full (full development fit).
+  If E1 helps, it can only enter the test as a dated protocol change the student approves before Phase 8.
+- **Queue order (one at a time, 2 workers):** sens_grid (running) -> e1_cap -> gap/scale sensitivities -> e1_full ->
+  sens_sd0, sens_sd2, sens_kd10, sens_kd25, sens_avo, sens_t4 -> var_V4, var_V1 (`--seed-from lolo_primary_mt`),
+  fallback -> identify recovery. After each: `summarise_dev_mt.py`, commit, update this block.
 - **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
   hypothesis sentence.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
