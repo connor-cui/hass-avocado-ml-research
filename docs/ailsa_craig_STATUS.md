@@ -1,7 +1,21 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 04:55 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 19:10 EST.
+
+## MODEL-IT ABSTRACT A, 2026-12-13 afternoon (student: make the abstracts as strong and novel-sounding as the results allow)
+
+- End goal: `docs/model_it_abstract_A_end_goal_20261213.md`. Deep research: `reports/Abstract A strengthening paths.md`,
+  covering a novelty audit (about 108 citing records), Model-IT framing and an inventory of unused results.
+- **A v5.1 is the final A** in `docs/model_it_2027_abstracts_DRAFT.md`, after an independent referee review (accept,
+  oral likely) and a fact-check, with every must-fix applied. The change log is in `docs/model_it_abstract_A_v5_DRAFT.md`.
+- Set-level recommendation and cross-arm notes: `docs/model_it_abstract_set_notes_20261213.md`. H v6.1 has been
+  swapped in. E and D wait for their sessions.
+- Dev analyses this afternoon:
+  - Peak timing: the model is mid-pack (1.60 d vs aligned mean 1.35 d), so it is not an abstract claim.
+  - Rise/fall asymmetry: observed median 3.1, the model's forecast rise is about half as steep. Not used in v5.1.
+  - Deviations log rows 15:30-17:20, including two corrections: the six-lab set contains the test-A labs.
+- Next: error-budget diagnosis (which model part fails), dev only.
 
 ## OVERNIGHT 2026-12-13: diagnostics, research and fix study (development data only)
 
