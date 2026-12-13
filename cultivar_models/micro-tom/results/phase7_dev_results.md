@@ -1,0 +1,78 @@
+# Micro-Tom Phase 7: development leave-one-lab-out results (development data only)
+
+AI-written (Claude), 2026-12-13, overnight run under the student's instruction. No test-cluster data were read.
+The test is locked (`results/micro_tom_test/scoring.lock` absent) until the student approves Phase 8.
+
+## Primary package vs the SITAR comparator (protocol v1.0 section 10)
+
+The margin is m = m_dev = 10 % of the mean comparator lab score = 0.076. d = S_model - S_comp, so positive means the
+model is worse. Fold categories follow sections 11.2 and 11.3, with the grid rule for unstated temperatures.
+
+| Fold | held-out series | S_model | S_comp | naive | d | category |
+|---|---|---|---|---|---|---|
+| P04 | C020, C111, C018a, C117 | 0.897 | 0.877 | 0.732 | +0.020 (d_T +0.011 to +0.112 over the grid) | tie |
+| P05 | C064a, C064b | 1.337 | 1.056 | 0.942 | +0.281 | loss |
+| P09 | C106a | 0.606 | 0.344 | 0.976 | +0.262 | loss |
+
+- **Decision rule.** Mean gain -0.188 against a required +0.076; 0 of 3 folds improved against 3 of 3 required. Two
+  folds are worse than 3 m_dev = 0.228. Exact sign-flip p for "model better" = 1.0 (reported, never decides).
+- **Verdict on the primary set:** the package FAILS the development rule. It counts as a verdict only once every
+  verdict set (section 12) agrees; those runs are queued (`scripts/micro_tom/run_dev_queue.sh sens_*`).
+- **Correction.** The commit message of 028059a says "loses in all 3 folds". Under the protocol's categories P04 is
+  a tie. The correct summary is 1 tie, 2 losses, 0 improved. History is not rewritten; this file is the record.
+- Mean scores over folds: model 0.947, naive flat curve 0.883, peak-aligned mean curve 0.772, SITAR 0.759.
+- Warm start: the model does not beat the comparator (d = -0.048, +0.067, +1.041).
+- Fold fits pass the section 8 acceptance checks. In P09, 6 of 100 starts land within 0.1 NLL (minimum 5), a
+  marginal pass.
+
+## Variant V2 (stage group plus a linear temperature covariate on the cold-start gap)
+
+The fit is reused from the primary folds (`--reuse-fit`), and only the cold-start rule changes. A base-equivalent
+run (`baseeq_mt`) reproduces the official numbers exactly.
+
+| Fold | d (V2 vs SITAR) | primary d |
+|---|---|---|
+| P04 | +0.109 | +0.020 |
+| P05 | +0.320 | +0.281 |
+| P09 | +0.468 | +0.262 |
+
+V2 is worse than the package in every fold. It fails the section 10 rule as a variant.
+
+## Independent critique B (cold read; 2026-12-13)
+
+- Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
+  blocking.
+- **Pooled-gap outliers** (diagnostic, not a scoring error; the protocol fixes the rule):
+  - In P05, C111's gap of 2.49 supplies 63 % of the pooled gap; in P09, C018a's gap of 2.10 supplies 79 %.
+  - The same series' gaps swing between folds (C111: 2.49 in P05, 0.02 in P09), so f0 is weakly identified for
+    these short or temperature-unstated series.
+  - SITAR pools shifts linearly, so one outlier moves it less.
+  - Exploratory follow-up only: median gap, or pooling on the peak-time scale.
+- **The offset c does not act on the two forecasts in the same way** (units-unresolved series):
+  - The SITAR forecast's z never sees the held-out c. The model's forecast passes through log(y + c), and c comes
+    from the printed-unit maximum, which flattens its tail.
+  - Scoring the model with c = 1 % of its own forecast maximum changes P05 d from 0.281 to 0.407.
+  - The asymmetry favours the model, so the verdict is unchanged. Disclosed as a limitation: the cold shape score is
+    only approximately scale-free when c is fixed in observed units.
+- **Small evidence base.**
+  - P09 is 1 series and P05 is 2 series from one study.
+  - The P04 sign depends on two 4-point series: without C020 and C111, d = -0.036, still a tie.
+  - No inferential claim is supportable.
+- **The naive flat curve's wins are mostly genuine.** c shrinks observed variation by only 2-10 %.
+  - In P04 they come from two short, low-range series whose amplitude both forecasts overshoot.
+  - In P05 they reflect real timing errors.
+- **Comparator quality.**
+  - The P05 SITAR template is bimodal (2 of 4 starts agree: a borderline pass).
+  - SITAR ignores label weights and the digitisation floor, which the model uses.
+  - In P09, SITAR extrapolates its last two points beyond the training boundary. These points do not drive its
+    advantage.
+  - No leakage found.
+
+## Diagnostics (section 13), in brief
+
+See `phase7_diagnostics_summary_dev.md`.
+- The forecasts are too broad and flat: the residual against time from peak forms a hump.
+- Timing is 45 % of the shape error, with lab-dependent peak-day errors of ±4-5 d.
+- Lag-1 ACF is 0.6-0.9.
+- 90 % coverage is 0.76.
+- The V3 trigger is not met.
