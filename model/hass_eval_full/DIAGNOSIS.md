@@ -124,3 +124,23 @@ cannot both be had; the storage memory has to enter somewhere other than R or ga
 - Deep research (3 of 4 notes in): no physiological evidence that Hass loses internal ethylene in cold storage; the
   model's 19 kJ/mol diffusion activation energy has no measured basis; ripening competence advances without softening
   (Arpaia 2015); a powered new literature blind test (about 12+ sources) is not available.
+
+## 10. Threshold rigour (13 Dec, `threshold_rigour.py` -> `results/threshold_rigour.json`; model-only, post hoc)
+
+- **Exact local behaviour.** Gas-free states are equilibria of the published equations; the starting gas is about
+  1e-4 of the 0.016 half-saturation constant, so the closed-form transverse eigenvalue lambda(T, r) is the real local
+  behaviour. A finite-difference Jacobian of the full 8-state system gives the same gas-mode eigenvalue to within 0.2 %
+  at 0, 2, 6, 10 and 20 C (at 4 C, where lambda is near 0, it mixes with near-zero enzyme modes: 0.0064 vs 0.0047).
+- **Threshold depends on ripeness at harvest.** T* = 3.9 C at the model's fixed start r0 = 0.24, falling to -1.0 C at
+  r = 0.5 (maximum loop gain). Below T*, r cannot advance during storage (gas decays), so the fruit stays on the cold side.
+- **Probability over parameter uncertainty** (200,000 draws, frozen Table 2 rule) that the model's stored fruit lose
+  ethylene: 74 % at 0 C, 69 % at 1 C, 63 % at 2 C, 50 % at 4 C, 29 % at 7 C, 13 % at 10 C. Production Ea <= loss Ea
+  in only 0.07 % of draws, so a threshold somewhere is near-certain under the published uncertainty.
+- **What controls it (Sobol, 2^16 base samples).** The level of the gain is mostly k_diff (S1 0.50 at 2 C, 0.58 at
+  10 C), then Vmax and k_clim. How the gain changes across the storage range (10 C vs 2 C) is decided only by the two
+  activation energies (Ea_diff total index 0.61, Ea_clim 0.40). Ea_diff is the least constrained input (19 +/- 10
+  kJ/mol). The hybrid-ML network's MCMC misses are also all on k_diff (reference repair, 2b), so the same parameter
+  limits both inference and storage behaviour.
+- **What would remove it.** With other parameters central, Ea_diff of 35.3 kJ/mol puts T* at 0 C and 37.6 kJ/mol at
+  -1 C (about 1.7-1.9 published SDs above the estimate). Measured skin-permeance activation energies are being checked
+  in the deep research (note threshold_novelty.md).
