@@ -1,0 +1,87 @@
+# What goes wrong with the current Hass model: full post hoc diagnosis (13 Dec 2026)
+
+AI-written (Claude), overnight session; the student writes the conclusions. **Post hoc and descriptive.** Every row
+used here was already scored once (database test `07004f1`). Nothing in this file is a test; it locates failures so a
+fix can be designed and then tested on data not used here.
+
+Scripts: `eval_full.py` (metrics, `results/eval_full.json`, `results/rows.csv`) and `diag_threshold.py` (mechanism,
+`results/diag_threshold.json`). Unit: block-centred log days to ripe within one fruit lot (S blocks: same lot,
+endpoint and ripening temperature, two or more storage histories). 136 rows, 38 blocks, 13 sources.
+
+## 1. Headline metrics (storage blocks)
+
+| Model | Row MAE | Source-weighted MAE | Within 25% | Contrast r | Pairwise order concordant |
+|---|---|---|---|---|---|
+| M0 frozen mechanism | 0.540 | 0.371 | 27% | 0.28 | 73% |
+| BLIND (no storage effect) | 0.542 | 0.409 | 31% | – | – |
+| FIT-LOSO (2-feature rule, other sources) | 0.367 | 0.246 | 43% | 0.50 | 80% |
+| E-AGE (kappa 0.35, in-sample) | 0.367 | 0.240 | 46% | 0.48 | 80% |
+| E-AGE (kappa refitted leave-one-source-out) | 0.381 | 0.253 | 43% | 0.45 | 80% |
+
+- M0 gets the direction of storage right 86% of the time, but its contrasts correlate only r = 0.28 with observed ones.
+- M0's 90% intervals cover 85% (50%: 41%, 80%: 74%); PIT is roughly uniform (KS p = 0.43), mean CRPS 0.31.
+- Residual variance is 42% between sources for M0 and 39-54% for every model, including the fitted rule
+  (between-source SD about 0.55 log units even for the best rule). Lot/source heterogeneity is a large, separate
+  problem from the storage form.
+
+## 2. Failure 1 (largest, structural): the storage response flips at 3.9 C
+
+Observed vs M0 mean log contrast (stored minus least-stored condition in the same lot):
+
+| Storage temperature | n | Observed | M0 |
+|---|---|---|---|
+| <= 2.5 C | 12 | -1.00 | **+0.15** (predicts slower ripening after storage) |
+| 3-5 C | 37 | -0.53 | -0.11 |
+| 5.5-7.5 C | 46 | -1.08 | -0.75 |
+| 8-12 C | 13 | -0.95 | **-1.59** (fruit ripen in storage) |
+
+Mechanism (`diag_threshold.py`). In the published ODE the internal-ethylene loop, linearised at the start state
+(R0 = 0.24), has net growth rate lambda(T) = Vmax k_clim(T) R0(1-R0)/0.016 - k_diff(T). Because ethylene action
+(Ea 59 kJ/mol) is more temperature sensitive than diffusion loss (Ea 19 kJ/mol), lambda changes sign at
+**T\* = 3.9 C** for the central parameters:
+- below T\*, stored model fruit lose internal ethylene (28 d at 1 C: 1% of the fresh level) and ripen about 16%
+  more slowly after storage than unstored fruit;
+- above T\*, autocatalysis grows exponentially (28 d at 7 C: 1,650x; at 10 C the fruit is ripe in storage).
+
+Across the frozen Monte Carlo draws, T\* spans -9.9 to 13.1 C (90% range); 66% of draws put it between 0 and 12 C,
+inside commercial storage. So M0's storage uncertainty is mostly uncertainty about which side of a knife-edge the
+storage temperature falls on. Real fruit show no such threshold: 2-6 weeks at any temperature from 1 to 12 C
+shortens later ripening by roughly 40-60% (consistent with the earlier literature note
+`research_notes/Hass chilling storage and UDE fixes/avocado_chilling_ripening.md`, Q1, and with the sealed Dixon 2008
+post hoc finding that all 40 stored treatments ripened sooner than controls).
+
+This is a property of the published model's structure at temperatures it was never calibrated for (the 2018 fit used
+constant temperatures, no storage transfers), not a coding error.
+
+## 3. Failure 2: endpoint mismatch
+
+- On the eating-ripe endpoint (10 sources, the endpoint closest to M0's firmness milestone), the average storage
+  effect is about right (observed -0.47 vs M0 -0.57; M0 MAE 0.29, BLIND 0.30, FIT 0.23).
+- Climacteric-peak (Chaplin 1984, Vuthapanich 1995) and shelf-life (Donadon 2009) rows show effects about 2.5x larger
+  (-1.18, -1.33) and carry most of M0's error. Using M0's own climacteric milestone (efflux peak) for those rows cuts
+  their MAE from 0.75 to 0.63 (Chaplin 0.72 -> 0.53), so part, not all, of the gap is the milestone choice.
+
+## 4. Failure 3: absolute level and lot speed
+
+- Unstored/least-stored reference rows: observed days are 1.14x (eating ripe) and 1.30x (climacteric) M0's.
+- The model's single New Zealand calibration batch sets one ripening speed; lots that ripen more slowly overall also
+  progress more slowly in storage, which a fixed-speed model cannot represent.
+
+## 5. Smaller findings
+
+- Storage duration: within every source the observed effect grows with storage dose (13/13 negative within-source
+  slopes; median -0.10 log units per 20 C-equivalent day vs M0 -0.05), but between sources duration explains little.
+- Maturity (dry matter, season) is coded for only 47 rows from 3-4 sources; no clear pattern; too sparse to use.
+- Leave-one-source-out influence: no single source changes M0 - BLIND by more than 0.04 or M0 - FIT by more than 0.05.
+
+## 6. What a fix must do (design targets, from development data)
+
+1. Remove the ethylene drain below about 4 C (stored fruit must not ripen more slowly than unstored ones).
+2. Make storage progress much less temperature sensitive between 1 and 12 C, and stop 10 C storage from finishing
+   ripening within 4 weeks unless the lot is fast.
+3. Carry lot speed (e.g. from the lot's unstored control or its dry matter) into storage progress.
+4. Predict the endpoint actually measured (firmness vs climacteric).
+5. Put between-source variance into the interval.
+
+Any fix designed from this file must be tested on data not used here (see the overnight research pass,
+`research_notes/Hass storage ethylene threshold fixes/`).
