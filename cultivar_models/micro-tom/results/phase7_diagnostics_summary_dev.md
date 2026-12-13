@@ -92,28 +92,36 @@ Limits on any fix:
   capacity loss, only if triggered) and V4 (lab-scale prior SD 0.3). Anything else is exploratory and is never
   tested as the verdict.
 
-## Addendum (2026-12-13, after the repair research): time-aligned residuals
+## Addendum (2026-12-13, after the repair research): time-aligned residuals (corrected after critique C)
 
 The research report warned that part of the residual hump against time from the observed peak could come from
-the ±4-6 d timing errors alone. Each cold forecast was shifted in time to its best shape score (shift range ±6 d,
-step 0.1 d; `diagnostics_lolo_primary_mt_timing.csv`, `_aligned.csv`), and the residuals were recomputed.
+the ±4-6 d timing errors alone. Each cold forecast was shifted in time to its best shape score (±6 d, step 0.1 d;
+`diagnostics_lolo_primary_mt_timing.csv`, `_aligned.csv`), and the residuals were recomputed, **centred per
+series** as the shape score is. (A first version of this addendum used uncentred residuals; its post-peak
+"shortfall" came from level offsets and which series fill each bin. Critique C caught it, and it is withdrawn.)
 
-- Before the peak, the hump disappears after alignment (mean residual -0.08, -0.02, +0.05 in the bins up to 1 d
-  before the peak, against -0.43, +0.15, +0.69 unaligned). So the "too broad before the peak" pattern was timing.
-- After the peak, it remains: mean residual -0.62 at 3-6 d and -1.29 beyond 6 d after the observed peak (+0.23 at
-  the peak). Within series, C018a, C117, C106a and C111 fall about 1 log unit faster than the aligned forecast
-  after the peak, while C064b (P05) declines more slowly than it.
-- So the post-peak shortfall is real but **lab-dependent in sign**: one shared peak form cannot follow both the
-  slow P05 decline and the fast declines elsewhere. This is consistent with E1 (capacity loss) being rejected by
-  the training data in two folds and hurting the third.
+| Time from observed peak | ≤ -6 d | -6..-3 | -3..-1 | -1..1 | 1..3 | 3..6 | > 6 d |
+|---|---|---|---|---|---|---|---|
+| unaligned, centred (all grid rows) | -1.29 | -0.05 | +0.77 | +1.08 | +0.77 | -0.10 | -0.42 |
+| aligned, centred (middle grid row) | -0.74 | -0.02 | +0.30 | +0.59 | +0.24 | -0.11 | +0.15 |
+
+- Removing timing halves the hump but does not remove it: even at its best shift, the forecast is too flat
+  (observed peak above it, far pre-peak values below it).
+- Measured from each series' own aligned peak residual, the observed decline after the peak is faster than the
+  forecast's in 6 of 7 series (critique C's count); C020 is the exception. Per-series bin means are small and noisy.
+- So the timing-free form error is "peak too flat on both sides", more before than after the peak. This is the
+  symmetric-width limit of the Gwanpua form described in the repair report, not a decline-only asymmetry, which
+  fits E1 (decline-only capacity loss) not helping.
 - Best shifts: C020 -2.6 d, C111 +4.1, C018a -3.4, C117 -0.3, C064a +5.0, C064b +6.0 (at the search edge),
-  C106a -0.1. Timing is 0.43 of the 0.96 mean shape score; form is 0.53.
+  C106a -0.1. Timing is 0.43 of the 0.96 mean series shape score; form is 0.53 (both depend on the shift range).
 - Coverage is unchanged: 0.59 (50 %) and 0.76 (90 %).
 
 ## Addendum 2: timing-removed form scores, model vs SITAR (`scripts/micro_tom/form_compare_mt.py`)
 
 Each cold forecast (model and SITAR) is shifted to its best shape score, and the remainder (form) is compared. The
-refitted SITAR reproduces the stored cold scores exactly (max difference 0). Lab means:
+refitted SITAR reproduces the stored cold scores exactly (max difference 0). Lab means of series scores at the
+middle grid temperature (not the official grid-weighted lab scores; those are in `phase7_dev_results.md`). The
+shifts are tuned on the scored points themselves, so the form scores are optimistic for both forecasts:
 
 | Lab | model total | SITAR total | model form (±6 d / ±10 d) | SITAR form (±6 d / ±10 d) |
 |---|---|---|---|---|
@@ -121,18 +129,20 @@ refitted SITAR reproduces the stored cold scores exactly (max difference 0). Lab
 | P05 | 1.337 | 1.056 | 0.706 / 0.690 | 0.800 / 0.715 |
 | P09 | 0.606 | 0.344 | 0.606 / 0.606 | 0.344 / 0.344 |
 
-- **P04 and P05: the model's peak form ties or beats SITAR's once timing is removed.** The loss in P05 is onset
-  timing. Both forecasts peak too early for C064a/b (best shifts +5 to +9 d), and the model pays more for the same
-  timing error because its forecast is more peaked: a sharper but mistimed curve is penalised twice (the "double
-  penalty" in the repair report).
-- **P09: the loss is form, not timing** (best shift 0 for both). It rests on one 5-point series (C106a, 20 C,
-  28 d), whose peak is narrower than the model's cold forecast.
+- **P04 and P05:** once each forecast is shifted to its best time, the model's form score is close to SITAR's
+  (P04 0.33 vs 0.33 with ±10 d; P05 0.69 vs 0.72). In these labs most of the model's extra error is onset timing.
+  Both forecasts peak too early for C064a/b (best shifts +5 to +9 d), and the model pays more for the same timing
+  error because its forecast is more peaked (the "double penalty" in the repair report). P05 also benefits SITAR
+  through its two-humped template (figure below).
+- **P09:** the loss is form, not timing (best shift 0 for both): +0.26 on one 5-point series (C106a, 20 C, 28 d),
+  whose peak is narrower than the model's cold forecast.
 - With ±6 d, C064b's shifts sit at the edge; with ±10 d, C111's do (a 4-point series whose shape is uninformative).
-- Mean over labs (±10 d): form 0.543 vs 0.461; total 0.937 vs 0.742. Of the 0.195 gap, about 0.08 is form (all of
-  it P09) and about 0.11 is timing (P04 and P05).
-- **Reading (development only, 7 series, 4 labs):** the transferred mechanism's shape is roughly competitive with
-  a data-driven template; what fails is the cold-start onset for a new lab. The onset depends on harvest maturity
-  within "mature green", which the source papers do not report (repair report, section on onset timing).
+- Mean over the 3 held-out labs (±10 d): form 0.543 vs 0.461; total 0.937 vs 0.742. The split of the 0.195 gap
+  into form (~0.08, all P09) and timing (~0.11, P04 and P05) depends on the shift range and is descriptive only.
+- **Reading (development only, 7 scored series from 3 held-out labs):** the evidence says that onset timing is a
+  large share of the model's loss in P04 and P05, and that the model's form loss in P09 is real. It does not show
+  that the transferred shape is as good as a data-driven template. The onset depends on harvest maturity within
+  "mature green", which the source papers do not report (repair report, onset-timing section).
 
 Figure: `results/micro_tom_fit/fig_cold_lolo_primary_mt.png` (held-out cold forecasts, centred log scale). It shows:
 - in P05 the SITAR template has two humps, a biologically implausible spline wiggle (critique B noted that only 2 of

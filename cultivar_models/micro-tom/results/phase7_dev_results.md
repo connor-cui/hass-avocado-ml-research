@@ -51,22 +51,33 @@ The grid set changes only the folds with unstated temperatures (P04); every fold
 
 ## Post-hoc sensitivities (critique A; reported only, never change the verdict)
 
-Fits reused from the primary folds; only the cold-start pooling rule or the scored values change.
+Fits reused from the primary folds. Critique C found that the first versions treated the two forecasts
+differently: `--gap-stat` changed only the model's pooling (SITAR kept its lab-weighted mean shift), and
+`--unres-scale` refitted SITAR on rescaled training series while the model fit was reused. Both are rerun in
+matched form; the first versions are kept below, labelled.
+
+**Matched (the versions to quote):** the same pooling statistic for the model's gap and SITAR's shift
+(`--match-sitar-gap`); only the held-out scored series rescaled, both forecasts trained on the primary values
+(`--scale-test-only`).
 
 | Set | P04 d | P05 d | P09 d | Rule |
 |---|---|---|---|---|
-| primary (lab-weighted mean gap) | +0.020 tie | +0.281 loss | +0.262 loss | fails |
-| plain median gap (the parent's rule) | -0.009 tie | -0.037 tie | +0.788 loss | fails |
-| lab-weighted median gap | -0.016 tie | **-0.460 win** | +0.604 loss | fails |
-| units-unresolved values x 0.1 | +0.023 tie | +0.422 loss | +0.241 loss | fails |
-| units-unresolved values x 10 | +0.004 tie | +0.188 loss | +0.256 loss | fails |
+| primary (lab-weighted mean) | +0.020 tie | +0.281 loss | +0.262 loss | fails |
+| plain median, both forecasts | -0.103 tie | +0.086 loss | +0.720 loss | fails |
+| lab-weighted median, both forecasts | +0.006 tie | -0.304 win | +0.663 loss | fails |
+| held-out unresolved values x 0.1 | +0.023 tie | +0.413 loss | +0.262 loss | fails |
+| held-out unresolved values x 10 | -0.000 tie | +0.124 loss | +0.262 loss | fails |
 
-- **The cold-start gap rule moves the scores more than any model change tried.** A robust pooled gap removes the
-  P05 loss (median: tie; weighted median: a win of 0.46) but makes P09 much worse (+0.60 to +0.79). The pooled
-  starting state is decided by 3-8 training series whose individual gaps swing between folds (critique B), so the
-  onset forecast for a new lab is the weakest link, whichever rule is used. No rule passes.
-- The unresolved-unit scale changes P05 d from +0.19 to +0.42 (critique A's range); the category is a loss
-  throughout, and P04 and P09 are unaffected in category.
+First (unmatched) versions, for the record: model-only median -0.009 / -0.037 / +0.788; model-only weighted median
+-0.016 / -0.460 / +0.604; scale x 0.1 with SITAR refit +0.023 / +0.422 / +0.241; x 10 +0.004 / +0.188 / +0.256.
+
+- **The cold-start pooling rule moves the scores more than any model change tried.** A median rule helps the
+  model in P05 (weighted median: a win of 0.30) and hurts it badly in P09 (+0.66 to +0.72). The pooled starting
+  state comes from 3-8 training series whose gaps swing between folds (critique B), so the onset forecast for a new
+  lab is unstable under every rule. No rule passes.
+- The unresolved-unit scale moves P05 d between +0.12 and +0.41; the category is a loss throughout. P04 and P09 do
+  not change category.
+- m is recomputed in each set from that set's comparator scores (0.068-0.077); no category depends on this.
 
 ## Exploratory repairs (development only; never the verdict)
 
@@ -76,11 +87,13 @@ Fits reused from the primary folds; only the cold-start pooling rule or the scor
 |---|---|---|---|---|---|
 | P04 | 0.001 (lower bound) | 0.897 | 0.897 | 0.000 | +0.020 (tie) |
 | P05 | 0.001 (lower bound) | 1.337 | 1.337 | 0.000 | +0.281 (loss) |
-| P09 | 0.49 | 0.728 | 0.606 | +0.122 (loss) | +0.385 (loss) |
+| P09 | 0.49 (Vmax at its upper bound) | 0.728 | 0.606 | +0.122 (loss) | +0.385 (loss) |
 
-E1 does not help. In two folds the training data put cap at its lower bound (the base model). In P09, whose
-training set holds the four P04 series, cap = 0.49 is chosen and the held-out forecast gets worse. The asymmetric
-decline that the research predicted is not what limits the fit; see E3.
+E1 does not help and would not meet the section 10 rule as a variant. In two folds the training data put cap at
+its lower bound (the base model; the bound also rules out a slower-than-base decline). In P09, cap = 0.49 is chosen
+with Vmax at its upper bound, so that fold fit **fails the section 8 bounds check**; its held-out forecast is worse.
+The timing-free residuals (diagnostics addendum) show a peak too flat on both sides, not a decline-only error,
+which is consistent with a decline-only term not helping.
 
 ### E3: one scale factor per series (prior SD 1.0)
 
@@ -92,13 +105,14 @@ decline that the research predicted is not what limits the fit; see E3.
 
 Per-series scales improve the training fit (sigma falls by 0.01-0.09) and move the held-out scores slightly in
 the model's favour in two folds, but the shared shape parameters barely change (kclim25 0.72 vs 0.74, 0.716 vs
-0.713, 0.574 vs 0.570). The forecast shape, and so the loss to SITAR, is essentially unchanged: E3 fails the
-section 10 rule as a variant (3 ties). Every E3 fold fit passes acceptance (P09: 27 starts within 0.1 NLL).
+0.713, 0.574 vs 0.570). E3 also widens the scale prior (SD 1.0 vs 0.6), and it can act on the cold forecast only
+through the shared parameters and the gaps, because the cold forecast fixes the scale. The held-out scores are
+essentially unchanged: E3 would not meet the section 10 rule as a variant (3 ties). Every E3 fold fit passes
+acceptance (P09: 27 starts within 0.1 NLL).
 
-**What E1 and E3 together show (development only):** neither the decline asymmetry nor the shared peak height is
-what separates the model from SITAR. The shared mechanistic shape (one kclim and one theta for every series) gives
-the same held-out form whatever the per-series level; SITAR's spline template takes its form from the training
-curves directly.
+**What E1 and E3 together show (development only):** making the post-peak decline faster (E1) or letting each
+series have its own level (E3) does not change the held-out result. The remaining differences from SITAR are
+onset timing (P04, P05) and a peak too flat on both sides (P09; diagnostics addenda).
 
 ## Independent critique B (cold read; 2026-12-13)
 
@@ -156,3 +170,18 @@ See `phase7_diagnostics_summary_dev.md`.
 - Lag-1 ACF is 0.6-0.9.
 - 90 % coverage is 0.76.
 - The V3 trigger is not met.
+
+## Independent critique C (2026-12-13, cold read of the verdict sets, post-hoc and exploratory sections)
+
+Full text: `phase7_critique_C.md`. All table numbers reproduced; the decision-rule script follows sections 10
+and 11.2/11.3; the primary verdict stands. Fixed in response:
+- BLOCKING: the time-aligned residual addendum used uncentred residuals. Recomputed centred; the post-peak
+  "lab-dependent sign" claim is withdrawn (diagnostics summary, corrected addendum).
+- The gap-pooling and unit-scale sensitivities treated the two forecasts differently. Matched reruns added and
+  quoted.
+- E1's P09 fold fit fails the bounds check (Vmax at its upper bound); disclosed.
+- Deviations-log rows: label column added; the E1 row's timing corrected.
+- Over-claims softened ("3 held-out labs"; tuned shifts make form scores optimistic; "would not meet" for
+  exploratory items; the E1/E3 synthesis now matches the diagnostics addenda).
+- Code: garbled path line removed from the summary script; its docstring example fixed; `--v2` with `--gap-stat`
+  now refused.

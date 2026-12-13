@@ -273,9 +273,11 @@ def fit_sitar_rule(train, df=5):
     return fit
 
 
-def sitar_cold(fit, train, ser, temp, q10=None):
+def sitar_cold(fit, train, ser, temp, q10=None, stat="wmean"):
     _, grp, w = stage_group(train, ser["stage"])
-    bbar = float(np.sum(w * np.array([fit["b"][train[i]["id"]] for i in grp])))
+    b = np.array([fit["b"][train[i]["id"]] for i in grp])
+    # stat matches --gap-stat, so a pooling sensitivity changes the model's and SITAR's cold rules alike
+    bbar = float(np.median(b)) if stat == "median" else _wmedian(b, w) if stat == "wmedian" else float(np.sum(w * b))
     t25 = BS.t25_q10(ser["t"], temp) if q10 else BS.t25_arrhenius(ser["t"], temp)
     return np.exp(fit["h"](t25 - bbar)) - ser["c"], bbar
 
@@ -342,9 +344,9 @@ def temps_for(ser, grid):
     return list(grid) if not ser["temp_stated"] else [ser["temp"]] * len(grid)
 
 
-def run_fold(held, series, opts, starts, workers):
+def run_fold(held, series, opts, starts, workers, series_test=None):
     train = [s for s in series if s["lab"] != held]
-    test = [s for s in series if s["lab"] == held and s["role"] == "scored" and len(s["t"]) >= 4]
+    test = [s for s in (series_test or series) if s["lab"] == held and s["role"] == "scored" and len(s["t"]) >= 4]
     seed = sum(map(ord, held)) * 7 + 11
     t0 = time.time()
     prob, best, fitsum = fit_problem(train, starts, workers, seed, opts, held=held)
@@ -373,7 +375,7 @@ def run_fold(held, series, opts, starts, workers):
                 mc, ok = np.full(len(ser["t"]), np.nan), False
             ac = aligned_cold(al, trax, ser, T, opts.get("q10"))
             if sit is not None:
-                sc, bbar = sitar_cold(sit, trax, ser, T, opts.get("q10"))
+                sc, bbar = sitar_cold(sit, trax, ser, T, opts.get("q10"), opts.get("sitar_gap_stat", "wmean"))
             else:
                 sc, bbar = ac, np.nan
             r.update({"mech_ok": ok, "mech_cold_shape": shape(ser["y"], mc, ser["c"]) if ok else np.nan,
@@ -457,6 +459,11 @@ def main():
     ap.add_argument("--gap-stat", default="wmean", choices=["wmean", "median", "wmedian"],
                     help="cold-start gap pooling (wmean = primary; others are sensitivities)")
     ap.add_argument("--unres-scale", type=float, default=1.0, help="scale on units-unresolved series (sensitivity)")
+    ap.add_argument("--scale-test-only", action="store_true",
+                    help="with --unres-scale: rescale only the held-out scored series; both forecasts train on the "
+                         "primary values")
+    ap.add_argument("--match-sitar-gap", action="store_true",
+                    help="with --gap-stat: apply the same pooling statistic to SITAR's cold-start shift")
     ap.add_argument("--e3-series-scale", action="store_true", help="exploratory E3: one scale per series")
     ap.add_argument("--e1-cap", action="store_true", help="exploratory E1: production capacity (1 - f)^cap")
     ap.add_argument("--tag", required=True)
@@ -465,9 +472,14 @@ def main():
             "likelihood": a.likelihood, "fixed_parent": a.fixed_parent, "q10": a.q10, "sitar_df": a.sitar_df,
             "grid": a.grid, "no_rerun": a.no_rerun, "set": a.set, "sd_mult": a.sd_mult,
             "offset_rule": a.offset_rule, "v2": a.v2, "seed_from": a.seed_from, "reuse_fit": a.reuse_fit,
-            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale, "e1_cap": a.e1_cap, "e3_series_scale": a.e3_series_scale}
+            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale, "e1_cap": a.e1_cap, "e3_series_scale": a.e3_series_scale,
+            "sitar_gap_stat": a.gap_stat if a.match_sitar_gap else "wmean", "scale_test_only": a.scale_test_only}
+    if a.v2 and a.gap_stat != "wmean":
+        raise SystemExit("--v2 and --gap-stat cannot be combined")
     series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule,
-                           unres_scale=a.unres_scale)
+                           unres_scale=1.0 if a.scale_test_only else a.unres_scale)
+    series_test = (F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule,
+                                 unres_scale=a.unres_scale) if a.scale_test_only else None)
     folds = a.folds.split(",") if a.folds else sets_mt.folds()
     OUT.mkdir(parents=True, exist_ok=True)
     for held in folds:
@@ -475,7 +487,7 @@ def main():
         if p.exists():
             print(f"{held}: exists, skipped")
             continue
-        res = run_fold(held, series, opts, a.starts, a.workers)
+        res = run_fold(held, series, opts, a.starts, a.workers, series_test=series_test)
         res["options"] = opts
         gw = GRID_W if a.grid == "primary" else np.full(len(GRID_SENS), 1.0 / len(GRID_SENS))
         res["lab_cold"] = lab_scores(res, grid_w=gw)

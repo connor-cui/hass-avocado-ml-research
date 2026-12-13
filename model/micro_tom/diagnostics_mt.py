@@ -229,6 +229,7 @@ def run(tag, full_tag=None, coverage=True):
             if best_p is not None:
                 j = int(np.argmax(ser["y"]))
                 ra = z(ser["y"], ser["c"]) - z(best_p, ser["c"])
+                ra = ra - ra.mean()     # centred per series, as the shape score is
                 for ti, rv in zip(ser["t"], ra):
                     aligned.append({"held": fold["held"], "series": sid, "t": float(ti),
                                     "t_from_obs_peak": float(ti - ser["t"][j]), "resid_aligned": float(rv)})

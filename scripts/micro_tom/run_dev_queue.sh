@@ -34,15 +34,20 @@ case "${1:?step}" in
   sens_nosparse) $EV --set without_sparse --tag lolo_sens_nosparse_mt ;;
   sens_noTu)    $EV --set without_T-unstated --tag lolo_sens_noTu_mt ;;
   # named variants (section 10)
-  var_V1)       $EV --free-kdiff --tag lolo_V1_mt ;;
+  var_V1)       $EV --free-kdiff --seed-from lolo_primary_mt --tag lolo_V1_mt ;;
   var_V2)       $EV --v2 --tag lolo_V2_mt ;;
-  var_V4)       $EV --lab-sd 0.3 --tag lolo_V4_mt ;;
+  var_V4)       $EV --lab-sd 0.3 --seed-from lolo_primary_mt --tag lolo_V4_mt ;;
   fallback)     $EV --fixed-parent --tag lolo_fallback_mt ;;
   # post-hoc reported-only sensitivities (critique A; fits reused from the primary package)
   gap_median)   $EV --seed-from lolo_primary_mt --reuse-fit --gap-stat median --tag lolo_gapmed_mt ;;
   gap_wmedian)  $EV --seed-from lolo_primary_mt --reuse-fit --gap-stat wmedian --tag lolo_gapwmed_mt ;;
   scale_0p1)    $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 0.1 --tag lolo_scale0p1_mt ;;
   scale_10)     $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 10 --tag lolo_scale10_mt ;;
+  # matched versions (critique C): same pooling statistic for SITAR; rescale only the held-out series
+  gap_median_m)  $EV --seed-from lolo_primary_mt --reuse-fit --gap-stat median --match-sitar-gap --tag lolo_gapmedM_mt ;;
+  gap_wmedian_m) $EV --seed-from lolo_primary_mt --reuse-fit --gap-stat wmedian --match-sitar-gap --tag lolo_gapwmedM_mt ;;
+  scale_0p1_t)  $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 0.1 --scale-test-only --tag lolo_scaleT0p1_mt ;;
+  scale_10_t)   $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 10 --scale-test-only --tag lolo_scaleT10_mt ;;
   # exploratory repairs (labelled E; never the verdict)
   e1_cap)       $EV --seed-from lolo_primary_mt --e1-cap --tag lolo_E1cap_mt ;;
   e3_scale)     $EV --seed-from lolo_primary_mt --e3-series-scale --tag lolo_E3scale_mt ;;

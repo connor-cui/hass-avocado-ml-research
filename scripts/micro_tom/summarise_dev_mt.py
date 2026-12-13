@@ -2,14 +2,12 @@
 saved leave-one-lab-out fold files instead of by hand.
 
     python -I scripts/micro_tom/summarise_dev_mt.py lolo_primary_mt [lolo_sens_grid_mt ...]
-    python -I scripts/micro_tom/summarise_dev_mt.py --variant lolo_V2_mt --package lolo_primary_mt
+    python -I scripts/micro_tom/summarise_dev_mt.py --variant V2_mt --package lolo_primary_mt
 
 Package vs comparator: margin m = 10 % of the comparator's mean development lab score in the same set.
 Variant vs package: margin m_dev = 10 % of the package's mean development lab score; d = S_variant - S_package.
 A fold is a win if d(T) < -margin at every grid temperature, a loss if d(T) > +margin at every T, else a tie.
 """
-import sys
-sys.path.insert(0, r"D:Connor's_DriveCodex_Editing.venvibsite-packages")
 import sys
 sys.path.insert(0, r"D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages")
 import argparse
