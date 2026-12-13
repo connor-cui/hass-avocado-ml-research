@@ -1,5 +1,5 @@
 {
- "note": "Which extra data would pin down a HIGH Ea? (W3; research report design recommendation.) AI-written (Claude),\n2026-12-13. Gate-free and synthetic: development y/z are discarded on load; fits nothing.\n\nExpected (Fisher plus prior) SD of Ea at true Ea 75, 85, 90 and 100 kJ/mol (f0 0.24, prior centre), frozen model and\ntiming random effect tau 0.3, for the real design and for candidate additions: a 17.5 C lot (to day 25), a 15 C\nwindow extended to day 40 and to day 60, a second 20 C lot, a 12 C series, and a 17.5 C lot plus the 15 C extension.\nEach run also records which temperatures can take off (f0 > f*(T)). Added 12-13 after the first run showed no cold\narm takes off at Ea >= 85 when it has the A3 maturity: riper added lots (their own free f0 group, true f0 0.35 or\n0.5) at 15 and 17.5 C, because the take-off threshold is a maturity threshold.\nCaveat: Fisher information is local. Near the take-off kink it can mislead (a series that cannot take off carries\nalmost no local Ea information, yet its \"no take-off\" is information that Ea is above a value). The ranking of\ndesigns is the useful output; absolute SDs at Ea >= 85 are not intervals. The next step for a chosen design is\nsimulated re-profiling (expected profile on noise-free data), which needs fits.\nOutput: results/evaluation/design_high_ea.json.  Usage: python -I evaluation/eval_design_highea.py\n",
+ "note": "Which extra data would pin down a HIGH Ea? (W3; research report design recommendation.) AI-written (Claude),\n2026-12-13. Gate-free and synthetic: development y/z are discarded on load; fits nothing.\n\nExpected (Fisher plus prior) SD of Ea at true Ea 75, 85, 90 and 100 kJ/mol (f0 0.24, prior centre), frozen model and\ntiming random effect tau 0.3, for the real design and for candidate additions: a 17.5 C lot (to day 25), a 15 C\nwindow extended to day 40 and to day 60, a second 20 C lot, a 12 C series, and a 17.5 C lot plus the 15 C extension.\nEach run also records which temperatures can take off (f0 > f*(T)). Added 12-13 after the first run showed no cold\narm takes off at Ea >= 85 when it has the A3 maturity: riper added lots (their own free f0 group, true f0 0.35 or\n0.5) at 15 and 17.5 C, because the take-off threshold is a maturity threshold.\nCaveat: Fisher information is local. Near the take-off kink it can mislead (a series that cannot take off carries\nalmost no local Ea information, yet its \"no take-off\" is information that Ea is above a value). The ranking of\ndesigns is the useful output; absolute SDs at Ea >= 85 are not intervals. The next step for a chosen design is\nsimulated re-profiling (expected profile on noise-free data), which needs fits.\nAlso (12-13, after review): lot replication and split-lot designs with one clock per series or per lot, all\nregenerated here (keys rows, replication_rows, lot_level_rows; windows in WINDOW).\nOutput: results/evaluation/design_high_ea.json.  Usage: python -I evaluation/eval_design_highea.py\n",
  "rows": [
   {
    "ea": 75.0,
@@ -1644,6 +1644,7 @@
   "90.0|3x25C+3x20C+3x17.5C_riper|0.0": 6.310569377649828,
   "90.0|3x25C+3x20C+3x17.5C_riper|0.3": 8.778693549162442
  },
+ "lot_level_note": "Fisher SD of Ea: frozen (tau 0), per-series clocks (tau 0.3 series), one clock per harvest lot (tau 0.3 lot); added lots split across temperatures with their own free f0; windows (days, daily points) {15.0: 25.0, 17.5: 25.0, 20.0: 14.0, 25.0: 10.0}; synthetic, local",
  "lot_level_rows": {
   "59.0|as_is": {
    "tau0.0_series": 3.0261210031184063,
@@ -1665,6 +1666,16 @@
    "tau0.3_series": 3.83308651804636,
    "tau0.3_lot": 2.142304337347656
   },
+  "59.0|+3 split lots 17.5/20/25 f0 0.24": {
+   "tau0.0_series": 1.9865073910846613,
+   "tau0.3_series": 4.572892725937636,
+   "tau0.3_lot": 2.1580541390879353
+  },
+  "59.0|+3 split lots 15/20/25 f0 0.35": {
+   "tau0.0_series": 1.8410639166602183,
+   "tau0.3_series": 4.476176704941103,
+   "tau0.3_lot": 2.0214663255238245
+  },
   "75.0|as_is": {
    "tau0.0_series": 9.47205633874251,
    "tau0.3_series": 10.910572264565015,
@@ -1685,6 +1696,16 @@
    "tau0.3_series": 9.179259903714025,
    "tau0.3_lot": 7.544608157515832
   },
+  "75.0|+3 split lots 17.5/20/25 f0 0.24": {
+   "tau0.0_series": 2.8107552772605264,
+   "tau0.3_series": 4.974705457445533,
+   "tau0.3_lot": 3.2983736617018433
+  },
+  "75.0|+3 split lots 15/20/25 f0 0.35": {
+   "tau0.0_series": 2.808710584872444,
+   "tau0.3_series": 6.78095015032695,
+   "tau0.3_lot": 3.2885093788120225
+  },
   "90.0|as_is": {
    "tau0.0_series": 10.01646237681408,
    "tau0.3_series": 11.337497490470417,
@@ -1704,7 +1725,16 @@
    "tau0.0_series": 7.792750601901542,
    "tau0.3_series": 9.167296698492004,
    "tau0.3_lot": 8.771060069557748
+  },
+  "90.0|+3 split lots 17.5/20/25 f0 0.24": {
+   "tau0.0_series": 7.792080269398617,
+   "tau0.3_series": 9.166083217583122,
+   "tau0.3_lot": 8.770000593276741
+  },
+  "90.0|+3 split lots 15/20/25 f0 0.35": {
+   "tau0.0_series": 6.701705532106899,
+   "tau0.3_series": 10.342830107412649,
+   "tau0.3_lot": 7.937235218005748
   }
- },
- "lot_level_note": "Fisher SD of Ea: frozen (tau 0), per-series clocks (tau 0.3 series), one clock per harvest lot (tau 0.3 lot); added lots split across temperatures with their own f0; synthetic, local"
+ }
 }

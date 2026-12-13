@@ -11,6 +11,8 @@ Caveat: Fisher information is local. Near the take-off kink it can mislead (a se
 almost no local Ea information, yet its "no take-off" is information that Ea is above a value). The ranking of
 designs is the useful output; absolute SDs at Ea >= 85 are not intervals. The next step for a chosen design is
 simulated re-profiling (expected profile on noise-free data), which needs fits.
+Also (12-13, after review): lot replication and split-lot designs with one clock per series or per lot, all
+regenerated here (keys rows, replication_rows, lot_level_rows; windows in WINDOW).
 Output: results/evaluation/design_high_ea.json.  Usage: python -I evaluation/eval_design_highea.py
 """
 import sys, json, copy
@@ -45,11 +47,49 @@ RIPER = {
 }
 
 
-def fisher_groups(series, tau, ea, f0, sigma=0.15):
+WINDOW = {15.0: 25.0, 17.5: 25.0, 20.0: 14.0, 25.0: 10.0}   # sampling window (days, daily points) of added series
+
+
+def split_lot(ser, name, temps, f0):
+    """One added harvest lot split across `temps`: its own free f0 group (true value f0), windows from WINDOW."""
+    for T in temps:
+        ser = DR.add_series(ser, f"{name}-{T}", T, WINDOW[T])
+        ser[-1]["f0_group"] = name; ser[-1]["experiment"] = "X"; ser[-1]["f0_true"] = f0
+    return ser
+
+
+def lots(ser, T, n, f0=None, tag="L"):
+    for k in range(n):
+        sid = f"{tag}{T}_{k}"
+        ser = riper(ser, sid, T, WINDOW[T], f0) if f0 else DR.add_series(ser, sid, T, WINDOW[T])
+    return ser
+
+
+def split3(temps, f0):
+    return lambda s: split_lot(split_lot(split_lot(s, "S1", temps, f0), "S2", temps, f0), "S3", temps, f0)
+
+
+REPLICATION = {
+    "3x20C_lots": lambda s: lots(s, 20.0, 3),
+    "3x17.5C_riper0.35": lambda s: lots(s, 17.5, 3, 0.35),
+    "3x20C+3x17.5C_riper": lambda s: lots(lots(s, 20.0, 3), 17.5, 3, 0.35),
+    "3x25C+3x20C+3x17.5C_riper": lambda s: lots(lots(lots(s, 25.0, 3), 20.0, 3), 17.5, 3, 0.35),
+}
+SPLIT = {
+    "as_is": lambda s: s,
+    "+1 split lot 17.5/20/25 f0 0.35": lambda s: split_lot(s, "S1", (17.5, 20.0, 25.0), 0.35),
+    "+3 split lots 17.5/20/25 f0 0.35": split3((17.5, 20.0, 25.0), 0.35),
+    "+3 split lots 15/20/25 f0 0.24": split3((15.0, 20.0, 25.0), 0.24),
+    "+3 split lots 17.5/20/25 f0 0.24": split3((17.5, 20.0, 25.0), 0.24),
+    "+3 split lots 15/20/25 f0 0.35": split3((15.0, 20.0, 25.0), 0.35),
+}
+
+
+def fisher_groups(series, tau, ea, f0, sigma=0.15, level="series"):
     """DR.fisher with per-group true f0 (added series carry f0_true); same priors and weights."""
     from scipy.special import logit
     from momotaro import model as M, fit as FT, data as D
-    spec = FT.Spec(time_re_sd=(tau if tau > 0 else None))
+    spec = FT.Spec(time_re_sd=(tau if tau > 0 else None), time_re_level=level)
     names, free, fixed = FT.layout(series, spec)
     p = {"log_theta": np.log(M.AC["theta25"]), "log_kclim": np.log(M.AC["kclim25"]), "ea": ea, "log_sigma": np.log(sigma)}
     f0g = {s["f0_group"]: s.get("f0_true", f0) for s in series}
@@ -102,6 +142,24 @@ def main():
                     res["rows"].append({"ea": ea, "design": dname, "tau": tau, "error": repr(e)}); continue
                 res["rows"].append({"ea": ea, "design": dname, "tau": tau, "sd_ea": sd, "takeoff_by_series": to})
                 print(ea, dname, tau, round(sd, 2), to, flush=True)
+    res["replication_rows"] = {}
+    for ea in (75.0, 90.0):
+        for dname, fn in REPLICATION.items():
+            for tau in (0.0, 0.3):
+                sd, _ = fisher_groups(fn(copy.deepcopy(ser0)), tau, ea, 0.24)
+                res["replication_rows"][f"{ea}|{dname}|{tau}"] = sd
+                print(ea, dname, tau, round(sd, 2), flush=True)
+    res["lot_level_note"] = ("Fisher SD of Ea: frozen (tau 0), per-series clocks (tau 0.3 series), one clock per "
+                             "harvest lot (tau 0.3 lot); added lots split across temperatures with their own free f0; "
+                             f"windows (days, daily points) {WINDOW}; synthetic, local")
+    res["lot_level_rows"] = {}
+    for ea in (59.0, 75.0, 90.0):
+        for dname, fn in SPLIT.items():
+            row = {}
+            for tau, lvl in ((0.0, "series"), (0.3, "series"), (0.3, "lot")):
+                row[f"tau{tau}_{lvl}"] = fisher_groups(fn(copy.deepcopy(ser0)), tau, ea, 0.24, level=lvl)[0]
+            res["lot_level_rows"][f"{ea}|{dname}"] = row
+            print(ea, dname, {k: round(v, 2) for k, v in row.items()}, flush=True)
     json.dump(res, open(ARM + r"\results\evaluation\design_high_ea.json", "w"), indent=1)
 
 

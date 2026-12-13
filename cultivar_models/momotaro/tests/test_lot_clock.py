@@ -30,10 +30,20 @@ d = max(float(np.max(np.abs(a[s["id"]] - b[s["id"]]))) for s in ser)
 assert d < 1e-12, d
 print("2 shared lot clock = per-series clocks set equal within the lot (max diff %.1e)" % d)
 
+for fn in (FT.re_logdet, FT.re_effective_df, FT.re_marginal):
+    try:
+        fn(pl, ser, lot); raise SystemExit(f"{fn.__name__} should refuse lot-level clocks")
+    except NotImplementedError:
+        pass
 try:
-    FT.re_logdet(pl, ser, lot); raise SystemExit("re_logdet should refuse lot-level clocks")
+    FT.profile_interval(ser, lot, "ea", res_free={"params": pl, "objective": 0.0}, laplace_re=True)
+    raise SystemExit("profile_interval(laplace_re=True) should refuse lot-level clocks")
 except NotImplementedError:
-    print("3 Laplace helpers refuse lot-level clocks")
+    pass
+print("3 re_logdet, re_effective_df, re_marginal and profile_interval(laplace_re) refuse lot-level clocks")
+s_nogroup = {k: v for k, v in ser[0].items() if k != "f0_group"}
+assert np.array_equal(FT.warped_t({"lt:" + ser[0]["id"]: 0.1}, s_nogroup), ser[0]["t"] * np.exp(0.1))
+print("3b warped_t needs no f0_group when the series has its own clock")
 try:
     FT.layout(ser, FT.Spec(time_re_sd=0.3, time_re_level="batch")); raise SystemExit("bad level accepted")
 except ValueError:

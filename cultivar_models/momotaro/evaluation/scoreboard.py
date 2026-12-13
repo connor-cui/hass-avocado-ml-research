@@ -36,7 +36,7 @@ def iscore(lo, hi, x, a=0.05):
 
 def planned(model, truth):
     """Replicates planned per scenario (eval_timing_noise / eval_time_re batches); used to flag incomplete cells."""
-    if model in ("re30", "mf05", "both", "re05", "re20") or truth in (35.0, 90.0):
+    if model in ("re30", "mf05", "both", "re05", "re20", "sh20", "lsh", "lot30") or truth in (35.0, 90.0):
         return 8
     return 12
 

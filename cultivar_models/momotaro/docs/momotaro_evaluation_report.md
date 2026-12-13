@@ -538,30 +538,40 @@ lots that take off), as the population-prediction literature recommends (researc
 `momotaro/predict.py` gives it.
 
 ### 8d. Which new data would pin down Ea, and a lot-level clock (12-13; synthetic, local Fisher, no fits)
-`evaluation/eval_design_highea.py`, `results/evaluation/design_high_ea.json`. Expected SD of Ea from Fisher information
-plus the priors, at the prior centre (f0 0.24) unless stated. Local information near the take-off kink is a guide to
-ranking designs, not an interval.
+`evaluation/eval_design_highea.py` (regenerates every number here), `results/evaluation/design_high_ea.json`.
+Revised after an independent review (`docs/reviews/review_20261213_lotclock_8d.md`). Expected SD of Ea from Fisher
+information plus the priors, at the prior centre (f0 0.24 for the real lots). Fisher information is local: a series
+that cannot take off sits at the detection floor and carries no local information, although a long record with no
+take-off can still narrow the lower side of a profile interval. Use these numbers to rank designs, not as intervals.
+Added lots get their own free f0 (not a measured maturity); windows 25 days at 15 and 17.5 C, 14 at 20 C, 10 at 25 C.
 
 | True Ea | Design | Frozen | Clock per series (tau 0.3) | Clock per lot (tau 0.3) |
 |---|---|---|---|---|
 | 59 | real design | 3.0 | 6.2 | 3.2 |
 | 59 | + 3 lots split 17.5/20/25 C, f0 0.35 | 1.7 | 4.6 | 1.9 |
 | 75 | real design | 9.5 | 10.9 | 9.7 |
+| 75 | + 3 lots split 15/20/25 C, f0 0.24 | 7.2 | 9.2 | 7.5 |
+| 75 | + 3 lots split 17.5/20/25 C, f0 0.24 | 2.8 | 5.0 | 3.3 |
 | 75 | + 3 lots split 17.5/20/25 C, f0 0.35 | 3.8 | 8.7 | 3.9 |
 | 90 | real design | 10.0 | 11.3 | 11.0 |
-| 90 | + 1 lot split 17.5/20/25 C, f0 0.35 | 6.5 | 9.6 | 6.9 |
+| 90 | + 3 lots split 15/20/25 C or 17.5/20/25 C, f0 0.24 | 7.8 | 9.2 | 8.8 |
+| 90 | + 3 lots split 15/20/25 C, f0 0.35 | 6.7 | 10.3 | 7.9 |
 | 90 | + 3 lots split 17.5/20/25 C, f0 0.35 | 4.5 | 7.8 | 4.7 |
-| 90 | + 3 lots split 15/20/25 C, f0 0.24 | 7.8 | 9.2 | 8.8 |
 
-- **At true Ea of 85 or more, colder or longer 15 C data add nothing.** A second 15 C lot, a 15 C window to day 40 or
-  60, a 12 C arm, and even riper 15 C lots (f0 0.35 or 0.5) leave the SD unchanged, because none of them takes off.
-  A riper lot at 17.5 C does take off up to Ea 90 and is the one single addition that helps (10.0 to 8.0-8.9).
-- **Most of what per-series clocks cost is the within-lot temperature contrast.** With one clock per harvest lot the
-  SD is close to the frozen model's; with one per series it roughly doubles at Ea 59. The lot clock cannot absorb a
-  timing error specific to one temperature inside a lot (the struct scenario), so it is a sensitivity analysis, not a
-  replacement; its recovery study is queued (deviations log 12-13).
-- For the paper, this gives a concrete, testable design statement: lots split across 17.5, 20 and 25 C with maturity
-  recorded per lot would narrow Ea most; more cold storage would not.
+- **The cold arm helps only if it takes off.** At true Ea 75, moving the cold arm of new split lots from 15 to
+  17.5 C cuts the SD from 7.2 to 2.8 (same maturity). At Ea 90 neither 15 nor 17.5 C takes off at f0 0.24 (both
+  7.8, the gain coming from the 20 and 25 C arms); only riper lots (f0 0.35) at 17.5 C bring it to 4.5. So at high Ea
+  the gain depends on fruit being riper as well as on temperature. Adding 15 C time (to day 40 or 60), a 12 C arm or
+  a second 15 C lot at the A3 maturity changes the local SD by nothing at Ea >= 85, because those series stay below
+  the threshold; a second 20 C lot does help a little at every Ea (10.0 to 9.3 at Ea 90).
+- **One clock per lot keeps most of the temperature contrast at moderate Ea.** At Ea 59-75 a lot-level clock recovers
+  77-98 % of the precision that per-series clocks lose; at Ea 90 on the real design only about 25 % (11.0 vs 11.3
+  and 10.0), and about 30 % for split lots at 15/20/25 C. The lot clock cannot absorb a timing error specific to one
+  temperature inside a lot (the struct scenario), so it is a sensitivity analysis, not a replacement; its recovery
+  study is queued (deviations log 12-13).
+- Design statement for the paper, with these caveats: new lots split across about 17.5, 20 and 25 C would narrow Ea
+  most at moderate Ea; at Ea near 90 they help only if the lots are riper than the A3 lot. The model here estimates a
+  free f0 per lot; measured maturity per lot was not modelled.
 
 ## 9. Refinements: done, running, planned
 

@@ -159,7 +159,10 @@ def unpack(x, series, spec):
 def warped_t(p, s):
     """Observation times on the series' own clock, max(t * exp(lt) + sh, 0); unchanged when the series has no lt
     or sh entry."""
-    lt = p.get(f"lt:{s['id']}", p.get(f"lt:lot:{s['f0_group']}", 0.0)); sh = p.get(f"sh:{s['id']}", 0.0)
+    lt = p.get(f"lt:{s['id']}")
+    if lt is None:
+        lt = p.get(f"lt:lot:{s.get('f0_group')}", 0.0)
+    sh = p.get(f"sh:{s['id']}", 0.0)
     t = s["t"] if lt == 0.0 else s["t"] * np.exp(lt)
     return t if sh == 0.0 else np.clip(t + sh, 0.0, None)
 
@@ -595,6 +598,8 @@ def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, se
     are still optimised jointly with the random effects; the minimiser reported is the joint-MAP one)."""
     pname = {"ea": "ea", "log_theta": "theta", "log_kclim": "kclim"}[name]
     sp0 = Spec(**{**spec.__dict__, "drop_prior": tuple(set(spec.drop_prior) | {pname})})
+    if laplace_re and spec.time_re_sd is not None and spec.time_re_level == "lot":
+        raise NotImplementedError("laplace_re needs per-series random-effect blocks; not available with a lot clock")
     if res_free is None:
         res_free = fit(series, sp0, n_starts=n_starts, seed=seed)
     corr = (lambda q: re_logdet(q, series, sp0)) if laplace_re else (lambda q: 0.0)
@@ -649,7 +654,11 @@ def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED
     pars = [None] * g.size
     i0 = int(np.argmin(np.abs(g - xhat)))
 
+    lot_clock = spec.time_re_sd is not None and spec.time_re_level == "lot"
+
     def corr(q):
+        if lot_clock:
+            return np.nan
         try:
             return re_logdet(q, series, sp0)
         except RuntimeError:
@@ -681,7 +690,9 @@ def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED
     dev_l = tot - np.nanmin(tot) if np.isfinite(tot).any() else np.full(g.size, np.nan)
     out = {"grid": g.tolist(), "dev_joint": dev_j.tolist(), "dev_laplace": dev_l.tolist(), "xhat": xhat,
            "objective": obj.tolist(), "correction": cor.tolist(), "free_objective": float(res_free["objective"])}
-    if aghq_below is not None:
+    if lot_clock:
+        out["laplace_unavailable"] = "lot-level clock: per-series Laplace blocks do not apply"
+    if aghq_below is not None and not lot_clock:
         ml = np.full(g.size, np.nan); mq = np.full(g.size, np.nan)
         for i in np.flatnonzero(np.isfinite(dev_j) & (dev_j < aghq_below)):
             q = pars[i]

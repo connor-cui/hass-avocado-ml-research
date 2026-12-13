@@ -94,7 +94,8 @@ def scenario_metrics(rs):
         top = max(cs, key=lambda k: abs(cs[k]) if cs[k] is not None else -1); d["err_driver"] = top
         d["err_driver_corr"] = cs[top]
     # random-effect recovery
-    if all(r.get("lt_hat") for r in rs) and rs[0]["s"] > 0 and all("pert" in r for r in rs):
+    lot_keys = any(k.startswith("lot:") for r in rs for k in (r.get("lt_hat") or {}))
+    if all(r.get("lt_hat") for r in rs) and rs[0]["s"] > 0 and all("pert" in r for r in rs) and not lot_keys:
         a = np.array([r["pert"][k] for r in rs for k in r["lt_hat"]]); b = np.array([v for r in rs for v in r["lt_hat"].values()])
         d["lt_vs_pert_corr"] = fnum(np.corrcoef(a, b)[0, 1]); d["lt_vs_pert_slope"] = fnum(np.polyfit(a, b, 1)[0])
         d["lt_hat_sd"] = fnum(np.std(b, ddof=1))

@@ -43,7 +43,7 @@ MODELS.update({"re30": (0.3, None, None), "mf05": (None, 0.5, None), "both": (0.
                "sh20": (None, None, 2.0), "lsh": (0.3, None, 2.0), "lot30": (0.3, None, None)})
 # clock level per model (12-13): "lot30" shares one log time-scale per f0 group (sensitivity option only)
 LEVEL = {"lot30": "lot"}
-SEEDS = {"scale": 20261212, "shift": 20261213, "f0lot": 20261214}
+SEEDS = {"scale": 20261212, "shift": 20261213, "f0lot": 20261214, "lotscale": 20261215}
 
 # scenario = (kind, s, truth Ea, model)
 BATCHES = {
@@ -60,7 +60,8 @@ BATCHES = {
     "lag": [(k, s, 59.0, m) for k, s in (("shift", 1.0), ("scale", 0.1)) for m in ("sh20", "lsh")],
     "lag2": [(k, s, 59.0, m) for k, s in (("f0lot", 0.3), ("scale", 0.0)) for m in ("sh20", "lsh")],
     # lot-clock sensitivity study (rule logged in docs/momotaro_deviations_log.md, 12-13 lot-clock row, before it ran)
-    "lotclk": [(k, s, 59.0, "lot30") for k, s in (("scale", 0.1), ("shift", 1.0), ("f0lot", 0.3), ("scale", 0.0))],
+    "lotclk": [(k, s, 59.0, "lot30") for k, s in (("scale", 0.1), ("shift", 1.0), ("f0lot", 0.3), ("scale", 0.0),
+                                                     ("lotscale", 0.1))],
 }
 N_REPS = {"core": 12, "mech": 12, "tau": 8, "range": 8, "struct": 8, "lag": 8, "lag2": 8, "lotclk": 8}
 
@@ -82,7 +83,7 @@ def simulate(ser0, params, kind, s_val, ea, rep):
     """Same draw order as eval_timing_noise.py: per series, one perturbation draw, then the noise vector."""
     key = [SEEDS[kind], int(round(s_val * 100)), rep] + ([] if ea == 59.0 else [int(ea)])
     rng = np.random.default_rng(key)
-    ser = copy.deepcopy(ser0); sig = np.exp(params["log_sigma"]); truth_pert = {}
+    ser = copy.deepcopy(ser0); sig = np.exp(params["log_sigma"]); truth_pert = {}; lot_e = {}
     for s in ser:
         e = rng.normal(0, s_val) if s_val > 0 else 0.0
         truth_pert[s["id"]] = float(e)
@@ -91,6 +92,9 @@ def simulate(ser0, params, kind, s_val, ea, rep):
             tmp["t"] = s["t"] * np.exp(e)
         elif kind == "shift":
             tmp["t"] = np.clip(s["t"] + e, 0.0, None)
+        elif kind == "lotscale":  # one log time-scale per harvest lot (f0 group), shared by its series (12-13)
+            e = lot_e.setdefault(s["f0_group"], e); truth_pert[s["id"]] = float(e)
+            tmp["t"] = s["t"] * np.exp(e)
         elif kind == "f0lot":
             k = f"f0:{FT.f0_key(s, FT.Spec())}"; q[k] = q[k] + e
         y = FT.predict_series(q, tmp, FT.Spec())
@@ -178,7 +182,8 @@ def summarise():
             pe = np.array([r.get(f"peak_err_{T}", np.nan) for r in ok], float)
             d[f"peak_err_{T}_median_abs"] = float(np.nanmedian(np.abs(pe))) if np.isfinite(pe).any() else None
             d[f"peak_err_{T}_n_nan"] = int(np.sum(~np.isfinite(pe)))
-        if ok[0]["kind"] == "scale" and MODELS[ok[0]["model"]][0] is not None and ok[0]["s"] > 0:
+        if (ok[0]["kind"] == "scale" and MODELS[ok[0]["model"]][0] is not None and ok[0]["s"] > 0
+                and LEVEL.get(ok[0]["model"], "series") == "series"):
             a = np.array([v for r in ok for v in r["pert"].values()]); b = np.array([r["lt_hat"][k_] for r in ok for k_ in r["pert"]])
             d["lt_corr"] = float(np.corrcoef(a, b)[0, 1]); d["lt_shrink_slope"] = float(np.polyfit(a, b, 1)[0])
             a15 = np.array([r["pert"]["A3-F2-15C"] for r in ok]); b15 = np.array([r["lt_hat"]["A3-F2-15C"] for r in ok])
@@ -205,6 +210,9 @@ if __name__ == "__main__":
     ser0 = D.load_development()
     for s in ser0: s["y"] = None; s["z"] = None
     done = {(r["scenario"], r["rep"]) for r in load_rows() if "ea" in r}
+    if batch.startswith("lotref:"):  # the chosen model on the lot-clock cells it lacks (12-13 lot-clock rule)
+        m = batch.split(":", 1)[1]; assert m in MODELS, m
+        BATCHES[batch] = [("lotscale", 0.1, 59.0, m), ("scale", 0.0, 59.0, m)]; N_REPS[batch] = 8
     jobs = [(ser0, sc, rep) for rep in range(N_REPS[batch]) for sc in BATCHES[batch] if (sid(sc), rep) not in done]
     print("jobs to run", len(jobs), flush=True)
     # rows are saved as each job finishes (12-13; ex.map held finished rows until earlier jobs ended)
