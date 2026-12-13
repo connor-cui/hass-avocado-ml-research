@@ -17,7 +17,7 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
 | 1. Inventory (metadata only) | **CLOSED 2026-12-13** after four independent checks (last: research-grade, no blocking items). 2,244 identified, 1,872 unique, 528 routed; 547 candidates design-screened; 65 records / 71 series; 29 primary / 25 strict clusters; 37 cultivar-unverified held apart; files hashed at 691a967 | `docs/micro-tom_inventory.md` (v4), `data/micro-tom_inventory.csv` and companions; hashes in `docs/micro-tom_protocol_hashes.md` |
-| 2. Protocol | **DRAFTING** v0.5 (af64cca; section 14 check round 1 resolved; round 2 running): the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). | `docs/micro-tom_protocol_DRAFT.md` |
+| 2. Protocol | **DRAFTING** v0.6 (5226eda; section 14 satisfied; two pre-freeze reviews running): the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). | `docs/micro-tom_protocol_DRAFT.md` |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
 
@@ -41,7 +41,7 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13).** Phase 1 is CLOSED. Phase 2: inclusion check round 1 done and resolved by rewording (draft v0.5, af64cca; see results/protocol/inclusion_check_differences.md). Round 2 (fresh subagent on v0.5, output inclusion_list_independent_r2.csv) RUNNING; if this session died, rerun it. Then compare row by row with inclusion_list_main.csv, then stop at the Phase 3 freeze.
+**Exact resume point (2026-12-13).** Phase 1 is CLOSED. Phase 2: the section 14 inclusion check is satisfied (round 2 matches row for row; draft v0.6, b596943; chilling source added, 5226eda). RUNNING: two independent pre-freeze reviews of draft v0.6 (methods/statistics; cold read). If this session died, rerun them, then fix by rewording only. Then draft the test list and stop at the Phase 3 freeze for the student's yes (the hypothesis sentence is still owed).
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
 
