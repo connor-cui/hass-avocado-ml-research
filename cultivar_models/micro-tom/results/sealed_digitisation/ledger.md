@@ -53,6 +53,8 @@ never read the sealed folder. No values appear here.
 | C301a | B | passB.py | — | b973d3024372b2ce59d0213639bbc8e18a997199293b029fefab0331ea3e928e | | | | 2026-12-13 |
 | C301b | B | passB.csv | 4 | ceda542d5b7e42e9930b8a9cef2188d0080c012ad32e436e132a84cf132c8e50 | pmol kg-1 s-1, x0.088092 | none | 1 partly covered | 2026-12-13 |
 | C301b | B | passB.py | — | 0d47bf1a9696b02c9902415b6bfffe8bd52eb2e422ca3966aee4fbdfbb285787 | | | | 2026-12-13 |
+| C301a | compare | final.csv | 3 | c8999798d3dbf7e09f4db290bebddebd0c52a4c19f61126936b4c1c5315c11d8 | | 3/3 matched on stage (1 pass A hidden row dropped by rule; pass B blank row skipped), 0 disputed, max abs dz 0.1667; label none | | 2026-12-13 |
+| C301b | compare | final.csv | 4 | c4e2e17cf564094ceb736e9ee32a4e0ca617f5cee01ba36615c5c5aae95bcced | | 4/4 matched on stage, 0 disputed, max abs dz 0.0181; label none | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -69,3 +71,4 @@ Notes:
 - C301a/b: the digitiser applied the withdrawn units rule v1 and flagged them units-unresolved. Under rule v2 (deviations log, 12-13) a per-mass unit read from the axis label resolves them, unless a unit doubt is recorded. These series are secondary and descriptive only.
 - Units rule v2, test (c), sealed yes/no check (2026-12-13; text columns only): every primary test series (C017, C022, C132a, C132b, C300, C153) has a per-mass rate unit and no recorded unit doubt. All are resolved, fresh weight, c = 0.1. In C300 the axis prints the gas as "C2H2" where the Methods say C2H4, but the rate unit (uL kg-1 h-1) agrees in both. Both passes call it a typo. This is a gas-name typo, not a unit conflict, so test (b) is not triggered.
 - C301a: pass A placed the fully hidden stage-M control marker at the centre of the covering marker (flagged hidden = yes). Pass B left it blank. The spec says to leave fully hidden markers blank and never invent points, so the comparator drops pass A rows flagged hidden = yes (rule-based adapter, applied before comparison).
+- C301a/b comparisons used `_std` copies, with the curve labels harmonised to "control" (text only) and the C301a pass A hidden row dropped. The hashes in agreement.json are for the `_std` files. Secondary and descriptive only.
