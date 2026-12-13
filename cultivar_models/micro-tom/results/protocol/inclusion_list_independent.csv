@@ -1,0 +1,72 @@
+series_id,cluster_primary,cluster_strict,class,role,rule,ambiguity
+C008,P01,S01,unverified design,counts nowhere,s2 (unverified design),"Domain label unverified design although series_temp 20 C; also partly exposed (irrelevant: counts nowhere, P01 has no eligible series)."
+C009,P02,S02,unverified design,counts nowhere,s2 (unverified design),
+C017,P03,S03,primary,test primary,s2; s3; s4; s5,"n_points '~8 (unv.)'; qualifying needs >=4 points, confirmed only in Phase 4 (s5). Strict cultivar (s1): seed source n.s. -> drops."
+C018a,P04,S02,primary unstated temperature,"development scoring fold (fit at 22 C, grid sensitivity; scored)",s3; s11.4; s4; s5,"Partly exposed primary-class series -> exposes P04. s3 table gives unstated-temperature series 'development fit at 22 C' and does not say 'scoring'; took them as scored inside the fold (s6 weight 1, s5 fold rule is cluster level)."
+C018b,P04,S02,excluded X2,excluded,s2 X2,
+C020,P04,S02,primary,development scoring fold (fit and scored),s2; s3; s4; s5,4 points incl. an 8 d point for a subset of fruit only (unv.); mock label (weight 0.5).
+C022,P03,S03,primary,test primary,s2; s3; s4; s5,"Methods 25+/-1 C but legend 'room temperature' (temp_stated yes): took Methods as the stated temperature -> primary; as unstated it would be test under s11.4 instead (same cluster, G unchanged)."
+C027,P05,S02,excluded X2,excluded,s2 X2,
+C029,P06,S04,unverified design,counts nowhere,s2 (unverified design),
+C035,P05,S02,stage axis,development descriptive only,s3 (stage axis; axis-type check); s4; s5,"Stage axis (s3 axis check). s3 table: 'secondary and descriptive only' -> not fitted; s5 says a development cluster with only secondary series 'enters the fit', which would conflict for a stage-axis-only development cluster (none exists here)."
+C038,P06,S04,excluded X2,excluded,s2 X2,
+C040,P04,S02,excluded X2,excluded,s2 X2,
+C042,P04,S02,excluded X2,excluded,s2 X2,
+C054,P03,S03,unverified design,counts nowhere,s2 (unverified design),Unverified design inside test cluster P03: counts nowhere and does not change P03's status.
+C057,P04,S02,excluded X2,excluded,s2 X2,
+C063,P07,S05,unverified design,counts nowhere,s2 (unverified design),
+C064a,P05,S02,primary,development scoring fold (fit and scored),s2; s3; s4; s5,Seen; mock label. Exposes P05.
+C064b,P05,S02,primary,development scoring fold (fit and scored),s2; s3; s4; s5,'figure viewed' read as seen.
+C077,P04,S02,excluded X2,excluded,s2 X2,
+C085,P04,S02,excluded X2,excluded,s2 X2,
+C091,P04,S02,excluded X2,excluded,s2 X2,
+C094,P08,S02,excluded X2,excluded,s2 X2,
+C106a,P09,S05,primary,development scoring fold (fit and scored),s2; s3; s4; s5,Seen; exposes P09. Only stated-temperature non-mock development series.
+C106b,P09,S05,excluded X4,excluded,s2 X4,
+C111,P04,S02,primary unstated temperature,"development scoring fold (fit at 22 C, grid sensitivity; scored)",s3; s11.4; s4; s5,"Control is 'water spray (plants)': s2.3/s6 name mock-, water- or buffer-INJECTED controls; a spray control is neither 'untreated' nor 'injected'. Took it as an eligible mock-type control (label mock is arguable). Role unchanged (P04 is development). Scored-in-fold reading as for C018a."
+C114,P10,S06,breaker or immature-green start,"secondary test list (descriptive, never in G) [any-series rule: cluster -> development fit-only]",s3; s4; s5,"Breaker start, partly exposed. s4 series rule: a cluster is exposed only through a PRIMARY-class series, so P10 (breaker-only) is UNEXPOSED and, by s5 split rule, goes to the secondary test list. Under the any-series rule it is exposed -> development fit-only. s3 reasons and the s5 expected split put C114 in development: the written rules conflict."
+C115,P11,S07,excluded X2,excluded,s2 X2,
+C116,P12,S08,unverified design,counts nowhere,s2 (unverified design),
+C117,P04,S02,primary unstated temperature,"development scoring fold (fit at 22 C, grid sensitivity; scored)",s3; s11.4; s4; s5,"33 DPA called 'early MG' by the paper: s3 uses the paper's own MG definition -> MG start (contrast C138, 32 DPA called immature green). Mock label applies."
+C120,P04,S02,excluded X2,excluded,s2 X2,
+C131,P13,S09,excluded X4,excluded,s2 X4,Breaker start AND 2.5->20 C step: X4 decides (exclusion precedes class).
+C132a,P13,S09,primary,test primary [any-series rule: cluster -> development scoring fold],s2; s3; s4; s5,Point count unv. (Phase 4). Seed 'TGRC' without accession number: strict cultivar (s1) names TGRC LA3911; took 'TGRC' as meeting it.
+C132b,P13,S09,12.5 C arm,secondary extrapolation (s11.7) [any-series rule: cluster -> development scoring fold],s3; s11.7; s4; s5,"Partly exposed 12.5 C arm. Does not expose P13 under the series rule (not primary class) but does under the any-series rule; whether P13 then moves to development (4 folds, s8 'fewer than 4' no-tuning clause) or only leaves the test is not stated."
+C132c,P13,S09,excluded X4,excluded,s2 X4,
+C133,P14,S10,excluded X2,excluded,s2 X2,
+C138,P04,S02,breaker or immature-green start,development fit-only (own f0; not scored),s3; s4; s5,"Immature-green start (32 DPA, paper's own words). s3 table: development 'fit (own f0)', no scoring; took as fit-only within a scoring fold (s3 table Use column; s5 fold rule does not itself say series-level)."
+C141,P15,S11,excluded X2,excluded,s2 X2,
+C142,P04,S02,excluded X2,excluded,s2 X2,
+C150,P16,S12,unverified design,counts nowhere,s2 (unverified design),
+C151,P09,S05,excluded X2,excluded,s2 X2,
+C153,P17,S13,primary unstated temperature,test under the temperature-grid rule (s11.4),s3; s11.4; s4; s5,"Cultivar via the s1 background rule (s5 text, not an inventory column); seed n.s. -> drops under strict cultivar. Temperature unstated -> test only under the s11.4 grid rule. Point count unv."
+C154,P04,S02,excluded X2,excluded,s2 X2,
+C156,P18,S14,excluded X2,excluded,s2 X2,
+C159,P19,S15,unverified design,counts nowhere,s2 (unverified design),
+C162,P20,S16,unverified design,counts nowhere,s2 (unverified design),
+C176,P15,S11,excluded X2,excluded,s2 X2,
+C177,P21,S17,excluded X2,excluded,s2 X2,
+C179,P22,S18,excluded X2,excluded,s2 X2,
+C185,P23,S19,excluded X2,excluded,s2 X2,
+C201,P24,S20,unverified design,counts nowhere,s2 (unverified design),Unverified design; its noted 4 C step would make it X4 if confirmed.
+C217,P25,S21,excluded X2,excluded,s2 X2,
+C224,P13,S09,unverified design,counts nowhere,s2 (unverified design),
+C225,P13,S09,unverified design,counts nowhere,s2 (unverified design),
+C231,P13,S09,excluded X4,excluded,s2 X4,0 C then 20 C: X4; non-chilled control is a single time point.
+C267,P10,S06,duplicate,follows duplicate (C114),s2 X5,Preprint of C114 (duplicates file): follows C114 wherever C114 goes.
+C278,P04,S02,unverified design,counts nowhere,s2 (unverified design),Unverified design (abstract only) in P04.
+C283,P16,S12,excluded X2,excluded,s2 X2,
+C289,P26,S22,unverified design,counts nowhere,s2 (unverified design),
+C293,P15,S11,unverified design,counts nowhere,s2 (unverified design),
+C298,P05,S02,unverified design,counts nowhere,s2 (unverified design),
+C299,P04,S02,excluded X2,excluded,s2 X2,
+C300,P27,S23,primary,test primary,s2; s3; s4; s5,"Strict cultivar (s1): seed source n.s. -> drops, so Akdeniz leaves the test under the strict cultivar set."
+C301a,P28,S24,stage axis,"secondary test list (descriptive, never in G)",s3 (stage axis; axis-type check); s4; s5,Stage axis; unexposed secondary-only cluster -> secondary test list. Screener-strict (s4) exposes Meijo; exposure of a secondary-only cluster is then undefined under the series rule.
+C301b,P28,S24,stage axis,"secondary test list (descriptive, never in G)",s3 (stage axis; axis-type check); s4; s5,Both breaker start and stage axis; either way secondary.
+C302,P09,S05,unverified design,counts nowhere,s2 (unverified design),
+C316,P03,S03,excluded X2,excluded,s2 X2,On-vine (X2). Screener contact in s4 text (not recorded in inventory prior_exposure) -> exposes P03 only under screener-strict.
+C324,P04,S02,excluded X2,excluded,s2 X2,
+C350,P29,S25,unverified design,counts nowhere,s2 (unverified design),
+C390,P05,S02,duplicate,follows duplicate (C035),s2 X5,Thesis of C035 (s2 X5 example): follows C035.
+C391,P05,S02,unverified design,counts nowhere,s2 (unverified design),
+C442,P04,S02,breaker or immature-green start,development fit-only (own f0; not scored),s3; s4; s5,"Breaker start; 21 +/-2 C read as constant 20-26 C. Design taken from an abstract only (fulltext_seen 'no'; units, days, points unv.) yet not labelled 'unverified design'; under s15 C13 ('do not class from abstracts') it could count nowhere. Kept as labelled because s2 defines unverified design by the domain label."

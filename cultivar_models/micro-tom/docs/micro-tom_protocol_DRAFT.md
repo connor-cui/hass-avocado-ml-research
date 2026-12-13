@@ -1,6 +1,6 @@
 # Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-11, v0.4 (Phase 1 counts filled 2026-12-12; unverified-design rule added 2026-12-13). It binds nothing until the student approves it together with the test list
+AI-drafted (Claude), 2026-12-11, v0.5 (Phase 1 counts filled 2026-12-12; unverified-design rule and section 14 rewording 2026-12-13). It binds nothing until the student approves it together with the test list
 (Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
 `docs/micro-tom_protocol_hashes.md`. Written **before any Micro-Tom ethylene value is digitised or viewed** in this
 arm. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
@@ -24,6 +24,12 @@ freeze. Counts that depend on the Phase 1 close are marked [P1].
   rows unless the wild type is named explicitly.
 - **Stricter sensitivity:** in addition, the seed source is stated as a stock-centre accession (TGRC LA3911,
   NBRP-Tomato TOMJPF00001) or as a named lab line traced to one. Series with no stated seed source drop out.
+  - "TGRC" with no accession number is read as LA3911 (C). TGRC distributes Micro-Tom under LA3911, and the paper
+    names the line Micro-Tom.
+  - Consequence at Phase 1 close: most series state no seed source. Under this definition only UC Davis (P13,
+    TGRC) is left in the test, and only Tsukuba (P09, NBRP) among the development scoring folds. That fails the
+    go/no-go of section 5, so this sensitivity is reported as counts only, with no estimate. The main verdict
+    states that most series rest on the paper's own naming of Micro-Tom.
 - Lines that carry an introgression, a transgene, a mutation or a gene edit, including Micro-Tom near-isogenic lines
   (for example MT-Rg1), are not wild type and are excluded.
 - **Unverified cultivar:** a record whose cultivar could not be confirmed (`data/micro-tom_cultivar_unverified.csv`)
@@ -37,8 +43,9 @@ A series is one ethylene production time course on one fruit lot under one condi
 1. Micro-Tom under section 1.
 2. Detached fruit.
 3. Wild type and untreated, or an eligible control: an untreated air control, the 21 % O2 arm of a
-   controlled-atmosphere experiment, or the untreated arm of a 1-MCP experiment. Mock-, water- or buffer-injected
-   controls are eligible but quality-labelled (section 6).
+   controlled-atmosphere experiment, or the untreated arm of a 1-MCP experiment. Mock controls are eligible but
+   quality-labelled (section 6): fruit or plants injected, sprayed, dipped or infiltrated with water, buffer or
+   solvent only.
 4. A measured ethylene production rate (not internal concentration, not cumulative release) on one time axis in days
    or hours after harvest or treatment.
 5. At least 2 points. Series with 2-3 points are kept and labelled `sparse` (memory rule: sparse series are kept
@@ -53,13 +60,22 @@ A series is one ethylene production time course on one fruit lot under one condi
 - X5 the same measurements published twice: the first full publication is kept and the duplicate follows it
   (for example, the thesis C390 follows C035; the preprint C267 follows C114).
 
-**Unverified design (C).** Some inventory rows (domain "unverified design", 19 at Phase 1 close) could not be checked
-against the rules above from metadata, usually because the full text was closed.
+**Unverified design (C).** A series is "unverified design" if its eligibility facts (items 2-4 and X1-X4) were not
+read from the paper's own Methods or captions. In the inventory, that means domain "unverified design" (19 rows at
+Phase 1 close) or `fulltext_seen` not "yes", which adds C442: its design comes from an abstract only. Usually the
+full text was closed.
 - They count nowhere: not in development, not in test, not in G, and they do not make a cluster qualifying.
 - One can enter later only if a metadata-only screener (Methods and captions, never values) confirms its design,
   and a dated, hashed addendum records the result before any of its values are viewed. Its role then follows the
   split rule of section 5. A test entry also needs section 11.8.
-- Reason: as for unverified cultivars (section 1). A row whose design is unknown cannot be classed by rule, and
+- **Conflicting sources within a paper (C).** Where Methods and a figure legend disagree on a design fact, Methods
+  governs, and the conflict is logged (for example C022: 25 +- 1 C in Methods, "room temperature" in a legend).
+  Reason: Methods is where a paper specifies its conditions; legends abbreviate.
+- **Design facts found in Phase 4.** If a digitiser finds that a series fails item 4 or X3 (for example the rate is
+  internal concentration, or the fruit were sealed throughout), the series is excluded as a design fact, as for
+  the 4-point rule of section 5. It is logged, and G shrinks if a test cluster stops qualifying. Unresolved units
+  or basis only add the `units-unresolved` label (section 6).
+- Reason for the unverified-design rule: as for unverified cultivars (section 1). A row whose design is unknown cannot be classed by rule, and
   classing it by guess would let a later look at the paper decide its role.
 
 ## 3. Domain classes of series (claim page section 3)
@@ -67,9 +83,9 @@ against the rules above from metadata, usually because the full text was closed.
 | Class | Definition | Use |
 |---|---|---|
 | **Primary** | eligible, MG start (the paper's own MG definition), days or hours axis, constant stated storage temperature 20-26 C | development fit and scoring; test primary |
-| **Primary, unstated temperature** | as primary, but temperature unstated or "room temperature" | development fit at the grid's centre (22 C) with the grid as a sensitivity; test primary **under the temperature-grid rule** (section 11.4) |
-| **Breaker or immature-green start (C)** | as primary but the start stage is breaker, or immature green (for example 32 DPA) | development fit (own f0); in test, secondary and descriptive |
-| **Stage axis (C)** | the x-axis is ripening stages, not time | secondary and descriptive only, unless the axis-type check (below) finds a time axis |
+| **Primary, unstated temperature** | as primary, but temperature unstated or "room temperature" | development fit at the grid's centre (22 C), and scored in its development fold by the section 11.4 grid rule, as in the test; test primary **under the temperature-grid rule** (section 11.4) |
+| **Breaker or immature-green start (C)** | as primary but the start stage is breaker, or immature green (for example 32 DPA) | development fit only, with its own f0, never scored; in test, secondary and descriptive |
+| **Stage axis (C)** | the x-axis is ripening stages, not time | never fit and never scored; secondary and descriptive only, unless the axis-type check (below) finds a time axis |
 | **12.5 C arm (UC Davis C132b)** | partly exposed (claim page section 7) | secondary extrapolation check (section 11.7) |
 
 **Axis-type check (done 2026-12-11, metadata-only subagent, label text only).**
@@ -80,8 +96,8 @@ against the rules above from metadata, usually because the full text was closed.
 **Reasons for the two (C) rules.**
 - *Breaker and immature-green starts.* The cold-start forecast takes f0 from the development series of the same
   start stage. Under the Ailsa Craig rule (`evaluate_ac.gap_groups`), a stage group is used only with at least 3
-  training series from at least 2 labs. Development has two breaker series (C442, Toulouse cluster; C114, Valencia)
-  and one immature-green series (C138, Toulouse cluster). So a breaker-start test series would be forecast with the all-series f0, which is
+  training series from at least 2 labs. Development has one breaker series (C114, Valencia) and one immature-green
+  series (C138, Toulouse cluster); a second breaker series, C442, is unverified design (section 2). So a breaker-start test series would be forecast with the all-series f0, which is
   mis-specified by construction for both the model and the comparator. Scoring it would test the fallback, not the
   model.
 - *Stage axes.* The model forecasts rate against time. Mapping stages to days needs a stage-duration model, which
@@ -91,12 +107,15 @@ against the rules above from metadata, usually because the full text was closed.
 
 ## 4. Prior exposure and screener contact
 
-- **Exposure reading (C): the series rule is primary.** A cluster is exposed for the test if one of its own
-  primary-class series was seen or partly exposed. Reason: the approved claim page (section 7) already applies this
+- **Exposure reading (C): the series rule is primary.** A cluster is exposed for a test role if a series that would
+  fill that role was seen or partly exposed. For the primary test, those are its own primary-class series. For the
+  secondary test list, they are its own secondary-class series. "Seen" includes "figure viewed". Reason: the approved claim page (section 7) already applies this
   logic to UC Davis. Knowledge that cannot tell the compared models apart, such as "a peak occurred at 20 C", is not
   a known test outcome, while the partly exposed 12.5 C arm is a different series in a different class.
 - **Any-series rule: a named sensitivity of the test list.** A cluster is exposed if any Micro-Tom series of it was
-  seen or partly exposed. The result is reported under both lists. The verdict wording follows the claim page row
+  seen or partly exposed. The result is reported under both lists. A cluster this rule removes from the test is
+  dropped from the test only. It is not added to development, so the development fit, the folds and the
+  "fewer than 4 folds, no tuning" rule are the same under both readings. The verdict wording follows the claim page row
   for the G each list gives, and both rows are shown.
 - **Screener contact (C).** Exposure is defined by what the session that makes model choices (the main session) knows,
   or what any file it can read holds.
@@ -106,8 +125,10 @@ against the rules above from metadata, usually because the full text was closed.
   - Reason: the main session's knowledge is what could steer model choices. The subagent text was not seen by the
     main session, and C316 is not a test series.
   - Named sensitivity **screener-strict:** every cluster with any recorded screener contact is treated as exposed.
-    This affects Northwest A&F (C316; test) and Meijo (C301; secondary, so no test count changes). It is reported
-    beside the primary result.
+    The contacts are those recorded in the exposure audit (`data/micro-tom_exposure_audit.md`): Northwest A&F
+    (C316, batch 7 screener) and Meijo (C301, pre-freeze checks). Applied on top of the series rule, it removes
+    Northwest A&F from the test and Meijo from the secondary list. Like the any-series rule, it removes clusters
+    from the test only. It is reported beside the primary result.
 - Seen series (four-source check) may be used for development, never as primary tests. Earlier digitisations
   may serve as one of the two digitisation passes, labelled as such, never alone.
 
@@ -127,13 +148,15 @@ against the rules above from metadata, usually because the full text was closed.
     list** (descriptive, never in G). It does not go to development, so a possible future test lab is not spent.
 - **Scoring folds (C):** a development cluster is a leave-one-lab-out scoring fold, and counts towards "fewer than 4
   development clusters" and the 75 % rule, only if it has a primary-class series. A development cluster with only
-  secondary-class series enters the fit, but is not scored as a fold. Reason: its held-out forecast would use the
+  secondary-class series is not a fold: its breaker or immature-green series enter the fit, and its stage-axis
+  series are descriptive only (section 3). Reason: its held-out forecast would use the
   all-series f0 fallback (section 3).
 - **Expected split under this rule (Phase 1 inventory v4, 29 primary clusters; the final list comes in Phase 3):**
-  - Development scoring folds: Toulouse cluster P04 (C020 mock at 26 C; C018a, C111, C117 unstated temperature;
-    C138 and C442 fit only), USP P05 (C064a, C064b mock at 22 C; C035 stage axis, secondary), Tsukuba P09 (C106a,
+  - Development scoring folds: Toulouse cluster P04 (C020 mock at 26 C; C018a, C117 and C111 (water-spray mock)
+    unstated temperature, scored by the grid rule; C138 fit only; C442 unverified design), USP P05 (C064a, C064b mock at 22 C; C035 stage axis, secondary), Tsukuba P09 (C106a,
     20 C).
-  - Development, fit only: Valencia P10 (C114, breaker start, unstated temperature, partly exposed).
+  - Development, fit only: Valencia P10 (C114, breaker start, unstated temperature). C114 was partly exposed, so P10
+    is exposed for the secondary list (section 4) and goes to development by the split rule.
   - Test, primary: Northwest A&F P03, UC Davis P13 (20 C arm), Akdeniz P27, and Volcani P17. Volcani's temperature
     is unstated, so it enters under section 11.4. Its wild type is Micro-Tom under the background rule of section 1:
     Methods says the RNAi lines were "generated in a Micro-Tom background", and no seed source is stated, so it drops
@@ -154,7 +177,7 @@ against the rules above from metadata, usually because the full text was closed.
 
 | Label | Meaning | Primary weight | Sensitivity |
 |---|---|---|---|
-| `mock` | mock-, water- or buffer-injected control | 0.5 | set without mock series |
+| `mock` | mock control (section 2, item 3) | 0.5 | set without mock series |
 | `sparse` | 2-3 points | 0.5 (development fit only; never a qualifying series) | set without sparse series |
 | `T-unstated` | temperature unstated | 1 (grid rule) | set without them |
 | `dig-disagree` | the two digitisation passes still disagree beyond tolerance after the re-digitisation pass | 0.5 | set without them |
@@ -360,6 +383,10 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 | 8 | Published figure primary over author data | author data primary | checkable; avoids selective replies |
 | 9 | Scoring date 2027-06-01 (fallback to 2027-11-30) | a later date | leaves time for Phases 4-7 and for new labs to appear |
 | 11 | Wild type of a transgenic study taken as its stated Micro-Tom background | require the wild type to be named | the field's convention; the strict cultivar set drops such rows |
+| 14 | Exposure judged per role (primary or secondary series) | per cluster, primary series only | an exposed series cannot be a clean test of any kind |
+| 15 | Sensitivity readings remove clusters from the test only, never add them to development | move them to development | the development fit stays fixed across readings |
+| 16 | Methods governs over a legend; "TGRC" read as LA3911 | treat conflicts as unstated | Methods specifies conditions; TGRC's Micro-Tom accession |
+| 17 | Unstated-temperature development series scored by the grid rule | fit only | development then mirrors the test |
 | 13 | Unverified-design rows count nowhere until a dated addendum confirms the design | class them from abstracts | design facts must be checked, not guessed |
 | 12 | Development clusters with only secondary-class series are fit-only, not scoring folds | score them with the fallback f0 | the held-out forecast would test the fallback |
 | 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |

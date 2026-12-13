@@ -2,10 +2,10 @@ series_id,cluster_primary,class,role,note
 C008,P01,unverified design,counts nowhere (section 2),
 C009,P02,unverified design,counts nowhere (section 2),
 C017,P03,primary,test (primary),P03 unexposed under the series rule
-C018a,P04,"primary, unstated temperature",development (P04 fold; fit at 22 C),P04
+C018a,P04,"primary, unstated temperature",development (scoring fold P04; fit at 22 C; scored by the 11.4 grid rule),P04; v0.5
 C018b,P04,excluded,out: on-vine stage series,
 C020,P04,"primary (mock control, weight 0.5)",development (scoring fold P04),P04 partly exposed
-C022,P03,primary,test (primary),P03 unexposed
+C022,P03,primary,test (primary),P03; Methods 25 C governs over a legend (section 2); v0.5
 C027,P05,excluded,out: on-vine stage series,
 C029,P06,unverified design,counts nowhere (section 2),
 C035,P05,stage axis,"development cluster, secondary and descriptive only (not fit)",P05 exposed
@@ -23,18 +23,18 @@ C091,P04,excluded,out: on-vine stage series,
 C094,P08,excluded,out: on-vine stage series,
 C106a,P09,primary,development (scoring fold P09),P09 exposed (seen)
 C106b,P09,excluded,out: chilling or step temperature,
-C111,P04,"primary, unstated temperature",development (P04 fold; fit at 22 C),P04 (Pisa linked into P04)
-C114,P10,"breaker start, unstated temperature","development, fit only (P10 not a scoring fold)",P10 partly exposed
+C111,P04,"primary, unstated temperature (mock: water spray, weight 0.5)",development (scoring fold P04; fit at 22 C; scored by the 11.4 grid rule),P04 (Pisa linked into P04); v0.5
+C114,P10,"breaker start, unstated temperature","development, fit only (P10 exposed for the secondary list; not a scoring fold)",P10 partly exposed; v0.5
 C115,P11,excluded,out: on-vine stage series,
 C116,P12,unverified design,counts nowhere (section 2),
-C117,P04,"primary, unstated temperature",development (P04 fold; fit at 22 C),P04
+C117,P04,"primary, unstated temperature (mock, weight 0.5)",development (scoring fold P04; fit at 22 C; scored by the 11.4 grid rule),P04; v0.5
 C120,P04,excluded,out: on-vine stage series,
 C131,P13,excluded,out: chilling or step temperature,
 C132a,P13,primary,test (primary),P13 20 C arm; unexposed under the series rule only
 C132b,P13,12.5 C arm,secondary extrapolation check (11.7),P13; partly exposed
 C132c,P13,excluded,out: chilling or step temperature,
 C133,P14,excluded,out: on-vine stage series,
-C138,P04,immature-green start,"development (P04 fold; fit, own f0)",P04
+C138,P04,"immature-green start (mock, weight 0.5)","development (P04; fit only, own f0, not scored)",P04; v0.5
 C141,P15,excluded,out: on-vine stage series,
 C142,P04,excluded,out: on-vine stage series,
 C150,P16,unverified design,counts nowhere (section 2),
@@ -69,4 +69,4 @@ C324,P04,excluded,out: on-vine stage series,
 C350,P29,unverified design,counts nowhere (section 2),
 C390,P05,duplicate,follows C035 (X5),thesis
 C391,P05,unverified design,counts nowhere (section 2),
-C442,P04,breaker start,"development (P04 fold; fit, own f0)",P04
+C442,P04,unverified design,counts nowhere (section 2; design from abstract only),P04; v0.5
