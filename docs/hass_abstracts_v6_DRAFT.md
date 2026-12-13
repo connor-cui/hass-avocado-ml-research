@@ -15,11 +15,11 @@ edits and submits from their own ISHS account. Slots marked [PENDING] wait for r
 
 **Abstract:**
 
-Cold-chain digital twins reuse published ripening models outside their calibration, yet where such models stay valid
-is rarely mapped. We tested an ethylene-driven 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C,
+Cold-chain digital twins reuse published ripening models outside their calibration, rarely mapping where they stay
+valid. We tested an ethylene-driven 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C,
 unchanged on independent experiments from 1964 to 2025 under hash-locked rules, and asked why it fails where it does.
 Across temperature it transferred: on a 1964 series its log-ratio error in days to ripeness was 0.077, against 0.387
-for ignoring temperature, and overall it matched a Q10 = 2 rule and fitted Arrhenius rules. After cold storage it
+for ignoring temperature, and overall it matched Q10 = 2 and fitted Arrhenius rules. After cold storage it
 never beat assuming no storage effect, and its errors reversed with storage temperature (post hoc, 13 sources: observed
 against predicted log-ratio -1.00 against +0.15 at 0 to 2.5 °C, -0.95 against -1.59 at 8 to 12 °C). A linear
 stability analysis of the published equations accounts for this pattern. The climacteric switch speeds up with
@@ -28,8 +28,9 @@ ethylene loop's gain crosses one at 3.9 °C (90 % range over the published param
 below the calibration range. In a four-week store the model's internal ethylene falls tenfold below 2.7 °C and rises
 tenfold above 5.0 °C, whereas stored fruit show no ethylene loss. Measured skin permeance activation energies (0 to 16
 kJ mol-1) suggest the mismatch is physical rather than a fitting accident. To our knowledge, this is the first
-stability analysis of a calibrated fruit ethylene model. [PENDING: one sentence, history matching and/or the declared
-repair result, labelled development.] Cold-chain twins can use this model's temperature response, but need a storage
+stability analysis of a calibrated fruit ethylene model. Neither moving the threshold nor adding three declared
+storage-memory terms outside the loop improved cross-validated storage error (development: 0.63 against 0.64; empirical
+storage-age rules 0.41). Cold-chain twins can use this model's temperature response, but need a storage
 memory acting outside the ethylene loop before they predict shelf life after cold storage.
 
 ## E v6 (changes to E v4 only)
@@ -54,3 +55,4 @@ memory acting outside the ethylene loop before they predict shelf life after col
 | no ethylene loss in stored fruit | `research_notes/Hass storage ethylene threshold fixes/cold_storage_ethylene_physiology.md` |
 | skin permeance Ea 0-16 kJ/mol | `research_notes/Hass abstract novelty and repairs/threshold_novelty.md` |
 | first stability analysis (to our knowledge) | threshold_novelty.md (37 citing papers checked) |
+| repair sentence: 0.63 vs 0.64, empirical 0.41 | `model/hass_eval_full/results/repair_harness.json` (firm15: NESTED 0.627, M0 0.635, E-AGE-LOSO 0.414, FIT-LOSO 0.411); DIAGNOSIS.md section 12; declaration d397a1b |
