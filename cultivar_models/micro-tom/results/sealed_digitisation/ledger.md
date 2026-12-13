@@ -28,6 +28,8 @@ never read the sealed folder. No values appear here.
 | C017 | B | passB.csv | 8 (3 blank: fully hidden) | 30931510a712c69df509dcbf2e8348f499d11fe4054ef306cdc45a797cf08fdc | uL kg-1 h-1, x1 | none | 3 fully hidden (blank), 2 partly covered | 2026-12-13 |
 | C017 | B | passB.py | — | 976f31362aeb36deca93d3d4bd5e758fd51cb74692ea49feb460e9e99edd3e25 | | | | 2026-12-13 |
 | C017 | compare | final.csv | 5 | dbd1c95bed7c43c36e46ece7f6b2f095307e7145072d12c96aa7b9e77a1728ed | | 5/5 matched, 0 disputed, median abs dz 0.0027, max 0.0096; label none; same 3 days blank in both passes | | 2026-12-13 |
+| C300 | B | passB.csv | 5 (0 blank) | 6811210fff4e4b2a20d9bf0e74219d9730277bc92fb1ea60294c5cb1f7381999 | uL kg-1 h-1 FW, x1 | none | 0 | 2026-12-13 |
+| C300 | B | passB.py | — | b0edb040fcae6308b98c9f725c9690f76c850aa47339518018dcb1ece28e2c5a | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
