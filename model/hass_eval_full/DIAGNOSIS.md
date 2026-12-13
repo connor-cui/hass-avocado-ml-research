@@ -157,3 +157,29 @@ than 10-fold below 1.3 C (14 d), 2.7 C (28 d) or 3.1 C (42 d), and rises more th
 (28 d) or 4.7 C (42 d). For a four-week store the model is near-neutral only between 2.7 and 5.0 C, a 2.3 C window
 inside the 4-6 C commercial holding range Gwanpua et al. (2018) cite. Over parameter draws (independent marginals; no
 covariance published): P(T* > 5 C, i.e. above the calibration range) = 0.43, P(0 <= T* <= 12 C) = 0.67, P(T* < 0 C) = 0.26.
+
+## 12. Declared storage repairs, nested LOSO (13 Dec, `repair_harness.py` -> `results/repair_harness.json`)
+
+DEVELOPMENT evidence (all 98 contrasts from 13 sources already scored; post hoc candidate set; declaration
+`repair_candidates_DECLARED.json` committed in d397a1b before the run, sha256 9e9ea987...). Source-weighted contrast MAE,
+firmness milestone (peak-matched in brackets):
+
+| Model | LOSO MAE | vs M0 (wins/losses, sign-flip p) |
+|---|---|---|
+| M0 frozen | 0.635 (0.617) | - |
+| A enzyme priming | 0.704 (0.689) | 9W/4L, p 0.25 (worse on average) |
+| A+K + storage k_clim damping | 0.704 (0.689) | identical to A (m = 1 chosen everywhere) |
+| A+C + signed chilling dose | 0.627 (0.632) | 9W/4L, p 0.96 |
+| CTRL-EA Ea_diff refit | 0.700 (0.700) | 7W/4L, p 0.33 (worse on average) |
+| **NESTED (whole procedure)** | **0.627 (0.678)** | **-0.007, 9W/4L, p 0.96** |
+| BLIND / E-AGE-LOSO / FIT-LOSO | 0.729 / 0.414 / 0.411 | - |
+
+- **Verdict by the declared rule: no gain.** The nested procedure (which picks A+C in 13 of 13 folds) is not better
+  than the frozen mechanism (p 0.96), and every mechanistic variant trails the empirical rules by about 0.21-0.29
+  (NESTED vs E-AGE-LOSO 2W/11L, p 0.005). Re-tuning the threshold alone (Ea_diff, chosen 35 kJ/mol in sample, the
+  value that moves T* to 0 C) does not help out of sample either.
+- **Boundary:** A+C picks c = 2.0, the top of the declared grid, in every fold. A wider grid was not declared and is not
+  run here; any extension would be a new declared amendment and stays development evidence.
+- **Reading.** Simple storage-memory terms placed outside the loop, and moving the threshold, do not repair the
+  storage response on these data; the empirical storage-age rules remain far better. This supports reporting the
+  threshold as a validity limit of this model class rather than claiming a fix.

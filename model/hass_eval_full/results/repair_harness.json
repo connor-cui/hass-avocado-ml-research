@@ -1,0 +1,1309 @@
+{
+ "label": "DEVELOPMENT evidence only (all rows already scored); cross-validated; not a test.",
+ "declaration_sha256": "9e9ea9872b7fc048b63cb8e7cc6e317f6f8876fe7eed7b6174f83d35421d2036",
+ "n_sources": 13,
+ "firm15": {
+  "candidates": {
+   "M0": {
+    "in_sample_best": {
+     "theta": "{}",
+     "source_weighted_mae": 0.6347025373029941
+    },
+    "loso_source_weighted_mae": 0.6347025373029941,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{}",
+      "mae": 0.4590751831081207
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{}",
+      "mae": 0.7432657254073418
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{}",
+      "mae": 0.7525147356769079
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{}",
+      "mae": 0.177736145841916
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{}",
+      "mae": 0.9630586725355293
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{}",
+      "mae": 0.2039116717267324
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{}",
+      "mae": 0.5580956864162071
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{}",
+      "mae": 0.25832619613653107
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{}",
+      "mae": 0.19979686093897708
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{}",
+      "mae": 0.6524359955029322
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{}",
+      "mae": 1.5664779563166347
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{}",
+      "mae": 0.639868129032453
+     }
+    }
+   },
+   "A": {
+    "in_sample_best": {
+     "theta": "{\"a\": 0.0005}",
+     "source_weighted_mae": 0.6317228054283073
+    },
+    "loso_source_weighted_mae": 0.7041280696472765,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.43538337327548593
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"a\": 0.003}",
+      "mae": 1.2401921409022236
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.7395401036695712
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.14832860877129728
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.9524727259373706
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 1.0408519436965622
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.20542129584999336
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"a\": 0.003}",
+      "mae": 0.8071463671218444
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.25010036215773757
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"a\": 0.003}",
+      "mae": 0.5288859545343636
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.6356758266454672
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 1.5432210941523674
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.6264451087003122
+     }
+    }
+   },
+   "A+K": {
+    "in_sample_best": {
+     "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+     "source_weighted_mae": 0.6317228054283073
+    },
+    "loso_source_weighted_mae": 0.7041280696472765,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.43538337327548593
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"a\": 0.003, \"m\": 1.0}",
+      "mae": 1.2401921409022236
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.7395401036695712
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.14832860877129728
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.9524727259373706
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 1.0408519436965622
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.20542129584999336
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"a\": 0.003, \"m\": 1.0}",
+      "mae": 0.8071463671218444
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.25010036215773757
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"a\": 0.003, \"m\": 1.0}",
+      "mae": 0.5288859545343636
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.6356758266454672
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 1.5432210941523674
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.6264451087003122
+     }
+    }
+   },
+   "A+C": {
+    "in_sample_best": {
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "source_weighted_mae": 0.5648441406072385
+    },
+    "loso_source_weighted_mae": 0.6273342510275227,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.43538337327548593
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"a\": 0.003, \"c\": 2.0}",
+      "mae": 1.2401921409022236
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.6952953908356623
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.14832860877129728
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.848638574030899
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 1.0408519436965622
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.20542129584999336
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"a\": 0.001, \"c\": 2.0}",
+      "mae": 0.578262518116658
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.25010036215773757
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"a\": 0.003, \"c\": 2.0}",
+      "mae": 0.5850696565953439
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.5535182080673047
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 1.5432210941523674
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.031062096906258496
+     }
+    }
+   },
+   "CTRL-EA": {
+    "in_sample_best": {
+     "theta": "{\"Ea_diff\": 35000.0}",
+     "source_weighted_mae": 0.6164152029743877
+    },
+    "loso_source_weighted_mae": 0.699503487530085,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"Ea_diff\": 40000.0}",
+      "mae": 0.8483191722868668
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 1.245504254001675
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.6894314585347961
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.14883955249894654
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.8148839512141104
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"Ea_diff\": 19000.0}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.20302913509333542
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.8568140512819699
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.21564133312949818
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.5106726892473537
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.459401721398107
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 1.3845698638733508
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"Ea_diff\": 19000.0}",
+      "mae": 0.639868129032453
+     }
+    }
+   }
+  },
+  "nested_loso": {
+   "source_weighted_mae": 0.6273342510275227,
+   "by_source": {
+    "Arpaia1993_CAS77": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.43538337327548593
+    },
+    "CamposGutierrez2020_UNALM": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.003, \"c\": 2.0}",
+     "mae": 1.2401921409022236
+    },
+    "Chaplin1984_UNSW_PhD": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.6952953908356623
+    },
+    "Chirinos2022_coldAOX": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.14832860877129728
+    },
+    "Donadon2009_UNESP_thesis": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.848638574030899
+    },
+    "Fuentealba2016_heterogeneityStress": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 1.0408519436965622
+    },
+    "Lemmer2005_ripeprotocols": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.20542129584999336
+    },
+    "Lemmer2010_coldchainbreaks": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.001, \"c\": 2.0}",
+     "mae": 0.578262518116658
+    },
+    "MenaChacon2025_DMstorage": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.25010036215773757
+    },
+    "Quezada2005_UChile_CA": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.003, \"c\": 2.0}",
+     "mae": 0.5850696565953439
+    },
+    "Villanueva1990_LaSalle": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.5535182080673047
+    },
+    "Vuthapanich1995_WAC3_location": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 1.5432210941523674
+    },
+    "Woolf2003_LTconditioning": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.031062096906258496
+    }
+   }
+  },
+  "baselines_source_weighted_mae": {
+   "BLIND": 0.7287157161314612,
+   "E-AGE-LOSO": 0.4137235872999491,
+   "FIT-LOSO": 0.4105751388180111
+  },
+  "comparisons": {
+   "M0": {
+    "BLIND": {
+     "mean_diff": -0.09401317882846708,
+     "boot95": [
+      -0.2072402138109548,
+      0.03602163129826458
+     ],
+     "wins": 10,
+     "losses": 3,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.1748046875
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.22097895000304513,
+     "boot95": [
+      0.10764042432141084,
+      0.328028300458592
+     ],
+     "wins": 1,
+     "losses": 12,
+     "sign_p": 0.00341796875,
+     "signflip_p": 0.00439453125
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.2241273984849831,
+     "boot95": [
+      0.020015096130994975,
+      0.42229514210448216
+     ],
+     "wins": 3,
+     "losses": 10,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.056396484375
+    }
+   },
+   "A": {
+    "M0": {
+     "mean_diff": 0.06942553234428245,
+     "boot95": [
+      -0.014982550263579334,
+      0.16891972558608445
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.249755859375
+    },
+    "BLIND": {
+     "mean_diff": -0.02458764648418463,
+     "boot95": [
+      -0.16174370482590988,
+      0.13205706273285173
+     ],
+     "wins": 8,
+     "losses": 5,
+     "sign_p": 0.5810546875,
+     "signflip_p": 0.771240234375
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.2904044823473276,
+     "boot95": [
+      0.15967353473491147,
+      0.4420701684112075
+     ],
+     "wins": 0,
+     "losses": 13,
+     "sign_p": 0.000244140625,
+     "signflip_p": 0.000244140625
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.2935529308292655,
+     "boot95": [
+      0.08066600008170599,
+      0.49469855513352723
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.023681640625
+    }
+   },
+   "A+K": {
+    "M0": {
+     "mean_diff": 0.06942553234428245,
+     "boot95": [
+      -0.014651033447952518,
+      0.16751333899947407
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.249755859375
+    },
+    "BLIND": {
+     "mean_diff": -0.02458764648418463,
+     "boot95": [
+      -0.16753577173771508,
+      0.1329254535138022
+     ],
+     "wins": 8,
+     "losses": 5,
+     "sign_p": 0.5810546875,
+     "signflip_p": 0.771240234375
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.2904044823473276,
+     "boot95": [
+      0.15927114352255412,
+      0.4384111703568218
+     ],
+     "wins": 0,
+     "losses": 13,
+     "sign_p": 0.000244140625,
+     "signflip_p": 0.000244140625
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.2935529308292655,
+     "boot95": [
+      0.08005787235729786,
+      0.49496004797807486
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.023681640625
+    }
+   },
+   "A+C": {
+    "M0": {
+     "mean_diff": -0.007368286275471618,
+     "boot95": [
+      -0.1397807198001964,
+      0.12734736409098116
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.95849609375
+    },
+    "BLIND": {
+     "mean_diff": -0.1013814651039387,
+     "boot95": [
+      -0.23802412862479205,
+      0.04088314338089573
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.193603515625
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.21361066372757354,
+     "boot95": [
+      0.08092677311034079,
+      0.36605659744417823
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.005126953125
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.21675911220951144,
+     "boot95": [
+      0.0033632413232057554,
+      0.42628479860940477
+     ],
+     "wins": 3,
+     "losses": 10,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.074462890625
+    }
+   },
+   "CTRL-EA": {
+    "M0": {
+     "mean_diff": 0.06480095022709073,
+     "boot95": [
+      -0.04944800976997716,
+      0.19034402365354758
+     ],
+     "wins": 7,
+     "losses": 4,
+     "sign_p": 0.548828125,
+     "signflip_p": 0.33203125
+    },
+    "BLIND": {
+     "mean_diff": -0.029212228601376348,
+     "boot95": [
+      -0.2033011439396662,
+      0.15142317416916376
+     ],
+     "wins": 7,
+     "losses": 6,
+     "sign_p": 1.0,
+     "signflip_p": 0.763916015625
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.2857799002301359,
+     "boot95": [
+      0.1312726781762591,
+      0.45456318894180825
+     ],
+     "wins": 2,
+     "losses": 10,
+     "sign_p": 0.03857421875,
+     "signflip_p": 0.0029296875
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.28892834871207385,
+     "boot95": [
+      0.1168842886028149,
+      0.4756702822173098
+     ],
+     "wins": 2,
+     "losses": 10,
+     "sign_p": 0.03857421875,
+     "signflip_p": 0.0078125
+    }
+   },
+   "NESTED": {
+    "M0": {
+     "mean_diff": -0.007368286275471618,
+     "boot95": [
+      -0.13851226747266085,
+      0.1253299351305894
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.95849609375
+    },
+    "BLIND": {
+     "mean_diff": -0.1013814651039387,
+     "boot95": [
+      -0.23780014037408506,
+      0.043800427278418305
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.193603515625
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.21361066372757354,
+     "boot95": [
+      0.08713424015356783,
+      0.3616854970808413
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.005126953125
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.21675911220951144,
+     "boot95": [
+      0.007271351217045387,
+      0.4261967629132266
+     ],
+     "wins": 3,
+     "losses": 10,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.074462890625
+    }
+   }
+  },
+  "n_contrasts": 98
+ },
+ "peak_matched": {
+  "candidates": {
+   "M0": {
+    "in_sample_best": {
+     "theta": "{}",
+     "source_weighted_mae": 0.6165650597549577
+    },
+    "loso_source_weighted_mae": 0.6165650597549577,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{}",
+      "mae": 0.4590751831081207
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{}",
+      "mae": 0.7432657254073418
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{}",
+      "mae": 0.6049775139192042
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{}",
+      "mae": 0.177736145841916
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{}",
+      "mae": 0.9630586725355293
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{}",
+      "mae": 0.2039116717267324
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{}",
+      "mae": 0.5580956864162071
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{}",
+      "mae": 0.25832619613653107
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{}",
+      "mae": 0.19979686093897708
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{}",
+      "mae": 0.6524359955029322
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{}",
+      "mae": 1.478227969949862
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{}",
+      "mae": 0.639868129032453
+     }
+    }
+   },
+   "A": {
+    "in_sample_best": {
+     "theta": "{\"a\": 0.0005}",
+     "source_weighted_mae": 0.616372365893471
+    },
+    "loso_source_weighted_mae": 0.6885581572820073,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 0.4590751831081207
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"a\": 0.002}",
+      "mae": 1.29188340220649
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.6049775139192042
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 0.177736145841916
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 0.9630586725355293
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.20542129584999336
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 0.6147895597500604
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 0.25832619613653107
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"a\": 0.003}",
+      "mae": 0.5288859545343636
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 0.6524359955029322
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"a\": 0.0005}",
+      "mae": 1.478227969949862
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"a\": 0.0}",
+      "mae": 0.639868129032453
+     }
+    }
+   },
+   "A+K": {
+    "in_sample_best": {
+     "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+     "source_weighted_mae": 0.616372365893471
+    },
+    "loso_source_weighted_mae": 0.6885581572820073,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 0.4590751831081207
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"a\": 0.002, \"m\": 1.0}",
+      "mae": 1.29188340220649
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.6049775139192042
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 0.177736145841916
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 0.9630586725355293
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.20542129584999336
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 0.6147895597500604
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 0.25832619613653107
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"a\": 0.003, \"m\": 1.0}",
+      "mae": 0.5288859545343636
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 0.6524359955029322
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"a\": 0.0005, \"m\": 1.0}",
+      "mae": 1.478227969949862
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"a\": 0.0, \"m\": 1.0}",
+      "mae": 0.639868129032453
+     }
+    }
+   },
+   "A+C": {
+    "in_sample_best": {
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "source_weighted_mae": 0.5549726691505451
+    },
+    "loso_source_weighted_mae": 0.6320347035506347,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"a\": 0.0, \"c\": 2.0}",
+      "mae": 0.4590751831081207
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"a\": 0.002, \"c\": 2.0}",
+      "mae": 1.29188340220649
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.6319593861011535
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"a\": 0.0, \"c\": 2.0}",
+      "mae": 0.177736145841916
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"a\": 0.0, \"c\": 2.0}",
+      "mae": 0.8623712300490448
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"a\": 0.0, \"c\": 2.0}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.20542129584999336
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"a\": 0.001, \"c\": 2.0}",
+      "mae": 0.578262518116658
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 0.25010036215773757
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"a\": 0.003, \"c\": 2.0}",
+      "mae": 0.5850696565953439
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"a\": 0.0, \"c\": 2.0}",
+      "mae": 0.5717005271504951
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+      "mae": 1.478227969949862
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"a\": 0.0, \"c\": 2.0}",
+      "mae": 0.0480734427327949
+     }
+    }
+   },
+   "CTRL-EA": {
+    "in_sample_best": {
+     "theta": "{\"Ea_diff\": 35000.0}",
+     "source_weighted_mae": 0.5976734424740352
+    },
+    "loso_source_weighted_mae": 0.6998180369560705,
+    "loso_by_source": {
+     "Arpaia1993_CAS77": {
+      "theta": "{\"Ea_diff\": 40000.0}",
+      "mae": 0.8483191722868668
+     },
+     "CamposGutierrez2020_UNALM": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 1.245504254001675
+     },
+     "Chaplin1984_UNSW_PhD": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.5998624949960972
+     },
+     "Chirinos2022_coldAOX": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.14883955249894654
+     },
+     "Donadon2009_UNESP_thesis": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.8148839512141104
+     },
+     "Fuentealba2016_heterogeneityStress": {
+      "theta": "{\"Ea_diff\": 19000.0}",
+      "mae": 1.0765700262986415
+     },
+     "Lemmer2005_ripeprotocols": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.20302913509333542
+     },
+     "Lemmer2010_coldchainbreaks": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.8568140512819699
+     },
+     "MenaChacon2025_DMstorage": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.21564133312949818
+     },
+     "Quezada2005_UChile_CA": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.5106726892473537
+     },
+     "Villanueva1990_LaSalle": {
+      "theta": "{\"Ea_diff\": 35000.0}",
+      "mae": 0.459401721398107
+     },
+     "Vuthapanich1995_WAC3_location": {
+      "theta": "{\"Ea_diff\": 19000.0}",
+      "mae": 1.478227969949862
+     },
+     "Woolf2003_LTconditioning": {
+      "theta": "{\"Ea_diff\": 19000.0}",
+      "mae": 0.639868129032453
+     }
+    }
+   }
+  },
+  "nested_loso": {
+   "source_weighted_mae": 0.6775573717275315,
+   "by_source": {
+    "Arpaia1993_CAS77": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0, \"c\": 2.0}",
+     "mae": 0.4590751831081207
+    },
+    "CamposGutierrez2020_UNALM": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.002, \"c\": 2.0}",
+     "mae": 1.29188340220649
+    },
+    "Chaplin1984_UNSW_PhD": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.6319593861011535
+    },
+    "Chirinos2022_coldAOX": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0, \"c\": 2.0}",
+     "mae": 0.177736145841916
+    },
+    "Donadon2009_UNESP_thesis": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0, \"c\": 2.0}",
+     "mae": 0.8623712300490448
+    },
+    "Fuentealba2016_heterogeneityStress": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0, \"c\": 2.0}",
+     "mae": 1.0765700262986415
+    },
+    "Lemmer2005_ripeprotocols": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.20542129584999336
+    },
+    "Lemmer2010_coldchainbreaks": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.001, \"c\": 2.0}",
+     "mae": 0.578262518116658
+    },
+    "MenaChacon2025_DMstorage": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 0.25010036215773757
+    },
+    "Quezada2005_UChile_CA": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.003, \"c\": 2.0}",
+     "mae": 0.5850696565953439
+    },
+    "Villanueva1990_LaSalle": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0, \"c\": 2.0}",
+     "mae": 0.5717005271504951
+    },
+    "Vuthapanich1995_WAC3_location": {
+     "candidate": "A+C",
+     "theta": "{\"a\": 0.0005, \"c\": 2.0}",
+     "mae": 1.478227969949862
+    },
+    "Woolf2003_LTconditioning": {
+     "candidate": "A",
+     "theta": "{\"a\": 0.0}",
+     "mae": 0.639868129032453
+    }
+   }
+  },
+  "baselines_source_weighted_mae": {
+   "BLIND": 0.7287157161314612,
+   "E-AGE-LOSO": 0.4137235872999491,
+   "FIT-LOSO": 0.4105751388180111
+  },
+  "comparisons": {
+   "M0": {
+    "BLIND": {
+     "mean_diff": -0.11215065637650373,
+     "boot95": [
+      -0.23323119967992886,
+      0.020183452630667433
+     ],
+     "wins": 10,
+     "losses": 3,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.12744140625
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.20284147245500847,
+     "boot95": [
+      0.09438164696489296,
+      0.30989965729305385
+     ],
+     "wins": 1,
+     "losses": 12,
+     "sign_p": 0.00341796875,
+     "signflip_p": 0.005615234375
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.2059899209369464,
+     "boot95": [
+      0.01165969518798062,
+      0.4029822353217343
+     ],
+     "wins": 3,
+     "losses": 10,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.07421875
+    }
+   },
+   "A": {
+    "M0": {
+     "mean_diff": 0.07199309752704992,
+     "boot95": [
+      0.00023224986511706833,
+      0.17316940931796362
+     ],
+     "wins": 0,
+     "losses": 4,
+     "sign_p": 0.125,
+     "signflip_p": 0.125
+    },
+    "BLIND": {
+     "mean_diff": -0.04015755884945381,
+     "boot95": [
+      -0.17393938575961687,
+      0.10124517621501554
+     ],
+     "wins": 8,
+     "losses": 5,
+     "sign_p": 0.5810546875,
+     "signflip_p": 0.58642578125
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.27483456998205835,
+     "boot95": [
+      0.14833138636849272,
+      0.4214245749690601
+     ],
+     "wins": 0,
+     "losses": 13,
+     "sign_p": 0.000244140625,
+     "signflip_p": 0.000244140625
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.27798301846399637,
+     "boot95": [
+      0.0750143510943713,
+      0.4795355388145375
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.0283203125
+    }
+   },
+   "A+K": {
+    "M0": {
+     "mean_diff": 0.07199309752704992,
+     "boot95": [
+      0.00023224986511706833,
+      0.17339952610901493
+     ],
+     "wins": 0,
+     "losses": 4,
+     "sign_p": 0.125,
+     "signflip_p": 0.125
+    },
+    "BLIND": {
+     "mean_diff": -0.04015755884945381,
+     "boot95": [
+      -0.17274783079161438,
+      0.10092227287055916
+     ],
+     "wins": 8,
+     "losses": 5,
+     "sign_p": 0.5810546875,
+     "signflip_p": 0.58642578125
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.27483456998205835,
+     "boot95": [
+      0.15215673318853123,
+      0.42190433747105627
+     ],
+     "wins": 0,
+     "losses": 13,
+     "sign_p": 0.000244140625,
+     "signflip_p": 0.000244140625
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.27798301846399637,
+     "boot95": [
+      0.06990423244334953,
+      0.46947180539817795
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.0283203125
+    }
+   },
+   "A+C": {
+    "M0": {
+     "mean_diff": 0.01546964379567715,
+     "boot95": [
+      -0.1190490021429204,
+      0.15237351864098694
+     ],
+     "wins": 4,
+     "losses": 5,
+     "sign_p": 1.0,
+     "signflip_p": 0.94140625
+    },
+    "BLIND": {
+     "mean_diff": -0.09668101258082656,
+     "boot95": [
+      -0.2315605319318272,
+      0.053342509623504876
+     ],
+     "wins": 9,
+     "losses": 4,
+     "sign_p": 0.266845703125,
+     "signflip_p": 0.222412109375
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.2183111162506856,
+     "boot95": [
+      0.088673654885816,
+      0.3797604776815633
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.00439453125
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.2214595647326236,
+     "boot95": [
+      0.010942960923237793,
+      0.43226365788022325
+     ],
+     "wins": 3,
+     "losses": 10,
+     "sign_p": 0.09228515625,
+     "signflip_p": 0.06982421875
+    }
+   },
+   "CTRL-EA": {
+    "M0": {
+     "mean_diff": 0.08325297720111294,
+     "boot95": [
+      -0.02335124348428001,
+      0.20069217833545058
+     ],
+     "wins": 6,
+     "losses": 4,
+     "sign_p": 0.75390625,
+     "signflip_p": 0.197265625
+    },
+    "BLIND": {
+     "mean_diff": -0.02889767917539079,
+     "boot95": [
+      -0.20228696076007524,
+      0.15809446923330797
+     ],
+     "wins": 7,
+     "losses": 6,
+     "sign_p": 1.0,
+     "signflip_p": 0.7646484375
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.28609444965612146,
+     "boot95": [
+      0.13729923833826307,
+      0.4514225271060358
+     ],
+     "wins": 1,
+     "losses": 11,
+     "sign_p": 0.00634765625,
+     "signflip_p": 0.00146484375
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.28924289813805937,
+     "boot95": [
+      0.11588000092136029,
+      0.4806396681577224
+     ],
+     "wins": 2,
+     "losses": 10,
+     "sign_p": 0.03857421875,
+     "signflip_p": 0.00927734375
+    }
+   },
+   "NESTED": {
+    "M0": {
+     "mean_diff": 0.06099231197257393,
+     "boot95": [
+      -0.019880759265967936,
+      0.1668787280690553
+     ],
+     "wins": 3,
+     "losses": 5,
+     "sign_p": 0.7265625,
+     "signflip_p": 0.3984375
+    },
+    "BLIND": {
+     "mean_diff": -0.051158344403929794,
+     "boot95": [
+      -0.18978512557947264,
+      0.09371625337718395
+     ],
+     "wins": 8,
+     "losses": 5,
+     "sign_p": 0.5810546875,
+     "signflip_p": 0.501708984375
+    },
+    "E-AGE-LOSO": {
+     "mean_diff": 0.2638337844275824,
+     "boot95": [
+      0.13628757958345264,
+      0.41083319051803224
+     ],
+     "wins": 1,
+     "losses": 12,
+     "sign_p": 0.00341796875,
+     "signflip_p": 0.00048828125
+    },
+    "FIT-LOSO": {
+     "mean_diff": 0.2669822329095204,
+     "boot95": [
+      0.0655109200252798,
+      0.4634417453138988
+     ],
+     "wins": 2,
+     "losses": 11,
+     "sign_p": 0.0224609375,
+     "signflip_p": 0.028076171875
+    }
+   }
+  },
+  "n_contrasts": 98
+ }
+}

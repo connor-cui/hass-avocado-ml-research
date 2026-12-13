@@ -1,0 +1,15 @@
+1/121 sims done
+11/121 sims done
+21/121 sims done
+31/121 sims done
+41/121 sims done
+51/121 sims done
+61/121 sims done
+71/121 sims done
+81/121 sims done
+91/121 sims done
+101/121 sims done
+111/121 sims done
+121/121 sims done
+firm15 {'M0': 0.635, 'A': 0.704, 'A+K': 0.704, 'A+C': 0.627, 'CTRL-EA': 0.7} nested 0.627 {'BLIND': 0.729, 'E-AGE-LOSO': 0.414, 'FIT-LOSO': 0.411}
+peak_matched {'M0': 0.617, 'A': 0.689, 'A+K': 0.689, 'A+C': 0.632, 'CTRL-EA': 0.7} nested 0.678 {'BLIND': 0.729, 'E-AGE-LOSO': 0.414, 'FIT-LOSO': 0.411}
