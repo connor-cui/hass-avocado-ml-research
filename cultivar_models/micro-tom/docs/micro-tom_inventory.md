@@ -11,7 +11,7 @@ ethylene value, curve shape or outcome while building it.
   - `data/micro-tom_cluster_links.csv`: every link and its reason, under both cluster structures.
   - `data/micro-tom_clusters.csv`: one row per cluster, giving its PIs, institutes, grades, conditional series and exposure.
   - `data/micro-tom_cultivar_unverified.csv`: records held apart because Micro-Tom could not be confirmed (section 1).
-  - `data/micro-tom_screening.csv`: all 1,765 unique records and their route.
+  - `data/micro-tom_screening.csv`: all 1,872 unique records and their route.
   - `data/micro-tom_search_log.csv`
   - `data/micro-tom_search_S5_regional.md`
   - `data/micro-tom_exposure_audit.md`
@@ -36,18 +36,20 @@ ethylene value, curve shape or outcome while building it.
 | **Excluded, R3:** no open full text, and neither the title nor the abstract names Micro-Tom (135 of these had no abstract and no tomato-fruit title) | 595 |
 | **Routed to the design screen:** 274 open full texts flagged Micro-Tom + ethylene; 34 under R4; 80 S1/S2 hits or starting rows; 13 closed records whose abstract names Micro-Tom; 127 under R3b | 528 |
 | **R3b:** no abstract (or a failed fetch) but a tomato-fruit title, so a closed record is not excluded only because no abstract was available. **R4** (third check): an open Micro-Tom full text with a ripening, postharvest or storage title but no ethylene flag; the design screen decides whether ethylene was measured | (within the 528) |
-| **Design-screen candidates:** 527 keys for the 528 routed records (the two records titled "Posters" match one key by title); plus 4 added by hand (C298 = MT-05, C299 = MT-12, C300 = MT-17, C302 = S5-4); plus 16 keys from earlier screen versions | 547 (C001-C547) |
+| **Design-screen candidates:** 528 keys for the 528 routed records; plus 4 added by hand (C298 = MT-05, C299 = MT-12, C300 = MT-17, C302 = S5-4); plus 15 keys from earlier screen versions | 547 (C001-C547) |
 | **Design screen:** 14 batches of metadata-only subagents, one batch on six paywalled full texts, and two cultivar-only rechecks. Outcomes: excluded / unclear / included / cultivar unverified | 444 / 19 / 47 / 37 |
 | Inventory records (included + unclear), less C272, which drops with C266 (C266 was excluded after its full text was screened) | **65 records, 71 series rows** |
 | Of which duplicate records that follow their paper: C267 (bioRxiv preprint of C114) and C390 (PhD thesis of C035) | 63 distinct studies |
 
 **Notes on the flow**
 - **Totals.** The exclusion rows (354 + 395 + 595) and the routed row (528) add to the 1,872 unique records. The 547
-  keys reconcile as 527 + 4 + 16.
-- **Earlier-version keys.** These 16 keys come from records an earlier screen version routed and the current one
-  does not: C218, C241, C246, C260, C265, C285, C310, C315, C318, C320, C323, C328, C329, C333, C340 and C341. All
-  were design-screened, and all are excluded or held apart, so no inventory count depends on the screen version.
-  C265 is the second "Posters" record, which the current title match folds into C242.
+  keys reconcile as 528 + 4 + 15.
+- **Earlier-version keys.** These 15 keys come from records an earlier screen version routed and the current one
+  does not: C218, C241, C246, C260, C285, C310, C315, C318, C320, C323, C328, C329, C333, C340 and C341. All were
+  design-screened, and all are excluded or held apart, so no inventory count depends on the screen version.
+- **"Posters".** Two routed records share the title "Posters" and have no DOI (FEBS J 2017, PMC7163953 = C242; FEBS
+  Open Bio 2022, PMC9260650 = C265). A title-only match would fold them together; they are distinct records with
+  distinct keys. Report v4 had first counted them as one key (527 + 4 + 16); the fourth check corrected this.
 - **Re-screen after the third check (2026-12-12).**
   - The ethylene flag now runs on tag-stripped, whitespace-normalised text and accepts "C 2 H 4" spacing.
   - Full texts now come from NCBI PMC first and Europe PMC second. Europe PMC returned HTTP 500 that night.
@@ -199,8 +201,8 @@ The strict structure gives the same clusters: S03, S09 and S23 (S24 conditional)
 
 **Two points to note**
 - **The test count may shrink.** The 4-point rule (brief, `<data_rules>`) is unconfirmed for two of the three
-  clusters: C017 and C022 (Northwest A&F) and C132a (UC Davis 20 C) all have unverified point counts, and the
-  `grade_points_check` column only covers A/A- rows. Akdeniz (C300, 5 points from Methods) is the only confirmed
+  clusters: C017 and C022 (Northwest A&F) and C132a (UC Davis 20 C) all have unverified point counts (the
+  `grade_points_check` column flags A/A- rows and every in-domain or conditional row). Akdeniz (C300, 5 points from Methods) is the only confirmed
   one. The sealed Phase 4 digitisers confirm the counts. C017 or C022 could be re-graded B there. Under the claim-page domain, a B series with at least 4
   points and a stated temperature is still in domain, so the cluster stays in the test pool unless the count turns
   out to be under 4.
@@ -211,7 +213,7 @@ The strict structure gives the same clusters: S03, S09 and S23 (S24 conditional)
 
 **Options that do not depend on results**
 - Retrieve the four paywalled texts not yet obtained (C063, C201, C289, C293).
-- Resolve the 34 cultivar-unverified records with institutional access.
+- Resolve the 37 cultivar-unverified records with institutional access.
 - Let on-vine stage series into a secondary analysis.
 - Accept the tier the counts give.
 
@@ -253,8 +255,11 @@ The strict structure gives the same clusters: S03, S09 and S23 (S24 conditional)
   - C442 (grade B) is now a seed (round 4), as protocol S6 requires.
 - **Europe PMC outage (2026-12-11/12).** Abstracts for the record screen fell back to PubMed; one abstract fetch
   still failed and is counted. Full texts came from NCBI PMC.
-- **Build detail.** C301's domain is set in `domain()` both by rule and by an explicit line. This is redundant, with
-  no effect on any count (third-check minor item).
+- **Build detail.** C301's stage-axis label is set by an explicit line in `domain()`, and that line is needed. Its
+  time-axis cell mentions "days" (storage days, not the plotted axis), so the general stage-axis test would miss it.
+  Without the line, C301a would read as in domain and Meijo would enter the test pool. The axis type itself comes
+  from the 2026-12-11 axis check, made before any outcome was seen (protocol draft, section 3). The fourth check
+  found that report v4 had wrongly called the line redundant.
 - **C301.** Its institute of measurement is the corresponding author's address (Meijo University). The paper does not
   say outright where the fruit were grown.
 - **C442.** The department at Pelotas is not verified. The cluster assignment rests on shared authors, not on the

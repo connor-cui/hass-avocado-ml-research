@@ -230,6 +230,8 @@ def domain(r: dict, temp: str, stage: str | None = None) -> str:
     cond = []
     if not re.search(r"(?<!im)mature[\s\-]?green|\bMG\b", stage, re.I):
         cond.append(f"start stage '{stage}' is not mature green")
+    # C301 is listed by key: its time-axis cell mentions storage days, so the general test misses its stage axes
+    # (axis type from the 2026-12-11 axis check; protocol draft section 3). Needed, not redundant.
     if re.search(r"stage|score", r["time_axis"] or "", re.I) and not re.search(r"days", r["time_axis"] or "", re.I)             or (r["key"] == "C301"):
         cond.append("ripening-stage axis, not days")
     return f"conditional (protocol rule): {'; '.join(cond)} [{base}]" if cond else base
