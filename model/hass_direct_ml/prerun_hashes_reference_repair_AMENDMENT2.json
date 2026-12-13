@@ -1,0 +1,13 @@
+{
+ "hashed_utc": "2026-12-13T01:50:03.048036+00:00",
+ "sha256": {
+  "protocol_reference_repair_AMENDMENT2.json": "ec870e4b209deee9ddfbb1238b626fa3a9193ede5ac094fdb235b72ee0af2d83",
+  "reference_repair_batch.py": "6fb0f59bf345a336fe6fb04513e9da787a8665109c49960228b767f36435eb1e",
+  "reference_repair_combine.py": "a0fd5d9a8b573d75d465ee4adce4c7b39e71a2b2c33e3d876d31ba6e6a1fb47a",
+  "protocol_reference_repair.json": "c83adf45586e91cdf43e55c42ec2079d8d2fd39fff4ed1b734f18e0bff4bd2f9",
+  "reference_repair_2b.py": "5c75b9ee2b140f9630199f59c2a5e77091f2c6fabf1b7f107cbf6c20a0e4e346",
+  "reference_repair_2c.py": "38b42268327cb6fdd37176208d2a96c3f4a29efc935bd80d84272de006bac463",
+  "protocol_reference_repair_AMENDMENT1.json": "cc3ed18a0b8783cadc4dc3921b55a54785b05d16ff658115b75d27e04eceb5c0"
+ },
+ "note": "Original protocol, both original scripts and Amendment 1 re-checked unchanged. No B2-B5/C1-C3 result exists."
+}

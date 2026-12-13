@@ -1,0 +1,29 @@
+{
+  "title": "Amendment 2 to protocol_reference_repair.json: the deferred reference repair as a declared batch schedule",
+  "date": "2026-12-12",
+  "authorship": "AI-written (Claude), at the student's request relayed by the Model-IT abstract session ('keep on working from smaller goals and quicker tasks to larger ones chronologically'); student review pending",
+  "amends": {
+    "protocol_reference_repair.json": "c83adf45586e91cdf43e55c42ec2079d8d2fd39fff4ed1b734f18e0bff4bd2f9",
+    "protocol_reference_repair_AMENDMENT1.json": "cc3ed18a0b8783cadc4dc3921b55a54785b05d16ff658115b75d27e04eceb5c0",
+    "note": "No hashed file is edited. Amendment 1's subset run (T02, T05) is batch B1 and was finished and reported before this file was pushed."
+  },
+  "label": "REFERENCE REPAIR, not a new test. The 2b mixture NPE and 2c design-conditioned NPE stay frozen; their stored posteriors are compared unchanged. The preregistered verdicts of 2b (MET) and 2c (NOT MET) are not changed.",
+  "unchanged": "Same samplers and exact-ODE posteriors (posthoc_mcmc.ensemble for 2b, study2c_test.ensemble for 2c), same run lengths (2b: 4 ensembles x 16 walkers x 12,000 steps, 6,000 burn-in; 2c: 4 ensembles x 32 walkers x 30,000 steps, 15,000 burn-in), same starts, same seed offset 100, same adequacy rules and comparisons as protocol_reference_repair.json. Seeds do not depend on the batching (2b: from the barrel's index in the full 10-barrel list; 2c: from the series id), so every chain is the one the full run would have drawn.",
+  "schedule": [
+    {"batch": "B1", "study": "2b", "units": ["GWA18-T02", "GWA18-T05"], "status": "done under Amendment 1 (results_reference_repair/repair_2b_subset.json)"},
+    {"batch": "B2", "study": "2b", "units": ["GWA18-T01", "GWA18-T03"], "jobs": 8, "workers": 8, "estimate": "about 0.5-1.5 h"},
+    {"batch": "B3", "study": "2b", "units": ["GWA18-T04", "GWA18-T06"], "jobs": 8, "workers": 8, "estimate": "about 0.5-1.5 h"},
+    {"batch": "B4", "study": "2b", "units": ["GWA18-T08", "GWA18-T09"], "jobs": 8, "workers": 8, "estimate": "about 0.5-1.5 h"},
+    {"batch": "B5", "study": "2b", "units": ["GWA18-T10", "GWA18-T11"], "jobs": 8, "workers": 8, "estimate": "about 0.5-1.5 h"},
+    {"batch": "C1", "study": "2c", "units": ["SER-b4e9b067f4b1"], "label": "2 wk 10C then 20C", "jobs": 4, "workers": 4, "estimate": "about 2.5-3 h; LONG-SESSION SLOT"},
+    {"batch": "C2", "study": "2c", "units": ["SER-4d6a62b732af"], "label": "4 wk 10C then 20C", "jobs": 4, "workers": 4, "estimate": "about 2.5-3 h; LONG-SESSION SLOT"},
+    {"batch": "C3", "study": "2c", "units": ["SER-e3ba0b7cae88"], "label": "6 wk 10C then 20C", "jobs": 4, "workers": 4, "estimate": "about 2.5-3 h; LONG-SESSION SLOT"}
+  ],
+  "order": "B2, B3, B4, B5, then C1, C2, C3 (shortest first), run while the PC is on. Push after every batch.",
+  "timing_basis": "Measured 12 Dec 2026 while 8 other MCMC workers ran: one exact-ODE log-posterior evaluation costs ~9.8 ms (2b) and 8.9-10.4 ms (2c Eaks designs). One 2b ensemble = 16 x 12,000 evaluations = ~0.5 h serial; one 2c ensemble = 32 x 30,000 evaluations = 2.4-2.8 h serial. Each ensemble is one serial chain, so extra threads cannot shorten a 2c batch below the length of one ensemble without changing the hashed sampler code.",
+  "long_session_note": "Each 2c series needs more than about 2 h even with all threads, so C1, C2 and C3 are each marked as needing a long-session slot (~3 h with the PC awake throughout). The chains are NOT shortened. If one long slot of ~3.5 h is available, C1-C3 may be launched together (12 jobs on 12 workers); because seeds depend only on the series id, results are identical to running them one by one. Which way was used is logged.",
+  "outputs": "Each batch writes its own results_reference_repair/repair_<batch>.json and repair_<batch>_draws.npz via reference_repair_batch.py (imports job/_init/constants/stuck_mask from the hashed scripts unchanged; comparison blocks copied line for line; one added output field: between-ensemble split R-hat per parameter). Per-batch numbers are reported as they come.",
+  "pooled_summaries": "The 10-barrel 2b summary and the 5-reference 2c summary are computed only once all batches exist, by reference_repair_combine.py (refuses if any batch file is missing), with the counting rules of the original scripts. No pooled count is reported before then.",
+  "interruption_rule": "If the PC sleeps, shuts down or a batch is killed mid-run, that batch is rerun from scratch with the same seeds (no partial results exist, since a batch saves only at the end). Every start, interruption and rerun is appended to results_reference_repair/batch_log.md.",
+  "no_peeking": "No result for B2-B5 or C1-C3 exists before this file, reference_repair_batch.py and reference_repair_combine.py are hashed and pushed."
+}
