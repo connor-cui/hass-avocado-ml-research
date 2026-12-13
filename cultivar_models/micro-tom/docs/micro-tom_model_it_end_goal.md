@@ -23,7 +23,8 @@ reviewers check the full paper, and the Model-IT community values reported failu
 
 ## What exists now (development data only)
 
-- A two-pass blind-digitised Micro-Tom data set: 10 development series and 8 hash-locked test series, all with
+- A Micro-Tom data set digitised by two independent AI passes (not human, not blind in the human sense): 10
+  development series (9 enter the fit, 7 are scored, 1 is descriptive) and 8 hash-locked test series, all with
   agreeing passes.
 - An official development fit that passes identifiability checks.
 - A leave-one-lab-out result against a SITAR comparator. The model package fails the decision rule: 1 tie, 2 losses.
@@ -31,7 +32,8 @@ reviewers check the full paper, and the Model-IT community values reported failu
   - the forecast peak is too flat on both sides;
   - onset timing is a large share of the error in two of three labs;
   - the cold-start pooling rule moves scores more than any model change;
-  - intervals under-cover.
+  - intervals under-cover. Two different constructions give 0.76 (pooled parameter bootstrap, all points) and 0.61
+    (lab mean, onset-interval run with the gap fixed); never quote them as the same number.
 - Exploratory repairs E1 and E3 did not help.
 
 ## Deficits to close (to be refined by the deep research in `research_notes/Model IT abstract deficits and paths/`)
