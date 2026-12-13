@@ -12,6 +12,19 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
+## 15:20 FIT GATE OPENED; PHASE 6 RUNNING (resume here)
+- Gate: Micro-Tom froze 12-13 02:18 (commit 455bd6b, per its session) and the student confirmed a real-data fit
+  ("more than simulation only and having some validation is the best"); record `results/phase6/GATE_OPEN.json`.
+- Running: `evaluation/phase6_primary.py 1` (log `Codex_Editing_downloads/momotaro/phase6_run.log`; each step saved to
+  `results/phase6/primary_fit.json`; rerun resumes).
+- Next once the primary fit is saved: `evaluation/phase7_recovery.py 4` (criterion 4; resumable; coverage reps first),
+  then write `results/phase6/e1e2_decision.json` by the section 7 rule; LOTO and experiment folds (`momotaro/checks.py`).
+- External check: `evaluation/score_external.py` drafted (dry-run / score-once). Protocol order before scoring:
+  independent review (running) -> fixes -> `results/external/SCORER_HASHES.json` -> dev dry run -> E1/E2 decision ->
+  score once. Never open the sealed folder by hand.
+- Abstract goal: `docs/abstract_D_end_goal.md`; research notes in `research_notes/Momotaro abstract novelty and gaps/`
+  (report being written to `reports/Momotaro abstract novelty and gaps.md`).
+
 ## 08:30 UPDATE: struct batch finished, rule applied, lag batch running
 Lag batch complete (12:10, 32/32); lag2 running (14 of 32 by 13:52). Struct batch complete at about 08:15 (80/80 fits, no errors). Logged rule applied: **W = "both"** (timing tau 0.3 plus
 maturity s_f 0.5; worst-case coverage 8/8 vs 5/8 and 4/8). Report 5i written. Running now: `eval_time_re.py lag 4`
