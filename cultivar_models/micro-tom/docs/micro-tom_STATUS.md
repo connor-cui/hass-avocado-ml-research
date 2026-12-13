@@ -41,28 +41,38 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~06:00 EST).** OVERNIGHT RUN (the student: work through the night, don't stop
-before 09:00, answer every question myself).
-- **Phase 4 done for every primary series.**
-  - Sealed finals: C017 (5), C022 (7), C132a (9), C132b (15), C300 (5), C153 (13). Every pair agrees, none is
-    dig-disagree, and every series passes the 4-point check. Hashes are in `results/sealed_digitisation/ledger.md`.
-  - Secondary C301a/b: pass A done; pass B running.
-  - Development: all 9 scored/fit series final (integrated file rebuilt). C035 (stage axis, descriptive) pass 1 is
-    running.
-- **Units rule v2** (deviations log; v1 withdrawn after a metadata-only finding). C020 and C064a/b are
-  units-unresolved (printed axis numbers, c = 1 % of the maximum). All test series are resolved (fresh weight,
-  c = 0.1).
-- **Code:** the evaluator has the aligned-curve fallback for SITAR failure. `diagnostics_mt.py` (section 13 metric
-  list) is written and smoke-tested, and so are `identify_mt` profile and recovery.
-- **Running now:** the official development fit
-  `python -I model/micro_tom/fit_mt.py fit --set primary --starts 100 --workers 2 --tag dev_full_mt`.
-- **Next:**
-  1. acceptance checks;
-  2. `identify_mt.py profile / recovery --reps 20 / symmetry --tag dev_full_mt`;
-  3. `evaluate_mt.py lolo --starts 100 --workers 2 --tag lolo_primary_mt` (folds P04, P05, P09; ~1 h pieces;
-     finished folds are skipped on rerun);
-  4. `diagnostics_mt.py --tag lolo_primary_mt --full dev_full_mt`;
-  5. sensitivity sets, then deep research on fixes.
+**Exact resume point (2026-12-13, ~05:10 EST; stopped: usage limit reached).**
+- **Phase 4 complete.** All test series (6 primary plus C301a/b) and all 10 development series have two agreeing
+  passes; none is dig-disagree. Hashes are in `results/sealed_digitisation/ledger.md`.
+- **Phase 5.** The official development fit `dev_full_mt` passes acceptance (41 of 100 starts within 0.1 NLL, no
+  parameter at a bound, f0 > f*). Figure: `results/micro_tom_fit/fig_fit_dev_full_mt.png`.
+- **Phase 7.** The primary LOLO is done. Result: 1 tie (P04), 2 losses (P05, P09), 0 folds improved. The package
+  FAILS the section 10 rule on the primary set, pending the verdict-set runs.
+  - V2 is worse than the package in every fold.
+  - Both independent critiques: all numbers reproduce, nothing blocking.
+  - Record: `results/phase7_dev_results.md`. Diagnostics: `results/phase7_diagnostics_summary_dev.md`.
+- **Running or unfinished when stopped:**
+  - the identifiability profile on `dev_full_mt` (background; may or may not have finished: check for
+    `results/micro_tom_fit/profile_dev_full_mt.json`);
+  - deep research: 2 of 3 research notes are in `research_notes/Micro Tom model repair research/`, and the
+    peak-shape notes may still be arriving. The report writer has NOT been run.
+- **Next, in order:**
+  1. Run the deep-research report writer on those notes, saving to `reports/` (wording rule: never write
+     "pre-registered").
+  2. Add critique A's items to `phase7_dev_results.md`:
+     - gap pooling: primary is the lab-weighted mean, declared before results; the parent used the plain median.
+       Add median / lab-weighted median as named sensitivities (`--reuse-fit`; they need a `--gap-stat` option);
+     - cold-start scale sensitivity (scales 0.1-10; P05 d runs from +0.02 to +0.41);
+     - SITAR warm single start;
+     - multiplied label weights (C138 = 0.25).
+  3. Add m and the category computation to a summary script.
+  4. Run the verdict sets and variants with `bash scripts/micro_tom/run_dev_queue.sh <step>` (2 workers, ~40 min
+     each): sens_grid, sens_sd0, sens_sd2, sens_kd10, sens_kd25, sens_avo, sens_t4, var_V1 (add `--seed-from
+     lolo_primary_mt`), var_V4, fallback; then identify recovery.
+  5. Exploratory repairs suggested by the research (outside V1-V4, never the verdict): an AR(1) error model and a
+     lab-level random time shift.
+- **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
+  hypothesis sentence.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
