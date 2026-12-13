@@ -38,3 +38,6 @@
 [T25] directions rc=1 2026-12-13T03:49:28-05:00
 [T22] bootbank rc=1 2026-12-13T03:49:48-05:00
 [T25] stopping after failed step directions 2026-12-13T03:49:51-05:00
+[T22] stopping after failed step bootbank 2026-12-13T03:50:05-05:00
+[T22] bootbank start 2026-12-13T03:54:12-05:00
+[T22] bootbank rc=0 2026-12-13T03:59:14-05:00
