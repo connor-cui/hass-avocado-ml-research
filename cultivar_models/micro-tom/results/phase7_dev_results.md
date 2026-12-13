@@ -56,6 +56,22 @@ acceptance (P09: 5 starts within 0.1 NLL, the minimum).
   the student's attention, not a result: it failed its rule, and it would enter the test only as a labelled
   secondary if it had passed.
 
+## Variant V1 (kdiff free; declared before any fit)
+
+`run_dev_queue.sh var_V1`, seeded from the primary folds, summarised by `summarise_dev_mt.py`
+(`results/micro_tom_fit/summary_V1_mt.json`). The P09 fold took 144 min. A crash orphaned the first copy, which
+finished; a duplicate was stopped.
+
+| Fold | V1 vs SITAR d | category | V1 vs package d | category |
+|---|---|---|---|---|
+| P04 | +0.023 (d(T) +0.007 to +0.154) | tie | +0.003 | tie |
+| P05 | +0.310 | loss | +0.029 | tie |
+| P09 | +0.280 | loss | +0.018 | tie |
+
+- **V1 fails its rule:** mean gain -0.017 against a required +0.095; 0 of 3 folds improved. Freeing the diffusion
+  rate changes the scores by less than 0.03 in every fold. Against SITAR it repeats the package: 1 tie, 2 losses.
+- This fits the oracle results: the deficit is onset timing, which kdiff does not address.
+
 ## Verdict sets (section 12), package vs SITAR
 
 Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so far).
