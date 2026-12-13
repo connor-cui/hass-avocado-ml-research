@@ -18,7 +18,7 @@ from their own ISHS account (the presenting author must submit). Nothing has bee
 |---|---|---|---|
 | A | Ailsa Craig: avocado ethylene model transferred to tomato, locked external test | Borderline, leaning accept | Oral |
 | H | Hass: where the model transfers (ripening temperature) and where it fails (storage history) | Accept (failure is a recognised Model-IT contribution) | Oral |
-| D | Momotaro: identifiability of temperature sensitivity (simulation only) | Borderline; poster | Poster |
+| D | Momotaro: what one lab's real data can identify (activation energy at its floor; take-off cliff; design advice), v5.4 | Two fact-checks passed (not refereed) | Poster |
 | E | Hass hybrid ML: 100,000x faster inference, black-box accuracy, and where they break (added 12-12) | Fact-checked; not refereed | Poster or oral (computational session) |
 
 **Multiple papers from one project:** allowed, if each answers a different question. The first draft split Hass into
@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (by whitespace): A 300 (v5.1), H 298, E 300 (after the 12-13 pooled update), D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (by whitespace): A 300 (v5.1), H 298, E 300 (after the 12-13 pooled update), D 299 (v5.4); titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -136,30 +136,20 @@ transfer is the problem ripening digital twins must now solve.
 
 ### D (final). Momotaro
 
-**Title:** A novel profile-likelihood identifiability framework for ripening temperature kinetics in sparse published tomato ethylene data
+D v5.4 from the Momotaro session (branch claude/momotaro-054e9b, commit 6aa3df1; two independent fact-checks plus a
+humanizer read), swapped in 2026-12-13 17:58. It replaces the simulation-only v4 (in git history), whose "about 85"
+cliff was wrong. Real Momotaro data are now fitted. The external-lab score is still pending and would add one clause
+only if it is ready before 15 Dec.
 
-**Keywords:** Solanum lycopersicum, 'Momotaro', climacteric, Arrhenius, experimental design, model calibration, random effects
+**Title:** What one laboratory's data can carry: profile likelihood for an avocado ethylene model transferred to tomato
+
+**Keywords:** Solanum lycopersicum, 'Momotaro', activation energy, profile likelihood, parameter identifiability, experimental design
 
 **Preference:** Poster
 
 **Abstract:**
 
-Ripening models use the activation energy to set how much faster fruit ripen when warmer, yet we found no published
-tomato value for ethylene production; values are borrowed or fitted without checking that data can pin them down. We
-asked whether published tomato curves can identify this parameter, presenting, to our knowledge, the first
-profile-likelihood identifiability analysis of a fruit ethylene model. Using the sampling plan of eight published
-tomato curves (Solanum lycopersicum 'Momotaro'; 154 measurements at 15, 20 and 25 °C), we simulated data sets from a
-ripening model with known activation energies (35, 59 and 90 kJ mol-1) and recovered them. With ideal data, estimates
-were close to the truth (median ratios 1.02, 0.99 and 0.93), but curvature-based error bars were up to 2.2 times
-narrower than profile intervals. The two cooler temperatures carried the information: dropping 15 °C erased 78 % of
-the precision and dropping 20 °C, 56 %. At the assumed settings, above about 85 kJ mol-1 the model allows no ethylene
-burst at 15 °C, so high values are underestimated. A 10 % spread in batch timing made the estimate more than five
-times less precise (standard deviation 3.5 to 19.0 kJ mol-1) and cut interval coverage from 11 of 12 in a matched
-control to 4 of 12. A batch timing term cut the standard deviation 3.7-fold (to 5.2 kJ mol-1) and restored coverage to
-11 of 12 when batches differed in speed, though not when they differed by a delay (7 of 12; bias -6 kJ mol-1).
-Temperature effects from sparse literature data are far less certain than single fits suggest; reliable values for
-ripening and handling plans need several cool temperatures, batch timing terms and profile intervals. No real Momotaro
-data were fitted.
+Cold-chain ripening forecasts depend on the activation energy of climacteric onset, but values transferred between fruits are rarely checked for identifiability. We transferred the ethylene module of the Gwanpua 'Hass' avocado model to tomato (*Solanum lycopersicum* 'Momotaro') and, under a hash-locked protocol, fitted it to eight published ethylene curves from one laboratory (154 points; 15, 20 and 25 °C), profiling the activation energy. The single-laboratory estimate ran to its lower bound (20 kJ mol⁻¹; profile interval cut at 20, upper limit 24, against 59 for avocado), so the protocol kept the avocado value. Post hoc diagnosis traced this to the only temperature contrast, one harvest lot that, split across the three temperatures, peaked on days 7, 7 and 6; the estimate stayed low under another initial condition or log offset. Only 5 % of squared error lay at the climacteric peak; 80 % lay in the near-zero pre-climacteric phase and slow post-climacteric tail (residual SD 0.64, log scale). With the avocado value, within-laboratory leave-one-temperature-out fits predicted the held-out curve's shape better than an empirical shape-invariant curve at 15 and 20 °C and three times worse at 25 °C. Simulations of this design (residual SD 0.15) show that once fruit at 15 °C cannot cross the model's take-off threshold (above 62 kJ mol⁻¹ at the assumed maturity), cold data carry little information, profile intervals widen three- to fourfold and estimates lean on the prior. There, colder storage left the expected standard deviation unchanged, but three riper lots split across 17.5, 20 and 25 °C more than halved it, against classic Arrhenius design advice. New-lot forecasts should be take-off probabilities (at 59 kJ mol⁻¹ and an assumed maturity spread, 39 % of simulated lots showed no 15 °C peak within 120 days) rather than dates. This is single-laboratory calibration, not validation.
 
 ---
 

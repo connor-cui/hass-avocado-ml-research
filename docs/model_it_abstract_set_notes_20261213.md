@@ -56,3 +56,18 @@ Micro-Tom is left out of A: its numbers were not final on 13 Dec (reruns after a
 - Independently, in both cultivars, early readings mislead the transferred model's onset, and level-onset coupling
   explains only part of it.
 - This is for the talk and paper. It is not an abstract claim: dev data only, and Micro-Tom's number is not yet checked here.
+
+## Note 13 (2026-12-13 17:59): D v5.4 in the set, and its overlap with A
+
+- **D v5.4 swapped in** (Momotaro commit 6aa3df1): real Momotaro data fitted, two independent fact-checks passed,
+  299 words. Checked here: the word count, no "pre-registered", no dashes, and the "classic Arrhenius design advice"
+  claim (sourced in the fact-check to Cunha & Oliveira 1997 and Bernaerts et al. 2000).
+- **New overlap risk:** A and D now both transfer the Gwanpua avocado model to tomato. They answer different questions:
+  - A: can it forecast ethylene in other laboratories (Ailsa Craig, 6 labs, locked test)?
+  - D: what can one laboratory's data identify about its temperature sensitivity (Momotaro, 1 lab, profile likelihood)?
+  The data, cultivars and methods do not overlap.
+- **For the student:**
+  - If you submit both, say in each that it is a separate cultivar and question; the titles already differ in focus.
+  - If ROSA or the committee limits one person's abstracts, A and H stay first. D is the poster.
+- **Possible cross-reference** (the student's choice, not added): D found ethylene too high before the climacteric
+  (80 % of error pre-burst). That matches the Ailsa Craig diagnosis: an early level that is too high, and a slow rise.
