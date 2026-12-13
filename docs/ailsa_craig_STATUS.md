@@ -16,6 +16,12 @@ A4+ bootbank (resumes from saved refit files), A-last testc. Each step is commit
 "rc=0" step and rerun the command above starting from the next step. After that: 19 C / 25 C sensitivity, the hash
 section and the test-C addendum, as listed below.
 
+**Progress (2026-12-13 01:30):** A1 fit (17 min), A2 lolo (5 min) and A3 sitar/baselines/directions/margin are done,
+all rc=0, each committed (d67e137 to 1c60ca5). Bootbank is running (6 workers; SITAR refits first, then 389 Gwanpua
+refits). Every 20 minutes a background loop commits the saved bootbank files, as plan section 6 asks. Plan step f (19 C and
+25 C sensitivity, steps fit/lolo/sitar/baselines/directions, 4 workers) started alongside it, as section 6 allows.
+Still to do after these: testc (provisional), freeze (manifest and hash section), and the test-C addendum.
+
 ## STOPPED HERE (2026-12-12, at the student's request) - the original resume box (kept for the record)
 
 Everything is committed and pushed on `ailsa-craig-tomato` (last Ailsa Craig commit before this note: 96b15fb). Nothing
