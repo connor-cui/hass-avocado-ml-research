@@ -63,3 +63,16 @@ The peak itself is fitted well (5 % of SSE).
 - Candidate labelled extensions already in the shared simulator: `p_ripe` (sustained ripe-tissue production) and
   `b_tail` (slower approach to f = 1), tested in the Ailsa Craig arm as variants; a left-censored observation model
   for points at the detection floor would be new code.
+
+## Exploratory variants (post hoc, labelled; `results/phase6/explore_variants.json`)
+
+| Variant | Ea_clim | Residual SD | Pre-burst share | Tail share | Ea-prior-free profile |
+|---|---|---|---|---|---|
+| frozen primary | 20.3 (bound) | 0.64 | 38.9 % | 41.0 % | 20 (cut) - 23.7 |
+| phi0: Gwanpua 2018's own small initial efflux | 20.0 (bound) | 0.42 | 14.2 % | 53.2 % | 20 (cut) - 21.4 |
+| drop01: influence check, six A3 day-0/1 zeros left out | 23.9 | 0.48 | 19.3 % | 60.4 % | 20 (cut) - 29.1 |
+
+Reading: the pre-burst misfit is mostly the quasi-steady-state initial condition (the paper's own start removes about
+two thirds of it and cuts the residual SD by a third). The low Ea survives both changes, so it is a property of
+these data (A3 peaks on days 7, 7, 6), not of the six zero points or the start. The post-climacteric tail is now the
+largest remaining misfit (53-60 %); the gated tail term is the next test. drop01 is a leverage diagnostic only.
