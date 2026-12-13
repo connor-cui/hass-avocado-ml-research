@@ -397,64 +397,99 @@ def fit_until_sigma_converges(prob, n_random, workers, seed=2026, extra=None, ma
 
 
 def summarise(prob, best):
-    shared, f0, s = prob.unpack(np.asarray(best["x"]))
-    return {"shared": shared,
-            "f0": dict(zip([s_["id"] for s_ in prob.series], np.round(f0, 4).tolist())),
-            "lab_scale": dict(zip(prob.labs, np.round(np.exp(s), 4).tolist())),
-            "sigma": prob.sigma, "cost": best["cost"],
-            "rmse_log_by_series": dict(zip([s_["id"] for s_ in prob.series],
-                                           np.round(prob.data_rmse_log(np.asarray(best["x"])), 4).tolist()))}
+    x = np.asarray(best["x"])
+    shared, f0, s = prob.unpack(x)
+    lt, lk = log_theta25_kclim25(shared)
+    out = {"shared": shared,
+           "f0": dict(zip([s_["id"] for s_ in prob.series], np.round(f0, 4).tolist())),
+           "lab_scale": dict(zip(prob.labs, np.round(np.exp(s), 4).tolist())),
+           "sigma": prob.sigma, "cost": best["cost"],
+           "theta25": float(np.exp(lt)), "kclim25": float(np.exp(lk)),
+           "rmse_log_by_series": dict(zip([s_["id"] for s_ in prob.series],
+                                          np.round(prob.data_rmse_log(x), 4).tolist()))}
+    # Acceptance pieces (protocol section 8): bounds and threshold
+    k = len(prob.free_shared)
+    lo, hi = prob.bounds()
+    at_bound = {}
+    for i, name in enumerate(prob.free_shared):
+        rng = hi[i] - lo[i]
+        at_bound[name] = bool(x[i] - lo[i] <= 0.01 * rng or hi[i] - x[i] <= 0.01 * rng)
+    out["shared_at_bound"] = at_bound
+    thr = {}
+    for i, ser in enumerate(prob.series):
+        lfs = prob._logit_fstar(shared, ser["temp"])
+        lf0 = float(np.log(f0[i] / (1 - f0[i])))
+        thr[ser["id"]] = {"logit_f0": round(lf0, 4), "logit_fstar": None if lfs is None else round(lfs, 4),
+                          "above": bool(lfs is not None and lf0 > lfs)}
+    out["threshold"] = thr
+    return out
+
+
+def acceptance_count(final, tol=0.1):
+    """Random starts ending within tol of the best negative log-likelihood (cost differences equal NLL
+    differences at fixed sigma)."""
+    best = final[0]["cost"]
+    rand = [r for r in final if r["random"]]
+    return len(rand), sum(1 for r in rand if r["cost"] - best <= tol)
+
+
+SETS = {}   # filled by model/micro_tom/sets_mt.py (primary and sensitivity series sets)
 
 
 def main():
+    from model.micro_tom import sets_mt
     ap = argparse.ArgumentParser()
     ap.add_argument("mode", choices=["fit"])
-    ap.add_argument("--starts", type=int, default=60)
-    ap.add_argument("--workers", type=int, default=5)
-    ap.add_argument("--fix-kdiff", type=float, default=None, help="kdiff_ref at 283 K")
-    ap.add_argument("--kdiff25", type=float, default=None, help="fix kdiff to this value at 25 C (d-1)")
-    ap.add_argument("--c0", choices=["phi0", "qss"], default="phi0")
-    ap.add_argument("--free-ea", action="store_true", help="estimate Ea_clim instead of fixing 59 kJ/mol")
-    ap.add_argument("--ext", choices=list(EXT_PARAM), default=None, help="labelled tomato extension")
-    ap.add_argument("--weighting", choices=["series", "lab"], default="series",
-                    help="data weights: per series (original) or per lab then series (fix 20)")
-    ap.add_argument("--censor", action="store_true", help="left-censored likelihood for non-detects (fix 24)")
+    ap.add_argument("--set", default="primary", help="series set name in sets_mt.SETS")
+    ap.add_argument("--starts", type=int, default=100)
+    ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--kdiff25", type=float, default=KDIFF25)
+    ap.add_argument("--free-kdiff", action="store_true", help="variant V1")
+    ap.add_argument("--parent", choices=["ailsa_craig", "avocado", "none"], default="ailsa_craig")
+    ap.add_argument("--lab-sd", type=float, default=None, help="variant V4: 0.3")
+    ap.add_argument("--likelihood", choices=["gauss", "t4"], default="gauss")
+    ap.add_argument("--sd-mult", type=float, default=1.0)
+    ap.add_argument("--offset-rule", choices=["primary", "one_percent"], default="primary")
+    ap.add_argument("--fixed-parent", action="store_true", help="fallback package: parent shared values held fixed")
     ap.add_argument("--tag", default="dev_full" + RUN_SUFFIX)
     a = ap.parse_args()
-    # Fix 2026-12-06 (code audit item 6): the tag must carry the development-set suffix, so a run on one set
-    # can never overwrite the other set's files.
     if not a.tag.endswith(RUN_SUFFIX):
-        raise SystemExit(f"--tag {a.tag!r} must end with {RUN_SUFFIX!r} for development set {DEV_SET_ID}")
+        raise SystemExit(f"--tag must end with {RUN_SUFFIX}")
     OUT.mkdir(parents=True, exist_ok=True)
-    series = load_series(DEV_SERIES)
+    series = load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule)
     fixed = {}
-    if a.fix_kdiff:
-        fixed["kdiff_ref"] = a.fix_kdiff
-    if a.kdiff25:
+    if not a.free_kdiff:
         fixed["kdiff_ref"] = float(kdiff_ref_from_25c(a.kdiff25))
-    prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode=a.c0, free_ea=a.free_ea, ext=a.ext,
-                   weighting=a.weighting, censor=a.censor)
+    if a.fixed_parent:
+        ps = parent_shared("ailsa_craig")
+        fixed.update({k: ps[k] for k in ["Vmax", "kclim_ref", "Km_clim"]})
+    prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode="qss", weighting="lab",
+                   parent=None if (a.parent == "none" or a.fixed_parent) else a.parent,
+                   lab_sd=a.lab_sd, likelihood=a.likelihood, free_kdiff=a.free_kdiff)
     t0 = time.time()
-    res, hist = fit_until_sigma_converges(prob, a.starts, a.workers)
-    # Final acceptance round at the converged sigma: fresh random starts only (plus the incumbent).
+    res, hist = fit_until_sigma_converges(prob, max(10, a.starts // 3), a.workers)
     final = multistart(prob, a.starts, a.workers, seed=9001, extra=[res[0]["x"]])
     final = [r for r in final if r.get("ok") or np.isfinite(r["cost"])]
+    n_rand, n_hit = acceptance_count(final)
+    rerun = False
+    if n_hit < 5 and prob.free_shared:
+        more = multistart(prob, 300, a.workers, seed=9301, extra=[final[0]["x"]])
+        final = sorted(final + [r for r in more if r.get("ok") or np.isfinite(r["cost"])],
+                       key=lambda r: r["cost"])
+        n_rand, n_hit = acceptance_count(final)
+        rerun = True
     best = final[0]
-    tol = 1e-3 * max(1.0, abs(best["cost"]))
-    rand = [r for r in final if r["random"]]
-    n_hit = sum(1 for r in rand if r["cost"] - best["cost"] <= tol)
     summ = summarise(prob, best)
-    summ.update({"random_starts_final": len(rand), "random_starts_reaching_best": n_hit,
-                 "starts_reaching_best": n_hit, "sigma_history": hist,
-                 "neg_loglik": prob.neg_loglik(np.asarray(best["x"])),
-                 "fixed": prob.fixed, "options": prob.options(),
-                 "minutes": round((time.time() - t0) / 60, 1),
-                 "waterfall": [r["cost"] for r in final],
-                 "final_seed_block": 9001})
+    summ.update({"set": a.set, "series": [s_["id"] for s_ in series],
+                 "random_starts_final": n_rand, "random_starts_within_0p1_nll": n_hit, "rerun_300": rerun,
+                 "convergence_pass": bool(n_hit >= 5 or not prob.free_shared),
+                 "sigma_history": hist, "neg_loglik": prob.neg_loglik(np.asarray(best["x"])),
+                 "fixed": prob.fixed, "options": prob.options(), "minutes": round((time.time() - t0) / 60, 1),
+                 "waterfall": [r["cost"] for r in final], "final_seed_block": 9001})
     (OUT / f"fit_{a.tag}.json").write_text(json.dumps(summ, indent=2))
     (OUT / f"fit_{a.tag}_best_x.json").write_text(json.dumps(best["x"]))
-    print(json.dumps({k: summ[k] for k in ["shared", "lab_scale", "sigma", "cost", "starts_reaching_best",
-                                           "minutes"]}, indent=1))
+    print(json.dumps({k: summ[k] for k in ["shared", "theta25", "kclim25", "lab_scale", "sigma", "cost",
+                                           "random_starts_within_0p1_nll", "shared_at_bound", "minutes"]}, indent=1))
 
 
 if __name__ == "__main__":

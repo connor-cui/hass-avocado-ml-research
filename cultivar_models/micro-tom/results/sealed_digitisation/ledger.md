@@ -16,9 +16,13 @@ never read the sealed folder. No values appear here.
 | C017 | A | design_notes.md | — | 2f333b9fbd16ec952bda5def7555324606fe3e8368aebf6b375f92688b920992 | | | | 2026-12-13 |
 | C017 | source | article.pdf | — | f79abcfc97266619a09d52b82ed0a80e7f6832d72ce2c22cd0c5f512965dc4b8 | | | | 2026-12-13 |
 | C017 | source | fig4.webp | — | ab25d1cc84c9a73b4e9ae9a3d59d9b5944910876a8524509f15355216e51aba4 | | | | 2026-12-13 |
+| C132a | A | passA.csv | 9 | 90fed0da9b53df85122312d79bc6549f53071ce70735ea06308aab1da420fb42 | uL kg-1 h-1, x1 | none | none (day-0 marker shared by three curves; 2 partly covered) | 2026-12-13 |
+| C132b | A | passA.csv | 15 | cc84a1c18fe7ba290c999214aeef2eb4bd316058d7f37e7d96d1a4d51c8a711e | uL kg-1 h-1, x1 | none | none (shared day-0 marker; 2 partly covered; 1 error bar blank) | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
   taken from the final file after pass B and the comparator.
 - The C022 digitiser reported that the project's Write-tool hook blocked the sealed path, so it wrote with shell
   commands, after checking that `sealed/` is git-ignored.
+- C132a/b pass A read the vector drawing of Fig 4A from the open-access PDF (PMC cloud copy, MD5 matched to the
+  PMC manifest). The PMC website and Europe PMC returned bot-check pages, which were not bypassed.
