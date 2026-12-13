@@ -41,7 +41,7 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13).** Phase 1 is CLOSED.
+**Exact resume point (2026-12-13).** Phase 1 is CLOSED. Phase 2 steps 1-2 done (ed17b22); step 3 (independent inclusion check) RUNNING. If this session died, rerun step 3 with the same limits.
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
 
