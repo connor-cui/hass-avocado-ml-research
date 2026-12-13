@@ -49,6 +49,10 @@ never read the sealed folder. No values appear here.
 | C301a | A | passA.py | — | 7c4d01e8432f73161ea19399c355d9c0eadfe3965601ce15e9e79038e81bb66a | | | | 2026-12-13 |
 | C301b | A | passA.csv | 4 (stage axis) | fd65adb21ff7946e9d9370a927a634cca35184d95177918528cdc3d91e2615ed | pmol kg-1 s-1, x0.088092 | as C301a, plus a breaker start | 1 half covered | 2026-12-13 |
 | C301b | A | passA.py | — | 1094490faf3206256cf451eca4f54e229f9a39939fed6e15847412faa1f453ae | | | | 2026-12-13 |
+| C301a | B | passB.csv | 4 (1 blank: fully hidden) | e463cd8bc69860d4dc0edc61115d832ed37acf17830279ad39c5e26c6ba95db2 | pmol kg-1 s-1, x0.088092 | none | 1 fully hidden | 2026-12-13 |
+| C301a | B | passB.py | — | b973d3024372b2ce59d0213639bbc8e18a997199293b029fefab0331ea3e928e | | | | 2026-12-13 |
+| C301b | B | passB.csv | 4 | ceda542d5b7e42e9930b8a9cef2188d0080c012ad32e436e132a84cf132c8e50 | pmol kg-1 s-1, x0.088092 | none | 1 partly covered | 2026-12-13 |
+| C301b | B | passB.py | — | 0d47bf1a9696b02c9902415b6bfffe8bd52eb2e422ca3966aee4fbdfbb285787 | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -64,3 +68,4 @@ Notes:
 - All 6 primary test series are final, every pair agrees and none is dig-disagree. 4-point check: C153 has 13 points, so all pass. Secondary C301a/b (stage axis, descriptive) are pending.
 - C301a/b: the digitiser applied the withdrawn units rule v1 and flagged them units-unresolved. Under rule v2 (deviations log, 12-13) a per-mass unit read from the axis label resolves them, unless a unit doubt is recorded. These series are secondary and descriptive only.
 - Units rule v2, test (c), sealed yes/no check (2026-12-13; text columns only): every primary test series (C017, C022, C132a, C132b, C300, C153) has a per-mass rate unit and no recorded unit doubt. All are resolved, fresh weight, c = 0.1. In C300 the axis prints the gas as "C2H2" where the Methods say C2H4, but the rate unit (uL kg-1 h-1) agrees in both. Both passes call it a typo. This is a gas-name typo, not a unit conflict, so test (b) is not triggered.
+- C301a: pass A placed the fully hidden stage-M control marker at the centre of the covering marker (flagged hidden = yes). Pass B left it blank. The spec says to leave fully hidden markers blank and never invent points, so the comparator drops pass A rows flagged hidden = yes (rule-based adapter, applied before comparison).
