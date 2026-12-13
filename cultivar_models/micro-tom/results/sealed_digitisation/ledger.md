@@ -42,6 +42,8 @@ never read the sealed folder. No values appear here.
 | C153 | A | design_notes.md | — | e910f44e3b0c945b5c16cf31dd2aa5d8816503bac980492c2de53925e60f8506 | | | | 2026-12-13 |
 | C153 | source | fig2_NPH-246-2392-g003.jpg | — | 752d4aa9adb03f3ca7ee76b67bfe225c564ebd1a10e812b202dac4bdca49d2f0 | | | | 2026-12-13 |
 | C153 | source | pmc.xml | — | e6b510d6ffaaa4826839413fa5c6de7f03f0bd5dfd91d51f61423876b5534638 | | | | 2026-12-13 |
+| C153 | B | passB.csv | 15 (2 blank: fully hidden) | c978cfc46410ad23601e90215bfe11b77a3c7e15c5232cce11d267852561d061 | nL g-1 h-1, x1 | none | 2 fully hidden | 2026-12-13 |
+| C153 | B | passB.py | — | 6d3b8c84948c25abb21716a99d747e05ac2aa63ef6408f05e82444cc26bd93de | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
