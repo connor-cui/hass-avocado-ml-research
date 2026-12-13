@@ -1,0 +1,9 @@
+noise,model,stage,all_2000,without_k388,n_k388
+gwanpua_sigma_sensitivity,gw,BR+,"[0.545, 1.889, 4.0]","[0.545, 1.889, 4.0]",1
+gwanpua_sigma_sensitivity,gw,MG,"[1.545, 2.286, 3.286]","[1.545, 2.286, 3.287]",1
+gwanpua_sigma_sensitivity,sitar,BR+,"[1.182, 2.0, 3.4]","[1.182, 2.0, 3.4]",1
+gwanpua_sigma_sensitivity,sitar,MG,"[1.167, 2.0, 3.4]","[1.167, 2.0, 3.4]",1
+sitar_s_headline,gw,BR+,"[0.75, 1.875, 3.4]","[0.75, 1.875, 3.4]",1
+sitar_s_headline,gw,MG,"[1.737, 2.343, 3.0]","[1.737, 2.333, 3.0]",1
+sitar_s_headline,sitar,BR+,"[1.333, 2.0, 3.0]","[1.333, 2.0, 3.0]",1
+sitar_s_headline,sitar,MG,"[1.333, 2.0, 3.0]","[1.333, 2.0, 3.0]",1

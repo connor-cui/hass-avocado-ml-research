@@ -111,3 +111,14 @@ registration; one independent critique applied first. `git show 59d1c9c:docs/ail
 | File (at 59d1c9c) | SHA-256 |
 |---|---|
 | `docs/ailsa_craig_testB_AMENDMENT1_20261212.md` | `d7f97af6c3b505d44b2f4cb3019d711126b6f83fb7d217a5a6bfecd2309d6e1f` |
+
+### Test B step 3: frozen 6-lab fits (2026-12-13)
+
+Step g of the step-3 plan. No test-B or test-C value opened. `git show <commit>:<path> | sha256sum` (LF-normalised).
+
+| File | SHA-256 |
+|---|---|
+| `results/ailsa_craig_testB_step3/MANIFEST.json` | `7eb17e87a00bfe9b831bb236d7e945f9ba0b84b6c2b784610571bdeefb6ab0ec` |
+| `docs/ailsa_craig_testB_step3_FROZEN_FITS_20261213.md` | `e2e2b99b927700a60db7b136c174439f4ebb8e85b4a992c4475980b51f735195` |
+
+Any later refit is a logged deviation.
