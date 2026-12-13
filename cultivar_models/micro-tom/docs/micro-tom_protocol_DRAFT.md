@@ -222,8 +222,8 @@ full text was closed.
 ## 8. Model and transfer table
 
 - **Equations:** Gwanpua, Qian & East (2018) Eqs. 1, 2 and 4 with Arrhenius Eq. 11, imported from
-  `model/ailsa_craig/simulate_ac.py` at tag `cultivar-pipeline-v1` (unchanged). The QSS start and C2H4 outside = 0
-  (air) are as in Gwanpua v2.
+  `model/ailsa_craig/simulate_ac.py` at tag `cultivar-pipeline-v1` (unchanged). The initial internal ethylene is at
+  its quasi-steady state (QSS) and outside C2H4 = 0 (air), as in the Ailsa Craig fit (`c0_mode = qss`).
 - **Identifiable parameterisation:** theta = kdiff Km_clim / Vmax at 25 C; kclim at 25 C; take-off threshold f*;
   f0 per series on the gap scale (logit f0 - logit f*).
 
@@ -231,21 +231,32 @@ full text was closed.
 |---|---|---|---|
 | Ea_clim 59 kJ/mol, Ea_diff 19 kJ/mol, Ea_Vmax 0 | keep (borrowed) | avocado (Gwanpua 2018 Table 2) | 20-26 C is too narrow to estimate them; same as Ailsa Craig |
 | kdiff | fixed at 15 d^-1 at 25 C; 10 and 25 as sensitivities | Ailsa Craig registered spec | not identifiable together with Km_clim (Ailsa Craig Stage 2) |
-| rho | 1000 kg m^-3 | Ailsa Craig | measured tomato density |
+| rho | 1000 kg m^-3 | Ailsa Craig | approximate fruit density, as in the Ailsa Craig fit |
 | kclim at 25 C, theta | **refit** on Micro-Tom development data, with a fixed prior N(parent, 1.0^2) on the log scale | **Ailsa Craig refit primary** (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json`, SHA-256 `97996484...495c`); avocado values as a sensitivity | brief: Micro-Tom's dwarf (d) mutation means the climacteric-trigger terms are refitted, not transferred; Ailsa Craig is the same species and used the same parameterisation |
+| f* (take-off threshold) | refit, with the same fixed prior N(parent, 1.0^2) on the logit scale | Ailsa Craig refit | as for kclim and theta |
 | f0 | per series (gap scale), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
 | lab scale, sigma | refit | — | section 7 |
 
-- **No tuning:** development has 3 scoring folds (section 5), fewer than 4, so there is no inner cross-validation and no tuned
-  prior strength. The prior SD of 1.0 is fixed now.
-- **Fit acceptance:**
-  - at least 100 Latin-hypercube starts, and at least 5 reaching the best objective;
-  - no shared parameter at a bound;
+- **Avocado sensitivity values:** computed from Gwanpua (2018) Table 2 into theta, kclim at 25 C and f* by the same
+  transform the parent file uses. They are computed by code before any Micro-Tom fit and committed with their hash.
+- **Parent overlap (disclosed).** The Ailsa Craig parent contains no Micro-Tom series. One of its four labs, CAN09
+  (Ailsa Craig, 20 C), is at UC Davis, the institute of test cluster P13. The parent's shared values therefore carry
+  some UC Davis data of another cultivar. The avocado-parent verdict set (section 12) has no such overlap. If the two
+  disagree, the wording is "depends on parent source".
+- **No tuning:** with fewer than 4 development scoring folds (3 at the freeze; section 5), there is no inner
+  cross-validation and no tuned prior strength. The prior SD of 1.0 is fixed now.
+- **Fit acceptance (pass/fail), for the full-development fit:**
+  - at least 100 Latin-hypercube starts, with at least 5 ending within 0.1 of the best negative log-likelihood;
+  - no shared parameter (theta, kclim at 25 C, f*) within 1 % of a bound;
   - every development series' f0 above f*;
-  - profile-likelihood intervals for theta, kclim at 25 C and f*;
-  - synthetic recovery with bias reported beside every estimate (never refitting generated data as if measured);
+  - the 95 % profile-likelihood interval of theta, kclim at 25 C and f* closes inside the bounds.
+  - If any of these fails, it is a transfer failure: section 11.5 and claim page 6c.
+- **Reported only (never pass/fail):**
+  - synthetic recovery, with bias reported beside every estimate (generated data are never refitted as if
+    measured);
   - the scale-symmetry check.
-  - If any of these fails, it is a transfer failure (claim page 6c).
+- **Fold fits** (leave-one-lab-out) use the same rules. A fold that fails is reported as failed with its reason, and
+  development results are given over the remaining folds, labelled incomplete (claim page 6d).
 - **Fallback package (named now):** the Ailsa Craig parent shared parameters held fixed, with only f0 groups, lab
   scales and sigma refitted on Micro-Tom development data. It is scored as a labelled secondary result.
 
@@ -276,25 +287,34 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
 - **Tasks:** cold start (primary). Warm start (k = 2 first points known; comparator SITAR-type with shift and size
   fitted to those points) is secondary and, per the claim page's fixed sequence, descriptive unless the primary
   passes.
-- **Named candidate variants (cap 5 per task, cold):**
+- **Named candidate variants (cold task):**
   - V1: kdiff estimated freely instead of fixed;
   - V2: f0 group by start stage plus a linear storage-temperature covariate;
-  - V3: a post-peak first-order loss of climacteric capacity (one extra rate). Tested only if the Phase 7
-    diagnostics show a systematic post-peak residual (section 13). AGENTS.md forbids pathways without a
-    demonstrated need.
-  - V4: lab-scale prior SD 0.3 instead of 0.6;
-  - V5: Student-t likelihood (nu = 4) as the fitting likelihood.
-  - Warm task: V1 and V5 only.
+  - V3: a post-peak first-order loss of climacteric capacity (one extra rate). Evaluated only if the Phase 7
+    diagnostics show a systematic post-peak residual: the mean residual (observed minus forecast z) after the
+    observed peak has the same sign in every development fold, and its pooled mean over series exceeds 2 standard
+    errors. The project rules forbid added pathways without a demonstrated need.
+  - V4: lab-scale prior SD 0.3 instead of 0.6.
+  - The Student-t likelihood is a verdict set (section 12), not a variant.
+  - Warm task: V1 only.
   - Anything else is exploratory and never tested.
-- **Development decision rule** (Ailsa Craig rule on this cultivar's metric), for the model package vs the
-  SITAR-type comparator and for each variant vs the model package:
-  - mean leave-one-lab-out shape-score gain of at least 10 % of the comparator's;
-  - at least 75 % of development labs improved (3 of 3 with 3 labs);
-  - no lab worse by more than 3 x the 10 % margin;
-  - the exact sign-flip p is reported (smallest 0.125 at 3 labs) and never decides.
-  - A verdict counts only if it is the same in the primary set and every verdict set (section 12).
-  - Selection adjustment: all variants are shown; the best variant's sign-flip p is also reported times the number
-    of variants tried (Bonferroni), and labelled.
+- **Development decision rule** (the Ailsa Craig rule on this cultivar's metric), for the model package vs the
+  SITAR-type comparator, and for each variant vs the model package:
+  - the mean leave-one-lab-out lab-score gain is at least m_dev = 10 % of the comparator's mean development lab score;
+  - at least 75 % of development folds improved, rounded up, so with 3 or fewer folds every fold must improve. A
+    fold is improved if it is a win under the categories of section 11.2 (grid rule for unstated temperatures);
+  - no fold worse by more than 3 m_dev;
+  - the exact sign-flip p is reported (smallest 0.125 at 3 folds) and never decides.
+  - With fewer than 2 folds the rule is not applied; claim page 6d.
+  - A verdict counts only if it is the same in the primary set and in every verdict set (section 12).
+  - Selection adjustment: all variants are shown. The best variant's sign-flip p is also reported multiplied by 4,
+    the fixed number of named variants (V1-V4), and labelled.
+- **Which package goes to the test (fixed now):** always the primary model package as specified in this protocol.
+  - The development result changes only the development wording (claim page 6d).
+  - A variant that passes the development rule is scored on the test as a labelled secondary, never as the verdict.
+    If several pass, each is reported.
+  - If the package loses to the comparator in development, the test still runs with this page's wording (brief,
+    Phase 7).
 
 ## 11. External test
 
