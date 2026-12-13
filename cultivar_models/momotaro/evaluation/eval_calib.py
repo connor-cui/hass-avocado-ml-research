@@ -12,7 +12,8 @@ For every dataset: prior-free fit (4 starts at the truth, as criterion 4), then 
 25, 30, ..., 145 plus the truth and the minimiser, giving the joint-MAP and the Laplace-corrected profiles.
 
 Per dataset it stores the curves and the profile value at the truth, W = 2 * dev(truth), for both versions.
-Metrics (summary): coverage at the chi-square cut; the 95th percentile of W per cell and pooled; leave-one-out
+Metrics (summary): coverage at the chi-square cut; bias of the joint and of the Laplace-profile grid minimiser
+(W1 diagnostic) and the random effects' effective degrees of freedom with a REML-type sigma; the 95th percentile of W per cell and pooled; leave-one-out
 calibrated coverage (cut for dataset i = the 95 % order statistic of W over the other datasets of the same cell,
 i.e. their maximum when n <= 20, a deliberately conservative choice); widths and interval scores under each cut;
 curve shape (one-sided at the upper bound, number of separate dips below the cut).
@@ -109,6 +110,20 @@ def summarise():
             d[f"{ver}_cut_at_upper_bound_chi2"] = one_sided
             d[f"{ver}_multi_dip"] = int(sum(x > 1 for x in dips))
         xh = np.array([r["xhat"] for r in rs]); d["prior_free_bias"] = float(np.mean(xh - tr))
+        # W1 diagnostic (research note joint_map_bias.md): bias of the Laplace-profile minimiser vs the joint one;
+        # what disappears is the joint-mode effect, what stays is ordinary small-sample (Box-type) bias
+        xl = []
+        for r in rs:
+            g = np.array(r["curve"]["grid"]); dl = np.array(r["curve"]["dev_laplace"], float)
+            xl.append(g[np.nanargmin(dl)] if np.isfinite(dl).any() else np.nan)
+        xl = np.array(xl, float)
+        d["laplace_min_bias"] = float(np.nanmean(xl - tr)); d["joint_grid_min_bias"] = float(np.mean(
+            [np.array(r["curve"]["grid"])[np.nanargmin(r["curve"]["dev_joint"])] - tr for r in rs]))
+        sg = [(r["re_df"]["sigma"], r["re_df"]["sigma_reml_type"], r["re_df"]["re_df"]) for r in rs
+              if isinstance(r.get("re_df"), dict) and "sigma" in r["re_df"]]
+        if sg:
+            sg = np.array(sg); d["sigma_joint_median"] = float(np.median(sg[:, 0]))
+            d["sigma_reml_type_median"] = float(np.median(sg[:, 1])); d["re_df_median"] = float(np.median(sg[:, 2]))
         d["median_runtime_s"] = float(np.median([r["runtime_s"] for r in rs]))
         out[f"{key[0]}|{key[1]}"] = d
     allW = {ver: np.array([r[f"W_{ver}"] for r in rows], float) for ver in ("joint", "laplace")}
