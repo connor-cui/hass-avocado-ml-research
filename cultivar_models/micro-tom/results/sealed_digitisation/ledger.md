@@ -44,6 +44,11 @@ never read the sealed folder. No values appear here.
 | C153 | source | pmc.xml | — | e6b510d6ffaaa4826839413fa5c6de7f03f0bd5dfd91d51f61423876b5534638 | | | | 2026-12-13 |
 | C153 | B | passB.csv | 15 (2 blank: fully hidden) | c978cfc46410ad23601e90215bfe11b77a3c7e15c5232cce11d267852561d061 | nL g-1 h-1, x1 | none | 2 fully hidden | 2026-12-13 |
 | C153 | B | passB.py | — | 6d3b8c84948c25abb21716a99d747e05ac2aa63ef6408f05e82444cc26bd93de | | | | 2026-12-13 |
+| C153 | compare | final.csv | 13 | 2dfcc2fc7272f2a391b2bcf088244631b1c7015dbd11b31a5c9c3489c3a116be | | 13/13 matched (2 blank rows dropped), 0 disputed, median abs dz 0.0063, max 0.0762; label none | | 2026-12-13 |
+| C301a | A | passA.csv | 4 (stage axis) | bb491ee6a8f93d1fa28ba0ab1f04d156e2671cbd941ff74299558a4b04215257 | pmol kg-1 s-1, x0.088092 (FW, axis label) | stage-axis class (secondary); X2 ambiguous; X1/X3/X4 not triggered | 1 fully hidden (placed at the covering marker, wider tolerance) | 2026-12-13 |
+| C301a | A | passA.py | — | 7c4d01e8432f73161ea19399c355d9c0eadfe3965601ce15e9e79038e81bb66a | | | | 2026-12-13 |
+| C301b | A | passA.csv | 4 (stage axis) | fd65adb21ff7946e9d9370a927a634cca35184d95177918528cdc3d91e2615ed | pmol kg-1 s-1, x0.088092 | as C301a, plus a breaker start | 1 half covered | 2026-12-13 |
+| C301b | A | passA.py | — | 1094490faf3206256cf451eca4f54e229f9a39939fed6e15847412faa1f453ae | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -56,3 +61,5 @@ Notes:
 - 4-point check (protocol section 5): C022 final has 7 rows and C017 final has 5 rows, so both pass. C300 (5) and C132a (9) still need pass B and the comparator.
 - 4-point check, test series so far: C017 5, C022 7, C132a 9, C300 5. All pass. C153 is pending.
 - C153: all of its design flags were already known at the freeze (unstated temperature: grid rule; Micro-Tom by the background rule). The low-resolution figure gives the doubled digitisation floor (section 7). The categorical x axis was read from tick labels. No PDF was obtained (bot check not bypassed).
+- All 6 primary test series are final, every pair agrees and none is dig-disagree. 4-point check: C153 has 13 points, so all pass. Secondary C301a/b (stage axis, descriptive) are pending.
+- C301a/b: the digitiser applied the withdrawn units rule v1 and flagged them units-unresolved. Under rule v2 (deviations log, 12-13) a per-mass unit read from the axis label resolves them, unless a unit doubt is recorded. These series are secondary and descriptive only.

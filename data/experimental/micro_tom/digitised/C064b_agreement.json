@@ -1,0 +1,18 @@
+{
+ "n_passA": 20,
+ "n_passB": 20,
+ "matched_pairs": 20,
+ "time_tolerance_days": 0.5,
+ "disputed_before_passC": 0,
+ "disputed_after_passC": 0,
+ "passC_used": false,
+ "median_abs_dz": 0.0011,
+ "max_abs_dz": 0.0151,
+ "n_final_rows": 20,
+ "label": "none",
+ "sha256": {
+  "passA": "6e4b618821f6a2969d18b14f45a7b801b04c99d7966fbd28dfc28affb3eabab4",
+  "passB": "7857372cfc9b36d51eda437d704d5561658781e94ed73c3018543b988b90fd89",
+  "final": "16456c5b59555a4b04f1b8e6c2e06153cdef7e222348b2348e98eaf2969bc12d"
+ }
+}
