@@ -41,7 +41,7 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13).** Phase 1 is CLOSED. Phase 2: section 14 satisfied (draft v0.6, 5226eda). Pre-freeze review 1 (cold read) DONE: findings saved in `results/protocol/prefreeze_review_coldread.md` (7 must-fix, mostly section 11 restating the claim page's d_j / categories / verdict rows, and missing consequences). Review 2 (methods/statistics) RUNNING; if this session died, rerun it with the same brief (read protocol, claim page, inclusion differences, inventory and clusters; verdict, blocking, should-fix). NEXT: one v0.7 rewording pass fixing both reviews, then draft the test list and stop at the Phase 3 freeze for the student's yes (the hypothesis sentence is still owed).
+**Exact resume point (2026-12-13).** Phase 1 is CLOSED. Phase 2: section 14 satisfied (draft v0.6, 5226eda). Pre-freeze review 1 (cold read) DONE: findings saved in `results/protocol/prefreeze_review_coldread.md` (7 must-fix, mostly section 11 restating the claim page's d_j / categories / verdict rows, and missing consequences). Review 2 (methods/statistics) DONE: "not yet", 5 blocking items, saved in `results/protocol/prefreeze_review_methods.md`. NEXT: one v0.7 rewording pass fixing both reviews, then draft the test list and stop at the Phase 3 freeze for the student's yes (the hypothesis sentence is still owed).
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
 
