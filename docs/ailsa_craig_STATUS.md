@@ -1,7 +1,25 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-12 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 03:10 EST.
+
+## OVERNIGHT 2026-12-13: diagnostics, research and fix study (development data only)
+
+Under the student's overnight instruction (work through to 9:00, take many metrics, find what is wrong, research fixes,
+start fixing). Nothing here touches test B or re-scores test A.
+1. Metric battery on the 6-lab dev LOLO: `model/ailsa_craig/diagnostics_dev6.py` -> `results/ailsa_craig_diagnostics_dev6/`
+   (ecf6705). Diagnosis: `docs/ailsa_craig_diagnosis_20261213.md` (db86e70; finding 5 corrected in cfe8e52: per lab, v2
+   0.885 beats naive 0.976 and template 1.052; the pooled-point figures were the ones close to naive).
+2. Deep research: `reports/Ailsa Craig diagnostic fixes.md` + 5 notes (d0e693c). Key result: at fast gas exchange the
+   transferred model can only make a mirror-image (time-symmetric) peak, which explains the slow rise, the too-high
+   start and the runs of same-sign residuals.
+3. Fix study, plan first (045f1be): `docs/ailsa_craig_fix_study_PLAN_20261213.md`. Variants declared before any result in
+   `results/ailsa_craig_fixes/variants.csv` (15bb16d, e99a40d, round 2 85b8b32; budget deviation logged). Harness
+   `model/ailsa_craig/fixes_lolo.py` (frozen modules imported, not edited). **Running** in the background, one variant at a
+   time, each auto-committed: base, lag, cap, ea_prior, hill, hill_lag (hier and conformal are computed from the same fits).
+   **If the PC stopped:** rerun the missing variants with
+   `.venv/Scripts/python.exe -I model/ailsa_craig/fixes_lolo.py <variant> --workers 3 --starts 8`.
+   Then: compare to base with the plan's decision rule, run an independent critique, write the results note.
 
 ## RESUMED 2026-12-13: test-B step 3 running in batches
 
