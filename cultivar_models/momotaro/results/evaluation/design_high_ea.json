@@ -1,0 +1,1710 @@
+{
+ "note": "Which extra data would pin down a HIGH Ea? (W3; research report design recommendation.) AI-written (Claude),\n2026-12-13. Gate-free and synthetic: development y/z are discarded on load; fits nothing.\n\nExpected (Fisher plus prior) SD of Ea at true Ea 75, 85, 90 and 100 kJ/mol (f0 0.24, prior centre), frozen model and\ntiming random effect tau 0.3, for the real design and for candidate additions: a 17.5 C lot (to day 25), a 15 C\nwindow extended to day 40 and to day 60, a second 20 C lot, a 12 C series, and a 17.5 C lot plus the 15 C extension.\nEach run also records which temperatures can take off (f0 > f*(T)). Added 12-13 after the first run showed no cold\narm takes off at Ea >= 85 when it has the A3 maturity: riper added lots (their own free f0 group, true f0 0.35 or\n0.5) at 15 and 17.5 C, because the take-off threshold is a maturity threshold.\nCaveat: Fisher information is local. Near the take-off kink it can mislead (a series that cannot take off carries\nalmost no local Ea information, yet its \"no take-off\" is information that Ea is above a value). The ranking of\ndesigns is the useful output; absolute SDs at Ea >= 85 are not intervals. The next step for a chosen design is\nsimulated re-profiling (expected profile on noise-free data), which needs fits.\nOutput: results/evaluation/design_high_ea.json.  Usage: python -I evaluation/eval_design_highea.py\n",
+ "rows": [
+  {
+   "ea": 75.0,
+   "design": "as_is",
+   "tau": 0.0,
+   "sd_ea": 9.47205633874251,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "as_is",
+   "tau": 0.3,
+   "sd_ea": 10.910572264565015,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+17.5C_lot",
+   "tau": 0.0,
+   "sd_ea": 4.032882214192748,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.0051,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.9949
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": true,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+17.5C_lot",
+   "tau": 0.3,
+   "sd_ea": 6.472802265400254,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.0051,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.9949
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": true,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 9.472056338743144,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 10.910572264565536,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "15C_to_d60",
+   "tau": 0.0,
+   "sd_ea": 9.472056338743528,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "15C_to_d60",
+   "tau": 0.3,
+   "sd_ea": 10.910572264566033,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+20C_lot",
+   "tau": 0.0,
+   "sd_ea": 8.537179466240373,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6306,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3694
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+20C_lot",
+   "tau": 0.3,
+   "sd_ea": 10.46165063298933,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6306,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3694
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+12C",
+   "tau": 0.0,
+   "sd_ea": 9.465916196992184,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+12C",
+   "tau": 0.3,
+   "sd_ea": 10.901694615239531,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 4.032882214191578,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.0051,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.9949
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": true,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 6.472802265396571,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.0051,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.9949
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": true,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "as_is",
+   "tau": 0.0,
+   "sd_ea": 10.31849941650909,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "as_is",
+   "tau": 0.3,
+   "sd_ea": 11.321856402655701,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+17.5C_lot",
+   "tau": 0.0,
+   "sd_ea": 10.31250867590649,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+17.5C_lot",
+   "tau": 0.3,
+   "sd_ea": 11.31346511616665,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 10.318499416508464,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 11.321856402654578,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "15C_to_d60",
+   "tau": 0.0,
+   "sd_ea": 10.318499416508192,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "15C_to_d60",
+   "tau": 0.3,
+   "sd_ea": 11.321856402654422,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+20C_lot",
+   "tau": 0.0,
+   "sd_ea": 9.50146645695167,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6306,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3694
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+20C_lot",
+   "tau": 0.3,
+   "sd_ea": 10.883811299890686,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6306,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3694
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+12C",
+   "tau": 0.0,
+   "sd_ea": 10.313395791246402,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+12C",
+   "tau": 0.3,
+   "sd_ea": 11.314877316812954,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 10.312508675906777,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 11.313465116167224,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "as_is",
+   "tau": 0.0,
+   "sd_ea": 10.01646237681408,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "as_is",
+   "tau": 0.3,
+   "sd_ea": 11.337497490470417,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+17.5C_lot",
+   "tau": 0.0,
+   "sd_ea": 10.01193960056324,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+17.5C_lot",
+   "tau": 0.3,
+   "sd_ea": 11.330689087371564,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 10.016462376813758,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 11.337497490470305,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "15C_to_d60",
+   "tau": 0.0,
+   "sd_ea": 10.016462376812793,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "15C_to_d60",
+   "tau": 0.3,
+   "sd_ea": 11.337497490468754,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+20C_lot",
+   "tau": 0.0,
+   "sd_ea": 9.309247192015587,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6307,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3693
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+20C_lot",
+   "tau": 0.3,
+   "sd_ea": 10.898031759615765,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6307,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3693
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+12C",
+   "tau": 0.0,
+   "sd_ea": 10.012497029211765,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+12C",
+   "tau": 0.3,
+   "sd_ea": 11.33158998830508,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 10.01193960056331,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 11.330689087371603,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "as_is",
+   "tau": 0.0,
+   "sd_ea": 9.46617916235102,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "as_is",
+   "tau": 0.3,
+   "sd_ea": 13.39920502622209,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+17.5C_lot",
+   "tau": 0.0,
+   "sd_ea": 9.463541855292886,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+17.5C_lot",
+   "tau": 0.3,
+   "sd_ea": 13.393455425119118,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 9.466179162341648,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 13.399205026203184,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "15C_to_d60",
+   "tau": 0.0,
+   "sd_ea": 9.466179162340774,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "15C_to_d60",
+   "tau": 0.3,
+   "sd_ea": 13.399205026199096,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+20C_lot",
+   "tau": 0.0,
+   "sd_ea": 8.720834922741751,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6309,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3691
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+20C_lot",
+   "tau": 0.3,
+   "sd_ea": 12.322401127795334,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 0.6309,
+    "A3-F2-25C": 0.0,
+    "X-20C-b": 0.3691
+   },
+   "takeoff": {
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+12C",
+   "tau": 0.0,
+   "sd_ea": 9.463712458555339,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+12C",
+   "tau": 0.3,
+   "sd_ea": 13.393878072757738,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-12C": 0.0
+   },
+   "takeoff": {
+    "12.0": false,
+    "15.0": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.0,
+   "sd_ea": 9.463541855298185,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+17.5C_and_15C_to_d40",
+   "tau": 0.3,
+   "sd_ea": 13.393455425127076,
+   "ea_info_share": {
+    "A1-F2-T1": 0.0,
+    "A1-F2-T2": 0.0,
+    "A1-F2-T3": 0.0,
+    "A1-F2-T4": 0.0,
+    "A1-F2-T5": 0.0,
+    "A3-F2-15C": 0.0,
+    "A3-F2-20C": 1.0,
+    "A3-F2-25C": 0.0,
+    "X-17C": 0.0
+   },
+   "takeoff": {
+    "15.0": false,
+    "17.5": false,
+    "20.0": true,
+    "25.0": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 9.201530683289494,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 10.602131963757694,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.0,
+   "sd_ea": 8.894841467264122,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.3,
+   "sd_ea": 10.51843814435865,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 6.6313430028061875,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 10.626975993649735,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 6.119591185893141,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 75.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 9.398893500181853,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 10.313208062937463,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 11.314620668180003,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.0,
+   "sd_ea": 10.070542653438523,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.3,
+   "sd_ea": 10.847460296187476,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 8.016860089435648,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 11.14049368969283,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 8.0143855569618,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false,
+    "R17": true
+   }
+  },
+  {
+   "ea": 85.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 11.133705847175845,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false,
+    "R17": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 10.012411803416413,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 11.331463058265575,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.0,
+   "sd_ea": 10.012032807367218,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.3,
+   "sd_ea": 11.330977513447355,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 8.912770582305114,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 11.088482496654553,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 8.910025271625935,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false,
+    "R17": true
+   }
+  },
+  {
+   "ea": 90.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 11.083152659727013,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false,
+    "R17": true
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 9.463661372143944,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+15C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 13.393767846647915,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.0,
+   "sd_ea": 9.463659599002261,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+15C_riper_f0.50",
+   "tau": 0.3,
+   "sd_ea": 13.393761447730746,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 9.46109815455604,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 13.38826713912906,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R17": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.0,
+   "sd_ea": 9.458584811359716,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false,
+    "R17": false
+   }
+  },
+  {
+   "ea": 100.0,
+   "design": "+15C_and_17.5C_riper_f0.35",
+   "tau": 0.3,
+   "sd_ea": 13.382845520833403,
+   "takeoff_by_series": {
+    "A3-F2-15C": false,
+    "A3-F2-20C": true,
+    "A3-F2-25C": true,
+    "R15": false,
+    "R17": false
+   }
+  }
+ ],
+ "replication_rows": {
+  "75.0|3x20C_lots|0.0": 7.458061838682033,
+  "75.0|3x20C_lots|0.3": 9.982773594665636,
+  "75.0|3x17.5C_riper0.35|0.0": 4.946753080840095,
+  "75.0|3x17.5C_riper0.35|0.3": 10.411676962755678,
+  "75.0|3x20C+3x17.5C_riper|0.0": 4.68564970347191,
+  "75.0|3x20C+3x17.5C_riper|0.3": 9.751161120547671,
+  "75.0|3x25C+3x20C+3x17.5C_riper|0.0": 4.504251831019668,
+  "75.0|3x25C+3x20C+3x17.5C_riper|0.3": 8.915886928806225,
+  "90.0|3x20C_lots|0.0": 8.57939654362686,
+  "90.0|3x20C_lots|0.3": 10.441229014768364,
+  "90.0|3x17.5C_riper0.35|0.0": 7.614307234343446,
+  "90.0|3x17.5C_riper0.35|0.3": 10.84160509767198,
+  "90.0|3x20C+3x17.5C_riper|0.0": 6.444833565046631,
+  "90.0|3x20C+3x17.5C_riper|0.3": 9.488593065619531,
+  "90.0|3x25C+3x20C+3x17.5C_riper|0.0": 6.310569377649828,
+  "90.0|3x25C+3x20C+3x17.5C_riper|0.3": 8.778693549162442
+ },
+ "lot_level_rows": {
+  "59.0|as_is": {
+   "tau0.0_series": 3.0261210031184063,
+   "tau0.3_series": 6.213490195134654,
+   "tau0.3_lot": 3.231855890269333
+  },
+  "59.0|+1 split lot 17.5/20/25 f0 0.35": {
+   "tau0.0_series": 2.2238993795990725,
+   "tau0.3_series": 5.237138974746921,
+   "tau0.3_lot": 2.388354493687343
+  },
+  "59.0|+3 split lots 17.5/20/25 f0 0.35": {
+   "tau0.0_series": 1.711502673108432,
+   "tau0.3_series": 4.60293321836821,
+   "tau0.3_lot": 1.8517801333658508
+  },
+  "59.0|+3 split lots 15/20/25 f0 0.24": {
+   "tau0.0_series": 1.9471155227430548,
+   "tau0.3_series": 3.83308651804636,
+   "tau0.3_lot": 2.142304337347656
+  },
+  "75.0|as_is": {
+   "tau0.0_series": 9.47205633874251,
+   "tau0.3_series": 10.910572264565015,
+   "tau0.3_lot": 9.703894421725643
+  },
+  "75.0|+1 split lot 17.5/20/25 f0 0.35": {
+   "tau0.0_series": 5.631890205960301,
+   "tau0.3_series": 9.886581304132017,
+   "tau0.3_lot": 5.793726318676145
+  },
+  "75.0|+3 split lots 17.5/20/25 f0 0.35": {
+   "tau0.0_series": 3.8405814691063367,
+   "tau0.3_series": 8.700861485400265,
+   "tau0.3_lot": 3.9211028545848534
+  },
+  "75.0|+3 split lots 15/20/25 f0 0.24": {
+   "tau0.0_series": 7.222071933273028,
+   "tau0.3_series": 9.179259903714025,
+   "tau0.3_lot": 7.544608157515832
+  },
+  "90.0|as_is": {
+   "tau0.0_series": 10.01646237681408,
+   "tau0.3_series": 11.337497490470417,
+   "tau0.3_lot": 11.0024346466119
+  },
+  "90.0|+1 split lot 17.5/20/25 f0 0.35": {
+   "tau0.0_series": 6.526446920320674,
+   "tau0.3_series": 9.548426975269875,
+   "tau0.3_lot": 6.8632787616578685
+  },
+  "90.0|+3 split lots 17.5/20/25 f0 0.35": {
+   "tau0.0_series": 4.538490552004121,
+   "tau0.3_series": 7.827134960920263,
+   "tau0.3_lot": 4.720316479423663
+  },
+  "90.0|+3 split lots 15/20/25 f0 0.24": {
+   "tau0.0_series": 7.792750601901542,
+   "tau0.3_series": 9.167296698492004,
+   "tau0.3_lot": 8.771060069557748
+  }
+ },
+ "lot_level_note": "Fisher SD of Ea: frozen (tau 0), per-series clocks (tau 0.3 series), one clock per harvest lot (tau 0.3 lot); added lots split across temperatures with their own f0; synthetic, local"
+}

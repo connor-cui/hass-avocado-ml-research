@@ -20,6 +20,11 @@ group's logit f0 (a fruit lot that starts more or less ripe). Series that alread
 entry. For this autonomous ODE a different start on the same trajectory is equivalent to a time shift, so this term
 also stands in for a lag (reports/Momotaro random effect fixes.md). Use only as a labelled sensitivity.
 
+Lot-level timing random effect (added 2026-12-13; sensitivity only): Spec.time_re_level = "lot" gives one log
+time-scale per f0 group (entry lt:lot:<group>), shared by all series of a harvest lot split across temperatures, so
+lot timing cancels in the within-lot temperature contrast that carries Ea. Single-series groups behave as before.
+The Laplace helpers (re_logdet, re_effective_df, re_marginal) assume per-series blocks and refuse this option.
+
 Per-series lag random effect (added 2026-12-13; NOT part of the frozen primary analysis, off by default): with
 Spec.shift_re_sd = delta (days), each series i gets sh_i ~ N(0, delta^2) and is predicted at clock time
 max(t * exp(lt_i) + sh_i, 0): a lot that is sh_i days ahead (sh_i > 0) starts where the reference lot is on day
@@ -66,6 +71,8 @@ class Spec:
     time_re_sd: float | None = None        # tau of the per-series log time-scale random effect; None = frozen model
     f0_re_sd: float | None = None          # SD of the per-series logit-f0 (maturity) random effect; None = frozen model
     shift_re_sd: float | None = None       # SD (days) of the per-series lag random effect; None = frozen model
+    time_re_level: str = "series"          # "series": one log time-scale per series; "lot": one per f0 group
+                                           # (a harvest lot split across temperatures shares its clock; 2026-12-13)
 
 
 def re_sd(spec, name):
@@ -101,8 +108,12 @@ def layout(series, spec):
     names = ["log_theta", "log_kclim", "ea"]
     names += [f"f0:{g}" for g in dict.fromkeys(f0_key(s, spec) for s in series)]
     names += [f"ls:{g}" for g in dict.fromkeys(scale_key(s, spec) for s in series)]
-    if spec.time_re_sd is not None:
+    if spec.time_re_level not in ("series", "lot"):
+        raise ValueError(f"time_re_level must be 'series' or 'lot', got {spec.time_re_level}")
+    if spec.time_re_sd is not None and spec.time_re_level == "series":
         names += [f"lt:{s['id']}" for s in series]
+    elif spec.time_re_sd is not None:
+        names += [f"lt:lot:{g}" for g in dict.fromkeys(s["f0_group"] for s in series)]
     names += [f"mf:{i}" for i in mf_ids(series, spec)]
     if spec.shift_re_sd is not None:
         names += [f"sh:{s['id']}" for s in series]
@@ -148,7 +159,7 @@ def unpack(x, series, spec):
 def warped_t(p, s):
     """Observation times on the series' own clock, max(t * exp(lt) + sh, 0); unchanged when the series has no lt
     or sh entry."""
-    lt = p.get(f"lt:{s['id']}", 0.0); sh = p.get(f"sh:{s['id']}", 0.0)
+    lt = p.get(f"lt:{s['id']}", p.get(f"lt:lot:{s['f0_group']}", 0.0)); sh = p.get(f"sh:{s['id']}", 0.0)
     t = s["t"] if lt == 0.0 else s["t"] * np.exp(lt)
     return t if sh == 0.0 else np.clip(t + sh, 0.0, None)
 
@@ -451,6 +462,8 @@ def re_logdet(p, series, spec, h=1e-3):
     with sigma, f0 and scales still optimised jointly, so profile values built from it are upper bounds on the true
     marginal profile and the known joint-mode underestimate of sigma is not corrected; near the take-off kink J can
     jump, making the profile non-smooth. Treat laplace_re intervals as a sensitivity to be checked by simulation."""
+    if any(k.startswith("lt:lot:") for k in p):
+        raise NotImplementedError("lot-level time random effects cross series; per-series blocks do not apply")
     total = 0.0
     sig2 = np.exp(2 * p["log_sigma"])
     for s in series:
@@ -485,6 +498,8 @@ def re_effective_df(p, series, spec, h=1e-3):
     other than sigma. Diagnostic only: it does not change any fit. Indicative only (code review 12-13): the scaling
     ignores the fixed digitisation SD (under-corrects where sd_dig is comparable to sigma) and counts
     prior-constrained fixed effects as full degrees of freedom (over-corrects)."""
+    if any(k.startswith("lt:lot:") for k in p):
+        raise NotImplementedError("lot-level time random effects cross series; per-series blocks do not apply")
     df = 0.0
     sig2 = np.exp(2 * p["log_sigma"])
     n_obs = 0
@@ -531,6 +546,8 @@ def re_marginal(p, series, spec, n_nodes=15, h=1e-3):
     (b) adaptive Gauss-Hermite quadrature with n_nodes per dimension centred at b_hat and scaled by H^-1/2 (Pinheiro &
     Bates 1995). Series without random effects contribute their data term to both. Returns dict with totals
     'laplace' and 'aghq' and per-series values. Diagnostic only; sigma and the fixed effects are not changed."""
+    if any(k.startswith("lt:lot:") for k in p):
+        raise NotImplementedError("lot-level time random effects cross series; per-series blocks do not apply")
     xg, wg = np.polynomial.hermite.hermgauss(n_nodes)
     tot_l = tot_q = 0.0; per = {}
     sig2 = np.exp(2 * p["log_sigma"])

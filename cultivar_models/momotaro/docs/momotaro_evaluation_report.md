@@ -534,6 +534,32 @@ output for a new lot is a mixed one (chance of take-off within the horizon, then
 lots that take off), as the population-prediction literature recommends (research note `new_lot_prediction.md`);
 `momotaro/predict.py` gives it.
 
+### 8d. Which new data would pin down Ea, and a lot-level clock (12-13; synthetic, local Fisher, no fits)
+`evaluation/eval_design_highea.py`, `results/evaluation/design_high_ea.json`. Expected SD of Ea from Fisher information
+plus the priors, at the prior centre (f0 0.24) unless stated. Local information near the take-off kink is a guide to
+ranking designs, not an interval.
+
+| True Ea | Design | Frozen | Clock per series (tau 0.3) | Clock per lot (tau 0.3) |
+|---|---|---|---|---|
+| 59 | real design | 3.0 | 6.2 | 3.2 |
+| 59 | + 3 lots split 17.5/20/25 C, f0 0.35 | 1.7 | 4.6 | 1.9 |
+| 75 | real design | 9.5 | 10.9 | 9.7 |
+| 75 | + 3 lots split 17.5/20/25 C, f0 0.35 | 3.8 | 8.7 | 3.9 |
+| 90 | real design | 10.0 | 11.3 | 11.0 |
+| 90 | + 1 lot split 17.5/20/25 C, f0 0.35 | 6.5 | 9.6 | 6.9 |
+| 90 | + 3 lots split 17.5/20/25 C, f0 0.35 | 4.5 | 7.8 | 4.7 |
+| 90 | + 3 lots split 15/20/25 C, f0 0.24 | 7.8 | 9.2 | 8.8 |
+
+- **At true Ea of 85 or more, colder or longer 15 C data add nothing.** A second 15 C lot, a 15 C window to day 40 or
+  60, a 12 C arm, and even riper 15 C lots (f0 0.35 or 0.5) leave the SD unchanged, because none of them takes off.
+  A riper lot at 17.5 C does take off up to Ea 90 and is the one single addition that helps (10.0 to 8.0-8.9).
+- **Most of what per-series clocks cost is the within-lot temperature contrast.** With one clock per harvest lot the
+  SD is close to the frozen model's; with one per series it roughly doubles at Ea 59. The lot clock cannot absorb a
+  timing error specific to one temperature inside a lot (the struct scenario), so it is a sensitivity analysis, not a
+  replacement; its recovery study is queued (deviations log 12-13).
+- For the paper, this gives a concrete, testable design statement: lots split across 17.5, 20 and 25 C with maturity
+  recorded per lot would narrow Ea most; more cold storage would not.
+
 ## 9. Refinements: done, running, planned
 
 | Item | Status | Protocol status |
