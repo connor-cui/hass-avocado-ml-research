@@ -49,6 +49,20 @@ Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so
 
 The grid set changes only the folds with unstated temperatures (P04); every fold fit passes acceptance.
 
+## Exploratory repairs (development only; never the verdict)
+
+### E1: production capacity Vmax (1 - f)^cap dF/dt (from the repair research)
+
+| Fold | fitted cap | S_E1 | S_package | d vs package | d vs SITAR |
+|---|---|---|---|---|---|
+| P04 | 0.001 (lower bound) | 0.897 | 0.897 | 0.000 | +0.020 (tie) |
+| P05 | 0.001 (lower bound) | 1.337 | 1.337 | 0.000 | +0.281 (loss) |
+| P09 | 0.49 | 0.728 | 0.606 | +0.122 (loss) | +0.385 (loss) |
+
+E1 does not help. In two folds the training data put cap at its lower bound (the base model). In P09, whose
+training set holds the four P04 series, cap = 0.49 is chosen and the held-out forecast gets worse. The asymmetric
+decline that the research predicted is not what limits the fit; see E3.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
