@@ -257,16 +257,21 @@ full text was closed.
 - **Equations:** Gwanpua, Qian & East (2018) Eqs. 1, 2 and 4 with Arrhenius Eq. 11, imported from
   `model/ailsa_craig/simulate_ac.py` at tag `cultivar-pipeline-v1` (unchanged). The initial internal ethylene is at
   its quasi-steady state (QSS) and outside C2H4 = 0 (air), as in the Ailsa Craig fit (`c0_mode = qss`).
-- **Identifiable parameterisation:** theta = kdiff Km_clim / Vmax at 25 C; kclim at 25 C; take-off threshold f*;
-  f0 per series on the gap scale (logit f0 - logit f*).
+- **Identifiable parameterisation:**
+  - The fitted shared parameters are Vmax, kclim_ref and Km_clim, on the log scale, with kdiff fixed (below), as in
+    `model/ailsa_craig/fit_ac.py` at the tag.
+  - Reported as the identifiable combinations theta = kdiff Km_clim / Vmax at 25 C, kclim at 25 C, and the take-off
+    threshold f*. f* is not a separate parameter: it is computed from the shared values
+    (`simulate_ac.take_off_threshold`).
+  - f0 per series on the gap scale (logit f0 - logit f*).
 
 | Term | Treatment | Parent source | Reason |
 |---|---|---|---|
 | Ea_clim 59 kJ/mol, Ea_diff 19 kJ/mol, Ea_Vmax 0 | keep (borrowed) | avocado (Gwanpua 2018 Table 2) | 20-26 C is too narrow to estimate them; same as Ailsa Craig |
 | kdiff | fixed at 15 d^-1 at 25 C; 10 and 25 as sensitivities | Ailsa Craig registered spec | not identifiable together with Km_clim (Ailsa Craig Stage 2) |
 | rho | 1000 kg m^-3 | Ailsa Craig | approximate fruit density, as in the Ailsa Craig fit |
-| kclim at 25 C, theta | **refit** on Micro-Tom development data, with a fixed prior N(parent, 1.0^2) on the log scale | **Ailsa Craig refit primary** (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json`, SHA-256 `97996484...495c`); avocado values as a sensitivity | brief: Micro-Tom's dwarf (d) mutation means the climacteric-trigger terms are refitted, not transferred; Ailsa Craig is the same species and used the same parameterisation |
-| f* (take-off threshold) | refit, with a fixed prior N(parent, 1.0^2) on the logit scale; the parent value is derived from the parent file's shared values by the parameterisation's transform, by code committed before any Micro-Tom fit | Ailsa Craig refit (derived) | as for kclim and theta |
+| kclim at 25 C, theta | **refit** on Micro-Tom development data, with a fixed prior N(parent, 1.0^2) on the log scale | **Ailsa Craig refit primary** (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json` at tag `cultivar-pipeline-v1`, SHA-256 of the committed bytes `979964844a52b9caa6b7aaaaa96a926ab7e03cfc2046f8066d97da60459b495c`); avocado values as a sensitivity | brief: Micro-Tom's dwarf (d) mutation means the climacteric-trigger terms are refitted, not transferred; Ailsa Craig is the same species and used the same parameterisation |
+| f* (take-off threshold) | not a separate parameter: derived from the refitted shared values (`simulate_ac.take_off_threshold`) | — | f* is a function of Vmax, kdiff, kclim and Km_clim |
 | f0 | per series (gap scale), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
 | lab scale, sigma | refit | — | section 7 |
 
@@ -278,12 +283,20 @@ full text was closed.
   disagree, the wording is "depends on parent source".
 - **No tuning:** with fewer than 4 development scoring folds (3 at the freeze; section 5), there is no inner
   cross-validation and no tuned prior strength. The prior SD of 1.0 is fixed now.
-- **Fit acceptance (pass/fail), for the full-development fit:**
-  - at least 100 Latin-hypercube starts, with at least 5 ending within 0.1 of the best negative log-likelihood;
-  - no shared parameter (theta, kclim at 25 C, f*) within 1 % of a bound;
-  - every development series' f0 above f*;
-  - the 95 % profile-likelihood interval of theta, kclim at 25 C and f* closes inside the bounds.
-  - If any of these fails, it is a transfer failure: section 11.5 and claim page 6c.
+- **Bounds (fixed now):** the log-scale bounds LOG_LO / LOG_HI of `model/ailsa_craig/fit_ac.py` at tag
+  `cultivar-pipeline-v1`: Vmax 1e-3 to 2.0; kclim_ref 0.01 to 20; Km_clim 1e-7 to 0.05. Also its f0 gap and lab-scale
+  bounds. "At a bound" means within 1 % of the parameter's log-scale range (log HI - log LO) of either end.
+- **Fit acceptance (pass/fail), for the full-development fit.** These operationalise the claim page's "fit without
+  a parameter at a bound" and "identifiable fit" (6c); the operationalisation is logged.
+  - **Convergence:** at least 100 Latin-hypercube starts, with at least 5 ending within 0.1 of the best negative
+    log-likelihood. If fewer do, rerun once with 300 starts and keep the best; it passes if at least 5 of the 400
+    reach the tolerance.
+  - **Bounds:** no fitted shared parameter at a bound.
+  - **Threshold:** every development series' f0 is above f*. A fruit below the threshold never ripens; the gap bound
+    of the code keeps f0 above it, so failure means the gap is at its bound.
+  - **Identifiability:** the 95 % profile-likelihood interval of theta, kclim at 25 C and f* closes inside the
+    bounds.
+  - If any of these still fails, it is a transfer failure: section 11.5 and claim page 6c.
 - **Reported only (never pass/fail):**
   - synthetic recovery, with bias reported beside every estimate (generated data are never refitted as if
     measured);
