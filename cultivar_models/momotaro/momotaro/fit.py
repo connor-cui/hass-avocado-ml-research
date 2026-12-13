@@ -609,13 +609,16 @@ def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, se
     return lo, hi, xhat, cut_lo, cut_hi
 
 
-def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED):
+def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED, aghq_below=None, n_nodes=15):
     """Profile of `name` (own prior removed, as profile_interval) on a fixed grid (added 2026-12-13; calibration
     study, sensitivity only). Walks outward from the prior-free minimiser, warm-starting each grid fit from its
     inner neighbour. At every point it also evaluates re_logdet, so one pass gives both the joint-MAP profile and the
     Laplace-corrected one (NaN where the correction fails). Returns a dict: grid (sorted, minimiser inserted),
     dev_joint and dev_laplace (objective minus the minimum, NOT doubled; the 95 % chi-square cut is 1.92), xhat,
-    and the per-point objective and correction."""
+    and the per-point objective and correction. With aghq_below = c, points whose joint deviation is below c also
+    get the marginal over the random effects at that point's fitted fixed effects by Laplace (inner modes
+    re-optimised) and by adaptive Gauss-Hermite quadrature (re_marginal), plus the fixed-effect priors, as
+    'marg_laplace' and 'marg_aghq' (NaN elsewhere): a W1 check of the Laplace correction where it matters."""
     pname = {"ea": "ea", "log_theta": "theta", "log_kclim": "kclim"}[name]
     sp0 = Spec(**{**spec.__dict__, "drop_prior": tuple(set(spec.drop_prior) | {pname})})
     if res_free is None:
@@ -624,6 +627,7 @@ def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED
     lo_b, hi_b = bounds_for(name)
     g = np.unique(np.clip(np.append(np.asarray(grid, float), xhat), lo_b, hi_b))
     obj = np.full(g.size, np.nan); cor = np.full(g.size, np.nan)
+    pars = [None] * g.size
     i0 = int(np.argmin(np.abs(g - xhat)))
 
     def corr(q):
@@ -631,20 +635,32 @@ def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED
             return re_logdet(q, series, sp0)
         except RuntimeError:
             return np.nan
-    obj[i0] = res_free["objective"]; cor[i0] = corr(res_free["params"])
+    obj[i0] = res_free["objective"]; cor[i0] = corr(res_free["params"]); pars[i0] = res_free["params"]
     for order in (range(i0 + 1, g.size), range(i0 - 1, -1, -1)):
         prev = res_free["params"]
         for i in order:
             spv = Spec(**{**sp0.__dict__, "fixed": {**sp0.fixed, name: float(g[i])}})
             centre = {k: v for k, v in prev.items() if k != name}
             r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
-            obj[i] = r["objective"]; cor[i] = corr(r["params"]); prev = r["params"]
+            obj[i] = r["objective"]; cor[i] = corr(r["params"]); prev = r["params"]; pars[i] = r["params"]
     # the grid fits can find a lower objective than the free fit (another basin); keep the true minimum
     dev_j = obj - np.nanmin(obj)
     tot = obj + cor
     dev_l = tot - np.nanmin(tot) if np.isfinite(tot).any() else np.full(g.size, np.nan)
-    return {"grid": g.tolist(), "dev_joint": dev_j.tolist(), "dev_laplace": dev_l.tolist(), "xhat": xhat,
-            "objective": obj.tolist(), "correction": cor.tolist(), "free_objective": float(res_free["objective"])}
+    out = {"grid": g.tolist(), "dev_joint": dev_j.tolist(), "dev_laplace": dev_l.tolist(), "xhat": xhat,
+           "objective": obj.tolist(), "correction": cor.tolist(), "free_objective": float(res_free["objective"])}
+    if aghq_below is not None:
+        ml = np.full(g.size, np.nan); mq = np.full(g.size, np.nan)
+        for i in np.flatnonzero(np.isfinite(dev_j) & (dev_j < aghq_below)):
+            q = pars[i]
+            fixed_prior = prior_nll({k: v for k, v in q.items() if not k.startswith(RE_PREFIXES)}, sp0)
+            try:
+                m = re_marginal(q, series, sp0, n_nodes=n_nodes)
+                ml[i] = m["laplace"] + fixed_prior; mq[i] = m["aghq"] + fixed_prior
+            except Exception:
+                pass
+        out["marg_laplace"] = ml.tolist(); out["marg_aghq"] = mq.tolist()
+    return out
 
 
 def interval_from_curve(grid, dev, cut=1.92):

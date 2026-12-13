@@ -9,7 +9,8 @@ Data: identical to evaluation/eval_time_re.py (same simulator, same seed keys), 
 dataset as rep r of the matching eval_time_re.py cell. Cells: (scale 0.1, Ea 59), (scale 0.1, Ea 90),
 (shift 1.0, Ea 59), each fitted with one model (command-line argument; the struct study's selected model).
 For every dataset: prior-free fit (4 starts at the truth, as criterion 4), then fit.profile_curve on the Ea grid
-25, 30, ..., 145 plus the truth and the minimiser, giving the joint-MAP and the Laplace-corrected profiles.
+25, 30, ..., 145 plus the truth, the minimiser and a 2.5-step grid within 12.5 of the minimiser, giving the joint-MAP
+and the Laplace-corrected profiles, and (points within 5 of the minimum) the Laplace and AGHQ marginal objectives.
 
 Per dataset it stores the curves and the profile value at the truth, W = 2 * dev(truth), for both versions.
 Metrics (summary): coverage at the chi-square cut; bias of the joint and of the Laplace-profile grid minimiser
@@ -50,7 +51,8 @@ def job(args):
     row = {"cell": cell, "kind": kind, "s": s_val, "truth": ea, "model": model, "rep": rep}
     try:
         rf = FT.fit(ser, sp0, n_starts=4, seed=7000 + rep, centre=dict(params))
-        c = FT.profile_curve(ser, spec, "ea", np.append(GRID, ea), res_free=rf)
+        fine = rf["params"]["ea"] + np.arange(-12.5, 12.51, 2.5)   # resolves the 1.92 crossings near the minimum
+        c = FT.profile_curve(ser, spec, "ea", np.concatenate([GRID, [ea], fine]), res_free=rf, aghq_below=5.0)
         g = np.array(c["grid"]); it = int(np.argmin(np.abs(g - ea)))
         try:
             dfi = FT.re_effective_df(rf["params"], ser, sp0)
@@ -117,6 +119,19 @@ def summarise():
             g = np.array(r["curve"]["grid"]); dl = np.array(r["curve"]["dev_laplace"], float)
             xl.append(g[np.nanargmin(dl)] if np.isfinite(dl).any() else np.nan)
         xl = np.array(xl, float)
+        # AGHQ vs Laplace marginal near the minimum (points with joint deviation < 5): interval from each curve
+        ivs = {"marg_laplace": [], "marg_aghq": []}
+        for r in rs:
+            g = np.array(r["curve"]["grid"])
+            for kk in ivs:
+                m = np.array(r["curve"].get(kk, [np.nan] * g.size), float)
+                if np.isfinite(m).sum() >= 2:
+                    lo_, hi_, _, _ = FT.interval_from_curve(g, m - np.nanmin(m)); ivs[kk].append((lo_, hi_))
+        for kk, v in ivs.items():
+            if v:
+                v = np.array(v, float)
+                d[f"{kk}_coverage"] = int(np.sum((v[:, 0] <= tr) & (tr <= v[:, 1])))
+                d[f"{kk}_median_width"] = float(np.nanmedian(v[:, 1] - v[:, 0]))
         d["laplace_min_bias"] = float(np.nanmean(xl - tr)); d["joint_grid_min_bias"] = float(np.mean(
             [np.array(r["curve"]["grid"])[np.nanargmin(r["curve"]["dev_joint"])] - tr for r in rs]))
         sg = [(r["re_df"]["sigma"], r["re_df"]["sigma_reml_type"], r["re_df"]["re_df"]) for r in rs

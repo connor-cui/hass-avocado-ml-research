@@ -1,4 +1,9 @@
-"""Is the Laplace random-effect correction accurate enough? (W1 check; research report item 2.) AI-written (Claude),
+"""SUPERSEDED 2026-12-13 (kept for the record; do not use): holding the other fixed effects at the truth while Ea
+moves makes the misfit enormous away from the truth, so the comparison is uninformative there (AGHQ with 15 and 25
+nodes disagreed by up to 50). Replaced by the AGHQ branch of fit.profile_curve, run inside evaluation/eval_calib.py
+at the profile's own fitted fixed effects near the minimum. Stopped after 3 of 12 cells; no result used.
+
+Is the Laplace random-effect correction accurate enough? (W1 check; research report item 2.) AI-written (Claude),
 2026-12-13. Synthetic only; fits nothing.
 
 For three synthetic datasets (eval_time_re.py simulator: 10 % scale at Ea 59, rep 0; 1-day shift at Ea 59, rep 0;
