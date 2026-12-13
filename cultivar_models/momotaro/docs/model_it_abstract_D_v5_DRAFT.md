@@ -33,7 +33,7 @@ the protocol kept the avocado value. The model reproduced the ethylene burst (5 
 near-zero pre-climacteric phase or the slow post-climacteric tail (80 %). [Within-lab clause, E2 block: fitted on
 two temperatures, the model predicted the third with a lower shape error than a shape-invariant growth curve at
 [..] °C but not at [..] °C.] Simulations at the same sampling plan show the opposite failure at high values: once
-fruit at 15 °C cannot cross the model's take-off threshold (above about 60-70 kJ mol⁻¹ at the assumed maturity),
+fruit at 15 °C cannot cross the model's take-off threshold (above 62 kJ mol⁻¹ at the assumed maturity, higher for riper fruit),
 cold data stop carrying information, profile intervals widen about fourfold and estimates lean on the prior. The
 threshold reverses classic Arrhenius design advice: colder storage adds nothing, while riper lots split across
 17.5, 20 and 25 °C more than halve the expected standard deviation. It also means a new lot's forecast should be a
@@ -42,7 +42,7 @@ kinetic parameters need identifiability checks, and experiments designed around 
 
 Notes for the fact-check: the within-lab clause must use the E2 block (`within_lab_checks.json`, `e2_loto`); the E1
 reading was 15 °C 0.57 vs 0.69, 20 °C 0.71 vs 0.95, 25 °C 0.94 vs 0.31. All synthetic numbers assumed sigma 0.15;
-the real fit's sigma is 0.64, so they are "at the assumed noise level" (say so if space allows). "Fourfold": map
+the real fit's sigma is 0.64, so they are "at the assumed noise level" (say so if space allows). "62 kJ/mol": exact Ea at which f*(15 C) = f0 = 0.24 with the Ailsa Craig theta and kclim (53 at f0 0.20, 73 at 0.30; computed 12-13 17:03 with momotaro.model.fstar); bracketed by the map (15 C takes off at 59, not at 70). "Fourfold": map
 widths 12 kJ/mol at Ea 59 vs 37-47 at 70-100 (`results/evaluation/cliff_curve.json`). "More than halve": 10.0 ->
 4.5 kJ/mol at Ea 90 (`results/evaluation/design_high_ea.json`). "39 %": `results/evaluation/newlot_peak.json`.
 
@@ -71,7 +71,7 @@ This is single-laboratory calibration, not validation; [one exploratory external
 
 ## To fill and check before the student submits
 
-- [ ] **Correction pending (identifiability map, 12-13):** with noise-free data at true Ea 90 (15 C cannot take off)
+- [x] (done in v5.1: cliff 62 kJ/mol at f0 0.24, closed but ~fourfold wider intervals, prior pull) **Correction (identifiability map, 12-13):** with noise-free data at true Ea 90 (15 C cannot take off)
       the prior-free minimiser is 90.0 and the profile interval 66.9-112.3 is closed; the mode under the frozen
       N(59, 20^2) prior is 82.1. So at this design the underestimate is prior pull where cold data are flat, not an
       open interval. Rewrite the "open upper interval" clause once all truths in `results/evaluation/cliff_curve.json`
