@@ -34,6 +34,9 @@ never read the sealed folder. No values appear here.
 | C132a | B | passB.py | — | fe0f75150fcfc7002456a2b5b00b4fcdc1aa6097ae0eb45642e72bb697109434 | | | | 2026-12-13 |
 | C132b | B | passB.csv | 15 | 4716465d3f2aad5eb90f4bfdfded118a37a8b04d8f108bccf279f03a94af9b01 | uL kg-1 h-1, x1 | none | 0 hidden, 4 overlapped | 2026-12-13 |
 | C132b | B | passB.py | — | 5a751101cf01394a071a7e5eb7133cf8dfac001968ff1a602c138126f26a1b60 | | | | 2026-12-13 |
+| C300 | compare | final.csv | 5 | ecf76d7639683c492bedbf364d43f01bf09e0c8293fd7a5b573b63e22a9d8df5 | | 5/5 matched, 0 disputed, median abs dz 0.0033, max 0.0068; label none | | 2026-12-13 |
+| C132a | compare | final.csv | 9 | e3a79963edb6ebf0f61bfc4f31bf9fd7e36786ec5c8f0697fc32aa516db1d4e0 | | 9/9 matched, 0 disputed, median abs dz 0.0049, max 0.0279; label none | | 2026-12-13 |
+| C132b | compare | final.csv | 15 | 477c730490acf509f47d70e2909ffac1ac04813eae5605093f992180ef04ffff | | 15/15 matched, 0 disputed, median abs dz 0.0279, max 0.1049; label none | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -44,3 +47,4 @@ Notes:
   PMC manifest). The PMC website and Europe PMC returned bot-check pages, which were not bypassed.
 - C300: the axis label prints "C2H2"; the digitiser reports that Methods and Results say C2H4 (a typo, not a design flag).
 - 4-point check (protocol section 5): C022 final has 7 rows and C017 final has 5 rows, so both pass. C300 (5) and C132a (9) still need pass B and the comparator.
+- 4-point check, test series so far: C017 5, C022 7, C132a 9, C300 5. All pass. C153 is pending.
