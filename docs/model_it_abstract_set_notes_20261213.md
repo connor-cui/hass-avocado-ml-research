@@ -45,3 +45,14 @@ Micro-Tom is left out of A: its numbers were not final on 13 Dec (reruns after a
 | 9 | Hass arm | Optional E swap: "every miss on the ethylene-loss parameter k_diff" links E to H (k_diff sets the threshold, Sobol first-order 0.50-0.58) | E | Fit word for word (E is at 300) |
 | 10 | This session | Ailsa dev peak timing: the model is mid-pack against frozen competitors (1.60 d vs aligned mean curve 1.35 d), so no peak-timing claim in A | A | Done (deviations log 16:05) |
 | 11 | Momotaro arm (13 Dec, identifiability map) | The no-burst cliff at 15 C falls between Ea 59 and 80 kJ/mol at the reference maturity, not "about 85" as abstract D (final v4) says | D | Momotaro fixes in D v5; check before submission |
+
+## Note 12 (2026-12-13 17:20): early readings, two cultivars agree
+
+- **Ailsa Craig** (dev, this branch): fitting onset from two early readings, with the lab level free under a prior,
+  is worse than the cold forecast in 4 of 5 labs. Censoring low readings does not rescue it.
+  See `docs/ailsa_craig_error_budget_RESULTS_20261213.md`.
+- **Micro-Tom** (its branch, as reported by that session): freeing the starting level cuts the damage (error after
+  three readings 0.93 to 0.78), but the model still does not beat its own cold start.
+- Independently, in both cultivars, early readings mislead the transferred model's onset, and level-onset coupling
+  explains only part of it.
+- This is for the talk and paper. It is not an abstract claim: dev data only, and Micro-Tom's number is not yet checked here.
