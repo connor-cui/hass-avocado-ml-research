@@ -12,3 +12,5 @@ AI-written (Claude). Rules: `protocol_reference_repair.json` + `protocol_referen
 - Correction (appended 20:52): the two B1-era times above were estimates. From file timestamps: full runs killed between 19:31 (last repair_2b.log write) and 20:12; B1 started 20:13 (repair_2b_subset.log created) and ran ~35 min.
 - 2026-12-12 21:18: B2 finished without interruption (chains 1,602-1,685 s). T01 adequate, max gap 0.315 (k_diff), all overlap -> 2b rule NOT met (0.315 > 0.3); k_clim... see JSON. T03 adequate, max gap 0.015, rule met. Seed check: T01 acceptance rates 0.38/0.35/0.41/0.35 equal the aborted full run's log for barrel 0, as expected from identical seeds.
 - 2026-12-12 21:18: B3 (GWA18-T04 + GWA18-T06, 8 jobs / 8 workers) started.
+- 2026-12-12 22:19: B3 finished without interruption (chains 2,379-3,646 s). T04 NOT median-adequate (spread 0.211 > 0.15; R-hat k_diff 1.60) -> excluded from comparison counts by rule (its max gap 0.154 is reported only). T06 adequate (spread 0.120), max gap 0.909 (k_diff; k_clim 0.60), all overlap -> 2b rule NOT met.
+- 2026-12-12 22:20: B4 (GWA18-T08 + GWA18-T09, 8 jobs / 8 workers) started.

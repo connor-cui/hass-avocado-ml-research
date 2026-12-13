@@ -1,0 +1,9 @@
+done barrel 3 ens 100 acc 0.33 2596s
+done barrel 3 ens 101 acc 0.27 2379s
+done barrel 3 ens 102 acc 0.36 3433s
+done barrel 3 ens 103 acc 0.36 3436s
+done barrel 5 ens 100 acc 0.40 3646s
+done barrel 5 ens 101 acc 0.40 3374s
+done barrel 5 ens 102 acc 0.40 3356s
+done barrel 5 ens 103 acc 0.37 3596s
+{"GWA18-T04": [false, 0.154, true], "GWA18-T06": [true, 0.909, false]}
