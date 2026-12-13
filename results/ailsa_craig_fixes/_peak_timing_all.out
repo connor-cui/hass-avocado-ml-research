@@ -1,0 +1,46 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+fold BTI done
+fold CAN09 done
+fold GAM20 done
+fold HZAU done
+fold MA16 done
+fold SAL07 done
+
+uncensored: 10 series
+                                    median_abs_days  ...  median_height_log_ratio
+method                                               ...                         
+Aligned mean curve (h=2 d, v1)                 1.35  ...                    -0.23
+Gwanpua v2                                     1.60  ...                    -0.06
+Mean curve (h=2 d)                             2.03  ...                    -0.33
+Mean curve, functional (flat ends)             2.00  ...                    -0.21
+SITAR-type (no stage)                          2.00  ...                     0.16
+Template (hand-set prior)                      2.03  ...                    -0.11
+
+[6 rows x 5 columns]
+
+all: 13 series
+                                    median_abs_days  ...  median_height_log_ratio
+method                                               ...                         
+Aligned mean curve (h=2 d, v1)                 1.65  ...                    -0.39
+Gwanpua v2                                     1.80  ...                    -0.11
+Mean curve (h=2 d)                             2.00  ...                    -0.42
+Mean curve, functional (flat ends)             2.00  ...                    -0.29
+SITAR-type (no stage)                          2.00  ...                     0.05
+Template (hand-set prior)                      2.00  ...                    -0.30
+
+[6 rows x 5 columns]
