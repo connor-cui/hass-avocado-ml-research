@@ -104,5 +104,13 @@
   "cut_lo": true,
   "cut_hi": false,
   "runtime_s": 746
+ },
+ "profile_log_theta": {
+  "lo": -3.6864032852046913,
+  "hi": -2.4131347374865832,
+  "prior_free_min": -2.973809870857773,
+  "cut_lo": false,
+  "cut_hi": false,
+  "runtime_s": 2805
  }
 }
