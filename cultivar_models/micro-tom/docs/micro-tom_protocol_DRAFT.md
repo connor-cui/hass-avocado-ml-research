@@ -1,6 +1,6 @@
 # Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-11, v0.8 (Phase 1 counts filled 2026-12-12; unverified-design rule, section 14 rewording rounds 1-2, the two pre-freeze reviews' fixes and the confirmation review's fixes, 2026-12-13). It binds nothing until the student approves it together with the test list
+AI-drafted (Claude), 2026-12-11, v0.9 (Phase 1 counts filled 2026-12-12; unverified-design rule, section 14 rewording rounds 1-2, and the fixes from four review rounds, 2026-12-13). It binds nothing until the student approves it together with the test list
 (Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
 `docs/micro-tom_protocol_hashes.md`. Written before any Micro-Tom ethylene value is digitised in this arm. Some
 development series were seen or partly exposed in earlier project work (section 4); no test series was. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
@@ -204,7 +204,7 @@ full text was closed.
 - **Go/no-go, assessed once, at the Phase 3 freeze.**
   - **Go** if there are at least 3 qualifying clusters, at least 2 development scoring folds and at least 2 test
     clusters.
-  - Otherwise the arm stops after Phase 2 with the claim page's section 6c wording.
+  - Otherwise the arm stops at the freeze, before any lock-away or digitisation (claim page 6c, "no-go at Phase 2").
   - The claim page (6c) says "2 development clusters". Counting scoring folds is stricter, because every fold is a
     cluster; the difference is logged.
   - Under the strict structure, Toulouse and USP merge (S02), so there are 2 folds. That still passes, but
@@ -263,7 +263,8 @@ full text was closed.
   - Reported as the identifiable combinations theta = kdiff Km_clim / Vmax at 25 C, kclim at 25 C, and the take-off
     threshold f*. f* is not a separate parameter: it is computed from the shared values
     (`simulate_ac.take_off_threshold`).
-  - f0 per series on the gap scale (logit f0 - logit f*).
+  - f0 per series, fitted as logit f0 in [-8, 6] (`Problem.bounds()`). Its distance above the threshold, the gap
+    logit f0 - logit f*(T), is what the cold start pools (`evaluate_ac`).
 
 | Term | Treatment | Parent source | Reason |
 |---|---|---|---|
@@ -272,7 +273,7 @@ full text was closed.
 | rho | 1000 kg m^-3 | Ailsa Craig | approximate fruit density, as in the Ailsa Craig fit |
 | kclim at 25 C, theta | **refit** on Micro-Tom development data, with a fixed prior N(parent, 1.0^2) on the log scale | **Ailsa Craig refit primary** (`results/ailsa_craig_fit/fit_qss_k15_lw_x4.json` at tag `cultivar-pipeline-v1`, SHA-256 of the committed bytes `979964844a52b9caa6b7aaaaa96a926ab7e03cfc2046f8066d97da60459b495c`); avocado values as a sensitivity | brief: Micro-Tom's dwarf (d) mutation means the climacteric-trigger terms are refitted, not transferred; Ailsa Craig is the same species and used the same parameterisation |
 | f* (take-off threshold) | not a separate parameter: derived from the refitted shared values (`simulate_ac.take_off_threshold`) | — | f* is a function of Vmax, kdiff, kclim and Km_clim |
-| f0 | per series (gap scale), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
+| f0 | per series (logit f0 in [-8, 6]), weak prior as Ailsa Craig; cold start: pooled gap of the start-stage group (`evaluate_ac.gap_groups` rule) | — | batch-specific ripeness at harvest (Gwanpua section 4.4) |
 | lab scale, sigma | refit | — | section 7 |
 
 - **Avocado sensitivity values:** computed from Gwanpua (2018) Table 2 into theta, kclim at 25 C and f* by the same
@@ -284,18 +285,19 @@ full text was closed.
 - **No tuning:** with fewer than 4 development scoring folds (3 at the freeze; section 5), there is no inner
   cross-validation and no tuned prior strength. The prior SD of 1.0 is fixed now.
 - **Bounds (fixed now):** the log-scale bounds LOG_LO / LOG_HI of `model/ailsa_craig/fit_ac.py` at tag
-  `cultivar-pipeline-v1`: Vmax 1e-3 to 2.0; kclim_ref 0.01 to 20; Km_clim 1e-7 to 0.05. Also its f0 gap and lab-scale
-  bounds. "At a bound" means within 1 % of the parameter's log-scale range (log HI - log LO) of either end.
+  `cultivar-pipeline-v1`: Vmax 1e-3 to 2.0; kclim_ref 0.01 to 20 (at T_REF = 283 K, Gwanpua Eq. 11; kclim at 25 C
+  is reported through the Arrhenius term); Km_clim 1e-7 to 0.05. Also logit f0 in [-8, 6] and log lab scale in
+  [-3, 3]. "At a bound" means within 1 % of the parameter's log-scale range (log HI - log LO) of either end.
 - **Fit acceptance (pass/fail), for the full-development fit.** These operationalise the claim page's "fit without
   a parameter at a bound" and "identifiable fit" (6c); the operationalisation is logged.
   - **Convergence:** at least 100 Latin-hypercube starts, with at least 5 ending within 0.1 of the best negative
     log-likelihood. If fewer do, rerun once with 300 starts and keep the best; it passes if at least 5 of the 400
     reach the tolerance.
   - **Bounds:** no fitted shared parameter at a bound.
-  - **Threshold:** every development series' f0 is above f*. A fruit below the threshold never ripens; the gap bound
-    of the code keeps f0 above it, so failure means the gap is at its bound.
-  - **Identifiability:** the 95 % profile-likelihood interval of theta, kclim at 25 C and f* closes inside the
-    bounds.
+  - **Threshold:** every development series has logit f0 > logit f*(T) at its own storage temperature (22 C if
+    unstated). A fruit at or below the threshold never ripens.
+  - **Identifiability:** the 95 % profile-likelihood intervals of theta and kclim at 25 C close inside the ranges the
+    parameter bounds imply; that of f* closes inside (0, 1).
   - If any of these still fails, it is a transfer failure: section 11.5 and claim page 6c.
 - **Reported only (never pass/fail):**
   - synthetic recovery, with bias reported beside every estimate (generated data are never refitted as if
@@ -334,7 +336,8 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
   - **Warm start (as `evaluate_ac.mech_warm`):** the first k = 2 points of the series are known.
     - The model refits only that series' f0 and lab scale to those 2 points, with their priors; the shared values
       stay at the fold's (or the full development) fit.
-    - The comparator fits the SITAR shift and size to the same 2 points.
+    - The comparator fits the SITAR shift and size to the same 2 points, with the priors of `evaluate_ac.templ_warm`
+      (SD 5 on the shift and 1 on the log size, around the training medians).
     - Both are scored by the shape score on the remaining points only. Every scored series has at least 4 points,
       so at least 2 remain.
 - **Named candidate variants (cold task):**
@@ -354,7 +357,9 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
     The reference is the SITAR-type comparator for the package, and the model package for a variant. Lab scores of
     folds with unstated temperatures are the grid-weighted scores of section 11.3;
   - at least 75 % of development folds improved, rounded up, so with 3 or fewer folds every fold must improve. A
-    fold is improved if it is a win under the categories of section 11.2 (grid rule for unstated temperatures);
+    fold is improved if it is a win under the categories of section 11.2, with the grid rule of section 11.3 for
+    unstated temperatures. The margin is m (comparator-based) for the package vs the comparator, and m_dev for a
+    variant vs the package;
   - no fold worse by more than 3 m_dev;
   - the exact sign-flip p is reported (smallest 0.125 at 3 folds) and never decides.
   - With fewer than 2 folds the rule is not applied; claim page 6d.
