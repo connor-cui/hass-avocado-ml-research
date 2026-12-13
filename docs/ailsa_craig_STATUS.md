@@ -1,7 +1,7 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 19:10 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 23:20 EST.
 
 ## MODEL-IT ABSTRACT A, 2026-12-13 afternoon (student: make the abstracts as strong and novel-sounding as the results allow)
 
@@ -15,7 +15,17 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
   - Peak timing: the model is mid-pack (1.60 d vs aligned mean 1.35 d), so it is not an abstract claim.
   - Rise/fall asymmetry: observed median 3.1, the model's forecast rise is about half as steep. Not used in v5.1.
   - Deviations log rows 15:30-17:20, including two corrections: the six-lab set contains the test-A labs.
-- Next: error-budget diagnosis (which model part fails), dev only.
+- **Evening: which model part fails** (dev only, every check declared first). Results note:
+  `docs/ailsa_craig_error_budget_RESULTS_20261213.md`; deep research: `reports/Ailsa Craig onset prediction fixes.md`.
+  - The kinetic rates transfer between labs: about 1 % of cold error, confirmed by a perturbation control.
+  - Cold error comes from onset (14-47 %), lab level (23-46 %) and a structural floor (28-43 %).
+  - The capacity variant cuts the floor by a third and wins with an oracle onset, but loses in cold start through its
+    onset rule.
+  - Early readings make forecasts worse than cold in 4/5 labs. Censoring the low ones does not rescue it (negative).
+  - No maturity covariate exists for most of the 13 source series.
+  - Next: measure onset in test C (harvest age, colour, mass, jar volume, day-0 reading). That needs the student's OK
+    for an exploratory plan alongside the test-C addendum. The capacity variant goes in as a declared secondary in a
+    future locked test, not test B.
 
 ## OVERNIGHT 2026-12-13: diagnostics, research and fix study (development data only)
 
