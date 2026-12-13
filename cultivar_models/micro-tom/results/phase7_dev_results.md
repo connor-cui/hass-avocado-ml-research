@@ -71,6 +71,9 @@ finished; a duplicate was stopped.
 - **V1 fails its rule:** mean gain -0.017 against a required +0.095; 0 of 3 folds improved. Freeing the diffusion
   rate changes the scores by less than 0.03 in every fold. Against SITAR it repeats the package: 1 tie, 2 losses.
 - This fits the oracle results: the deficit is onset timing, which kdiff does not address.
+- **Fit acceptance:** in P04 and P05, kdiff runs to its upper bound (100.0 and 99.7), so those folds fail the section 8
+  bounds check. P09 passes all checks (kdiff 53.5). Convergence and threshold checks pass in all folds. The V1 verdict
+  (fails) does not depend on this: even the at-bound fits change scores by less than 0.03.
 
 ## Verdict sets (section 12), package vs SITAR
 
