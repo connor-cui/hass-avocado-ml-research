@@ -41,3 +41,5 @@
 [T22] stopping after failed step bootbank 2026-12-13T03:50:05-05:00
 [T22] bootbank start 2026-12-13T03:54:12-05:00
 [T22] bootbank rc=0 2026-12-13T03:59:14-05:00
+[T22] testc start 2026-12-13T03:59:23-05:00
+[T22] testc rc=0 2026-12-13T04:00:06-05:00

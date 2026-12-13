@@ -1,0 +1,27 @@
+[2026-12-13T03:59:29] start testc (AC_DEV_SET=testB_train6_T22_20261212)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+[2026-12-13T03:59:32] curves 50/389
+[2026-12-13T03:59:36] curves 100/389
+[2026-12-13T03:59:40] curves 150/389
+[2026-12-13T03:59:43] curves 200/389
+[2026-12-13T03:59:48] curves 250/389
+[2026-12-13T03:59:53] curves 300/389
+[2026-12-13T03:59:57] curves 350/389
+[2026-12-13T04:00:03] sitar_s_headline (sd 0.2852): gw|MG [1.74, 3]; gw|BR+ [0.75, 3.4]; sitar|MG [1.33, 3]; sitar|BR+ [1.33, 3]
+[2026-12-13T04:00:04] gwanpua_sigma_sensitivity (sd 0.4941): gw|MG [1.55, 3.29]; gw|BR+ [0.545, 4]; sitar|MG [1.17, 3.4]; sitar|BR+ [1.18, 3.4]
+[2026-12-13T04:00:05] end testc
