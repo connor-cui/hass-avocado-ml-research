@@ -132,6 +132,10 @@ acceptance (P09: 27 starts within 0.1 NLL).
 series have its own level (E3) does not change the held-out result. The remaining differences from SITAR are
 onset timing (P04, P05) and a peak too flat on both sides (P09; diagnostics addenda).
 
+> **Order of design and run (critique D):** for the four 2026-12-13 analyses below, the claim that each design was
+> written before its run rests on this log and the deviations log, not on git. Output files predate the design
+> commits by seconds, and the oracle design, script and outputs share one commit.
+
 ### Onset-spread predictive intervals and centred CRPS (exploratory; design logged before running)
 
 `scripts/micro_tom/onset_intervals_mt.py`; 400 draws per series; seed 20261211; fits reused. Each method's
@@ -150,8 +154,12 @@ our construction. Lab means, then mean over the 3 held-out labs:
   lowers its CRPS by 11 % (0.633 to 0.564). Onset uncertainty explains much of the under-coverage.
 - On CRPS the model still trails SITAR (0.457) and the flat curve (0.511). By lab, the model beats the flat curve
   only in P09 (0.484 vs 0.568), and it is level with SITAR in P04 (0.566 vs 0.563).
-- 50 % coverage stays low for the model (0.36), and the observed peaks still sit above its band. This is the
-  peak-form limit, which onset spread cannot fix.
+- 50 % coverage stays low for the model (0.36). A likely reason (hypothesis; the script does not test where
+  observations fall in the band) is the peak-form limit, which onset spread cannot fix.
+- Caution (critique D): the model's onset spread rests on few series. In P04 the training gap SD is 0.017, so it
+  adds almost nothing. In P05 and P09 the spread comes from one outlier training series each (C111, C018a), and
+  about 28 % of P05 draws are clipped at the 0.05 gap floor. SITAR's spread comes from shrunk shift estimates
+  (1.1 d in P04, against its estimated s_b of 2.6 d). Series means are unweighted.
 
 ### Skill against the number of early measurements, k = 0-3 (exploratory; design logged before running)
 
@@ -168,7 +176,12 @@ score; lower is better):
 
 - **Early measurements do not rescue the forecasts.** For both methods, refitting to the first 1-3 points makes the
   later shape worse than the cold start. The first points are mostly pre-climacteric, so they say little about when
-  the rise begins, and fitting them pulls the curve. This matches the declared k = 2 warm result (descriptive).
+  the rise begins, and fitting them pulls the curve.
+- Caution (critique D): this compares two things at once. At k = 0 the forecasts use the informative stage-group
+  pooled gap and shift; at k >= 1 they use the vague declared warm priors (f0 SD 2.5; SITAR shift SD 5 around the
+  all-series median). By lab the model does improve with k = 2-3 in P05, and P09's k = 0 score (0.018) rests on 2
+  points and drives the lab mean. So the result says the declared warm procedure does not beat the cold start here;
+  it does not show that early points carry no information. Keep it out of any abstract.
 - Onset information would have to come from a covariate measured at harvest (colour, days after anthesis), not from
   a few early ethylene readings. The source papers do not report one consistently.
 
@@ -185,12 +198,16 @@ bound that uses information from the scored series itself, so it is never a fore
 | P09 (1 series) | 0.606 | 0.770 | 0.344 | 0.779 | 0.976 |
 | **mean over labs** | **0.937** | **0.684** | **0.742** | **0.694** | **0.873** |
 
-- With the onset known, the model's mean error falls by 27 % (0.937 to 0.684) and matches SITAR's oracle score
-  (0.694). SITAR gains only 6 % (0.742 to 0.694). Both then beat the flat curve (0.873). By lab, the model is better
-  in P05 (0.730 vs 0.904), level in P09 (0.770 vs 0.779), and worse in P04 (0.553 vs 0.400).
-- **Which part of the model goes wrong (development reading):** most of the model's extra error comes from the
-  cold-start onset, that is the pooled initial climacteric fraction, and not from its kinetic core. Given the
-  onset, its curve form is about as good as the data-driven template on average, though not in every lab.
+- With the peak day known, the model's mean error falls by 27 % (0.937 to 0.684), close to SITAR's oracle score
+  (0.694) on the lab mean. SITAR's small mean gain (0.742 to 0.694) comes entirely from P09, a single series where
+  the oracle makes both methods worse; SITAR gains 52 % in P04 and 14 % in P05. Pooled over the 7 series, SITAR's
+  oracle score (0.598) beats the model's (0.634). So: similar on average, mixed by lab. By lab, the model is
+  better in P05 (0.730 vs 0.904), level in P09 (0.770 vs 0.779), and worse in P04 (0.553 vs 0.400).
+- **Which part of the model goes wrong (development reading, corrected after critique D):** most of the model's
+  extra cold-start error is **peak timing**. Aligning the peak day removes timing error from every source at once
+  (the pooled gap, the fitted rates, the Arrhenius conversion and the 22 C used for unstated temperatures), so
+  this analysis alone does not show that the onset state rather than the kinetics is at fault. The oracle-f0
+  analysis below separates the two.
 - Cautions: there are 7 series. In P09 the oracle makes both methods worse, because the observed peak day (14 d)
   comes from weekly sampling and is a coarse estimate. Peak days are taken from the sampled points, so they carry
   sampling error everywhere. No observed peak sits at the first or last point.

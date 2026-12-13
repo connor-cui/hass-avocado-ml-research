@@ -51,8 +51,8 @@ from GitHub. Last update: 2026-12-13 15:20 (Phase 7 development running; see "Ex
 - **Phase 7 primary:** 1 tie, 2 losses; package fails (`scripts/micro_tom/summarise_dev_mt.py`).
 - **Done today:** verdict set grid (agrees); V4 (P05 win, fails the rule: 1 of 3 folds); exploratory E1, E3 (no help);
   matched post-hoc pooling/scale sensitivities (all fail); onset-spread intervals (model 90 % coverage 0.61 -> 0.83,
-  CRPS still behind SITAR); early points k = 1-3 (worse than cold); **oracle onset** (model 0.937 -> 0.684, matches
-  SITAR's 0.694: the cold-start onset carries most of the extra error). All in `results/phase7_dev_results.md`.
+  CRPS still behind SITAR); early points k = 1-3 (worse than cold); **oracle onset** (model 0.937 -> 0.684, close to
+  SITAR's 0.694 on average, mixed by lab: peak timing carries most of the extra error; critique D). All in `results/phase7_dev_results.md`.
 - **Running:** queue var_V1 -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 -> fallback
   (started 13:58; restart any unfinished step with `bash scripts/micro_tom/run_dev_queue.sh <step>`). Critique D
   (new analyses) and a forward-citation novelty check are running.
