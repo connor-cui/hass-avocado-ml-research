@@ -214,6 +214,50 @@ def sitar_warm(fit, ser, temp, k_fit=2, q10=None):
     return np.exp(r.x[1] + fit["h"](t25 - r.x[0])) - ser["c"]
 
 
+# ------------------------------------------------------------------------------------------- aligned mean curve
+# Copied logic of model/ailsa_craig/baseline_aligned.py + baseline_meancurve.build_curve at the tag (SHA-256 of
+# baseline_aligned.py 3ac0ccade99615dabbe02fd0b9fbf127f4acd0132ac1c819f493023d912f47a6): peak-aligned, lab-weighted
+# Nadaraya-Watson mean of z on tau = t25 - tp (bandwidth 2 d); cold forecast m(t25 - tp_hat), tp_hat = lab-weighted
+# median peak day of the stage group (gap_groups rule). Changes: Arrhenius axis and per-series z (as SITAR).
+# Reported in every fold; it is the named fallback comparator if SITAR cannot be fitted (protocol section 9).
+def _wmedian(v, w):
+    o = np.argsort(v)
+    v, w = np.asarray(v, float)[o], np.asarray(w, float)[o]
+    cw = np.cumsum(w) / w.sum()
+    i = int(np.searchsorted(cw, 0.5))
+    return float(v[i]) if not np.isclose(cw[i], 0.5) else float((v[i] + v[i + 1]) / 2)
+
+
+def aligned_fit(trax, h=2.0):
+    labs = {}
+    for s in trax:
+        labs.setdefault(s["lab"], []).append(s)
+    tt, zz, ww, tp = [], [], [], {}
+    for lab, sers in labs.items():
+        for s in sers:
+            n = len(s["y"])
+            tp[s["id"]] = float(s["t25"][int(np.argmax(s["y"]))])
+            tt.append(s["t25"] - tp[s["id"]]); zz.append(s["z"])
+            ww.append(np.full(n, 1.0 / (len(labs) * len(sers) * n)))
+    tt, zz, ww = map(np.concatenate, (tt, zz, ww))
+
+    def m(t):
+        t = np.atleast_1d(np.asarray(t, float))
+        k = ww[None, :] * np.exp(-0.5 * ((t[:, None] - tt[None, :]) / h) ** 2)
+        den = k.sum(1)
+        out = (k * zz[None, :]).sum(1) / np.where(den > 1e-300, den, 1.0)
+        near = zz[np.argmin(np.abs(t[:, None] - tt[None, :]), axis=1)]
+        return np.where(den > 1e-300, out, near)
+    return {"m": m, "tp": tp}
+
+
+def aligned_cold(al, trax, ser, temp, q10=None):
+    _, grp, w = stage_group(trax, ser["stage"])
+    tph = _wmedian([al["tp"][trax[i]["id"]] for i in grp], w)
+    t25 = BS.t25_q10(ser["t"], temp) if q10 else BS.t25_arrhenius(ser["t"], temp)
+    return np.exp(al["m"](t25 - tph)) - ser["c"]
+
+
 # ------------------------------------------------------------------------------------------- one fold
 def temps_for(ser, grid):
     return list(grid) if not ser["temp_stated"] else [ser["temp"]] * len(grid)
@@ -228,7 +272,12 @@ def run_fold(held, series, opts, starts, workers):
     shared, f0, _ = prob.unpack(np.asarray(best["x"]))
     gaps = [gap_of(shared, s["temp"], f0[i]) for i, s in enumerate(train)]
     trax = with_axis(train, opts.get("q10"))
-    sit = fit_sitar_rule(trax, opts.get("sitar_df", 5))
+    al = aligned_fit(trax)
+    try:
+        sit = fit_sitar_rule(trax, opts.get("sitar_df", 5))
+        sitar_failed = None
+    except Exception as e:      # comparator failure -> named fallback (protocol sections 9 and 11.5)
+        sit, sitar_failed = None, str(e)
     rows = []
     grid = GRID_SENS if opts.get("grid") == "sens" else GRID
     for ser in test:
@@ -243,15 +292,23 @@ def run_fold(held, series, opts, starts, workers):
                 ok = bool(np.all(np.isfinite(mc)))
             except Exception:
                 mc, ok = np.full(len(ser["t"]), np.nan), False
-            sc, bbar = sitar_cold(sit, trax, ser, T, opts.get("q10"))
+            ac = aligned_cold(al, trax, ser, T, opts.get("q10"))
+            if sit is not None:
+                sc, bbar = sitar_cold(sit, trax, ser, T, opts.get("q10"))
+            else:
+                sc, bbar = ac, np.nan
             r.update({"mech_ok": ok, "mech_cold_shape": shape(ser["y"], mc, ser["c"]) if ok else np.nan,
                       "mech_cold_abs": abs_rmse(ser["y"], mc, ser["c"]) if ok else np.nan,
                       "sitar_cold_shape": shape(ser["y"], sc, ser["c"]),
                       "sitar_cold_abs": abs_rmse(ser["y"], sc, ser["c"]),
                       "naive_shape": naive_shape(ser["y"], ser["c"]), "sitar_bbar": bbar,
+                      "aligned_cold_shape": shape(ser["y"], ac, ser["c"]), "comparator_is_fallback": sit is None,
+                      "aligned_cold_pred": [float(v) for v in ac],
                       "mech_cold_pred": [float(v) for v in mc], "sitar_cold_pred": [float(v) for v in sc]})
             try:
                 mw = mech_warm(prob, shared, ser, T)
+                if sit is None:
+                    raise RuntimeError("SITAR failed; no warm comparator")
                 sw = sitar_warm(sit, ser, T, q10=opts.get("q10"))
                 yk, ck = ser["y"][2:], ser["c"]
                 r.update({"mech_warm_shape": shape(yk, mw[2:], ck), "sitar_warm_shape": shape(yk, sw[2:], ck),
@@ -261,10 +318,12 @@ def run_fold(held, series, opts, starts, workers):
             rows.append(r)
     return {"held": held, "train": [s["id"] for s in train], "test": [s["id"] for s in test],
             "fit": fitsum, "sigma": prob.sigma, "gaps": dict(zip([s["id"] for s in train], gaps)),
-            "sitar": {"s": float(sit["s"]), "s_a": float(sit["s_a"]), "s_b": float(sit["s_b"]),
-                      "nll": float(sit["nll"]), "starts_agree": int(sit["starts_agree"]),
-                      "rerun_12": sit["rerun_12"], "converged": bool(sit["success"]),
-                      "b": {k: float(v) for k, v in sit["b"].items()}, "a": {k: float(v) for k, v in sit["a"].items()}},
+            "sitar": ({"s": float(sit["s"]), "s_a": float(sit["s_a"]), "s_b": float(sit["s_b"]),
+                       "nll": float(sit["nll"]), "starts_agree": int(sit["starts_agree"]),
+                       "rerun_12": sit["rerun_12"], "converged": bool(sit["success"]),
+                       "b": {k: float(v) for k, v in sit["b"].items()},
+                       "a": {k: float(v) for k, v in sit["a"].items()}} if sit is not None
+                      else {"failed": sitar_failed}),
             "rows": rows, "minutes": round((time.time() - t0) / 60, 1),
             "series_data": {s["id"]: {"t": s["t"].tolist(), "y": s["y"].tolist(), "c": s["c"], "temp": s["temp"]}
                             for s in test}}
