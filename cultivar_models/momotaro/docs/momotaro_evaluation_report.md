@@ -335,6 +335,45 @@ Truth 35: 35.8, 36.9 (both cover). Truth 59: 40.2 (genuine likelihood optimum, d
 Truth 90: 62.7 (genuine optimum; 16 starts agree; non-PD Hessian -> counts as failure) and 71.0 (converged after
 the 3-round fix; profile 54-150, one-sided, covers).
 
+### 5i. Which random-effect structure? (`eval_time_re.py struct`; rule logged 12-11 before the batch ran)
+Synthetic only; true Ea 59; 8 paired replicates per cell (reps 0-7, same simulated datasets for every model); all
+80 fits converged, none failed. Coverage is of the prior-free profile interval; interval score (Gneiting-Raftery,
+lower is better) penalises width plus misses.
+
+| Perturbation | Model | Coverage | Mean IS | Median IS | Prior-free error, mean / median | Median width |
+|---|---|---|---|---|---|---|
+| rate spread (scale 0.1) | timing only (re30) | 7/8 | 55.5 | 26.5 | +2.0 / +2.1 | 25.5 |
+| | maturity only (mf05) | 4/8 | 155.3 | 67.5 | +3.6 / +7.9 | 25.1 |
+| | both | 8/8 | 33.7 | 33.7 | -0.4 / -1.4 | 33.7 |
+| 1-day lags (shift 1.0) | re30 | 5/8 | 92.8 | 25.4 | -5.4 / -9.8 | 23.1 |
+| | mf05 | 6/8 | 49.3 | 25.8 | -6.1 / -3.1 | 25.3 |
+| | both | 8/8 | 34.0 | 33.5 | -7.2 / -8.2 | 33.5 |
+| lot maturity (f0lot 0.3) | re30 | 6/8 | 94.0 | 30.1 | +5.8 / +7.0 | 24.8 |
+| | mf05 | 7/8 | 25.0 | 25.0 | -1.3 / +1.0 | 24.5 |
+| | both | 8/8 | 35.8 | 35.4 | -1.7 / -1.7 | 35.4 |
+| none | both | 8/8 | 32.9 | | +3.6 (mean) | 33.2 |
+
+**Rule applied:** (1) worst-case coverage: both 8/8, re30 5/8, mf05 4/8; (3) neither single-term model is within 1/8
+of both's coverage, so the single-term preference does not apply. **The chosen structure is "both"** (timing random
+effect tau 0.3 plus maturity random effect s_f 0.5). Its mean interval score is also the lowest (34.5 against 80.8
+and 76.5 averaged over the three perturbations).
+
+What this does and does not show:
+- "both" buys its coverage with width: its intervals are about 9-11 kJ/mol (35-40 %) wider than either single term.
+  On median interval score, which ignores the rare large misses, the single-term models are better in their own
+  scenario (re30 under rate spread 26.5, mf05 under lot maturity 25.0, against about 34). "Both" wins because each
+  single term fails badly in the other's scenario.
+- Under 1-day lags all three structures read Ea low (medians -3 to -10); "both" covers 8/8 only because its
+  intervals are wide. The lag study (`lag`, `lag2`, rule logged 12-13) tests whether an explicit lag term fixes this.
+- With no perturbation "both" still covers 8/8, at width 33, against 13.5 and 20.8 for the frozen model under lags and lot maturity (5f): the
+  price of protection when there is nothing to protect against.
+- 15 C peak for a typical lot: median absolute error 3.8-6.4 days for "both" (0.4-8.7 for the others), with 0-2 of 8
+  fits having no 15 C take-off per cell, consistent with 8b W4 and 8c.
+- 8 replicates per cell: a coverage of 8/8 has a 95 % Wilson interval of about 0.68-1.0, so "both" is not shown to
+  reach 95 %; the decision follows the logged rule, not a significance test.
+- Next steps that use this result: the lag comparison (W = both), the calibration study (`eval_calib.py run both`),
+  and the lot-clock comparison (`lotref:both` if "both" stays the chosen model after the lag rule).
+
 ## 6. Uncertainty methods
 
 | Check | Result | Meaning |

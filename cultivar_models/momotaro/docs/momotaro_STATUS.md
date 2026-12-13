@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-13 (05:10).
+GitHub. Last update: 2026-12-13 (08:30).
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -11,6 +11,12 @@ GitHub. Last update: 2026-12-13 (05:10).
 - **Instructions:** `docs/cultivar_session_brief.md` v3 (repository root, SHA-256 in `momotaro_protocol_hashes.md`)
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
+
+## 08:30 UPDATE: struct batch finished, rule applied, lag batch running
+Struct batch complete at about 08:15 (80/80 fits, no errors). Logged rule applied: **W = "both"** (timing tau 0.3 plus
+maturity s_f 0.5; worst-case coverage 8/8 vs 5/8 and 4/8). Report 5i written. Running now: `eval_time_re.py lag 4`
+(log `Codex_Editing_downloads/momotaro/lag_run_20261213.log`; rows saved as each fit finishes). Next: `lag2 4`, then
+apply the lag rule, then `eval_calib.py run both scale59 4` etc. (queue below, with "<struct winner>" = both).
 
 ## STOP POINT 2026-12-13 05:10 (usage limit reached)
 The struct batch was still running (4 workers, started 00:53, no new row saved yet because the PC was shared with
