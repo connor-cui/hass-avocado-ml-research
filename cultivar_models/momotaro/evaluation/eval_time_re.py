@@ -29,7 +29,7 @@ sys.path.insert(0, ARM)
 import momotaro  # noqa: F401
 import numpy as np
 from scipy.special import logit, expit
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from momotaro import model as M, fit as FT, data as D
 
 OUT = ARM + r"\results\evaluation"
@@ -207,10 +207,11 @@ if __name__ == "__main__":
     done = {(r["scenario"], r["rep"]) for r in load_rows() if "ea" in r}
     jobs = [(ser0, sc, rep) for rep in range(N_REPS[batch]) for sc in BATCHES[batch] if (sid(sc), rep) not in done]
     print("jobs to run", len(jobs), flush=True)
+    # rows are saved as each job finishes (12-13; ex.map held finished rows until earlier jobs ended)
     if workers <= 1:
         it = map(job, jobs)
     else:
-        ex = ProcessPoolExecutor(workers); it = ex.map(job, jobs)
+        ex = ProcessPoolExecutor(workers); it = (f.result() for f in as_completed([ex.submit(job, j) for j in jobs]))
     for row in it:
         with open(ROWS, "a") as fh: fh.write(json.dumps(row) + "\n")
         print(json.dumps({k: row.get(k) for k in ("scenario", "rep", "ea", "lo", "hi", "covers", "success", "runtime_s", "error")}), flush=True)
