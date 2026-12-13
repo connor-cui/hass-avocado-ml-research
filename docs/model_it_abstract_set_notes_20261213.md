@@ -71,3 +71,14 @@ Micro-Tom is left out of A: its numbers were not final on 13 Dec (reruns after a
   - If ROSA or the committee limits one person's abstracts, A and H stay first. D is the poster.
 - **Possible cross-reference** (the student's choice, not added): D found ethylene too high before the climacteric
   (80 % of error pre-burst). That matches the Ailsa Craig diagnosis: an early level that is too high, and a slow rise.
+
+## Note 14 (2026-12-13 18:09): D v5.5 adopted; questions to prepare for D
+
+- **Adopted:** D v5.5 (Momotaro a9ddd20). It rewords v5.4 only. Checked here: same numbers, 299 words, no banned
+  words. The referee rated the overlap with A low to moderate and found no salami-slicing, because sentence 2 now
+  states D's own question.
+- **Questions to prepare** (the referee's list, for the student's poster or talk):
+  - Why keep 59 kJ/mol when the profile interval of 20-24 excludes it? (The hash-locked protocol rule E2: criteria 1-3 failed.)
+  - Could enclosure ethylene or a maturity mix explain the flat temperature response?
+  - How does the simulations' f0 0.24 relate to the real fit's 0.10?
+  - Credit Hertog's biological-age models.
