@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 (RESUMED on the student's go-ahead, relayed by the abstract session. Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -16,7 +16,7 @@ from GitHub. Last update: 2026-12-13 (RESUMED on the student's go-ahead, relayed
 | Phase | State | Output |
 |---|---|---|
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
-| 1. Inventory (metadata only) | **PAUSED just before close**: the third-check fixes are done; the fourth (verification) check must be rerun before hashing (report v4, 499a176; rebuild 9a58136); 2,244 identified, 1,872 unique, 528 routed; 547 candidates design-screened (14 batches + paywalled batch + 2 cultivar rechecks); 65 records / 71 series, 29 primary / 25 strict clusters; 37 cultivar-unverified held apart | `docs/micro-tom_inventory.md` (v4, 499a176), `data/micro-tom_inventory.csv` and companions |
+| 1. Inventory (metadata only) | **CLOSED 2026-12-13** after four independent checks (last: research-grade, no blocking items). 2,244 identified, 1,872 unique, 528 routed; 547 candidates design-screened; 65 records / 71 series; 29 primary / 25 strict clusters; 37 cultivar-unverified held apart; files hashed at 691a967 | `docs/micro-tom_inventory.md` (v4), `data/micro-tom_inventory.csv` and companions; hashes in `docs/micro-tom_protocol_hashes.md` |
 | 2. Protocol | **DRAFTING** v0.3 (58fa550; Phase 1 counts filled; Valencia to development as fit-only): the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). | `docs/micro-tom_protocol_DRAFT.md` |
 | 3. Test lock-away (approval point) | not started | — |
 | 4-10 | not started | — |
@@ -41,32 +41,19 @@ from GitHub. Last update: 2026-12-13 (RESUMED on the student's go-ahead, relayed
 
 ## How to resume
 
-**RESUMED 2026-12-13: step 1 below (the verification check) is running. If this session died, rerun step 1.**
+**Exact resume point (2026-12-13).** Phase 1 is CLOSED.
+- The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
+- Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
 
-**STOPPING POINT (2026-12-12, student asked to pause).**
-
-Where Phase 1 stands:
-- All third-check fixes are applied, re-screened, rebuilt and committed.
-  - Final rebuild 9a58136 (byte-identical on a second run): 65 papers / 71 series; 29 primary / 25 strict clusters.
-  - Test clusters: P03, P13, P27 under the series rule; P03, P27 under the any-series rule.
-  - 37 records are cultivar-unverified and held apart.
-  - Inventory report v4: 499a176.
-- The only step left before closing Phase 1 is the fourth (verification) check. It was started, then stopped
-  unfinished at the pause; it produced no output and changed nothing.
-
-Resume here, in order:
-1. Rerun the verification check as a fresh read-only subagent, using `results/inventory/verification_brief_4.md`
-   word for word.
-2. Fix anything it flags. Then hash the inventory files (`data/micro-tom_inventory.csv`, `_clusters.csv`,
-   `_cluster_links.csv`, `_screening.csv`, `_cultivar_unverified.csv`, `_duplicates.csv`, `_search_log.csv` and
-   `docs/micro-tom_inventory.md`) in `docs/micro-tom_protocol_hashes.md`.
-3. Update the code SHA-256 table in `docs/micro-tom_ai_log.md`. Add `inventory_candidates.py`; all six inventory
-   scripts changed since the last table.
-4. Mark Phase 1 CLOSED here and report to the student.
-5. Phase 2: finish `docs/micro-tom_protocol_DRAFT.md` (v0.3, 58fa550; Phase 1 counts already filled). Run the
-   section 14 independent inclusion check (a fresh subagent given only the protocol and the inventory). Then stop
-   at the Phase 3 freeze for the student's yes, together with the test list.
-- Phase 2 draft v0.2 (`docs/micro-tom_protocol_DRAFT.md`) waits for the final Phase 1 counts (marked [P1]).
+Now: Phase 2.
+1. Add the missing rule for the 19 "unverified design" rows to the protocol draft (v0.4).
+2. Write and commit the main session's inclusion list (`results/protocol/inclusion_list_main.csv`) BEFORE the
+   independent check runs.
+3. Run the section 14 independent inclusion check: a fresh subagent given only the protocol and the inventory
+   files.
+4. Resolve any differences by rewording rules, never by moving a series by hand, and log them.
+5. Stop at the Phase 3 freeze for the student's yes, together with the test list. The hypothesis sentence is still
+   owed by the student.
 
 
 1. Read this file, then `docs/micro-tom_deviations_log.md`, `docs/micro-tom_inventory.md` and the brief.

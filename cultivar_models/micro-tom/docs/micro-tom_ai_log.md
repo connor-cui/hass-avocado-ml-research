@@ -25,8 +25,9 @@ and verified source lists only.
 
 | File | Origin | Source file and commit | SHA-256 of source | Label |
 |---|---|---|---|---|
-| `micro_tom/inventory_search.py` | Written new by Claude (Phase 1) | — | `59a053805af14145…` (at Phase 1 close) | AI-written |
-| `micro_tom/inventory_screen.py` | Written new by Claude (Phase 1) | — | `5e8064ea4c503ec7…` (at Phase 1 close) | AI-written |
-| `micro_tom/inventory_snowball.py` | Written new by Claude (Phase 1) | — | `10a7cef6a9f20fca…` (at Phase 1 close) | AI-written |
-| `micro_tom/inventory_record_screen.py` | Written new by Claude (Phase 1) | — | `b84bd868c98dbb75…` (at Phase 1 close) | AI-written |
-| `micro_tom/inventory_build.py` | Written new by Claude (Phase 1) | — | `b92d437983896902…` (at Phase 1 close) | AI-written |
+| `micro_tom/inventory_search.py` | Written new by Claude (Phase 1) | — | `9a5d4ef583579aebfc85339b8ce78f61f39a5022c8959ec0706507f866c83a96` (at Phase 1 close, commit 691a967) | AI-written |
+| `micro_tom/inventory_screen.py` | Written new by Claude (Phase 1) | — | `5f3cdbe0fd18d7e4becdbc732bb18d7b81b47229a550ce289bd2ab65ca1d0139` (at Phase 1 close, commit 691a967) | AI-written |
+| `micro_tom/inventory_snowball.py` | Written new by Claude (Phase 1) | — | `0f1ed59965e1b2c65a03faf630351a38b288c09f0077a4fd1b816e4e9b215300` (at Phase 1 close, commit 691a967) | AI-written |
+| `micro_tom/inventory_record_screen.py` | Written new by Claude (Phase 1) | — | `1c1c283136a070b63aea3a1e7a8597a8dc9115c9a7d2e3967d6cc478ae6c1a65` (at Phase 1 close, commit 691a967) | AI-written |
+| `micro_tom/inventory_candidates.py` | Written new by Claude (Phase 1) | — | `adaf601ec1b496da7bbb478b3fcf7b312b743a1308d4ab3037b4a1de61d37c8e` (at Phase 1 close, commit 691a967) | AI-written |
+| `micro_tom/inventory_build.py` | Written new by Claude (Phase 1) | — | `b01d5593c8540bbadbe0fbb5990f1e66f268003450beacfb6138426dbfdef2e3` (at Phase 1 close, commit 691a967) | AI-written |
