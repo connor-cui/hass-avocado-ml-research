@@ -37,6 +37,11 @@ never read the sealed folder. No values appear here.
 | C300 | compare | final.csv | 5 | ecf76d7639683c492bedbf364d43f01bf09e0c8293fd7a5b573b63e22a9d8df5 | | 5/5 matched, 0 disputed, median abs dz 0.0033, max 0.0068; label none | | 2026-12-13 |
 | C132a | compare | final.csv | 9 | e3a79963edb6ebf0f61bfc4f31bf9fd7e36786ec5c8f0697fc32aa516db1d4e0 | | 9/9 matched, 0 disputed, median abs dz 0.0049, max 0.0279; label none | | 2026-12-13 |
 | C132b | compare | final.csv | 15 | 477c730490acf509f47d70e2909ffac1ac04813eae5605093f992180ef04ffff | | 15/15 matched, 0 disputed, median abs dz 0.0279, max 0.1049; label none | | 2026-12-13 |
+| C153 | A | passA.csv | 15 (2 blank: fully hidden) | 7a17d05ead27453e2b742f974ad1304907613bccbce0c49cd47936a8d97081a3 | nL g-1 h-1, x1 (FW assumed, DW never mentioned) | already-known facts only: temperature unstated (grid rule); cultivar by the background rule; categorical time axis (days from tick labels); low-resolution figure | 2 fully hidden, 5 partly covered | 2026-12-13 |
+| C153 | A | passA.py | — | 6a68280f8345646b83c4fbedcf79dace6545a24dbbb5e72d1a6fe501048acea8 | | | | 2026-12-13 |
+| C153 | A | design_notes.md | — | e910f44e3b0c945b5c16cf31dd2aa5d8816503bac980492c2de53925e60f8506 | | | | 2026-12-13 |
+| C153 | source | fig2_NPH-246-2392-g003.jpg | — | 752d4aa9adb03f3ca7ee76b67bfe225c564ebd1a10e812b202dac4bdca49d2f0 | | | | 2026-12-13 |
+| C153 | source | pmc.xml | — | e6b510d6ffaaa4826839413fa5c6de7f03f0bd5dfd91d51f61423876b5534638 | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -48,3 +53,4 @@ Notes:
 - C300: the axis label prints "C2H2"; the digitiser reports that Methods and Results say C2H4 (a typo, not a design flag).
 - 4-point check (protocol section 5): C022 final has 7 rows and C017 final has 5 rows, so both pass. C300 (5) and C132a (9) still need pass B and the comparator.
 - 4-point check, test series so far: C017 5, C022 7, C132a 9, C300 5. All pass. C153 is pending.
+- C153: all of its design flags were already known at the freeze (unstated temperature: grid rule; Micro-Tom by the background rule). The low-resolution figure gives the doubled digitisation floor (section 7). The categorical x axis was read from tick labels. No PDF was obtained (bot check not bypassed).
