@@ -49,6 +49,25 @@ Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so
 
 The grid set changes only the folds with unstated temperatures (P04); every fold fit passes acceptance.
 
+## Post-hoc sensitivities (critique A; reported only, never change the verdict)
+
+Fits reused from the primary folds; only the cold-start pooling rule or the scored values change.
+
+| Set | P04 d | P05 d | P09 d | Rule |
+|---|---|---|---|---|
+| primary (lab-weighted mean gap) | +0.020 tie | +0.281 loss | +0.262 loss | fails |
+| plain median gap (the parent's rule) | -0.009 tie | -0.037 tie | +0.788 loss | fails |
+| lab-weighted median gap | -0.016 tie | **-0.460 win** | +0.604 loss | fails |
+| units-unresolved values x 0.1 | +0.023 tie | +0.422 loss | +0.241 loss | fails |
+| units-unresolved values x 10 | +0.004 tie | +0.188 loss | +0.256 loss | fails |
+
+- **The cold-start gap rule moves the scores more than any model change tried.** A robust pooled gap removes the
+  P05 loss (median: tie; weighted median: a win of 0.46) but makes P09 much worse (+0.60 to +0.79). The pooled
+  starting state is decided by 3-8 training series whose individual gaps swing between folds (critique B), so the
+  onset forecast for a new lab is the weakest link, whichever rule is used. No rule passes.
+- The unresolved-unit scale changes P05 d from +0.19 to +0.42 (critique A's range); the category is a loss
+  throughout, and P04 and P09 are unaffected in category.
+
 ## Exploratory repairs (development only; never the verdict)
 
 ### E1: production capacity Vmax (1 - f)^cap dF/dt (from the repair research)
