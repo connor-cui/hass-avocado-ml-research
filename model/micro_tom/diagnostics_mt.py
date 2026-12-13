@@ -273,7 +273,7 @@ def run(tag, full_tag=None, coverage=True):
             "resid_aligned_vs_t_from_peak": AL.assign(
                 bin=lambda d: pd.cut(d["t_from_obs_peak"], [-99, -6, -3, -1, 1, 3, 6, 99]))
             .groupby("bin", observed=True)["resid_aligned"].agg(["mean", "count"]).round(3).astype(object)
-            .to_dict(orient="index") if len(AL) else None,
+            .rename(index=str).to_dict(orient="index") if len(AL) else None,
             "v3_trigger": v3,
             "fold_fits": {f["held"]: {k: f["fit"].get(k) for k in ["convergence_pass", "bounds_pass", "threshold_pass",
                                                                    "random_starts_within_0p1_nll", "theta25",

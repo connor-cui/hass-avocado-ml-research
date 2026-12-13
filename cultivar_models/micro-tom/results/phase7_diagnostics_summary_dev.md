@@ -91,3 +91,21 @@ Limits on any fix:
 - Variants declared before any fit (hash-locked protocol) are V1 (free kdiff), V2 (stage group plus a temperature covariate on f0), V3 (post-peak
   capacity loss, only if triggered) and V4 (lab-scale prior SD 0.3). Anything else is exploratory and is never
   tested as the verdict.
+
+## Addendum (2026-12-13, after the repair research): time-aligned residuals
+
+The research report warned that part of the residual hump against time from the observed peak could come from
+the ±4-6 d timing errors alone. Each cold forecast was shifted in time to its best shape score (shift range ±6 d,
+step 0.1 d; `diagnostics_lolo_primary_mt_timing.csv`, `_aligned.csv`), and the residuals were recomputed.
+
+- Before the peak, the hump disappears after alignment (mean residual -0.08, -0.02, +0.05 in the bins up to 1 d
+  before the peak, against -0.43, +0.15, +0.69 unaligned). So the "too broad before the peak" pattern was timing.
+- After the peak, it remains: mean residual -0.62 at 3-6 d and -1.29 beyond 6 d after the observed peak (+0.23 at
+  the peak). Within series, C018a, C117, C106a and C111 fall about 1 log unit faster than the aligned forecast
+  after the peak, while C064b (P05) declines more slowly than it.
+- So the post-peak shortfall is real but **lab-dependent in sign**: one shared peak form cannot follow both the
+  slow P05 decline and the fast declines elsewhere. This is consistent with E1 (capacity loss) being rejected by
+  the training data in two folds and hurting the third.
+- Best shifts: C020 -2.6 d, C111 +4.1, C018a -3.4, C117 -0.3, C064a +5.0, C064b +6.0 (at the search edge),
+  C106a -0.1. Timing is 0.43 of the 0.96 mean shape score; form is 0.53.
+- Coverage is unchanged: 0.59 (50 %) and 0.76 (90 %).
