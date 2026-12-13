@@ -1,0 +1,18 @@
+[2026-12-13T03:44:06] start sitar (AC_DEV_SET=testB_train6_T25_20261212)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+[2026-12-13T03:44:06] SITAR full fit on 13 series / 6 labs
+[2026-12-13T03:44:24] full fit: s=0.2642 s_a=0.3212 s_b=1.9922 agree4=4 rerun12=False converged=True
+[2026-12-13T03:44:40] fold BTI: agree4=4 rerun12=False converged=True
+[2026-12-13T03:44:56] fold CAN09: agree4=4 rerun12=False converged=True
+[2026-12-13T03:45:17] fold GAM20: agree4=4 rerun12=False converged=True
+[2026-12-13T03:45:35] fold HZAU: agree4=4 rerun12=False converged=True
+[2026-12-13T03:45:57] fold MA16: agree4=4 rerun12=False converged=True
+[2026-12-13T03:46:15] fold SAL07: agree4=4 rerun12=False converged=True
+[2026-12-13T03:46:15] end sitar
