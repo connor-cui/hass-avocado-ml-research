@@ -58,7 +58,7 @@ def model_warm(res, spec, ext, temp_c, t_start, n_fit=2):
     th, kc, ea = np.exp(p["log_theta"]), np.exp(p["log_kclim"]), 1000.0 * p["ea"]
     sig2 = np.exp(2 * p["log_sigma"])
     _, f_cold, _ = model_cold(res, spec, ext["t"][:1], temp_c, t_start)
-    lf0 = float(logit(f_cold))
+    lf0 = float(logit(np.clip(f_cold, 1e-9, 1 - 1e-9)))
     t, z, d = ext["t"], ext["z"], ext["sd_dig"]
 
     def pred(u, tt):

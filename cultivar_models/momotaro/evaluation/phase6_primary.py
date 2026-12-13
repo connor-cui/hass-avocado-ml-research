@@ -10,6 +10,10 @@ Ea (E1 criterion 2); Ea-prior-free profile interval (criterion 1); theta and kcl
 priors removed (D1); derived take-off thresholds f*(T) and A3 gaps. E1 criteria 1-3 are evaluated here; criterion 4
 (synthetic recovery at the fitted values, 50 replicates per truth) is a separate run. Sensitivity (deviations log,
 labelled; never changes E1/E2): Spec(time_re_sd=0.3, f0_re_sd=0.5) fit and Ea-prior-free profile interval.
+Added 12-13 for the external check (the scorer never fits; review_20261213_score_external item 2): the E2 refit
+(Ea_clim 59 kJ/mol) with theta and kclim profile intervals (D1), the calibration fallback (Ea_clim 59, theta at the
+Ailsa Craig value) with its kclim interval, and the per-series A3 f0 fit (section 8 sensitivity). Which of
+primary / e2_refit / fallback is the primary model is written later to results/phase6/e1e2_decision.json.
 Usage: python -I evaluation/phase6_primary.py [workers]
 Output: results/phase6/primary_fit.json
 """
@@ -99,6 +103,41 @@ def main():
         res["sensitivity_both_profile_ea"] = {"lo": lo, "hi": hi, "prior_free_min": xhat, "cut_lo": clo, "cut_hi": chi,
                                               "runtime_s": round(time.time() - t0)}
         save(res); print("both profile", lo, hi, flush=True)
+
+    candidates = (("e2_refit", FT.Spec(ea_fixed=59.0), ("log_theta", "log_kclim"),
+                   "E2 refit: Ea_clim fixed at 59 kJ/mol, all else free (section 7); the primary model only under E2"),
+                  ("fallback", FT.Spec(ea_fixed=59.0, theta_fixed=M.AC["theta25"]), ("log_kclim",),
+                   "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed"))
+    for key, sp, names, label in candidates:
+        if key not in res:
+            t0 = time.time(); r = FT.fit(ser, sp, workers=workers)
+            res[key] = {"label": label, "params": r["params"], "weights": r["weights"], "objective": r["objective"],
+                        "success": r["success"], "verify_gain": r["verify_gain"], "at_bound": r["at_bound"],
+                        "starts_reaching_best": r["starts_reaching_best"], "runtime_s": round(time.time() - t0),
+                        "thresholds": thresholds(r["params"]), "profiles": {}}
+            save(res); print(key, r["params"]["ea"], r["success"], flush=True)
+        for name in names:
+            if name in res[key]["profiles"]: continue
+            t0 = time.time(); lo, hi, xhat, clo, chi = FT.profile_interval(ser, sp, name)
+            res[key]["profiles"][name] = {"lo": lo, "hi": hi, "prior_free_min": xhat, "cut_lo": clo, "cut_hi": chi,
+                                          "runtime_s": round(time.time() - t0)}
+            save(res); print(key, "profile", name, lo, hi, flush=True)
+        if "checks" not in res[key]:
+            finite = {}
+            for name in names:
+                pr, (lo_b, hi_b) = res[key]["profiles"][name], FT.bounds_for(name)
+                finite[name] = bool(lo_b < pr["lo"] and pr["hi"] < hi_b and not pr["cut_lo"] and not pr["cut_hi"])
+            res[key]["checks"] = {"no_free_parameter_at_bound": not any(res[key]["at_bound"].values()),
+                                  "finite_profile_interval": finite,
+                                  "recovery_bias": "not computed (section 7: E2 refit and fallback)"}
+            save(res)
+
+    if "per_series_f0" not in res:
+        t0 = time.time(); r = FT.fit(ser, FT.Spec(per_series_f0=True), workers=workers)
+        res["per_series_f0"] = {"label": "sensitivity (section 11 per-series A3 f0; section 8 external cold start)",
+                                "params": r["params"], "weights": r["weights"], "objective": r["objective"],
+                                "success": r["success"], "at_bound": r["at_bound"], "runtime_s": round(time.time() - t0)}
+        save(res); print("per_series_f0", r["params"]["ea"], r["success"], flush=True)
     print("done")
 
 
