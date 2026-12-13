@@ -41,28 +41,28 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~04:45 EST).** OVERNIGHT RUN (the student: work through the night, don't stop
+**Exact resume point (2026-12-13, ~06:00 EST).** OVERNIGHT RUN (the student: work through the night, don't stop
 before 09:00, answer every question myself).
-- **Phase 3:** frozen by delegation (455bd6b).
-- **Phase 4, sealed test digitisation:** hashes and counts only, in `results/sealed_digitisation/ledger.md`.
-  - Finals agree (no dig-disagree) for C017 (5 rows), C022 (7), C132a (9), C132b (15) and C300 (5).
-  - C153 pass A is running; C301a/b pass A is running.
-- **Phase 4, development:** finals for C020, C106a and C111. Pass 2 is running for C018a, C117, C064a/b, C138 and
-  C114. C035 (stage axis, descriptive) is not started.
-- **Units rule:** deviations row of 12-13. A metadata-only check of Methods text for all 12 papers is running; then
-  set the `basis` column in `data/experimental/micro_tom/series_meta.csv` (unresolved -> c = 1 % of the maximum).
-- **Code ready:**
-  - `model/micro_tom/`: data_mt (loader with lock; test passes), fit_mt, sets_mt, evaluate_mt (LOLO), identify_mt,
-    baseline_sitar_mt, avocado_parent;
-  - `scripts/micro_tom/`: compare_passes, build_integrated.
+- **Phase 4 done for every primary series.**
+  - Sealed finals: C017 (5), C022 (7), C132a (9), C132b (15), C300 (5), C153 (13). Every pair agrees, none is
+    dig-disagree, and every series passes the 4-point check. Hashes are in `results/sealed_digitisation/ledger.md`.
+  - Secondary C301a/b: pass A done; pass B running.
+  - Development: all 9 scored/fit series final (integrated file rebuilt). C035 (stage axis, descriptive) pass 1 is
+    running.
+- **Units rule v2** (deviations log; v1 withdrawn after a metadata-only finding). C020 and C064a/b are
+  units-unresolved (printed axis numbers, c = 1 % of the maximum). All test series are resolved (fresh weight,
+  c = 0.1).
+- **Code:** the evaluator has the aligned-curve fallback for SITAR failure. `diagnostics_mt.py` (section 13 metric
+  list) is written and smoke-tested, and so are `identify_mt` profile and recovery.
+- **Running now:** the official development fit
+  `python -I model/micro_tom/fit_mt.py fit --set primary --starts 100 --workers 2 --tag dev_full_mt`.
 - **Next:**
-  1. comparators for the development pass-2 series;
-  2. `python -I scripts/micro_tom/build_integrated.py`;
-  3. the full development fit:
-     `python -I model/micro_tom/fit_mt.py fit --starts 100 --workers 2 --tag dev_full_mt`;
-  4. `identify_mt.py profile / recovery / symmetry`;
-  5. `evaluate_mt.py lolo --tag lolo_primary_mt`;
-  6. sensitivity sets, then the diagnostics and deep research (protocol section 13).
+  1. acceptance checks;
+  2. `identify_mt.py profile / recovery --reps 20 / symmetry --tag dev_full_mt`;
+  3. `evaluate_mt.py lolo --starts 100 --workers 2 --tag lolo_primary_mt` (folds P04, P05, P09; ~1 h pieces;
+     finished folds are skipped on rerun);
+  4. `diagnostics_mt.py --tag lolo_primary_mt --full dev_full_mt`;
+  5. sensitivity sets, then deep research on fixes.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
