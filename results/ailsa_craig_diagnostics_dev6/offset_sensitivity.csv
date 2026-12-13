@@ -1,0 +1,17 @@
+offset c,model,lab-mean cold log-RMSE,low-signal (y<1) RMSE,y>=1 RMSE
+0.01,Mechanistic,0.983,2.105,0.888
+0.01,Mechanistic v2,0.97,2.263,0.92
+0.01,Naive,1.061,2.804,0.736
+0.01,Template (shift+scale),1.215,1.907,1.037
+0.1,Mechanistic,0.902,1.456,0.848
+0.1,Mechanistic v2,0.885,1.601,0.872
+0.1,Naive,0.976,2.147,0.722
+0.1,Template (shift+scale),1.052,1.28,0.953
+0.3,Mechanistic,0.815,1.087,0.785
+0.3,Mechanistic v2,0.794,1.212,0.798
+0.3,Naive,0.882,1.715,0.693
+0.3,Template (shift+scale),0.899,0.913,0.849
+1.0,Mechanistic,0.656,0.658,0.657
+1.0,Mechanistic v2,0.63,0.749,0.655
+1.0,Naive,0.704,1.132,0.612
+1.0,Template (shift+scale),0.673,0.534,0.673

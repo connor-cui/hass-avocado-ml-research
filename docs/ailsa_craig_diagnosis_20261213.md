@@ -26,10 +26,20 @@ post hoc with respect to test A. With 6 labs, every number is descriptive.
    (it would over-predict at 25 C relative to 20 C), but with one lab per temperature this is not identifiable from
    these data. Only a within-lab multi-temperature experiment (test C) can settle it.
 5. **Pointwise accuracy is no better than naive.** Overall cold log-RMSE: Gwanpua v2 1.017, Naive 1.068, Template 1.010,
-   Gwanpua v1 0.965. Gwanpua v2 has the best rank on shape-type scores in the step-3 directions table but not on
+   Gwanpua v1 0.965 (pooled over points; see the correction below). Gwanpua v2 has the best rank on shape-type scores in the step-3 directions table but not on
    pointwise error. This matches test A (better curve shape, not better level).
 6. **What is fine.** Fold-to-fold parameters are stable (CV 2-13 %; kclim 2 %). Fifty of 100 random starts reach the
    best cost. The stage gaps (MG 0.12, late MG 0.33, BR+ 0.47) are ordered as expected.
+
+> **Correction (2026-12-13, 03:05, AI-written).** The figures in finding 5 pool all held-out points. The project's
+> scoring unit is the lab (mean over labs of each lab's mean series log-RMSE, as in
+> `lolo_qss_k15_lw_b6_summary.csv`). On that metric Gwanpua v2 is best: v2 0.885, v1 0.902, Naive 0.976,
+> Template 1.052 (series-mean: 0.852, 0.859, 0.947, 0.910). Pooling over points lets the long MA16 and GAM20
+> series dominate. Finding 5 should read: "pointwise (pooled) accuracy is close to naive; per-lab accuracy
+> beats naive and the template". The ranking holds at log offsets c = 0.01, 0.1 and 0.3; at c = 1 the template
+> moves ahead of naive (`results/ailsa_craig_diagnostics_dev6/offset_sensitivity.csv`). The fix study reports both
+> the pooled and the lab-mean metric, and a variant must beat v2 on both.
+
 
 ## Questions for the literature review
 
