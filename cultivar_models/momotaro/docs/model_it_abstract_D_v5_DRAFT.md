@@ -1,0 +1,54 @@
+# Model-IT 2027 abstract D, v5 (DRAFT, not submitted)
+
+AI-written draft (Claude), 2026-12-13, for the student to edit and submit from their own ISHS account. The student
+must read, change and own the final text. Limit 300 words, no figures or tables, abbreviations spelled out.
+Basis: `reports/Momotaro abstract novelty and gaps.md` (framing, safe wording) and `docs/abstract_D_end_goal.md`.
+
+**Outcome sentences written and committed before the Phase 6 real-data fit finished**, so neither reads as chosen
+after the fact. Exactly one of A/B/C is used, by this rule (decided now):
+- **A** if the Ea_clim-prior-free 95 % profile interval is closed inside the bounds (20-150 kJ/mol);
+- **B** if its upper side is open (cut at the bound) and the lower side closed;
+- **C** if neither side is closed, or the fit fails E1 criteria 1-3 (E2: avocado value kept).
+Whichever outcome occurs, the word "estimate" is qualified "single-laboratory" (claim page N2/E1), and the E1/E2
+decision (criterion-4 recovery) is reported as it stands at submission; if criterion 4 has not finished, the
+sentence says "recovery check in progress" rather than implying E1.
+
+## Title (working)
+
+A take-off threshold decides which data can carry the temperature sensitivity of tomato ripening: profile
+likelihood for a climacteric ethylene model transferred from avocado
+
+## Text (placeholders in [brackets])
+
+Cold-chain ripening forecasts depend on the activation energy of climacteric onset, yet for tomato it has not, to
+our knowledge, been estimated with an interval, and parameters transferred between fruits are rarely checked for
+identifiability. We transferred the Gwanpua five-state ethylene model from 'Hass' avocado to tomato (*Solanum
+lycopersicum* 'Momotaro'), fitted it to eight published ethylene curves from one laboratory (154 points; 15, 20 and
+25 °C) and used profile-likelihood intervals throughout.
+**[A]** The single-laboratory estimate was [X] kJ mol⁻¹ (95 % profile interval [L]-[U]), against 59 kJ mol⁻¹ in
+avocado.
+**[B]** The data bounded the activation energy below at [L] kJ mol⁻¹ but set no upper limit.
+**[C]** The data did not determine the activation energy, so the avocado value was kept.
+Simulations at the same sampling plan explain this: because of the model's take-off threshold, above about
+85 kJ mol⁻¹ fruit at 15 °C cannot start their ethylene burst, cold data stop carrying information, and the
+activation energy is underestimated (by 12 kJ mol⁻¹ at 90) with an open upper interval; curvature-based error bars
+were up to 2.2 times narrower than profile intervals. The threshold reverses classic Arrhenius design advice: at
+high values, colder or longer storage adds nothing, while riper lots split across 17.5, 20 and 25 °C more than halve
+the expected standard deviation. It also changes what a forecast should be: with a modest maturity spread, 39 % of
+simulated new lots showed no 15 °C peak within 60 days, so forecasts should give a take-off probability and a
+peak-day distribution, not one date. Combining biological-age (timing) and maturity terms kept interval coverage in
+8 of 8 synthetic between-lot scenarios, at 32-45 % wider intervals. [Within-lab check clause: fitted on two
+temperatures, the model's cold-start shape score at the third was [x] against a shape-invariant curve's [y].]
+This is single-laboratory calibration, not validation; [one exploratory external laboratory: clause or omit].
+
+## To fill and check before the student submits
+
+- [ ] Phase 6 numbers (`results/phase6/primary_fit.json`); pick A/B/C by the rule above.
+- [ ] E1/E2 status (`results/phase6/recovery_criterion4_summary.json`).
+- [ ] Within-lab clause (`results/phase6/within_lab_checks.json`, the block matching E1/E2).
+- [ ] External clause only if the scorer was reviewed, hashed and run once (protocol section 10); else omit.
+- [ ] "12 kJ mol⁻¹ at 90", "2.2 times", "more than halve" (10.0 -> 4.5), "39 %", "8 of 8", "32-45 %": trace to
+      result files; replace "about 85" with the identifiability-map value (`results/evaluation/cliff_curve.json`).
+- [ ] "Not, to our knowledge, estimated with an interval": recheck against the Sanders & de Wild-derived value
+      (`research_notes/Momotaro abstract novelty and gaps/tomato_ea_prior_values.md`).
+- [ ] Word count ≤ 300 (title excluded); independent fact-check; humanizer pass on the final text.
