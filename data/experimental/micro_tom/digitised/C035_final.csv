@@ -1,0 +1,13 @@
+basis,stage_key,time_days,value,status,tol,offset_c
+other,WT dark | Bk,,0.6821699616813822,agree,0.0039,0.008095
+other,WT dark | Bk1,,0.8093799911923911,agree,0.0039,0.008095
+other,WT dark | Bk12,,0.11936946298870908,agree,0.0039,0.008095
+other,WT dark | Bk3,,0.5360199941188902,agree,0.0039,0.008095
+other,WT dark | Bk6,,0.26670982514868624,agree,0.0039,0.008095
+other,WT dark | MG,,0.056388820645182004,agree,0.0039,0.008095
+other,WT light | Bk,,0.32968487976639466,agree,0.0039,0.008095
+other,WT light | Bk1,,0.45866499547411943,agree,0.0039,0.008095
+other,WT light | Bk12,,0.09795469342247058,agree,0.0039,0.008095
+other,WT light | Bk3,,0.4241949560191053,agree,0.0039,0.008095
+other,WT light | Bk6,,0.2425248990004584,agree,0.0039,0.008095
+other,WT light | MG,,0.07066415422984176,agree,0.0039,0.008095
