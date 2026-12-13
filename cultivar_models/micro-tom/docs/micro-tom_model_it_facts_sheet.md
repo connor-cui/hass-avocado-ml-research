@@ -35,6 +35,8 @@ Labels:
 | Setting only the initial climacteric state from the observed peak day (every fitted rate unchanged) cuts the model's error by 45 % | exploratory, oracle | 0.937 to 0.518 | same |
 | With each method's onset set from the peak day, model and SITAR are level | exploratory, oracle | 0.466 vs 0.445 (P04 + P05); 0.513 vs 0.491 pooled | same |
 | Temperature does not absorb the timing error (Arrhenius path, 10-35 C) | exploratory | 0.933 vs 0.937 | same |
+| Only the initial state absorbs the timing error while keeping a good curve: kclim matches the peak day as exactly but scores 1.68 vs 0.55 (P04); no single rate or uniform time stretch comes close | exploratory, oracle | lab means: f0 0.518; Km_clim 0.669; Vmax 0.727; stretch 0.883; kclim 1.134 | same, rate oracles |
+| The model cannot learn its onset from 1-3 early ethylene readings (SITAR can by 3 readings), so the onset must come from information measured at harvest | exploratory | model 0.93-1.13 vs cold 0.65; SITAR 0.56 at k = 3 | same, informed early points |
 | Onset uncertainty explains much of the interval under-coverage | exploratory | model 90 % coverage 0.61 to 0.83 with onset spread | same, onset-spread section |
 | Onset information is worth having even when imperfect | exploratory, oracle | onset error SD 2 d: model error 0.59, flat curve 0.87 (lab mean) | same, onset precision |
 | The onset state needed varies widely within "mature green" | exploratory | logit gap 0.08 to 1.18 | same |

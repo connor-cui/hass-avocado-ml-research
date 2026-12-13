@@ -322,7 +322,8 @@ training-shift spread (floor 0.5 d). Same scored points as before (index >= 3).
 - Practical consequence: for the model, the onset has to come from information measured at harvest (maturity,
   colour, days after anthesis), not from a few early ethylene readings. This makes the onset-state finding a
   data-collection requirement for future studies.
-- Cautions: 6 series with at least 5 points; P09 is one series scored on 2 points.
+- Cautions: 5 series with at least 5 points (P04: C018a, C117; P05: C064a, C064b; P09: C106a), so P04 rests on
+  2 series; P09 is one series scored on 2 points.
 
 ## Independent critique B (cold read; 2026-12-13)
 
