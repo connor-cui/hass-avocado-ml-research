@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 298, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 300 (after the 12-13 pooled update), D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -127,7 +127,7 @@ new study, judging each hybrid against criteria fixed before training. An amorti
 second design after a Gaussian version failed, returns the full ethylene-parameter posterior for any of the source
 study's 10 barrels. It met its criterion (calibrated on 1,000 held-out simulations, within 0.25 of exact Markov chain
 Monte Carlo sampling on two barrels) at about 100,000 times the speed (8 milliseconds against 14 to 17 minutes);
-longer runs so far confirm it on three of five barrels (misses: 0.32, 0.91). A neural softening-rate term inside the
+longer runs confirm it on 5 of 8 barrels with adequate references (misses 0.32 to 0.91). A neural softening-rate term inside the
 model's firmness equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit,
 matching a Gaussian-process black box (78.8 Hz) and 14 to 24 % lower than the refitted and published mechanism (93.9
 and 105.6 Hz), with the mechanism left intact. It had the lowest error of all models on a previously viewed Chilean
@@ -345,3 +345,15 @@ profile-likelihood intervals.
    (a saved draft is not submitted) and keep the confirmation email.
 5. Authors and affiliation: you and your school. In the full paper, acknowledge AI assistance (no ISHS rule found,
    but it is honest and expected).
+
+## E update: pooled 10-barrel reference repair (12-13)
+
+The Hass session finished B5 and the combine step (origin/main e6c11c7, `results_reference_repair/repair_2b_all.json`,
+checked here). Of 10 barrels, 8 have a median-adequate longer reference (4 also strict, R-hat < 1.1). 5 of those 8 meet
+the 2b rule (T02 0.244, T03 0.015, T05 0.140, T09 0.051, T11 0.080); 3 miss, all on the ethylene diffusion parameter
+k_diff (T01 0.315, T10 0.322, T06 0.909); T04 and T08 are excluded (reference not median-adequate). 90 % intervals overlap
+on every adequate barrel. This is a reference repair; the frozen network and the 2b verdict are unchanged.
+The interim clause in E was replaced by: "longer runs confirm it on 5 of 8 barrels with adequate references (misses 0.32
+to 0.91)". The placeholder warning above is resolved. Body word count: 300 (at the limit). Caveat for a reviewer question: k_diff is also
+the parameter whose reference R-hat stays high (1.32 to 1.60 on several barrels), so some of the misses may be reference
+uncertainty rather than network error; the abstract does not claim that.
