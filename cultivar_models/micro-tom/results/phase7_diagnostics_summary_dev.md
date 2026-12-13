@@ -123,26 +123,31 @@ refitted SITAR reproduces the stored cold scores exactly (max difference 0). Lab
 middle grid temperature (not the official grid-weighted lab scores; those are in `phase7_dev_results.md`). The
 shifts are tuned on the scored points themselves, so the form scores are optimistic for both forecasts:
 
+> **Corrected 2026-12-13 (critique E1):** the first version held SITAR's forecast flat before t = 0 when it was
+> shifted later, although its template is defined there. SITAR is now evaluated on its own axis. The model keeps
+> the t = 0 fill (its ODE starts at t = 0), which handicaps it for later shifts; see the oracle-f0 analysis in
+> `phase7_dev_results.md` for the fill-free model comparison. The first-version numbers (P05 SITAR form 0.800 /
+> 0.715) are superseded.
+
 | Lab | model total | SITAR total | model form (±6 d / ±10 d) | SITAR form (±6 d / ±10 d) |
 |---|---|---|---|---|
-| P04 | 0.868 | 0.827 | 0.425 / 0.333 | 0.390 / 0.325 |
-| P05 | 1.337 | 1.056 | 0.706 / 0.690 | 0.800 / 0.715 |
-| P09 | 0.606 | 0.344 | 0.606 / 0.606 | 0.344 / 0.344 |
+| P04 | 0.868 | 0.827 | 0.437 / 0.333 | 0.424 / 0.325 |
+| P05 | 1.337 | 1.056 | 0.704 / 0.685 | 0.618 / 0.488 |
+| P09 | 0.606 | 0.344 | 0.606 / 0.606 | 0.262 / 0.262 |
+| mean over labs | 0.937 | 0.742 | 0.582 / 0.541 | 0.435 / 0.358 |
 
-- **P04 and P05:** once each forecast is shifted to its best time, the model's form score is close to SITAR's
-  (P04 0.33 vs 0.33 with ±10 d; P05 0.69 vs 0.72). In these labs most of the model's extra error is onset timing.
-  Both forecasts peak too early for C064a/b (best shifts +5 to +9 d), and the model pays more for the same timing
-  error because its forecast is more peaked (the "double penalty" in the repair report). P05 also benefits SITAR
-  through its two-humped template (figure below).
-- **P09:** the loss is form, not timing (best shift 0 for both): +0.26 on one 5-point series (C106a, 20 C, 28 d),
-  whose peak is narrower than the model's cold forecast.
+- **P04:** once each forecast is shifted to its best time, the model's form score equals SITAR's (0.33 vs 0.33 with
+  ±10 d). Here the model's extra error is onset timing.
+- **P05:** both forecasts peak 5-9 d too early for C064a/b. With timing removed, SITAR's form is better (0.49 vs
+  0.69), though the model's number carries the t = 0 fill handicap. With the fill-free oracle f0 the model scores
+  0.38 against SITAR's 0.49 (`phase7_dev_results.md`), so P05 cannot be read either way from this table.
+- **P09:** the model's loss is form (best shift about 0): its cold peak is broader than C106a's narrow peak (one
+  5-point series, 20 C, 28 d).
 - With ±6 d, C064b's shifts sit at the edge; with ±10 d, C111's do (a 4-point series whose shape is uninformative).
-- Mean over the 3 held-out labs (±10 d): form 0.543 vs 0.461; total 0.937 vs 0.742. The split of the 0.195 gap
-  into form (~0.08, all P09) and timing (~0.11, P04 and P05) depends on the shift range and is descriptive only.
-- **Reading (development only, 7 scored series from 3 held-out labs):** the evidence says that onset timing is a
-  large share of the model's loss in P04 and P05, and that the model's form loss in P09 is real. It does not show
-  that the transferred shape is as good as a data-driven template. The onset depends on harvest maturity within
-  "mature green", which the source papers do not report (repair report, onset-timing section).
+- **Reading (development only, 7 scored series from 3 held-out labs):** onset timing is most of the model's loss
+  in P04, P09's loss is form, and P05 is unresolved. This does not show that the transferred shape is as good as a
+  data-driven template. The onset depends on harvest maturity within "mature green", which the source papers do
+  not report.
 
 Figure: `results/micro_tom_fit/fig_cold_lolo_primary_mt.png` (held-out cold forecasts, centred log scale). It shows:
 - in P05 the SITAR template has two humps, a biologically implausible spline wiggle (critique B noted that only 2 of

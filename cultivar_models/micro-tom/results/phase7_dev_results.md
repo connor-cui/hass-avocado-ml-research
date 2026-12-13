@@ -185,89 +185,75 @@ score; lower is better):
 - Onset information would have to come from a covariate measured at harvest (colour, days after anthesis), not from
   a few early ethylene readings. The source papers do not report one consistently.
 
-### Oracle-onset upper bound (exploratory; design logged before running)
+### Oracle onset, oracle f0 and onset precision (exploratory; designs logged before running; corrected twice)
 
-`scripts/micro_tom/oracle_onset_mt.py`. Each cold forecast is shifted so its peak day equals the observed peak day,
-as if harvest maturity were known exactly. The shift is fixed by the peak, not tuned to the score. This is an upper
-bound that uses information from the scored series itself, so it is never a forecast result.
+> **Corrections (critiques D, E1, E2; logged in the deviations log before each rerun):** the first versions held
+> forecasts flat before t = 0 when shifted later, which handicapped both methods unevenly. They also dropped
+> failed draws silently, and they used a coarse gap grid that produced false "unreachable" flags. They overstated
+> the model ("matches SITAR", "onset not kinetics", "beats SITAR in 2 of 3 labs", "2-3 d practical target").
+> All are withdrawn. The numbers below come from the corrected scripts (rerun 15:40-15:50).
 
-| Lab | model cold | model, oracle onset | SITAR cold | SITAR, oracle onset | flat curve |
+**Rule (all three analyses).** Each method keeps its own curve before onset, and its own onset parameter is set so
+its forecast peak day equals the observed peak day:
+- SITAR: its time shift, with the template evaluated on its own axis, as in the cold forecast;
+- the model: its cold-start gap, that is, the initial climacteric fraction above f*, with every fitted kinetic
+  rate, the lab scale and the temperature left unchanged. This is "oracle f0", found by a 400-point log grid plus
+  bisection.
+
+Because both use the scored series' own peak day, these are **upper bounds, never forecasts**. Series means at the
+middle grid temperature, unweighted; 7 series in 3 labs.
+
+| Lab | model cold | model, oracle f0 | SITAR cold | SITAR, oracle shift | flat |
 |---|---|---|---|---|---|
 | P04 (4 series) | 0.868 | 0.553 | 0.827 | 0.400 | 0.701 |
-| P05 (2 series) | 1.337 | 0.730 | 1.056 | 0.904 | 0.942 |
-| P09 (1 series) | 0.606 | 0.770 | 0.344 | 0.779 | 0.976 |
-| **mean over labs** | **0.937** | **0.684** | **0.742** | **0.694** | **0.873** |
+| P05 (2 series) | 1.337 | 0.379 | 1.056 | 0.490 | 0.942 |
+| P09 (1 series) | 0.606 | 0.624 | 0.344 | 0.856 | 0.976 |
+| **mean over labs** | 0.937 | **0.518** | 0.742 | **0.582** | 0.873 |
+| pooled over 7 series | 0.964 | 0.513 | 0.823 | 0.491 | 0.809 |
 
-- With the peak day known, the model's mean error falls by 27 % (0.937 to 0.684), close to SITAR's oracle score
-  (0.694) on the lab mean. SITAR's small mean gain (0.742 to 0.694) comes entirely from P09, a single series where
-  the oracle makes both methods worse; SITAR gains 52 % in P04 and 14 % in P05. Pooled over the 7 series, SITAR's
-  oracle score (0.598) beats the model's (0.634). So: similar on average, mixed by lab. By lab, the model is
-  better in P05 (0.730 vs 0.904), level in P09 (0.770 vs 0.779), and worse in P04 (0.553 vs 0.400).
-- **Which part of the model goes wrong (development reading, corrected after critique D):** most of the model's
-  extra cold-start error is **peak timing**. Aligning the peak day removes timing error from every source at once
-  (the pooled gap, the fitted rates, the Arrhenius conversion and the 22 C used for unstated temperatures), so
-  this analysis alone does not show that the onset state rather than the kinetics is at fault. The oracle-f0
-  analysis below separates the two.
-- Cautions: there are 7 series. In P09 the oracle makes both methods worse, because the observed peak day (14 d)
-  comes from weekly sampling and is a coarse estimate. Peak days are taken from the sampled points, so they carry
-  sampling error everywhere. No observed peak sits at the first or last point.
+- **Given the observed peak day, both methods beat the flat curve in all three summaries except P09-SITAR.** The
+  model's error falls by 45 % (0.937 to 0.518); SITAR's falls by 22 % (0.742 to 0.582).
+- **Model against SITAR, matched:** similar, and mixed by lab. The model is lower on the lab mean (0.518 vs 0.582),
+  SITAR is lower on the pooled series (0.491 vs 0.513). By lab, SITAR is lower in P04 (0.400 vs 0.553) and the
+  model in P05 (0.379 vs 0.490). P09 favours the model (0.624 vs 0.856) only because aligning to a weekly-sampled
+  peak hurts SITAR there (its cold score is 0.344), so P09 should not count either way.
+- **Within-model check, oracle temperature:** kinetics and the pooled gap stay fixed, and the temperature (10-35 C)
+  is set by the same peak-day rule. This leaves the error almost unchanged (0.847 lab mean). In P05 and P09 no
+  temperature in range reaches the observed peak day (miss 2.3-3.8 d), and in P04 it needs 11-32 C. A temperature
+  change scales every rate together, so a uniform rate or temperature-axis error cannot absorb the timing error,
+  while the initial climacteric fraction can (peak miss at most 0.013 d).
+- **Which part of the model goes wrong (development reading; wording agreed with critiques D, E1 and E2):** the
+  model's cold-start error is mostly onset timing. It is **compatible with** a wrong initial climacteric state
+  (the stage-group pooled gap) and not with a uniform rate or temperature error. Individual rate constants (for
+  example kclim) were not tested. Once its onset is set from the peak day, the transferred model's curve scores
+  about the same as the data-driven SITAR template given the same information.
+- The oracle gaps vary widely within nominal mature green (logit gap 0.08 to 1.18, against pooled 0.09 to 0.49). A
+  hypothesis consistent with the biological shift factor literature is that harvest maturity varies within a
+  colour stage. Here it is a hypothesis, not a finding.
+- Diagnostic only: the model's peak-shift column (0.650 lab mean) uses a t = 0 fill for later shifts and is
+  superseded by oracle f0. With kinetics fixed, the gap acts almost as a pure time shift: peak height and width
+  barely change (critique E1).
 
-### Oracle f0: onset state against kinetics (exploratory; design logged before running; asked for by critique D)
-
-`scripts/micro_tom/oracle_f0_mt.py`. The shared kinetic parameters, lab scale and temperature stay fixed. Only the
-cold-start gap (the initial climacteric fraction above f*) moves, set on a 121-point grid so that the model's
-forecast peak day is nearest the observed peak day. It is not tuned to the score. Like the peak-shift oracle, it
-uses the scored series' peak day, so it is an upper bound, never a forecast. Each method has its own onset parameter
-set from the peak: the model's gap, and SITAR's time shift (from the peak-shift oracle).
-
-| Lab | model cold | model, oracle f0 (kinetics fixed) | model, peak-shift oracle | SITAR, peak-shift oracle | flat |
-|---|---|---|---|---|---|
-| P04 (4 series) | 0.868 | 0.568 | 0.553 | **0.400** | 0.701 |
-| P05 (2 series) | 1.337 | **0.487** | 0.730 | 0.904 | 0.942 |
-| P09 (1 series) | 0.606 | **0.594** | 0.770 | 0.779 | 0.976 |
-| **mean over labs** | 0.937 | **0.550** | 0.684 | 0.694 | 0.873 |
-| pooled over 7 series | 0.964 | **0.549** | 0.634 | 0.598 | 0.809 |
-
-- **Moving only the initial climacteric fraction, with every kinetic rate left as fitted, cuts the model's error
-  41 % (0.937 to 0.550).** That is more than shifting the whole curve in time (0.684). With each method's onset
-  parameter set from the observed peak, the model scores lower than SITAR on the lab mean (0.550 vs 0.694) and on
-  the pooled series (0.549 vs 0.598). By lab, it is lower in 2 of 3 labs (P05, P09) and higher in P04.
-- **Which part of the model goes wrong (development reading):** the timing error sits mainly in the cold-start
-  onset state, that is, the stage-group pooled gap. The fitted kinetics, once given a suitable initial state,
-  reproduce the held-out curves about as well as the data-driven template in this check. A lower initial fraction
-  also sharpens the forecast peak (P05: oracle f0 0.487 against peak shift 0.730), so part of the "too flat peak"
-  diagnosis is itself an onset-state effect.
-- The oracle gaps vary widely within nominal mature green (logit gap 0.12 to 1.18, against pooled 0.09 to 0.49).
-  This matches the published finding that harvest maturity varies within a colour stage (biological shift factor
-  literature; see `research_notes/Model IT abstract deficits and paths/`).
-- Cautions:
-  - 7 series in 3 labs; P09 is one series.
-  - Two series (C064b, C106a) cannot reach the observed peak day within 1 d with any gap (miss 1.3 and 1.2 d);
-    their oracle is the nearest reachable gap.
-  - Observed peak days come from sampled points (weekly in P09).
-  - Series means are unweighted, at the middle grid temperature.
-  - This is an upper bound. It says what a harvest-maturity measure could give, not what any current covariate gives.
-
-### Onset precision needed (exploratory; design logged before running)
-
-`scripts/micro_tom/onset_precision_mt.py`. This adds an onset error e ~ N(0, s^2) days to the peak-shift oracle (not
-the oracle f0), with 200 draws per s and series. Expected shape score, mean over the 3 labs:
+**Onset precision.** Each method's onset is set so its peak day equals the observed one plus an error
+e ~ N(0, s^2), 200 draws per s and series. For the model the target peak day is mapped to a gap; targets outside the
+reachable range are clipped (share shown). Mean over labs; no failed draws; 7 series in every cell:
 
 | onset error SD s (days) | 0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 6 |
 |---|---|---|---|---|---|---|---|---|
-| model | 0.684 | 0.686 | 0.699 | 0.712 | 0.743 | 0.790 | 0.864 | 0.929 |
-| SITAR | 0.694 | 0.669 | 0.681 | 0.695 | 0.734 | 0.769 | 0.756 | 0.901 |
+| model | 0.519 | 0.523 | 0.541 | 0.556 | 0.594 | 0.650 | 0.702 | 0.801 |
+| SITAR | 0.582 | 0.591 | 0.603 | 0.628 | 0.664 | 0.743 | 0.818 | 0.929 |
+| model targets clipped | 0 | 0 | 0.7 % | 2.9 % | 4.9 % | 12 % | 19 % | 29 % |
 
-Flat curve 0.873; cold starts: model 0.937, SITAR 0.742.
+Flat 0.873; cold starts: model 0.937, SITAR 0.742.
 
-- With onset known to within about **3 days (SD)**, the model's forecast still beats the flat curve (0.790 vs
-  0.873). Up to 2 d it stays within 0.02 of SITAR given the same onset information.
-- At s = 4 d the model reaches the flat curve's score. Its cold start (0.937) behaves like an onset error larger
-  than 6 d.
-- A harvest-maturity measure good to about 2-3 days is therefore the practical target (development reading).
-- Cautions: this uses the peak-shift construction, which is weaker for the model than the oracle f0. SITAR's
-  non-monotone values (0.694 at s = 0 vs 0.669 at 0.5, and 0.756 at 4 d) come from the single P09 series, where
-  exact alignment hurts. 7 series; unweighted.
+- With onset errors up to SD 2 d, the model's error rises from 0.52 to 0.59, still well below the flat curve
+  (0.87) and its own cold start (0.94). It stays below the flat curve on the lab mean even at 6 d, but clipping
+  grows to 29 % there, so the large-s values are less reliable.
+- SITAR beats its own cold start (0.742) only up to about s = 2-3 d, and the flat curve up to 4 d.
+- In P04 (4 of 7 series) the model reaches the flat curve's score between s = 2 and 3 d (critique E2).
+- The zero-error row already contains the sampling error of the observed peak day, and the step from a real
+  maturity measurement to a peak day is not modelled. So these values say how much onset information is worth,
+  not that any existing measure delivers it.
 
 ## Independent critique B (cold read; 2026-12-13)
 
