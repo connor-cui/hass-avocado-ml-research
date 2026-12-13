@@ -29,12 +29,12 @@ def shifted(fun, ser, T):
     def f(tt):
         tt = np.asarray(tt, float)
         ok = tt >= 0
-        out = np.full(len(tt), np.nan)
-        if ok.any():
-            s2 = dict(ser)
-            s2["t"] = tt[ok]
-            out[ok] = fun(s2, T)
-            out[~ok] = out[ok][0]
+        s2 = dict(ser)
+        s2["t"] = np.r_[0.0, tt[ok]]
+        v = np.asarray(fun(s2, T), float)
+        out = np.empty(len(tt))
+        out[ok] = v[1:]
+        out[~ok] = v[0]
         return out
     return f
 

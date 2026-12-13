@@ -59,7 +59,9 @@ def main():
                 e = rng.normal(0.0, sd, a.draws) if sd > 0 else np.zeros(1)
                 row = {"held": fold["held"], "series": sid, "sd_days": sd, "flat": flat}
                 for k, b in base.items():
-                    row[k] = float(np.mean([E.shape(ser["y"], b(ser["t"] - sh[k] - ei), ser["c"]) for ei in e]))
+                    v = np.array([E.shape(ser["y"], b(ser["t"] - sh[k] - ei), ser["c"]) for ei in e])
+                    row[k] = float(np.nanmean(v)) if np.isfinite(v).any() else np.nan
+                    row[f"{k}_failed"] = int(np.sum(~np.isfinite(v)))
                     row[f"{k}_cold"] = cold[k]
                 rows.append(row)
     df = pd.DataFrame(rows)
@@ -67,6 +69,9 @@ def main():
     cols = ["model", "sitar", "flat", "model_cold", "sitar_cold"]
     lab = df.groupby(["sd_days", "held"])[cols].mean()
     summ = lab.groupby("sd_days").mean()
+    summ["n_series_model"] = df.groupby("sd_days")["model"].count()
+    summ["n_series_sitar"] = df.groupby("sd_days")["sitar"].count()
+    summ["failed_draws"] = df.groupby("sd_days")[["model_failed", "sitar_failed"]].sum().sum(axis=1)
     summ["model_minus_sitar"] = summ["model"] - summ["sitar"]
     print(lab.round(3).to_string())
     print("mean over labs:\n", summ.round(3).to_string())

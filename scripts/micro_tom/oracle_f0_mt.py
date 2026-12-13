@@ -1,5 +1,6 @@
-"""Oracle f0 (exploratory; design in the deviations log, 2026-12-13): kinetics fixed, only the cold-start gap moves,
-chosen so the model's peak day is nearest the observed peak day. Separates the onset state from the kinetics.
+"""Oracle f0 and oracle temperature (exploratory; design and corrections in the deviations log, 2026-12-13).
+Kinetics fixed; one quantity moves so the model's peak day is nearest the observed peak day: the cold-start gap
+(initial climacteric fraction above f*), or, with the pooled gap, the temperature. Within-model checks only.
 
     python -I scripts/micro_tom/oracle_f0_mt.py --tag lolo_primary_mt
 """
@@ -20,17 +21,40 @@ from model.micro_tom import fit_mt as F  # noqa: E402
 from model.micro_tom import sets_mt  # noqa: E402
 
 OUT = ROOT / "results" / "micro_tom_fit"
-GAPS = np.linspace(0.05, 8.0, 121)
+GAPS = np.geomspace(0.01, 8.0, 400)
+TEMPS = np.linspace(10.0, 35.0, 251)
 
 
 def model_peak(prob, shared, gap, ser, T, t_max, pad=15.0):
-    tt = np.linspace(0.0, t_max + pad, 601)
-    s = E.ser_at(ser, T, times=tt)
+    tt = np.linspace(0.0, t_max + pad, 1201)
     try:
-        v = E.mech_cold(prob, shared, gap, s, T)
+        v = E.mech_cold(prob, shared, gap, E.ser_at(ser, T, times=tt), T)
     except (RuntimeError, ValueError):
         return np.nan
     return float(tt[int(np.nanargmax(v))]) if np.all(np.isfinite(v)) else np.nan
+
+
+def nearest(values, peak_of, target, prefer):
+    """Grid search, then bisection inside the first bracket that straddles the target."""
+    peaks = np.array([peak_of(v) for v in values])
+    d = peaks - target
+    best_i = int(np.nanargmin(np.abs(d)))
+    best_v, best_miss = values[best_i], abs(d[best_i])
+    for i in range(len(values) - 1):
+        if np.isfinite(d[i]) and np.isfinite(d[i + 1]) and d[i] * d[i + 1] < 0:
+            lo, hi, dlo = values[i], values[i + 1], d[i]
+            for _ in range(30):
+                mid = 0.5 * (lo + hi)
+                dm = peak_of(mid) - target
+                if not np.isfinite(dm):
+                    break
+                if abs(dm) < best_miss or (abs(dm) == best_miss and abs(mid - prefer) < abs(best_v - prefer)):
+                    best_v, best_miss = mid, abs(dm)
+                if dm * dlo < 0:
+                    hi = mid
+                else:
+                    lo, dlo = mid, dm
+    return float(best_v), float(best_miss), [float(np.nanmin(peaks)), float(np.nanmax(peaks))]
 
 
 def main():
@@ -52,25 +76,26 @@ def main():
             T, gap0 = r["T"], r["pooled_gap"]
             obs_peak = float(ser["t"][int(np.argmax(ser["y"]))])
             t_max = float(ser["t"].max())
-            peaks = np.array([model_peak(prob, shared, g, ser, T, t_max) for g in GAPS])
-            err = np.abs(peaks - obs_peak)
-            best = np.nanmin(err)
-            cand = np.where(np.isclose(err, best))[0]
-            g_star = float(GAPS[cand[np.argmin(np.abs(GAPS[cand] - gap0))]])
-            rows.append({"held": fold["held"], "series": sid, "obs_peak_day": obs_peak,
-                         "pooled_gap": gap0, "oracle_gap": g_star,
-                         "peak_range": [float(np.nanmin(peaks)), float(np.nanmax(peaks))],
-                         "peak_miss_d": float(best), "unreachable": bool(best > 1.0),
-                         "model_cold": E.shape(ser["y"], E.mech_cold(prob, shared, gap0, ser, T), ser["c"]),
-                         "model_oracle_f0": E.shape(ser["y"], E.mech_cold(prob, shared, g_star, ser, T), ser["c"]),
+            g_star, g_miss, g_rng = nearest(GAPS, lambda g: model_peak(prob, shared, g, ser, T, t_max), obs_peak, gap0)
+            T_star, T_miss, T_rng = nearest(TEMPS, lambda tc: model_peak(prob, shared, gap0, ser, tc, t_max),
+                                            obs_peak, T)
+            sc = lambda pred: E.shape(ser["y"], pred, ser["c"])
+            rows.append({"held": fold["held"], "series": sid, "obs_peak_day": obs_peak, "temp_stated": ser["temp_stated"],
+                         "T_used": T, "pooled_gap": gap0, "oracle_gap": g_star, "gap_peak_miss_d": g_miss,
+                         "gap_peak_range": g_rng, "oracle_T": T_star, "T_peak_miss_d": T_miss, "T_peak_range": T_rng,
+                         "model_cold": sc(E.mech_cold(prob, shared, gap0, ser, T)),
+                         "model_oracle_f0": sc(E.mech_cold(prob, shared, g_star, ser, T)),
+                         "model_oracle_T": sc(E.mech_cold(prob, shared, gap0, ser, T_star)),
                          "model_oracle_shift": float(oracle.loc[sid, "model_oracle"]),
+                         "sitar_cold": float(oracle.loc[sid, "sitar_cold"]),
                          "sitar_oracle_shift": float(oracle.loc[sid, "sitar_oracle"]),
                          "flat": float(oracle.loc[sid, "flat"])})
     df = pd.DataFrame(rows)
     df.to_csv(OUT / f"oracle_f0_{a.tag}.csv", index=False)
-    cols = ["model_cold", "model_oracle_f0", "model_oracle_shift", "sitar_oracle_shift", "flat"]
+    cols = ["model_cold", "model_oracle_f0", "model_oracle_T", "model_oracle_shift", "sitar_cold",
+            "sitar_oracle_shift", "flat"]
     lab = df.groupby("held")[cols].mean()
-    print(df.drop(columns="peak_range").round(3).to_string())
+    print(df.drop(columns=["gap_peak_range", "T_peak_range"]).round(3).to_string())
     print(lab.round(3).to_string())
     print("mean over labs:", lab.mean().round(3).to_dict())
     print("pooled series:", df[cols].mean().round(3).to_dict())
