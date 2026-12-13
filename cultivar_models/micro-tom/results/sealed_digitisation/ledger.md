@@ -30,6 +30,10 @@ never read the sealed folder. No values appear here.
 | C017 | compare | final.csv | 5 | dbd1c95bed7c43c36e46ece7f6b2f095307e7145072d12c96aa7b9e77a1728ed | | 5/5 matched, 0 disputed, median abs dz 0.0027, max 0.0096; label none; same 3 days blank in both passes | | 2026-12-13 |
 | C300 | B | passB.csv | 5 (0 blank) | 6811210fff4e4b2a20d9bf0e74219d9730277bc92fb1ea60294c5cb1f7381999 | uL kg-1 h-1 FW, x1 | none | 0 | 2026-12-13 |
 | C300 | B | passB.py | — | b0edb040fcae6308b98c9f725c9690f76c850aa47339518018dcb1ece28e2c5a | | | | 2026-12-13 |
+| C132a | B | passB.csv | 9 | c365504dc509c4bf1f34a4d8cd875ffc770b8d08228a76c410fe07231175ec79 | uL kg-1 h-1, x1 | none (incubation jar 30-60 min per assay, not sealed storage) | 0 hidden, 3 overlapped | 2026-12-13 |
+| C132a | B | passB.py | — | fe0f75150fcfc7002456a2b5b00b4fcdc1aa6097ae0eb45642e72bb697109434 | | | | 2026-12-13 |
+| C132b | B | passB.csv | 15 | 4716465d3f2aad5eb90f4bfdfded118a37a8b04d8f108bccf279f03a94af9b01 | uL kg-1 h-1, x1 | none | 0 hidden, 4 overlapped | 2026-12-13 |
+| C132b | B | passB.py | — | 5a751101cf01394a071a7e5eb7133cf8dfac001968ff1a602c138126f26a1b60 | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
