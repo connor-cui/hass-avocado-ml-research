@@ -38,6 +38,17 @@ run (`baseeq_mt`) reproduces the official numbers exactly.
 
 V2 is worse than the package in every fold. It fails the section 10 rule as a variant.
 
+## Verdict sets (section 12), package vs SITAR
+
+Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so far).
+
+| Set | P04 d (category) | P05 d | P09 d | Rule | Same claim-page row and categories as primary? |
+|---|---|---|---|---|---|
+| primary | +0.020 (tie) | +0.281 (loss) | +0.262 (loss) | fails | — |
+| temperature grid uniform 18-26 C | +0.046 (tie; d(T) -0.008 to +0.242) | +0.281 (loss) | +0.262 (loss) | fails | yes |
+
+The grid set changes only the folds with unstated temperatures (P04); every fold fit passes acceptance.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
