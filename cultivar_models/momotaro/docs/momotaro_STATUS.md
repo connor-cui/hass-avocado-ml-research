@@ -12,7 +12,7 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## 19:30 STATE (resume here)
+## ~16:30 STATE (resume here)
 - Real fit: Ea 20.3 at bound, profile 20 (cut)-23.7, theta profile closed -> E2 (criterion 3). Diagnosis
   `docs/momotaro_phase6_diagnosis.md`; fix plan `reports/Momotaro real fit misfit fixes.md`.
 - Within-lab LOTO (E1 reading): model 0.57/0.71/0.94 vs SITAR 0.69/0.95/0.31 (held out 15/20/25 C); E2 block running.
@@ -27,14 +27,14 @@ GitHub. Last update: 2026-12-13 (08:30).
 - Autosave loop commits result files every 20 min; stop it by creating
   `Codex_Editing_downloads/momotaro/autosave.stop`.
 
-## 17:00 PRIMARY FIT RESULT (resume here; details `docs/momotaro_phase6_diagnosis.md`)
+## ~15:40 PRIMARY FIT RESULT ( details `docs/momotaro_phase6_diagnosis.md`)
 - Ea_clim mode 20.3 kJ/mol = lower bound; sigma 0.64; Laplace SD n/a -> **E2 by criterion 3** (decision file to be
   written once the runner finishes criteria 1-3; profiles, E2 refit, fallback and per-series-f0 steps follow).
 - Cause: A3 15/20/25 C peak on days 7/7/6 (onset day 2 everywhere). Misfit: 39 % pre-burst baseline, 41 % tail.
 - Deep research on the failing components running (`research_notes/Momotaro real fit misfit fixes/`).
 - Abstract D v5: outcome C by the pre-committed rule; rewrite after profiles.
 
-## 15:20 FIT GATE OPENED; PHASE 6 RUNNING (resume here)
+## ~15:00 FIT GATE OPENED; PHASE 6 RUNNING
 - Gate: Micro-Tom froze 12-13 02:18 (commit 455bd6b, per its session) and the student confirmed a real-data fit
   ("more than simulation only and having some validation is the best"); record `results/phase6/GATE_OPEN.json`.
 - Running: `evaluation/phase6_primary.py 1` (log `Codex_Editing_downloads/momotaro/phase6_run.log`; each step saved to
