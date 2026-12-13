@@ -1,0 +1,24 @@
+{
+  "title": "Amendment 1 to protocol_reference_repair.json: subset run (2b barrels T02 and T05 only); rest deferred",
+  "date": "2026-12-12",
+  "authorship": "AI-written (Claude), at the student's request relayed by the Model-IT abstract session; student review pending",
+  "amends": {
+    "file": "protocol_reference_repair.json",
+    "sha256": "c83adf45586e91cdf43e55c42ec2079d8d2fd39fff4ed1b734f18e0bff4bd2f9",
+    "note": "The hashed protocol and the two hashed scripts (reference_repair_2b.py, reference_repair_2c.py) are NOT edited."
+  },
+  "label": "REFERENCE REPAIR, not a new test. The 2b mixture NPE stays frozen and its stored posteriors (results_study2b/results.json real_barrels) are compared unchanged. The preregistered 2b verdict (MET) is not changed.",
+  "change": {
+    "run": "Study 2b barrel indices 1 and 4 only (GWA18-T02, GWA18-T05). These are the two barrels the 2b 'within 0.25' claim rests on; their old reference between-ensemble R-hat was 1.37-1.39.",
+    "unchanged": "Same sampler and exact-ODE posterior (posthoc_mcmc.ensemble), same 4 ensembles x 16 walkers x 12,000 steps (6,000 burn-in), same overdispersed starts, same seed offset 100. Barrel indices are kept as in the full list, so the seeds are exactly those the full run would have used. 8 jobs on 8 workers.",
+    "rules_unchanged": "Same adequacy rules (primary: 4 ensemble medians within 0.15 on every parameter; strict: between-ensemble split R-hat < 1.1) and the same comparison (max |median gap|; within 0.25; 2b rule = max gap <= 0.3 and all four 90% intervals overlap).",
+    "deferred_not_run": "The other 8 Gwanpua barrels (2b) and the whole 2c Eaks repair. Reason: compute time before the 15 Dec 2026 abstract deadline (the PC cannot run overnight)."
+  },
+  "implementation": {
+    "script": "reference_repair_2b_subset.py",
+    "how": "Imports job, _init and the run constants from the hashed reference_repair_2b.py unchanged; restricts the job list to barrels 1 and 4; the comparison block is copied line for line. Only differences: barrel filter, output filenames (results_reference_repair/repair_2b_subset.json, repair_2b_subset_draws.npz), and one added output field (between-ensemble split R-hat per parameter, which the original computed but reported only as its maximum).",
+    "log": "repair_2b_subset.log / repair_2b_subset.err"
+  },
+  "aborted_run_disclosure": "The full runs started 12 Dec 2026 ~13:54 local (2b: 10 barrels; 2c: 3 Eaks series) were stopped before finishing at the student's request. Both scripts save results only at the end, so no draws, posterior summaries, gaps or adequacy values were produced or seen. The only output is the progress log repair_2b.log, which printed acceptance rates and wall-clock seconds for 7 finished chains (barrel 0 x 4, barrel 1 x 3); repair_2c.log is empty; repair_2c.err holds only ODE-solver callback/overflow warnings from extreme proposals (no results). repair_2b.err is empty. There was no peeking at any comparison quantity. The aborted logs are kept unedited.",
+  "no_peeking": "No subset result exists before this file and the subset script are hashed and pushed."
+}

@@ -1,0 +1,10 @@
+{
+ "hashed_utc": "2026-12-13T01:12:54.205101+00:00",
+ "sha256": {
+  "protocol_reference_repair_AMENDMENT1.json": "cc3ed18a0b8783cadc4dc3921b55a54785b05d16ff658115b75d27e04eceb5c0",
+  "reference_repair_2b_subset.py": "f3529a1221a68855bde33728969915cdb2ca9e23cb694d1a343fe4710e1b312b",
+  "protocol_reference_repair.json": "c83adf45586e91cdf43e55c42ec2079d8d2fd39fff4ed1b734f18e0bff4bd2f9",
+  "reference_repair_2b.py": "5c75b9ee2b140f9630199f59c2a5e77091f2c6fabf1b7f107cbf6c20a0e4e346"
+ },
+ "note": "Original protocol and 2b script hashes re-checked unchanged."
+}
