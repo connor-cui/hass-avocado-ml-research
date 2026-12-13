@@ -1,0 +1,2 @@
+{"truth": 35.0, "rep": 1, "ea_mode": 25.56323588572938, "success": true, "laplace_sd": NaN, "hessian_pd": false, "at_bound": false, "prof_lo": 21.684573261355553, "prof_hi": 30.03160779162259, "prof_min": 24.900576760307057, "cut_lo": false, "cut_hi": false, "covers": false}
+{"truth": 59.0, "rep": 0, "ea_mode": 59.07136557993494, "success": true, "laplace_sd": NaN, "hessian_pd": false, "at_bound": false, "prof_lo": 22.738467808292242, "prof_hi": 150.0, "prof_min": 102.47620693209566, "cut_lo": false, "cut_hi": true, "covers": false}

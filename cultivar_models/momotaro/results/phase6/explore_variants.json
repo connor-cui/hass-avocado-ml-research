@@ -1,0 +1,81 @@
+{
+ "note": "Exploratory variants of the primary development fit (post hoc, after the Phase 6 primary fit was seen; test plan in\n`reports/Momotaro real fit misfit fixes.md`). AI-written (Claude), 2026-12-13. Never changes E1/E2, the primary\nmodel or the external check; every result is a labelled sensitivity.\n\nVariants (frozen model code untouched; changes are made in this process only, so each run uses one worker):\n  phi0    Gwanpua 2018's own initial condition: internal ethylene starts from the small initial efflux phi0\n          (c0_mode=\"phi0\") instead of the quasi-steady-state value at f0. Targets the pre-burst misfit.\n  drop01  case-deletion influence diagnostic: the six A3 points at days 0 and 1 (all read as zero) are left out.\n          Shows how much those six points drive Ea; it is not a fit anyone should use (data are never chosen by\n          their effect on the result).\n  btail<b>  b_tail fixed at <b> (e.g. btail2): Eq. 1 uses (1 - f)^b, slowing the approach to f = 1 (tail).\nUsage: python -I evaluation/eval_explore_variants.py <variant>\nOutput: results/phase6/explore_variants.json (one entry per variant).\n",
+ "rows": {
+  "drop01": {
+   "variant": "drop01",
+   "ea": 23.88207382882366,
+   "at_bound": [],
+   "success": true,
+   "objective": -28.037744323326898,
+   "sigma": 0.48393755394463794,
+   "f0_A3": 0.14150486755574715,
+   "phase_share": {
+    "pre_burst": 0.19311353689746222,
+    "rise": 0.11747933418500028,
+    "peak": 0.08585768272330212,
+    "tail": 0.6035494461942355
+   },
+   "weighted_sse": 34.22120433682785,
+   "profile_ea": {
+    "lo": 20.0,
+    "hi": 29.06797930104385,
+    "prior_free_min": 23.379970147514214,
+    "cut_lo": true,
+    "cut_hi": false
+   },
+   "params": {
+    "log_theta": -2.91026042878967,
+    "log_kclim": -0.5010130019272557,
+    "ea": 23.88207382882366,
+    "f0:A1-T1": -2.0940746701952846,
+    "f0:A1-T2": -2.157294372910908,
+    "f0:A1-T3": -2.1369834964637144,
+    "f0:A1-T4": -2.1487968605036674,
+    "f0:A1-T5": -2.1725830737090854,
+    "f0:A3": -1.8028468943047657,
+    "ls:DEV": -1.2715969510422598,
+    "log_sigma": -0.725799401364943
+   },
+   "runtime_s": 2214.118402481079
+  },
+  "phi0": {
+   "variant": "phi0",
+   "ea": 20.000000000000004,
+   "at_bound": [
+    "ea"
+   ],
+   "success": true,
+   "objective": -52.941234421083834,
+   "sigma": 0.42303908250312783,
+   "f0_A3": 0.3484599817792211,
+   "phase_share": {
+    "pre_burst": 0.14155045541880507,
+    "rise": 0.18044385702049795,
+    "peak": 0.14585575154700767,
+    "tail": 0.5321499360136892
+   },
+   "weighted_sse": 27.60777639255938,
+   "profile_ea": {
+    "lo": 20.0,
+    "hi": 21.396484375,
+    "prior_free_min": 20.000000000000004,
+    "cut_lo": true,
+    "cut_hi": false
+   },
+   "params": {
+    "log_theta": -2.0926491030425938,
+    "log_kclim": -0.3845698467187824,
+    "ea": 20.000000000000004,
+    "f0:A1-T1": -0.8468737071119898,
+    "f0:A1-T2": -1.010255282171716,
+    "f0:A1-T3": -0.9676582028101609,
+    "f0:A1-T4": -0.9942083265430587,
+    "f0:A1-T5": -1.0467899674853514,
+    "f0:A3": -0.6258154257172579,
+    "ls:DEV": 0.10776316762403919,
+    "log_sigma": -0.8602907105794715
+   },
+   "runtime_s": 2333.6408195495605
+  }
+ }
+}
