@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 15:20 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-13 16:15 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -43,22 +43,23 @@ from GitHub. Last update: 2026-12-13 15:20 (Phase 7 development running; see "Ex
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~15:20 EST; working).**
-- **Student's new goal (13 Dec, daytime):** results for the strongest honest Model-IT abstract. End goal:
-  `docs/micro-tom_model_it_end_goal.md`. Deep-research report with ranked paths:
-  `reports/Model IT abstract deficits and paths.md` (path 1: two-cultivar scorecard sentences inside abstract A;
-  the abstract text is the student's to write).
-- **Phase 7 primary:** 1 tie, 2 losses; package fails (`scripts/micro_tom/summarise_dev_mt.py`).
-- **Done today:** verdict set grid (agrees); V4 (P05 win, fails the rule: 1 of 3 folds); exploratory E1, E3 (no help);
-  matched post-hoc pooling/scale sensitivities (all fail); onset-spread intervals (model 90 % coverage 0.61 -> 0.83,
-  CRPS still behind SITAR); early points k = 1-3 (worse than cold); **oracle onset** (model 0.937 -> 0.684, corrected after
-  critiques D/E1/E2: with each method's onset set from the peak day, model 0.52 vs SITAR 0.58 lab mean, mixed by lab;
-  error compatible with the initial climacteric state, not a uniform rate/temperature error). All in `results/phase7_dev_results.md`.
-- **Running:** queue var_V1 -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 -> fallback
-  (started 13:58; restart any unfinished step with `bash scripts/micro_tom/run_dev_queue.sh <step>`). Critique D
-  (new analyses) and a forward-citation novelty check are running.
-- **Next:** record each queue step; critique E of the verdict-set record; ask the student which abstract path to
-  take and whether they can do a human WebPlotDigitizer check on 2-3 development series.
+**Exact resume point (2026-12-13, ~16:15 EST; working).**
+- **Student's goal (13 Dec):** results for the strongest honest Model-IT abstract; finish the results before
+  fine-tuning the abstract. Facts sheet with labelled claims, novelty status and wording to avoid:
+  `docs/micro-tom_model_it_facts_sheet.md`. Strategy report: `reports/Model IT abstract deficits and paths.md`.
+- **Phase 7 primary:** 1 tie, 2 losses; package fails. V4: P05 win, fails the rule. Verdict set grid agrees.
+- **Exploratory diagnosis (after critiques D, E1, E2, F; three logged corrections):**
+  - both forecasts miss onset by about 6 d;
+  - the same timing error costs the model more;
+  - setting only the initial climacteric state from the peak day cuts the model's error 45 % and puts it level with
+    SITAR given the same information;
+  - temperature (Arrhenius path) cannot absorb the timing error.
+- **Novelty check:** leave-one-lab-out and SITAR-comparison claims are supported; "first Gwanpua transfer" is
+  blocked by Ediati et al. 2024 (paywalled).
+- **Running:** queue var_V1 (P04, P05 done) -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 ->
+  fallback. Restart a step with `bash scripts/micro_tom/run_dev_queue.sh <step>`.
+- **Next:** record V1 and each verdict set (`scripts/micro_tom/summarise_dev_mt.py`); final development verdict;
+  update the facts sheet; then identify recovery --reps 20.
 - **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
   hypothesis sentence.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
