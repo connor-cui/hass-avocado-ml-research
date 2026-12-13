@@ -1,6 +1,6 @@
 # Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-11, v0.3 (Phase 1 counts filled 2026-12-12). It binds nothing until the student approves it together with the test list
+AI-drafted (Claude), 2026-12-11, v0.4 (Phase 1 counts filled 2026-12-12; unverified-design rule added 2026-12-13). It binds nothing until the student approves it together with the test list
 (Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
 `docs/micro-tom_protocol_hashes.md`. Written **before any Micro-Tom ethylene value is digitised or viewed** in this
 arm. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
@@ -52,6 +52,15 @@ A series is one ethylene production time course on one fruit lot under one condi
 - X4 chilling or step-temperature arms (for example 5 C, 2.5 C, 5 then 20 C).
 - X5 the same measurements published twice: the first full publication is kept and the duplicate follows it
   (for example, the thesis C390 follows C035; the preprint C267 follows C114).
+
+**Unverified design (C).** Some inventory rows (domain "unverified design", 19 at Phase 1 close) could not be checked
+against the rules above from metadata, usually because the full text was closed.
+- They count nowhere: not in development, not in test, not in G, and they do not make a cluster qualifying.
+- One can enter later only if a metadata-only screener (Methods and captions, never values) confirms its design,
+  and a dated, hashed addendum records the result before any of its values are viewed. Its role then follows the
+  split rule of section 5. A test entry also needs section 11.8.
+- Reason: as for unverified cultivars (section 1). A row whose design is unknown cannot be classed by rule, and
+  classing it by guess would let a later look at the paper decide its role.
 
 ## 3. Domain classes of series (claim page section 3)
 
@@ -351,6 +360,7 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 | 8 | Published figure primary over author data | author data primary | checkable; avoids selective replies |
 | 9 | Scoring date 2027-06-01 (fallback to 2027-11-30) | a later date | leaves time for Phases 4-7 and for new labs to appear |
 | 11 | Wild type of a transgenic study taken as its stated Micro-Tom background | require the wild type to be named | the field's convention; the strict cultivar set drops such rows |
+| 13 | Unverified-design rows count nowhere until a dated addendum confirms the design | class them from abstracts | design facts must be checked, not guessed |
 | 12 | Development clusters with only secondary-class series are fit-only, not scoring folds | score them with the fallback f0 | the held-out forecast would test the fallback |
 | 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |
 

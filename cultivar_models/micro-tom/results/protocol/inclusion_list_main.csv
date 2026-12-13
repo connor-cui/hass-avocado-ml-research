@@ -1,0 +1,72 @@
+series_id,cluster_primary,class,role,note
+C008,P01,unverified design,counts nowhere (section 2),
+C009,P02,unverified design,counts nowhere (section 2),
+C017,P03,primary,test (primary),P03 unexposed under the series rule
+C018a,P04,"primary, unstated temperature",development (P04 fold; fit at 22 C),P04
+C018b,P04,excluded,out: on-vine stage series,
+C020,P04,"primary (mock control, weight 0.5)",development (scoring fold P04),P04 partly exposed
+C022,P03,primary,test (primary),P03 unexposed
+C027,P05,excluded,out: on-vine stage series,
+C029,P06,unverified design,counts nowhere (section 2),
+C035,P05,stage axis,"development cluster, secondary and descriptive only (not fit)",P05 exposed
+C038,P06,excluded,out: on-vine stage series,
+C040,P04,excluded,out: on-vine stage series,
+C042,P04,excluded,out: on-vine stage series,
+C054,P03,unverified design,counts nowhere (section 2),
+C057,P04,excluded,out: on-vine stage series,
+C063,P07,unverified design,counts nowhere (section 2),
+C064a,P05,"primary (mock control, weight 0.5)",development (scoring fold P05),P05 exposed (seen)
+C064b,P05,"primary (mock control, weight 0.5)",development (scoring fold P05),P05
+C077,P04,excluded,out: on-vine stage series,
+C085,P04,excluded,out: on-vine stage series,
+C091,P04,excluded,out: on-vine stage series,
+C094,P08,excluded,out: on-vine stage series,
+C106a,P09,primary,development (scoring fold P09),P09 exposed (seen)
+C106b,P09,excluded,out: chilling or step temperature,
+C111,P04,"primary, unstated temperature",development (P04 fold; fit at 22 C),P04 (Pisa linked into P04)
+C114,P10,"breaker start, unstated temperature","development, fit only (P10 not a scoring fold)",P10 partly exposed
+C115,P11,excluded,out: on-vine stage series,
+C116,P12,unverified design,counts nowhere (section 2),
+C117,P04,"primary, unstated temperature",development (P04 fold; fit at 22 C),P04
+C120,P04,excluded,out: on-vine stage series,
+C131,P13,excluded,out: chilling or step temperature,
+C132a,P13,primary,test (primary),P13 20 C arm; unexposed under the series rule only
+C132b,P13,12.5 C arm,secondary extrapolation check (11.7),P13; partly exposed
+C132c,P13,excluded,out: chilling or step temperature,
+C133,P14,excluded,out: on-vine stage series,
+C138,P04,immature-green start,"development (P04 fold; fit, own f0)",P04
+C141,P15,excluded,out: on-vine stage series,
+C142,P04,excluded,out: on-vine stage series,
+C150,P16,unverified design,counts nowhere (section 2),
+C151,P09,excluded,out: on-vine stage series,
+C153,P17,"primary, unstated temperature","test (primary, section 11.4 temperature-grid rule)",P17 unexposed; wild type by the background rule
+C154,P04,excluded,out: on-vine stage series,
+C156,P18,excluded,out: on-vine stage series,
+C159,P19,unverified design,counts nowhere (section 2),
+C162,P20,unverified design,counts nowhere (section 2),
+C176,P15,excluded,out: on-vine stage series,
+C177,P21,excluded,out: on-vine stage series,
+C179,P22,excluded,out: on-vine stage series,
+C185,P23,excluded,out: on-vine stage series,
+C201,P24,unverified design,counts nowhere (section 2),
+C217,P25,excluded,out: on-vine stage series,
+C224,P13,unverified design,counts nowhere (section 2),
+C225,P13,unverified design,counts nowhere (section 2),
+C231,P13,excluded,out: chilling or step temperature,
+C267,P10,duplicate,follows C114 (X5),preprint
+C278,P04,unverified design,counts nowhere (section 2),
+C283,P16,excluded,out: on-vine stage series,
+C289,P26,unverified design,counts nowhere (section 2),
+C293,P15,unverified design,counts nowhere (section 2),
+C298,P05,unverified design,counts nowhere (section 2),
+C299,P04,excluded,out: on-vine stage series,
+C300,P27,primary,test (primary),P27 unexposed
+C301a,P28,stage axis,secondary test list,P28 unexposed; stage axis
+C301b,P28,stage axis (breaker start),secondary test list,P28 unexposed; stage axis
+C302,P09,unverified design,counts nowhere (section 2),
+C316,P03,excluded,out: on-vine stage series,
+C324,P04,excluded,out: on-vine stage series,
+C350,P29,unverified design,counts nowhere (section 2),
+C390,P05,duplicate,follows C035 (X5),thesis
+C391,P05,unverified design,counts nowhere (section 2),
+C442,P04,breaker start,"development (P04 fold; fit, own f0)",P04
