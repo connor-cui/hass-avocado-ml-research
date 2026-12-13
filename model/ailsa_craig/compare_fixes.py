@@ -80,8 +80,8 @@ def main():
                      "conformal_half_width": round(cf["half_width_log"].mean(), 2),
                      "rise_rmse": round(s["rise_log_rmse"], 3), "low_bias": round(s["low_signal_bias"], 3),
                      "median_dw": round(s["median_dw"], 2),
-                     "train_cost_minus_base": round(float(np.mean([f["cost"] for f in s["folds"]])
-                                                          - np.mean([f["cost"] for f in summ["base"]["folds"]])), 3),
+                     # the least-squares cost is scaled by each fit's own sigma, so compare sigma (training log-RMS)
+                     "train_sigma": round(float(np.mean([f["sigma"] for f in s["folds"]])), 3),
                      "passes_a_b_c_d": "" if v == "base" else "".join(k for k, ok in crit.items() if ok) or "none",
                      "shared_fold_median": json.dumps({k: float(np.median([f["shared"][k] for f in s["folds"]]))
                                                        for k in s["folds"][0]["shared"]
