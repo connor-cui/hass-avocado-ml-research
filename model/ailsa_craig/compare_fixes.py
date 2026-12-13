@@ -12,8 +12,8 @@ Calibration variants (hier, conformal) are judged on coverage, CRPS and width on
 
 Conformal band: for held-out lab h, each other lab l gives one score, the largest |residual| / sigma over its
 points (sigma = the fold sigma when l was held out). With 5 scores, using the largest gives a trajectory band with
-level >= 5/6 (83.3 %) if labs are exchangeable. The other labs' residuals come from folds that trained on h, so
-this is one-level nesting, not a full double cross-validation.
+nominal level 5/6 (83.3 %) if labs are exchangeable. The other labs' residuals come from folds that trained on h
+(one-level nesting, a jackknife+-type scheme), so the finite-sample guarantee is weaker, about 1 - 2 alpha (4/6).
 """
 from __future__ import annotations
 
@@ -23,6 +23,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "ailsa_craig_fixes"
@@ -46,6 +47,8 @@ def conformal(d, sigma):
         q = score.drop(h).max()
         rows.append({"held": h, "q": q, "cov_point": float(np.mean(g["z"] <= q)),
                      "cov_traj": float(g.groupby("series")["z"].max().le(q).mean()),
+                     "n_series": int(g["series"].nunique()),
+                     "n_series_covered": int(g.groupby("series")["z"].max().le(q).sum()),
                      "half_width_log": float(q * sigma[h])})
     return pd.DataFrame(rows)
 
@@ -60,7 +63,7 @@ def main():
     if "base" not in summ:
         raise SystemExit("base not finished yet")
     base_lab = lab_rmse(pts["base"])
-    rows, per_lab, conf = [], [], []
+    rows, per_lab, conf, paired = [], [], [], []
     for v, s in summ.items():
         lab = lab_rmse(pts[v])
         wins = int((lab < base_lab).sum())
@@ -76,18 +79,36 @@ def main():
                      "crps": round(s["crps_mean"], 3), "cov90": round(s["cov90"], 3), "cov50": round(s["cov50"], 3),
                      "crps_hier": round(s["crps_hier"], 3), "cov90_hier": round(s["cov90_hier"], 3),
                      "conformal_cov_point": round(cf["cov_point"].mean(), 3),
-                     "conformal_cov_traj": round(cf["cov_traj"].mean(), 3),
+                     "conformal_cov_traj_lab_mean": round(cf["cov_traj"].mean(), 3),
+                     "conformal_series_covered": f"{cf['n_series_covered'].sum()}/{cf['n_series'].sum()}",
+                     "conformal_labs_all_covered": f"{int((cf['cov_traj'] == 1).sum())}/{len(cf)}",
                      "conformal_half_width": round(cf["half_width_log"].mean(), 2),
                      "rise_rmse": round(s["rise_log_rmse"], 3), "low_bias": round(s["low_signal_bias"], 3),
                      "median_dw": round(s["median_dw"], 2),
                      # the least-squares cost is scaled by each fit's own sigma, so compare sigma (training log-RMS)
                      "train_sigma": round(float(np.mean([f["sigma"] for f in s["folds"]])), 3),
                      "passes_a_b_c_d": "" if v == "base" else "".join(k for k, ok in crit.items() if ok) or "none",
+                     "status": ("superseded by the base-seeded rerun (unseeded fit missed the base basin)"
+                                if v in ("lag", "cap", "hill", "hill_lag") and f"{v}_seeded" in summ else "primary"),
                      "shared_fold_median": json.dumps({k: float(np.median([f["shared"][k] for f in s["folds"]]))
                                                        for k in s["folds"][0]["shared"]
                                                        if k not in ("kdiff_ref",)}, default=float)})
         per_lab.append(lab.rename(v))
+        if v != "base":
+            dlt = (lab - base_lab).to_numpy()
+            nz = dlt[dlt != 0]
+            se = dlt.std(ddof=1) / np.sqrt(len(dlt))
+            tq = stats.t.ppf(0.975, len(dlt) - 1)
+            paired.append({"variant": v, "mean_diff": round(dlt.mean(), 4), "t95_lo": round(dlt.mean() - tq * se, 4),
+                           "t95_hi": round(dlt.mean() + tq * se, 4), "labs_better": int((dlt < 0).sum()),
+                           "labs_tied": int((dlt == 0).sum()),
+                           "sign_p_two_sided_ties_dropped": round(stats.binomtest(int((nz < 0).sum()), len(nz), 0.5).pvalue, 3)
+                           if len(nz) else 1.0, "max_harm": round(dlt.max(), 4), "max_gain": round(dlt.min(), 4)})
     comp = pd.DataFrame(rows)
+    gains = -comp.loc[comp.status.eq("primary") & ~comp.variant.eq("base"), "lab_mean"].sub(comp.loc[0, "lab_mean"])
+    comp.attrs["selection"] = {"best_gain": float(gains.max()), "range": float(gains.max() - gains.min()),
+                               "sd": float(gains.std(ddof=1))}
+    pd.DataFrame(paired).to_csv(OUT / f"{PREFIX}paired_vs_base.csv", index=False)
     comp.to_csv(OUT / f"{PREFIX}comparison.csv", index=False)
     pl = pd.concat(per_lab, axis=1).round(3)
     pl.to_csv(OUT / f"{PREFIX}per_lab.csv")
@@ -100,6 +121,8 @@ def main():
     (OUT / f"{PREFIX}comparison.md").write_text("\n".join(lines) + "\n\nPer-lab cold log-RMSE:\n\n" + "\n".join(pl_lines) + "\n",
                                        encoding="utf-8")
     print(comp[cols].to_string(index=False))
+    print("selection adjustment (lab-mean gains of primary mean-curve variants):", comp.attrs["selection"])
+    print(pd.DataFrame(paired).to_string(index=False))
     print(pl.to_string())
 
 

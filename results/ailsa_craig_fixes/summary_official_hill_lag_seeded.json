@@ -22,6 +22,7 @@
  "variant": "hill_lag_seeded",
  "cold_rule": "official v2 gap reference (evaluate_ac fixes 1, 16)",
  "max_threshold_check_vs_simulate_ac": null,
+ "threshold_ok_every_fold": true,
  "folds": [
   {
    "held": "BTI",

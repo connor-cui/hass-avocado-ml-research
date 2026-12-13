@@ -77,12 +77,13 @@ def run(variant):
     summ = json.loads((OUT / f"summary_{variant}.json").read_text(encoding="utf-8"))
     series = F.load_series(F.DEV_SERIES)
     temps = sorted({s["temp"] for s in series})
-    rows, checks = [], []
+    rows, checks, oks = [], [], []
     for fold in summ["folds"]:
         held, sh = fold["held"], fold["shared"]
         train = [s for s in series if s["lab"] != held]
         test = [s for s in series if s["lab"] == held]
         ref, ok = reference(sh, temps)
+        oks.append(bool(ok))
         if variant.replace("_seeded", "") in ("base", "lag", "ea_prior"):
             for t in temps:
                 tk = t + 273.15
@@ -117,6 +118,7 @@ def run(variant):
     out, d = X.summarise(rows)
     out.update({"variant": variant, "cold_rule": "official v2 gap reference (evaluate_ac fixes 1, 16)",
                 "max_threshold_check_vs_simulate_ac": float(max(checks)) if checks else None,
+                "threshold_ok_every_fold": all(oks),
                 "folds": summ["folds"]})
     d.to_csv(OUT / f"points_official_{variant}.csv", index=False)
     (OUT / f"summary_official_{variant}.json").write_text(json.dumps(out, indent=1, default=float), encoding="utf-8")
