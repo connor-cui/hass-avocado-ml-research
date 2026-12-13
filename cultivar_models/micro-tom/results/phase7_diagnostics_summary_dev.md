@@ -133,3 +133,10 @@ refitted SITAR reproduces the stored cold scores exactly (max difference 0). Lab
 - **Reading (development only, 7 series, 4 labs):** the transferred mechanism's shape is roughly competitive with
   a data-driven template; what fails is the cold-start onset for a new lab. The onset depends on harvest maturity
   within "mature green", which the source papers do not report (repair report, section on onset timing).
+
+Figure: `results/micro_tom_fit/fig_cold_lolo_primary_mt.png` (held-out cold forecasts, centred log scale). It shows:
+- in P05 the SITAR template has two humps, a biologically implausible spline wiggle (critique B noted that only 2 of
+  its 4 starts agree). Its second hump happens to fall near C064a/b's late peak, so SITAR scores better there than
+  its form would suggest;
+- in P05 both forecasts peak about 5-6 d before the data;
+- for C106a (P09) the SITAR template follows the measured narrow peak, while the model's peak is broader and lower.
