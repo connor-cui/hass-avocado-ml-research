@@ -1,0 +1,9 @@
+{
+ "Mean curve, functional (flat ends)": 0.9040264682750105,
+ "Mean curve (h=2 d)": 0.865932473736787,
+ "Aligned mean curve (h=2 d, v1)": 0.7064246641167832,
+ "Template (hand-set prior)": 1.0411866888267756,
+ "SITAR-type (no stage)": 0.8689600944557284,
+ "Gwanpua v2": 0.5902427015807179,
+ "Naive": 1.0587920518749288
+}
