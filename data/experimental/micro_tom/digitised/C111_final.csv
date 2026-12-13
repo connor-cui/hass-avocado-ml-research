@@ -1,0 +1,5 @@
+basis,time_days,value,status,tol,offset_c
+fresh,0.0,1.5062490466923242,agree,0.02,0.1
+fresh,2.0,2.082049128686153,agree,0.02,0.1
+fresh,4.0,1.110298806080548,agree,0.02,0.1
+fresh,7.0,0.47909999136591264,agree,0.02,0.1
