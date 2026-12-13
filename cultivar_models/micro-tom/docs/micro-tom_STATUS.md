@@ -41,18 +41,28 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~02:40 EST).** OVERNIGHT RUN: the student said to work through the night,
-not stop before 09:00, and answer every question myself.
-- **Phase 3:** protocol v1.0 and the test list FROZEN by delegation (455bd6b; hashes ad0e2d3). The hypothesis
-  sentence is still owed by the student (an addendum before Phase 8; it changes no rule).
-- **Fit gate:** Momotaro froze on 12-10 (shared-notes file), so the other-arm condition is met. The student's
-  confirmation is taken as delegated (logged).
-- **Phase 4 (running):** development digitisation under `data/experimental/micro_tom/DIGITISATION_SPEC.md`.
-  - Wave 1, pass 1: C020, C064a/b, C106a, C111 (subagents).
-  - Next: wave 2, pass 1 (C018a, C117, C138, C114, C035); blind pass 2 for every series; the sealed test
-    digitisation; the loader with the scoring lock.
-  - If this session died: check which `digitised/<ID>_pass<N>.csv` exist and relaunch the missing ones from the
-    spec.
+**Exact resume point (2026-12-13, ~04:45 EST).** OVERNIGHT RUN (the student: work through the night, don't stop
+before 09:00, answer every question myself).
+- **Phase 3:** frozen by delegation (455bd6b).
+- **Phase 4, sealed test digitisation:** hashes and counts only, in `results/sealed_digitisation/ledger.md`.
+  - Finals agree (no dig-disagree) for C017 (5 rows), C022 (7), C132a (9), C132b (15) and C300 (5).
+  - C153 pass A is running; C301a/b pass A is running.
+- **Phase 4, development:** finals for C020, C106a and C111. Pass 2 is running for C018a, C117, C064a/b, C138 and
+  C114. C035 (stage axis, descriptive) is not started.
+- **Units rule:** deviations row of 12-13. A metadata-only check of Methods text for all 12 papers is running; then
+  set the `basis` column in `data/experimental/micro_tom/series_meta.csv` (unresolved -> c = 1 % of the maximum).
+- **Code ready:**
+  - `model/micro_tom/`: data_mt (loader with lock; test passes), fit_mt, sets_mt, evaluate_mt (LOLO), identify_mt,
+    baseline_sitar_mt, avocado_parent;
+  - `scripts/micro_tom/`: compare_passes, build_integrated.
+- **Next:**
+  1. comparators for the development pass-2 series;
+  2. `python -I scripts/micro_tom/build_integrated.py`;
+  3. the full development fit:
+     `python -I model/micro_tom/fit_mt.py fit --starts 100 --workers 2 --tag dev_full_mt`;
+  4. `identify_mt.py profile / recovery / symmetry`;
+  5. `evaluate_mt.py lolo --tag lolo_primary_mt`;
+  6. sensitivity sets, then the diagnostics and deep research (protocol section 13).
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
