@@ -451,6 +451,7 @@ def main():
     ap.add_argument("--sd-mult", type=float, default=1.0)
     ap.add_argument("--offset-rule", choices=["primary", "one_percent"], default="primary")
     ap.add_argument("--fixed-parent", action="store_true", help="fallback package: parent shared values held fixed")
+    ap.add_argument("--no-rerun", action="store_true", help="smoke tests only: skip the 300-start rerun")
     ap.add_argument("--tag", default="dev_full" + RUN_SUFFIX)
     a = ap.parse_args()
     if not a.tag.endswith(RUN_SUFFIX):
@@ -472,7 +473,7 @@ def main():
     final = [r for r in final if r.get("ok") or np.isfinite(r["cost"])]
     n_rand, n_hit = acceptance_count(final)
     rerun = False
-    if n_hit < 5 and prob.free_shared:
+    if n_hit < 5 and prob.free_shared and not a.no_rerun:
         more = multistart(prob, 300, a.workers, seed=9301, extra=[final[0]["x"]])
         final = sorted(final + [r for r in more if r.get("ok") or np.isfinite(r["cost"])],
                        key=lambda r: r["cost"])
@@ -485,7 +486,8 @@ def main():
                  "convergence_pass": bool(n_hit >= 5 or not prob.free_shared),
                  "sigma_history": hist, "neg_loglik": prob.neg_loglik(np.asarray(best["x"])),
                  "fixed": prob.fixed, "options": prob.options(), "minutes": round((time.time() - t0) / 60, 1),
-                 "waterfall": [r["cost"] for r in final], "final_seed_block": 9001})
+                 "waterfall": [r["cost"] for r in final], "final_seed_block": 9001,
+                 "secs_per_start": [r.get("secs") for r in final]})
     (OUT / f"fit_{a.tag}.json").write_text(json.dumps(summ, indent=2))
     (OUT / f"fit_{a.tag}_best_x.json").write_text(json.dumps(best["x"]))
     print(json.dumps({k: summ[k] for k in ["shared", "theta25", "kclim25", "lab_scale", "sigma", "cost",

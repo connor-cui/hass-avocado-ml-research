@@ -18,6 +18,10 @@ never read the sealed folder. No values appear here.
 | C017 | source | fig4.webp | — | ab25d1cc84c9a73b4e9ae9a3d59d9b5944910876a8524509f15355216e51aba4 | | | | 2026-12-13 |
 | C132a | A | passA.csv | 9 | 90fed0da9b53df85122312d79bc6549f53071ce70735ea06308aab1da420fb42 | uL kg-1 h-1, x1 | none | none (day-0 marker shared by three curves; 2 partly covered) | 2026-12-13 |
 | C132b | A | passA.csv | 15 | cc84a1c18fe7ba290c999214aeef2eb4bd316058d7f37e7d96d1a4d51c8a711e | uL kg-1 h-1, x1 | none | none (shared day-0 marker; 2 partly covered; 1 error bar blank) | 2026-12-13 |
+| C300 | A | passA.csv | 5 (0 blank) | e719643de19e12dd0bf77448dc02df516033733b3af2a4dcd4b630c616ecdf11 | uL kg-1 h-1 FW, x1 | none (detached MG, 20 C stated, 1 h jar; bar chart) | 0 | 2026-12-13 |
+| C300 | A | passA.py | — | fa9ff8ffbd55ec698915efdf2aa6cfac4c57fe73db3a6966089278caaf7e33ca | | | | 2026-12-13 |
+| C300 | source | article.pdf | — | 333af58ba5808132e588d1ebd8d45a939f30436dba5f02af80b4958133d135b6 | | | | 2026-12-13 |
+| C300 | source | Fig2_full.png | — | 4ad67101b885a466599f73589085c5fdc3ed3777c02a6da74a6b460b05a5ee1f | | | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -26,3 +30,4 @@ Notes:
   commands, after checking that `sealed/` is git-ignored.
 - C132a/b pass A read the vector drawing of Fig 4A from the open-access PDF (PMC cloud copy, MD5 matched to the
   PMC manifest). The PMC website and Europe PMC returned bot-check pages, which were not bypassed.
+- C300: the axis label prints "C2H2"; the digitiser reports that Methods and Results say C2H4 (a typo, not a design flag).
