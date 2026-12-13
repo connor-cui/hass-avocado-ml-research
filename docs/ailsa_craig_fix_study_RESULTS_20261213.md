@@ -80,3 +80,30 @@ Six labs; temperature confounded with lab; digitised data; 8 starts per fold (ba
 guard the nested variants); the cold-start rule was corrected after the first results were seen (logged, and the corrected rule
 is the plan's own). The cap form (f^m) was chosen from the report's symmetry argument after round 1 was declared but before any
 round-1 result existed.
+
+## Addendum after two independent critiques (05:20)
+
+Code review: no bug changes any number or the decision. Base reproduces the official v2 points 99/99. Fixes applied (6833a26).
+Referee corrections to the text above:
+- Unseeded hill passed (a)-(d) (lab-mean 0.843) only because of a worse SAL07 optimum (1.42 -> 1.16 from the optimiser basin alone). This optimiser noise is larger than any variant effect.
+- lag_seeded formally passes (a)-(d); rejecting it is a **post hoc judgement**, not the pre-specified rule. The plan's selection adjustment settles it: best gain 0.010 minus the spread of gains (range 0.038, SD 0.015) is below zero. All variants beat the template baseline (1.052).
+- The ACO-lag prediction failed (k_lag goes to its bound). The Ea result only says Ea of 52-59 kJ/mol does not change LOLO error, because Ea cannot be identified when temperature is confounded with lab.
+- Conformal: 11/13 series (85 %) and 5/6 labs fully covered (MA16, the only 25 C lab, misses). The guarantee is about 4/6 (jackknife+-type), not 5/6.
+- Chance of a spurious winner across 5 mean-curve variants is well above 0.34 (up to about 0.88 if independent).
+
+**Referee falsification check, in sample, all 13 series** (`results/ailsa_craig_fixes/insample/`, declared 05:05 before fitting):
+
+| Variant | log-RMS all | pre-climacteric | rise | peak | fall | fitted rise/fall slope ratio (observed 2.6) | 25 C mean residual |
+|---|---|---|---|---|---|---|---|
+| base | 0.552 | 1.188 | 0.349 | 0.321 | 0.394 | 1.11 | -0.190 |
+| cap f^m (m 2.1) | **0.404** | **0.708** | **0.321** | **0.252** | **0.360** | **2.12** | **-0.100** |
+| anticap (1-f)^m | 0.553 | 1.191 | 0.350 | 0.322 | 0.394 | 1.10 | -0.191 |
+| sym (f(1-f))^m | 0.528 | 1.101 | 0.348 | 0.325 | 0.395 | 1.16 | -0.156 |
+| cap, Km fixed at base | 0.516 | 1.066 | 0.335 | 0.287 | 0.401 | 1.27 | -0.190 |
+
+Reading: cap beats both controls in every phase, and only cap produces an asymmetric fitted peak (ratio 2.1 against 2.6 observed;
+anticap stays at the bound m = 0.01). The largest gain is pre-climacteric, but rise, peak and fall improve too. **However, with Km
+fixed at the base value most of the gain disappears** (0.516, ratio 1.27): the asymmetry requires the switch to re-tune (Km 40x lower,
+take-off threshold nearly gone). Revised claim: *capacity growing with ripeness is the only tested form that reproduces the observed
+rise/fall asymmetry in sample, and only together with a near-saturated ethylene gate; it does not improve per-lab held-out error with
+6 labs.* Not a result for test B; a candidate for a future declared test.
