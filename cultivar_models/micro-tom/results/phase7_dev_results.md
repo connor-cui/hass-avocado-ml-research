@@ -63,6 +63,24 @@ E1 does not help. In two folds the training data put cap at its lower bound (the
 training set holds the four P04 series, cap = 0.49 is chosen and the held-out forecast gets worse. The asymmetric
 decline that the research predicted is not what limits the fit; see E3.
 
+### E3: one scale factor per series (prior SD 1.0)
+
+| Fold | sigma E3 (package) | S_E3 | S_package | d vs package | d vs SITAR |
+|---|---|---|---|---|---|
+| P04 | 0.405 (0.477) | 0.900 | 0.897 | +0.003 (tie) | +0.023 (tie) |
+| P05 | 0.430 (0.517) | 1.310 | 1.337 | -0.027 (tie) | +0.254 (loss) |
+| P09 | 0.703 (0.715) | 0.587 | 0.606 | -0.019 (tie) | +0.243 (loss) |
+
+Per-series scales improve the training fit (sigma falls by 0.01-0.09) and move the held-out scores slightly in
+the model's favour in two folds, but the shared shape parameters barely change (kclim25 0.72 vs 0.74, 0.716 vs
+0.713, 0.574 vs 0.570). The forecast shape, and so the loss to SITAR, is essentially unchanged: E3 fails the
+section 10 rule as a variant (3 ties). Every E3 fold fit passes acceptance (P09: 27 starts within 0.1 NLL).
+
+**What E1 and E3 together show (development only):** neither the decline asymmetry nor the shared peak height is
+what separates the model from SITAR. The shared mechanistic shape (one kclim and one theta for every series) gives
+the same held-out form whatever the per-series level; SITAR's spline template takes its form from the training
+curves directly.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
