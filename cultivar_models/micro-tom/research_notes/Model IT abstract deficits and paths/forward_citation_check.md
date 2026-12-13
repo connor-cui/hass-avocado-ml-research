@@ -76,3 +76,12 @@ Safe wording: "To our knowledge, this is the first comparison of a mechanistic c
 1. Read the methods of Ediati et al. 2024 ([10.1007/s11947-024-03693-6](https://doi.org/10.1007/s11947-024-03693-6)) through a library. This decides claim (a) for tomato.
 2. Run Google Scholar "cited by" by hand for the three seeds and compare it with the 179-record union, looking especially for theses and conference papers.
 3. Optional: read the open-access van der Sman et al. PINN paper ([10.1016/j.postharvbio.2025.113898](https://doi.org/10.1016/j.postharvbio.2025.113898)) to see whether literature datasets were held out by source and whether Gwanpua 2018 data or equations were used.
+
+## Follow-up 2026-12-13: Ediati et al. 2024 (10.1007/s11947-024-03693-6)
+
+Springer redirects to a login page, and Crossref has no abstract, so the model's lineage is still unknown. Crossref
+confirms: Food and Bioprocess Technology 18(4):3904-3917 (online 13 Dec 2024), 64 references, including Gwanpua et
+al. 2018 (ref 29), ETHY (ref 28) and Sonawane et al. 2024 (package ethylene with a scavenger). The paper studies
+packaged tomatoes with ethylene scavengers. **Claim (i), first transfer of the Gwanpua model to another species,
+stays blocked until someone with library access reads its methods.** Claims (ii) leave-one-laboratory-out and
+(iii) SITAR comparison are unaffected.
