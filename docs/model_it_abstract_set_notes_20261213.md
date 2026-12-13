@@ -2,6 +2,36 @@
 
 AI-written (Claude). Collected from the arm sessions; each item is checked before it changes any abstract text.
 
+## Set-level recommendation (13 Dec, 19:00)
+
+| Order | Abstract | State | Preference | Question it alone answers | Its novelty claim |
+|---|---|---|---|---|---|
+| 1 | A, Ailsa Craig (v5.1) | Final; referee + fact-check passed | Oral | Can a mechanistic model transferred from avocado forecast tomato ethylene in laboratories not used for fitting? | No transferred mechanistic climacteric-ethylene model tested on unseen laboratories (about 108 citing records) |
+| 2 | H, Hass (v6.1) | Final; two critiques passed in the Hass session | Oral | Where in temperature and storage history can a published avocado model be trusted, and why does it fail? | The model's ethylene-loop threshold near 4 C has not been reported (37 citing papers) |
+| 3 | E, Hass hybrid ML (v4 + pooled repair) | Waiting for the Hass session's E v6 (Eaks repair; "digital twin" wording) | Poster or computational oral | Can neural components give real-time inference and black-box accuracy inside a mechanistic ripening model? | Method claims only; no "first" |
+| 4 | D, Momotaro (v4 in the set; v5 in progress) | Waiting for the Momotaro real-data fit and the cliff-value fix | Poster | Can published tomato curves identify the climacteric-switch activation energy? | Profile-likelihood identifiability, worded "not previously reported for postharvest ripening models" |
+
+Why these four do not overlap:
+- **A and H** share the Gwanpua model but answer different questions: transfer to a new species and new laboratories
+  (A) versus the validity domain on the original species (H). Their data and tests are disjoint.
+- **E** is about inference method and hybrid accuracy on Hass data. It shares no result with H.
+- **D** is about identifiability on another tomato cultivar.
+- Each abstract makes one "to our knowledge" claim, and no two claims overlap. Identifiability stays with D, the
+  threshold with H, and SITAR-type comparisons with Micro-Tom (full paper only).
+
+Micro-Tom is left out of A: its numbers were not final on 13 Dec (reruns after a critique). If they are final by
+14 Dec evening, a one-sentence two-cultivar clause can be weighed against A's word limit.
+
+**Student actions before submitting (only the student can do these):**
+1. Confirm the deadline in ROSA (15 Dec on the live page).
+2. Check Young Minds eligibility with the conveners.
+3. Decide on the "digital twin" keyword in H.
+4. Optionally, do the library checks (Ediati 2024, Waiyanet 2025, Google Scholar cited-by on Gwanpua 2018) that
+   would firm up A's novelty sentence.
+5. Read and edit each abstract in your own words, then submit from your own account. Nothing has been submitted.
+
+## Notes from the arms
+
 | # | Source | Note | Affects | Action |
 |---|---|---|---|---|
 | 1 | Momotaro arm (research note `model_it_norms.md`, branch claude/momotaro-054e9b) | Andrew East (Gwanpua, Qian & East 2018) is on the 2027 scientific committee with Hertog, Verboven, Schouten and Defraeye | all | Use Gwanpua's exact terms |
