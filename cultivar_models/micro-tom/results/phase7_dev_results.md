@@ -132,6 +132,27 @@ acceptance (P09: 27 starts within 0.1 NLL).
 series have its own level (E3) does not change the held-out result. The remaining differences from SITAR are
 onset timing (P04, P05) and a peak too flat on both sides (P09; diagnostics addenda).
 
+### Onset-spread predictive intervals and centred CRPS (exploratory; design logged before running)
+
+`scripts/micro_tom/onset_intervals_mt.py`; 400 draws per series; seed 20261211; fits reused. Each method's
+predictive samples include onset spread from its training stage group (model: gap; SITAR: shift), the grid rule for
+unstated temperatures, and log-scale noise. Draws and data are centred, so this scores shape only. "Centred CRPS" is
+our construction. Lab means, then mean over the 3 held-out labs:
+
+| Method | 50 % coverage | 90 % coverage | centred CRPS (lower is better) | mean 90 % width |
+|---|---|---|---|---|
+| model, gap fixed (no onset spread) | 0.23 | 0.61 | 0.633 | 1.82 |
+| model with onset spread | 0.36 | 0.83 | 0.564 | 2.56 |
+| SITAR with onset spread | 0.50 | 0.75 | 0.457 | 2.12 |
+| flat curve | 0.39 | 0.95 | 0.511 | 2.73 |
+
+- Adding onset spread to the model's forecast raises its 90 % coverage from 0.61 to 0.83 (P05: 0.29 to 0.95) and
+  lowers its CRPS by 11 % (0.633 to 0.564). Onset uncertainty explains much of the under-coverage.
+- On CRPS the model still trails SITAR (0.457) and the flat curve (0.511). By lab, the model beats the flat curve
+  only in P09 (0.484 vs 0.568), and it is level with SITAR in P04 (0.566 vs 0.563).
+- 50 % coverage stays low for the model (0.36), and the observed peaks still sit above its band. This is the
+  peak-form limit, which onset spread cannot fix.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
