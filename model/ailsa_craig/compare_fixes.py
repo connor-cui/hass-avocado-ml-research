@@ -18,6 +18,7 @@ this is one-level nesting, not a full double cross-validation.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -26,6 +27,9 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "ailsa_craig_fixes"
 ORDER = ["base", "lag", "cap", "ea_prior", "hill", "hill_lag"]
+# "official_": cold start by the evaluate_ac v2 gap rule (fixes_cold_official.py; primary, matches plan rule a);
+# "": the simpler stage-pooled cold start of fixes_lolo.py (secondary).
+PREFIX = sys.argv[1] if len(sys.argv) > 1 else "official_"
 
 
 def lab_rmse(d):
@@ -48,10 +52,10 @@ def conformal(d, sigma):
 def main():
     summ, pts = {}, {}
     for v in ORDER:
-        f = OUT / f"summary_{v}.json"
+        f = OUT / f"summary_{PREFIX}{v}.json"
         if f.exists():
             summ[v] = json.loads(f.read_text(encoding="utf-8"))
-            pts[v] = pd.read_csv(OUT / f"points_{v}.csv")
+            pts[v] = pd.read_csv(OUT / f"points_{PREFIX}{v}.csv")
     if "base" not in summ:
         raise SystemExit("base not finished yet")
     base_lab = lab_rmse(pts["base"])
@@ -81,16 +85,16 @@ def main():
                                                        if k not in ("kdiff_ref",)}, default=float)})
         per_lab.append(lab.rename(v))
     comp = pd.DataFrame(rows)
-    comp.to_csv(OUT / "comparison.csv", index=False)
+    comp.to_csv(OUT / f"{PREFIX}comparison.csv", index=False)
     pl = pd.concat(per_lab, axis=1).round(3)
-    pl.to_csv(OUT / "per_lab.csv")
-    pd.concat(conf).to_csv(OUT / "conformal_by_lab.csv", index=False)
+    pl.to_csv(OUT / f"{PREFIX}per_lab.csv")
+    pd.concat(conf).to_csv(OUT / f"{PREFIX}conformal_by_lab.csv", index=False)
     cols = [c for c in comp.columns if c != "shared_fold_median"]
     lines = ["| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
     lines += ["| " + " | ".join(str(r[c]) for c in cols) + " |" for _, r in comp.iterrows()]
     pl_lines = ["| lab | " + " | ".join(pl.columns) + " |", "|" + "---|" * (len(pl.columns) + 1)]
     pl_lines += ["| " + str(i) + " | " + " | ".join(str(x) for x in r) + " |" for i, r in pl.iterrows()]
-    (OUT / "comparison.md").write_text("\n".join(lines) + "\n\nPer-lab cold log-RMSE:\n\n" + "\n".join(pl_lines) + "\n",
+    (OUT / f"{PREFIX}comparison.md").write_text("\n".join(lines) + "\n\nPer-lab cold log-RMSE:\n\n" + "\n".join(pl_lines) + "\n",
                                        encoding="utf-8")
     print(comp[cols].to_string(index=False))
     print(pl.to_string())
