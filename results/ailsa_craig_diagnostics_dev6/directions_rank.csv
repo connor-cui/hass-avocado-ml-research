@@ -1,0 +1,14 @@
+Task,Model,mean,n_best
+cold,"Aligned mean curve (h=2 d, v1)",3.3076923076923075,0
+cold,Gwanpua v2,3.5384615384615383,4
+cold,Gwanpua v2 (no stage),4.769230769230769,0
+cold,Mean curve (h=2 d),5.076923076923077,0
+cold,"Mean curve, functional (flat ends)",4.384615384615385,3
+cold,Naive,5.769230769230769,1
+cold,SITAR-type (no stage),5.0,1
+cold,Template (hand-set prior),4.153846153846154,4
+warm,Gwanpua v2,3.4545454545454546,1
+warm,Mean curve h=2 d (CV prior strength),3.0,0
+warm,Naive,4.545454545454546,0
+warm,Template (CV prior strength),1.9090909090909092,6
+warm,Template (hand-set prior),2.090909090909091,4
