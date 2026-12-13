@@ -248,6 +248,27 @@ set from the peak: the model's gap, and SITAR's time shift (from the peak-shift 
   - Series means are unweighted, at the middle grid temperature.
   - This is an upper bound. It says what a harvest-maturity measure could give, not what any current covariate gives.
 
+### Onset precision needed (exploratory; design logged before running)
+
+`scripts/micro_tom/onset_precision_mt.py`. This adds an onset error e ~ N(0, s^2) days to the peak-shift oracle (not
+the oracle f0), with 200 draws per s and series. Expected shape score, mean over the 3 labs:
+
+| onset error SD s (days) | 0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 6 |
+|---|---|---|---|---|---|---|---|---|
+| model | 0.684 | 0.686 | 0.699 | 0.712 | 0.743 | 0.790 | 0.864 | 0.929 |
+| SITAR | 0.694 | 0.669 | 0.681 | 0.695 | 0.734 | 0.769 | 0.756 | 0.901 |
+
+Flat curve 0.873; cold starts: model 0.937, SITAR 0.742.
+
+- With onset known to within about **3 days (SD)**, the model's forecast still beats the flat curve (0.790 vs
+  0.873). Up to 2 d it stays within 0.02 of SITAR given the same onset information.
+- At s = 4 d the model reaches the flat curve's score. Its cold start (0.937) behaves like an onset error larger
+  than 6 d.
+- A harvest-maturity measure good to about 2-3 days is therefore the practical target (development reading).
+- Cautions: this uses the peak-shift construction, which is weaker for the model than the oracle f0. SITAR's
+  non-monotone values (0.694 at s = 0 vs 0.669 at 0.5, and 0.756 at 4 d) come from the single P09 series, where
+  exact alignment hurts. 7 series; unweighted.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing

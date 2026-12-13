@@ -1,0 +1,240 @@
+{
+ "mean_over_labs": {
+  "0.0": {
+   "model": 0.684,
+   "sitar": 0.6945,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": -0.0104
+  },
+  "0.5": {
+   "model": 0.6862,
+   "sitar": 0.6688,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.0174
+  },
+  "1.0": {
+   "model": 0.6988,
+   "sitar": 0.6813,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.0175
+  },
+  "1.5": {
+   "model": 0.7124,
+   "sitar": 0.6948,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.0176
+  },
+  "2.0": {
+   "model": 0.7431,
+   "sitar": 0.7341,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.009
+  },
+  "3.0": {
+   "model": 0.7898,
+   "sitar": 0.7692,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.0206
+  },
+  "4.0": {
+   "model": 0.8643,
+   "sitar": 0.756,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.1084
+  },
+  "6.0": {
+   "model": 0.9289,
+   "sitar": 0.9013,
+   "flat": 0.8726,
+   "model_cold": 0.9368,
+   "sitar_cold": 0.7421,
+   "model_minus_sitar": 0.0276
+  }
+ },
+ "by_lab": {
+  "0.0|P04": {
+   "model": 0.5525,
+   "sitar": 0.3997,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "0.0|P05": {
+   "model": 0.73,
+   "sitar": 0.9043,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "0.0|P09": {
+   "model": 0.7696,
+   "sitar": 0.7794,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "0.5|P04": {
+   "model": 0.5587,
+   "sitar": 0.4126,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "0.5|P05": {
+   "model": 0.7288,
+   "sitar": 0.8161,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "0.5|P09": {
+   "model": 0.7711,
+   "sitar": 0.7777,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "1.0|P04": {
+   "model": 0.5773,
+   "sitar": 0.4427,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "1.0|P05": {
+   "model": 0.7457,
+   "sitar": 0.8324,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "1.0|P09": {
+   "model": 0.7733,
+   "sitar": 0.7687,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "1.5|P04": {
+   "model": 0.5979,
+   "sitar": 0.4724,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "1.5|P05": {
+   "model": 0.7607,
+   "sitar": 0.8386,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "1.5|P09": {
+   "model": 0.7787,
+   "sitar": 0.7736,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "2.0|P04": {
+   "model": 0.6623,
+   "sitar": 0.5268,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "2.0|P05": {
+   "model": 0.7869,
+   "sitar": 0.8878,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "2.0|P09": {
+   "model": 0.7799,
+   "sitar": 0.7876,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "3.0|P04": {
+   "model": 0.7357,
+   "sitar": 0.6027,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "3.0|P05": {
+   "model": 0.8408,
+   "sitar": 0.8993,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "3.0|P09": {
+   "model": 0.793,
+   "sitar": 0.8056,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "4.0|P04": {
+   "model": 0.8125,
+   "sitar": 0.6648,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "4.0|P05": {
+   "model": 0.976,
+   "sitar": NaN,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "4.0|P09": {
+   "model": 0.8046,
+   "sitar": 0.8471,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  },
+  "6.0|P04": {
+   "model": 1.0218,
+   "sitar": 0.8754,
+   "flat": 0.7007,
+   "model_cold": 0.8678,
+   "sitar_cold": 0.8267
+  },
+  "6.0|P05": {
+   "model": NaN,
+   "sitar": NaN,
+   "flat": 0.9416,
+   "model_cold": 1.3367,
+   "sitar_cold": 1.056
+  },
+  "6.0|P09": {
+   "model": 0.836,
+   "sitar": 0.9271,
+   "flat": 0.9756,
+   "model_cold": 0.606,
+   "sitar_cold": 0.3437
+  }
+ },
+ "draws": 200,
+ "seed": 20261211
+}
