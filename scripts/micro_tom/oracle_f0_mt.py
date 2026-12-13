@@ -31,7 +31,7 @@ def model_peak(prob, shared, gap, ser, T, t_max, pad=15.0):
         v = E.mech_cold(prob, shared, gap, E.ser_at(ser, T, times=tt), T)
     except (RuntimeError, ValueError):
         return np.nan
-    if not np.all(np.isfinite(v)) or np.ptp(v) <= 1e-9 * max(np.max(np.abs(v)), 1e-12):
+    if not np.all(np.isfinite(v)) or np.ptp(v) <= 0.01 * max(np.max(np.abs(v)), 1e-12):
         return np.nan
     return float(tt[int(np.nanargmax(v))])
 
