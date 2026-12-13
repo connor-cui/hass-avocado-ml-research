@@ -270,6 +270,36 @@ Flat 0.873; cold starts: model 0.937, SITAR 0.742. (0.519 vs 0.518 above: the gr
   maturity measurement to a peak day is not modelled. These values say how much onset information is worth, not
   that any existing measure delivers it.
 
+### Rate oracles: can a rate do what the initial state does? (exploratory; design logged before running)
+
+`scripts/micro_tom/oracle_rates_mt.py`. The pooled cold-start gap stays fixed. One quantity moves so the model's
+peak day is nearest the observed one (factor x0.05 to x20, log grid plus bisection): kclim_ref, Vmax or Km_clim,
+or a uniform time stretch (the cold curve at c t, equal to multiplying every rate by c). Series means, middle grid
+temperature, unweighted.
+
+| Lab | cold | **oracle f0** | oracle kclim | oracle Vmax | oracle Km_clim | uniform stretch | flat |
+|---|---|---|---|---|---|---|---|
+| P04 | 0.868 | **0.553** | 1.681 | 0.700* | 0.699* | 1.168 | 0.701 |
+| P05 | 1.337 | **0.379** | 0.972 | 0.793† | 0.633† | 0.723 | 0.942 |
+| P09 | 0.606 | 0.624 | 0.749 | 0.688 | 0.673 | 0.757 | 0.976 |
+| mean over labs | 0.937 | **0.518** | 1.134 | 0.727 | 0.669 | 0.883 | 0.873 |
+
+\* In P04 the Vmax and Km_clim oracles "reach" the peak day by flattening the curve: their scores equal the flat
+curve's to 3 decimals. The 1 % flat-curve test does not catch this.
+† In P05 the factor sits at the search bound (Vmax x20, Km_clim x0.05), and the peak day is still missed by 1.0-2.1 d.
+
+- **The same peak day, very different curves.** In P04, kclim alone matches the observed peak day as exactly as
+  the initial state does (miss <= 0.013 d), but scores 1.68 against oracle f0's 0.55. A uniform time stretch, which
+  also matches the peak day by construction, scores 1.17. So it is not just when the curve peaks: changing the
+  initial climacteric state keeps the fitted curve's shape, while speeding up or slowing the kinetics distorts it.
+- No single rate and no uniform stretch comes close to oracle f0 on any summary (best: Km_clim 0.669, and that
+  partly through flattening and bound hits).
+- **Reading (development, exploratory, stronger than before):** among the quantities tested (the initial
+  climacteric state, three rates, a uniform time stretch, the Arrhenius temperature path), only the initial state
+  absorbs the timing error while keeping a good curve. This supports "the cold-start error sits in the onset state"
+  over the rate and temperature alternatives tested. kdiff (fixed in the primary package) and combinations of rates
+  were not tested. 7 series in 3 labs; P09 favours no one.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
