@@ -29,8 +29,22 @@ def load_rows():
     return list(keep.values())
 
 
+def fail_already_fixed(rows):
+    """Truths at which criterion 4 has failed whatever the remaining replicates show (deviations log, 12-13 18:45):
+    more than 5 failed or non-positive-definite replicates, or more than 3 of the first 20 not covering."""
+    fixed = {}
+    for ea in R.TRUTHS:
+        rs = [r for r in rows if r["truth"] == ea]
+        n_failed = sum(not (r.get("success") and r.get("hessian_pd")) for r in rs)
+        n_missed = sum(not r.get("covers") for r in rs if r["rep"] < R.N_COVER)
+        if n_failed > 5 or n_missed > R.N_COVER - 17:
+            fixed[str(ea)] = {"failed": n_failed, "missed_of_first_20": n_missed}
+    return fixed
+
+
 def summarise():
     rows = load_rows(); s = R.summarise(rows); s["n_rows"] = len(rows)
+    s["fail_already_fixed_at"] = fail_already_fixed(rows)
     json.dump(s, open(SUMMARY, "w"), indent=1); print(json.dumps(s, indent=1))
 
 
