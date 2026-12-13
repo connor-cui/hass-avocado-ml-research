@@ -18,7 +18,7 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 | 0. Claim page | **APPROVED** (v2.1, fbdddb1, SHA-256 `d3d60db7...e50ac6`) by the student's delegation after two independent reviews and a re-check; hypothesis sentence still pending from the student | `docs/micro-tom_context_and_claims.md`; `docs/micro-tom_protocol_hashes.md` |
 | 1. Inventory (metadata only) | **CLOSED 2026-12-13** after four independent checks (last: research-grade, no blocking items). 2,244 identified, 1,872 unique, 528 routed; 547 candidates design-screened; 65 records / 71 series; 29 primary / 25 strict clusters; 37 cultivar-unverified held apart; files hashed at 691a967 | `docs/micro-tom_inventory.md` (v4), `data/micro-tom_inventory.csv` and companions; hashes in `docs/micro-tom_protocol_hashes.md` |
 | 2. Protocol | **READY FOR FREEZE** v0.9 (8ac1208; section 14 satisfied; four review rounds fixed; waiting on the student's hypothesis sentence and yes): the pre-freeze checks are done (C035 and Meijo are stage axes, so secondary; Volcani's wild type is Micro-Tom by the transformation-background rule). | `docs/micro-tom_protocol_DRAFT.md` |
-| 3. Test lock-away (approval point) | not started | — |
+| 3. Test lock-away (approval point) | **FROZEN by delegation 2026-12-13** (protocol v1.0, test clusters) | `docs/micro-tom_protocol_FROZEN_20261213.md`, `docs/micro-tom_test_clusters.md` |
 | 4-10 | not started | — |
 
 ## Waiting on the student
@@ -41,20 +41,19 @@ from GitHub. Last update: 2026-12-13 (Phase 1 CLOSED; Phase 2 in progress. Const
 
 ## How to resume
 
-**Exact resume point (2026-12-13): STOPPED AT THE PHASE 3 FREEZE GATE (waiting on the student).**
-- Phase 1 is CLOSED. Phase 2 is complete:
-  - the section 14 inclusion check is satisfied (round 2 matched row for row);
-  - four review rounds are fixed by rewording. The last check's single blocking item is fixed in draft v0.9 (8ac1208).
-- Ready for approval: `docs/micro-tom_protocol_DRAFT.md` (v0.9) and `docs/micro-tom_test_list_DRAFT.md`.
-- The student must:
-  1. write the hypothesis sentence (claim page section 1), in their own words;
-  2. say yes to the protocol and the test list.
-- Then:
-  1. add the hypothesis by a hashed addendum;
-  2. copy the protocol to `docs/micro-tom_protocol_FROZEN_<date>.md` and the test list to a FROZEN file;
-  3. record both SHA-256 values in `docs/micro-tom_protocol_hashes.md`;
-  4. begin Phase 3 lock-away (test figures to the sealed folder), then Phase 4.
-- Nothing is running.
+**Exact resume point (2026-12-13, ~02:40 EST).** OVERNIGHT RUN: the student said to work through the night,
+not stop before 09:00, and answer every question myself.
+- **Phase 3:** protocol v1.0 and the test list FROZEN by delegation (455bd6b; hashes ad0e2d3). The hypothesis
+  sentence is still owed by the student (an addendum before Phase 8; it changes no rule).
+- **Fit gate:** Momotaro froze on 12-10 (shared-notes file), so the other-arm condition is met. The student's
+  confirmation is taken as delegated (logged).
+- **Phase 4 (running):** development digitisation under `data/experimental/micro_tom/DIGITISATION_SPEC.md`.
+  - Wave 1, pass 1: C020, C064a/b, C106a, C111 (subagents).
+  - Next: wave 2, pass 1 (C018a, C117, C138, C114, C035); blind pass 2 for every series; the sealed test
+    digitisation; the loader with the scoring lock.
+  - If this session died: check which `digitised/<ID>_pass<N>.csv` exist and relaunch the missing ones from the
+    spec.
+- Then Phases 5-7, the diagnostics and the deep research (protocol section 13).
 - The fourth check said "research-grade for Phase 1, no blocking items". Its wording fixes are in (691a967).
 - Inventory files hashed in `docs/micro-tom_protocol_hashes.md`; code SHA-256 values in `docs/micro-tom_ai_log.md`.
 
