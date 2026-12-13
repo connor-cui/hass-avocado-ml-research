@@ -27,6 +27,7 @@ never read the sealed folder. No values appear here.
 | C022 | compare | final.csv | 7 | 82b2365fe8099b348617d312287cd30db52673f4e865ba57c20f4cc8a1553069 | | 7/7 matched, 0 disputed, median abs dz 0.0061, max 0.0457; label none | | 2026-12-13 |
 | C017 | B | passB.csv | 8 (3 blank: fully hidden) | 30931510a712c69df509dcbf2e8348f499d11fe4054ef306cdc45a797cf08fdc | uL kg-1 h-1, x1 | none | 3 fully hidden (blank), 2 partly covered | 2026-12-13 |
 | C017 | B | passB.py | — | 976f31362aeb36deca93d3d4bd5e758fd51cb74692ea49feb460e9e99edd3e25 | | | | 2026-12-13 |
+| C017 | compare | final.csv | 5 | dbd1c95bed7c43c36e46ece7f6b2f095307e7145072d12c96aa7b9e77a1728ed | | 5/5 matched, 0 disputed, median abs dz 0.0027, max 0.0096; label none; same 3 days blank in both passes | | 2026-12-13 |
 
 Notes:
 - C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
@@ -36,3 +37,4 @@ Notes:
 - C132a/b pass A read the vector drawing of Fig 4A from the open-access PDF (PMC cloud copy, MD5 matched to the
   PMC manifest). The PMC website and Europe PMC returned bot-check pages, which were not bypassed.
 - C300: the axis label prints "C2H2"; the digitiser reports that Methods and Results say C2H4 (a typo, not a design flag).
+- 4-point check (protocol section 5): C022 final has 7 rows and C017 final has 5 rows, so both pass. C300 (5) and C132a (9) still need pass B and the comparator.
