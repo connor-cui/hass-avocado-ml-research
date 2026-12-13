@@ -52,7 +52,7 @@ This is single-laboratory calibration, not validation; [one exploratory external
 - [x] Phase 6 primary fit (12-13 ~16:40): Ea_clim mode 20.3 kJ/mol at the lower bound -> **outcome C** by the rule
       above (E1 criterion 3 fails). Real-data facts available for the C sentence: A3's one harvest lot peaked on days
       7, 7 and 6 at 15, 20 and 25 C; residual SD 0.64 on the log scale; 80 % of the misfit is pre-burst baseline and
-      post-peak tail (`docs/momotaro_phase6_diagnosis.md`). Add the Ea-prior-free profile limits when saved.
+      post-peak tail (`docs/momotaro_phase6_diagnosis.md`). Ea-prior-free 95 % profile interval (saved 12-13): **20 (cut at the lower bound) to 23.7 kJ/mol**, so under the frozen model and likelihood the data exclude the avocado 59; protocol outcome stays E2 (criterion 3). Any sentence using the upper limit must carry the misfit (sigma 0.64) and the confounds (enclosure ethylene, maturity mix) and must not call it a measured tomato Ea.
 - [ ] E1/E2 status (`results/phase6/recovery_criterion4_summary.json`).
 - [ ] Within-lab clause (`results/phase6/within_lab_checks.json`, the block matching E1/E2).
 - [ ] External clause only if the scorer was reviewed, hashed and run once (protocol section 10); else omit.

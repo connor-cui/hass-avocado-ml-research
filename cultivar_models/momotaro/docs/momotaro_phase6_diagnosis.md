@@ -13,6 +13,7 @@ diagnosis of a protocol fit; nothing here changes the frozen model or the E1/E2 
 | f0 (A3 lot) / f*(15, 20, 25 C) | 0.100 / 0.086, 0.085, 0.084 (all take off) |
 | sigma (log scale) | **0.64** (synthetic studies assumed 0.15) |
 | Laplace SD of Ea | not available (Hessian not positive definite at the bound) |
+| Ea-prior-free 95 % profile interval | 20.0 (cut at the bound) to 23.7 kJ/mol; prior-free minimiser 20.03 |
 
 **E1/E2:** criterion 3 (estimate more than 1 kJ/mol from a bound) fails, so the outcome is **E2** whatever the
 profile interval and recovery show (section 7: E1 needs all four). Under E2 the primary model is refitted with
