@@ -71,8 +71,9 @@ The peak itself is fitted well (5 % of SSE).
 | frozen primary | 20.3 (bound) | 0.64 | 38.9 % | 41.0 % | 20 (cut) - 23.7 |
 | phi0: Gwanpua 2018's own small initial efflux | 20.0 (bound) | 0.42 | 14.2 % | 53.2 % | 20 (cut) - 21.4 |
 | drop01: influence check, six A3 day-0/1 zeros left out | 23.9 | 0.48 | 19.3 % | 60.4 % | 20 (cut) - 29.1 |
+| log offset c = 1.0 (`results/phase6/offset_sensitivity.json`) | 21.4 (off the bound) | 0.25 (on the c = 1 scale; not comparable) | 24.2 % | 47.5 % | not computed |
 
 Reading: the pre-burst misfit is mostly the quasi-steady-state initial condition (the paper's own start removes about
-two thirds of it and cuts the residual SD by a third). The low Ea survives both changes, so it is a property of
+two thirds of it and cuts the residual SD by a third). The low Ea survives all three changes (start, influence, offset), so it is a property of
 these data (A3 peaks on days 7, 7, 6), not of the six zero points or the start. The post-climacteric tail is now the
 largest remaining misfit (53-60 %); the gated tail term is the next test. drop01 is a leverage diagnostic only.
