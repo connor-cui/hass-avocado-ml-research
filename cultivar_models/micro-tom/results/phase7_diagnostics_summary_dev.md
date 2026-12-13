@@ -68,7 +68,7 @@ Data: 9 development series from 4 labs (clusters), all from digitised published 
      above the predictive distribution.
 6. **Post-peak decline.** Observed post-peak decline is faster than forecast for most series (log-scale post-peak
    slope error positive for 6 of 7 series: +0.01 to +0.58 per day, median +0.13).
-   - The pre-registered trigger for adding a post-peak capacity-loss term (V3: same sign in every fold and pooled
+   - The trigger, declared before any fit, for adding a post-peak capacity-loss term (V3: same sign in every fold and pooled
      mean > 2 SE) is NOT met, because absolute residuals carry lab-level offsets of opposite signs.
 7. **No take-off failures**: every forecast rises.
 8. **Units.** 3 of 9 series have unresolved units (printed axis numbers used; offset c = 1 % of the maximum).
@@ -88,6 +88,6 @@ Which known causes, and which published fixes, match this pattern?
 
 Limits on any fix:
 - Fixes must keep the five-state architecture unless a demonstrated need is shown (project rules).
-- Pre-registered variants are V1 (free kdiff), V2 (stage group plus a temperature covariate on f0), V3 (post-peak
+- Variants declared before any fit (hash-locked protocol) are V1 (free kdiff), V2 (stage group plus a temperature covariate on f0), V3 (post-peak
   capacity loss, only if triggered) and V4 (lab-scale prior SD 0.3). Anything else is exploratory and is never
   tested as the verdict.
