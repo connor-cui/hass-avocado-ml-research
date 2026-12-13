@@ -1,0 +1,39 @@
+{
+ "by_lab": {
+  "P04": {
+   "model_cold": 0.8678,
+   "model_oracle_f0": 0.5676,
+   "model_oracle_shift": 0.5525,
+   "sitar_oracle_shift": 0.3997,
+   "flat": 0.7007
+  },
+  "P05": {
+   "model_cold": 1.3367,
+   "model_oracle_f0": 0.4875,
+   "model_oracle_shift": 0.73,
+   "sitar_oracle_shift": 0.9043,
+   "flat": 0.9416
+  },
+  "P09": {
+   "model_cold": 0.606,
+   "model_oracle_f0": 0.5942,
+   "model_oracle_shift": 0.7696,
+   "sitar_oracle_shift": 0.7794,
+   "flat": 0.9756
+  }
+ },
+ "mean_over_labs": {
+  "model_cold": 0.9368,
+  "model_oracle_f0": 0.5498,
+  "model_oracle_shift": 0.684,
+  "sitar_oracle_shift": 0.6945,
+  "flat": 0.8726
+ },
+ "pooled_series": {
+  "model_cold": 0.9644,
+  "model_oracle_f0": 0.5485,
+  "model_oracle_shift": 0.6342,
+  "sitar_oracle_shift": 0.5981,
+  "flat": 0.8088
+ }
+}
