@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 300 (after the 12-13 pooled update), D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (by whitespace): A 300 (v5.1), H 298, E 300 (after the 12-13 pooled update), D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -57,31 +57,19 @@ novelty claims are kept.
 
 ### A (final). Ailsa Craig
 
-**Title:** A novel cross-species approach: transferring a mechanistic avocado ethylene model to forecast tomato ripening across laboratories
+A v5.1 (13 Dec): v5 (`docs/model_it_abstract_A_v5_DRAFT.md`, from `reports/Abstract A strengthening paths.md`) after an
+independent referee review (accept; oral likely, poster fallback) and an independent fact-check against the project
+files; every must-fix from both is applied (see the change log in the v5 draft file). v4 is in git history.
 
-**Keywords:** Solanum lycopersicum, 'Ailsa Craig', climacteric, external validation, postharvest physiology, digitised literature data
+**Title:** Can an avocado ripening model forecast tomato ethylene? A locked test in laboratories not used for fitting
+
+**Keywords:** Solanum lycopersicum, climacteric ethylene, model transfer, leave-one-laboratory-out, out-of-sample forecasting, digitised literature data
 
 **Preference:** Oral
 
 **Abstract:**
 
-Forecasting the ethylene burst of harvested fruit guides storage and ripening, yet fruit ethylene models are normally
-validated within one laboratory and cultivar; the one cross-species reuse we found, apple to avocado, was checked on
-the same fruit batch. We asked whether an avocado model can forecast tomato ethylene in unseen laboratories: to our
-knowledge, the first such cross-species test. The core of a published 'Hass' avocado (Persea americana) model, in
-which fruit switch on ethylene, was carried to tomato (Solanum lycopersicum 'Ailsa Craig'), keeping the avocado
-temperature settings and refitting three shared parameters. Nine ethylene curves from four laboratories at 20 and 25
-°C were digitised from papers. After development with each laboratory held out in turn, we locked the model, its
-competitors and a log-ethylene shape score with a cryptographic hash and tested them once on two laboratory groups
-never used for fitting, predicting each curve from ripeness at harvest alone. The avocado model was unremarkable in
-development (0.58, against 0.53 for the best competitor), yet in the locked test it beat all four competitors in both
-groups. Its error was about half and two-thirds lower than the strongest development competitor (0.49 and 0.29 against
-0.96 and 0.86) and 41 to 59 % lower than the best average-curve method. Post hoc, its lead over the strongest
-development competitor held in all 28,561 combinations of assumed test temperatures (19 to 25 °C) and in at least 98.5
-% of simulated re-digitisations, and a decomposition credits the gain to ethylene burst size. Two test groups give a
-strong direction, not proof. The result is consistent with the switch-like structure of ripening carrying from avocado
-to tomato, which would let an existing model forecast a new crop after refitting three shared rates and setting each
-batch's ripeness at harvest.
+Mechanistic fruit-ethylene models are typically calibrated and validated in one laboratory; the 'Hass' avocado model we transfer was calibrated and validated on a single fruit batch. We asked whether its ethylene-driven ripening switch can forecast tomato (Solanum lycopersicum 'Ailsa Craig') ethylene in laboratories never used for fitting, which, to our knowledge, no transferred mechanistic climacteric-ethylene model has faced. Keeping the avocado activation energies, we refitted three shared kinetic parameters to nine digitised published curves from four laboratories (20 and 25 °C). After leave-one-laboratory-out development, we locked the model, four competitors (flat forecast, two average curves, empirical template) and a shape score (log-ethylene error ignoring overall level, chosen after development) with a cryptographic hash, then tested once on four curves from two laboratory groups, predicting each from its starting ripeness stage and an assumed temperature. Slightly worse than the best locked competitor in development (0.58 against 0.53; lower is better), the model beat all four in both test groups, including a template partly designed on test curves (0.49 and 0.29 against 0.63 to 0.96). Absolute log error, on which it had trailed even the flat forecast in development, ranked it lowest on all four curves. Given two early readings, a template stayed better in one group. Post hoc, its lead over the flat forecast and the best development competitor held for every combination of assumed test temperatures (19 to 25 °C). Analytically, when ethylene leaves the fruit quickly, as assumed for tomato, the transferred switch can only draw a peak rising as fast as it falls, whereas development curves rose a median three times faster than they fell. The switch therefore forecast the shape of unseen curves but cannot yet draw tomato's steep rise. Two groups give a direction, not proof; a second hash-locked test on new laboratories is collecting data.
 
 ### H (final). Hass
 

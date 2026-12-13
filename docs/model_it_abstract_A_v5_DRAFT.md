@@ -50,3 +50,37 @@ Mechanistic fruit-ethylene models are typically calibrated and validated on one 
 | Rises a median 3 times faster than falls; forecast rises half as steep or less | deviations log 2026-12-13 17:20 (recomputed from `results/ailsa_craig_diagnostics_dev6/per_series_shape_cold.csv`) |
 | Capacity growing with ripeness: asymmetry in sample, no held-out gain | `docs/ailsa_craig_fix_study_RESULTS_20261213.md` (+0.028 [-0.154, 0.210]); deviations log 17:20 correction |
 | Second hash-locked test under way | test-B protocol frozen 224fa30 + Amendment 1 |
+
+## v5.1 after both critiques (13 Dec): promoted to the final A
+
+Referee (independent): accept, oral likely. Fact-check (independent, recomputed from the scored and post hoc CSVs).
+Fixes applied:
+- "three shared rates" -> "three shared kinetic parameters" (Vmax and Km_clim are not rates).
+- Warm-start result added ("Given two early readings, a template stayed better in one group"; BTI 0.949 vs 0.528,
+  Huazhong 0.749 vs 0.919, verdict mixed).
+- The margin is now given against every competitor (0.49 and 0.29 against 0.63 to 0.96; `cluster_scores.csv`), since
+  the functional mean collapsed in the test.
+- The metric reversal is disclosed: on absolute log error the model trailed even the flat forecast in development
+  (1.127 vs 0.936, frozen protocol line 108).
+- The shape score is defined.
+- "Not peak timing" removed: against the functional mean, the model's peak-day error was smaller on all four curves,
+  so the claim held only against the template.
+- "Fast gas exchange" -> "as assumed for tomato" (kdiff fixed at 15 per day, not measured).
+- "Half as steep or less" and the capacity sentence cut. Both rested on six-lab folds that contain the test-A curves,
+  and the capacity null was overstated (pooled error and CRPS improved; per-lab did not).
+- Temperature robustness scoped to the flat forecast and the functional mean (both 1.00 of 28,561 combinations); not
+  the kernel mean (0.92).
+- "From ripeness at harvest alone" -> "from its starting ripeness stage and an assumed temperature".
+- "Under way" -> "collecting data" (1 eligible unseen lab so far; evaluable at 3 or more clusters).
+- Take-home added: "the switch forecast the shape of unseen curves but cannot yet draw tomato's steep rise".
+- Title takes the referee's question form; keywords updated.
+
+New claim-table rows: competitor range 0.63-0.96 and development absolute error 1.127 vs 0.936 (both arithmetic on
+committed scores); warm-start result (`docs/ailsa_craig_testA_RESULT_20261206.md` lines 32-33, 45).
+
+Library checks only the student can do: the Ediati 2024 and Waiyanet 2025 methods sections, and a manual Google
+Scholar cited-by search on Gwanpua 2018. Either could narrow the "to our knowledge" sentence further.
+
+**Body (300 words):**
+
+Mechanistic fruit-ethylene models are typically calibrated and validated in one laboratory; the 'Hass' avocado model we transfer was calibrated and validated on a single fruit batch. We asked whether its ethylene-driven ripening switch can forecast tomato (Solanum lycopersicum 'Ailsa Craig') ethylene in laboratories never used for fitting, which, to our knowledge, no transferred mechanistic climacteric-ethylene model has faced. Keeping the avocado activation energies, we refitted three shared kinetic parameters to nine digitised published curves from four laboratories (20 and 25 °C). After leave-one-laboratory-out development, we locked the model, four competitors (flat forecast, two average curves, empirical template) and a shape score (log-ethylene error ignoring overall level, chosen after development) with a cryptographic hash, then tested once on four curves from two laboratory groups, predicting each from its starting ripeness stage and an assumed temperature. Slightly worse than the best locked competitor in development (0.58 against 0.53; lower is better), the model beat all four in both test groups, including a template partly designed on test curves (0.49 and 0.29 against 0.63 to 0.96). Absolute log error, on which it had trailed even the flat forecast in development, ranked it lowest on all four curves. Given two early readings, a template stayed better in one group. Post hoc, its lead over the flat forecast and the best development competitor held for every combination of assumed test temperatures (19 to 25 °C). Analytically, when ethylene leaves the fruit quickly, as assumed for tomato, the transferred switch can only draw a peak rising as fast as it falls, whereas development curves rose a median three times faster than they fell. The switch therefore forecast the shape of unseen curves but cannot yet draw tomato's steep rise. Two groups give a direction, not proof; a second hash-locked test on new laboratories is collecting data.
