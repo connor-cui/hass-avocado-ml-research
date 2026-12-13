@@ -30,7 +30,7 @@ def load_rows():
 
 
 def fail_already_fixed(rows):
-    """Truths at which criterion 4 has failed whatever the remaining replicates show (deviations log, 12-13 18:45):
+    """Truths at which criterion 4 has failed whatever the remaining replicates show (deviations log, 12-13 18:36):
     more than 5 failed or non-positive-definite replicates, or more than 3 of the first 20 not covering."""
     fixed = {}
     for ea in R.TRUTHS:
