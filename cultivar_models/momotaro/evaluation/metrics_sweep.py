@@ -105,6 +105,17 @@ def scenario_metrics(rs):
         if rs[0]["s"] > 0 and all("pert" in r for r in rs):
             a = np.array([r["pert"][k] for r in rs for k in r["mf_hat"]])
             d["mf_vs_pert_corr"] = fnum(np.corrcoef(a, b)[0, 1]); d["mf_vs_pert_slope"] = fnum(np.polyfit(a, b, 1)[0])
+    # lag random effect (12-13 amendment row): recovery, clip at t = 0 active (sh < 0 on a series sampled at t = 0;
+    # every development series is), and sh-lt correlation (flag above 0.9)
+    if all(r.get("sh_hat") for r in rs):
+        sh = np.array([v for r in rs for v in r["sh_hat"].values()])
+        d["sh_hat_sd"] = fnum(np.std(sh, ddof=1)); d["sh_clip_active_share"] = fnum(np.mean(sh < 0))
+        if rs[0]["s"] > 0 and all("pert" in r for r in rs):
+            a_ = np.array([r["pert"][k] for r in rs for k in r["sh_hat"]])
+            d["sh_vs_pert_corr"] = fnum(np.corrcoef(a_, sh)[0, 1]); d["sh_vs_pert_slope"] = fnum(np.polyfit(a_, sh, 1)[0])
+        if all(r.get("lt_hat") for r in rs):
+            lt = np.array([r["lt_hat"][k] for r in rs for k in r["sh_hat"]])
+            d["sh_lt_corr"] = fnum(np.corrcoef(sh, lt)[0, 1]); d["sh_lt_corr_flag"] = bool(abs(d["sh_lt_corr"]) > 0.9)
     return d
 
 
@@ -151,7 +162,8 @@ def main():
                   if k in ("n", "coverage", "miss_low_interval", "miss_high_interval", "truth_pos_mean", "asym_median",
                            "prior_pull_median", "bias_prior_free", "spearman_abs_err_vs_width", "err_driver",
                            "err_driver_corr", "lt_vs_pert_corr", "lt_vs_pert_slope", "mf_vs_pert_corr",
-                           "f0_A3_logit_err_median", "sigma_ratio_median", "peak_err_15_median", "cut_hi")})
+                           "f0_A3_logit_err_median", "sigma_ratio_median", "peak_err_15_median", "cut_hi",
+                           "sh_vs_pert_corr", "sh_vs_pert_slope", "sh_clip_active_share", "sh_lt_corr")})
     print("paired comparisons (a better / b better; p):")
     for p in pr:
         print(f"  {p['kind']}|{p['s']}|{p['truth']} {p['a']} vs {p['b']} n={p['n']}: |err| {p['abs_err_a_better']}/{p['abs_err_b_better']} p={p['abs_err_p']:.3f}; IS {p['IS_a_better']}/{p['IS_b_better']} p={p['IS_p']:.3f}")
