@@ -1,0 +1,18 @@
+ppm 0.0 unstored firm15 d 8.04
+  1C 28d gas end/start    0.0069  post-storage firm15   9.44  log contrast +0.161
+  2C 28d gas end/start     0.031  post-storage firm15   8.92  log contrast +0.104
+  4C 28d gas end/start      1.14  post-storage firm15   7.68  log contrast -0.046
+  7C 28d gas end/start  1.15e+03  post-storage firm15   4.70  log contrast -0.537
+  10C 28d gas end/start  8.11e+03  post-storage firm15   0.02  log contrast -2.778
+ppm 0.01 unstored firm15 d 7.96
+  1C 28d gas end/start      1.51  post-storage firm15   7.52  log contrast -0.057
+  2C 28d gas end/start      2.25  post-storage firm15   7.40  log contrast -0.073
+  4C 28d gas end/start      10.7  post-storage firm15   6.86  log contrast -0.149
+  7C 28d gas end/start  2.14e+03  post-storage firm15   3.92  log contrast -0.708
+  10C 28d gas end/start  7.17e+03  post-storage firm15   0.02  log contrast -2.768
+ppm 0.1 unstored firm15 d 7.6
+  1C 28d gas end/start      15.1  post-storage firm15   6.66  log contrast -0.132
+  2C 28d gas end/start      22.4  post-storage firm15   6.52  log contrast -0.153
+  4C 28d gas end/start      97.5  post-storage firm15   5.84  log contrast -0.263
+  7C 28d gas end/start  5.15e+03  post-storage firm15   1.36  log contrast -1.721
+  10C 28d gas end/start  4.68e+03  post-storage firm15   0.02  log contrast -2.721

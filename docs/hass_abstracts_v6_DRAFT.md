@@ -56,3 +56,45 @@ memory acting outside the ethylene loop before they predict shelf life after col
 | skin permeance Ea 0-16 kJ/mol | `research_notes/Hass abstract novelty and repairs/threshold_novelty.md` |
 | first stability analysis (to our knowledge) | threshold_novelty.md (37 citing papers checked) |
 | repair sentence: 0.63 vs 0.64, empirical 0.41 | `model/hass_eval_full/results/repair_harness.json` (firm15: NESTED 0.627, M0 0.635, E-AGE-LOSO 0.414, FIT-LOSO 0.411); DIAGNOSIS.md section 12; declaration d397a1b |
+
+---
+
+## H v6.1 (after both critiques, 13 Dec): recommended replacement for the final H
+
+Built from the referee's replacement (`model/hass_eval_full/audit_H_v6_referee.md` section 6), with the fact-check
+fixes (`audit_H_v6_factcheck.md`): band labels use the storage temperatures actually in each band (0-1 C; 8-10 C);
+the T* band is the committed 400,000-draw five-parameter range (`audit_scripts/band_check.out`: -9.4 to 12.9 C);
+"in ethylene-free air (as scored)" is kept because with 0.01 uL/L store ethylene the model's cold-side ethylene loss
+disappears (`audit_scripts/chamber_check.out`); the skin-permeance sentence is dropped (apple/pear values, none for avocado).
+
+**Title:** Where can a ripening model be trusted in the cold chain? An ethylene-loop threshold near 4 °C in a published 'Hass' avocado model
+
+**Keywords:** Persea americana, linear stability, activation energy, cold storage, digital twin, model structure
+
+**Preference:** Oral (Day 3, Modelling for post-harvest management and quality)
+
+**Abstract:**
+
+Cold-chain digital twins reuse published ripening models outside their calibration, rarely mapping their validity.
+We tested an ethylene-driven 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C, unchanged on
+independent experiments from 1964 to 2025 under hash-locked rules, asking why it fails where it does. Across
+ripening temperature it beat a temperature-blind forecast on two of four data sets (1964: mean absolute log error
+0.077 against 0.387) and lost on two, doing about as well as Q10 = 2 overall. After cold storage it lost to assuming
+no storage effect in two of four tests and was indistinguishable in two. Its errors reversed with storage
+temperature (post hoc; log ratio of days to ripeness, stored against least-stored, observed against predicted:
+-1.00 against +0.15 after 0 to 1 °C, three sources; -0.95 against -1.59 after 8 to 10 °C, four sources). Linear
+stability analysis of the published equations explains the model's reversal. The climacteric-switch rate rises with
+temperature faster than ethylene loss through the skin (activation energies 59 against 19 kJ mol-1), so the ethylene
+loop's gain falls on cooling and, at published values, crosses one at 3.9 °C, below the calibration range (90 %
+range -9 to 13 °C over five independently drawn loop parameters). In ethylene-free air, as scored, four weeks below
+2.7 °C cut the model's internal ethylene tenfold and above 5.0 °C raise it tenfold; real fruit stored at 0 to 12 °C
+ripened faster afterwards. To our knowledge this property of the model has not been reported. Refitting the loss
+activation energy or adding three declared storage terms did not reduce leave-one-source-out error in log days to
+ripeness (development; 0.627 against 0.635 for the original; empirical storage-age rules 0.41). Twins can use its
+temperature response within the calibration range, but not its post-storage shelf-life predictions.
+
+**Open caveats for the full paper (not in the 300 words):** T*'s location also moves with the switch Km and harvest
+maturity (seven-parameter 90 % range -22.7 to 22.4 C; a crossing exists whenever the k_clim Ea exceeds the loss Ea,
+99.9 % of draws); with 0.01-0.1 uL/L store ethylene the cold-side storage effect turns slightly negative (-0.06 to
+-0.13 at 1 C) but stays far from the observed -1.00; DIAGNOSIS sections 10-12 now have one referee review and one
+fact-check; history matching (n = 2048) is still running and is not cited.
