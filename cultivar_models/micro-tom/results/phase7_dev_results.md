@@ -38,6 +38,24 @@ run (`baseeq_mt`) reproduces the official numbers exactly.
 
 V2 is worse than the package in every fold. It fails the section 10 rule as a variant.
 
+## Variant V4 (lab-scale prior SD 0.3 instead of 0.6; declared before any fit)
+
+Fitted with the base fold optimum as one extra start (`--seed-from lolo_primary_mt`). Every fold fit passes
+acceptance (P09: 5 starts within 0.1 NLL, the minimum).
+
+| Fold | S_V4 | S_package | d vs package (m_dev 0.095) | d vs SITAR (m 0.076) |
+|---|---|---|---|---|
+| P04 | 0.889 | 0.897 | -0.008 tie | +0.012 tie |
+| P05 | 0.853 | 1.337 | **-0.483 win** | **-0.203 win** |
+| P09 | 0.633 | 0.606 | +0.027 tie | +0.289 loss |
+
+- V4 vs the package: mean gain +0.155 (≥ m_dev), no fold worse than 3 m_dev, but only 1 of 3 folds improved
+  (all 3 needed). **V4 does not pass the section 10 rule.** Sign-flip p = 0.375 (x4 for selection = 1.0).
+- V4 is the only declared change that turns a development fold into a win over SITAR (P05). With a tighter
+  lab-scale prior the fit cannot absorb level differences between labs through the scale. It is a candidate for
+  the student's attention, not a result: it failed its rule, and it would enter the test only as a labelled
+  secondary if it had passed.
+
 ## Verdict sets (section 12), package vs SITAR
 
 Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so far).
