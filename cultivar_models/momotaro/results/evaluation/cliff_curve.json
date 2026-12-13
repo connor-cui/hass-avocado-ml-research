@@ -52,6 +52,58 @@
    "covers": true,
    "success": true,
    "runtime_s": 551.7348299026489
+  },
+  "80.0": {
+   "truth": 80.0,
+   "takeoff_truth": {
+    "15.0": {
+     "fstar": 0.3704407128499776,
+     "takes_off": false
+    },
+    "20.0": {
+     "fstar": 0.18545020607385032,
+     "takes_off": true
+    },
+    "25.0": {
+     "fstar": 0.11177291633636671,
+     "takes_off": true
+    }
+   },
+   "mode_with_prior": 74.70530380708853,
+   "prior_free_min": 80.00000003600478,
+   "prof_lo": 57.73437502264363,
+   "prof_hi": 103.6523437738391,
+   "open_lo": false,
+   "open_hi": false,
+   "covers": true,
+   "success": true,
+   "runtime_s": 474.86882424354553
+  },
+  "85.0": {
+   "truth": 85.0,
+   "takeoff_truth": {
+    "15.0": {
+     "fstar": null,
+     "takes_off": false
+    },
+    "20.0": {
+     "fstar": 0.19397031034344808,
+     "takes_off": true
+    },
+    "25.0": {
+     "fstar": 0.11177291633636671,
+     "takes_off": true
+    }
+   },
+   "mode_with_prior": 78.10813866977894,
+   "prior_free_min": 85.00000006745952,
+   "prof_lo": 61.513671918084505,
+   "prof_hi": 108.740234417821,
+   "open_lo": false,
+   "open_hi": false,
+   "covers": true,
+   "success": true,
+   "runtime_s": 538.6671493053436
   }
  }
 }
