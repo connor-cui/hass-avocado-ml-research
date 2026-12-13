@@ -63,13 +63,16 @@ def acf1(r):
 
 
 def timing_form(t, y, pred_fun, c):
-    """Best shape score over shifts of the forecast in time (timing removed) -> form part; timing = total - form."""
-    best = np.inf
+    """Best shape score over shifts of the forecast in time (timing removed) -> form part; timing = total - form.
+    Also returns the best shift and the forecast at it (for time-aligned residuals)."""
+    best, best_sh, best_p = np.inf, 0.0, None
     for sh in np.arange(-6, 6.0001, 0.1):
         p = pred_fun(t - sh)
         if np.all(np.isfinite(p)):
-            best = min(best, E.shape(y, p, c))
-    return best
+            sc = E.shape(y, p, c)
+            if sc < best:
+                best, best_sh, best_p = sc, float(sh), p
+    return best, best_sh, best_p
 
 
 def series_metrics(t, y, c, temp, pred):
@@ -195,7 +198,7 @@ def run(tag, full_tag=None, coverage=True):
     R = pd.DataFrame(rrows)
     G = pd.DataFrame(gaps_rows)
     # timing / form decomposition at the middle grid temperature (mechanistic cold and SITAR cold)
-    tf = []
+    tf, aligned = [], []
     for fold in folds:
         prob, x = rebuild(fold, series_all)
         shared, _, _ = prob.unpack(x)
@@ -218,10 +221,17 @@ def run(tag, full_tag=None, coverage=True):
                     out[~ok] = out[ok][0]
                 return out
             total = E.shape(ser["y"], np.asarray(r["mech_cold_pred"]), ser["c"])
-            form = timing_form(ser["t"], ser["y"], mech_fun, ser["c"])
+            form, best_sh, best_p = timing_form(ser["t"], ser["y"], mech_fun, ser["c"])
             tf.append({"held": fold["held"], "series": sid, "model": "mech_cold", "total": total, "form": form,
-                       "timing": total - form})
+                       "timing": total - form, "best_shift_d": best_sh})
+            if best_p is not None:
+                j = int(np.argmax(ser["y"]))
+                ra = z(ser["y"], ser["c"]) - z(best_p, ser["c"])
+                for ti, rv in zip(ser["t"], ra):
+                    aligned.append({"held": fold["held"], "series": sid, "t": float(ti),
+                                    "t_from_obs_peak": float(ti - ser["t"][j]), "resid_aligned": float(rv)})
     TF = pd.DataFrame(tf)
+    AL = pd.DataFrame(aligned)
     cov = []
     if coverage:
         for fold in folds:
@@ -258,6 +268,10 @@ def run(tag, full_tag=None, coverage=True):
                 bin=lambda d: pd.cut(d["t_from_peak"], [-99, -6, -3, -1, 1, 3, 6, 99]))
             .groupby("bin", observed=True)["resid"].agg(["mean", "count"]).round(3).astype(object)
             .to_dict(orient="index") if len(R) else None,
+            "resid_aligned_vs_t_from_peak": AL.assign(
+                bin=lambda d: pd.cut(d["t_from_obs_peak"], [-99, -6, -3, -1, 1, 3, 6, 99]))
+            .groupby("bin", observed=True)["resid_aligned"].agg(["mean", "count"]).round(3).astype(object)
+            .to_dict(orient="index") if len(AL) else None,
             "v3_trigger": v3,
             "fold_fits": {f["held"]: {k: f["fit"].get(k) for k in ["convergence_pass", "bounds_pass", "threshold_pass",
                                                                    "random_starts_within_0p1_nll", "theta25",
@@ -273,6 +287,8 @@ def run(tag, full_tag=None, coverage=True):
                 summ[kind] = d.get("summary", d.get("rows"))
     S.to_csv(OUT / f"diagnostics_{tag}_series.csv", index=False)
     R.to_csv(OUT / f"diagnostics_{tag}_residuals.csv", index=False)
+    AL.to_csv(OUT / f"diagnostics_{tag}_aligned.csv", index=False)
+    TF.to_csv(OUT / f"diagnostics_{tag}_timing.csv", index=False)
     if len(C):
         C.to_csv(OUT / f"diagnostics_{tag}_pit.csv", index=False)
     (OUT / f"diagnostics_{tag}.json").write_text(json.dumps(summ, indent=1, default=str))
