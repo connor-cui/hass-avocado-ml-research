@@ -3,7 +3,20 @@
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
 session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-12 EST.
 
-## STOPPED HERE (2026-12-12, at the student's request) - resume from this box
+## RESUMED 2026-12-13: test-B step 3 running in batches
+
+The student asked to restart Ailsa Craig alongside Hass, Momotaro and Micro-Tom, in batches of about 1 hour, because
+the PC can't stay on overnight. Logged before any output (deviations log 12-13 row). Command, run in the background:
+
+    bash scripts/ailsa_craig/run_testB_step3_batched_20261213.sh T22 fit lolo sitar baselines directions margin bootbank testc
+
+Batches: A1 fit (cannot be split, about 1-2 h on 6 workers), A2 lolo, A3 sitar/baselines/directions/margin,
+A4+ bootbank (resumes from saved refit files), A-last testc. Each step is committed when it ends. Progress is in
+`results/ailsa_craig_testB_step3/run_step3_20261212.log`. **If the PC stopped:** check the log for the last
+"rc=0" step and rerun the command above starting from the next step. After that: 19 C / 25 C sensitivity, the hash
+section and the test-C addendum, as listed below.
+
+## STOPPED HERE (2026-12-12, at the student's request) - the original resume box (kept for the record)
 
 Everything is committed and pushed on `ailsa-craig-tomato` (last Ailsa Craig commit before this note: 96b15fb). Nothing
 is running. No test-B or test-C value exists or has been opened.
