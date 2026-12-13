@@ -92,7 +92,8 @@ def rebuild(fold, series_all):
     """Problem and best x of a fold fit (for the dense forecasts and the Laplace bootstrap)."""
     o = fold["fit"]["options"]
     train = [s for s in series_all if s["id"] in fold["train"]]
-    prob = F.Problem(train, sigma=fold["sigma"], fixed=o["fixed"], c0_mode=o["c0_mode"], weighting=o["weighting"],
+    cls = E.CAP.ProblemCap if o.get("exploratory", "").startswith("E1") else F.Problem
+    prob = cls(train, sigma=fold["sigma"], fixed=o["fixed"], c0_mode=o["c0_mode"], weighting=o["weighting"],
                      parent=o.get("parent"), prior_sd=o.get("prior_sd", F.PRIOR_SD_SHARED), lab_sd=o.get("lab_sd"),
                      likelihood=o.get("likelihood", "gauss"), free_kdiff=o.get("free_kdiff", False))
     return prob, np.asarray(fold["fit"]["x"], float)

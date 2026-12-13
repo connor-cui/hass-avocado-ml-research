@@ -452,6 +452,7 @@ def main():
     ap.add_argument("--offset-rule", choices=["primary", "one_percent"], default="primary")
     ap.add_argument("--fixed-parent", action="store_true", help="fallback package: parent shared values held fixed")
     ap.add_argument("--no-rerun", action="store_true", help="smoke tests only: skip the 300-start rerun")
+    ap.add_argument("--e1-cap", action="store_true", help="exploratory E1: production capacity (1 - f)^cap")
     ap.add_argument("--tag", default="dev_full" + RUN_SUFFIX)
     a = ap.parse_args()
     if not a.tag.endswith(RUN_SUFFIX):
@@ -464,11 +465,19 @@ def main():
     if a.fixed_parent:
         ps = parent_shared("ailsa_craig")
         fixed.update({k: ps[k] for k in ["Vmax", "kclim_ref", "Km_clim"]})
-    prob = Problem(series, sigma=0.3, fixed=fixed, c0_mode="qss", weighting="lab",
-                   parent=None if (a.parent == "none" or a.fixed_parent) else a.parent,
-                   lab_sd=a.lab_sd, likelihood=a.likelihood, free_kdiff=a.free_kdiff)
+    cls = Problem
+    extra = None
+    if a.e1_cap:
+        from model.micro_tom.capacity_mt import CAP_NESTED, ProblemCap
+        cls = ProblemCap
+        xb = np.asarray(json.loads((OUT / f"fit_dev_full{RUN_SUFFIX}_best_x.json").read_text()), float)
+        k = len(SHARED) - (0 if a.free_kdiff else 1)
+        extra = [np.r_[xb[:k], np.log(CAP_NESTED), xb[k:]]]
+    prob = cls(series, sigma=0.3, fixed=fixed, c0_mode="qss", weighting="lab",
+               parent=None if (a.parent == "none" or a.fixed_parent) else a.parent,
+               lab_sd=a.lab_sd, likelihood=a.likelihood, free_kdiff=a.free_kdiff)
     t0 = time.time()
-    res, hist = fit_until_sigma_converges(prob, max(10, a.starts // 3), a.workers)
+    res, hist = fit_until_sigma_converges(prob, max(10, a.starts // 3), a.workers, extra=extra)
     final = multistart(prob, a.starts, a.workers, seed=9001, extra=[res[0]["x"]])
     final = [r for r in final if r.get("ok") or np.isfinite(r["cost"])]
     n_rand, n_hit = acceptance_count(final)

@@ -38,5 +38,13 @@ case "${1:?step}" in
   var_V2)       $EV --v2 --tag lolo_V2_mt ;;
   var_V4)       $EV --lab-sd 0.3 --tag lolo_V4_mt ;;
   fallback)     $EV --fixed-parent --tag lolo_fallback_mt ;;
+  # post-hoc reported-only sensitivities (critique A; fits reused from the primary package)
+  gap_median)   $EV --seed-from lolo_primary_mt --reuse-fit --gap-stat median --tag lolo_gapmed_mt ;;
+  gap_wmedian)  $EV --seed-from lolo_primary_mt --reuse-fit --gap-stat wmedian --tag lolo_gapwmed_mt ;;
+  scale_0p1)    $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 0.1 --tag lolo_scale0p1_mt ;;
+  scale_10)     $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 10 --tag lolo_scale10_mt ;;
+  # exploratory repairs (labelled E; never the verdict)
+  e1_cap)       $EV --seed-from lolo_primary_mt --e1-cap --tag lolo_E1cap_mt ;;
+  e1_full)      [ -f $R/fit_dev_full_E1cap_mt.json ] || $PY -I model/micro_tom/fit_mt.py fit --e1-cap --starts 100 --workers 2 --tag dev_full_E1cap_mt ;;
   *) echo "unknown step $1"; exit 2 ;;
 esac
