@@ -41,6 +41,7 @@ sys.path.insert(0, str(ROOT))
 from model.micro_tom import fit_mt as F  # noqa: E402
 from model.micro_tom import sets_mt  # noqa: E402
 from model.micro_tom import baseline_sitar_mt as BS  # noqa: E402
+from model.micro_tom import capacity_mt as CAP  # noqa: E402
 
 OUT = F.OUT
 GRID = np.round(np.arange(19.0, 25.0 + 1e-9, 0.5), 2)
@@ -72,6 +73,8 @@ def naive_shape(y, c):
 
 # ------------------------------------------------------------------------------------------- mechanistic
 def fstar(shared, temp_c):
+    if "cap" in shared:
+        return CAP.logit_fstar(shared, temp_c)
     return F.Problem._logit_fstar(shared, temp_c)
 
 
@@ -173,7 +176,8 @@ def base_start(prob, base):
     kb = len(xb) - len(prob.series) - len(prob.labs)
     if kb < 0 or base["train"] != [s["id"] for s in prob.series]:
         return None
-    head = [np.log(base["fit"]["shared"][name]) for name in prob.free_shared]
+    head = [np.log(base["fit"]["shared"].get(name, CAP.CAP_NESTED if name == "cap" else np.nan))
+            for name in prob.free_shared]
     return np.r_[head, xb[kb:]]
 
 
@@ -186,7 +190,8 @@ def fit_problem(train, starts, workers, seed, opts, held=None):
         ps = F.parent_shared("ailsa_craig")
         fixed.update({k: ps[k] for k in ["Vmax", "kclim_ref", "Km_clim"]})
     parent = opts.get("parent", "ailsa_craig")
-    prob = F.Problem(train, sigma=0.3, fixed=fixed, c0_mode="qss", weighting="lab",
+    cls = CAP.ProblemCap if opts.get("e1_cap") else F.Problem
+    prob = cls(train, sigma=0.3, fixed=fixed, c0_mode="qss", weighting="lab",
                      parent=None if (parent == "none" or opts.get("fixed_parent")) else parent,
                      lab_sd=opts.get("lab_sd"), likelihood=opts.get("likelihood", "gauss"),
                      free_kdiff=opts.get("free_kdiff", False))
@@ -428,13 +433,14 @@ def main():
     ap.add_argument("--gap-stat", default="wmean", choices=["wmean", "median", "wmedian"],
                     help="cold-start gap pooling (wmean = primary; others are sensitivities)")
     ap.add_argument("--unres-scale", type=float, default=1.0, help="scale on units-unresolved series (sensitivity)")
+    ap.add_argument("--e1-cap", action="store_true", help="exploratory E1: production capacity (1 - f)^cap")
     ap.add_argument("--tag", required=True)
     a = ap.parse_args()
     opts = {"kdiff25": a.kdiff25, "free_kdiff": a.free_kdiff, "parent": a.parent, "lab_sd": a.lab_sd,
             "likelihood": a.likelihood, "fixed_parent": a.fixed_parent, "q10": a.q10, "sitar_df": a.sitar_df,
             "grid": a.grid, "no_rerun": a.no_rerun, "set": a.set, "sd_mult": a.sd_mult,
             "offset_rule": a.offset_rule, "v2": a.v2, "seed_from": a.seed_from, "reuse_fit": a.reuse_fit,
-            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale}
+            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale, "e1_cap": a.e1_cap}
     series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule,
                            unres_scale=a.unres_scale)
     folds = a.folds.split(",") if a.folds else sets_mt.folds()
