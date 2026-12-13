@@ -300,6 +300,30 @@ curve's to 3 decimals. The 1 % flat-curve test does not catch this.
   over the rate and temperature alternatives tested. kdiff (fixed in the primary package) and combinations of rates
   were not tested. 7 series in 3 labs; P09 favours no one.
 
+### Early points with informative onset priors (exploratory; design logged before running; fixes critique D finding 3)
+
+`scripts/micro_tom/early_points_informed_mt.py`. For k >= 1, each method refits its onset around its own cold-start
+value: the model's logit f0, with the training-gap spread as prior SD (floor 0.25), and SITAR's shift, with the
+training-shift spread (floor 0.5 d). Same scored points as before (index >= 3).
+
+| k | model (lab mean) | SITAR (lab mean) | flat | model (pooled) | SITAR (pooled) |
+|---|---|---|---|---|---|
+| 0 (cold) | 0.653 | 0.617 | 0.613 | 0.780 | 0.688 |
+| 1 | 1.126 | 0.726 | 0.613 | 1.196 | 0.818 |
+| 2 | 0.962 | 0.635 | 0.613 | 1.067 | 0.709 |
+| 3 | 0.927 | 0.564 | 0.613 | 1.024 | 0.624 |
+
+- **A real deficit, and the model is worse than SITAR here.** With informative priors, SITAR recovers by k = 3: it
+  beats its cold start and the flat curve on the lab mean (0.564), mainly through P04 (0.525). The model gets
+  worse than its cold start at every k, in P04 and P05 alike.
+- So the model cannot learn its onset from 1-3 early ethylene readings. A likely reason (hypothesis): the early
+  points are pre-climacteric and nearly flat, and the model's curve before the rise is flat and insensitive to f0,
+  so the fit is driven by noise in the centred early points. SITAR's template keeps some slope there.
+- Practical consequence: for the model, the onset has to come from information measured at harvest (maturity,
+  colour, days after anthesis), not from a few early ethylene readings. This makes the onset-state finding a
+  data-collection requirement for future studies.
+- Cautions: 6 series with at least 5 points; P09 is one series scored on 2 points.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
