@@ -1,0 +1,32 @@
+{
+ "note": "Within-lab checks of the primary development fit (frozen protocol section 9): leave-one-temperature-out inside A3\nand the two experiment folds, via momotaro.checks. Reported only, no verdict; never external validation.\nAI-written (Claude), 2026-12-13.\n\nBoth readings are run and labelled, because the E1/E2 decision waits for the criterion-4 recovery study: \"E1\" refits\nEa_clim in every fold, \"E2\" holds it at the avocado value 59 kJ/mol. Only the block matching the decision recorded in\nresults/phase6/e1e2_decision.json is the protocol's check; the other is shown for completeness.\nUsage: python -I evaluation/phase6_checks.py [e1|e2] [workers]\nOutput: results/phase6/within_lab_checks.json (saved after each block; rerun skips finished blocks).\n",
+ "e1_loto": {
+  "rows": [
+   {
+    "held_out": "A3-F2-15C",
+    "ea_fold": 20.000000001772847,
+    "fit_success": true,
+    "sitar_success": true,
+    "shape_model": 0.5700110857641703,
+    "shape_sitar": 0.6927215069363231
+   },
+   {
+    "held_out": "A3-F2-20C",
+    "ea_fold": 20.10394637763775,
+    "fit_success": true,
+    "sitar_success": true,
+    "shape_model": 0.7059919365684378,
+    "shape_sitar": 0.9472444890438645
+   },
+   {
+    "held_out": "A3-F2-25C",
+    "ea_fold": 24.026091509479453,
+    "fit_success": true,
+    "sitar_success": true,
+    "shape_model": 0.9444328213103791,
+    "shape_sitar": 0.3060988082482522
+   }
+  ],
+  "runtime_s": 1850.5509223937988
+ }
+}
