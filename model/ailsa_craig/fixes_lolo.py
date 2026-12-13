@@ -22,6 +22,11 @@ Variants (declared in results/ailsa_craig_fixes/variants.csv before the first fi
   lag       first-order lag on ethylene-forming capacity (existing extension k_lag; re-run on the 6-lab set)
   hill      Hill exponent n on the ethylene gate C^n / (Km^n + C^n), n in [1, 8]
   hill_lag  both hill and lag
+Round 2 (declared 2026-12-13 02:55, after the research report and before any round-1 result):
+  cap       production capacity grows with ripening: dC/dt = Vmax f^m df/dt - kdiff C, m in (0.01, 8]
+            (ACC oxidase accumulates during ripening; breaks the f <-> 1-f mirror symmetry of the peak)
+  hier      calibration only, computed for every variant from the same fits: the cold predictive also
+            integrates over the unknown lab scale, log s ~ N(0, SD of the fold's fitted log lab scales)
 Usage: .venv/Scripts/python.exe -I model/ailsa_craig/fixes_lolo.py <variant> [--workers 4] [--starts 8]
 """
 from __future__ import annotations
@@ -55,9 +60,10 @@ C = F.C_LOG
 KDIFF25 = 15.0
 EA0 = 59000.0
 EA_PRIOR_MU, EA_PRIOR_SD = np.log(55000.0), 0.30
-VARIANTS = {"base": [], "ea_prior": ["Ea_clim"], "lag": ["k_lag"], "hill": ["n_hill"], "hill_lag": ["n_hill", "k_lag"]}
+VARIANTS = {"base": [], "ea_prior": ["Ea_clim"], "lag": ["k_lag"], "hill": ["n_hill"], "hill_lag": ["n_hill", "k_lag"],
+            "cap": ["m_cap"]}
 BOUNDS = {"Vmax": (1e-3, 2.0), "kdiff_ref": (0.1, 100.0), "kclim_ref": (0.01, 20.0), "Km_clim": (1e-7, 0.05),
-          "Ea_clim": (2.0e4, 1.5e5), "k_lag": (0.05, 50.0), "n_hill": (1.0, 8.0)}
+          "Ea_clim": (2.0e4, 1.5e5), "k_lag": (0.05, 50.0), "n_hill": (1.0, 8.0), "m_cap": (0.01, 8.0)}
 
 
 # ------------------------------------------------------------------ simulator (hill / lag aware)
@@ -69,14 +75,14 @@ def _gate(c, km, n):
     return r / (1.0 + r)
 
 
-def _rhs(t, y, vmax, kdiff, kclim, km, n, k_lag):
+def _rhs(t, y, vmax, kdiff, kclim, km, n, k_lag, m):
     if k_lag is None:
         c, f = y
         dfdt = kclim * _gate(c, km, n) * f * (1.0 - f)
-        return [vmax * dfdt - kdiff * c, dfdt]
+        return [vmax * max(f, 0.0) ** m * dfdt - kdiff * c, dfdt]
     c, f, a = y
     dfdt = kclim * _gate(c, km, n) * f * (1.0 - f)
-    return [a - kdiff * c, dfdt, k_lag * (vmax * dfdt - a)]
+    return [a - kdiff * c, dfdt, k_lag * (vmax * max(f, 0.0) ** m * dfdt - a)]
 
 
 def qss_c0_hill(vmax, kdiff, kclim, km, f, n):
@@ -100,23 +106,24 @@ def qss_c0_hill(vmax, kdiff, kclim, km, f, n):
     return brentq(g, grid[j], grid[j + 1], xtol=1e-18, rtol=1e-12)
 
 
-def simulate(times, sh, f0, temp_c, n=1.0, k_lag=None):
+def simulate(times, sh, f0, temp_c, n=1.0, k_lag=None, m=0.0):
     times = np.asarray(times, float)
     tk = temp_c + 273.15
     kdiff = arrhenius(sh["kdiff_ref"], EA_DIFF, tk)
     kclim = arrhenius(sh["kclim_ref"], sh.get("Ea_clim", EA0), tk)
     vmax, km = sh["Vmax"], sh["Km_clim"]
-    c0 = max(PHI0_NMOL * 86400.0 * RHO_TOMATO / (kdiff * 1e9), qss_c0_hill(vmax, kdiff, kclim, km, f0, n))
+    veff = vmax * f0 ** m
+    c0 = max(PHI0_NMOL * 86400.0 * RHO_TOMATO / (kdiff * 1e9), qss_c0_hill(veff, kdiff, kclim, km, f0, n))
     order = np.argsort(times)
     grid = np.unique(np.r_[0.0, times[order]])
     if k_lag is None:
         y0 = [c0, f0]
     else:
-        y0 = [c0, f0, vmax * kclim * _gate(c0, km, n) * f0 * (1 - f0)]
+        y0 = [c0, f0, veff * kclim * _gate(c0, km, n) * f0 * (1 - f0)]
     if grid.size == 1:
         sol = np.array([y0]).T
     else:
-        y, info = odeint(_rhs, y0, grid, args=(vmax, kdiff, kclim, km, n, k_lag), tfirst=True, rtol=RTOL,
+        y, info = odeint(_rhs, y0, grid, args=(vmax, kdiff, kclim, km, n, k_lag, m), tfirst=True, rtol=RTOL,
                          atol=ATOL, full_output=True, mxstep=50000)
         if info.get("message") != "Integration successful.":
             raise RuntimeError("ODE solver failed")
@@ -151,7 +158,8 @@ class VProblem(F.Problem):
         return np.array(lo), np.array(hi)
 
     def _sim(self, shared, f0_i, ser, t):
-        return simulate(t, shared, float(f0_i), ser["temp"], n=shared.get("n_hill", 1.0), k_lag=shared.get("k_lag"))
+        return simulate(t, shared, float(f0_i), ser["temp"], n=shared.get("n_hill", 1.0), k_lag=shared.get("k_lag"),
+                        m=shared.get("m_cap", 0.0))
 
     def predict(self, shared, f0_i, s_lab, ser, times=None):
         return np.exp(s_lab) * self._sim(shared, f0_i, ser, ser["t"] if times is None else times)
@@ -195,8 +203,9 @@ def fold(args):
     prob = VProblem(train, variant)
     seed = sum(map(ord, held)) * 7 + 11
     best = fit(prob, n_starts, seed)
-    shared, f0, _ = prob.unpack(np.asarray(best["x"]))
+    shared, f0, s_lab = prob.unpack(np.asarray(best["x"]))
     lf = np.log(f0 / (1 - f0))
+    sd_lab = float(np.std(s_lab, ddof=1)) if len(s_lab) > 1 else 0.6
     by_stage = {}
     for i, s in enumerate(train):
         by_stage.setdefault(E.STAGE.get(s["id"], "all"), []).append(lf[i])
@@ -216,10 +225,15 @@ def fold(args):
         for j in range(len(z)):
             w = np.full(len(pool), 1.0 / len(pool))
             crps, pit = E.crps_pit(z[j], comps[:, j], np.full(len(pool), sd[j]), w)
+            sdh = np.sqrt(sd[j] ** 2 + sd_lab ** 2)
+            crps_h, pit_h = E.crps_pit(z[j], comps[:, j], np.full(len(pool), sdh), w)
             rows.append({"variant": variant, "held": held, "series": ser["id"], "stage": st, "t": float(ser["t"][j]),
                          "temp": ser["temp"], "y": float(ser["y"][j]), "pred": float(yh[j]),
-                         "res": float(z[j] - np.log(max(yh[j], 0) + C)), "crps": float(crps), "pit": float(pit)})
+                         "res": float(z[j] - np.log(max(yh[j], 0) + C)), "crps": float(crps), "pit": float(pit),
+                         "crps_hier": float(crps_h), "pit_hier": float(pit_h)})
     return {"variant": variant, "held": held, "shared": shared, "sigma": prob.sigma, "cost": best["cost"],
+            "f0": dict(zip([s_["id"] for s_ in train], f0.round(5).tolist())),
+            "lab_scale": dict(zip(prob.labs, np.exp(s_lab).round(4).tolist())), "sd_log_lab": sd_lab,
             "secs": round(time.time() - t0, 1), "rows": rows}
 
 
@@ -243,6 +257,9 @@ def summarise(rows):
            "cov90": float(np.mean((pit > .05) & (pit < .95))), "cov50": float(np.mean((pit > .25) & (pit < .75))),
            "rise_log_rmse": float(np.sqrt(np.mean(d.loc[d.phase == "rise", "res"] ** 2))),
            "low_signal_bias": float(d.loc[d.y < 1, "res"].mean()), "median_dw": float(ser["dw"].median()),
+           "crps_hier": float(d["crps_hier"].mean()),
+           "cov90_hier": float(np.mean((d["pit_hier"] > .05) & (d["pit_hier"] < .95))),
+           "cov50_hier": float(np.mean((d["pit_hier"] > .25) & (d["pit_hier"] < .75))),
            "n_points": int(len(d))}
     return out, d
 
@@ -262,7 +279,8 @@ def main():
     summ, d = summarise(rows)
     summ.update({"variant": a.variant, "starts": a.starts, "minutes": round((time.time() - t0) / 60, 1),
                  "dev_set": F.DEV_SET_ID,
-                 "folds": [{k: f[k] for k in ("held", "shared", "sigma", "cost", "secs")} for f in res]})
+                 "folds": [{k: f[k] for k in ("held", "shared", "sigma", "cost", "secs", "f0", "lab_scale", "sd_log_lab")}
+                           for f in res]})
     d.to_csv(OUT / f"points_{a.variant}.csv", index=False)
     (OUT / f"summary_{a.variant}.json").write_text(json.dumps(summ, indent=1, default=float), encoding="utf-8")
     print(json.dumps({k: v for k, v in summ.items() if k != "folds"}, indent=1, default=float))
