@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-12.
+GitHub. Last update: 2026-12-13.
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -12,9 +12,9 @@ GitHub. Last update: 2026-12-12.
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## STOPPED HERE (2026-12-12, paused at the student's request)
+## RESUMED 2026-12-13 (student's go-ahead: "run all at the same time" / "sure")
 
-Nothing is running (struct batch and its autosave stopped; a brief restart the same day added no rows). Everything below is committed and pushed on `claude/momotaro-054e9b`.
+Running now: resume step 1, the struct batch, with **4 workers** (the Hass MCMC uses 8 of 14 threads), 34 of 80 fits left; log on D: `Codex_Editing_downloads/momotaro/struct_run_20261213.log`. Each fit is saved as it finishes, so if the PC is turned off, just rerun the step-1 command (with `4` instead of `5`). Partial rows are committed every hour or so. Everything else below is unchanged and pushed on `claude/momotaro-054e9b`.
 Fit gate still closed: no fit on Momotaro data until Micro-Tom freezes or stops at go/no-go **and** the student confirms.
 
 **Where the work stands (all synthetic):** timing random effect built and evaluated (report 5e-5h); per-series
