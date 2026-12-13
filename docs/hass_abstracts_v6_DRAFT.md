@@ -69,13 +69,13 @@ disappears (`audit_scripts/chamber_check.out`); the skin-permeance sentence is d
 
 **Title:** Where can a ripening model be trusted in the cold chain? An ethylene-loop threshold near 4 °C in a published 'Hass' avocado model
 
-**Keywords:** Persea americana, linear stability, activation energy, cold storage, digital twin, model structure
+**Keywords:** Persea americana, linear stability, activation energy, cold storage, shelf-life prediction, model structure
 
 **Preference:** Oral (Day 3, Modelling for post-harvest management and quality)
 
 **Abstract:**
 
-Cold-chain digital twins reuse published ripening models outside their calibration, rarely mapping their validity.
+Cold-chain digital twins could reuse published ripening models as kinetic cores, but their validity is rarely mapped.
 We tested an ethylene-driven 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C, unchanged on
 independent experiments from 1964 to 2025 under hash-locked rules, asking where and why it fails. Across
 ripening temperature it beat a temperature-blind forecast on two of four data sets (1964: mean absolute log error
@@ -90,8 +90,11 @@ range -9 to 13 °C over five independently drawn loop parameters). In ethylene-f
 2.7 °C cut the model's internal ethylene tenfold and above 5.0 °C raise it tenfold; real fruit stored at 0 to 12 °C
 ripened faster afterwards. To our knowledge this property of the model has not been reported. Refitting the loss
 activation energy or adding three declared storage terms did not reduce leave-one-source-out error in log days to
-ripeness (development; 0.627 against 0.635 for the original; empirical storage-age rules 0.41). Twins can use its
+ripeness (development; 0.627 against 0.635 for the original; empirical storage-age rules 0.41). A twin could reuse its
 temperature response within the calibration range, but not its post-storage shelf-life predictions.
+
+**Wording note (13 Dec):** "digital twin" is used only as motivation (a twin could reuse the model), never as a label for
+this model or a keyword, because Model-IT committee usage requires a live sensor link (abstract-session note).
 
 **Open caveats for the full paper (not in the 300 words):** T*'s location also moves with the switch Km and harvest
 maturity (seven-parameter 90 % range -22.7 to 22.4 C; a crossing exists whenever the k_clim Ea exceeds the loss Ea,
