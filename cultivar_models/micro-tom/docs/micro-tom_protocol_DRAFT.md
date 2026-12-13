@@ -330,9 +330,13 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
   then per lab (cluster).
 - **Reported only:** absolute log-RMSE, peak-day error (signed), log peak-height ratio, 50 % and 90 % interval
   coverage (parameter bootstrap), and the PIT histogram.
-- **Tasks:** cold start (primary). Warm start (k = 2 first points known; comparator SITAR-type with shift and size
-  fitted to those points) is secondary and, per the claim page's fixed sequence, descriptive unless the primary
-  passes.
+- **Tasks:** cold start (primary), and warm start (secondary; descriptive unless H1 passes, claim page 6b).
+  - **Warm start (as `evaluate_ac.mech_warm`):** the first k = 2 points of the series are known.
+    - The model refits only that series' f0 and lab scale to those 2 points, with their priors; the shared values
+      stay at the fold's (or the full development) fit.
+    - The comparator fits the SITAR shift and size to the same 2 points.
+    - Both are scored by the shape score on the remaining points only. Every scored series has at least 4 points,
+      so at least 2 remain.
 - **Named candidate variants (cold task):**
   - V1: kdiff estimated freely instead of fixed;
   - V2: f0 group by start stage plus a linear storage-temperature covariate;
@@ -346,7 +350,9 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
   - Anything else is exploratory and never tested.
 - **Development decision rule** (the Ailsa Craig rule on this cultivar's metric), for the model package vs the
   SITAR-type comparator, and for each variant vs the model package:
-  - the mean leave-one-lab-out lab-score gain is at least m_dev = 10 % of the comparator's mean development lab score;
+  - the mean leave-one-lab-out lab-score gain is at least m_dev = 10 % of the reference's mean development lab score.
+    The reference is the SITAR-type comparator for the package, and the model package for a variant. Lab scores of
+    folds with unstated temperatures are the grid-weighted scores of section 11.3;
   - at least 75 % of development folds improved, rounded up, so with 3 or fewer folds every fold must improve. A
     fold is improved if it is a win under the categories of section 11.2 (grid rule for unstated temperatures);
   - no fold worse by more than 3 m_dev;
@@ -373,8 +379,9 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
      0.5, others 1).
    - **d_j = S_model,j - S_comparator,j.** Lower scores are better, so d_j < 0 favours the model.
 2. **Margin and categories.**
-   - m = 10 % of the comparator's mean development leave-one-lab-out lab score. The formula is fixed now; the
-     number is computed after Phase 7 and committed before scoring.
+   - m = 10 % of the comparator's mean development leave-one-lab-out lab score, using grid-weighted lab scores
+     (section 11.3) for folds with unstated temperatures (P04). The formula is fixed now; the number is computed
+     after Phase 7 and committed before scoring.
    - Win if d_j < -m; loss if d_j > +m; tie otherwise. s_j = +1 for a win, -1 for a loss, 0 for a tie.
    - E = product over test labs of (1 + 0.5 s_j), reported every time and never a claim on its own (its largest
      value is 1.5^G).
@@ -386,7 +393,7 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
    - Category: a win only if d_j(T) < -m at every T, a loss only if d_j(T) > +m at every T, otherwise a tie. This
      covers mixed labs (stated and unstated series) and development folds alike ("labs improved" in section 10
      uses the same rule).
-   - Sensitivity grid: uniform weights on 18-26 C.
+   - Sensitivity grid: uniform weights on T = 18.0, 18.5, ..., 26.0 C.
 4. **Analysis by G.** G is the number of evaluable test clusters, committed before the scoring run.
    - **G < 3:** descriptive only (claim page 6a rows for G = 1 and 2; 6c for G = 0).
    - **G 3-5: estimation, no hypothesis test.**
@@ -397,22 +404,26 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
        - d_j ~ N(mu, tau^2), so within-lab error is absorbed in tau;
        - prior mu ~ N(0, 0.5^2), in the natural-log shape-score units of d;
        - tau ~ half-normal with scale k s_dev, for k = 0.5, 1 (primary, gives the single P) and 2;
-       - s_dev = the sample SD of the development leave-one-lab-out d_j (model package vs comparator), floored at
-         0.05;
+       - s_dev = the sample SD of the development leave-one-lab-out d_j (model package vs comparator, grid-weighted
+         where needed), floored at 0.05. If fewer than 2 folds give a d_j, s_dev = 0.25 (C): the order of the
+         between-series spread of the parent fit's log-RMSE (0.17-0.70 in `fit_qss_k15_lw_x4.json`);
        - P(mu < 0 | data) by numerical integration on a fixed grid (mu from -3 to 3 in steps of 0.001; tau over
          200 quantiles of its prior).
        - The code is written, reviewed and hashed with the scorer (item 9).
      - Detectable effect: the smallest mean effect with 80 % power for a one-sided 0.05 one-sample t test at the
        realised G and SD s_dev (noncentral t). It fills the "[detectable effect]" of the claim page row.
-   - **G >= 6: H1 is tested.** An exact one-sided sign-flip test of H0: mean d >= 0, on the mean of d_j over all 2^G
-     sign patterns. There is no margin. H1 passes if p <= 0.05.
+   - **G >= 6: H1 is tested.** An exact one-sided sign-flip test of H0: mean d >= 0, with no margin.
+     - p = the share of the 2^G sign patterns (each d_j kept or negated) whose mean is at or below the observed mean.
+     - H1 passes if p <= 0.05.
+     - The 90 % t interval and the Bayesian summary are also reported, as the claim page's G >= 6 rows require.
    - **H2 (warm non-inferiority), only if H1 passes:**
      - d_j^w = S_model,warm - S_comparator,warm;
      - D = 10 % of the comparator's mean development warm leave-one-lab-out score;
      - an exact one-sided sign-flip test on d_j^w - D, with H0: mean(d^w - D) >= 0; it passes if p <= 0.05.
      - Otherwise the warm task is descriptive (claim page 6b).
    - Power at G = 6 and 8 (0.64 and 0.79 for an effect of 1 between-lab SD) is from claim page section 4. It is
-     recomputed from s_dev and reported.
+     scale-free, so it is quoted, not recomputed. The realised-G detectable effect above is the number that uses
+     s_dev.
 5. **Failures.**
    - **Transfer failure** (the full-development fit fails the acceptance rules of section 8): the primary result is
      a loss in every test lab (claim page 6c). The fallback package of section 8 is scored by this section as a
@@ -438,14 +449,22 @@ Copies go to `model/micro_tom/` with headers naming source file, commit and SHA-
    - Both were read from search excerpts on 2026-12-13. The archived HB-66 PDF returned an empty page, and the full
      pages were not opened. These sources are general-tomato, not Micro-Tom-specific.
 8. **Scoring date (C): 2027-06-01**, fixed, with no early stop.
-   - If on that date Phase 7 is incomplete, the pooling protocol (the project's cross-cultivar analysis plan) is
-     not frozen, or the student has not approved scoring, scoring happens on the first day all three hold.
+   - Scoring needs four conditions:
+     - Phase 7 is complete;
+     - the pooling protocol (the project's cross-cultivar analysis plan) is frozen;
+     - the other arm's freeze is confirmed (claim page 6c);
+     - the student has approved scoring.
+   - If any is missing on that date, scoring happens on the first day all four hold.
    - It happens no later than 2027-11-30. If the conditions still do not hold then, the arm is "stopped before
      scoring" (claim page 6c).
    - **Late test clusters (not discretionary).** On 2027-05-01 the frozen search (`micro_tom/inventory_*.py`, the
      same queries) is rerun once. New records are screened by metadata-only subagents. Every new cluster that
      qualifies and is unexposed under sections 4-5 joins the test automatically, by a dated, hashed addendum
      written before any of its values are viewed. No other route adds a test cluster.
+   - The same search adds new eligible series of an existing **test** cluster to that cluster's scored series, if
+     they are unexposed, by the same addendum.
+   - New series of development clusters, and new clusters that are exposed, are not used. Development is closed by
+     then. They are listed in the addendum.
    - G is committed before the scoring run.
 9. **Scoring:** a scorer written from the frozen protocol alone, reviewed independently, hashed, dry-run on
    development data, and run once under a lock, as `model/ailsa_craig/score_testA.py` is.
@@ -542,7 +561,21 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 - **Tolerance:** for fits, 0.1 in negative log-likelihood (section 8); for digitisation, the digitisers' reported
   point and day uncertainty (section 7).
 
-## 16. Open items before the freeze
+## 16. Known limitations (stated now, not fixed)
+
+- At G = 3-4 the t interval assumes normally distributed d_j, which cannot be checked, and it is wide.
+- The C017 full text was downloaded in earlier project work. Nothing about its content was noted, and it was not
+  digitised (section 4).
+- The parent fit holds one UC Davis Ailsa Craig lab (CAN09), and UC Davis is a test cluster (section 8).
+- Test point counts are unverified until Phase 4. G could drop to 3 or 2.
+- The chilling sources for the 12.5 C arm were read from search excerpts only (section 11.7).
+- Most series state no seed source, so the strict cultivar reading is counts only (section 1).
+- Departures from the claim page, logged:
+  - lab scores are weighted by the quality labels, where the claim page says "the mean over the lab's series";
+  - the lab weights in fits are renormalised (section 6);
+  - go/no-go counts folds rather than clusters.
+
+## 17. Open items before the freeze
 - Done 2026-12-13: two independent pre-freeze reviews (cold read; methods and statistics). Their findings were fixed
   by rewording in v0.7 (`results/protocol/prefreeze_review_*.md`).
 - **Precondition for the freeze:** the student's hypothesis sentence (claim page section 1), added by a hashed
@@ -553,4 +586,3 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 - Done 2026-12-13: the independent inclusion check (section 14), two rounds. Round 2 matches the main list row for
   row (`results/protocol/inclusion_check_differences.md`).
 - Done 2026-12-13: the chilling source the claim page asked for (section 11.7).
-- The student's hypothesis sentence (claim page section 1), added by addendum before the freeze.
