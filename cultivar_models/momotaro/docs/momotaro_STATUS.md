@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-13.
+GitHub. Last update: 2026-12-13 (03:00).
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -12,10 +12,24 @@ GitHub. Last update: 2026-12-13.
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## RESUMED 2026-12-13 (student's go-ahead: "run all at the same time" / "sure")
+## RESUMED 2026-12-13 (student's go-ahead; overnight work until 09:00 at the student's request)
 
-Running now: resume step 1, the struct batch, with **4 workers** (the Hass MCMC uses 8 of 14 threads), 34 of 80 fits left; log on D: `Codex_Editing_downloads/momotaro/struct_run_20261213.log`. Each fit is saved as it finishes, so if the PC is turned off, just rerun the step-1 command (with `4` instead of `5`). Partial rows are committed every hour or so. Everything else below is unchanged and pushed on `claude/momotaro-054e9b`.
-Fit gate still closed: no fit on Momotaro data until Micro-Tom freezes or stops at go/no-go **and** the student confirms.
+**Running:** resume step 1, the struct batch, with **4 workers** (the Hass MCMC uses 8 of 14 threads); log on D:
+`Codex_Editing_downloads/momotaro/struct_run_20261213.log`. Each fit is saved when it finishes (rows are written in
+job order, so a finished fit waits for slower earlier ones). If the PC was turned off, rerun:
+`C:/Users/cslha/AppData/Local/Python/pythoncore-3.12-64/python.exe -I evaluation/eval_time_re.py struct 4`.
+
+**Done overnight (all synthetic, all committed):** diagnostic metrics sweep (report 8b, weaknesses W1-W4); new-lot
+peak study (report 8c: the 15 C new-lot peak sits at the take-off threshold); second deep research
+(`reports/Momotaro bias lag and threshold fixes.md`); new code with tests: per-series lag random effect
+(`Spec.shift_re_sd`), grid profile + calibration study driver (`eval_calib.py`), new-lot mixed prediction
+(`momotaro/predict.py`), random-effect effective-df / REML-type sigma diagnostic, Laplace vs quadrature check
+(`fit.re_marginal`, `eval_aghq.py`). Designs and selection rules for the calibration and lag studies logged before
+running (deviations log 12-13 rows).
+
+**Queue after struct (in order, one study at a time, max 4 workers):** (a) struct summary + scoreboard + metrics
+sweep, apply the logged rule, write report 5i; (b) `eval_time_re.py lag 4` then `lag2 4`, apply the lag rule;
+(c) `eval_calib.py run <chosen model> scale59 4`, then `shift59`, then `scale90`; (d) delta band `sh10`/`sh30`.
 
 **Where the work stands (all synthetic):** timing random effect built and evaluated (report 5e-5h); per-series
 maturity random effect built (`Spec.f0_re_sd`); Laplace-corrected profile option built (`profile_interval(...,

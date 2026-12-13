@@ -507,6 +507,66 @@ def re_effective_df(p, series, spec, h=1e-3):
     return {"re_df": df, "n_obs": n_obs, "p_fixed": p_fixed, "sigma": float(np.sqrt(sig2)), "sigma_reml_type": corr}
 
 
+def _series_h(p, s, spec, names, b):
+    """Negative log of series s's data likelihood times its random-effect prior (no 2*pi constants), at RE values b."""
+    q = dict(p); q.update(zip(names, b))
+    try:
+        yhat = predict_series(q, s, spec)
+    except (RuntimeError, ValueError):
+        return PENALTY
+    if not np.all(np.isfinite(yhat)):
+        return PENALTY
+    r = s["z"] - np.log(np.clip(yhat, 0, None) + C_LOG)
+    w = s["v"] * s["w"]; sd2 = np.exp(2 * q["log_sigma"]) + s["sd_dig"] ** 2
+    out = float(np.sum(w * (0.5 * np.log(sd2) + 0.5 * r ** 2 / sd2)))
+    return out + float(sum(0.5 * (v / re_sd(spec, n)) ** 2 for n, v in zip(names, b)))
+
+
+def re_marginal(p, series, spec, n_nodes=15, h=1e-3):
+    """Per-series marginal over the random effects at fixed effects p (added 2026-12-13; W1 check of the Laplace
+    correction, research note joint_map_bias.md). For each series: inner mode b_hat of h_i(b), Gauss-Newton Hessian
+    H there, then -log of the integral of exp(-h_i) by (a) Laplace, h_i(b_hat) + 0.5 log det H - (k/2) log 2 pi, and
+    (b) adaptive Gauss-Hermite quadrature with n_nodes per dimension centred at b_hat and scaled by H^-1/2 (Pinheiro &
+    Bates 1995). Series without random effects contribute their data term to both. Returns dict with totals
+    'laplace' and 'aghq' and per-series values. Diagnostic only; sigma and the fixed effects are not changed."""
+    xg, wg = np.polynomial.hermite.hermgauss(n_nodes)
+    tot_l = tot_q = 0.0; per = {}
+    sig2 = np.exp(2 * p["log_sigma"])
+    for s in series:
+        names = [k for k in (f"lt:{s['id']}", f"mf:{s['id']}", f"sh:{s['id']}") if
+                 k in layout(series, spec)[1]]
+        if not names:
+            v = _series_h(p, s, spec, [], [])
+            tot_l += v; tot_q += v; per[s["id"]] = (v, v); continue
+        k = len(names)
+        b0 = np.array([p.get(n, 0.0) for n in names], float)
+        bnds = [bounds_for(n) for n in names]
+        res = minimize(lambda b: _series_h(p, s, spec, names, b), b0, method="L-BFGS-B", bounds=bnds)
+        bh = res.x; hmin = float(res.fun)
+        q = dict(p); q.update(zip(names, bh))
+        w = s["v"] * s["w"]; sd2 = sig2 + s["sd_dig"] ** 2
+        J = []
+        for n in names:
+            up, dn = dict(q), dict(q); up[n] += h; dn[n] -= h
+            J.append((np.log(np.clip(predict_series(up, s, spec), 0, None) + C_LOG)
+                      - np.log(np.clip(predict_series(dn, s, spec), 0, None) + C_LOG)) / (2 * h))
+        J = np.array(J); H = (J * (w / sd2)) @ J.T + np.diag([1.0 / re_sd(spec, n) ** 2 for n in names])
+        sign, ld = np.linalg.slogdet(H)
+        lap = hmin + 0.5 * ld - 0.5 * k * np.log(2 * np.pi)
+        L = np.linalg.cholesky(np.linalg.inv(H))
+        grids = np.meshgrid(*([xg] * k), indexing="ij"); wgrid = np.meshgrid(*([wg] * k), indexing="ij")
+        X = np.stack([g.ravel() for g in grids], 1); W = np.prod(np.stack([g.ravel() for g in wgrid], 1), 1)
+        vals = []
+        for x in X:
+            b = bh + np.sqrt(2.0) * L @ x
+            vals.append(-(_series_h(p, s, spec, names, b) - hmin) + float(x @ x))
+        vals = np.array(vals)
+        integ = np.sum(W * np.exp(vals))          # integral of exp(-(h - hmin)) / (sqrt(2)^k |L|)
+        aghq = hmin - np.log(integ) - 0.5 * k * np.log(2.0) - float(np.sum(np.log(np.diag(L))))
+        tot_l += lap; tot_q += aghq; per[s["id"]] = (float(lap), float(aghq))
+    return {"laplace": float(tot_l), "aghq": float(tot_q), "per_series": per}
+
+
 def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, seed=SEED, laplace_re=False):
     """95 % profile interval of `name` with its own prior removed: re-optimised minimum + 1.92 (protocol sections
     7, D1). Bisection on each side from the prior-free minimiser, warm-started. Returns (lo, hi, minimiser,
