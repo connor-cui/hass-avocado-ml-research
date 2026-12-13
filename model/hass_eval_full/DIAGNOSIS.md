@@ -183,3 +183,9 @@ firmness milestone (peak-matched in brackets):
 - **Reading.** Simple storage-memory terms placed outside the loop, and moving the threshold, do not repair the
   storage response on these data; the empirical storage-age rules remain far better. This supports reporting the
   threshold as a validity limit of this model class rather than claiming a fix.
+
+**Correction to section 12 (fact-check, `audit_H_v6_factcheck.md`).** Only arm A (enzyme priming) acts outside the
+ethylene loop. K damps k_clim during storage and C scales post-storage k_clim, so both act on the loop's own switch
+rate. Read "storage-memory terms outside the loop" in section 12 as "one storage-memory term outside the loop (A) and
+two on the climacteric-switch rate (K, C)". The section 2 band means rest on 3 sources (<=2.5 C, storage 0-1 C) and 4
+sources (8-12 C band, storage 8-10 C), not on all 13.
