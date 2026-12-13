@@ -18,7 +18,35 @@ sentence says "recovery check in progress" rather than implying E1.
 A take-off threshold decides which data can carry the temperature sensitivity of tomato ripening: profile
 likelihood for a climacteric ethylene model transferred from avocado
 
-## Text (placeholders in [brackets])
+## Text v5.1: outcome C with the real numbers (13 Dec, after the primary fit; not yet fact-checked)
+
+Working title: *What one laboratory's data can carry: profile likelihood for an avocado ethylene model transferred
+to tomato*
+
+Cold-chain ripening forecasts depend on the activation energy of climacteric onset, but whether sparse published
+data can determine it is rarely checked when models are transferred between fruits. We transferred the Gwanpua
+five-state ethylene model from 'Hass' avocado to tomato (*Solanum lycopersicum* 'Momotaro') and fitted it, under a
+hash-locked protocol, to eight published ethylene curves from one laboratory (154 points; 15, 20 and 25 °C), with
+profile-likelihood intervals throughout. The estimate ran to its lower bound (20 kJ mol⁻¹; profile interval 20-24,
+against 59 for avocado) because one harvest lot split across the three temperatures peaked on days 7, 7 and 6, so
+the protocol kept the avocado value. The model reproduced the ethylene burst (5 % of the squared error) but not the
+near-zero pre-climacteric phase or the slow post-climacteric tail (80 %). [Within-lab clause, E2 block: fitted on
+two temperatures, the model predicted the third with a lower shape error than a shape-invariant growth curve at
+[..] °C but not at [..] °C.] Simulations at the same sampling plan show the opposite failure at high values: once
+fruit at 15 °C cannot cross the model's take-off threshold (above about 60-70 kJ mol⁻¹ at the assumed maturity),
+cold data stop carrying information, profile intervals widen about fourfold and estimates lean on the prior. The
+threshold reverses classic Arrhenius design advice: colder storage adds nothing, while riper lots split across
+17.5, 20 and 25 °C more than halve the expected standard deviation. It also means a new lot's forecast should be a
+take-off probability (39 % of simulated lots showed no 15 °C peak within 60 days) rather than a date. Transferred
+kinetic parameters need identifiability checks, and experiments designed around the ripening threshold.
+
+Notes for the fact-check: the within-lab clause must use the E2 block (`within_lab_checks.json`, `e2_loto`); the E1
+reading was 15 °C 0.57 vs 0.69, 20 °C 0.71 vs 0.95, 25 °C 0.94 vs 0.31. All synthetic numbers assumed sigma 0.15;
+the real fit's sigma is 0.64, so they are "at the assumed noise level" (say so if space allows). "Fourfold": map
+widths 12 kJ/mol at Ea 59 vs 37-47 at 70-100 (`results/evaluation/cliff_curve.json`). "More than halve": 10.0 ->
+4.5 kJ/mol at Ea 90 (`results/evaluation/design_high_ea.json`). "39 %": `results/evaluation/newlot_peak.json`.
+
+## Text v5.0 (placeholders in [brackets]; written before the fit)
 
 Cold-chain ripening forecasts depend on the activation energy of climacteric onset, yet for tomato it has not, to
 our knowledge, been estimated with an interval, and parameters transferred between fruits are rarely checked for
