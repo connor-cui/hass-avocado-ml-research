@@ -213,6 +213,12 @@ separate clauses: "longer runs so far confirm it on three of five barrels (misse
 298: "the full ethylene-parameter posterior for any of the source study's 10 barrels", "neural networks inside",
 "which may suit fruit grown", "cross-study transfer".
 
+B4 (7717bd8, checked in `repair_B4.json`):
+- T08's reference is not median-adequate (spread 0.167), so by rule it is excluded (gap 0.199, reported only).
+- T09 met the rule (max gap 0.051; R-hat at most 1.03).
+B5 (T10, T11) waits for mains power. E's text is not changed per batch any more (see the warning below); it gets the
+pooled 10-barrel summary once B5 and the combine step exist.
+
 **Placeholder warning (after B3):** E's "three of five barrels so far" tally is an interim draft. The Hass session
 pointed out that Amendment 2 allows no pooled count until all batches exist, and it logged its own early tally as a
 deviation. The abstract has not been submitted. Before submission, replace this clause with the 10-barrel summary
