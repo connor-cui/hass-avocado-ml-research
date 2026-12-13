@@ -9,6 +9,7 @@ Variants (frozen model code untouched; changes are made in this process only, so
           Shows how much those six points drive Ea; it is not a fit anyone should use (data are never chosen by
           their effect on the result).
   btail<b>  b_tail fixed at <b> (e.g. btail2): Eq. 1 uses (1 - f)^b, slowing the approach to f = 1 (tail).
+  Variants combine with "+", e.g. phi0+btail2.
 Usage: python -I evaluation/eval_explore_variants.py <variant>
 Output: results/phase6/explore_variants.json (one entry per variant).
 """
@@ -48,18 +49,22 @@ def main():
     if v in done["rows"]:
         return
     ser = D.load_development()
-    if v == "phi0":
-        force(c0_mode="phi0")
-    elif v.startswith("btail"):
-        force(b_tail=float(v[5:]))
-    elif v == "drop01":
-        for s in ser:
-            if s["experiment"] == "A3":
-                keep = s["t"] > 1.5
-                for k in ("t", "y", "z", "sd_dig", "w"):
-                    s[k] = np.asarray(s[k])[keep]
-    else:
-        raise SystemExit(f"unknown variant {v}")
+    forced = {}
+    for part in v.split("+"):
+        if part == "phi0":
+            forced["c0_mode"] = "phi0"
+        elif part.startswith("btail"):
+            forced["b_tail"] = float(part[5:])
+        elif part == "drop01":
+            for s in ser:
+                if s["experiment"] == "A3":
+                    keep = s["t"] > 1.5
+                    for k in ("t", "y", "z", "sd_dig", "w"):
+                        s[k] = np.asarray(s[k])[keep]
+        else:
+            raise SystemExit(f"unknown variant {part}")
+    if forced:
+        force(**forced)
     spec = FT.Spec(); t0 = time.time()
     r = FT.fit(ser, spec, workers=1)
     p = r["params"]
