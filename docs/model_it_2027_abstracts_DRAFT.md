@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 297, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 298, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -120,17 +120,17 @@ for mechanistic shelf-life prediction.
 
 **Abstract:**
 
-Digital twins of fruit ripening need mechanistic models that run in real time and match machine learning on accuracy,
+Fruit-ripening digital twins need mechanistic models that run in real time and match machine learning on accuracy,
 but calibration is slow and their fixed equations can trail black-box methods. We asked whether neural networks placed
 inside a published mechanistic 'Hass' avocado (Persea americana) ripening model deliver both, and whether the gains
 survive a new study, judging each hybrid against criteria fixed before training. An amortised neural posterior
-estimator, our second design after a Gaussian version failed, returns the full posterior of the model's ethylene
+estimator, our second design after a Gaussian version failed, returns the full posterior of the ethylene
 parameters for one of the original study's 10 experimental barrels. It met its criterion: calibrated on 1,000 held-out
-simulations, within 0.25 of longer exact Markov chain Monte Carlo runs on two barrels so far, and about 100,000
+simulations, within 0.25 of longer exact Markov chain Monte Carlo runs on three of four barrels so far (0.32 on one), and about 100,000
 times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's firmness
 equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a
 Gaussian-process black box (78.8 Hz) and 14 to 24 % lower than the refitted and published mechanism (93.9 and 105.6
-Hz), with the mechanism left intact. It also had the lowest error of all models on a previously viewed Chilean data
+Hz), with the mechanism left intact. It had the lowest error of all models on a previously viewed Chilean data
 set at 12 °C (143.1 Hz). Applied frozen to an unseen 1983 study, a design-conditioned estimator missed the exact
 posterior by about 1.3 on the log scale of the ethylene diffusion parameter (limit 0.3) on both series with an
 adequate reference, and its four-reading forecasts trailed published parameters in all four series. The neural
@@ -197,8 +197,12 @@ batch is declared before it runs (Amendment 1: b2daf6b) and saved on its own. B1
 - Max gap against the frozen 2b network: 0.244 (T02) and 0.140 (T05). All 90 % intervals overlap. The 2b rule is met.
 - Caveat for the paper: between-ensemble split R-hat on k_diff is still about 1.40 on both, so the references are not
   strictly converged on that one parameter.
-E now says "within 0.25 of longer exact Markov chain Monte Carlo runs on two barrels so far". "So far" is accurate
-because batches B2-B5 (the other 8 barrels) and C1-C3 (Eaks) are queued. No result from them is claimed.
+B2 (60529da, checked in `repair_B2.json`): T03 met the rule (max gap 0.015; strictly converged, R-hat at most 1.04);
+T01 missed it (max gap 0.315 > 0.3, on k_diff; intervals still overlap; R-hat 1.50 on Vmax).
+E now says "within 0.25 of longer exact Markov chain Monte Carlo runs on three of four barrels so far (0.32 on one)".
+The miss is reported, not dropped. E is updated after every batch (B3-B5, then C1-C3); no unrun result is claimed.
+To stay under 300 words: "Digital twins of fruit ripening" became "Fruit-ripening digital twins", and "It also had"
+became "It had", and "the model's ethylene parameters" became "the ethylene parameters".
 
 ## H v5 (promoted to the final H on 12-12)
 
