@@ -20,3 +20,6 @@ AI-written (Claude). Rules: `protocol_reference_repair.json` + `protocol_referen
 - 2026-12-13 01:17: mains power confirmed (PowerOnline True, charging, 39%); student wrote "Plugged in" (relayed). B5 (GWA18-T10 + GWA18-T11) started with 8 workers despite ~10 other python workers from the tomato sessions: 8 jobs in one round beats 6 workers in two rounds; seeded chains, so the worker count changes wall time only.
 - 2026-12-13 03:56: B5 finished, exit 0 (chains 4,745-9,556 s wall under heavy CPU sharing). T10 adequate (spread 0.081), max gap 0.322 (k_diff), all overlap -> 2b rule NOT met. T11 adequate, max gap 0.080 -> met. Session ended ~03:15 before B5 was logged/committed; logged now (14:45) from the saved JSON (file time 03:56).
 - 2026-12-13 14:46: all 2b batches exist (B1-B5); reference_repair_combine.py 2b run -> repair_2b_all.json.
+- 2026-12-13 14:43: C1, C2, C3 launched together (12 jobs, 3 processes x 4 workers), as Amendment 2 allows for one long slot; seeds depend only on series id, so results equal one-by-one runs. Student awake (daytime session).
+- Correction: the '14:45'/'14:46' times in the two B5 entries above were typed by hand ahead of the clock; both happened at about 14:42-14:43.
+- 2026-12-13 16:45: the Claude session restarted; C1-C3 python processes kept running (checked by command line), not interrupted.
