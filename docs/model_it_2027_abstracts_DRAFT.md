@@ -85,30 +85,38 @@ batch's ripeness at harvest.
 
 ### H (final). Hass
 
-**Title:** A multi-decade stress test of a mechanistic avocado shelf-life model across temperature and cold storage
+H v6.1 (13 Dec), swapped in from the Hass session after its two critiques (main 4dedc21,
+`docs/hass_abstracts_v6_DRAFT.md`; audits `model/hass_eval_full/audit_H_v6_referee.md` and `audit_H_v6_factcheck.md`).
+The previous final H (v5) is in git history. Open caveats (not in the 300 words): with 0.01 uL/L store ethylene the
+model's cold-side ethylene loss disappears; the T* 90 % range widens to about -23 to 22 C if the switch Km and harvest
+maturity are also drawn. "Digital twin" appears only as motivation, plus one keyword; Defraeye (committee) defines a
+twin by its live sensor link, so the student may drop the keyword.
 
-**Keywords:** Persea americana, 'Hass', Arrhenius, Q10, ethylene, chilling, external validation
+**Title:** Where can a ripening model be trusted in the cold chain? An ethylene-loop threshold near 4 °C in a published 'Hass' avocado model
 
-**Preference:** Oral
+**Keywords:** Persea americana, linear stability, activation energy, cold storage, digital twin, model structure
+
+**Preference:** Oral (Day 3, Modelling for post-harvest management and quality)
 
 **Abstract:**
 
-Packers must know how temperature and storage shift ripening, yet models are rarely tested beyond calibration data. We
-asked how far a published ethylene-driven 'Hass' avocado (Persea americana) model with Arrhenius temperature rates
-extends beyond its 5 to 20 °C calibration, and whether its storage response can be improved. We tested it unchanged on
-independent experiments from 1964 to 2025, scoring each once under hash-locked rules. On the 1964 series the model was
-five times more accurate than ignoring temperature (log-ratio error in days to ripeness 0.077 against 0.387), with 45
-% lower error than the standard rule that rates double every 10 °C (Q10 = 2; 0.141). Across six temperatures from 9 to
-27 °C, 7 °C beyond calibration, its mean error stayed nearly four times lower than ignoring temperature (0.116 against
-0.451), although it won at only four of six (frozen verdict: fail); post hoc, it beat a fitted Arrhenius rule at five
-of six. After cold storage it failed: assuming no storage effect was more accurate on matched groups (0.100 against
-0.277; frozen verdict: adequate), and across a 13-source database it did no better (0.373 against 0.407), with errors
-backwards at 0 to 2 °C and too strong from 8 °C (post hoc). A one-parameter storage rule fitted on those 13 sources
-was scored once on two sealed data sets (five lots): it did not pass its hash-locked test; five lots from two sources,
-with one decisive coding choice, could not separate it from the frozen model or no storage effect. Post hoc, in all
-four lots of one blind data set every storage treatment ripened sooner than unstored fruit, while the model predicted
-slower ripening after 1 to 3 °C storage. Storage history, plausibly chilling-accelerated ripening, is the next target
-for mechanistic shelf-life prediction.
+Cold-chain digital twins reuse published ripening models outside their calibration, rarely mapping their validity.
+We tested an ethylene-driven 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C, unchanged on
+independent experiments from 1964 to 2025 under hash-locked rules, asking where and why it fails. Across
+ripening temperature it beat a temperature-blind forecast on two of four data sets (1964: mean absolute log error
+0.077 against 0.387) and lost on two, matching Q10 = 2 overall. After cold storage it lost to assuming
+no storage effect in two of four tests and was indistinguishable in two. Its errors reversed with storage
+temperature (post hoc; log ratio of days to ripeness, stored against least-stored, observed against predicted:
+-1.00 against +0.15 after 0 to 1 °C, three sources; -0.95 against -1.59 after 8 to 10 °C, four sources). Linear
+stability analysis of the published equations explains the model's reversal. The climacteric-switch rate rises with
+temperature faster than ethylene loss through the skin (activation energies 59 against 19 kJ mol-1), so the ethylene
+loop's gain falls on cooling and, at published values, crosses one at 3.9 °C, below the calibration range (90 %
+range -9 to 13 °C over five independently drawn loop parameters). In ethylene-free air, as scored, four weeks below
+2.7 °C cut the model's internal ethylene tenfold and above 5.0 °C raise it tenfold; real fruit stored at 0 to 12 °C
+ripened faster afterwards. To our knowledge this property of the model has not been reported. Refitting the loss
+activation energy or adding three declared storage terms did not reduce leave-one-source-out error in log days to
+ripeness (development; 0.627 against 0.635 for the original; empirical storage-age rules 0.41). Twins can use its
+temperature response within the calibration range, but not its post-storage shelf-life predictions.
 
 ### E (final). Hass hybrid machine learning
 
