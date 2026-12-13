@@ -1,0 +1,6 @@
+variant,addresses,extra_shared_params,source,declared,status_before_fit
+base,reference,0,Gwanpua v2 structure as fitted in step 3,2026-12-13 before any variant fit,reference
+ea_prior,finding 4 (temperature),1 (Ea_clim with prior log N(ln 55 kJ/mol 0.30^2)),temperature_priors.md (Ciptaningtyas 2022 colour timing; Dell 2011 spread),2026-12-13 before any variant fit,pre-declared
+lag,finding 2 (asymmetric decline),1 (k_lag),asymmetric_decline.md (active-ACO first-order state; Van de Poel 2012 ACO shutdown); existing extension already tried on 4-lab set (re-run on 6-lab),2026-12-13 before any variant fit,pre-declared (re-run)
+hill,finding 1 (slow rise / high pre-climacteric level),1 (n_hill in [1 8]),onset_switch_models.md (cooperative / Hill feedback; Sanders & de Wild 2003 cooperative kinetics),2026-12-13 before any variant fit,pre-declared
+hill_lag,findings 1 and 2,2 (n_hill k_lag),combination of the two,2026-12-13 before any variant fit,pre-declared
