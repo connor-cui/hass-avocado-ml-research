@@ -12,6 +12,21 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
+## 19:30 STATE (resume here)
+- Real fit: Ea 20.3 at bound, profile 20 (cut)-23.7, theta profile closed -> E2 (criterion 3). Diagnosis
+  `docs/momotaro_phase6_diagnosis.md`; fix plan `reports/Momotaro real fit misfit fixes.md`.
+- Within-lab LOTO (E1 reading): model 0.57/0.71/0.94 vs SITAR 0.69/0.95/0.31 (held out 15/20/25 C); E2 block running.
+- Identifiability map (noise-free, f0 0.24): width 12 at Ea 59; 37-47 once 15 C cannot take off (Ea 70-100);
+  prior pulls 2-10 low; intervals stay closed. "About 85" in the drafts -> cliff between 59 and 70 at this maturity.
+- Running: Phase 6 (old code; rerun afterwards to add e2_refit, fallback, per-series fits), criterion-4 recovery
+  (`evaluation/phase7_recovery.py 4`, resumable), offset sensitivity c=0.5/1.0, variants phi0/drop01, map Ea 45.
+- Paused: lag2 at 18/32 (`eval_time_re.py lag2 4` resumes).
+- Scorer: rewritten, two reviews, all fixes in (12 tests pass). Before scoring: Phase 6 rerun -> e1e2_decision.json
+  (E2, model_key by D1-D3) -> `score_external.py --write-hashes` -> `--dry-run-dev` -> commit/push -> `--score` once,
+  only after criterion 4 finishes (section 10).
+- Autosave loop commits result files every 20 min; stop it by creating
+  `Codex_Editing_downloads/momotaro/autosave.stop`.
+
 ## 17:00 PRIMARY FIT RESULT (resume here; details `docs/momotaro_phase6_diagnosis.md`)
 - Ea_clim mode 20.3 kJ/mol = lower bound; sigma 0.64; Laplace SD n/a -> **E2 by criterion 3** (decision file to be
   written once the runner finishes criteria 1-3; profiles, E2 refit, fallback and per-series-f0 steps follow).
