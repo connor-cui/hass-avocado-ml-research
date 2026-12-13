@@ -94,11 +94,16 @@ def stage_group(train, sid_stage):
     return name, grp, w / w.sum()
 
 
-def group_gap(train, gaps, grp, w, temp, v2=False):
-    """Pooled cold-start gap. Primary: lab-weighted mean over the group. V2 (protocol section 10): lab-weighted
+def group_gap(train, gaps, grp, w, temp, v2=False, stat="wmean"):
+    """Pooled cold-start gap. Primary: lab-weighted mean over the group ("median" = plain median as in the parent's
+    cold forecast, "wmedian" = lab-weighted median; both are sensitivities only). V2 (protocol section 10): lab-weighted
     least-squares line of the gap on (storage temperature - 22 C) over the group, evaluated at temp; the slope is
     set to 0 when the group's temperatures do not vary."""
     g = np.array([gaps[i] for i in grp])
+    if stat == "median":
+        return float(np.median(g))
+    if stat == "wmedian":
+        return _wmedian(g, w)
     if not v2:
         return float(np.sum(w * g))
     x = np.array([train[i]["temp"] for i in grp]) - 22.0
@@ -328,7 +333,7 @@ def run_fold(held, series, opts, starts, workers):
     for ser in test:
         gname, grp, w = stage_group(train, ser["stage"])
         for T in temps_for(ser, grid):
-            gap = group_gap(train, gaps, grp, w, T, v2=opts.get("v2", False))
+            gap = group_gap(train, gaps, grp, w, T, v2=opts.get("v2", False), stat=opts.get("gap_stat", "wmean"))
             r = {"held": held, "series": ser["id"], "T": float(T), "temp_stated": ser["temp_stated"],
                  "weight": ser["weight"], "labels": ser["labels"], "n": len(ser["t"]), "stage_group": gname,
                  "pooled_gap": gap}
@@ -420,13 +425,18 @@ def main():
     ap.add_argument("--v2", action="store_true", help="variant V2: stage-group gap + linear temperature covariate")
     ap.add_argument("--seed-from", default=None, help="base LOLO tag: add its fold optimum as one extra start")
     ap.add_argument("--reuse-fit", action="store_true", help="reuse the --seed-from fold fits unchanged")
+    ap.add_argument("--gap-stat", default="wmean", choices=["wmean", "median", "wmedian"],
+                    help="cold-start gap pooling (wmean = primary; others are sensitivities)")
+    ap.add_argument("--unres-scale", type=float, default=1.0, help="scale on units-unresolved series (sensitivity)")
     ap.add_argument("--tag", required=True)
     a = ap.parse_args()
     opts = {"kdiff25": a.kdiff25, "free_kdiff": a.free_kdiff, "parent": a.parent, "lab_sd": a.lab_sd,
             "likelihood": a.likelihood, "fixed_parent": a.fixed_parent, "q10": a.q10, "sitar_df": a.sitar_df,
             "grid": a.grid, "no_rerun": a.no_rerun, "set": a.set, "sd_mult": a.sd_mult,
-            "offset_rule": a.offset_rule, "v2": a.v2, "seed_from": a.seed_from, "reuse_fit": a.reuse_fit}
-    series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule)
+            "offset_rule": a.offset_rule, "v2": a.v2, "seed_from": a.seed_from, "reuse_fit": a.reuse_fit,
+            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale}
+    series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule,
+                           unres_scale=a.unres_scale)
     folds = a.folds.split(",") if a.folds else sets_mt.folds()
     OUT.mkdir(parents=True, exist_ok=True)
     for held in folds:

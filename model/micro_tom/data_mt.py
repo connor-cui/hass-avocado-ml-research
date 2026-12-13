@@ -84,11 +84,12 @@ def digitisation_sd(t, y, tol, double=False, time_sd=0.0):
     return sd
 
 
-def load_series(ids, temp_override=None, sd_dig_mult=1.0, offset_rule="primary"):
+def load_series(ids, temp_override=None, sd_dig_mult=1.0, offset_rule="primary", unres_scale=1.0):
     """Return a list of series dicts for the fit code.
 
     temp_override: {series_id: temperature} used by the temperature-grid rule for unstated temperatures.
     offset_rule: 'primary' (0.1 for fresh weight, else 1 % of max) or 'one_percent' (1 % rule for every series).
+    unres_scale: multiplies the printed values of units-unresolved series (scale sensitivity only; 1 = primary).
     """
     ids = list(ids)
     guard(ids)
@@ -107,6 +108,8 @@ def load_series(ids, temp_override=None, sd_dig_mult=1.0, offset_rule="primary")
             raise ValueError(f"{sid} has no rows in {INTEGRATED.name}")
         t, y = g["t"].to_numpy(float), g["y"].to_numpy(float)
         tol = pd.to_numeric(g["tol"], errors="coerce").fillna(0.0).to_numpy(float)
+        if r["basis"] == "unresolved" and unres_scale != 1.0:
+            y, tol = y * unres_scale, tol * unres_scale
         if temp_override and sid in temp_override:
             temp = float(temp_override[sid])
         elif r["temp_C"]:
