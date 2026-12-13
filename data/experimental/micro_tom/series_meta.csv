@@ -2,8 +2,8 @@ series_id,cluster,cluster_strict,role,class,start_stage,temp_C,basis,labels,doub
 C020,P04,S02,scored,primary,MG,26,unresolved,mock;units-unresolved,1,,inventory v4 (metadata-only); axis label umol g-1 h-1 and no FW/DW statement (both passes) -> units-unresolved; 6 h marker hidden -> doubled floor
 C111,P04,S02,scored,primary-unstated,MG,,fresh,mock;T-unstated,1,,inventory v4; line vertices only (no markers) -> doubled floor; water spray on plants before harvest
 C106a,P09,S05,scored,primary,MG,20,fresh,,1,,inventory v4; day-0 marker hidden -> doubled floor
-C064a,P05,S02,scored,primary,MG,22,fresh,mock,0,,inventory v4 (basis to confirm from digitisation)
-C064b,P05,S02,scored,primary,MG,22,fresh,mock,0,,inventory v4 (basis to confirm from digitisation)
+C064a,P05,S02,scored,primary,MG,22,unresolved,mock;units-unresolved,1,,"inventory v4; units rule v2 (deviations 12-13): printed axis unit nL kg-1 h-1 recorded with a unit doubt by both digitisers, Methods/caption give no unit -> units-unresolved, printed axis numbers used, c = 1 % of max; line-only figure -> doubled floor"
+C064b,P05,S02,scored,primary,MG,22,unresolved,mock;units-unresolved,0,,"inventory v4; units rule v2 (deviations 12-13): printed axis unit nL kg-1 h-1 recorded with a unit doubt by both digitisers, Methods/caption give no unit -> units-unresolved, printed axis numbers used, c = 1 % of max; markers visible"
 C018a,P04,S02,scored,primary-unstated,MG,,fresh,T-unstated,0,,inventory v4 (basis to confirm from digitisation)
 C117,P04,S02,scored,primary-unstated,MG,,fresh,mock;T-unstated,0,,inventory v4; 33 DPA early MG (basis to confirm)
 C138,P04,S02,fit,breaker-or-IG,IG,22,fresh,mock;sparse,0,,inventory v4; 32 DPA immature green -> fit only (protocol section 3)
