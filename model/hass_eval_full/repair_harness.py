@@ -10,6 +10,8 @@ never reaches it within 120 d counts as 120 d. Secondary: climacteric-peak rows 
 Per candidate: in-sample best grid point; leave-one-source-out (LOSO) error with the grid point chosen on the other
 sources; nested LOSO over the whole declared set (inner LOSO picks candidate and grid point, outer source scores it).
 Baselines on the same contrasts: BLIND (no storage effect), E-AGE-LOSO and FIT-LOSO (columns of rows.csv).
+Numerics: gas absolute tolerance 1e-22 (frozen 2e-11) and gas floored at 0 in the right-hand side, for every
+candidate including M0, because cold storage drives gas below the frozen tolerance.
 Uncertainty: per-source paired differences, win count, exact sign-flip permutation test (primary; 2^13
 flips), sign test, and a source-clustered bootstrap (reported but anti-conservative with 13 sources).
   python repair_harness.py [--workers N] -> results/repair_harness.json
@@ -40,11 +42,21 @@ import explore_fixes as X  # noqa: E402
 M = X.M
 DECL = HERE / "repair_candidates_DECLARED.json"
 NEVER = 120.0
+ATOL = np.array(M.STATE_ATOL, float); ATOL[0] = 1e-22          # gas can fall far below the frozen 2e-11 in cold storage
+
+
+def rhs(z, r):
+    z = list(z); z[0] = max(z[0], 0.0)
+    return list(M.rhs(z, 0.0, X.CP[0], r))
 
 
 def rates(TC, E=X.CE, p=X.CP, mult=(1.0, 1.0, 1.0, 1.0)):
     inv = 1 / M.REFERENCE_K - 1 / (TC + 273.15)
     return tuple(m * k * math.exp(e * inv / M.GAS_CONSTANT) for m, k, e in zip(mult, p[1:], E))
+
+
+def cand_tb(theta):
+    return theta["_Tb"]
 
 
 def chill_dose(sT, sd, form, theta):
@@ -54,7 +66,7 @@ def chill_dose(sT, sd, form, theta):
     if form == "days":
         return sd
     if form == "chill_days":                     # degree-days below a base temperature, in days-at-10-degrees units
-        return sd * max(theta["Tb"] - sT, 0.0) / 10.0
+        return sd * max(theta.get("Tb", cand_tb(theta)) - sT, 0.0) / 10.0
     if form == "q10_days":                       # storage days in ripening-temperature-equivalent units (Q10 = 2)
         return sd * 2.0 ** ((sT - 20.0) / 10.0)
     raise ValueError(form)
@@ -68,20 +80,28 @@ def simulate(cond, cand, theta):
     E = tuple(E)
     T0 = rT if sT is None else sT
     y = list(M.initial_state(rates(T0, E)[0]))
-    if sT is not None and sd > 0 and not cand.get("clamp_storage"):
-        r1 = rates(sT, E)
-        sol = solve_ivp(lambda t, z: M.rhs(z, 0.0, X.CP[0], r1), (0, sd), y, method="LSODA", rtol=M.RTOL,
-                        atol=M.STATE_ATOL, max_step=0.5)
+    if sT is not None and sd > 0:
+        m = theta.get("m", 1.0)
+        r1 = rates(sT, E, mult=(1.0, m, 1.0, 1.0))           # storage-only damping of the climacteric-switch rate
+        a = theta.get("a", 0.0)
+        q = cand.get("prime_q10", 1.0) ** ((sT - 10.0) / 10.0)
+        clamp = bool(cand.get("clamp_storage"))
+        def f(t, z):
+            d = rhs(z, r1)
+            if clamp:                                          # storage holds the ethylene loop at its initial state
+                d[0] = d[1] = 0.0
+            pr = a * q * z[3]                                  # ethylene-independent softening-enzyme priming
+            d[2] += pr; d[3] -= pr
+            return d
+        sol = solve_ivp(f, (0, sd), y, method="LSODA", rtol=M.RTOL, atol=ATOL, max_step=0.5)
         y = list(sol.y[:, -1])
-    if cand.get("clamp_storage") and sT is not None:
-        y = list(M.initial_state(rates(rT, E)[0]))
     mult = (1.0, 1.0, 1.0, 1.0)
     if "c" in theta:
-        f = math.exp(theta["c"] * chill_dose(sT, sd, cand["dose"], theta) / 30.0)
+        f = math.exp(theta["c"] * chill_dose(sT, sd, cand["dose"], {**theta, "_Tb": cand.get("Tb", 5.0)}) / 30.0)
         mult = (1.0, f, f, f)                     # ripening-switch and both enzyme activation rates after transfer
     r2 = rates(rT, E, mult=mult)
-    sol = solve_ivp(lambda t, z: M.rhs(z, 0.0, X.CP[0], r2), (0, X.DAYS[-1]), y, method="LSODA", t_eval=X.DAYS,
-                    rtol=M.RTOL, atol=M.STATE_ATOL, max_step=0.5)
+    sol = solve_ivp(lambda t, z: rhs(z, r2), (0, X.DAYS[-1]), y, method="LSODA", t_eval=X.DAYS,
+                    rtol=M.RTOL, atol=ATOL, max_step=0.5)
     st = sol.y
     firm = float(X.DAYS[np.argmax(st[4] <= 15)]) if st[4][-1] <= 15 else NEVER
     if st[4][0] <= 15:
@@ -194,13 +214,13 @@ def main():
                     k = min(keys, key=lambda kk: swm((n, kk), o2))
                     tot.append(np.mean(err[(n, k)][s2]))
                 return float(np.mean(tot))
-            pick = min(cands, key=inner)
+            pick = min(decl["nested_set"], key=inner)
             keys = list(sims[pick]); k = min(keys, key=lambda kk: swm((pick, kk), others))
             nested[s] = dict(candidate=pick, theta=k, mae=float(np.mean(err[(pick, k)][s])))
         nested_mae = float(np.mean([v["mae"] for v in nested.values()]))
         comp = {}
         allm = {**{n: loso_src[n] for n in cands}, "NESTED": {s: v["mae"] for s, v in nested.items()}, **base}
-        for n in list(cands) + ["NESTED"]:
+        for n in list(cands) + ["NESTED"]:  # primary comparison: NESTED vs M0; hardest baseline: FIT-LOSO
             a = [allm[n][s] for s in srcs]
             comp[n] = {}
             for bn in ("M0", "BLIND", "E-AGE-LOSO", "FIT-LOSO"):

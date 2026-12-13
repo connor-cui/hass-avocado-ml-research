@@ -1,0 +1,106 @@
+{
+ "label": "Declared before any harness run (13 Dec 2026, AI-written, Claude). DEVELOPMENT evidence only: all 136 rows were already scored and the candidate set was chosen after seeing the storage errors (post hoc candidate set). Not a test.",
+ "sources_for_design": [
+  "reports/Hass abstract novelty and repairs.md",
+  "research_notes/Hass abstract novelty and repairs/storage_memory_structures.md"
+ ],
+ "scoring": "repair_harness.py: within-block log-days contrasts, firmness < 15 N primary (120 d cap, 0.5 d floor); peak-matched secondary; LOSO per candidate; nested LOSO over nested_set.",
+ "primary_comparison": "NESTED (whole procedure: pick among nested_set and its grid by inner LOSO) vs M0, per-source paired differences, exact sign-flip test. Hardest baseline reported: FIT-LOSO. Also BLIND and E-AGE-LOSO.",
+ "decision_rule": "Call a repair 'better than the frozen mechanism on development data' only if NESTED source-weighted MAE < M0 with sign-flip p < 0.05 and at least 9 of 13 sources improved. Matching FIT-LOSO/E-AGE-LOSO within 0.03 is reported as 'matches the empirical rules'. Anything else is reported as no gain.",
+ "fixed_shape_constants": {
+  "prime_q10": "1.3 (near-flat; Campos-Vargas 2020 / Ochoa-Ascencio 2009 describe ongoing activation in 5 C air storage; no Hass Q10 found)",
+  "Tb": "5 C chilling base (Tijskens-type chilling dose; commercial holding 4-6 C per Gwanpua 2018)"
+ },
+ "nested_set": [
+  "A",
+  "A+K",
+  "A+C"
+ ],
+ "candidates": {
+  "M0": {
+   "desc": "frozen structure (reference; numerics: gas atol 1e-22, gas floored at 0)"
+  },
+  "A": {
+   "desc": "storage-only, gas-independent priming of the softening-enzyme pool: dEsoft += a*q10^((T-10)/10)*Esoft_precursor",
+   "prime_q10": 1.3,
+   "grid": {
+    "a": [
+     0.0,
+     0.0005,
+     0.001,
+     0.002,
+     0.003,
+     0.005,
+     0.008,
+     0.012
+    ]
+   }
+  },
+  "A+K": {
+   "desc": "A plus storage-only damping of the climacteric-switch rate k_clim by factor m (targets the >=8 C runaway)",
+   "prime_q10": 1.3,
+   "grid": {
+    "a": [
+     0.0,
+     0.0005,
+     0.001,
+     0.002,
+     0.003,
+     0.005,
+     0.008,
+     0.012
+    ],
+    "m": [
+     1.0,
+     0.7,
+     0.5,
+     0.3,
+     0.1
+    ]
+   }
+  },
+  "A+C": {
+   "desc": "A plus a signed chilling dose acting on post-storage k_clim and both enzyme rates: factor exp(c*dose/30), dose = storage days*max(5-T,0)/10",
+   "prime_q10": 1.3,
+   "dose": "chill_days",
+   "Tb": 5.0,
+   "grid": {
+    "a": [
+     0.0,
+     0.0005,
+     0.001,
+     0.002,
+     0.003,
+     0.005,
+     0.008,
+     0.012
+    ],
+    "c": [
+     -1.0,
+     -0.5,
+     -0.25,
+     0.0,
+     0.25,
+     0.5,
+     1.0,
+     2.0
+    ]
+   }
+  },
+  "CTRL-EA": {
+   "desc": "threshold-relocation control (tuning within the frozen structure): refit Ea_diff only; reported separately, not in nested_set",
+   "grid": {
+    "Ea_diff": [
+     10000.0,
+     19000.0,
+     25000.0,
+     30000.0,
+     35000.0,
+     40000.0,
+     50000.0,
+     59000.0
+    ]
+   }
+  }
+ }
+}
