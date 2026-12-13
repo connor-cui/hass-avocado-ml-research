@@ -19,6 +19,13 @@ Spec.f0_re_sd = s_f, each series i whose f0 group is shared with other series ge
 group's logit f0 (a fruit lot that starts more or less ripe). Series that already have their own f0 get no mf
 entry. For this autonomous ODE a different start on the same trajectory is equivalent to a time shift, so this term
 also stands in for a lag (reports/Momotaro random effect fixes.md). Use only as a labelled sensitivity.
+
+Per-series lag random effect (added 2026-12-13; NOT part of the frozen primary analysis, off by default): with
+Spec.shift_re_sd = delta (days), each series i gets sh_i ~ N(0, delta^2) and is predicted at clock time
+max(t * exp(lt_i) + sh_i, 0): a lot that is sh_i days ahead (sh_i > 0) starts where the reference lot is on day
+sh_i; a lot that is behind (sh_i < 0) is held at the start state for |sh_i| days. Unlike the maturity offset this
+moves the whole state vector along the trajectory. Motivation: diagnostic sweep W2 (evaluation report 8b). Use
+only as a labelled sensitivity.
 """
 from __future__ import annotations
 
@@ -41,6 +48,8 @@ SIGMA_BOUNDS = (np.log(0.01), np.log(3.0))
 PENALTY = 1e10
 LT_BOUNDS = (-1.5, 1.5)          # log time-scale: clocks between 0.22x and 4.5x
 MF_BOUNDS = (-3.0, 3.0)          # logit-f0 maturity offset
+SH_BOUNDS = (-6.0, 6.0)          # lag in days
+RE_PREFIXES = ("lt:", "mf:", "sh:")
 
 
 @dataclass
@@ -56,6 +65,12 @@ class Spec:
     fixed: dict = field(default_factory=dict)   # name -> value (profiles)
     time_re_sd: float | None = None        # tau of the per-series log time-scale random effect; None = frozen model
     f0_re_sd: float | None = None          # SD of the per-series logit-f0 (maturity) random effect; None = frozen model
+    shift_re_sd: float | None = None       # SD (days) of the per-series lag random effect; None = frozen model
+
+
+def re_sd(spec, name):
+    """Prior SD of a random-effect entry (lt:, mf: or sh:)."""
+    return {"lt:": spec.time_re_sd, "mf:": spec.f0_re_sd, "sh:": spec.shift_re_sd}[name[:3]]
 
 
 def f0_key(s, spec):
@@ -80,7 +95,7 @@ def logit_f0(p, s, spec):
 
 
 def layout(series, spec):
-    for nm, v in (("time_re_sd", spec.time_re_sd), ("f0_re_sd", spec.f0_re_sd)):
+    for nm, v in (("time_re_sd", spec.time_re_sd), ("f0_re_sd", spec.f0_re_sd), ("shift_re_sd", spec.shift_re_sd)):
         if v is not None and not v > 0:
             raise ValueError(f"{nm} must be positive or None, got {v}")
     names = ["log_theta", "log_kclim", "ea"]
@@ -89,6 +104,8 @@ def layout(series, spec):
     if spec.time_re_sd is not None:
         names += [f"lt:{s['id']}" for s in series]
     names += [f"mf:{i}" for i in mf_ids(series, spec)]
+    if spec.shift_re_sd is not None:
+        names += [f"sh:{s['id']}" for s in series]
     names += ["log_sigma"]
     fixed = dict(spec.fixed)
     if spec.ea_fixed is not None:
@@ -114,6 +131,8 @@ def bounds_for(name):
         return LT_BOUNDS
     if name.startswith("mf:"):
         return MF_BOUNDS
+    if name.startswith("sh:"):
+        return SH_BOUNDS
     if name == "log_sigma":
         return SIGMA_BOUNDS
     raise KeyError(name)
@@ -127,9 +146,11 @@ def unpack(x, series, spec):
 
 
 def warped_t(p, s):
-    """Observation times on the series' own clock (t * exp(lt)); unchanged when the series has no lt entry."""
-    lt = p.get(f"lt:{s['id']}", 0.0)
-    return s["t"] if lt == 0.0 else s["t"] * np.exp(lt)
+    """Observation times on the series' own clock, max(t * exp(lt) + sh, 0); unchanged when the series has no lt
+    or sh entry."""
+    lt = p.get(f"lt:{s['id']}", 0.0); sh = p.get(f"sh:{s['id']}", 0.0)
+    t = s["t"] if lt == 0.0 else s["t"] * np.exp(lt)
+    return t if sh == 0.0 else np.clip(t + sh, 0.0, None)
 
 
 def predict_series(p, s, spec):
@@ -200,6 +221,8 @@ def prior_nll(p, spec):
             out += 0.5 * (v / spec.time_re_sd) ** 2
         elif k.startswith("mf:") and spec.f0_re_sd is not None:
             out += 0.5 * (v / spec.f0_re_sd) ** 2
+        elif k.startswith("sh:") and spec.shift_re_sd is not None:
+            out += 0.5 * (v / spec.shift_re_sd) ** 2
     return float(out)
 
 
@@ -223,12 +246,11 @@ def start_points(series, spec, n_starts=N_STARTS, seed=SEED, centre=None):
             x0.append(base[n])
         elif n.startswith("f0:"):
             x0.append(float(logit(0.24)) if centre is None or n not in centre else centre[n])
-        elif n.startswith("ls:") or n.startswith("lt:") or n.startswith("mf:"):
+        elif n.startswith("ls:") or n.startswith(RE_PREFIXES):
             x0.append(0.0 if centre is None or n not in centre else centre[n])
     x0 = np.array(x0, float)
     rng = np.random.default_rng(seed)
-    sds = np.array([15.0 if n == "ea" else (spec.time_re_sd if n.startswith("lt:") else
-                    (spec.f0_re_sd if n.startswith("mf:") else 0.5)) for n in free])
+    sds = np.array([15.0 if n == "ea" else (re_sd(spec, n) if n.startswith(RE_PREFIXES) else 0.5) for n in free])
     bnds = np.array([bounds_for(n) for n in free])
     pts = [np.clip(x0, bnds[:, 0], bnds[:, 1])]
     for _ in range(n_starts - 1):
@@ -251,6 +273,8 @@ def prior_resid(p, spec):
         out += [v / spec.time_re_sd for k, v in p.items() if k.startswith("lt:") and k not in spec.fixed]
     if spec.f0_re_sd is not None:
         out += [v / spec.f0_re_sd for k, v in p.items() if k.startswith("mf:") and k not in spec.fixed]
+    if spec.shift_re_sd is not None:
+        out += [v / spec.shift_re_sd for k, v in p.items() if k.startswith("sh:") and k not in spec.fixed]
     return np.array(out)
 
 
@@ -413,8 +437,8 @@ def laplace_sd(res, series, spec, name="ea", k=0.05):
 
 
 def re_names(p, s):
-    """Random-effect entries of series s present in parameter dict p (lt then mf)."""
-    return [k for k in (f"lt:{s['id']}", f"mf:{s['id']}") if k in p]
+    """Random-effect entries of series s present in parameter dict p (lt, mf, then sh)."""
+    return [k for k in (f"lt:{s['id']}", f"mf:{s['id']}", f"sh:{s['id']}") if k in p]
 
 
 def re_logdet(p, series, spec, h=1e-3):
@@ -445,7 +469,7 @@ def re_logdet(p, series, spec, h=1e-3):
         J = np.array(J)
         H = (J * (w / sd2)) @ J.T
         for k, n in enumerate(names):
-            H[k, k] += 1.0 / (spec.time_re_sd if n.startswith("lt:") else spec.f0_re_sd) ** 2
+            H[k, k] += 1.0 / re_sd(spec, n) ** 2
         sign, ld = np.linalg.slogdet(H)
         if sign <= 0 or not np.isfinite(ld):
             raise RuntimeError("random-effect Hessian block not positive definite")
