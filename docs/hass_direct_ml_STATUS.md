@@ -242,3 +242,8 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
   push Amendment 2 (batch schedule B2-B5 then C1-C3, C batches need ~3 h long-session slots), then run B2 onward.
   RESUME HERE: read `model/hass_direct_ml/results_reference_repair/batch_log.md`; run the first batch with no
   `repair_<batch>.json` via `reference_repair_batch.py` (commands in Amendment 2); rerun from scratch if interrupted.
+- 13 Dec (01:00): Amendment 2 (a365963) batch schedule in progress. Done and pushed: B1 (dfbc726), B2 (60529da),
+  B3 (d3d1796), B4 (this commit). B5 (T10 + T11) not started: PC on battery. RESUME HERE on mains power:
+  `cd model/hass_direct_ml` then `REPAIR_WORKERS=8 ../../.venv_dl/Scripts/python.exe -u reference_repair_batch.py 2b B5 GWA18-T10 GWA18-T11`
+  (log the start in `results_reference_repair/batch_log.md`). After B5: `reference_repair_combine.py 2b`, then C1-C3
+  (`reference_repair_batch.py 2c C1 SER-b4e9b067f4b1`, C2 SER-4d6a62b732af, C3 SER-e3ba0b7cae88; ~3 h each, PC awake).
