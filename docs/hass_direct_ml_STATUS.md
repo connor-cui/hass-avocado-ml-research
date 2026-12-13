@@ -254,3 +254,20 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
   are flat 1-12 C. (3) Deep research running: `research_notes/Hass storage ethylene threshold fixes/` (4 notes).
   (4) Exploratory fix variants on dev data (`explore_fixes.py`): System-1 basal ethylene, lot speed scaling.
   RESUME HERE: read model/hass_eval_full/DIAGNOSIS.md, then the research notes, then explore_fixes.json.
+
+## 13 Dec 2026 (daytime): abstract strengthening (AI-written, Claude)
+
+**RESUME HERE (13 Dec, 15:20).**
+- **Reference repair 2b:** done; pooled result is in `model/hass_direct_ml/README.md` (e6c11c7). 8 of 10 barrels are median-adequate, and 5 of those 8 meet the 2b rule; the misses are T01, T06 and T10, all on k_diff. The 2c batches C1-C3 started together at 14:43 (logs `repair_C*.log`). When they finish, run `reference_repair_combine.py 2c`.
+- **End goal and deficits:** `docs/hass_abstract_end_goal.md`.
+- **Deep research:** `reports/Hass abstract novelty and repairs.md`, with notes in `research_notes/Hass abstract novelty and repairs/`. Findings:
+  - The T* threshold appears unpublished, but it is a property of the model, not of the fruit.
+  - The 59 kJ/mol is the activation energy of k_clim.
+  - Model-IT frame: a validity domain.
+- **Threshold rigour:** `model/hass_eval_full/threshold_rigour.py` and `threshold_practical.py`, written up in DIAGNOSIS sections 10-11.
+- **Declared repairs:** `model/hass_eval_full/repair_candidates_DECLARED.json` (d397a1b, committed before any run). The harness `repair_harness.py` is running and writes `results/repair_harness.log`. History matching (`history_match.py`, n = 2048) is running and writes `results/history_match.log`.
+- **Drafts:** `docs/hass_abstracts_v6_DRAFT.md` holds H v6 (repair sentence still pending) and the changes for E v6.
+- **Next:**
+  - Fill the pending sentence from the harness and history-matching results.
+  - Two independent critiques.
+  - Hand v6 to the abstract session (local_66cb54f5).
