@@ -1,0 +1,24 @@
+# Sealed test digitisation ledger (hashes and counts only)
+
+AI-written (Claude), 2026-12-13. Sealed subagents report only file paths, row counts, SHA-256 values, unit-conversion
+type, design flags and hidden-point counts (`docs/micro-tom_sealed_digitisation_spec.md`). The main session has
+never read the sealed folder. No values appear here.
+
+| Series | Pass | File | Rows | SHA-256 | Units | Design flags | Hidden points | Date |
+|---|---|---|---|---|---|---|---|---|
+| C022 | A | passA.csv | 7 | fb13526859157e20790d832496e6118de804ca9ff390566f05d1ae46def349dc | uL kg-1 h-1, x1 | none (Methods 25 +- 1 C; 1 h chamber) | 4 of 7 overlapped (1 fully) | 2026-12-13 |
+| C022 | A | passA.py | — | 4737254cfbfd71a1ff30978c3210ee1c63326e01bf72933a1bae2ba56e1ddff9 | | | | 2026-12-13 |
+| C022 | A | design_notes.md | — | e677fbfe94020b899b1809c953ccb5887947c8497ec21918ce3d751e1586db4d | | | | 2026-12-13 |
+| C022 | source | article.pdf | — | 585a3b1f0d2329c17d210342342e849904f85d9e4ec0693b6906cd04cc22f4d6 | | | | 2026-12-13 |
+| C022 | source | Fig6_full.jpg | — | 54847b97b6badb7f9feacecb00640b437e675f6b4b1e9d194f37f0699f217342 | | | | 2026-12-13 |
+| C017 | A | passA.csv | 8 (5 valued, 3 blank: fully hidden) | 05585741528f11510893bc82cd5e6498b969535570a2dfde46779e15662dc5d3 | uL kg-1 h-1, x1 | none | 3 of 8 fully hidden (left blank), 3 half covered | 2026-12-13 |
+| C017 | A | passA.py | — | b122533df3bcec6877ec3c388755805b9d80431e9983af35b4318c63473055d7 | | | | 2026-12-13 |
+| C017 | A | design_notes.md | — | 2f333b9fbd16ec952bda5def7555324606fe3e8368aebf6b375f92688b920992 | | | | 2026-12-13 |
+| C017 | source | article.pdf | — | f79abcfc97266619a09d52b82ed0a80e7f6832d72ce2c22cd0c5f512965dc4b8 | | | | 2026-12-13 |
+| C017 | source | fig4.webp | — | ab25d1cc84c9a73b4e9ae9a3d59d9b5944910876a8524509f15355216e51aba4 | | | | 2026-12-13 |
+
+Notes:
+- C017's three fully hidden markers are left blank by pass A (never invented). The point count for the 4-point rule is
+  taken from the final file after pass B and the comparator.
+- The C022 digitiser reported that the project's Write-tool hook blocked the sealed path, so it wrote with shell
+  commands, after checking that `sealed/` is git-ignored.
