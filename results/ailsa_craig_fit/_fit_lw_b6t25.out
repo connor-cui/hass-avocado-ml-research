@@ -1,0 +1,29 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{
+ "shared": {
+  "Vmax": 0.1131946326606529,
+  "kclim_ref": 0.16606867556979188,
+  "Km_clim": 0.00041097070403365096,
+  "kdiff_ref": 9.951453295824564,
+  "Ea_clim": 59000.0
+ },
+ "lab_scale": {
+  "BTI": 1.158,
+  "CAN09": 1.5249,
+  "GAM20": 0.8847,
+  "HZAU": 0.645,
+  "MA16": 0.7347,
+  "SAL07": 1.3508
+ },
+ "sigma": 0.499667987479245,
+ "cost": 4.939117443734382,
+ "starts_reaching_best": 50,
+ "minutes": 35.4
+}
