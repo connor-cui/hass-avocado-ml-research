@@ -497,6 +497,23 @@ the mean error over its standard error across replicates.
 
 Research on these four points (W1-W4): `reports/Momotaro bias lag and threshold fixes.md` (running 12-13).
 
+### 8c. Why the new-lot 15 C peak is unstable (W4; `evaluation/eval_newlot.py`, `results/evaluation/newlot_peak.json`)
+Synthetic only; model solves at the prior centre (f0 0.24), no fitting. "No peak" means no interior maximum within
+120 days (a lot so ripe that it peaks on day 0 also counts, which is rare at these spreads).
+
+- At Ea 59 the prior-centre lot sits just above the 15 C take-off threshold: its 15 C peak is on day 20.8, a lot
+  0.25 logit units riper peaks on day 11.6, and one 0.25 units less ripe never takes off. At 20 and 25 C the same
+  change moves the peak by about a day.
+- With between-lot maturity spread SD 0.3 (logit f0), a new lot at 15 C has a 42 % chance of no peak within 120 days;
+  lots that do peak have median day 13.6 (90 % range 6.4-27.0). At SD 0.5: 51 % no peak, median 10.2. At 20 C the
+  no-peak chance is 4 % (SD 0.3) and at 25 C under 1 %.
+- At Ea 35 the 15 C threshold is far away (2 % no peak, median 5.9 days); at Ea 90 no 15 C lot peaks at all.
+
+So W4 is not an estimation failure: near the threshold a point forecast of the 15 C peak day is not meaningful. The
+honest output for a new lot is a mixed one (chance of take-off within the horizon, then the peak-day distribution
+among lots that take off), which is what the population-prediction literature recommends (research note
+`new_lot_prediction.md`). This also explains why the 5f and 8b 15 C peak errors were large in every model.
+
 ## 9. Refinements: done, running, planned
 
 | Item | Status | Protocol status |
