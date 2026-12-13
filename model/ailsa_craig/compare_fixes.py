@@ -26,7 +26,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "ailsa_craig_fixes"
-ORDER = ["base", "lag", "cap", "ea_prior", "hill", "hill_lag"]
+ORDER = ["base", "lag", "cap", "ea_prior", "hill", "hill_lag",
+         "lag_seeded", "cap_seeded", "hill_seeded", "hill_lag_seeded"]
 # "official_": cold start by the evaluate_ac v2 gap rule (fixes_cold_official.py; primary, matches plan rule a);
 # "": the simpler stage-pooled cold start of fixes_lolo.py (secondary).
 PREFIX = sys.argv[1] if len(sys.argv) > 1 else "official_"
@@ -79,6 +80,8 @@ def main():
                      "conformal_half_width": round(cf["half_width_log"].mean(), 2),
                      "rise_rmse": round(s["rise_log_rmse"], 3), "low_bias": round(s["low_signal_bias"], 3),
                      "median_dw": round(s["median_dw"], 2),
+                     "train_cost_minus_base": round(float(np.mean([f["cost"] for f in s["folds"]])
+                                                          - np.mean([f["cost"] for f in summ["base"]["folds"]])), 3),
                      "passes_a_b_c_d": "" if v == "base" else "".join(k for k, ok in crit.items() if ok) or "none",
                      "shared_fold_median": json.dumps({k: float(np.median([f["shared"][k] for f in s["folds"]]))
                                                        for k in s["folds"][0]["shared"]

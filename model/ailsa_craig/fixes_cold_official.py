@@ -83,7 +83,7 @@ def run(variant):
         train = [s for s in series if s["lab"] != held]
         test = [s for s in series if s["lab"] == held]
         ref, ok = reference(sh, temps)
-        if variant in ("base", "lag", "ea_prior"):
+        if variant.replace("_seeded", "") in ("base", "lag", "ea_prior"):
             for t in temps:
                 tk = t + 273.15
                 kd = arrhenius(sh["kdiff_ref"], EA_DIFF, tk)
@@ -95,7 +95,7 @@ def run(variant):
         groups = E.gap_groups(train, gaps)
         log_s = np.log(np.array(list(fold["lab_scale"].values())))
         sd_mix = float(np.sqrt(fold["sigma"] ** 2 + np.mean(log_s ** 2)))
-        prob = X.VProblem(train, variant)
+        prob = X.VProblem(train, variant.replace("_seeded", ""))
         for ser in test:
             gv, gw = E.pick_group(groups, ser["id"])
             z = np.log(ser["y"] + C)
@@ -124,6 +124,7 @@ def run(variant):
 
 
 if __name__ == "__main__":
-    vs = sys.argv[1:] or [v for v in X.VARIANTS if (OUT / f"summary_{v}.json").exists()]
+    vs = sys.argv[1:] or [v + sfx for v in X.VARIANTS for sfx in ("", "_seeded")
+                          if (OUT / f"summary_{v}{sfx}.json").exists()]
     for v in vs:
         run(v)
