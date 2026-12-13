@@ -197,24 +197,28 @@ batch is declared before it runs (Amendment 1: b2daf6b) and saved on its own. B1
 - Max gap against the frozen 2b network: 0.244 (T02) and 0.140 (T05). All 90 % intervals overlap. The 2b rule is met.
 - Caveat for the paper: between-ensemble split R-hat on k_diff is still about 1.40 on both, so the references are not
   strictly converged on that one parameter.
-B2 (60529da, checked in `repair_B2.json`): T03 met the rule (max gap 0.015; strictly converged, R-hat at most 1.04);
-T01 missed it (max gap 0.315 > 0.3, on k_diff; intervals still overlap; R-hat 1.50 on Vmax).
-E now says "within 0.25 of longer exact Markov chain Monte Carlo runs on three of four barrels so far (0.32 on one)".
-B3 (d3d1796, checked in `repair_B3.json`): T04's reference is not median-adequate (spread 0.211), so by rule it
-is excluded from the counts (gap 0.154, reported only); T06 is adequate and misses badly (max gap 0.909 on k_diff,
-0.60 on k_clim; intervals overlap). E's sentence was rewritten so the 2b criterion (met on the original
-two-barrel references) and the repair tally are separate: "longer runs so far confirm it on three of five barrels
-(misses: 0.32, 0.91)". Trims to stay at 298: "the full ethylene-parameter posterior for any of the source study's 10
-barrels", "neural networks inside", "which may suit fruit grown", "cross-study transfer".
-The miss is reported, not dropped.
-**Placeholder warning (12-12, after B3):** E's "three of five barrels so far" tally is an interim draft. The Hass
-session pointed out that Amendment 2 allows no pooled count until all batches exist; it logged its own early tally as
-a deviation. The abstract has not been submitted. Before submission, replace this clause with the 10-barrel summary
+
+B2 (60529da, checked in `repair_B2.json`):
+- T03 met the rule (max gap 0.015; strictly converged, R-hat at most 1.04).
+- T01 missed it (max gap 0.315 > 0.3, on k_diff; intervals still overlap; R-hat 1.50 on Vmax).
+E then said "within 0.25 of longer exact Markov chain Monte Carlo runs on three of four barrels so far (0.32 on one)".
+The miss is reported, not dropped. To stay under 300 words: "Digital twins of fruit ripening" became "Fruit-ripening
+digital twins", "It also had" became "It had", and "the model's ethylene parameters" became "the ethylene parameters".
+
+B3 (d3d1796, checked in `repair_B3.json`):
+- T04's reference is not median-adequate (spread 0.211), so by rule it is excluded (gap 0.154, reported only).
+- T06 is adequate and misses badly (max gap 0.909 on k_diff, 0.60 on k_clim; intervals overlap).
+E's sentence was rewritten so the 2b criterion (met on the original two-barrel references) and the repair results are
+separate clauses: "longer runs so far confirm it on three of five barrels (misses: 0.32, 0.91)". Trims to stay at
+298: "the full ethylene-parameter posterior for any of the source study's 10 barrels", "neural networks inside",
+"which may suit fruit grown", "cross-study transfer".
+
+**Placeholder warning (after B3):** E's "three of five barrels so far" tally is an interim draft. The Hass session
+pointed out that Amendment 2 allows no pooled count until all batches exist, and it logged its own early tally as a
+deviation. The abstract has not been submitted. Before submission, replace this clause with the 10-barrel summary
 from `reference_repair_combine.py` (after B5). If B5 cannot run before 15 Dec, report the per-barrel results without
-pooling them (for example "missed the longer reference on T01 and T06"), so the known misses are not hidden.
- E is updated after every batch (B3-B5, then C1-C3); no unrun result is claimed.
-To stay under 300 words: "Digital twins of fruit ripening" became "Fruit-ripening digital twins", and "It also had"
-became "It had", and "the model's ethylene parameters" became "the ethylene parameters".
+pooling them (for example "missed the longer reference on T01 and T06"), so the known misses are not hidden. No unrun
+result is claimed.
 
 ## H v5 (promoted to the final H on 12-12)
 
