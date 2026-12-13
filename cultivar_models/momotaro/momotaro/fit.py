@@ -477,6 +477,36 @@ def re_logdet(p, series, spec, h=1e-3):
     return float(total)
 
 
+def re_effective_df(p, series, spec, h=1e-3):
+    """Effective number of parameters used by the random effects (added 2026-12-13; diagnostic for the joint-mode
+    sigma shortfall, research note joint_map_bias.md): sum over series of tr[G (G + P)^-1], G the Gauss-Newton data
+    Hessian block of that series' random effects and P their prior precision. Also returns the residual count N and
+    a REML-type corrected sigma, sigma * sqrt(N / (N - p_fixed - df)), with p_fixed the free non-random parameters
+    other than sigma. Diagnostic only: it does not change any fit."""
+    df = 0.0
+    sig2 = np.exp(2 * p["log_sigma"])
+    n_obs = 0
+    for s in series:
+        n_obs += len(s["t"])
+        names = re_names(p, s)
+        if not names:
+            continue
+        w = s["v"] * s["w"]; sd2 = sig2 + s["sd_dig"] ** 2
+        J = []
+        for n in names:
+            up, dn = dict(p), dict(p); up[n] += h; dn[n] -= h
+            J.append((np.log(np.clip(predict_series(up, s, spec), 0, None) + C_LOG)
+                      - np.log(np.clip(predict_series(dn, s, spec), 0, None) + C_LOG)) / (2 * h))
+        J = np.array(J); G = (J * (w / sd2)) @ J.T
+        P = np.diag([1.0 / re_sd(spec, n) ** 2 for n in names])
+        df += float(np.trace(G @ np.linalg.inv(G + P)))
+    free = layout(series, spec)[1]
+    p_fixed = sum(1 for n in free if not n.startswith(RE_PREFIXES) and n != "log_sigma")
+    denom = n_obs - p_fixed - df
+    corr = float(np.sqrt(sig2 * n_obs / denom)) if denom > 0 else float("nan")
+    return {"re_df": df, "n_obs": n_obs, "p_fixed": p_fixed, "sigma": float(np.sqrt(sig2)), "sigma_reml_type": corr}
+
+
 def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, seed=SEED, laplace_re=False):
     """95 % profile interval of `name` with its own prior removed: re-optimised minimum + 1.92 (protocol sections
     7, D1). Bisection on each side from the prior-free minimiser, warm-started. Returns (lo, hi, minimiser,

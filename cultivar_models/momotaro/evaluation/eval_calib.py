@@ -51,7 +51,11 @@ def job(args):
         rf = FT.fit(ser, sp0, n_starts=4, seed=7000 + rep, centre=dict(params))
         c = FT.profile_curve(ser, spec, "ea", np.append(GRID, ea), res_free=rf)
         g = np.array(c["grid"]); it = int(np.argmin(np.abs(g - ea)))
-        row.update(success=bool(rf["success"]), xhat=c["xhat"], curve=c,
+        try:
+            dfi = FT.re_effective_df(rf["params"], ser, sp0)
+        except Exception as e:  # diagnostic only
+            dfi = {"error": repr(e)}
+        row.update(success=bool(rf["success"]), xhat=c["xhat"], curve=c, re_df=dfi,
                    W_joint=2 * c["dev_joint"][it], W_laplace=2 * c["dev_laplace"][it])
     except Exception as e:
         row.update(success=False, error=repr(e))
