@@ -77,9 +77,9 @@ disappears (`audit_scripts/chamber_check.out`); the skin-permeance sentence is d
 
 Cold-chain digital twins reuse published ripening models outside their calibration, rarely mapping their validity.
 We tested an ethylene-driven 'Hass' avocado (Persea americana) model, calibrated at 5 to 20 °C, unchanged on
-independent experiments from 1964 to 2025 under hash-locked rules, asking why it fails where it does. Across
+independent experiments from 1964 to 2025 under hash-locked rules, asking where and why it fails. Across
 ripening temperature it beat a temperature-blind forecast on two of four data sets (1964: mean absolute log error
-0.077 against 0.387) and lost on two, doing about as well as Q10 = 2 overall. After cold storage it lost to assuming
+0.077 against 0.387) and lost on two, matching Q10 = 2 overall. After cold storage it lost to assuming
 no storage effect in two of four tests and was indistinguishable in two. Its errors reversed with storage
 temperature (post hoc; log ratio of days to ripeness, stored against least-stored, observed against predicted:
 -1.00 against +0.15 after 0 to 1 °C, three sources; -0.95 against -1.59 after 8 to 10 °C, four sources). Linear
