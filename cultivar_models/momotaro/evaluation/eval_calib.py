@@ -44,7 +44,7 @@ def job(args):
     t0 = time.time()
     params = E.centre_params(ser0, ea)
     ser, pert = E.simulate(ser0, params, kind, s_val, ea, rep)
-    spec = FT.Spec(time_re_sd=E.MODELS[model][0], f0_re_sd=E.MODELS[model][1])
+    spec = FT.Spec(time_re_sd=E.MODELS[model][0], f0_re_sd=E.MODELS[model][1], shift_re_sd=E.MODELS[model][2])
     sp0 = FT.Spec(**{**spec.__dict__, "drop_prior": ("ea",)})
     row = {"cell": cell, "kind": kind, "s": s_val, "truth": ea, "model": model, "rep": rep}
     try:

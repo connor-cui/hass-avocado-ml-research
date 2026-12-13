@@ -19,7 +19,7 @@ Metrics per replicate: estimate, convergence, profile interval, coverage, interv
 fitted vs true per-series timing offsets (scale), population peak-time error at 15/20/25 C for a new lot
 (lt = 0, A3 f0), and run time.
 
-Usage:  python -I evaluation/eval_time_re.py <batch> [workers]     (batches: core, mech, tau, range)
+Usage:  python -I evaluation/eval_time_re.py <batch> [workers]     (batches: core, mech, tau, range, struct, lag, lag2)
         python -I evaluation/eval_time_re.py summary
 Rows: results/evaluation/time_re_recovery.jsonl (resumable; finished (scenario, rep) pairs are skipped).
 """
@@ -36,9 +36,11 @@ OUT = ARM + r"\results\evaluation"
 ROWS = OUT + r"\time_re_recovery.jsonl"
 N_REP = 12
 TAU = {"frozen": None, "re05": 0.05, "re10": 0.1, "re20": 0.2}
-# model -> (tau of log time-scale RE, SD of logit-f0 maturity RE); 12-11 structure study after the literature review
-MODELS = {m: (t, None) for m, t in TAU.items()}
-MODELS.update({"re30": (0.3, None), "mf05": (None, 0.5), "both": (0.3, 0.5)})
+# model -> (tau of log time-scale RE, SD of logit-f0 maturity RE, SD in days of the lag RE); 12-11 structure study
+# after the literature review; 12-13 lag models after the diagnostic sweep (W2) and the second literature review
+MODELS = {m: (t, None, None) for m, t in TAU.items()}
+MODELS.update({"re30": (0.3, None, None), "mf05": (None, 0.5, None), "both": (0.3, 0.5, None),
+               "sh20": (None, None, 2.0), "lsh": (0.3, None, 2.0)})
 SEEDS = {"scale": 20261212, "shift": 20261213, "f0lot": 20261214}
 
 # scenario = (kind, s, truth Ea, model)
@@ -51,8 +53,12 @@ BATCHES = {
     # structure study (selection rule logged in docs/momotaro_deviations_log.md before this batch ran)
     "struct": [(k, s, 59.0, m) for k, s in (("scale", 0.1), ("shift", 1.0), ("f0lot", 0.3))
                for m in ("re30", "mf05", "both")] + [("scale", 0.0, 59.0, "both")],
+    # lag study (design and selection rule logged in docs/momotaro_deviations_log.md, 12-13 lag row, before it ran);
+    # cells ordered so the most informative finish first (smallest batches first)
+    "lag": [(k, s, 59.0, m) for k, s in (("shift", 1.0), ("scale", 0.1)) for m in ("sh20", "lsh")],
+    "lag2": [(k, s, 59.0, m) for k, s in (("f0lot", 0.3), ("scale", 0.0)) for m in ("sh20", "lsh")],
 }
-N_REPS = {"core": 12, "mech": 12, "tau": 8, "range": 8, "struct": 8}
+N_REPS = {"core": 12, "mech": 12, "tau": 8, "range": 8, "struct": 8, "lag": 8, "lag2": 8}
 
 
 def sid(sc):
@@ -107,7 +113,7 @@ def job(args):
     t0 = time.time()
     params = centre_params(ser0, ea)
     ser, pert = simulate(ser0, params, kind, s_val, ea, rep)
-    spec = FT.Spec(time_re_sd=MODELS[model][0], f0_re_sd=MODELS[model][1])
+    spec = FT.Spec(time_re_sd=MODELS[model][0], f0_re_sd=MODELS[model][1], shift_re_sd=MODELS[model][2])
     row = {"scenario": sid(sc), "kind": kind, "s": s_val, "truth": ea, "model": model, "rep": rep}
     try:
         r = FT.fit(ser, spec, n_starts=4, seed=7000 + rep, centre=dict(params))
@@ -118,7 +124,8 @@ def job(args):
                    sigma_hat=float(np.exp(q["log_sigma"])), objective=float(r["objective"]),
                    f0_A3=float(expit(q["f0:A3"])),
                    lt_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("lt:")},
-                   mf_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("mf:")}, pert=pert)
+                   mf_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("mf:")},
+                   sh_hat={k[3:]: float(v) for k, v in q.items() if k.startswith("sh:")}, pert=pert)
         for T in (15.0, 20.0, 25.0):
             pt_hat = peak_time(q, T, q["f0:A3"]); pt_true = peak_time(params, T, params["f0:A3"])
             row[f"peak_err_{int(T)}"] = pt_hat - pt_true
