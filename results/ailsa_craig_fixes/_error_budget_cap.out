@@ -1,0 +1,46 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+fold BTI done
+fold CAN09 done
+fold GAM20 done
+fold HZAU done
+fold MA16 done
+fold SAL07 done
+
+all 6 labs (lab-mean series log-RMSE):
+       R0_cold  R1_oracle_onset  R1b_oracle_level  R2_onset_and_level  R3_insample_kinetics
+held                                                                                       
+BTI      0.588            0.407             0.500               0.226                 0.230
+CAN09    1.168            0.291             0.202               0.031                 0.030
+GAM20    0.821            0.497             0.656               0.396                 0.368
+HZAU     0.591            0.646             0.256               0.207                 0.202
+MA16     0.762            0.527             0.512               0.301                 0.276
+SAL07    1.550            0.526             0.765               0.451                 0.438
+R0_cold                 0.913
+R1_oracle_onset         0.482
+R1b_oracle_level        0.482
+R2_onset_and_level      0.269
+R3_insample_kinetics    0.257
+onset first: onset 47%, level 23%, kinetics transfer 1%, structural floor 28%
+level first: level 47%, onset 23%
+
+4 original dev labs (lab-mean series log-RMSE):
+       R0_cold  R1_oracle_onset  R1b_oracle_level  R2_onset_and_level  R3_insample_kinetics
+held                                                                                       
+CAN09    1.168            0.291             0.202               0.031                 0.030
+GAM20    0.821            0.497             0.656               0.396                 0.368
+MA16     0.762            0.527             0.512               0.301                 0.276
+SAL07    1.550            0.526             0.765               0.451                 0.438
+R0_cold                 1.075
+R1_oracle_onset         0.461
+R1b_oracle_level        0.534
+R2_onset_and_level      0.294
+R3_insample_kinetics    0.278
+onset first: onset 57%, level 15%, kinetics transfer 2%, structural floor 26%
+level first: level 50%, onset 22%

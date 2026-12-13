@@ -4,7 +4,7 @@ AI-written (Claude), 2026-12-13. Declared in the deviations log (2026-12-13 19:1
 numbers to the held-out series itself, so they are bounds on what a better onset or level rule could achieve, not
 forecasts.
 
-Usage: .venv/Scripts/python.exe -I model/ailsa_craig/error_budget_dev.py
+Usage: .venv/Scripts/python.exe -I model/ailsa_craig/error_budget_dev.py [variant]   (base, or cap_seeded)
 """
 from __future__ import annotations
 
@@ -49,18 +49,19 @@ def best_f0(prob, sh, ser, centred):
     return float(min(r.fun, vals[k]))
 
 
-def main():
+def main(variant="base"):
+    kind = variant.replace("_seeded", "")
     series = F.load_series(F.DEV_SERIES)
     by_id = {s["id"]: s for s in series}
-    pts = pd.read_csv(OUT / "points_official_base.csv")
-    summ = json.loads((OUT / "summary_base.json").read_text(encoding="utf-8"))
-    ins = json.loads((OUT / "insample" / "fits.json").read_text(encoding="utf-8"))["base"]
-    prob_in = X.VProblem(series, "base")
+    pts = pd.read_csv(OUT / f"points_official_{variant}.csv")
+    summ = json.loads((OUT / f"summary_{variant}.json").read_text(encoding="utf-8"))
+    ins = json.loads((OUT / "insample" / "fits.json").read_text(encoding="utf-8"))[kind]
+    prob_in = X.VProblem(series, kind)
     rows = []
     for fold in summ["folds"]:
         held, sh = fold["held"], fold["shared"]
         train = [s for s in series if s["lab"] != held]
-        prob = X.VProblem(train, "base")
+        prob = X.VProblem(train, kind)
         for sid in sorted({s["id"] for s in series if s["lab"] == held}):
             ser = by_id[sid]
             res0 = pts.loc[pts.series == sid, "res"].to_numpy()
@@ -72,7 +73,7 @@ def main():
                          "R3_insample_kinetics": best_f0(prob_in, ins["shared"], ser, centred=True)})
         print("fold", held, "done", flush=True)
     d = pd.DataFrame(rows)
-    d.to_csv(OUT / "error_budget_dev.csv", index=False)
+    d.to_csv(OUT / ("error_budget_dev.csv" if variant == "base" else f"error_budget_dev_{variant}.csv"), index=False)
     cols = ["R0_cold", "R1_oracle_onset", "R1b_oracle_level", "R2_onset_and_level", "R3_insample_kinetics"]
     for name, sub in (("all 6 labs", d), ("4 original dev labs", d[d.held.isin(ORIGINAL_DEV)])):
         lab = sub.groupby("held")[cols].mean()
@@ -89,4 +90,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv) > 1 else "base")

@@ -1,0 +1,22 @@
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+base R3 done
+cap R3 done
+anticap R3 done
+sym R3 done
+cap_kmfix R3 done
+cap R2 done
+                        all6  orig4
+variant   rung                     
+anticap   R3_insample  0.379  0.393
+base      R3_insample  0.379  0.392
+cap       R2_fold      0.269  0.294
+          R3_insample  0.257  0.278
+cap_kmfix R3_insample  0.410  0.453
+sym       R3_insample  0.369  0.376
