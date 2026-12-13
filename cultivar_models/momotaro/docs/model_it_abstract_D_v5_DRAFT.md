@@ -49,7 +49,10 @@ This is single-laboratory calibration, not validation; [one exploratory external
       open interval. Rewrite the "open upper interval" clause once all truths in `results/evaluation/cliff_curve.json`
       are in (e.g. "the estimate leans on the prior and its interval widens ~[k]-fold").
 
-- [ ] Phase 6 numbers (`results/phase6/primary_fit.json`); pick A/B/C by the rule above.
+- [x] Phase 6 primary fit (12-13 ~16:40): Ea_clim mode 20.3 kJ/mol at the lower bound -> **outcome C** by the rule
+      above (E1 criterion 3 fails). Real-data facts available for the C sentence: A3's one harvest lot peaked on days
+      7, 7 and 6 at 15, 20 and 25 C; residual SD 0.64 on the log scale; 80 % of the misfit is pre-burst baseline and
+      post-peak tail (`docs/momotaro_phase6_diagnosis.md`). Add the Ea-prior-free profile limits when saved.
 - [ ] E1/E2 status (`results/phase6/recovery_criterion4_summary.json`).
 - [ ] Within-lab clause (`results/phase6/within_lab_checks.json`, the block matching E1/E2).
 - [ ] External clause only if the scorer was reviewed, hashed and run once (protocol section 10); else omit.

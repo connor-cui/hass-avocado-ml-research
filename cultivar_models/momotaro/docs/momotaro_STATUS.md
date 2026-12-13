@@ -12,6 +12,13 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
+## 17:00 PRIMARY FIT RESULT (resume here; details `docs/momotaro_phase6_diagnosis.md`)
+- Ea_clim mode 20.3 kJ/mol = lower bound; sigma 0.64; Laplace SD n/a -> **E2 by criterion 3** (decision file to be
+  written once the runner finishes criteria 1-3; profiles, E2 refit, fallback and per-series-f0 steps follow).
+- Cause: A3 15/20/25 C peak on days 7/7/6 (onset day 2 everywhere). Misfit: 39 % pre-burst baseline, 41 % tail.
+- Deep research on the failing components running (`research_notes/Momotaro real fit misfit fixes/`).
+- Abstract D v5: outcome C by the pre-committed rule; rewrite after profiles.
+
 ## 15:20 FIT GATE OPENED; PHASE 6 RUNNING (resume here)
 - Gate: Micro-Tom froze 12-13 02:18 (commit 455bd6b, per its session) and the student confirmed a real-data fit
   ("more than simulation only and having some validation is the best"); record `results/phase6/GATE_OPEN.json`.
