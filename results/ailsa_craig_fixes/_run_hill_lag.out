@@ -1,0 +1,27 @@
+{
+ "lab_mean_cold_log_rmse": 1.5790923427013215,
+ "per_lab": {
+  "BTI": 0.6,
+  "CAN09": 0.7612,
+  "GAM20": 1.7998,
+  "HZAU": 0.9534,
+  "MA16": 1.2845,
+  "SAL07": 4.0757
+ },
+ "pointwise_cold_log_rmse": 1.9494296089347014,
+ "crps_mean": 0.8223879049769449,
+ "cov90": 0.6868686868686869,
+ "cov50": 0.46464646464646464,
+ "rise_log_rmse": 2.209697086469872,
+ "low_signal_bias": -1.3863591785482365,
+ "median_dw": 0.2805675196802887,
+ "crps_hier": 0.8167309483659693,
+ "cov90_hier": 0.7272727272727273,
+ "cov50_hier": 0.47474747474747475,
+ "n_points": 99,
+ "variant": "hill_lag",
+ "starts": 8,
+ "minutes": 10.1,
+ "dev_set": "testB_train6_T22_20261212",
+ "seeded_from_base": false
+}
