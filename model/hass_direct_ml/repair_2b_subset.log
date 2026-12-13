@@ -1,0 +1,20 @@
+done barrel 1 ens 100 acc 0.34 2135s
+done barrel 1 ens 101 acc 0.35 2098s
+done barrel 1 ens 102 acc 0.35 2031s
+done barrel 1 ens 103 acc 0.35 2076s
+done barrel 4 ens 100 acc 0.32 1728s
+done barrel 4 ens 101 acc 0.35 1691s
+done barrel 4 ens 102 acc 0.33 1726s
+done barrel 4 ens 103 acc 0.37 1719s
+{
+ "n_barrels": 2,
+ "barrels": [
+  "GWA18-T02",
+  "GWA18-T05"
+ ],
+ "n_median_adequate": 2,
+ "n_strict_adequate": 0,
+ "adequate_within_025": 2,
+ "adequate_meeting_2b_rule": 2,
+ "note": "Reference repair SUBSET (Amendment 1); frozen 2b posteriors compared unchanged; 2b verdict not changed; other 8 barrels and the 2c repair deferred."
+}

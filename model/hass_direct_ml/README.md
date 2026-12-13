@@ -769,3 +769,26 @@ and checked in `study1_ude.py` by the coordinator:
   "because the training data contained only one ethylene history". Any fix (for example the published rate times a
   bounded correction, with chamber ethylene removed as an input) can only be checked post hoc on the already-viewed
   ethylene treatment. Only a new ethylene-dosed data set could test it.
+
+### Reference repair, batch B1 (12 Dec 2026): longer exact MCMC for T02 and T05
+
+AI-written (Claude). **Reference repair, not a new test.** The 2b mixture NPE is frozen and its stored posteriors
+(`results_study2b/results.json`) were compared unchanged; the preregistered 2b verdict (met) does not change.
+- **Rules.** `protocol_reference_repair.json` (25cd14b) and Amendment 1 (`protocol_reference_repair_AMENDMENT1.json`,
+  b2daf6b, pushed before this run). The full 10-barrel run was stopped before it saved anything; this subset reruns
+  the two barrels the 2b claim rests on with the same sampler and posterior, 4 ensembles x 16 walkers x 12,000 steps
+  (6,000 burn-in; 2.4x the old reference), new seeds. Script `reference_repair_2b_subset.py`; output
+  `results_reference_repair/repair_2b_subset.json` (+ thinned draws).
+- **Results** (parameters in order Vmax, k_diff, k_clim, fclim0):
+
+  | Barrel | Ensemble median spread (max; rule <= 0.15) | Split R-hat between ensembles | Median gap vs frozen 2b NPE | Max gap | All four 90% intervals overlap |
+  |---|---|---|---|---|---|
+  | T02 | 0.137 (adequate) | 1.02, **1.40**, 1.18, 1.02 | 0.19, 0.19, 0.24, 0.24 | **0.244** | yes |
+  | T05 | 0.117 (adequate) | 1.06, **1.40**, 1.08, 1.10 | 0.11, 0.14, 0.06, 0.08 | **0.140** | yes |
+
+- **Reading.** On the longer reference both barrels are median-adequate, both are within 0.25 and both meet the 2b
+  rule (max gap <= 0.3 and all intervals overlap). The gaps match the old reference (T02 0.25 -> 0.244; T05 0.19 ->
+  0.14). But neither barrel is strict-adequate: k_diff's between-ensemble R-hat is still about 1.40 (old reference
+  1.37-1.39), and T02's k_clim is 1.18. Chains 2.4x longer did not lower it, so the k_diff tail is still not pinned
+  down by this sampler; the "within 0.25" statement is about medians, and the tails of the reference stay uncertain.
+- **Still deferred.** The other 8 barrels and the 2c Eaks repair (declared batch schedule: Amendment 2).

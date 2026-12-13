@@ -236,3 +236,9 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
   Final wording sent to the abstract session. 2b/2c MCMC repairs still running (PC slept ~4 h; keep-awake request
   was denied, student asked to keep PC awake). When `results_reference_repair/repair_2b.json` / `repair_2c.json`
   appear: write README sections (labelled reference repair), commit, and send numbers to the abstract session.
+- 12 Dec (night): student asked for smaller goals first. Full repair runs killed (no results existed); Amendment 1
+  (b2daf6b) ran batch B1 = T02 + T05 only. B1 result: both median-adequate, max gap 0.244 / 0.140, all intervals
+  overlap, 2b rule met on both; k_diff R-hat still ~1.40 (not strict-adequate). README section appended. Next:
+  push Amendment 2 (batch schedule B2-B5 then C1-C3, C batches need ~3 h long-session slots), then run B2 onward.
+  RESUME HERE: read `model/hass_direct_ml/results_reference_repair/batch_log.md`; run the first batch with no
+  `repair_<batch>.json` via `reference_repair_batch.py` (commands in Amendment 2); rerun from scratch if interrupted.
