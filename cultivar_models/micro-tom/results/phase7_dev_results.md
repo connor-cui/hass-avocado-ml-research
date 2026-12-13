@@ -172,6 +172,29 @@ score; lower is better):
 - Onset information would have to come from a covariate measured at harvest (colour, days after anthesis), not from
   a few early ethylene readings. The source papers do not report one consistently.
 
+### Oracle-onset upper bound (exploratory; design logged before running)
+
+`scripts/micro_tom/oracle_onset_mt.py`. Each cold forecast is shifted so its peak day equals the observed peak day,
+as if harvest maturity were known exactly. The shift is fixed by the peak, not tuned to the score. This is an upper
+bound that uses information from the scored series itself, so it is never a forecast result.
+
+| Lab | model cold | model, oracle onset | SITAR cold | SITAR, oracle onset | flat curve |
+|---|---|---|---|---|---|
+| P04 (4 series) | 0.868 | 0.553 | 0.827 | 0.400 | 0.701 |
+| P05 (2 series) | 1.337 | 0.730 | 1.056 | 0.904 | 0.942 |
+| P09 (1 series) | 0.606 | 0.770 | 0.344 | 0.779 | 0.976 |
+| **mean over labs** | **0.937** | **0.684** | **0.742** | **0.694** | **0.873** |
+
+- With the onset known, the model's mean error falls by 27 % (0.937 to 0.684) and matches SITAR's oracle score
+  (0.694). SITAR gains only 6 % (0.742 to 0.694). Both then beat the flat curve (0.873). By lab, the model is better
+  in P05 (0.730 vs 0.904), level in P09 (0.770 vs 0.779), and worse in P04 (0.553 vs 0.400).
+- **Which part of the model goes wrong (development reading):** most of the model's extra error comes from the
+  cold-start onset, that is the pooled initial climacteric fraction, and not from its kinetic core. Given the
+  onset, its curve form is about as good as the data-driven template on average, though not in every lab.
+- Cautions: there are 7 series. In P09 the oracle makes both methods worse, because the observed peak day (14 d)
+  comes from weekly sampling and is a coarse estimate. Peak days are taken from the sampled points, so they carry
+  sampling error everywhere. No observed peak sits at the first or last point.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing

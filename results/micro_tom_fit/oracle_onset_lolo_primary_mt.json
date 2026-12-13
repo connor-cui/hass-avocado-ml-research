@@ -1,0 +1,32 @@
+{
+ "by_lab": {
+  "P04": {
+   "model_cold": 0.8678,
+   "model_oracle": 0.5525,
+   "sitar_cold": 0.8267,
+   "sitar_oracle": 0.3997,
+   "flat": 0.7007
+  },
+  "P05": {
+   "model_cold": 1.3367,
+   "model_oracle": 0.73,
+   "sitar_cold": 1.056,
+   "sitar_oracle": 0.9043,
+   "flat": 0.9416
+  },
+  "P09": {
+   "model_cold": 0.606,
+   "model_oracle": 0.7696,
+   "sitar_cold": 0.3437,
+   "sitar_oracle": 0.7794,
+   "flat": 0.9756
+  }
+ },
+ "mean_over_labs": {
+  "model_cold": 0.9368,
+  "model_oracle": 0.684,
+  "sitar_cold": 0.7421,
+  "sitar_oracle": 0.6945,
+  "flat": 0.8726
+ }
+}
