@@ -68,6 +68,24 @@ V2 is worse than the package in every fold. It fails the section 10 rule as a va
     advantage.
   - No leakage found.
 
+## Independent critique A (2026-12-13): items and how they are handled
+
+- **Gap pooling.** The primary cold-start rule pools the stage group's gaps with the lab-weighted mean (declared
+  before any fit). The parent's primary cold forecast used the plain median. Critique A estimated that the median
+  would make P05 a tie and P09 a larger loss. Handled as post-hoc, reported-only sensitivities (`--gap-stat median`,
+  `--gap-stat wmedian`; fits reused). They never change the verdict. Results: see "Post-hoc sensitivities" below.
+- **Scale of units-unresolved series.** The cold shape score is only approximately scale-free when c is fixed in
+  observed units: over scales 0.1-10 of the printed values, P05 d ran from +0.02 to +0.41 in critique A's check.
+  Handled as a reported-only sensitivity (`--unres-scale 0.1` and `10`) and disclosed as a limitation.
+- **SITAR warm start uses a single optimiser start.** Warm scores are secondary and descriptive (H1 failed), so
+  this is disclosed, not rerun.
+- **Label weights multiply** (C138 has two labels, weight 0.25). This follows the frozen weight rule (section 6);
+  disclosed.
+- **m and the categories by hand.** Now computed in code (`scripts/micro_tom/summarise_dev_mt.py`, output
+  `results/micro_tom_fit/summary_dev_rule_mt.json`). It reproduces the record: m = 0.076; P04 tie (d(T) +0.011 to
+  +0.112), P05 loss, P09 loss; mean gain -0.188; worst d +0.281 > 3m; the package fails. V2 vs the package
+  (m_dev = 0.095): P04 tie, P05 tie, P09 loss; fails.
+
 ## Diagnostics (section 13), in brief
 
 See `phase7_diagnostics_summary_dev.md`.
