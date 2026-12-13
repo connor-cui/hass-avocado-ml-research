@@ -13,6 +13,8 @@ For every dataset: prior-free fit (4 starts at the truth, as criterion 4), then 
 and the Laplace-corrected profiles, and (points within 5 of the minimum) the Laplace and AGHQ marginal objectives.
 
 Per dataset it stores the curves and the profile value at the truth, W = 2 * dev(truth), for both versions.
+Decision test (12-13 rule repair): cross-cell calibrated coverage, the cut for a cell being the 95th percentile of W
+pooled over the other cells of the same model (never below 3.84), plus the median interval score.
 Metrics (summary): coverage at the chi-square cut; bias of the joint and of the Laplace-profile grid minimiser
 (W1 diagnostic) and the random effects' effective degrees of freedom with a REML-type sigma; the 95th percentile of W per cell and pooled; leave-one-out
 calibrated coverage (cut for dataset i = the 95 % order statistic of W over the other datasets of the same cell,
@@ -115,6 +117,19 @@ def summarise():
                     wid_chi.append(hi2 - lo2); isc_chi.append(E.interval_score(lo2, hi2, tr)); one_sided += int(chi2)
                 dips.append(n_dips(dev, CHI))
             d[f"{ver}_coverage_loo_calibrated"] = loo_cov; d[f"{ver}_n_loo_intervals"] = len(widths)
+            # decision test (12-13 rule repair): cut from W pooled over the OTHER cells of the same model
+            Wo = np.array([r[f"W_{ver}"] for r in rows if r["model"] == key[1] and r["cell"] != key[0]], float)
+            Wo = Wo[np.isfinite(Wo)]
+            if Wo.size:
+                cut_x = max(float(np.quantile(Wo, 0.95)) / 2, CHI); cov_x, isx, wx, nx = 0, [], [], 0
+                for r in rs:
+                    g = np.array(r["curve"]["grid"]); dev = np.array(r["curve"][f"dev_{ver}"], float)
+                    lo, hi, _, _ = FT.interval_from_curve(g, dev, cut_x)
+                    if np.isfinite(lo):
+                        nx += 1; cov_x += int(lo <= tr <= hi); isx.append(E.interval_score(lo, hi, tr)); wx.append(hi - lo)
+                d[f"{ver}_crosscell_cut_W"] = 2 * cut_x; d[f"{ver}_crosscell_coverage"] = cov_x
+                d[f"{ver}_crosscell_n"] = nx; d[f"{ver}_crosscell_median_IS"] = float(np.median(isx)) if isx else None
+                d[f"{ver}_crosscell_median_width"] = float(np.median(wx)) if wx else None
             d[f"{ver}_median_width_chi2"] = float(np.median(wid_chi)) if wid_chi else None
             d[f"{ver}_median_width_calibrated"] = float(np.median(widths)) if widths else None
             d[f"{ver}_mean_IS_chi2"] = float(np.mean(isc_chi)) if isc_chi else None
