@@ -62,11 +62,11 @@ def acf1(r):
     return float(np.sum(r[1:] * r[:-1]) / np.sum(r * r))
 
 
-def timing_form(t, y, pred_fun, c):
+def timing_form(t, y, pred_fun, c, max_shift=6.0):
     """Best shape score over shifts of the forecast in time (timing removed) -> form part; timing = total - form.
     Also returns the best shift and the forecast at it (for time-aligned residuals)."""
     best, best_sh, best_p = np.inf, 0.0, None
-    for sh in np.arange(-6, 6.0001, 0.1):
+    for sh in np.arange(-max_shift, max_shift + 1e-4, 0.1):
         p = pred_fun(t - sh)
         if np.all(np.isfinite(p)):
             sc = E.shape(y, p, c)

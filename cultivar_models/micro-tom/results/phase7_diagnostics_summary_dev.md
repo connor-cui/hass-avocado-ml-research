@@ -109,3 +109,27 @@ step 0.1 d; `diagnostics_lolo_primary_mt_timing.csv`, `_aligned.csv`), and the r
 - Best shifts: C020 -2.6 d, C111 +4.1, C018a -3.4, C117 -0.3, C064a +5.0, C064b +6.0 (at the search edge),
   C106a -0.1. Timing is 0.43 of the 0.96 mean shape score; form is 0.53.
 - Coverage is unchanged: 0.59 (50 %) and 0.76 (90 %).
+
+## Addendum 2: timing-removed form scores, model vs SITAR (`scripts/micro_tom/form_compare_mt.py`)
+
+Each cold forecast (model and SITAR) is shifted to its best shape score, and the remainder (form) is compared. The
+refitted SITAR reproduces the stored cold scores exactly (max difference 0). Lab means:
+
+| Lab | model total | SITAR total | model form (±6 d / ±10 d) | SITAR form (±6 d / ±10 d) |
+|---|---|---|---|---|
+| P04 | 0.868 | 0.827 | 0.425 / 0.333 | 0.390 / 0.325 |
+| P05 | 1.337 | 1.056 | 0.706 / 0.690 | 0.800 / 0.715 |
+| P09 | 0.606 | 0.344 | 0.606 / 0.606 | 0.344 / 0.344 |
+
+- **P04 and P05: the model's peak form ties or beats SITAR's once timing is removed.** The loss in P05 is onset
+  timing. Both forecasts peak too early for C064a/b (best shifts +5 to +9 d), and the model pays more for the same
+  timing error because its forecast is more peaked: a sharper but mistimed curve is penalised twice (the "double
+  penalty" in the repair report).
+- **P09: the loss is form, not timing** (best shift 0 for both). It rests on one 5-point series (C106a, 20 C,
+  28 d), whose peak is narrower than the model's cold forecast.
+- With ±6 d, C064b's shifts sit at the edge; with ±10 d, C111's do (a 4-point series whose shape is uninformative).
+- Mean over labs (±10 d): form 0.543 vs 0.461; total 0.937 vs 0.742. Of the 0.195 gap, about 0.08 is form (all of
+  it P09) and about 0.11 is timing (P04 and P05).
+- **Reading (development only, 7 series, 4 labs):** the transferred mechanism's shape is roughly competitive with
+  a data-driven template; what fails is the cold-start onset for a new lab. The onset depends on harvest maturity
+  within "mature green", which the source papers do not report (repair report, section on onset timing).
