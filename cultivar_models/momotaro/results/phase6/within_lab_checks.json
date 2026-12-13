@@ -70,5 +70,34 @@
    }
   ],
   "runtime_s": 3458.2865471839905
+ },
+ "e2_loto": {
+  "rows": [
+   {
+    "held_out": "A3-F2-15C",
+    "ea_fold": 59.0,
+    "fit_success": true,
+    "sitar_success": true,
+    "shape_model": 1.082482961412076,
+    "shape_sitar": 1.3276005323570466
+   },
+   {
+    "held_out": "A3-F2-20C",
+    "ea_fold": 59.0,
+    "fit_success": true,
+    "sitar_success": true,
+    "shape_model": 0.8442662353460216,
+    "shape_sitar": 1.2236571336402151
+   },
+   {
+    "held_out": "A3-F2-25C",
+    "ea_fold": 59.0,
+    "fit_success": true,
+    "sitar_success": true,
+    "shape_model": 2.060637768767903,
+    "shape_sitar": 0.6782016550692678
+   }
+  ],
+  "runtime_s": 3918.4348809719086
  }
 }

@@ -18,6 +18,22 @@ sentence says "recovery check in progress" rather than implying E1.
 A take-off threshold decides which data can carry the temperature sensitivity of tomato ripening: profile
 likelihood for a climacteric ethylene model transferred from avocado
 
+## Text v5.3: within-lab clause filled from the E2 block (13 Dec, 17:49 by `date`)
+
+Working title: *What one laboratory's data can carry: profile likelihood for an avocado ethylene model transferred
+to tomato*
+
+Cold-chain ripening forecasts depend on the activation energy of climacteric onset, yet whether sparse data can determine it is rarely checked when models move between fruits. We transferred the ethylene module of the Gwanpua 'Hass' avocado model to tomato (*Solanum lycopersicum* 'Momotaro') and, under a hash-locked protocol, fitted it to eight published ethylene curves from one laboratory (154 points; 15, 20 and 25 °C), profiling the activation energy. The single-laboratory estimate ran to its lower bound (20 kJ mol⁻¹; profile interval cut at 20, upper limit 24, against 59 for avocado), so the protocol kept the avocado value. Post hoc diagnosis traced this to the only temperature contrast, one harvest lot split across the three temperatures that peaked on days 7, 7 and 6; it survived alternative starts and likelihood offsets. The model reproduced the climacteric peak (5 % of squared error) but not the near-zero pre-climacteric phase or slow post-climacteric tail (80 %; residual SD 0.64 on the log scale). With the avocado value, leave-one-temperature-out fits predicted the held-out curve's shape better than a shape-invariant growth curve at 15 and 20 °C, not at 25 °C. Simulations of this design (residual SD 0.15) show the opposite failure: once fruit at 15 °C cannot cross the model's take-off threshold (above 62 kJ mol⁻¹ at the assumed maturity), cold data carry little information, profile intervals widen three- to fourfold and estimates lean on the prior. There, colder storage added no information, but three riper lots at 17.5, 20 and 25 °C more than halved the expected standard deviation, against classic Arrhenius design advice. New-lot forecasts should be take-off probabilities (39 % of simulated lots showed no 15 °C peak within 120 days) rather than dates. This is single-laboratory calibration, not validation; transferred kinetic parameters need identifiability checks and threshold-aware experiments.
+
+299 words (limit 300). The new sentence reads `results/phase6/within_lab_checks.json` block `e2_loto` (Ea_clim held
+at 59, the protocol's check under E2): shape score model vs SITAR-type curve 1.08 vs 1.33 (15 °C, model better by
+18 %), 0.84 vs 1.22 (20 °C, 31 %), 2.06 vs 0.68 (25 °C, model about three times worse); the protocol's margin is
+10 %. Within-lab checks are "reported only, no verdict" (protocol section 9), so the sentence states results and
+draws no conclusion; never call it validation. The E2 experiment-fold block is still running and is not used.
+Other trims from v5.2: "it survived alternative starts and likelihood offsets"; "split across the three
+temperatures"; "therefore" dropped. Next: humanizer pass on the final text, then a short second fact-check of the
+changed sentences only.
+
 ## Text v5.2: after the independent fact-check (13 Dec; `docs/reviews/factcheck_20261213_abstract_D_v51.md`)
 
 Working title: *What one laboratory's data can carry: profile likelihood for an avocado ethylene model transferred

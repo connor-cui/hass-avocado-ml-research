@@ -77,3 +77,17 @@ Reading: the pre-burst misfit is mostly the quasi-steady-state initial condition
 two thirds of it and cuts the residual SD by a third). The low Ea survives all three changes (start, influence, offset), so it is a property of
 these data (A3 peaks on days 7, 7, 6), not of the six zero points or the start. The post-climacteric tail is now the
 largest remaining misfit (53-60 %); the gated tail term is the next test. drop01 is a leverage diagnostic only.
+
+## Within-lab checks under E2 (the protocol's block; `results/phase6/within_lab_checks.json`, `e2_loto`)
+
+Ea_clim held at 59 kJ/mol, one A3 temperature left out at a time; shape score (lower is better), margin 10 %.
+
+| Held out | Model | SITAR-type curve | Class |
+|---|---|---|---|
+| 15 °C | 1.082 | 1.328 | model better (18 %) |
+| 20 °C | 0.844 | 1.224 | model better (31 %) |
+| 25 °C | 2.061 | 0.678 | model worse (about 3x) |
+
+Reported only, no verdict (protocol section 9); not external validation. With the activation energy forced up to
+59, the model extrapolates to the cold curves more plausibly than the free shape curve, but over-accelerates the
+25 °C curve, consistent with this lot's weak temperature effect (peaks on days 7, 7, 6).
