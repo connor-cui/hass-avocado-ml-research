@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-12 (STOPPED at the student's request; clean stopping point, everything committed and pushed).
+from GitHub. Last update: 2026-12-13 (RESUMED on the student's go-ahead, relayed by the abstract session. Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -41,7 +41,9 @@ from GitHub. Last update: 2026-12-12 (STOPPED at the student's request; clean st
 
 ## How to resume
 
-**STOPPING POINT (2026-12-12, student asked to pause). Nothing is running; the working tree is clean.**
+**RESUMED 2026-12-13: step 1 below (the verification check) is running. If this session died, rerun step 1.**
+
+**STOPPING POINT (2026-12-12, student asked to pause).**
 
 Where Phase 1 stands:
 - All third-check fixes are applied, re-screened, rebuilt and committed.
