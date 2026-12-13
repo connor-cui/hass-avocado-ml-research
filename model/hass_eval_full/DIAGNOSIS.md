@@ -149,3 +149,11 @@ cannot both be had; the storage memory has to enter somewhere other than R or ga
 climacteric-switch rate; Gwanpua et al. fixed the biosynthesis activation energy at 0. Read "production Ea" above as
 "climacteric-switch (k_clim) Ea". T* = 3.9 C lies 1.1 C below the 5 C lower calibration temperature, so it is an
 extrapolation of the published fit; it is a property of the model, not a measured physiological threshold.
+
+## 11. Practical threshold (13 Dec, `threshold_practical.py` -> `results/threshold_practical.json`; model-only, post hoc)
+
+For a store of D days the model's internal ethylene changes by exp(lambda D). With central parameters it falls more
+than 10-fold below 1.3 C (14 d), 2.7 C (28 d) or 3.1 C (42 d), and rises more than 10-fold above 6.0 C (14 d), 5.0 C
+(28 d) or 4.7 C (42 d). For a four-week store the model is near-neutral only between 2.7 and 5.0 C, a 2.3 C window
+inside the 4-6 C commercial holding range Gwanpua et al. (2018) cite. Over parameter draws (independent marginals; no
+covariance published): P(T* > 5 C, i.e. above the calibration range) = 0.43, P(0 <= T* <= 12 C) = 0.67, P(T* < 0 C) = 0.26.
