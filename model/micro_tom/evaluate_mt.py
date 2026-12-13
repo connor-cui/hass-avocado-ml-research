@@ -152,7 +152,27 @@ def mech_warm(prob, shared, ser, temp, k_fit=2):
     return prob.predict(shared, float(expit(best.x[0])), best.x[1], s)
 
 
-def fit_problem(train, starts, workers, seed, opts):
+def base_fold(opts, held):
+    tag = opts.get("seed_from")
+    if not tag:
+        return None
+    p = OUT / f"lolo_{tag}_{held}.json"
+    return json.loads(p.read_text()) if p.exists() else None
+
+
+def base_start(prob, base):
+    """The base fold optimum mapped into this problem's parameter vector (nested parameters at their base values);
+    used as one extra, non-random start, so the variant cannot miss the base optimum (acceptance counts random
+    starts only)."""
+    xb = np.asarray(base["fit"]["x"], float)
+    kb = len(xb) - len(prob.series) - len(prob.labs)
+    if kb < 0 or base["train"] != [s["id"] for s in prob.series]:
+        return None
+    head = [np.log(base["fit"]["shared"][name]) for name in prob.free_shared]
+    return np.r_[head, xb[kb:]]
+
+
+def fit_problem(train, starts, workers, seed, opts, held=None):
     """Full fit with the section 8 rules (sigma iteration, final multistart, 300-start rerun if < 5 within 0.1)."""
     fixed = {}
     if not opts.get("free_kdiff"):
@@ -165,8 +185,18 @@ def fit_problem(train, starts, workers, seed, opts):
                      parent=None if (parent == "none" or opts.get("fixed_parent")) else parent,
                      lab_sd=opts.get("lab_sd"), likelihood=opts.get("likelihood", "gauss"),
                      free_kdiff=opts.get("free_kdiff", False))
-    res, hist = F.fit_until_sigma_converges(prob, max(10, starts // 3), workers, seed=seed)
-    final = F.multistart(prob, starts, workers, seed=seed + 7000, extra=[res[0]["x"]])
+    base = base_fold(opts, held)
+    if base is not None and opts.get("reuse_fit"):
+        # same fit as the base package (variants that change only the cold-start rule, e.g. V2)
+        prob.sigma = float(base["fit"]["sigma"])
+        summ = dict(base["fit"])
+        summ["reused_from"] = opts["seed_from"]
+        return prob, {"x": base["fit"]["x"], "cost": base["fit"]["cost"]}, summ
+    x_base = base_start(prob, base) if base is not None else None
+    extra0 = [x_base] if x_base is not None else None
+    res, hist = F.fit_until_sigma_converges(prob, max(10, starts // 3), workers, seed=seed, extra=extra0)
+    final = F.multistart(prob, starts, workers, seed=seed + 7000,
+                         extra=[res[0]["x"]] + ([x_base] if x_base is not None else []))
     final = [r for r in final if r.get("ok") or np.isfinite(r["cost"])]
     n_rand, n_hit = F.acceptance_count(final)
     rerun = False
@@ -283,7 +313,7 @@ def run_fold(held, series, opts, starts, workers):
     test = [s for s in series if s["lab"] == held and s["role"] == "scored" and len(s["t"]) >= 4]
     seed = sum(map(ord, held)) * 7 + 11
     t0 = time.time()
-    prob, best, fitsum = fit_problem(train, starts, workers, seed, opts)
+    prob, best, fitsum = fit_problem(train, starts, workers, seed, opts, held=held)
     shared, f0, _ = prob.unpack(np.asarray(best["x"]))
     gaps = [gap_of(shared, s["temp"], f0[i]) for i, s in enumerate(train)]
     trax = with_axis(train, opts.get("q10"))
@@ -388,12 +418,14 @@ def main():
     ap.add_argument("--grid", default="primary", choices=["primary", "sens"])
     ap.add_argument("--no-rerun", action="store_true")
     ap.add_argument("--v2", action="store_true", help="variant V2: stage-group gap + linear temperature covariate")
+    ap.add_argument("--seed-from", default=None, help="base LOLO tag: add its fold optimum as one extra start")
+    ap.add_argument("--reuse-fit", action="store_true", help="reuse the --seed-from fold fits unchanged")
     ap.add_argument("--tag", required=True)
     a = ap.parse_args()
     opts = {"kdiff25": a.kdiff25, "free_kdiff": a.free_kdiff, "parent": a.parent, "lab_sd": a.lab_sd,
             "likelihood": a.likelihood, "fixed_parent": a.fixed_parent, "q10": a.q10, "sitar_df": a.sitar_df,
             "grid": a.grid, "no_rerun": a.no_rerun, "set": a.set, "sd_mult": a.sd_mult,
-            "offset_rule": a.offset_rule, "v2": a.v2}
+            "offset_rule": a.offset_rule, "v2": a.v2, "seed_from": a.seed_from, "reuse_fit": a.reuse_fit}
     series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule)
     folds = a.folds.split(",") if a.folds else sets_mt.folds()
     OUT.mkdir(parents=True, exist_ok=True)
