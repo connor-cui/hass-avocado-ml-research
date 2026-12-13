@@ -1,9 +1,9 @@
 # Micro-Tom arm: analysis protocol (Phase 2 DRAFT, not frozen)
 
-AI-drafted (Claude), 2026-12-11, v0.6 (Phase 1 counts filled 2026-12-12; unverified-design rule and section 14 rewording, rounds 1-2, 2026-12-13). It binds nothing until the student approves it together with the test list
+AI-drafted (Claude), 2026-12-11, v0.7 (Phase 1 counts filled 2026-12-12; unverified-design rule, section 14 rewording rounds 1-2 and the two pre-freeze reviews' fixes, 2026-12-13). It binds nothing until the student approves it together with the test list
 (Phase 3), it is copied to `docs/micro-tom_protocol_FROZEN_<date>.md`, and its SHA-256 is recorded in
-`docs/micro-tom_protocol_hashes.md`. Written **before any Micro-Tom ethylene value is digitised or viewed** in this
-arm. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
+`docs/micro-tom_protocol_hashes.md`. Written before any Micro-Tom ethylene value is digitised in this arm. Some
+development series were seen or partly exposed in earlier project work (section 4); no test series was. It follows the brief (`docs/cultivar_session_brief.md` v3, Phase 2) and the approved claim page
 (`docs/micro-tom_context_and_claims.md` v2.1). Where they conflict, the claim page governs and the conflict is logged.
 
 Choices marked **(C)** were made by Claude under the student's 2026-12-11 instruction "don't ask me for choices, just
@@ -148,7 +148,18 @@ full text was closed.
     be attributed, so it is reported as a limitation, not applied. Applied on top of the series rule, it removes
     Northwest A&F from the test and Meijo from the secondary list. Like the any-series rule, it removes clusters
     from the test only. It is reported beside the primary result.
-- Seen series (four-source check) may be used for development, never as primary tests. Earlier digitisations
+- **Earlier full-text reads of test papers (all design-only; none is exposure).** The claim page (section 7) and the
+  exposure audit record:
+  - C300 (Akdeniz): Methods and abstract quoted; Fig. 2 not inspected; the control outcome is not stated;
+  - C153 (Volcani): full text read for design facts; no outcome recorded;
+  - C017 (Northwest A&F): full text downloaded and hashed for an image queue; no note on its content; not digitised;
+  - C132 (UC Davis): Results text read, which gives the C132a/C132b ruling above.
+  None records a value, timing, height or shape of a test series. The any-series rule (C132) and screener-strict
+  (C316) are the named sensitivities for the contacts that do bear on a cluster.
+- **Combined reading:** screener-strict together with the any-series rule leaves P17 and P27, so G = 2. This is
+  reported with the claim page 6a rows for G = 2 (descriptive).
+- Seen series (by the four-source check: the main session's notes, the claim page, earlier digitisation files and
+  earlier result files) may be used for development, never as primary tests. Earlier digitisations
   may serve as one of the two digitisation passes, labelled as such, never alone.
 
 ## 5. Clusters, go/no-go and the split rule
@@ -226,9 +237,11 @@ full text was closed.
   other basis, or unresolved units, c_i = 1 % of the series' maximum. A sensitivity applies the 1 % rule to every
   series.
 - **Error model:** Gaussian on z = log(y + c). Total SD = sqrt(sigma^2 + sd_dig^2), where sd_dig is the per-point
-  digitisation floor of `model/ailsa_craig/fit_ac.py` (bug fix 11): 3 % of the value plus max(point tolerance, 1 %
-  of the series' full scale) in quadrature, carried to the log scale. It is doubled for line-only, hidden-marker or
-  low-resolution figures, and a time-axis term sigma_t |dy/dt| is added where day placement is uncertain.
+  digitisation floor of `model/ailsa_craig/fit_ac.py` (its numbered fix 11): 3 % of the value plus max(point tolerance, 1 %
+  of the series' full scale) in quadrature, carried to the log scale. "Point tolerance" is the value uncertainty the
+  digitisers report for a point. sd_dig is doubled for line-only, hidden-marker or low-resolution figures. Where
+  day placement is uncertain, a time-axis term sigma_t |dy/dt| is added, where sigma_t is the digitisers' reported
+  day uncertainty (default: half the smallest labelled tick interval).
   Sensitivities: 0, 1 and 2 x sd_dig; a Student-t likelihood with nu = 4.
 - **Lab scale:** a log scale factor per lab x basis, prior N(0, 0.6^2), soft sum-to-zero over the training labs.
   Cold start uses scale 1, which the primary shape score does not see.
@@ -475,27 +488,46 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 
 | # | Choice | Alternative not taken | Reason |
 |---|---|---|---|
-| 1 | Series rule primary; any-series and screener-strict as sensitivities | any-series rule primary | the claim page section 7 logic; both lists reported |
-| 2 | Breaker and immature-green starts secondary in test | admit them | the stage group cannot be built from development; a forecast would test the fallback |
+| 1 | Series rule primary; any-series and screener-strict as sensitivities | any-series rule primary | the claim page section 7 logic; every list reported |
+| 2 | Breaker and immature-green starts secondary in test, fit-only in development | admit them | the stage group cannot be built from development; a forecast would test the fallback |
 | 3 | Stage-axis series secondary unless the axis check finds time | map stages to days | the mapping would be part of the tested model |
-| 4 | Volcani admitted to the primary test under the grid rule (if cultivar confirmed) | secondary only | the brief provides the grid rule; the tie rule is conservative |
+| 4 | Volcani admitted to the primary test under the grid rule (wild type by the background rule, choice 11) | secondary only | the brief provides the grid rule; the tie rule is conservative |
 | 5 | Unexposed secondary-only clusters kept out of development | use them for development | keeps possible future test labs unspent |
-| 6 | Mock and sparse series weighted 0.5 | weight 0 or 1 | two of three development labs are mock-only |
-| 7 | Ailsa Craig parent primary, avocado sensitivity | the reverse | same species, same parameterisation |
+| 6 | Mock series weighted 0.5; sparse series 0.5 in fits and never scored | weight 0 or 1 | the only stated-temperature primary series of P04 and P05 are mock; dropping them leaves one such lab |
+| 7 | Ailsa Craig parent primary, avocado sensitivity | the reverse | same species, same parameterisation; the UC Davis overlap is disclosed (section 8) |
 | 8 | Published figure primary over author data | author data primary | checkable; avoids selective replies |
-| 9 | Scoring date 2027-06-01 (fallback to 2027-11-30) | a later date | leaves time for Phases 4-7 and for new labs to appear |
+| 9 | Scoring date 2027-06-01 (fallback to 2027-11-30); one fixed late search on 2027-05-01 | a later date; ad hoc additions | leaves time for Phases 4-7; additions are mechanical, not chosen |
+| 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |
 | 11 | Wild type of a transgenic study taken as its stated Micro-Tom background | require the wild type to be named | the field's convention; the strict cultivar set drops such rows |
+| 12 | Development clusters with only secondary-class series are fit-only, not scoring folds | score them with the fallback f0 | the held-out forecast would test the fallback |
+| 13 | Unverified-design rows count nowhere until a dated addendum confirms the design | class them from abstracts | design facts must be checked, not guessed |
 | 14 | Exposure judged per role (primary or secondary series) | per cluster, primary series only | an exposed series cannot be a clean test of any kind |
 | 15 | Sensitivity readings remove clusters from the test only, never add them to development | move them to development | the development fit stays fixed across readings |
 | 16 | Methods governs over a legend; "TGRC" read as LA3911 | treat conflicts as unstated | Methods specifies conditions; TGRC's Micro-Tom accession |
 | 17 | Unstated-temperature development series scored by the grid rule | fit only | development then mirrors the test |
 | 18 | Screener-strict counts only contacts tied to a named series or key range | count the unattributed general note | an unattributed note would expose every cluster equally and test nothing |
-| 19 | A fold needs a scored series with at least 4 points | any primary-class series | a sparse series is fit only, so it cannot be held out and scored |
-| 13 | Unverified-design rows count nowhere until a dated addendum confirms the design | class them from abstracts | design facts must be checked, not guessed |
-| 12 | Development clusters with only secondary-class series are fit-only, not scoring folds | score them with the fallback f0 | the held-out forecast would test the fallback |
-| 10 | 1 % offset for non-fresh-weight or unresolved units | a dry-matter conversion | no verified Micro-Tom dry-matter fraction; the score is scale-free |
+| 19 | A fold needs a scored series with at least 4 points | any primary-class series | a sparse series is never scored |
+| 20 | A screener that met Results text, recorded nothing and passed nothing on does not expose a cluster | treat any contact as exposure | exposure is what can steer the main session's choices; screener-strict is the sensitivity |
+| 21 | The primary package always goes to the test; passing variants are labelled secondaries | test the best development variant | removes a choice made after development results |
+| 22 | H1 tested only at G >= 6; G 3-5 is estimation | test H1 by the interval at G 3-5 | the claim page's claim ceiling |
+| 23 | Phase 4 design facts decided from Methods text by a metadata-only subagent; ambiguity kept with a label | digitisers decide | the people who decide never see values |
+| 24 | Bayesian summary: d_j ~ N(mu, tau^2), tau scale from development with a floor of 0.05 | model within-lab SE | within-lab SE is not estimable from 1-2 series per lab |
+
+**Terms.**
+- **Phases:** 3 freeze and test lock-away; 4 digitisation; 5 fitting; 6 baselines; 7 development leave-one-lab-out
+  and diagnostics; 8 external scoring (`docs/cultivar_session_brief.md`).
+- **Pooling protocol:** the project's separate cross-cultivar analysis plan, which must be frozen before any arm is
+  scored.
+- **Partly exposed:** something about a series' outcome is known, but not enough to fix its shape score (claim page
+  section 7).
+- **Tolerance:** for fits, 0.1 in negative log-likelihood (section 8); for digitisation, the digitisers' reported
+  point and day uncertainty (section 7).
 
 ## 16. Open items before the freeze
+- Done 2026-12-13: two independent pre-freeze reviews (cold read; methods and statistics). Their findings were fixed
+  by rewording in v0.7 (`results/protocol/prefreeze_review_*.md`).
+- **Precondition for the freeze:** the student's hypothesis sentence (claim page section 1), added by a hashed
+  addendum.
 
 - Done 2026-12-13: Phase 1 closed (fourth check; inventory hashed at 691a967).
 - Done 2026-12-11: the Volcani cultivar check (section 5), the axis-type check (section 3) and the Scott & Harbaugh record (section 1).
