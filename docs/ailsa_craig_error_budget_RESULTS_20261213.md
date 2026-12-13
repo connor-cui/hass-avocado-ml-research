@@ -72,15 +72,23 @@ Same rule for both models, copied from evaluate_ac fix 15; score is the RMS log 
 - The template still leads on the mean; cap beats it in 1/5 labs.
 - The base column reproduces the official step-3 warm scores within 0.03 per lab.
 
+**Correction (22:05, same-readings comparison).** Scored on the same readings, the warm forecasts are worse than the
+cold forecasts in 4/5 labs for both models (cold on readings 3 onward: base 0.831, cap 0.802; warm: base 0.988, cap
+0.703; only SAL07 improves). One reading gives the same mixed picture (cap 0.594 vs its cold 0.838 on readings 2
+onward, but only 3/6 labs improve). So the early readings mislead the onset rather than measure it. The comparison
+between variants under the warm rule stands, but the warm rule itself hurts. Likely mechanism (a hypothesis): the
+model's pre-climacteric ethylene is too high, so low early readings push the onset late. This also explains the
+template's warm lead.
+
 ## What this means for the model and the paper
 
 1. **The kinetic core transfers.** The case for reusing a mechanistic model across laboratories is about its rates,
    and here the rates carry over.
 2. **Onset is the binding constraint.** For every variant, the limit is predicting onset from literature data, which
    lack a harvest-maturity covariate. The Micro-Tom arm reached the same conclusion independently: with each method's
-   onset known, it draws with SITAR. A maturity covariate, or one or two early readings, is the practical fix.
-3. **The capacity term is worth a declared test.** It fixes about a third of the structural floor, and it pays off
-   once onset is measured. It belongs as a declared secondary in a future locked test, not in test B's frozen primary.
+   onset known, it draws with SITAR. A maturity covariate is the practical fix. Early readings help only once the pre-climacteric level is modelled correctly.
+3. **The capacity term is worth a declared test.** It fixes about a third of the structural floor and wins with an
+   oracle onset. Early readings do not yet supply that onset, because the model's pre-climacteric level is wrong. It belongs as a declared secondary in a future locked test, not in test B's frozen primary.
 4. **Caveats.**
    - The capacity variant was chosen after an in-sample shape check.
    - Two of the six labs are the test-A labs.
