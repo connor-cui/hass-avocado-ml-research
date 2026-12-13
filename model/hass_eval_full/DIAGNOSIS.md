@@ -85,3 +85,18 @@ constant temperatures, no storage transfers), not a coding error.
 
 Any fix designed from this file must be tested on data not used here (see the overnight research pass,
 `research_notes/Hass storage ethylene threshold fixes/`).
+
+## 7. Intervals for a new source (added 03:20; `eval_intervals.py`, leave-one-source-out conformal on contrasts)
+
+| Model | 90% coverage (rows / source-weighted) | Mean 90% width (log days) | Interval score 90 (source-weighted) |
+|---|---|---|---|
+| M0 + conformal | 0.74 / 0.85 | 2.57 | 4.63 |
+| FIT-LOSO + conformal | 0.77 / 0.85 | 1.95 | 3.96 |
+| E-AGE-LOSO + conformal | 0.76 / 0.84 | 1.74 | 3.88 |
+| BLIND + conformal | 0.81 / 0.83 | 2.13 | **3.35** |
+
+Even intervals built from other sources' residuals under-cover rows (heavy-tailed, source-clustered errors) and are
+very wide (a 90% band of 2.6 log units is a 13-fold range in days). For a new source the between-source spread
+dominates, and no current model gives a useful storage interval. Exploratory zero-parameter variants
+(`explore_fixes.py`: System-1 basal ethylene; lot-speed scaling from the lot's own control) changed contrast MAE only
+from 0.80 to 0.74-0.90.
