@@ -202,7 +202,8 @@ full text was closed.
   - Secondary test list: Meijo P28 (C301a, C301b, stage axes).
   - UC Davis C132b (12.5 C, partly exposed): secondary extrapolation check (section 11.7).
 - **Go/no-go,** assessed once, at the Phase 3 freeze: go if there are at least 3 qualifying clusters, at least 2
-  development scoring folds and at least 2 test clusters. If Phase 4 later leaves fewer than 2 folds, claim page 6d
+  development scoring folds and at least 2 test clusters. (The claim page, 6c, says "2 development clusters".
+  Counting scoring folds is stricter, because every fold is a cluster; the difference is logged.) If Phase 4 later leaves fewer than 2 folds, claim page 6d
   applies (development reported as incomplete; the test still runs). If it leaves fewer than 3 test clusters, the
   claim page row for the realised G applies. Otherwise stop after Phase 2 with the claim page's section 6c wording. Under the strict structure
   Toulouse and USP merge (S02), so development has 2 clusters. That still passes, but leave-one-lab-out then has a
@@ -514,8 +515,8 @@ list. Every difference is resolved by rewording the rule, never by changing a se
 | 24 | Bayesian summary: d_j ~ N(mu, tau^2), tau scale from development with a floor of 0.05 | model within-lab SE | within-lab SE is not estimable from 1-2 series per lab |
 
 **Terms.**
-- **Phases:** 3 freeze and test lock-away; 4 digitisation; 5 fitting; 6 baselines; 7 development leave-one-lab-out
-  and diagnostics; 8 external scoring (`docs/cultivar_session_brief.md`).
+- **Phases** (`docs/cultivar_session_brief.md`): 3 test lock-away (with the freeze); 4 digitisation; 5 model transfer;
+  6 baselines; 7 development evaluation and diagnostics; 8 external test; 9 post hoc and sensitivity; 10 end product.
 - **Pooling protocol:** the project's separate cross-cultivar analysis plan, which must be frozen before any arm is
   scored.
 - **Partly exposed:** something about a series' outcome is known, but not enough to fix its shape score (claim page
