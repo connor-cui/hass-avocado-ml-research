@@ -1,0 +1,72 @@
+series_id,cluster_primary,class,role,weight_label,rule,ambiguity
+C008,P01,unverified design,counts nowhere,none,s2 unverified design,
+C009,P02,unverified design,counts nowhere,none,s2 unverified design,
+C017,P03,primary,test primary,none,s3,"point count unverified (n_points=~8 (unv.)); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5)"
+C018a,P04,primary unstated temperature,development scoring fold (scored),T-unstated,s3; s11.4,"point count unverified (n_points=unv. (bench); 5 (stages)); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5)"
+C018b,P04,excluded (X2),excluded,none,s2 X2,
+C020,P04,primary,development scoring fold (scored),mock,s3,"point count unverified (n_points=4 (6 48 96 h plus 8 d subset; unv.)); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5)"
+C022,P03,primary,test primary,none,s3,"Methods 25 C vs legend 'room temperature': Methods governs (s2), so primary not unstated; point count unverified (n_points=unv. (every 3 d)); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5)"
+C027,P05,excluded (X2),excluded,none,s2 X2,
+C029,P06,unverified design,counts nowhere,none,s2 unverified design,
+C035,P05,stage axis,"development, descriptive only",none,s3 (axis-type check),
+C038,P06,excluded (X2),excluded,none,s2 X2,
+C040,P04,excluded (X2),excluded,none,s2 X2,
+C042,P04,excluded (X2),excluded,none,s2 X2,
+C054,P03,unverified design,counts nowhere,none,s2 unverified design,
+C057,P04,excluded (X2),excluded,none,s2 X2,
+C063,P07,unverified design,counts nowhere,none,s2 unverified design,
+C064a,P05,primary,development scoring fold (scored),mock,s3,"point count unverified (n_points=unv.); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5); time axis 'days after harvest (unv.)'"
+C064b,P05,primary,development scoring fold (scored),mock,s3,"point count unverified (n_points=unv.); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5); time axis 'days after harvest (unv.)'"
+C077,P04,excluded (X2),excluded,none,s2 X2,
+C085,P04,excluded (X2),excluded,none,s2 X2,
+C091,P04,excluded (X2),excluded,none,s2 X2,
+C094,P08,excluded (X2),excluded,none,s2 X2,
+C106a,P09,primary,development scoring fold (scored),none,s3,"point count unverified (n_points=unv.); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5)"
+C106b,P09,excluded (X4),excluded,none,s2 X4,
+C111,P04,primary unstated temperature,development scoring fold (scored),mock+T-unstated,s3; s11.4,
+C114,P10,breaker or immature-green start,"development, fit only (not a fold)",T-unstated,s3,
+C115,P11,excluded (X2),excluded,none,s2 X2,
+C116,P12,unverified design,counts nowhere,none,s2 unverified design,
+C117,P04,primary unstated temperature,development scoring fold (scored),mock+T-unstated,s3; s11.4,"harvest '33 DPA (early MG)' vs C138 '32 DPA (immature green)'; class rests on the paper's own MG definition (s3); if not MG it becomes IG start, fit only; point count unverified (n_points=unv.); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5)"
+C120,P04,excluded (X2),excluded,none,s2 X2,
+C131,P13,excluded (X4),excluded,none,s2 X4,
+C132a,P13,primary,test primary,none,s3,"point count unverified (n_points=unv.); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5); unexposed only under the claim-page s7 rule cited in s4 (claim page not readable here: gap); any-series rule removes P13"
+C132b,P13,12.5 C arm,secondary extrapolation,none,s3; s11.7,
+C132c,P13,excluded (X4),excluded,none,s2 X4,
+C133,P14,excluded (X2),excluded,none,s2 X2,
+C138,P04,breaker or immature-green start,"development fold, fit only",mock,s3,
+C141,P15,excluded (X2),excluded,none,s2 X2,
+C142,P04,excluded (X2),excluded,none,s2 X2,
+C150,P16,unverified design,counts nowhere,none,s2 unverified design,
+C151,P09,excluded (X2),excluded,none,s2 X2,
+C153,P17,primary unstated temperature,test under the temperature-grid rule,T-unstated,s3; s11.4,"point count unverified (n_points=unv.); a 2-3 point count in Phase 4 would add sparse (fit only) or, for a test series, end qualification (s5); Micro-Tom only via the s1 background rule (stated in s5); drops under strict cultivar"
+C154,P04,excluded (X2),excluded,none,s2 X2,
+C156,P18,excluded (X2),excluded,none,s2 X2,
+C159,P19,unverified design,counts nowhere,none,s2 unverified design,
+C162,P20,unverified design,counts nowhere,none,s2 unverified design,
+C176,P15,excluded (X2),excluded,none,s2 X2,
+C177,P21,excluded (X2),excluded,none,s2 X2,
+C179,P22,excluded (X2),excluded,none,s2 X2,
+C185,P23,excluded (X2),excluded,none,s2 X2,
+C201,P24,unverified design,counts nowhere,none,s2 unverified design,
+C217,P25,excluded (X2),excluded,none,s2 X2,
+C224,P13,unverified design,counts nowhere,none,s2 unverified design,
+C225,P13,unverified design,counts nowhere,none,s2 unverified design,
+C231,P13,excluded (X4),excluded,none,s2 X4,
+C267,P10,duplicate,follows duplicate,none,s2 X5,
+C278,P04,unverified design,counts nowhere,none,s2 unverified design,
+C283,P16,excluded (X2),excluded,none,s2 X2,
+C289,P26,unverified design,counts nowhere,none,s2 unverified design,
+C293,P15,unverified design,counts nowhere,none,s2 unverified design,
+C298,P05,unverified design,counts nowhere,none,s2 unverified design,
+C299,P04,excluded (X2),excluded,none,s2 X2,
+C300,P27,primary,test primary,none,s3,
+C301a,P28,stage axis,secondary test list,none,s3 (axis-type check),
+C301b,P28,stage axis,secondary test list,none,s3 (axis-type check),also breaker start; stage axis governs either way (both secondary)
+C302,P09,unverified design,counts nowhere,none,s2 unverified design,
+C316,P03,excluded (X2),excluded,none,s2 X2,
+C324,P04,excluded (X2),excluded,none,s2 X2,
+C350,P29,unverified design,counts nowhere,none,s2 unverified design,
+C390,P05,duplicate,follows duplicate,none,s2 X5,fulltext_seen not yes also meets the s2 unverified-design test; X5 duplicate (named in s2) taken; counts once via C035
+C391,P05,unverified design,counts nowhere,none,s2 unverified design,
+C442,P04,unverified design,counts nowhere,none,s2 unverified design,design from abstract only (fulltext_seen=no)

@@ -29,3 +29,24 @@ AI-written (Claude), 2026-12-13.
 | 11 | "Figure viewed" read as seen | none | Section 4 says so explicitly |
 
 **Next:** a fresh subagent repeats the check on v0.5 (round 2). The lists must match row for row.
+
+## Round 2 (fresh subagent, draft v0.5)
+
+**Result: the lists match row for row.** There are 0 role differences in 71 rows, and the weight labels agree.
+- G = 4 under the series rule; 3 under the any-series rule (P13 drops); 3 under screener-strict (P03 drops).
+- G = 1 under the strict cultivar definition (P13 only): counts only.
+- Scoring folds P04, P05 and P09; P10 development fit-only; P28 secondary; C132b extrapolation.
+- GO under both cluster structures.
+
+It raised five wording points. None changes a role on the current data; draft v0.6 settles them by rule:
+
+| # | Point (v0.5) | Resolution in v0.6 |
+|---|---|---|
+| 1 | C132a's exposure rested on the claim page, which the checker could not read | Section 4 restates the claim page's fixed UC Davis ruling |
+| 2 | Screener-strict: the audit also records unattributed screener contact (a general Phase 1 note; web-search summaries in batches 9-12) | Section 4: only contacts tied to a named series or key range count. Batches 9-12 (C371-C499) hold no eligible series of a test or secondary cluster. The general note is reported as a limitation (choice C18) |
+| 3 | If a fold's only scored series turned out sparse (2-3 points), was it still a fold? | Section 5: a fold needs a scored series with at least 4 points; otherwise it becomes fit-only, logged before any development score (C19) |
+| 4 | C117 "33 DPA (early MG)" vs C138 "32 DPA (immature green)" | Section 3: the paper's own stage words decide; days after anthesis alone do not set a stage. C117 stays primary and C138 stays immature green, as both lists had them |
+| 5 | C390 also meets the unverified-design test | Section 2: X5 is applied first, so duplicates follow their paper |
+
+C022's possible non-independence from C017 matters only within P03. Labs are equally weighted (section 6), so it
+does not change G.
