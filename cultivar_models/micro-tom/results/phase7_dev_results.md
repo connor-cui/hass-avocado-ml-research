@@ -153,6 +153,25 @@ our construction. Lab means, then mean over the 3 held-out labs:
 - 50 % coverage stays low for the model (0.36), and the observed peaks still sit above its band. This is the
   peak-form limit, which onset spread cannot fix.
 
+### Skill against the number of early measurements, k = 0-3 (exploratory; design logged before running)
+
+`scripts/micro_tom/early_points_mt.py`. All k are scored on the same points (index >= 3), so only series with at
+least 5 points enter. P09 is one series scored on 2 points, so its numbers are fragile. Mean over the 3 labs (shape
+score; lower is better):
+
+| k (early points used) | model | SITAR | flat curve |
+|---|---|---|---|
+| 0 (cold start) | 0.653 | 0.617 | 0.613 |
+| 1 | 1.139 | 0.817 | 0.613 |
+| 2 | 0.963 | 0.895 | 0.613 |
+| 3 | 0.926 | 0.706 | 0.613 |
+
+- **Early measurements do not rescue the forecasts.** For both methods, refitting to the first 1-3 points makes the
+  later shape worse than the cold start. The first points are mostly pre-climacteric, so they say little about when
+  the rise begins, and fitting them pulls the curve. This matches the declared k = 2 warm result (descriptive).
+- Onset information would have to come from a covariate measured at harvest (colour, days after anthesis), not from
+  a few early ethylene readings. The source papers do not report one consistently.
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
