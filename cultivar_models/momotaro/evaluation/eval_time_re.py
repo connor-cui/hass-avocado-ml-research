@@ -211,7 +211,9 @@ if __name__ == "__main__":
     for s in ser0: s["y"] = None; s["z"] = None
     done = {(r["scenario"], r["rep"]) for r in load_rows() if "ea" in r}
     if batch.startswith("lotref:"):  # the chosen model on the lot-clock cells it lacks (12-13 lot-clock rule)
-        m = batch.split(":", 1)[1]; assert m in MODELS, m
+        m = batch.split(":", 1)[1]
+        if m not in ("re30", "mf05", "both", "sh20", "lsh"):
+            raise SystemExit(f"lotref takes the model chosen by the struct and lag rules, not {m}")
         BATCHES[batch] = [("lotscale", 0.1, 59.0, m), ("scale", 0.0, 59.0, m)]; N_REPS[batch] = 8
     jobs = [(ser0, sc, rep) for rep in range(N_REPS[batch]) for sc in BATCHES[batch] if (sid(sc), rep) not in done]
     print("jobs to run", len(jobs), flush=True)

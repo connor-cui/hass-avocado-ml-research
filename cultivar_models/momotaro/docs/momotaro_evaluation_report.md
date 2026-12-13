@@ -562,15 +562,16 @@ Added lots get their own free f0 (not a measured maturity); windows 25 days at 1
   17.5 C cuts the SD from 7.2 to 2.8 (same maturity). At Ea 90 neither 15 nor 17.5 C takes off at f0 0.24 (both
   7.8, the gain coming from the 20 and 25 C arms); only riper lots (f0 0.35) at 17.5 C bring it to 4.5. So at high Ea
   the gain depends on fruit being riper as well as on temperature. Adding 15 C time (to day 40 or 60), a 12 C arm or
-  a second 15 C lot at the A3 maturity changes the local SD by nothing at Ea >= 85, because those series stay below
+  riper 15 C lots (f0 0.35 or 0.5) change the local SD by nothing at Ea >= 85, because those series stay below
   the threshold; a second 20 C lot does help a little at every Ea (10.0 to 9.3 at Ea 90).
 - **One clock per lot keeps most of the temperature contrast at moderate Ea.** At Ea 59-75 a lot-level clock recovers
-  77-98 % of the precision that per-series clocks lose; at Ea 90 on the real design only about 25 % (11.0 vs 11.3
-  and 10.0), and about 30 % for split lots at 15/20/25 C. The lot clock cannot absorb a timing error specific to one
-  temperature inside a lot (the struct scenario), so it is a sensitivity analysis, not a replacement; its recovery
+  77-98 % of the precision that per-series clocks lose; at Ea 90 it recovers only about 25-30 % when no cold arm takes off (real design 11.0 vs 11.3
+  and 10.0; split lots at 15/20/25 C), but 89-94 % with riper lots split across 17.5/20/25 C. The lot clock cannot
+  absorb a timing error specific to one temperature inside a lot (the per-series scale and lag scenarios), so it is a sensitivity analysis, not a replacement; its recovery
   study is queued (deviations log 12-13).
-- Design statement for the paper, with these caveats: new lots split across about 17.5, 20 and 25 C would narrow Ea
-  most at moderate Ea; at Ea near 90 they help only if the lots are riper than the A3 lot. The model here estimates a
+- Design statement for the paper, with these caveats: at Ea 59 any extra split lots help about equally (15/20/25 C
+  1.95, 17.5/20/25 C 1.99, frozen); a 17.5 C cold arm matters from about Ea 75 (2.8 vs 7.2); at Ea near 90 split lots
+  help only if they are riper than the A3 lot. The model here estimates a
   free f0 per lot; measured maturity per lot was not modelled.
 
 ## 9. Refinements: done, running, planned

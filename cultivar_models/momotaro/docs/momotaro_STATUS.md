@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-13 (05:00).
+GitHub. Last update: 2026-12-13 (04:45).
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
