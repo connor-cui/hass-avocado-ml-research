@@ -493,3 +493,60 @@ def profile_interval(series, spec, name, res_free=None, tol=None, n_starts=2, se
     lo, cut_lo = side(lo_b)
     hi, cut_hi = side(hi_b)
     return lo, hi, xhat, cut_lo, cut_hi
+
+
+def profile_curve(series, spec, name, grid, res_free=None, n_starts=2, seed=SEED):
+    """Profile of `name` (own prior removed, as profile_interval) on a fixed grid (added 2026-12-13; calibration
+    study, sensitivity only). Walks outward from the prior-free minimiser, warm-starting each grid fit from its
+    inner neighbour. At every point it also evaluates re_logdet, so one pass gives both the joint-MAP profile and the
+    Laplace-corrected one (NaN where the correction fails). Returns a dict: grid (sorted, minimiser inserted),
+    dev_joint and dev_laplace (objective minus the minimum, NOT doubled; the 95 % chi-square cut is 1.92), xhat,
+    and the per-point objective and correction."""
+    pname = {"ea": "ea", "log_theta": "theta", "log_kclim": "kclim"}[name]
+    sp0 = Spec(**{**spec.__dict__, "drop_prior": tuple(set(spec.drop_prior) | {pname})})
+    if res_free is None:
+        res_free = fit(series, sp0, n_starts=n_starts, seed=seed)
+    xhat = float(res_free["params"][name])
+    lo_b, hi_b = bounds_for(name)
+    g = np.unique(np.clip(np.append(np.asarray(grid, float), xhat), lo_b, hi_b))
+    obj = np.full(g.size, np.nan); cor = np.full(g.size, np.nan)
+    i0 = int(np.argmin(np.abs(g - xhat)))
+
+    def corr(q):
+        try:
+            return re_logdet(q, series, sp0)
+        except RuntimeError:
+            return np.nan
+    obj[i0] = res_free["objective"]; cor[i0] = corr(res_free["params"])
+    for order in (range(i0 + 1, g.size), range(i0 - 1, -1, -1)):
+        prev = res_free["params"]
+        for i in order:
+            spv = Spec(**{**sp0.__dict__, "fixed": {**sp0.fixed, name: float(g[i])}})
+            centre = {k: v for k, v in prev.items() if k != name}
+            r = fit(series, spv, n_starts=1, seed=seed, centre=centre, check=False)
+            obj[i] = r["objective"]; cor[i] = corr(r["params"]); prev = r["params"]
+    # the grid fits can find a lower objective than the free fit (another basin); keep the true minimum
+    dev_j = obj - np.nanmin(obj)
+    tot = obj + cor
+    dev_l = tot - np.nanmin(tot) if np.isfinite(tot).any() else np.full(g.size, np.nan)
+    return {"grid": g.tolist(), "dev_joint": dev_j.tolist(), "dev_laplace": dev_l.tolist(), "xhat": xhat,
+            "objective": obj.tolist(), "correction": cor.tolist(), "free_objective": float(res_free["objective"])}
+
+
+def interval_from_curve(grid, dev, cut=1.92):
+    """Interval {x : dev(x) <= cut} from a profile on a grid, linear interpolation at the crossings, taken as the
+    hull of the points below the cut (a sensitivity reading; a curve with two separate dips gives the hull).
+    Returns (lo, hi, cut_lo, cut_hi); a side still below the cut at the grid edge returns the edge and True."""
+    g = np.asarray(grid, float); d = np.asarray(dev, float)
+    ok = np.isfinite(d) & (d <= cut)
+    if not ok.any():
+        return float("nan"), float("nan"), False, False
+    idx = np.flatnonzero(ok); a, b = idx[0], idx[-1]
+
+    def cross(i, j):
+        if not np.isfinite(d[j]):
+            return g[i]
+        return g[i] + (cut - d[i]) * (g[j] - g[i]) / (d[j] - d[i])
+    lo = g[0] if a == 0 else cross(a, a - 1)
+    hi = g[-1] if b == g.size - 1 else cross(b, b + 1)
+    return float(lo), float(hi), bool(a == 0), bool(b == g.size - 1)
