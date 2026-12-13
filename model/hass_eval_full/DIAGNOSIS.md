@@ -100,3 +100,13 @@ very wide (a 90% band of 2.6 log units is a 13-fold range in days). For a new so
 dominates, and no current model gives a useful storage interval. Exploratory zero-parameter variants
 (`explore_fixes.py`: System-1 basal ethylene; lot-speed scaling from the lot's own control) changed contrast MAE only
 from 0.80 to 0.74-0.90.
+
+## 8. Exploratory: ethylene-independent competence creep does not rescue the structure (`explore_competence.py`)
+
+Adding, during storage only, dR/dt += a exp(Ea_c ...) max(Rc - R, 0) on top of the System-1 basal ethylene term
+(grid a 0-0.5/day, Rc 0.26-0.5, Ea_c 0 or 19 kJ/mol; 85 combinations; chosen leave-one-source-out):
+source-weighted contrast MAE 0.660 (firmness milestone) and 0.638 (endpoint-matched) vs M0 0.635 / 0.617 and
+basal-only 0.646 / 0.629. The selected creep is always the smallest non-zero value. Raising R (or internal gas) in
+storage moves the fruit toward the autocatalytic take-off, so any gain at cold temperatures is paid for by earlier
+ripening in warmer storage. Within this loop structure, more storage progress and a flat temperature response
+cannot both be had; the storage memory has to enter somewhere other than R or gas (research pass pending).
