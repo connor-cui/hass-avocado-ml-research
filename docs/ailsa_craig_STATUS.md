@@ -23,6 +23,7 @@ session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last updat
     onset rule.
   - Early readings make forecasts worse than cold in 4/5 labs. Censoring the low ones does not rescue it (negative).
   - No maturity covariate exists for most of the 13 source series.
+  - Averaging over the onset spread is already in the official cold rule, so it was not retested.
   - Next: measure onset in test C (harvest age, colour, mass, jar volume, day-0 reading). That needs the student's OK
     for an exploratory plan alongside the test-C addendum. The capacity variant goes in as a declared secondary in a
     future locked test, not test B.

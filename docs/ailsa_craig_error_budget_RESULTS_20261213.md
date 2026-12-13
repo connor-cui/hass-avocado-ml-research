@@ -96,3 +96,8 @@ template's warm lead.
    - With 5-6 labs, none of this is significance-tested.
 
 Not in abstract A v5.1, by decision (see `docs/model_it_abstract_A_v5_DRAFT.md`, "v5.2 considered"). It goes to the talk and full paper.
+
+**Note (13 Dec, 23:45).** The onset report's recommendation 2, "average the cold forecast over the onset spread", is
+already how the official v2 cold rule works: `fixes_cold_official.py` averages one simulation per training-fold gap,
+weighted by lab, in log space. So cap's cold loss (0.913) already includes that averaging, and no separate test was run.
+The remaining onset fix needs new information about each curve: harvest maturity measured in test C.
