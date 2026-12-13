@@ -463,6 +463,40 @@ width, interval score, standardised-error SD, sigma-hat.
 Earlier wording kept for the record: item 1 of the 12-10 diagnosis said 99 % of the Ea information is the A3 15 C
 trace; 5c showed that is the conditional share only, and the timing error comes from 20 C vs 25 C.
 
+### 8b. Diagnostic sweep (12-13; `evaluation/metrics_sweep.py`, `results/evaluation/metrics_sweep.csv`)
+Synthetic only; fits nothing; reads every saved recovery row. The struct cells (re30, mf05, both) had only 4-5 of 8
+replicates when this was run, so their numbers are provisional. Prior-free errors use the profile minimiser; t is
+the mean error over its standard error across replicates.
+
+- **W1. Upward prior-free Ea bias with the timing random effect at Ea 59, shrinking as tau grows.** Under a 10 %
+  rate spread: tau 0.05 +8.1 (t 4.2, 8/8 positive), tau 0.1 +4.6 (t 2.9, 9/12), tau 0.2 +2.8 (t 0.9), tau 0.3 +1.5
+  (n 5, t 0.3). With no perturbation, tau 0.1 gives +2.7 (t 1.7) and `both` +8.0 (n 4, t 3.5). The truth sits in the
+  lower part of these intervals (mean position 0.29-0.40 of the width; 0.5 is centred) and the joint-mode sigma is
+  4-13 % low. Reading: a joint-mode (h-likelihood) bias, not lot noise; the Laplace-corrected profile in the
+  calibration study tests one remedy.
+- **W2. A lag is not a change of rate.** Under 1-day lags the fitted log time-scales do not follow the lags (slope
+  0.03, tau 0.1 and 0.3); the maturity offsets do (correlation 0.64-0.66) but the Ea bias stays at -5 to -6 (tau 0.1:
+  -6.1, t -2.6, 10/12 negative; mf05 and both about -5.5, n 5). The error tracks the 15 C and 20 C series' lags
+  (correlations 0.64-0.84). For this ODE a different start is a shift of the climacteric state only, not of the
+  whole state vector, so it cannot copy an exact lag.
+- **W3. At Ea 90 the misses are confident.** Prior-free bias -11.7 (t -2.5, 7/8 low) with the random effect; the
+  truth sits at 0.73 of the interval; the largest errors come with the narrowest intervals (Spearman -0.79; frozen
+  -0.55), and the interval is asymmetric upward (median 1.1 x). Coverage is 8/8 only because most intervals are
+  wide.
+- **W4. A new lot's 15 C peak day is unstable under maturity differences.** Under a logit-f0 lot offset of SD 0.3
+  the median 15 C peak-day error is -4.7 to -9.2 days in every model (frozen, re10, re30, mf05, both), while 20 and
+  25 C peaks stay within about a day. The maturity random effect recovers the offsets well (correlation 0.95) and
+  still misses the new-lot peak: the fitted A3 f0 sits only about 0.1-0.3 logit units from the truth, but near the
+  15 C threshold the take-off time is very sensitive to f0. A point forecast of a new lot's 15 C peak is therefore not
+  a usable output; a predictive distribution (including the chance of no take-off) is needed.
+- **Width does not track error at Ea 59** (Spearman between |error| and width -0.3 to +0.3 in most random-effect
+  cells), so a wide interval is not a warning sign there.
+- **Paired tests on identical datasets** (`metrics_sweep.json`, `paired`): the only significant ones remain
+  frozen vs re10 at s 0 (frozen better interval score 11/12, p 0.006) and re10 vs re20 at s 0.1 (re10 better 8/8,
+  p 0.008). Under lags `both` has a smaller |error| than every other model on 5/5 (p 0.06 each), suggestive only.
+
+Research on these four points (W1-W4): `reports/Momotaro bias lag and threshold fixes.md` (running 12-13).
+
 ## 9. Refinements: done, running, planned
 
 | Item | Status | Protocol status |
