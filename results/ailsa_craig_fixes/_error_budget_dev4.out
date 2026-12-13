@@ -1,0 +1,60 @@
+{
+ "lab_mean_cold_log_rmse": 1.3853566248807836,
+ "per_lab": {
+  "CAN09": 1.1912,
+  "GAM20": 1.5978,
+  "MA16": 1.4821,
+  "SAL07": 1.2703
+ },
+ "pointwise_cold_log_rmse": 1.594673366301072,
+ "crps_mean": 1.1382132881526337,
+ "cov90": 0.49333333333333335,
+ "cov50": 0.28,
+ "rise_log_rmse": 1.8554424395120974,
+ "low_signal_bias": -2.1600363297203824,
+ "median_dw": 0.11562873964510147,
+ "crps_hier": 1.1165429695667826,
+ "cov90_hier": 0.52,
+ "cov50_hier": 0.29333333333333333,
+ "n_points": 75,
+ "variant": "base",
+ "starts": 8,
+ "minutes": 10.7,
+ "dev_set": "screened_x4_20261205",
+ "seeded_from_base": false
+}
+base {'lab_mean_cold_log_rmse': 1.127, 'pointwise_cold_log_rmse': 1.159, 'crps_mean': 0.671, 'cov90': 0.747, 'cov50': 0.427, 'rise_log_rmse': 1.472, 'low_signal_bias': -1.555, 'median_dw': 0.344, 'crps_hier': 0.671, 'cov90_hier': 0.747, 'cov50_hier': 0.427, 'max_threshold_check_vs_simulate_ac': 0.0}
+fold CAN09 done
+fold GAM20 done
+fold MA16 done
+fold SAL07 done
+
+all 6 labs (lab-mean series log-RMSE):
+       R0_cold  R1_oracle_onset  R1b_oracle_level  R2_onset_and_level  R3_insample_kinetics
+held                                                                                       
+CAN09    1.091            0.663             0.257               0.118                 0.110
+GAM20    0.832            0.627             0.705               0.429                 0.383
+MA16     1.105            0.827             0.646               0.804                 0.465
+SAL07    1.479            0.679             0.717               0.628                 0.599
+R0_cold                 1.127
+R1_oracle_onset         0.699
+R1b_oracle_level        0.581
+R2_onset_and_level      0.495
+R3_insample_kinetics    0.389
+onset first: onset 38%, level 18%, kinetics transfer 9%, structural floor 35%
+level first: level 48%, onset 8%
+
+4 original dev labs (lab-mean series log-RMSE):
+       R0_cold  R1_oracle_onset  R1b_oracle_level  R2_onset_and_level  R3_insample_kinetics
+held                                                                                       
+CAN09    1.091            0.663             0.257               0.118                 0.110
+GAM20    0.832            0.627             0.705               0.429                 0.383
+MA16     1.105            0.827             0.646               0.804                 0.465
+SAL07    1.479            0.679             0.717               0.628                 0.599
+R0_cold                 1.127
+R1_oracle_onset         0.699
+R1b_oracle_level        0.581
+R2_onset_and_level      0.495
+R3_insample_kinetics    0.389
+onset first: onset 38%, level 18%, kinetics transfer 9%, structural floor 35%
+level first: level 48%, onset 8%

@@ -101,3 +101,23 @@ Not in abstract A v5.1, by decision (see `docs/model_it_abstract_A_v5_DRAFT.md`,
 already how the official v2 cold rule works: `fixes_cold_official.py` averages one simulation per training-fold gap,
 weighted by lab, in log space. So cap's cold loss (0.913) already includes that averaging, and no separate test was run.
 The remaining onset fix needs new information about each curve: harvest maturity measured in test C.
+
+## 4. Clean four-lab repeat (no test-A series in any fit)
+
+Repeated on the primary development set only (9 series; CAN09, GAM20, MA16, SAL07; 3 training labs per fold).
+
+| Rung | 4 dev labs |
+|---|---|
+| R0 cold | 1.127 |
+| R1 + oracle onset | 0.699 |
+| R1b + oracle level | 0.581 |
+| R2 + oracle onset and level | 0.495 |
+| R3 in-sample rates (floor) | 0.389 |
+
+Attribution: onset 38 %, level 18 %, kinetics transfer 9 %, floor 35 %.
+
+The kinetics share is 9 % here, against 1 % in the six-lab set. Nearly all of it comes from MA16, the only 25 °C lab:
+holding it out leaves only 20 °C labs for training (R2 0.804 vs R3 0.465). In the three 20 °C labs the fold rates
+come close to the in-sample rates (0.118/0.110, 0.429/0.383, 0.628/0.599). So the rates carry over between labs at the
+same temperature, and carrying them to an unseen temperature costs more. The six-lab "1 %" partly reflects having
+more training labs and temperatures, test-A labs included. Use the four-lab numbers whenever provenance matters.
