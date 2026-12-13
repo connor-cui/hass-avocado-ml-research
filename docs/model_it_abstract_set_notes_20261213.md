@@ -14,3 +14,4 @@ AI-written (Claude). Collected from the arm sessions; each item is checked befor
 | 8 | Hass arm | T* = 3.9 C is a model property (1.1 C below the 5 C calibration limit), not a measured threshold; H v6 (main b541fee) replaces H's body; do not change the final H until the checked version arrives | H | Wait |
 | 9 | Hass arm | Optional E swap: "every miss on the ethylene-loss parameter k_diff" links E to H (k_diff sets the threshold, Sobol first-order 0.50-0.58) | E | Fit word for word (E is at 300) |
 | 10 | This session | Ailsa dev peak timing: the model is mid-pack against frozen competitors (1.60 d vs aligned mean curve 1.35 d), so no peak-timing claim in A | A | Done (deviations log 16:05) |
+| 11 | Momotaro arm (13 Dec, identifiability map) | The no-burst cliff at 15 C falls between Ea 59 and 80 kJ/mol at the reference maturity, not "about 85" as abstract D (final v4) says | D | Momotaro fixes in D v5; check before submission |
