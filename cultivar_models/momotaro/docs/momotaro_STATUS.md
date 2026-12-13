@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-13 (03:30).
+GitHub. Last update: 2026-12-13 (04:10).
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -16,7 +16,10 @@ GitHub. Last update: 2026-12-13 (03:30).
 
 **Running:** resume step 1, the struct batch, with **4 workers** (the Hass MCMC uses 8 of 14 threads); log on D:
 `Codex_Editing_downloads/momotaro/struct_run_20261213.log`. Each fit is saved when it finishes (rows are written in
-job order, so a finished fit waits for slower earlier ones). If the PC was turned off, rerun:
+job order, so a finished fit waits for slower earlier ones; later batches now save each fit as it finishes). The PC
+is shared with several other projects' runs tonight, so each worker gets well under one core: the struct batch will
+probably not finish by 09:00 (no struct row saved yet at 04:10; the 34 remaining fits need about 5 h of full CPU).
+If the PC was turned off, rerun:
 `C:/Users/cslha/AppData/Local/Python/pythoncore-3.12-64/python.exe -I evaluation/eval_time_re.py struct 4`.
 
 **Done overnight (all synthetic, all committed):** diagnostic metrics sweep (report 8b, weaknesses W1-W4); new-lot
@@ -28,11 +31,14 @@ peak study (report 8c: the 15 C new-lot peak sits at the take-off threshold); se
 running (deviations log 12-13 rows). Two independent critiques of the overnight work done and acted on: code
 review (`docs/reviews/code_review_20261213_overnight.md`; one bug fixed, report 8c corrected) and referee check
 (`docs/reviews/referee_20261213_8b_8c.md`; report 8b revised, calibration and lag rules repaired before any of
-their rows existed).
+their rows existed). Later: high-Ea design check and a lot-level clock option (report 8d; `Spec.time_re_level =
+"lot"`, sensitivity only, tested); at Ea >= 85 no colder or longer data help, riper lots split across 17.5/20/25 C do,
+and one clock per lot keeps most of the Ea precision that per-series clocks lose.
 
 **Queue after struct (in order, one study at a time, max 4 workers):** (a) struct summary + scoreboard + metrics
 sweep, apply the logged rule, write report 5i; (b) `eval_time_re.py lag 4` then `lag2 4`, apply the lag rule;
-(c) `eval_calib.py run <struct winner> scale59 4` (no fallback model), then `shift59`, then `scale90`; (d) delta band `sh10`/`sh30`.
+(c) `eval_calib.py run <struct winner> scale59 4` (no fallback model), then `shift59`, then `scale90`; (d) `eval_time_re.py lotclk 4`
+(rule logged); (e) delta band `sh10`/`sh30`.
 
 **Where the work stands (all synthetic):** timing random effect built and evaluated (report 5e-5h); per-series
 maturity random effect built (`Spec.f0_re_sd`); Laplace-corrected profile option built (`profile_interval(...,
