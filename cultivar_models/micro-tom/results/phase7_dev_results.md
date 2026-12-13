@@ -236,7 +236,8 @@ unweighted; 7 series in 3 labs.
   - It is compatible with a wrong initial climacteric state (the stage-group pooled gap): setting that one state
     from the peak day gives a curve that scores level with the SITAR template given the same information.
   - It is not explained by the temperature axis over 10-35 C.
-  - Individual rate constants (kclim, kdiff) and a uniform time stretch were not tested, so they are not ruled out.
+  - Rate oracles and a uniform time stretch were tested afterwards (next sections); kdiff and rate combinations
+    were not.
 - The oracle gaps vary widely within nominal mature green (logit gap 0.08 to 1.18, against pooled 0.09 to 0.49). A
   hypothesis consistent with the biological shift factor literature is that harvest maturity varies within a
   colour stage. Here it is a hypothesis, not a finding.
@@ -288,17 +289,30 @@ temperature, unweighted.
 curve's to 3 decimals. The 1 % flat-curve test does not catch this.
 † In P05 the factor sits at the search bound (Vmax x20, Km_clim x0.05), and the peak day is still missed by 1.0-2.1 d.
 
-- **The same peak day, very different curves.** In P04, kclim alone matches the observed peak day as exactly as
-  the initial state does (miss <= 0.013 d), but scores 1.68 against oracle f0's 0.55. A uniform time stretch, which
-  also matches the peak day by construction, scores 1.17. So it is not just when the curve peaks: changing the
-  initial climacteric state keeps the fitted curve's shape, while speeding up or slowing the kinetics distorts it.
-- No single rate and no uniform stretch comes close to oracle f0 on any summary (best: Km_clim 0.669, and that
-  partly through flattening and bound hits).
-- **Reading (development, exploratory, stronger than before):** among the quantities tested (the initial
-  climacteric state, three rates, a uniform time stretch, the Arrhenius temperature path), only the initial state
-  absorbs the timing error while keeping a good curve. This supports "the cold-start error sits in the onset state"
-  over the rate and temperature alternatives tested. kdiff (fixed in the primary package) and combinations of rates
-  were not tested. 7 series in 3 labs; P09 favours no one.
+> **Corrected after critique G** (`results/phase7_critique_G.md`): the first wording ("only the initial state
+> absorbs the timing error"; "supports 'the error sits in the onset state'") over-claimed and is withdrawn.
+
+- **The same peak day, very different curves.** In P04, kclim matches the observed peak day as exactly as the
+  initial state does (miss <= 0.013 d) but scores 1.68 against oracle f0's 0.55. A uniform time stretch (the cold
+  curve at c t; Vmax and Km are not rates, so this is a time rescaling rather than "every rate times c") scores 1.17.
+  - Peak width explains it. P04's half-height width is 8.9 d cold and 6.5-8.9 d with oracle f0, but 0.9-5.7 d with
+    kclim and 1.6-6.5 d with the stretch.
+  - Changing the initial state shifts the curve in time and keeps its width. Changing a rate or stretching time
+    rescales it.
+- kclim is not moved alone: the gap rule ties f0 to f*, which depends on kclim (logit f0 moves by -2.3 to +0.6). The
+  same tie stops kclim reaching the peak day in P05 and P09 (misses 4.1, 5.1 and 2.8 d).
+- In P04 the Vmax and Km_clim oracles are degenerate: their curves are almost flat (log range 0.01-0.03), and C111
+  misses by 2.0 d. In P05 they sit at the search bounds. Their scores are not evidence for any rate, so the
+  "Km_clim 0.669" ranking is not meaningful.
+- **Reading (development, exploratory; corrected):**
+  - The tests separate a time shift from a time rescaling. The held-out curves need a shift: their widths match
+    the fitted kinetics, and their onset differs.
+  - In this model the initial climacteric state is the only shift-like quantity. It was free per series in
+    training, so the shared rates were fitted to the training curves' widths.
+  - So the result is **compatible with** an onset-state error (harvest maturity). It equally fits any other source
+    of a pure time shift, for example a different day-0 definition between labs or a lag before the rise.
+  - What it does show: the transferred kinetics give curves of the right width for the held-out labs, and the
+    deficit is when the rise starts.
 
 ### Early points with informative onset priors (exploratory; design logged before running; fixes critique D finding 3)
 
@@ -313,15 +327,25 @@ training-shift spread (floor 0.5 d). Same scored points as before (index >= 3).
 | 2 | 0.962 | 0.635 | 0.613 | 1.067 | 0.709 |
 | 3 | 0.927 | 0.564 | 0.613 | 1.024 | 0.624 |
 
-- **A real deficit, and the model is worse than SITAR here.** With informative priors, SITAR recovers by k = 3: it
-  beats its cold start and the flat curve on the lab mean (0.564), mainly through P04 (0.525). The model gets
-  worse than its cold start at every k, in P04 and P05 alike.
-- So the model cannot learn its onset from 1-3 early ethylene readings. A likely reason (hypothesis): the early
-  points are pre-climacteric and nearly flat, and the model's curve before the rise is flat and insensitive to f0,
-  so the fit is driven by noise in the centred early points. SITAR's template keeps some slope there.
-- Practical consequence: for the model, the onset has to come from information measured at harvest (maturity,
-  colour, days after anthesis), not from a few early ethylene readings. This makes the onset-state finding a
-  data-collection requirement for future studies.
+> **Corrected after critique G:** the first version said the model got worse "in P04 and P05 alike" and blamed
+> noise. Both statements were wrong and are withdrawn.
+
+- **The model gets worse with early readings in P04 and P09, not in P05.** In P05 it improves at k = 2-3 (1.255 to
+  1.196 / 1.175), and C064b improves at every k. SITAR's recovery by k = 3 rests on the 2 P04 series; it gets
+  slightly worse in P05 (0.886 to 0.902). Without P09: model 0.971 to 1.170, SITAR 0.793 to 0.714, flat 0.705.
+- **Mechanism (diagnosed by critique G from the fitted values): a level-onset confound in the initial condition.**
+  - The cold curve overpredicts the first readings by 0.9-2.5 log units.
+  - Under the quasi-steady-state start, initial ethylene falls steeply as f0 approaches f*. Lowering f0 is the
+    cheapest way for the fit to reduce the early level; the lab scale barely moves (-0.01 to -0.14).
+  - So f0 runs to its lower bound (logit f* + 0.02) in P04 and P09. That delays the predicted peak from 11 d to
+    13-14 d, while the observed peaks are at 5 and 8 d.
+  - In the transferred model, one state sets both the starting ethylene level and the onset time. A few early
+    readings therefore inform the level and mislead the timing.
+- This is a structural finding about the transferred initial condition, not proof that early readings are useless.
+  A model whose starting level and onset are separate quantities could use them.
+- The priors are not matched in peak-day terms. The model's +-1 SD covers 6.7-13.3 d (P04), 2.4-14 d (P05) and
+  1.5-26 d (P09), against SITAR's 2.2-2.7 d. The model's P04 SD is the 0.25 floor (raw spread 0.053). The lower
+  bound truncates its prior, and the level-prior SD is 0.6 vs 1.0. The comparison with SITAR is therefore indicative only.
 - Cautions: 5 series with at least 5 points (P04: C018a, C117; P05: C064a, C064b; P09: C106a), so P04 rests on
   2 series; P09 is one series scored on 2 points.
 
