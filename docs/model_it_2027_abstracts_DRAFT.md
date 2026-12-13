@@ -30,7 +30,7 @@ only if you can present a third item.
 Not included: Micro-Tom (no model results yet), the original 5-point cherry-tomato model (no better than a straight
 line under leave-one-out), and the Hass direct-ML work (exploratory, mostly negative).
 
-**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 296, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
+**Checks done:** one AI referee review and two AI fact-check passes against the source files (13 then 10 fixes applied). Word counts (v4 bodies, by whitespace): A 298, H 298, E 297, D 292; titles add 14-21 words, so if ROSA counts the title, trim the body. **Wording rules applied:** no "pre-registered" (the freezes are hash-frozen in a
 private repository, not an external registry, until the OSF registration exists); the shape score is disclosed as
 chosen after development; post hoc results are labelled; second digitisations are called independent, not blind or
 human (they were AI re-measurements; say so in the full paper); mechanism statements are hypotheses.
@@ -126,7 +126,7 @@ inside a published mechanistic 'Hass' avocado (Persea americana) ripening model 
 survive a new study, judging each hybrid against criteria fixed before training. An amortised neural posterior
 estimator, our second design after a Gaussian version failed, returns the full posterior of the model's ethylene
 parameters for one of the original study's 10 experimental barrels. It met its criterion: calibrated on 1,000 held-out
-simulations, within 0.25 of exact Markov chain Monte Carlo sampling on the two barrels checked, and about 100,000
+simulations, within 0.25 of longer exact Markov chain Monte Carlo runs on two barrels so far, and about 100,000
 times faster (8 milliseconds against 14 to 17 minutes). A neural softening-rate term inside the model's firmness
 equation reached a cross-validated error of 80.4 Hz on laser-vibrometer firmness of 300 fruit, matching a
 Gaussian-process black box (78.8 Hz) and 14 to 24 % lower than the refitted and published mechanism (93.9 and 105.6
@@ -187,6 +187,18 @@ Update H and E only after its reply and a check of its commits. Interim reply (0
 confirmed and added to E; items 1-2 (MCMC repair) running, 3-4 literature passes running, 5 declined (result already
 known; preregistering it now would be in name only), 6 done post hoc (Q10 wins only on Nthai; temperature-blind beats
 the model in 4 of 7 warm rows).
+
+## E update: longer MCMC reference, batch B1 (12-12)
+
+The student could not keep the PC on overnight, so the reference repair was cut into batches of about 1 hour. Each
+batch is declared before it runs (Amendment 1: b2daf6b) and saved on its own. B1 (dfbc726, checked in
+`results_reference_repair/repair_2b_subset.json`) reran T02 and T05 with 4 ensembles x 16 walkers x 12,000 steps.
+- Both references are median-adequate (ensemble medians within 0.15).
+- Max gap against the frozen 2b network: 0.244 (T02) and 0.140 (T05). All 90 % intervals overlap. The 2b rule is met.
+- Caveat for the paper: between-ensemble split R-hat on k_diff is still about 1.40 on both, so the references are not
+  strictly converged on that one parameter.
+E now says "within 0.25 of longer exact Markov chain Monte Carlo runs on two barrels so far". "So far" is accurate
+because batches B2-B5 (the other 8 barrels) and C1-C3 (Eaks) are queued. No result from them is claimed.
 
 ## H v5 (promoted to the final H on 12-12)
 
