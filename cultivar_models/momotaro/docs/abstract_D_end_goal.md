@@ -32,6 +32,9 @@ the practical consequence. It does not mean claims beyond the evidence (Model-IT
 
 ## Gate status
 
-The student's message of 12-13 ("do whatever permits the greatest glorifying and novel-sounding abstract") is read
-as their confirmation for the fit gate. The other condition (the Micro-Tom arm has frozen or stopped at its
-go/no-go) was asked of the Micro-Tom session on 12-13; no Momotaro fit runs until it answers yes.
+Open since 12-13 ~15:00 (`results/phase6/GATE_OPEN.json`): the Micro-Tom session reported its protocol frozen at
+02:18 (commit 455bd6b), and the student, asked directly, replied that going beyond simulation only, with some
+validation, is best. Path chosen: real single-lab fit (Phase 6) -> E1/E2 decision with criterion-4 recovery ->
+within-lab leave-one-temperature-out check -> the one exploratory external check (GIF; scored once after the scorer
+is reviewed and hashed, as protocol section 10 requires). The synthetic identifiability, design and new-lot results
+stay as the method half of the abstract.
