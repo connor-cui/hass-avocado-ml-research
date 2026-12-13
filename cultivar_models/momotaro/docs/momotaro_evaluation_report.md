@@ -511,6 +511,9 @@ multiplicity correction, so all pairwise statements here are suggestive.
 
 Research on these four points (W1-W4): `reports/Momotaro bias lag and threshold fixes.md`.
 
+Figure: `results/evaluation/fig_overnight_8b_8d.png` (script `evaluation/eval_figs_overnight.py`): (a) W1 by tau,
+(b) the new-lot peak of 8c, (c) the design comparison of 8d.
+
 ### 8c. Why the new-lot 15 C peak is unstable (W4; `evaluation/eval_newlot.py`, `results/evaluation/newlot_peak.json`)
 Synthetic only; model solves at the prior centre (f0 0.24), no fitting. "No peak" means no interior maximum within
 120 days; it also includes a lot so ripe that its maximum is on day 0 (this is most of the 4.9 % "no peak" at 25 C
