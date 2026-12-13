@@ -211,7 +211,7 @@ middle grid temperature, unweighted; 7 series in 3 labs.
 | **mean over labs** | 0.937 | **0.518** | 0.742 | **0.582** | 0.873 |
 | pooled over 7 series | 0.964 | 0.513 | 0.823 | 0.491 | 0.809 |
 
-- **Given the observed peak day, both methods beat the flat curve in all three summaries except P09-SITAR.** The
+- **Given the observed peak day, both methods beat the flat curve in every lab and in both summaries.** The
   model's error falls by 45 % (0.937 to 0.518); SITAR's falls by 22 % (0.742 to 0.582).
 - **Model against SITAR, matched:** similar, and mixed by lab. The model is lower on the lab mean (0.518 vs 0.582),
   SITAR is lower on the pooled series (0.491 vs 0.513). By lab, SITAR is lower in P04 (0.400 vs 0.553) and the
