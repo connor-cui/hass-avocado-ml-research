@@ -28,7 +28,7 @@ GAP_SD_FLOOR, SHIFT_SD_FLOOR = 0.25, 0.5
 
 
 def lab_weights(series):
-    labs = [s["lab_basis"] for s in series]
+    labs = [s["lab"] for s in series]
     n = {l: labs.count(l) for l in set(labs)}
     w = np.array([1.0 / n[l] for l in labs])
     return w / w.sum()
