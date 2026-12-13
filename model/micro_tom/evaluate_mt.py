@@ -173,12 +173,32 @@ def base_start(prob, base):
     used as one extra, non-random start, so the variant cannot miss the base optimum (acceptance counts random
     starts only)."""
     xb = np.asarray(base["fit"]["x"], float)
-    kb = len(xb) - len(prob.series) - len(prob.labs)
-    if kb < 0 or base["train"] != [s["id"] for s in prob.series]:
+    if base["train"] != [s["id"] for s in prob.series]:
         return None
+    ns = len(prob.series)
+    nl_base = len(base["fit"]["lab_scale"])
+    kb = len(xb) - ns - nl_base
     head = [np.log(base["fit"]["shared"].get(name, CAP.CAP_NESTED if name == "cap" else np.nan))
             for name in prob.free_shared]
-    return np.r_[head, xb[kb:]]
+    f0 = xb[kb:kb + ns]
+    if nl_base == len(prob.labs):
+        scales = xb[kb + ns:]
+    else:   # E3: every series starts at its base lab scale
+        ls = {k: np.log(v) for k, v in base["fit"]["lab_scale"].items()}
+        orig = {s["lab_basis"]: s.get("lab_basis_orig", s["lab_basis"]) for s in prob.series}
+        scales = np.array([ls[orig[lab]] for lab in prob.labs])
+    return np.r_[head, f0, scales]
+
+
+# Exploratory E3 (never the verdict): one scale factor per series instead of per lab x basis, prior SD 1.0 (the SD
+# that the SITAR comparator's warm task puts on its per-series log size). The model's peak height is otherwise
+# shared by all series of a lab, while SITAR has a per-series size; the Phase 7 fit figure shows peak heights that
+# differ ~10-fold within lab P04, which the fit absorbs by distorting f0 and so the curve's shape.
+E3_SCALE_SD = 1.0
+
+
+def series_scaled(train):
+    return [dict(s, lab_basis=s["id"], lab_basis_orig=s["lab_basis"]) for s in train]
 
 
 def fit_problem(train, starts, workers, seed, opts, held=None):
@@ -191,9 +211,13 @@ def fit_problem(train, starts, workers, seed, opts, held=None):
         fixed.update({k: ps[k] for k in ["Vmax", "kclim_ref", "Km_clim"]})
     parent = opts.get("parent", "ailsa_craig")
     cls = CAP.ProblemCap if opts.get("e1_cap") else F.Problem
+    lab_sd = opts.get("lab_sd")
+    if opts.get("e3_series_scale"):
+        train = series_scaled(train)
+        lab_sd = lab_sd or E3_SCALE_SD
     prob = cls(train, sigma=0.3, fixed=fixed, c0_mode="qss", weighting="lab",
                      parent=None if (parent == "none" or opts.get("fixed_parent")) else parent,
-                     lab_sd=opts.get("lab_sd"), likelihood=opts.get("likelihood", "gauss"),
+                     lab_sd=lab_sd, likelihood=opts.get("likelihood", "gauss"),
                      free_kdiff=opts.get("free_kdiff", False))
     base = base_fold(opts, held)
     if base is not None and opts.get("reuse_fit"):
@@ -433,6 +457,7 @@ def main():
     ap.add_argument("--gap-stat", default="wmean", choices=["wmean", "median", "wmedian"],
                     help="cold-start gap pooling (wmean = primary; others are sensitivities)")
     ap.add_argument("--unres-scale", type=float, default=1.0, help="scale on units-unresolved series (sensitivity)")
+    ap.add_argument("--e3-series-scale", action="store_true", help="exploratory E3: one scale per series")
     ap.add_argument("--e1-cap", action="store_true", help="exploratory E1: production capacity (1 - f)^cap")
     ap.add_argument("--tag", required=True)
     a = ap.parse_args()
@@ -440,7 +465,7 @@ def main():
             "likelihood": a.likelihood, "fixed_parent": a.fixed_parent, "q10": a.q10, "sitar_df": a.sitar_df,
             "grid": a.grid, "no_rerun": a.no_rerun, "set": a.set, "sd_mult": a.sd_mult,
             "offset_rule": a.offset_rule, "v2": a.v2, "seed_from": a.seed_from, "reuse_fit": a.reuse_fit,
-            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale, "e1_cap": a.e1_cap}
+            "gap_stat": a.gap_stat, "unres_scale": a.unres_scale, "e1_cap": a.e1_cap, "e3_series_scale": a.e3_series_scale}
     series = F.load_series(sets_mt.SETS[a.set], sd_dig_mult=a.sd_mult, offset_rule=a.offset_rule,
                            unres_scale=a.unres_scale)
     folds = a.folds.split(",") if a.folds else sets_mt.folds()

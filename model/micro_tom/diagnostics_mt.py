@@ -95,6 +95,8 @@ def rebuild(fold, series_all):
     """Problem and best x of a fold fit (for the dense forecasts and the Laplace bootstrap)."""
     o = fold["fit"]["options"]
     train = [s for s in series_all if s["id"] in fold["train"]]
+    if fold.get("options", {}).get("e3_series_scale"):
+        train = E.series_scaled(train)
     cls = E.CAP.ProblemCap if o.get("exploratory", "").startswith("E1") else F.Problem
     prob = cls(train, sigma=fold["sigma"], fixed=o["fixed"], c0_mode=o["c0_mode"], weighting=o["weighting"],
                      parent=o.get("parent"), prior_sd=o.get("prior_sd", F.PRIOR_SD_SHARED), lab_sd=o.get("lab_sd"),

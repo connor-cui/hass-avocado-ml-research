@@ -45,6 +45,7 @@ case "${1:?step}" in
   scale_10)     $EV --seed-from lolo_primary_mt --reuse-fit --unres-scale 10 --tag lolo_scale10_mt ;;
   # exploratory repairs (labelled E; never the verdict)
   e1_cap)       $EV --seed-from lolo_primary_mt --e1-cap --tag lolo_E1cap_mt ;;
+  e3_scale)     $EV --seed-from lolo_primary_mt --e3-series-scale --tag lolo_E3scale_mt ;;
   e1_full)      [ -f $R/fit_dev_full_E1cap_mt.json ] || $PY -I model/micro_tom/fit_mt.py fit --e1-cap --starts 100 --workers 2 --tag dev_full_E1cap_mt ;;
   *) echo "unknown step $1"; exit 2 ;;
 esac
