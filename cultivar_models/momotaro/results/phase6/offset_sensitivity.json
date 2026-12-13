@@ -1,0 +1,36 @@
+{
+ "note": "Exploratory, post hoc (after the Phase 6 primary fit was seen; 2026-12-13): does the primary fit's Ea_clim and its\nmisfit depend on the log offset c in log(y + c)? AI-written (Claude).\n\nThe frozen likelihood uses c = 0.1. On that scale a near-zero observation against a prediction of 0.5 costs about\n90 times a 17 % miss at the peak (research note `onset_and_censoring.md`), and 39 % of the primary fit's weighted\nsquared error sits before the burst (`docs/momotaro_phase6_diagnosis.md`). Here the same model, priors, data and\nweights are refitted with c = 0.5 and c = 1.0 (both observed z and predictions use the new c). Never changes E1/E2\nor any protocol result; reported as a labelled sensitivity.\nUsage: python -I evaluation/eval_offset_sensitivity.py c [workers]\nOutput: results/phase6/offset_sensitivity.json (one entry per c).\n",
+ "rows": {
+  "1.0": {
+   "c": 1.0,
+   "ea": 21.376102648509182,
+   "at_bound": {},
+   "success": true,
+   "sigma": 0.25312716916809286,
+   "theta25": 0.07407428190967527,
+   "kclim25": 0.714986608389012,
+   "f0_A3": 0.14352211330433665,
+   "starts_reaching_best": 1,
+   "phase_share": {
+    "pre_burst": 0.24184139116700484,
+    "rise": 0.16009418718194166,
+    "peak": 0.12350268846219341,
+    "tail": 0.4745617331888602
+   },
+   "params": {
+    "log_theta": -2.602686879667704,
+    "log_kclim": -0.3354914659893865,
+    "ea": 21.376102648509182,
+    "f0:A1-T1": -1.9300270409535991,
+    "f0:A1-T2": -1.9763965336519072,
+    "f0:A1-T3": -1.9631339880271717,
+    "f0:A1-T4": -1.968575559805346,
+    "f0:A1-T5": -1.9937719030811136,
+    "f0:A3": -1.7863393762028272,
+    "ls:DEV": -0.9991071442471083,
+    "log_sigma": -1.3738632716050925
+   },
+   "runtime_s": 4303.936046361923
+  }
+ }
+}
