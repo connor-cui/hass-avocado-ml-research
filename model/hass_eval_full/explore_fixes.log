@@ -1,0 +1,44 @@
+firm15 M0 {'n_contrasts': 98, 'n_sources': 13, 'contrast_mae': 0.801, 'source_weighted_contrast_mae': 0.635, 'mean_obs': -0.911, 'mean_pred': -0.605, 'pearson': 0.281}
+   bands {'3-5': (31, -0.53, -0.11), '5.5-7.5': (41, -1.08, -0.75), '<=2.5': (10, -1.0, 0.15), '>7.5': (16, -1.14, -1.66)}
+firm15 B1 {'n_contrasts': 98, 'n_sources': 13, 'contrast_mae': 0.821, 'source_weighted_contrast_mae': 0.646, 'mean_obs': -0.911, 'mean_pred': -0.796, 'pearson': 0.22}
+   bands {'3-5': (31, -0.53, -0.23), '5.5-7.5': (41, -1.08, -0.99), '<=2.5': (10, -1.0, -0.08), '>7.5': (16, -1.14, -1.84)}
+firm15 B1T {'n_contrasts': 98, 'n_sources': 13, 'contrast_mae': 0.826, 'source_weighted_contrast_mae': 0.652, 'mean_obs': -0.911, 'mean_pred': -0.786, 'pearson': 0.218}
+   bands {'3-5': (31, -0.53, -0.21), '5.5-7.5': (41, -1.08, -0.98), '<=2.5': (10, -1.0, -0.07), '>7.5': (16, -1.14, -1.84)}
+firm15 S {'n_contrasts': 80, 'n_sources': 13, 'contrast_mae': 0.898, 'source_weighted_contrast_mae': 0.701, 'mean_obs': -0.987, 'mean_pred': -0.422, 'pearson': 0.118}
+   bands {'3-5': (24, -0.59, -0.09), '5.5-7.5': (36, -1.12, -0.63), '<=2.5': (7, -1.41, 0.05), '>7.5': (13, -1.11, -0.71)}
+firm15 B1+S {'n_contrasts': 74, 'n_sources': 13, 'contrast_mae': 0.756, 'source_weighted_contrast_mae': 0.584, 'mean_obs': -0.96, 'mean_pred': -0.509, 'pearson': 0.286}
+   bands {'3-5': (21, -0.57, -0.22), '5.5-7.5': (36, -1.12, -0.68), '<=2.5': (4, -1.05, -0.13), '>7.5': (13, -1.11, -0.61)}
+firm15 B1T+S {'n_contrasts': 74, 'n_sources': 13, 'contrast_mae': 0.765, 'source_weighted_contrast_mae': 0.594, 'mean_obs': -0.96, 'mean_pred': -0.499, 'pearson': 0.275}
+   bands {'3-5': (21, -0.57, -0.2), '5.5-7.5': (36, -1.12, -0.68), '<=2.5': (4, -1.05, -0.11), '>7.5': (13, -1.11, -0.61)}
+peak_matched M0 {'n_contrasts': 98, 'n_sources': 13, 'contrast_mae': 0.745, 'source_weighted_contrast_mae': 0.617, 'mean_obs': -0.911, 'mean_pred': -0.514, 'pearson': 0.259}
+   bands {'3-5': (31, -0.53, -0.11), '5.5-7.5': (41, -1.08, -0.69), '<=2.5': (10, -1.0, 0.17), '>7.5': (16, -1.14, -1.28)}
+peak_matched B1 {'n_contrasts': 98, 'n_sources': 13, 'contrast_mae': 0.769, 'source_weighted_contrast_mae': 0.629, 'mean_obs': -0.911, 'mean_pred': -0.699, 'pearson': 0.166}
+   bands {'3-5': (31, -0.53, -0.23), '5.5-7.5': (41, -1.08, -0.92), '<=2.5': (10, -1.0, -0.08), '>7.5': (16, -1.14, -1.43)}
+peak_matched B1T {'n_contrasts': 98, 'n_sources': 13, 'contrast_mae': 0.774, 'source_weighted_contrast_mae': 0.634, 'mean_obs': -0.911, 'mean_pred': -0.689, 'pearson': 0.163}
+   bands {'3-5': (31, -0.53, -0.21), '5.5-7.5': (41, -1.08, -0.91), '<=2.5': (10, -1.0, -0.07), '>7.5': (16, -1.14, -1.43)}
+peak_matched S {'n_contrasts': 89, 'n_sources': 13, 'contrast_mae': 0.899, 'source_weighted_contrast_mae': 0.702, 'mean_obs': -0.949, 'mean_pred': -0.375, 'pearson': 0.103}
+   bands {'3-5': (27, -0.57, -0.14), '5.5-7.5': (39, -1.1, -0.57), '<=2.5': (9, -1.12, 0.18), '>7.5': (14, -1.13, -0.63)}
+peak_matched B1+S {'n_contrasts': 90, 'n_sources': 13, 'contrast_mae': 0.735, 'source_weighted_contrast_mae': 0.579, 'mean_obs': -0.903, 'mean_pred': -0.42, 'pearson': 0.237}
+   bands {'3-5': (26, -0.55, -0.24), '5.5-7.5': (41, -1.08, -0.59), '<=2.5': (7, -0.61, -0.06), '>7.5': (16, -1.14, -0.44)}
+peak_matched B1T+S {'n_contrasts': 90, 'n_sources': 13, 'contrast_mae': 0.742, 'source_weighted_contrast_mae': 0.588, 'mean_obs': -0.903, 'mean_pred': -0.413, 'pearson': 0.228}
+   bands {'3-5': (26, -0.55, -0.23), '5.5-7.5': (41, -1.08, -0.58), '<=2.5': (7, -0.61, -0.05), '>7.5': (16, -1.14, -0.44)}
+{
+ "M0": {
+  "10": 22.46,
+  "15": 12.28,
+  "20": 8.04,
+  "25": 6.04
+ },
+ "B1": {
+  "10": 20.62,
+  "15": 11.799999999999999,
+  "20": 7.859999999999999,
+  "25": 5.9799999999999995
+ },
+ "B1T": {
+  "10": 20.6,
+  "15": 11.76,
+  "20": 7.819999999999999,
+  "25": 5.96
+ }
+}
