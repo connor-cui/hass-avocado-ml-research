@@ -1,4 +1,4 @@
-[2026-12-13T03:48:02] start directions (AC_DEV_SET=testB_train6_T25_20261212)
+[2026-12-13T04:00:22] start directions (AC_DEV_SET=testB_train6_T25_20261212)
 D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
   return np.nanmean(a, axis, out=out, keepdims=keepdims)
 D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
@@ -15,10 +15,11 @@ D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_
   return np.nanmean(a, axis, out=out, keepdims=keepdims)
 D:\Connor's_Drive\Codex_Editing\.venv\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
   return np.nanmean(a, axis, out=out, keepdims=keepdims)
-[2026-12-13T03:48:23] fold BTI done (lambda template 0.25, mean curve 0.125; groups ['BR+', 'MG', 'all'])
-[2026-12-13T03:48:38] fold CAN09 done (lambda template 0.25, mean curve 0.03125; groups ['BR+', 'MG', 'all'])
-[2026-12-13T03:48:55] fold GAM20 done (lambda template 0.25, mean curve 0.125; groups ['BR+', 'MG', 'all'])
-[2026-12-13T03:49:12] fold HZAU done (lambda template 0.125, mean curve 0.0625; groups ['BR+', 'MG', 'all'])
-[2026-12-13T03:49:21] fold MA16 done (lambda template 0.125, mean curve 0.125; groups ['BR+', 'MG', 'all'])
-[2026-12-13T03:49:26] fold SAL07 done (lambda template 0.25, mean curve 0.125; groups ['BR+', 'MG', 'all'])
-recomputed Gwanpua predictions differ from evaluate_ac lolo by 1.446419079287331e-06
+[2026-12-13T04:00:35] fold BTI done (lambda template 0.25, mean curve 0.125; groups ['BR+', 'MG', 'all'])
+[2026-12-13T04:00:43] fold CAN09 done (lambda template 0.25, mean curve 0.03125; groups ['BR+', 'MG', 'all'])
+[2026-12-13T04:00:51] fold GAM20 done (lambda template 0.25, mean curve 0.125; groups ['BR+', 'MG', 'all'])
+[2026-12-13T04:01:01] fold HZAU done (lambda template 0.125, mean curve 0.0625; groups ['BR+', 'MG', 'all'])
+[2026-12-13T04:01:09] fold MA16 done (lambda template 0.125, mean curve 0.125; groups ['BR+', 'MG', 'all'])
+[2026-12-13T04:01:17] fold SAL07 done (lambda template 0.25, mean curve 0.125; groups ['BR+', 'MG', 'all'])
+[2026-12-13T04:01:17] cold d mean -0.1295 SD 0.3081; warm d mean 0.3835 SD 0.3560; check 1.45e-06
+[2026-12-13T04:01:17] end directions
