@@ -351,26 +351,34 @@ lower is better) penalises width plus misses.
 | lot maturity (f0lot 0.3) | re30 | 6/8 | 94.0 | 30.1 | +5.8 / +7.0 | 24.8 |
 | | mf05 | 7/8 | 25.0 | 25.0 | -1.3 / +1.0 | 24.5 |
 | | both | 8/8 | 35.8 | 35.4 | -1.7 / -1.7 | 35.4 |
-| none | both | 8/8 | 32.9 | | +3.6 (mean) | 33.2 |
+| none | both | 8/8 | 32.9 | 33.2 | +3.6 (mean; about 1.5 SE) | 33.2 |
 
 **Rule applied:** (1) worst-case coverage: both 8/8, re30 5/8, mf05 4/8; (3) neither single-term model is within 1/8
-of both's coverage, so the single-term preference does not apply. **The chosen structure is "both"** (timing random
+of both's coverage, so the single-term preference does not apply; step (2) was not needed. **The chosen structure is "both"** (timing random
 effect tau 0.3 plus maturity random effect s_f 0.5). Its mean interval score is also the lowest (34.5 against 80.8
 and 76.5 averaged over the three perturbations).
 
-What this does and does not show:
-- "both" buys its coverage with width: its intervals are about 9-11 kJ/mol (35-40 %) wider than either single term.
-  On median interval score, which ignores the rare large misses, the single-term models are better in their own
-  scenario (re30 under rate spread 26.5, mf05 under lot maturity 25.0, against about 34). "Both" wins because each
-  single term fails badly in the other's scenario.
-- Under 1-day lags all three structures read Ea low (medians -3 to -10); "both" covers 8/8 only because its
-  intervals are wide. The lag study (`lag`, `lag2`, rule logged 12-13) tests whether an explicit lag term fixes this.
-- With no perturbation "both" still covers 8/8, at width 33, against 13.5 and 20.8 for the frozen model under lags and lot maturity (5f): the
-  price of protection when there is nothing to protect against.
-- 15 C peak for a typical lot: median absolute error 3.8-6.4 days for "both" (0.4-8.7 for the others), with 0-2 of 8
-  fits having no 15 C take-off per cell, consistent with 8b W4 and 8c.
-- 8 replicates per cell: a coverage of 8/8 has a 95 % Wilson interval of about 0.68-1.0, so "both" is not shown to
-  reach 95 %; the decision follows the logged rule, not a significance test.
+What this does and does not show (revised after an independent check, `docs/reviews/referee_20261213_5i.md`):
+- "Both" buys its coverage with width: its intervals are 8.2-10.9 kJ/mol (32-45 %) wider than either single term.
+  Its median interval score is the highest of the three in every perturbation cell, and dataset by dataset it has
+  the better score in only 14 of 48 pairs (0/8 against mf05 under lot maturity, sign test p 0.008). Its lower mean
+  score comes from 2-3 large misses per cell by the single-term models (for re30 under lags and lot maturity the two
+  worst datasets make up 77-79 % of its score total). So "both" is the safe choice, not the sharp one; the logged
+  rule asks for safety (worst-case coverage, then mean score), and that is why it is chosen.
+- Its intervals are wider than needed under lot maturity: the SD of the standardised error is 0.51-1.12 across
+  cells, roughly half the nominal 1 in the maturity cell.
+- Under 1-day lags all three structures read Ea low (medians -3 to -10; RMSE both 12.8, re30 12.7); "both" covers
+  8/8 only because its intervals are wide. The lag study (`lag`, `lag2`, rule logged 12-13) tests an explicit lag term.
+- With no perturbation, on the same datasets, "both" has width 33.2 against 11.5 for the frozen model (median IS
+  11.7) and 20.2 for re10, and a mean error of +3.6 (about 1.5 SE, not significant): the price of protection when
+  there is nothing to protect against.
+- Sigma estimates: "both" 0.134-0.146 against a true 0.15 (slightly low, as in 8b W1); mf05 inflates sigma to 0.158
+  under rate spread.
+- 15 C peak for a typical lot (median absolute error, fits with no 15 C take-off excluded): rate spread re30 0.9,
+  mf05 2.6, both 3.8 days; lags re30 0.4, mf05 6.0, both 6.4; lot maturity re30 8.7, mf05 6.2, both 4.7; 0-2 of 8
+  fits per cell have no take-off. "Both" is much worse than re30 in the timing cells, consistent with 8b W4 and 8c.
+- 8 replicates per cell: 8/8 coverage has a 95 % Wilson interval of about 0.68-1.0, so "both" is not shown to reach
+  95 %; the decision follows the logged rule, not a significance test.
 - Next steps that use this result: the lag comparison (W = both), the calibration study (`eval_calib.py run both`),
   and the lot-clock comparison (`lotref:both` if "both" stays the chosen model after the lag rule).
 
