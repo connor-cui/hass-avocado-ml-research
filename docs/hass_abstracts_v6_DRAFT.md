@@ -98,3 +98,17 @@ maturity (seven-parameter 90 % range -22.7 to 22.4 C; a crossing exists whenever
 99.9 % of draws); with 0.01-0.1 uL/L store ethylene the cold-side storage effect turns slightly negative (-0.06 to
 -0.13 at 1 C) but stays far from the observed -1.00; DIAGNOSIS sections 10-12 now have one referee review and one
 fact-check; history matching (n = 2048) is still running and is not cited.
+
+## Sources (H v6.1), replacing the v6 table where they differ
+
+| Claim | File |
+|---|---|
+| two of four temperature sets; 0.077 vs 0.387; matches Q10 = 2 overall | `model/hass_eval_full/SCORECARD.md` (holdout 1, H3-b, Hopkirk rows; "What the record supports") |
+| storage: lost in two of four, indistinguishable in two | SCORECARD.md storage rows (H3-b, H4 matched cells lost; DB-S, ST-1 indistinguishable); referee review section 2 |
+| -1.00 vs +0.15 (0-1 C, 3 sources); -0.95 vs -1.59 (8-10 C, 4 sources) | `results/eval_full.json` S.by_storage_T; DIAGNOSIS section 2; fact-check items 3-4 |
+| 59 vs 19 kJ/mol; 3.9 C at published values | Gwanpua 2018 Table 2; `results/threshold_rigour.json` |
+| 90 % range -9 to 13 C (five loop parameters) | `audit_scripts/band_check.out` (400,000 draws: -9.4 to 12.9) |
+| tenfold below 2.7 / above 5.0 C, four weeks, ethylene-free air | `results/threshold_practical.json`; `audit_scripts/chamber_check.out` (0 uL/L row) |
+| stored fruit ripened faster after 0-12 C | `results/eval_full.json` S.by_storage_T (all four band means negative) |
+| not reported (to our knowledge) | `research_notes/Hass abstract novelty and repairs/threshold_novelty.md` (37 citing works) |
+| 0.627 vs 0.635; empirical rules 0.41 | `results/repair_harness.json` (firm15 NESTED, M0, E-AGE-LOSO 0.414 / FIT-LOSO 0.411); declaration d397a1b |
