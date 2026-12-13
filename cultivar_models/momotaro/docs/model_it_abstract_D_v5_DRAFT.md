@@ -18,7 +18,23 @@ sentence says "recovery check in progress" rather than implying E1.
 A take-off threshold decides which data can carry the temperature sensitivity of tomato ripening: profile
 likelihood for a climacteric ethylene model transferred from avocado
 
-## Text v5.4: CURRENT, after the second fact-check and humanizer read (13 Dec; `docs/reviews/factcheck_20261213_abstract_D_v53.md`)
+## Text v5.5: CURRENT, after the committee-style referee review (13 Dec 18:07 by `date`; `docs/reviews/referee_20261213_abstract_D_v54.md`)
+
+Title: *What one laboratory's data can identify: profile likelihood for the activation energy of an avocado ethylene
+model transferred to tomato*
+
+Cold-chain ripening forecasts depend on the activation energy of climacteric onset, but values transferred between fruits are rarely checked for identifiability. We transferred the ethylene module of the Gwanpua 'Hass' avocado model to tomato (*Solanum lycopersicum* 'Momotaro') and asked what eight published curves from one laboratory (154 points; 15, 20 and 25 °C) can identify, profiling the activation energy under a hash-locked protocol. The single-laboratory estimate ran to its lower bound (20 kJ mol⁻¹; profile interval cut at 20, upper limit 24, against 59 for avocado), so the protocol kept the avocado value. Post hoc diagnosis traced this to the only temperature contrast, one harvest lot that, split across the three temperatures, peaked on days 7, 7 and 6; the estimate stayed low under another initial condition or log offset. Only 5 % of squared error lay at the climacteric peak; 80 % lay in the near-zero pre-climacteric phase and slow post-climacteric tail (log-scale residual standard deviation 0.64). With the avocado value, within-laboratory leave-one-temperature-out fits predicted held-out curve shapes better than an empirical shape-invariant curve at 15 and 20 °C but three times worse at 25 °C. Simulations of this design (residual standard deviation 0.15) show that once fruit at 15 °C cannot cross the model's take-off threshold (above 62 kJ mol⁻¹ at the assumed maturity), cold data carry little information, profile intervals widen three- to fourfold and estimates lean on the prior. There, against classic Arrhenius design advice, colder storage left the expected standard deviation unchanged, but three riper lots split across 17.5, 20 and 25 °C more than halved it. New-lot forecasts should be take-off probabilities rather than dates: at 59 kJ mol⁻¹ and an assumed maturity spread, 39 % of simulated lots showed no 15 °C peak within 120 days. This is single-laboratory calibration, not validation.
+
+299 words. Rewording only: the number list is identical to v5.4 and every required qualifier is present (checked by
+script 18:07). Changes: title says "identify" and names the parameter; sentence 2 states the question (what one
+laboratory's curves can identify), so D no longer opens with the same move as A; "SD" spelled out (ISHS abbreviation
+rule); "but three times worse at 25 °C"; "against classic Arrhenius design advice" now covers the colder-storage
+result; the 39 % conditions follow a colon; "ethylene" dropped before "curves" (restoring it gives exactly 300).
+Referee verdict: accept, poster more likely than oral; the talk must answer why 59 is kept although 20-24 excludes it,
+possible enclosure-ethylene or maturity confounds, and how the simulations' f0 0.24 relates to the real fit's 0.10.
+Do not use the old line-18 title.
+
+## Text v5.4: superseded by v5.5, after the second fact-check and humanizer read (13 Dec; `docs/reviews/factcheck_20261213_abstract_D_v53.md`)
 
 Working title: *What one laboratory's data can carry: profile likelihood for an avocado ethylene model transferred
 to tomato*
