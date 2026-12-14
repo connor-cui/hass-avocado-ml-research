@@ -49,7 +49,10 @@ Start here. Everything for this branch is committed and pushed to `origin/ailsa-
 **Linked sessions:**
 - Momotaro: `local_32ef7163...`. It has the recovery study running, an early stop declared, and an autosave every
   20 min.
-- Micro-Tom: `local_e411c6eb...`. Its verdict sets and robustness reruns are running.
+- Micro-Tom: `local_e411c6eb...`. Stopped cleanly and pushed at 19:47 EST (154266a). No runs alive. Its restart
+  command is in its STATUS: resume at sens_sd2; 5 verdict sets are left. Abstract-ready: the declared dev result,
+  1 tie and 2 losses vs SITAR. A hedged exploratory clause is also available: with onset set from the peak day,
+  0.52 vs 0.58, a draw. Confirmed 2026-12-13 19:49 EST.
 - Both commit after each step.
 
 ## MODEL-IT ABSTRACT A, 2026-12-13 afternoon (student: make the abstracts as strong and novel-sounding as the results allow)
