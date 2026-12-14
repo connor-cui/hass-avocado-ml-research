@@ -69,6 +69,19 @@ from GitHub. Last update: 2026-12-13 19:44 (Phase 7 development running; see "Ex
     and push.
   - When all verdict sets are in: the final development verdict, then a critique of the verdict-set record, then
     the facts sheet update. Then identify recovery --reps 20.
+- **Background runs at the stop (checked 2026-12-13 19:47 EST): none alive.** Micro-Tom's queue and its workers were stopped
+  on purpose at 19:44; no other Micro-Tom process runs. The V4/V1 oracle robustness reruns finished at 19:38 and are
+  recorded. To check: `Get-CimInstance Win32_Process -Filter "Name='python.exe'" | ? CommandLine -like '*micro_tom*'`
+  should return nothing. To resume: the command above.
+- **Ready for an abstract clause (verified against committed files):**
+  - Declared and final: the development primary result, 1 tie and 2 losses against SITAR (3 held-out labs, 7
+    scored series). "The package fails" becomes the development verdict only after the remaining verdict sets
+    agree; so far grid and sens_sd0 agree.
+  - Exploratory and critique-checked (critiques D-G): with each method's onset set from the observed peak day, model
+    0.52 vs SITAR 0.58 (lab mean), a draw that is mixed by lab. Use only as a hedged clause: diagnostic, uses the
+    scored series. The V4/V1 robustness numbers (0.52-0.54) have not yet been through an independent critique.
+  - Not ready: any "first transfer" claim (Ediati 2024 unchecked); the final development verdict (5 verdict sets
+    pending; at about 1-2.5 h per set they may not all finish by the evening of 14 Dec).
 - **Open for the student:** pick the abstract path (facts sheet section 5); Ediati et al. 2024 needs library
   access; an optional human WebPlotDigitizer check of 2-3 development series.
 - **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
