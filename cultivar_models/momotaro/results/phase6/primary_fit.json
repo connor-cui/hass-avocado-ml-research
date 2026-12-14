@@ -255,5 +255,49 @@
    },
    "recovery_bias": "not computed (section 7: E2 refit and fallback)"
   }
+ },
+ "per_series_f0_fallback": {
+  "label": "sensitivity (section 11 per-series A3 f0; section 8 external cold start); fixed terms of the fallback",
+  "params": {
+   "ea": 59.0,
+   "log_theta": -2.5865336518710964,
+   "log_kclim": -0.13386637334246296,
+   "f0:A1-F2-T1": -2.2114827920066484,
+   "f0:A1-F2-T2": -2.232608849936344,
+   "f0:A1-F2-T3": -2.2261269726537884,
+   "f0:A1-F2-T4": -2.229690661593911,
+   "f0:A1-F2-T5": -2.240501936093739,
+   "f0:A3-F2-15C": -1.2135700550952915,
+   "f0:A3-F2-20C": -1.6963547347607344,
+   "f0:A3-F2-25C": -2.167496892098067,
+   "ls:DEV": -0.9322032666814133,
+   "log_sigma": -0.32223945595196646
+  },
+  "weights": {
+   "A1-F2-T1": 0.8,
+   "A1-F2-T2": 0.8,
+   "A1-F2-T3": 0.8,
+   "A1-F2-T4": 0.8,
+   "A1-F2-T5": 0.8,
+   "A3-F2-15C": 1.3333333333333333,
+   "A3-F2-20C": 1.3333333333333333,
+   "A3-F2-25C": 1.3333333333333333
+  },
+  "objective": 28.69927945308653,
+  "success": true,
+  "at_bound": {
+   "log_kclim": false,
+   "f0:A1-F2-T1": false,
+   "f0:A1-F2-T2": false,
+   "f0:A1-F2-T3": false,
+   "f0:A1-F2-T4": false,
+   "f0:A1-F2-T5": false,
+   "f0:A3-F2-15C": false,
+   "f0:A3-F2-20C": false,
+   "f0:A3-F2-25C": false,
+   "ls:DEV": false,
+   "log_sigma": false
+  },
+  "runtime_s": 454
  }
 }
