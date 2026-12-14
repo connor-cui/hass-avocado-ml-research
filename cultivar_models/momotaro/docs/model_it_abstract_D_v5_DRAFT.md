@@ -18,7 +18,7 @@ sentence says "recovery check in progress" rather than implying E1.
 A take-off threshold decides which data can carry the temperature sensitivity of tomato ripening: profile
 likelihood for a climacteric ethylene model transferred from avocado
 
-## Text v5.6: CURRENT, adds the cross-experiment folds (13 Dec 19:20 by `date`)
+## Text v5.6: CURRENT, adds the cross-experiment folds (13 Dec 19:16 by `date`)
 
 Title: *What one laboratory's data can identify: profile likelihood for the activation energy of an avocado ethylene
 model transferred to tomato*
@@ -32,7 +32,7 @@ mean shape score model 2.31 vs SITAR-type 1.35 (worse); A1 to A3 at 25 °C, 1.26
 no clear difference). Hence "worse in one of two cross-experiment transfers". To make room: "15-25 °C" in the data
 parenthesis (the three temperatures are still named by the A3 sentence and the 15/20/25 results), "hit" for "ran
 to", "intervals" for "profile intervals", "classic" dropped, the error-share sentence recast to avoid opening with a
-numeral. Number list otherwise identical to v5.5 and all required qualifiers present (script check 19:20).
+numeral. Number list otherwise identical to v5.5 and all required qualifiers present (script check 19:15).
 
 ## Text v5.5: superseded by v5.6, after the committee-style referee review (13 Dec 18:07 by `date`; `docs/reviews/referee_20261213_abstract_D_v54.md`)
 
