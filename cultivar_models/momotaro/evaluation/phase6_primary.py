@@ -136,8 +136,14 @@ def main():
                      "criterion_3_not_at_bound": c3, "criterion_4_recovery": "separate run (not yet computed)"}
         save(res); print("e1", res["e1"], flush=True)
 
-    # Steps the external check needs come first (E2 refit, its checks, its per-series fit); the order changes no value.
+    # Steps the external check needs come first; the order changes no value. The E2 refit's lab scale sits at its
+    # bound, so the fallback and its per-series fit follow straight after the E2 refit's own checks.
     e2_label = "E2 refit: Ea_clim fixed at 59 kJ/mol, all else free (section 7); the primary model only under E2"
+    fb_label = "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed"
+    fb_spec = FT.Spec(ea_fixed=59.0, theta_fixed=M.AC["theta25"])
+    candidate("fallback", fb_spec, ("log_kclim",), fb_label)
+    per_series("per_series_f0_fallback", FT.Spec(per_series_f0=True, ea_fixed=59.0, theta_fixed=M.AC["theta25"]),
+               "fixed terms of the fallback")
     candidate("e2_refit", FT.Spec(ea_fixed=59.0), ("log_theta", "log_kclim"), e2_label)
     per_series("per_series_f0_e2_refit", FT.Spec(per_series_f0=True, ea_fixed=59.0), "fixed terms of e2_refit")
 
@@ -157,11 +163,7 @@ def main():
                                               "runtime_s": round(time.time() - t0)}
         save(res); print("both profile", lo, hi, flush=True)
 
-    fb_label = "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed"
-    candidate("fallback", FT.Spec(ea_fixed=59.0, theta_fixed=M.AC["theta25"]), ("log_kclim",), fb_label)
     per_series("per_series_f0", FT.Spec(per_series_f0=True), "Ea_clim free")
-    per_series("per_series_f0_fallback", FT.Spec(per_series_f0=True, ea_fixed=59.0, theta_fixed=M.AC["theta25"]),
-               "fixed terms of the fallback")
     print("done")
 
 
