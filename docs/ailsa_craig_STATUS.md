@@ -28,6 +28,12 @@ Start here. Everything for this branch is committed and pushed to `origin/ailsa-
 - Onset report: `reports/Ailsa Craig onset prediction fixes.md`.
 - Integrity: the deviations log has a time-stamp correction row. All time stamps now come from `date`.
 
+**Resumed 2026-12-13 21:47 EST** (the student restarted all arms; Momotaro, Micro-Tom and Hass sessions are busy again):
+- **E:** `main` has not moved since 16:45. The Hass C1-C3 repair runs are dead: no processes are running and no
+  outputs exist after repair_B5 and repair_2b_all. I told the Hass session (21:47). E stays at the current pooled
+  version (300 words) unless E v6 arrives verified before 15 Dec.
+- D v5.6 and the Micro-Tom state are unchanged since the stop. A Micro-Tom LOLO run (sens_sd) restarted at 21:46.
+
 **On resume, do in order:**
 1. **E:** check `origin/main` for the Hass session's E v6 (`docs/hass_abstracts_v6_DRAFT.md`), which follows C1-C3
    in `model/hass_direct_ml/results_reference_repair/batch_log.md`. Verify it, then swap it into the set.
