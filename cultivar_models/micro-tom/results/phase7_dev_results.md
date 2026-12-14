@@ -264,6 +264,13 @@ unweighted; 7 series in 3 labs.
   superseded by oracle f0. With kinetics fixed, the gap acts almost as a pure time shift: peak height and width
   barely change (critique E1).
 
+Figure (exploratory, for talk or paper, never a forecast): `results/micro_tom_fit/fig_oracle_lolo_primary_mt.png`
+(`scripts/micro_tom/plot_oracle_mt.py`). It shows:
+- In P05 the model's curve with its onset set from the peak follows both series' rise, plateau and fall (0.33,
+  0.43). SITAR's template, given the same information, overshoots and keeps its second hump (0.46, 0.53).
+- In P04, SITAR is closer for C018a and C020. The model's curve falls too steeply after the peak for C018a.
+- In P09 (C106a, 5 points), neither curve fits well.
+
 **Onset precision.** Each method's onset is set so its peak day equals the observed one plus an error
 e ~ N(0, s^2), 200 draws per s and series. For the model the target peak day is mapped to a gap; targets outside the
 reachable range are clipped (share shown). Mean over labs; no failed draws; 7 series in every cell:
