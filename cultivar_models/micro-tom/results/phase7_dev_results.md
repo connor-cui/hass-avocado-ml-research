@@ -414,13 +414,32 @@ The same corrected oracle scripts, unchanged, on the declared variants' fold fit
 | V4 (lab SD 0.3) | 0.782 | 0.541 (0.529) | 0.582 (0.491) | 0.922 | Km_clim 0.578 | 0.833 |
 | V1 (kdiff free) | 0.955 | 0.527 (0.517) | 0.582 (0.491) | 1.010 | Km_clim 0.711 | 0.889 |
 
-- **The pattern holds in all three fits.** Setting only the initial climacteric state from the peak day brings
-  the model to 0.52-0.54, level with SITAR given the same information (0.58 lab mean, 0.49 pooled). The temperature
-  path and the uniform stretch do not absorb the timing error (0.83-1.01). By lab the pattern repeats: SITAR is
-  lower in P04 (0.40 vs 0.56), the model in P05 (0.37-0.41 vs 0.49).
-- V4's better cold score (0.782) comes from P05 (0.853 vs 1.337). Its oracle f0 is about the same as the
-  primary's, so the variants differ mainly in their cold-start onset, not in the curve they can reach.
-- The rate-oracle caveats from critique G apply here too (degenerate flat curves in P04, bound hits in P05).
+> **Corrected after critique H** (`results/phase7_critique_H.md`): "the pattern holds in all three fits" was judged
+> after seeing the results (the design set no criterion) and over-claimed. It is withdrawn.
+
+By lab (model cold at the middle grid temperature, which differs from the grid-weighted S values in the variant
+tables; oracle f0; best non-degenerate rate oracle, Km_clim):
+
+| Package | P04 cold / f0 / Km | P05 cold / f0 / Km | P09 cold / f0 / Km | SITAR oracle P04 / P05 / P09 |
+|---|---|---|---|---|
+| primary | 0.868 / 0.553 / 0.699 | 1.337 / 0.379 / 0.633 | 0.606 / 0.624 / 0.673 | 0.400 / 0.490 / 0.856 |
+| V4 | 0.860 / 0.557 / 0.701 | 0.853 / 0.407 / **0.364** | 0.633 / 0.660 / 0.669 | same |
+| V1 | 0.877 / 0.555 / 0.700 | 1.365 / 0.372 / 0.748 | 0.624 / 0.654 / 0.686 | same |
+
+- **What repeats in all three fits:** setting only the initial climacteric state from the peak day brings the model
+  to 0.52-0.54 (lab mean). On P04 + P05, SITAR given the same information is slightly lower in every package
+  (model 0.466 / 0.482 / 0.464 vs SITAR 0.445). The model's lab-mean edge (0.52-0.54 vs 0.58) comes entirely from
+  P09, one series. Pooled, SITAR is lower (0.491 vs 0.513-0.529). So it is a draw with a sign that depends on the
+  summary.
+- **What does not repeat:** "a time shift, not a rate change". This holds in primary and V1, but not in V4 P05.
+  There, the Km_clim oracle is not at its bound (factors 0.10 and 0.056), hits the peak day within 0.013 d and
+  scores better than oracle f0 (0.364 vs 0.407). Under the rule in the design row, the timing error in V4 P05
+  cannot be attributed to the onset state alone.
+- V4's better cold score (0.782 vs 0.937) comes from P05 (0.853 vs 1.337).
+- Fit acceptance: V1's P04 and P05 folds fail the bounds check (kdiff at its upper bound; see the V1 section). All V4
+  folds pass every check. Both variants failed their section 10 rule as forecasts.
+- The other rate-oracle caveats from critique G still apply: degenerate flat curves in P04, and bound hits in the
+  primary and V1 P05 folds.
 
 ## Independent critique B (cold read; 2026-12-13)
 
