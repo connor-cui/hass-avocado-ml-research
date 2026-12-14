@@ -1,0 +1,49 @@
+{
+ "by_lab": {
+  "P04": {
+   "model_cold": 0.8604,
+   "model_oracle_f0": 0.5569,
+   "model_oracle_T": 1.3137,
+   "model_oracle_shift": 0.5579,
+   "sitar_cold": 0.8267,
+   "sitar_oracle_shift": 0.3997,
+   "flat": 0.7007
+  },
+  "P05": {
+   "model_cold": 0.8533,
+   "model_oracle_f0": 0.4073,
+   "model_oracle_T": 0.6611,
+   "model_oracle_shift": 0.4956,
+   "sitar_cold": 1.056,
+   "sitar_oracle_shift": 0.4905,
+   "flat": 0.9416
+  },
+  "P09": {
+   "model_cold": 0.633,
+   "model_oracle_f0": 0.6603,
+   "model_oracle_T": 0.7897,
+   "model_oracle_shift": 0.7239,
+   "sitar_cold": 0.3437,
+   "sitar_oracle_shift": 0.8561,
+   "flat": 0.9756
+  }
+ },
+ "mean_over_labs": {
+  "model_cold": 0.7822,
+  "model_oracle_f0": 0.5415,
+  "model_oracle_T": 0.9215,
+  "model_oracle_shift": 0.5925,
+  "sitar_cold": 0.7421,
+  "sitar_oracle_shift": 0.5821,
+  "flat": 0.8726
+ },
+ "pooled_series": {
+  "model_cold": 0.8259,
+  "model_oracle_f0": 0.5289,
+  "model_oracle_T": 1.0524,
+  "model_oracle_shift": 0.5638,
+  "sitar_cold": 0.8232,
+  "sitar_oracle_shift": 0.4908,
+  "flat": 0.8088
+ }
+}

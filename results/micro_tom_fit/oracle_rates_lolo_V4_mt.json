@@ -1,0 +1,49 @@
+{
+ "by_lab": {
+  "P04": {
+   "model_cold": 0.8604,
+   "model_oracle_f0": 0.5569,
+   "oracle_kclim_ref": 1.6709,
+   "oracle_Vmax": 0.7005,
+   "oracle_Km_clim": 0.7005,
+   "oracle_stretch": 1.1603,
+   "flat": 0.7007
+  },
+  "P05": {
+   "model_cold": 0.8533,
+   "model_oracle_f0": 0.4073,
+   "oracle_kclim_ref": 0.6982,
+   "oracle_Vmax": 0.5864,
+   "oracle_Km_clim": 0.3644,
+   "oracle_stretch": 0.5663,
+   "flat": 0.9416
+  },
+  "P09": {
+   "model_cold": 0.633,
+   "model_oracle_f0": 0.6603,
+   "oracle_kclim_ref": 0.7643,
+   "oracle_Vmax": 0.681,
+   "oracle_Km_clim": 0.6689,
+   "oracle_stretch": 0.7724,
+   "flat": 0.9756
+  }
+ },
+ "mean_over_labs": {
+  "model_cold": 0.7822,
+  "model_oracle_f0": 0.5415,
+  "oracle_kclim_ref": 1.0445,
+  "oracle_Vmax": 0.656,
+  "oracle_Km_clim": 0.5779,
+  "oracle_stretch": 0.833,
+  "flat": 0.8726
+ },
+ "pooled_series": {
+  "model_cold": 0.8259,
+  "model_oracle_f0": 0.5289,
+  "oracle_kclim_ref": 1.2635,
+  "oracle_Vmax": 0.6652,
+  "oracle_Km_clim": 0.5999,
+  "oracle_stretch": 0.9352,
+  "flat": 0.8088
+ }
+}

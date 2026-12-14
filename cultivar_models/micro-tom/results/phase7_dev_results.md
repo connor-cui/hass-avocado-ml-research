@@ -396,6 +396,25 @@ widened from ±3 to ±8 in the same edit, which was not binding before). Lab mea
   the stage-group pool does. Decoupling the starting level helps only partly. The onset information has to come
   from elsewhere. 5 series; P09 rests on 2 scored points.
 
+### Robustness of the oracle results to the fitted package (exploratory; design logged before running)
+
+The same corrected oracle scripts, unchanged, on the declared variants' fold fits (`--tag lolo_V4_mt`,
+`--tag lolo_V1_mt`). SITAR is the same in every package. Lab means (pooled in brackets):
+
+| Package | model cold | model, oracle f0 | SITAR, oracle shift | oracle temperature | best rate oracle | uniform stretch |
+|---|---|---|---|---|---|---|
+| primary | 0.937 | 0.518 (0.513) | 0.582 (0.491) | 0.933 | Km_clim 0.669 | 0.883 |
+| V4 (lab SD 0.3) | 0.782 | 0.541 (0.529) | 0.582 (0.491) | 0.922 | Km_clim 0.578 | 0.833 |
+| V1 (kdiff free) | 0.955 | 0.527 (0.517) | 0.582 (0.491) | 1.010 | Km_clim 0.711 | 0.889 |
+
+- **The pattern holds in all three fits.** Setting only the initial climacteric state from the peak day brings
+  the model to 0.52-0.54, level with SITAR given the same information (0.58 lab mean, 0.49 pooled). The temperature
+  path and the uniform stretch do not absorb the timing error (0.83-1.01). By lab the pattern repeats: SITAR is
+  lower in P04 (0.40 vs 0.56), the model in P05 (0.37-0.41 vs 0.49).
+- V4's better cold score (0.782) comes from P05 (0.853 vs 1.337). Its oracle f0 is about the same as the
+  primary's, so the variants differ mainly in their cold-start onset, not in the curve they can reach.
+- The rate-oracle caveats from critique G apply here too (degenerate flat curves in P04, bound hits in P05).
+
 ## Independent critique B (cold read; 2026-12-13)
 
 - Every stored shape score, lab score and d reproduces exactly (max |diff| 0; lab scores to 1e-15). Nothing
