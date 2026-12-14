@@ -86,42 +86,15 @@ def main():
         sd, pd = FT.laplace_sd(prim, ser, spec)
         res["laplace_sd_ea"] = {"sd": sd, "hessian_pd": pd}; save(res); print("laplace", sd, pd, flush=True)
 
-    for name in ("ea", "log_theta", "log_kclim"):
+    def profile(name):
         key = f"profile_{name}"
-        if key in res: continue
+        if key in res: return
         t0 = time.time(); lo, hi, xhat, clo, chi = FT.profile_interval(ser, spec, name)
         res[key] = {"lo": lo, "hi": hi, "prior_free_min": xhat, "cut_lo": clo, "cut_hi": chi,
                     "runtime_s": round(time.time() - t0)}
         save(res); print(key, lo, hi, flush=True)
 
-    if "e1" not in res:
-        ea = float(prim["params"]["ea"]); pe = res["profile_ea"]; lo_b, hi_b = FT.EA_BOUNDS
-        c1 = bool(lo_b < pe["lo"] and pe["hi"] < hi_b and not pe["cut_lo"] and not pe["cut_hi"] and pe["lo"] <= ea <= pe["hi"])
-        sd = res["laplace_sd_ea"]["sd"]; c2 = bool(sd is not None and np.isfinite(sd) and sd <= 10.0)
-        c3 = bool(ea - lo_b > 1.0 and hi_b - ea > 1.0)
-        res["e1"] = {"criterion_1_interval_inside_and_contains_mode": c1, "criterion_2_laplace_sd_le_10": c2,
-                     "criterion_3_not_at_bound": c3, "criterion_4_recovery": "separate run (not yet computed)"}
-        save(res)
-
-    sens = FT.Spec(time_re_sd=0.3, f0_re_sd=0.5)
-    if "sensitivity_both" not in res:
-        t0 = time.time(); r = FT.fit(ser, sens, workers=workers)
-        res["sensitivity_both"] = {"label": "sensitivity (report 5i chosen structure); never changes E1/E2",
-                                   "params": r["params"], "objective": r["objective"], "success": r["success"],
-                                   "at_bound": r["at_bound"], "runtime_s": round(time.time() - t0),
-                                   "thresholds": thresholds(r["params"])}
-        save(res); print("both", r["params"]["ea"], flush=True)
-    if "sensitivity_both_profile_ea" not in res:
-        t0 = time.time(); lo, hi, xhat, clo, chi = FT.profile_interval(ser, sens, "ea")
-        res["sensitivity_both_profile_ea"] = {"lo": lo, "hi": hi, "prior_free_min": xhat, "cut_lo": clo, "cut_hi": chi,
-                                              "runtime_s": round(time.time() - t0)}
-        save(res); print("both profile", lo, hi, flush=True)
-
-    candidates = (("e2_refit", FT.Spec(ea_fixed=59.0), ("log_theta", "log_kclim"),
-                   "E2 refit: Ea_clim fixed at 59 kJ/mol, all else free (section 7); the primary model only under E2"),
-                  ("fallback", FT.Spec(ea_fixed=59.0, theta_fixed=M.AC["theta25"]), ("log_kclim",),
-                   "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed"))
-    for key, sp, names, label in candidates:
+    def candidate(key, sp, names, label):
         if key not in res:
             t0 = time.time(); r = FT.fit(ser, sp, workers=workers)
             res[key] = {"label": label, "params": r["params"], "weights": r["weights"], "objective": r["objective"],
@@ -145,17 +118,50 @@ def main():
                                   "recovery_bias": "not computed (section 7: E2 refit and fallback)"}
             save(res)
 
-    per_series = (("per_series_f0", FT.Spec(per_series_f0=True), "Ea_clim free"),
-                  ("per_series_f0_e2_refit", FT.Spec(per_series_f0=True, ea_fixed=59.0), "fixed terms of e2_refit"),
-                  ("per_series_f0_fallback", FT.Spec(per_series_f0=True, ea_fixed=59.0, theta_fixed=M.AC["theta25"]),
-                   "fixed terms of the fallback"))
-    for key, sp, terms in per_series:
-        if key in res: continue
+    def per_series(key, sp, terms):
+        if key in res: return
         t0 = time.time(); r = FT.fit(ser, sp, workers=workers)
         res[key] = {"label": f"sensitivity (section 11 per-series A3 f0; section 8 external cold start); {terms}",
                     "params": r["params"], "weights": r["weights"], "objective": r["objective"],
                     "success": r["success"], "at_bound": r["at_bound"], "runtime_s": round(time.time() - t0)}
         save(res); print(key, r["params"]["ea"], r["success"], flush=True)
+
+    profile("ea")
+    if "e1" not in res:
+        ea = float(prim["params"]["ea"]); pe = res["profile_ea"]; lo_b, hi_b = FT.EA_BOUNDS
+        c1 = bool(lo_b < pe["lo"] and pe["hi"] < hi_b and not pe["cut_lo"] and not pe["cut_hi"] and pe["lo"] <= ea <= pe["hi"])
+        sd = res["laplace_sd_ea"]["sd"]; c2 = bool(sd is not None and np.isfinite(sd) and sd <= 10.0)
+        c3 = bool(ea - lo_b > 1.0 and hi_b - ea > 1.0)
+        res["e1"] = {"criterion_1_interval_inside_and_contains_mode": c1, "criterion_2_laplace_sd_le_10": c2,
+                     "criterion_3_not_at_bound": c3, "criterion_4_recovery": "separate run (not yet computed)"}
+        save(res); print("e1", res["e1"], flush=True)
+
+    # Steps the external check needs come first (E2 refit, its checks, its per-series fit); the order changes no value.
+    e2_label = "E2 refit: Ea_clim fixed at 59 kJ/mol, all else free (section 7); the primary model only under E2"
+    candidate("e2_refit", FT.Spec(ea_fixed=59.0), ("log_theta", "log_kclim"), e2_label)
+    per_series("per_series_f0_e2_refit", FT.Spec(per_series_f0=True, ea_fixed=59.0), "fixed terms of e2_refit")
+
+    for name in ("log_theta", "log_kclim"):
+        profile(name)
+    sens = FT.Spec(time_re_sd=0.3, f0_re_sd=0.5)
+    if "sensitivity_both" not in res:
+        t0 = time.time(); r = FT.fit(ser, sens, workers=workers)
+        res["sensitivity_both"] = {"label": "sensitivity (report 5i chosen structure); never changes E1/E2",
+                                   "params": r["params"], "objective": r["objective"], "success": r["success"],
+                                   "at_bound": r["at_bound"], "runtime_s": round(time.time() - t0),
+                                   "thresholds": thresholds(r["params"])}
+        save(res); print("both", r["params"]["ea"], flush=True)
+    if "sensitivity_both_profile_ea" not in res:
+        t0 = time.time(); lo, hi, xhat, clo, chi = FT.profile_interval(ser, sens, "ea")
+        res["sensitivity_both_profile_ea"] = {"lo": lo, "hi": hi, "prior_free_min": xhat, "cut_lo": clo, "cut_hi": chi,
+                                              "runtime_s": round(time.time() - t0)}
+        save(res); print("both profile", lo, hi, flush=True)
+
+    fb_label = "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed"
+    candidate("fallback", FT.Spec(ea_fixed=59.0, theta_fixed=M.AC["theta25"]), ("log_kclim",), fb_label)
+    per_series("per_series_f0", FT.Spec(per_series_f0=True), "Ea_clim free")
+    per_series("per_series_f0_fallback", FT.Spec(per_series_f0=True, ea_fixed=59.0, theta_fixed=M.AC["theta25"]),
+               "fixed terms of the fallback")
     print("done")
 
 
