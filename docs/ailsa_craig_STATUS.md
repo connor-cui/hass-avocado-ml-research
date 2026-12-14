@@ -1,7 +1,56 @@
 # Ailsa Craig work: status and resume point
 
 AI-maintained (Claude). Updated and committed as often as possible, so work can be resumed from any device or
-session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 23:20 EST.
+session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 19:45 EST (from `date`). Earlier "23:20"/"23:45" labels were estimates, see the
+deviations-log time-stamp correction.
+
+## >>> EXACT RESUME POINT (2026-12-13 19:45 EST): STOPPED HERE ON THE STUDENT'S REQUEST <<<
+
+Start here. Everything for this branch is committed and pushed to `origin/ailsa-craig-tomato`.
+
+**Abstract set** (`docs/model_it_2027_abstracts_DRAFT.md`; due 15 Dec, the student submits from their own ROSA account):
+
+| Abstract | Status | Preference |
+|---|---|---|
+| A (Ailsa Craig) | v5.1 FINAL: referee "accept, oral likely", fact-checked | Oral |
+| H (Hass) | v6.1 FINAL, from the Hass session (main 4dedc21) | Oral |
+| D (Momotaro) | v5.6 FINAL (Momotaro 6b2c72c), real data, both within-lab halves reported | Poster |
+| E (Hass ML) | WAITING: the Hass session's C1-C3 reference-repair runs (main branch) | Poster/oral |
+
+- Set notes 1-15: `docs/model_it_abstract_set_notes_20261213.md`. They cover the A/D overlap and the questions to
+  prepare for D.
+- v5.2 and a v5.3 idea for A were considered and rejected (oracle/test-A provenance; the clean four-lab result is too
+  qualified).
+
+**Tonight's results** (all dev-only, declared first):
+- Error budget: `docs/ailsa_craig_error_budget_RESULTS_20261213.md`, including section 4, the clean four-lab repeat.
+  Kinetics transfer is 9 %, mostly from the one 25 °C lab. An independent rerun reproduced every fit.
+- Onset report: `reports/Ailsa Craig onset prediction fixes.md`.
+- Integrity: the deviations log has a time-stamp correction row. All time stamps now come from `date`.
+
+**On resume, do in order:**
+1. **E:** check `origin/main` for the Hass session's E v6 (`docs/hass_abstracts_v6_DRAFT.md`), which follows C1-C3
+   in `model/hass_direct_ml/results_reference_repair/batch_log.md`. Verify it, then swap it into the set.
+2. **D:** if Momotaro sends a newer D (the outside-lab clause, only if its scorer runs before 15 Dec), verify it from
+   branch `claude/momotaro-054e9b` and swap it in.
+3. **Micro-Tom** (branch `claude/micro-tom-f6191f`): add a clause only if its numbers are final and verified by the
+   evening of 14 Dec.
+4. **Student actions** (set notes): confirm the deadline in ROSA, check Young Minds eligibility, edit and own each
+   text, submit.
+5. **Optional dev work, not for the abstracts:** the test-C onset measurements need the student's OK for an
+   exploratory plan.
+
+**Not committed here, on purpose:**
+- Hass files (`model/hass_direct_ml/`, `docs/hass_*`, `reports/SUMMARY.md`, `figures_cfp/`, `model/hass_*`,
+  `reports/combined_results_table.md`, `reports/reproduction_check.md`, `model/plot_style.py`): they belong to the
+  Hass session and main.
+- `tmp_downloads/`: downloaded paper text, which may be copyrighted.
+
+**Linked sessions:**
+- Momotaro: `local_32ef7163...`. It has the recovery study running, an early stop declared, and an autosave every
+  20 min.
+- Micro-Tom: `local_e411c6eb...`. Its verdict sets and robustness reruns are running.
+- Both commit after each step.
 
 ## MODEL-IT ABSTRACT A, 2026-12-13 afternoon (student: make the abstracts as strong and novel-sounding as the results allow)
 
