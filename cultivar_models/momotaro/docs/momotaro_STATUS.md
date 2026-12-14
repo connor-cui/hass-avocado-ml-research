@@ -12,6 +12,15 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
+## RESTARTED Sun 13 Dec 2026, 22:35 EST, after the PC rebooted at 22:26 (nothing new had been saved since 21:47)
+
+- Phase 6 runner reordered (commit f5336e9, no value changes): E1 criteria first (saved 22:35: criteria 1-3 all false,
+  so E2), then the E2 refit with its theta and kclim profiles and checks, then `per_series_f0_e2_refit` (everything the
+  external scorer needs), then the primary log_theta/log_kclim profiles, the "both" sensitivity, the fallback and the
+  other per-series fits. Log `Codex_Editing_downloads/momotaro/phase6_run3.log`.
+- `phase7_recovery.py 4` restarted (log `recovery_c4_3.log`), 7 of 150 rows; autosave restarted.
+- The RESUMED section below is otherwise still accurate.
+
 ## RESUMED Sun 13 Dec 2026, 21:47 EST (student: "continue from where you left off")
 
 Running as standalone hidden processes (survive an app crash; stop by ending the python processes):

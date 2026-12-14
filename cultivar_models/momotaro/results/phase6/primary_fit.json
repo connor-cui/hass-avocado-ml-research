@@ -112,5 +112,11 @@
   "cut_lo": false,
   "cut_hi": false,
   "runtime_s": 2805
+ },
+ "e1": {
+  "criterion_1_interval_inside_and_contains_mode": false,
+  "criterion_2_laplace_sd_le_10": false,
+  "criterion_3_not_at_bound": false,
+  "criterion_4_recovery": "separate run (not yet computed)"
  }
 }
