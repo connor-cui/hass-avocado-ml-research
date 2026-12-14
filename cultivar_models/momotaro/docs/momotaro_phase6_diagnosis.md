@@ -91,3 +91,13 @@ Ea_clim held at 59 kJ/mol, one A3 temperature left out at a time; shape score (l
 Reported only, no verdict (protocol section 9); not external validation. With the activation energy forced up to
 59, the model extrapolates to the cold curves more plausibly than the free shape curve, but over-accelerates the
 25 °C curve, consistent with this lot's weak temperature effect (peaks on days 7, 7, 6).
+
+### Experiment folds under E2 (`e2_experiment_folds`)
+
+| Fold | n series | Mean model | Mean SITAR-type | Class |
+|---|---|---|---|---|
+| A3 (split lot, 15/20/25 °C) to A1 (25 °C) | 5 | 2.314 | 1.346 | model worse (72 %) |
+| A1 to A3 at 25 °C | 1 | 1.261 | 1.323 | no clear difference (5 %, inside the 10 % margin) |
+
+The E1 reading was similar (A3 to A1: 1.69 vs 1.26). Transfer from the split lot to the second experiment is the
+weakest within-lab result, consistent with lot-to-lot differences in timing that the model's shared f0 cannot absorb.

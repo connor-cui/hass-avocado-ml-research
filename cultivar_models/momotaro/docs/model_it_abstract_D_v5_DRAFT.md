@@ -18,7 +18,23 @@ sentence says "recovery check in progress" rather than implying E1.
 A take-off threshold decides which data can carry the temperature sensitivity of tomato ripening: profile
 likelihood for a climacteric ethylene model transferred from avocado
 
-## Text v5.5: CURRENT, after the committee-style referee review (13 Dec 18:07 by `date`; `docs/reviews/referee_20261213_abstract_D_v54.md`)
+## Text v5.6: CURRENT, adds the cross-experiment folds (13 Dec 19:20 by `date`)
+
+Title: *What one laboratory's data can identify: profile likelihood for the activation energy of an avocado ethylene
+model transferred to tomato*
+
+Cold-chain ripening forecasts depend on the activation energy of climacteric onset, but values transferred between fruits are rarely checked for identifiability. We transferred the ethylene module of the Gwanpua 'Hass' avocado model to tomato (*Solanum lycopersicum* 'Momotaro') and asked what eight published curves from one laboratory (154 points; 15-25 °C) can identify, profiling the activation energy under a hash-locked protocol. The single-laboratory estimate hit its lower bound (20 kJ mol⁻¹; profile interval cut at 20, upper limit 24, against 59 for avocado), so the protocol kept the avocado value. Post hoc diagnosis traced this to the only temperature contrast, one harvest lot that, split across the three temperatures, peaked on days 7, 7 and 6; the estimate stayed low under another initial condition or log offset. The climacteric peak held 5 % of squared error; the near-zero pre-climacteric phase and slow post-climacteric tail held 80 % (log-scale residual standard deviation 0.64). With the avocado value, within-laboratory leave-one-temperature-out fits predicted held-out curve shapes better than an empirical shape-invariant curve at 15 and 20 °C but three times worse at 25 °C, and worse in one of two cross-experiment transfers. Simulations of this design (residual standard deviation 0.15) show that once fruit at 15 °C cannot cross the model's take-off threshold (above 62 kJ mol⁻¹ at the assumed maturity), cold data carry little information, intervals widen three- to fourfold and estimates lean on the prior. There, against Arrhenius design advice, colder storage left the expected standard deviation unchanged, but three riper lots split across 17.5, 20 and 25 °C more than halved it. New-lot forecasts should be take-off probabilities rather than dates: at 59 kJ mol⁻¹ and an assumed maturity spread, 39 % of simulated lots showed no 15 °C peak within 120 days. This is single-laboratory calibration, not validation.
+
+298 words. Why: the protocol's within-lab check (section 9) has two parts, leave-one-temperature-out and the two
+experiment folds; v5.5 reported only the first, which would be selective. E2 experiment folds
+(`results/phase6/within_lab_checks.json`, `e2_experiment_folds`, finished about 18:30): A3 to A1 (five A1 curves),
+mean shape score model 2.31 vs SITAR-type 1.35 (worse); A1 to A3 at 25 °C, 1.26 vs 1.32 (5 %, inside the 10 % margin:
+no clear difference). Hence "worse in one of two cross-experiment transfers". To make room: "15-25 °C" in the data
+parenthesis (the three temperatures are still named by the A3 sentence and the 15/20/25 results), "hit" for "ran
+to", "intervals" for "profile intervals", "classic" dropped, the error-share sentence recast to avoid opening with a
+numeral. Number list otherwise identical to v5.5 and all required qualifiers present (script check 19:20).
+
+## Text v5.5: superseded by v5.6, after the committee-style referee review (13 Dec 18:07 by `date`; `docs/reviews/referee_20261213_abstract_D_v54.md`)
 
 Title: *What one laboratory's data can identify: profile likelihood for the activation energy of an avocado ethylene
 model transferred to tomato*
