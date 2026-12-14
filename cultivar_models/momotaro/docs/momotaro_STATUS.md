@@ -12,7 +12,15 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## STOPPED HERE: Sun 13 Dec 2026, 19:47 EST (by `date`). Resume from this section.
+## RESUMED Sun 13 Dec 2026, 21:47 EST (student: "continue from where you left off")
+
+Running as standalone hidden processes (survive an app crash; stop by ending the python processes):
+- `evaluation/phase6_primary.py 4` (log `Codex_Editing_downloads/momotaro/phase6_run2.log`): continues from profile_log_kclim.
+- `evaluation/phase7_recovery.py 4` (log `recovery_c4_2.log`): 7 of 150 rows done; early-stop rule as below.
+- `autosave.sh` (commits result files every 20 min; stop with `Codex_Editing_downloads/momotaro/autosave.stop`).
+The next-steps list in the section below still applies from step 2.
+
+## STOPPED HERE: Sun 13 Dec 2026, 19:47 EST (by `date`). (superseded by the RESUMED section above)
 
 The student asked to stop and commit everything. All Momotaro jobs and the autosave loops were stopped at 19:44;
 nothing of this arm is running. Everything is committed and pushed on `claude/momotaro-054e9b`. Only untracked file:
