@@ -12,7 +12,24 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## ~16:30 STATE (resume here)
+## 19:14 STATE (resume here; times from `date`)
+
+- **Abstract D v5.5 is current** (`docs/model_it_abstract_D_v5_DRAFT.md`): 299 words, two fact-checks, humanizer read and a
+  committee-style referee review; sent to the coordinating session, which holds it in the final set on ailsa-craig-tomato.
+- **Within-lab checks:** E2 LOTO done (model better at 15 and 20 °C, about 3x worse at 25 °C); E2 experiment folds finished
+  in the log at about 18:30; check that `results/phase6/within_lab_checks.json` has `e2_experiment_folds`.
+- **Criterion-4 recovery** (`evaluation/phase7_recovery.py 4`, still running): 5 of 150 rows, all with non-positive-definite
+  Hessians. Early-stop rule declared at 18:36 (deviations log): stop when `fail_already_fixed` lists a truth, then record
+  criterion 4 as failed (outcome fixed at n replicates). Check: `python -I evaluation/phase7_recovery.py summary`.
+- **Machine oversubscribed** (processor queue about 90; each process about 10 % of a core; other arms' jobs hold most cores).
+  The phi0+btail2 and phi0+btail3 variants were stopped at 19:14 to give the recovery study CPU; restart them later with
+  `python -I evaluation/eval_explore_variants.py phi0+btail2` (resumable per variant).
+- **Phase 6 runner** (`evaluation/phase6_primary.py 1`) is still on the kclim profile; when it finishes, rerun it to add
+  e2_refit, fallback and the per-series fits, then write `results/phase6/e1e2_decision.json` (E2, model_key e2_refit unless
+  D1-D3 fail).
+- Then: `score_external.py --write-hashes`, `--dry-run-dev`, commit and push, and `--score` once.
+
+## ~16:30 STATE
 - Real fit: Ea 20.3 at bound, profile 20 (cut)-23.7, theta profile closed -> E2 (criterion 3). Diagnosis
   `docs/momotaro_phase6_diagnosis.md`; fix plan `reports/Momotaro real fit misfit fixes.md`.
 - Within-lab LOTO (E1 reading): model 0.57/0.71/0.94 vs SITAR 0.69/0.95/0.31 (held out 15/20/25 C); E2 block running.
