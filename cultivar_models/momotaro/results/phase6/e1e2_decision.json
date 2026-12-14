@@ -1,0 +1,26 @@
+{
+ "outcome": "E2",
+ "model_key": "fallback",
+ "reason": "E1 criteria 1-3 fail on the primary fit (Ea_clim 20.3 kJ/mol at the lower bound; Ea-prior-free profile interval cut at 20; Laplace SD not finite), so Ea_clim is held at 59 kJ/mol (section 7). The E2 refit fails calibration acceptance D1: its DEV log lab scale sits at its lower bound (-ln 10). The calibration fallback (Ea_clim 59, theta at the Ailsa Craig value) passes its checks: no free parameter at a bound and a finite kclim profile interval (log kclim -0.533 to 0.035). Outcome E2, reason 'calibration fallback'.",
+ "criterion_4": "not needed for the outcome (criteria 1-3 already fail); the recovery study continues under the early-stop rule of 18:36 (deviations log) and is reported when its outcome is fixed",
+ "evidence": {
+  "e1": {
+   "criterion_1_interval_inside_and_contains_mode": false,
+   "criterion_2_laplace_sd_le_10": false,
+   "criterion_3_not_at_bound": false,
+   "criterion_4_recovery": "separate run (not yet computed)"
+  },
+  "e2_refit_at_bound": [
+   "ls:DEV"
+  ],
+  "fallback_checks": {
+   "no_free_parameter_at_bound": true,
+   "finite_profile_interval": {
+    "log_kclim": true
+   },
+   "recovery_bias": "not computed (section 7: E2 refit and fallback)"
+  }
+ },
+ "written": "Sun Dec 13 22:48:41 EST 2026",
+ "note": "AI-written (Claude). Read by evaluation/score_external.py, which cross-checks it against primary_fit.json."
+}
