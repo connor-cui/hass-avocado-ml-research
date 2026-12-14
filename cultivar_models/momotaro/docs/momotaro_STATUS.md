@@ -12,7 +12,43 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## 19:14 STATE (resume here; times from `date`)
+## STOPPED HERE: Sun 13 Dec 2026, 19:47 EST (by `date`). Resume from this section.
+
+The student asked to stop and commit everything. All Momotaro jobs and the autosave loops were stopped at 19:44;
+nothing of this arm is running. Everything is committed and pushed on `claude/momotaro-054e9b`. Only untracked file:
+`r.json` (not this arm's; leave it). Restart jobs only when the student clearly says to continue.
+
+**Done today:** fit gate opened; primary fit (Ea 20.3 at the lower bound, profile 20 (cut) to 23.7, sigma 0.64); E1/E2
+outcome E2 by criteria 1-3; within-lab checks both readings (E2: LOTO model better at 15 and 20 °C, about 3x worse at
+25 °C; experiment folds: A3 to A1 worse, A1 to A3 no clear difference); identifiability map Ea 45-100 (cliff 62 kJ/mol at
+f0 0.24); post hoc variants (phi0, drop01, offset c = 1.0 and 0.5: Ea stays 20-24); abstract D v5.6 (CURRENT, 298
+words, in `docs/model_it_abstract_D_v5_DRAFT.md`; two fact-checks, humanizer read, committee-style referee review; sent
+to the coordinating session for the final set on ailsa-craig-tomato).
+
+**Interrupted (lost in-flight work, saved steps kept):**
+1. `evaluation/phase6_primary.py 1` was on the kclim profile. Saved steps: primary, laplace, profile_ea,
+   profile_log_theta. Rerun it; it skips saved steps and continues with profile_log_kclim, the E1 criteria (`e1`), the
+   "both" sensitivity, then e2_refit, fallback and the per-series fits (the rerun needs the current code, which it has).
+2. `evaluation/phase7_recovery.py 4` (criterion 4): 7 of 150 rows saved in `results/phase6/recovery_criterion4.jsonl`,
+   all non-positive-definite Hessians. Rerun to continue (finished rows are skipped). Early-stop rule declared 18:36
+   (deviations log): stop once `python -I evaluation/phase7_recovery.py summary` lists `fail_already_fixed_at`, then
+   record criterion 4 as failed (outcome fixed at n replicates).
+3. Exploratory `eval_explore_variants.py phi0+btail2` and `phi0+btail3` (tail-misfit test), stopped 19:14 for CPU; rerun
+   either to start it again.
+
+**Next steps, in order:**
+1. Rerun 1 and 2 above (workers: the machine is shared; check load first; at most 4 workers per job).
+2. When e2_refit exists: write `results/phase6/e1e2_decision.json` = {"outcome": "E2", "model_key": "e2_refit" (or
+   "fallback" if D1-D3 fail), "reason": "E1 criteria 1-3 fail (Ea at the lower bound; Laplace SD not finite)"}.
+3. When criterion 4 is fixed or finished: `python -I evaluation/phase7_recovery.py summary`, commit.
+4. External check: `python -I evaluation/score_external.py --write-hashes`, then `--dry-run-dev`, commit and push, then
+   `--score` exactly once (protocol section 10; deadline 2027-01-31). If it lands before 15 Dec, tell the coordinating
+   session (one clause could be added to D; re-fact-check first).
+5. Then the tail-misfit tests (phi0+btail, censored likelihood, gated tail) from `reports/Momotaro real fit misfit fixes.md`.
+Autosave: delete `D:/Connor's_Drive/Codex_Editing_downloads/momotaro/autosave.stop` and run
+`bash "D:/Connor's_Drive/Codex_Editing_downloads/momotaro/autosave.sh"` (standalone, hidden) to restart it.
+
+## 19:14 STATE (superseded by the STOPPED HERE section)
 
 - **Abstract D v5.5 is current** (`docs/model_it_abstract_D_v5_DRAFT.md`): 299 words, two fact-checks, humanizer read and a
   committee-style referee review; sent to the coordinating session, which holds it in the final set on ailsa-craig-tomato.
