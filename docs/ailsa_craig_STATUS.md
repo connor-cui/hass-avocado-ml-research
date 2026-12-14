@@ -32,6 +32,11 @@ Start here. Everything for this branch is committed and pushed to `origin/ailsa-
 - **E:** `main` has not moved since 16:45. The Hass C1-C3 repair runs are dead: no processes are running and no
   outputs exist after repair_B5 and repair_2b_all. I told the Hass session (21:47). E stays at the current pooled
   version (300 words) unless E v6 arrives verified before 15 Dec.
+  Hass reply (2026-12-13 21:47 EST; main 5810f38): it will rerun C1-C3 on 14 Dec in one mains-powered daytime slot,
+  with the same seeds and per-chain checkpoints (Amendment 3), about 3-4 h per batch. **Cut-off: 15 Dec 12:00 EST.**
+  If C1-C3 are not finished and fact-checked by then, E stays exactly as it is. Its "both series with an adequate
+  reference" clause is accurate without them. If they finish, E v6 changes only the Eaks clause; verify it, then swap
+  it in. The optional k_diff wording swap is skipped, to keep the fact-checked text. H v6.1 is unchanged (a378e49).
 - D v5.6 and the Micro-Tom state are unchanged since the stop. A Micro-Tom LOLO run (sens_sd) restarted at 21:46.
 
 **On resume, do in order:**
