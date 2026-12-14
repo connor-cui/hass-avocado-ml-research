@@ -82,3 +82,10 @@ Micro-Tom is left out of A: its numbers were not final on 13 Dec (reruns after a
   - Could enclosure ethylene or a maturity mix explain the flat temperature response?
   - How does the simulations' f0 0.24 relate to the real fit's 0.10?
   - Credit Hertog's biological-age models.
+
+## Note 15 (2026-12-13 19:17): D v5.6 replaces v5.5
+
+v5.5 reported only the leave-one-temperature-out half of the protocol's within-lab check (section 9). v5.6 adds the
+cross-experiment folds: A3 to A1 worse (2.31 vs 1.35); A1 to A3 no clear difference (1.26 vs 1.32, inside the 10 %
+margin). It is 298 words. The number list is checked identical, apart from the spelled-out "one of two". Reporting
+only the favourable half would have been selective.
