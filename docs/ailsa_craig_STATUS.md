@@ -47,13 +47,14 @@ Start here. Everything for this branch is committed and pushed to `origin/ailsa-
 - `tmp_downloads/`: downloaded paper text, which may be copyrighted.
 
 **Linked sessions:**
-- Momotaro: `local_32ef7163...`. It has the recovery study running, an early stop declared, and an autosave every
-  20 min.
+- Momotaro: `local_32ef7163...`. Stopped and pushed at 19:48 EST (042fad4). No runs alive: Phase 6 was on the
+  kclim profile and recovery had 7/150 rows, both restartable from saved steps. Its rerun commands and pending list
+  are in the "STOPPED HERE" section of its STATUS. D v5.6 is final. Confirmed 2026-12-13 19:49 EST.
 - Micro-Tom: `local_e411c6eb...`. Stopped cleanly and pushed at 19:47 EST (154266a). No runs alive. Its restart
   command is in its STATUS: resume at sens_sd2; 5 verdict sets are left. Abstract-ready: the declared dev result,
   1 tie and 2 losses vs SITAR. A hedged exploratory clause is also available: with onset set from the peak day,
   0.52 vs 0.58, a draw. Confirmed 2026-12-13 19:49 EST.
-- Both commit after each step.
+- Both arms are stopped and pushed. Their background runs are off until resumed.
 
 ## MODEL-IT ABSTRACT A, 2026-12-13 afternoon (student: make the abstracts as strong and novel-sounding as the results allow)
 
