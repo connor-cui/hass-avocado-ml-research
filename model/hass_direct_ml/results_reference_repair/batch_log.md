@@ -25,3 +25,4 @@ AI-written (Claude). Rules: `protocol_reference_repair.json` + `protocol_referen
 - 2026-12-13 16:45: the Claude session restarted; C1-C3 python processes kept running (checked by command line), not interrupted.
 - 2026-12-13 21:47: C1-C3 found stopped (no reference_repair_batch processes; no repair_C*.json; logs empty, last .err writes at the times listed in this commit). Most likely ended when the other arms were stopped and the PC shut down (~19:45); not a crash in the code (err shows only the usual rejected-proposal LSODA warnings). No result exists, nothing pooled. Rerun C1-C3 unchanged (same seeds) in a long mains-powered slot; not started at 2026-12-13 21:47 because the PC cannot stay on overnight.
 - 2026-12-13 21:48: Amendment 3 declared (resumable per-job runner reference_repair_batch_v3.py, sha256 5a19e7e3b4aa...); no run yet.
+- 2026-12-13 21:48: C1-C3 launched with reference_repair_batch_v3.py (3 processes x 4 workers); jobs save per chain.

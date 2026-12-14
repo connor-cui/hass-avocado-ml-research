@@ -279,3 +279,4 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
 - **Eaks reference repair C1-C3:** stopped with no output (see batch_log). Rerun unchanged in one ~3-4 h mains-powered slot:
   `cd model/hass_direct_ml; REPAIR_WORKERS=4 python reference_repair_batch.py 2c C1 SER-b4e9b067f4b1`; C2 SER-4d6a62b732af; C3 SER-e3ba0b7cae88; then `python reference_repair_combine.py 2c`.
   Until then, E keeps "both series with an adequate reference".
+- 2026-12-13 21:48: C1-C3 relaunched with the resumable runner (Amendment 3, 6df1211). To resume after any stop, rerun the same three commands with `reference_repair_batch_v3.py`; saved chains in `results_reference_repair/chunks_C*/` are skipped. Logs: `model/hass_direct_ml/repair_v3_C*.log`.
