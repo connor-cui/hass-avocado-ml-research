@@ -4,6 +4,16 @@ AI-maintained (Claude). Updated and committed as often as possible, so work can 
 session by reading this file on GitHub. Branch: `ailsa-craig-tomato`. Last update: 2026-12-13 19:45 EST (from `date`). Earlier "23:20"/"23:45" labels were estimates, see the
 deviations-log time-stamp correction.
 
+## Google Doc of all abstracts (2026-12-13 22:44 EST)
+
+At the student's request, the Google Doc "conference title abstracts" (student's Drive) holds seven candidate abstracts,
+one per tab, ranked by an independent AI referee: 1 H, 2 A, 3 D, 4 E, 5 X1 (three cultivars), 6 X2 (Ailsa Craig error
+budget), 7 X3 (Micro-Tom), plus a notes tab (no per-person limit; recommended set H + A + D; X1 never with A, D, X2 or X3;
+X2 never with A). X1-X3 are new: `docs/model_it_extra_candidates_DRAFT.md`, fact-checked in
+`docs/reviews/model_it_extra_candidates_review.md` with its must-fix texts applied. Every tab was read back and matches
+`docs/model_it_conference_abstracts_gdoc_copy.md` exactly. Nothing submitted. If any abstract text changes, update the Doc
+tab too.
+
 ## >>> EXACT RESUME POINT (2026-12-13 19:45 EST): STOPPED HERE ON THE STUDENT'S REQUEST <<<
 
 Start here. Everything for this branch is committed and pushed to `origin/ailsa-craig-tomato`.
