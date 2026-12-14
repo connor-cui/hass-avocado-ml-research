@@ -1,0 +1,6 @@
+POST HOC, development; firm15; discrepancy 0. Eaclim - Eadiff (J/mol) by implausibility rank
+best    20: max I <= 1.51; median Ea gap     6795; share gap<=0 0.20; share gap<20k 0.90
+best    50: max I <= 1.82; median Ea gap    16636; share gap<=0 0.14; share gap<20k 0.58
+best   100: max I <= 2.05; median Ea gap    18648; share gap<=0 0.09; share gap<20k 0.52
+best   205: max I <= 2.47; median Ea gap    26131; share gap<=0 0.05; share gap<20k 0.37
+best  2048: max I <= 10.77; median Ea gap    34010; share gap<=0 0.04; share gap<20k 0.25

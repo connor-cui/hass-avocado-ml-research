@@ -189,3 +189,17 @@ ethylene loop. K damps k_clim during storage and C scales post-storage k_clim, s
 rate. Read "storage-memory terms outside the loop" in section 12 as "one storage-memory term outside the loop (A) and
 two on the climacteric-switch rate (K, C)". The section 2 band means rest on 3 sources (<=2.5 C, storage 0-1 C) and 4
 sources (8-12 C band, storage 8-10 C), not on all 13.
+
+## 13. History matching (13 Dec, `history_match.py` n = 2048 + `history_match_topk.py`; POST HOC, development)
+
+Scrambled Sobol sample of 7 storage-relevant parameters over Table 2 mean +/- 3 SD; every database condition
+simulated; targets are the four storage-band means (3, 8, 7 and 4 sources), implausibility cut-off 3.
+- **No falsification.** The band means are too uncertain (few sources per band) to rule the structure out: with zero
+  model discrepancy 18.5 % of points have every band implausibility below 3 (firmness milestone; 22.9 % peak-matched).
+  The published central values sit just outside (I = 2.55, 3.06, 0.13, 1.63; the 3-5 C band fails), and survive with
+  any discrepancy SD >= 0.05.
+- **Direction.** The points that match the flat observed pattern best shrink the activation-energy gap: the best 20
+  have a median k_clim - k_diff Ea gap of 6.8 kJ/mol (best 100: 18.6; all points 34.0; published 40), and 20 % of the
+  best 20 have no gap at all. Most survivors still keep a gap (96 % at discrepancy 0.2), so this is a tendency, not a
+  requirement, and with the declared LOSO repair (section 12) re-tuning Ea_diff alone did not help out of sample.
+- Not used in the abstract (300-word limit; it adds no clean claim). Useful for the full paper as a consistency check.
