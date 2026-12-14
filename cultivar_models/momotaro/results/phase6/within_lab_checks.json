@@ -99,5 +99,47 @@
    }
   ],
   "runtime_s": 3918.4348809719086
+ },
+ "e2_experiment_folds": {
+  "rows": [
+   {
+    "fold": "i_A3_to_A1",
+    "series": "A1-F2-T1",
+    "shape_model": 1.7418881214368709,
+    "shape_sitar": 0.6836428687045422
+   },
+   {
+    "fold": "i_A3_to_A1",
+    "series": "A1-F2-T2",
+    "shape_model": 2.4106348828495143,
+    "shape_sitar": 1.464985020335432
+   },
+   {
+    "fold": "i_A3_to_A1",
+    "series": "A1-F2-T3",
+    "shape_model": 2.092043057772102,
+    "shape_sitar": 1.1510554052515058
+   },
+   {
+    "fold": "i_A3_to_A1",
+    "series": "A1-F2-T4",
+    "shape_model": 2.4152083085836664,
+    "shape_sitar": 1.5201206203998452
+   },
+   {
+    "fold": "i_A3_to_A1",
+    "series": "A1-F2-T5",
+    "shape_model": 2.909308747755845,
+    "shape_sitar": 1.9097803870607828
+   },
+   {
+    "fold": "ii_A1_to_A3_25C",
+    "series": "A3-F2-25C",
+    "shape_model": 1.2606192563783973,
+    "shape_sitar": 1.322859040402688,
+    "n_f0": 5
+   }
+  ],
+  "runtime_s": 3561.808976173401
  }
 }
