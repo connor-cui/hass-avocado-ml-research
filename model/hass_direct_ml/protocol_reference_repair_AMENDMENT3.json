@@ -1,0 +1,8 @@
+{
+ "label": "Amendment 3 to the reference repair, declared 2026-12-13 21:48 before any run with it (AI-written, Claude).",
+ "reason": "C1-C3 (2c Eaks) were stopped by a PC shutdown on 13 Dec after ~6.5 h with no output, because the Amendment 2 runner saves only at the end. The PC cannot stay on overnight.",
+ "change": "New runner reference_repair_batch_v3.py: identical computations to reference_repair_batch.py; each 2c job (series, ensemble) is saved to results_reference_repair/chunks_<TAG>/<sid>_e<ens>.npz when it finishes and skipped on restart. Seeds, walkers (32), steps (30,000), burn-in (15,000), ensembles (4), comparison blocks and rules are unchanged (imported from the hashed reference_repair_2c.py).",
+ "unchanged": "Batches C1 = SER-b4e9b067f4b1, C2 = SER-4d6a62b732af, C3 = SER-e3ba0b7cae88; no pooled count before all three exist (reference_repair_combine.py 2c). Frozen 2c network and verdict unchanged.",
+ "runner_sha256": "5a19e7e3b4aad631f3afb4eab5fbdc3c662d8c57458bfa45cb2e72db06de7ebd",
+ "abstract_rule": "If C1-C3 and the combine step are not finished and fact-checked by 15 Dec 2026 12:00 EST, abstract E keeps its current Eaks clause unchanged."
+}
