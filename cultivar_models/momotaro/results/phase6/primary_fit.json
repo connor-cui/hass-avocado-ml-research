@@ -238,6 +238,22 @@
     "takes_off": true
    }
   },
-  "profiles": {}
+  "profiles": {
+   "log_kclim": {
+    "lo": -0.5333022381778536,
+    "hi": 0.035032979107458125,
+    "prior_free_min": -0.42447872072988757,
+    "cut_lo": false,
+    "cut_hi": false,
+    "runtime_s": 513
+   }
+  },
+  "checks": {
+   "no_free_parameter_at_bound": true,
+   "finite_profile_interval": {
+    "log_kclim": true
+   },
+   "recovery_bias": "not computed (section 7: E2 refit and fallback)"
+  }
  }
 }
