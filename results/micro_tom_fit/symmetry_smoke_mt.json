@@ -1,0 +1,20 @@
+{
+ "tag": "smoke_mt",
+ "rows": [
+  {
+   "lambda": 0.5,
+   "data_ssr_base": 2.001642218105874,
+   "data_ssr": 2.0016422385870287,
+   "penalty_base": 1.0564918617844943,
+   "penalty": 1734.6912000635184
+  },
+  {
+   "lambda": 2.0,
+   "data_ssr_base": 2.001642218105874,
+   "data_ssr": 2.0016421666300483,
+   "penalty_base": 1.0564918617844943,
+   "penalty": 1734.691034103071
+  }
+ ],
+ "note": "C, Vmax, Km_clim x lambda with lab scales / lambda: data residuals unchanged (structural); the lab-scale priors and sum-to-zero fix the direction. Reported only."
+}

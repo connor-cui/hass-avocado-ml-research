@@ -1,0 +1,112 @@
+{
+  "shared": {
+    "Vmax": 0.14283194560856777,
+    "kclim_ref": 0.178493002347078,
+    "Km_clim": 0.000710206079606536,
+    "kdiff_ref": 9.951453295824564,
+    "Ea_clim": 59000.0
+  },
+  "f0": {
+    "C020": 0.1706,
+    "C111": 0.7635,
+    "C106a": 0.2173
+  },
+  "lab_scale": {
+    "P04|fresh": 0.9268,
+    "P04|unresolved": 0.9047,
+    "P09|fresh": 1.1926
+  },
+  "sigma": 0.28900501469656686,
+  "cost": 1.5290670399451842,
+  "theta25": 0.07458479367979019,
+  "kclim25": 0.6382544320324838,
+  "rmse_log_by_series": {
+    "C020": 0.1959,
+    "C111": 0.3371,
+    "C106a": 0.3139
+  },
+  "shared_at_bound": {
+    "Vmax": false,
+    "kclim_ref": false,
+    "Km_clim": false
+  },
+  "threshold": {
+    "C020": {
+      "logit_f0": -1.5814,
+      "logit_fstar": -1.9296,
+      "above": true
+    },
+    "C111": {
+      "logit_f0": 1.1719,
+      "logit_fstar": -1.6225,
+      "above": true
+    },
+    "C106a": {
+      "logit_f0": -1.2817,
+      "logit_fstar": -1.4502,
+      "above": true
+    }
+  },
+  "set": "primary",
+  "series": [
+    "C020",
+    "C111",
+    "C106a"
+  ],
+  "random_starts_final": 4,
+  "random_starts_within_0p1_nll": 3,
+  "rerun_300": false,
+  "convergence_pass": false,
+  "sigma_history": [
+    {
+      "round": 0,
+      "sigma_used": 0.3,
+      "sigma_next": 0.28942210929503726,
+      "best_cost": 1.4676528061175174
+    },
+    {
+      "round": 1,
+      "sigma_used": 0.28942210929503726,
+      "sigma_next": 0.28900501469656686,
+      "best_cost": 1.5266419984866508
+    }
+  ],
+  "neg_loglik": 10.727425754783077,
+  "fixed": {
+    "kdiff_ref": 9.951453295824564,
+    "Ea_clim": 59000.0
+  },
+  "options": {
+    "fixed": {
+      "kdiff_ref": 9.951453295824564,
+      "Ea_clim": 59000.0
+    },
+    "c0_mode": "qss",
+    "free_ea": false,
+    "ext": null,
+    "weighting": "lab",
+    "censor": false,
+    "dev_set": "micro_tom_v1.0",
+    "parent": "ailsa_craig",
+    "prior_sd": 1.0,
+    "lab_sd": 0.6,
+    "likelihood": "gauss",
+    "free_kdiff": false
+  },
+  "minutes": 1.1,
+  "waterfall": [
+    1.5290670399451842,
+    1.529067044178598,
+    1.5290670443421706,
+    1.5290670587633335,
+    85.83811649582218
+  ],
+  "final_seed_block": 9001,
+  "secs_per_start": [
+    0.5,
+    3.4,
+    2.0,
+    4.4,
+    1.7
+  ]
+}

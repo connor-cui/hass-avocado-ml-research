@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 16:15 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-13 19:44 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -43,23 +43,34 @@ from GitHub. Last update: 2026-12-13 16:15 (Phase 7 development running; see "Ex
 
 ## How to resume
 
-**Exact resume point (2026-12-13, ~16:15 EST; working).**
-- **Student's goal (13 Dec):** results for the strongest honest Model-IT abstract; finish the results before
-  fine-tuning the abstract. Facts sheet with labelled claims, novelty status and wording to avoid:
-  `docs/micro-tom_model_it_facts_sheet.md`. Strategy report: `reports/Model IT abstract deficits and paths.md`.
-- **Phase 7 primary:** 1 tie, 2 losses; package fails. V4: P05 win, fails the rule. Verdict set grid agrees.
-- **Exploratory diagnosis (after critiques D, E1, E2, F; three logged corrections):**
-  - both forecasts miss onset by about 6 d;
-  - the same timing error costs the model more;
-  - setting only the initial climacteric state from the peak day cuts the model's error 45 % and puts it level with
-    SITAR given the same information;
-  - temperature (Arrhenius path) cannot absorb the timing error.
-- **Novelty check:** leave-one-lab-out and SITAR-comparison claims are supported; "first Gwanpua transfer" is
-  blocked by Ediati et al. 2024 (paywalled).
-- **Running:** queue var_V1 (P04, P05 done) -> sens_sd0 -> sens_sd2 -> sens_kd10 -> sens_kd25 -> sens_avo -> sens_t4 ->
-  fallback. Restart a step with `bash scripts/micro_tom/run_dev_queue.sh <step>`.
-- **Next:** record V1 and each verdict set (`scripts/micro_tom/summarise_dev_mt.py`); final development verdict;
-  update the facts sheet; then identify recovery --reps 20.
+**Exact resume point (STOPPED 2026-12-13 19:44 EST at the student's request; everything committed and pushed).**
+- **Goal (13 Dec):** results for the strongest honest Model-IT abstract (due 15 Dec 2026); finish results before
+  fine-tuning the abstract. The abstract is the student's to write.
+  - Facts sheet (labelled claims, novelty status, wording to avoid): `docs/micro-tom_model_it_facts_sheet.md`.
+  - Strategy report: `reports/Model IT abstract deficits and paths.md`.
+  - Figure: `results/micro_tom_fit/fig_oracle_lolo_primary_mt.png`.
+- **Declared results:**
+  - Phase 7 primary: 1 tie, 2 losses vs SITAR; the package fails.
+  - V4: P05 win, fails the rule.
+  - V1: 3 ties vs the package; fails (kdiff at its upper bound in P04/P05).
+  - Verdict sets grid and sens_sd0 agree (fail).
+- **Exploratory diagnosis** (all in `results/phase7_dev_results.md`; critiques D, E1, E2, F, G in `results/`):
+  - onset timing is the deficit;
+  - setting only the initial climacteric state from the peak day: model 0.52 vs SITAR 0.58 (a draw, mixed by lab),
+    the same in all 3 fitted packages;
+  - neither the temperature path nor a time stretch absorbs it; a time shift (not a rescaling) is needed;
+  - early readings cannot place the model's onset (a level-onset confound in the initial condition, partly).
+- **Stopped mid-step:** the queue was killed during sens_sd2 P05. sens_sd0 is complete and recorded; the sens_sd2 P04
+  fold file is saved. All are committed. sens_sd2 P05 restarts from scratch.
+- **To resume, run in a background shell from the worktree** (each step skips finished folds):
+  `for s in sens_sd2 sens_kd10 sens_kd25 sens_avo sens_t4 fallback; do bash scripts/micro_tom/run_dev_queue.sh $s; done`
+  - After each step: `python -I scripts/micro_tom/summarise_dev_mt.py lolo_<step>_mt --package lolo_primary_mt
+    --out summary_<step>.json`. Record it in `results/phase7_dev_results.md` (Verdict sets section), then commit
+    and push.
+  - When all verdict sets are in: the final development verdict, then a critique of the verdict-set record, then
+    the facts sheet update. Then identify recovery --reps 20.
+- **Open for the student:** pick the abstract path (facts sheet section 5); Ediati et al. 2024 needs library
+  access; an optional human WebPlotDigitizer check of 2-3 development series.
 - **Phase 8 stays locked:** it needs the student's approval, the pooling-protocol check and the student-written
   hypothesis sentence.
 - Then Phases 5-7, the diagnostics and the deep research (protocol section 13).

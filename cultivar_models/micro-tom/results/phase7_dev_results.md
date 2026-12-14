@@ -83,8 +83,11 @@ Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so
 |---|---|---|---|---|---|
 | primary | +0.020 (tie) | +0.281 (loss) | +0.262 (loss) | fails | — |
 | temperature grid uniform 18-26 C | +0.046 (tie; d(T) -0.008 to +0.242) | +0.281 (loss) | +0.262 (loss) | fails | yes |
+| sens_sd0 (protocol section 12 set) | +0.019 (tie; d(T) +0.008 to +0.104) | +0.271 (loss) | +0.246 (loss) | fails | yes |
 
-The grid set changes only the folds with unstated temperatures (P04); every fold fit passes acceptance.
+The grid set changes only the folds with unstated temperatures (P04); every fold fit passes acceptance. sens_sd0
+(`summary_sens_sd0_mt.json`) also agrees: mean gain -0.179, 0 of 3 folds improved. Still to run: sens_sd2 (P04 fold
+done), sens_kd10, sens_kd25, sens_avo, sens_t4, fallback.
 
 ## Post-hoc sensitivities (critique A; reported only, never change the verdict)
 

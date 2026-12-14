@@ -1,0 +1,14 @@
+held,series,j,pit,in50,in90
+P04,C020,0,0.835,False,True
+P04,C020,1,0.695,True,True
+P04,C020,2,0.69,True,True
+P04,C020,3,0.33,True,True
+P04,C111,0,0.725,True,True
+P04,C111,1,0.72,True,True
+P04,C111,2,0.33,True,True
+P04,C111,3,0.145,False,True
+P09,C106a,0,0.5,True,True
+P09,C106a,1,0.96,False,False
+P09,C106a,2,0.995,False,False
+P09,C106a,3,0.975,False,False
+P09,C106a,4,0.945,False,True
