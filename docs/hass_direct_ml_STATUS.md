@@ -271,3 +271,11 @@ simulation or training. Test study: Eaks 1983 Hass (5 eligible series), never us
   - Fill the pending sentence from the harness and history-matching results.
   - Two independent critiques.
   - Hand v6 to the abstract session (local_66cb54f5).
+
+## 2026-12-13 21:47: RESUME HERE (AI-written, Claude)
+- **H v6.1:** final candidate, 300 words, both critiques applied: docs/hass_abstracts_v6_DRAFT.md (a378e49). It has been sent to the abstract session (local_66cb54f5), which will swap it in. The student still has to read and submit it.
+- **History matching (n = 2048):** done. It is DIAGNOSIS section 13 (1b219f7) and is not used in the abstract.
+- **Declared repairs:** no gain (section 12).
+- **Eaks reference repair C1-C3:** stopped with no output (see batch_log). Rerun unchanged in one ~3-4 h mains-powered slot:
+  `cd model/hass_direct_ml; REPAIR_WORKERS=4 python reference_repair_batch.py 2c C1 SER-b4e9b067f4b1`; C2 SER-4d6a62b732af; C3 SER-e3ba0b7cae88; then `python reference_repair_combine.py 2c`.
+  Until then, E keeps "both series with an adequate reference".
