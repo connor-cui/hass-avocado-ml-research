@@ -53,7 +53,7 @@ from GitHub. Last update: 2026-12-13 19:44 (Phase 7 development running; see "Ex
   - Phase 7 primary: 1 tie, 2 losses vs SITAR; the package fails.
   - V4: P05 win, fails the rule.
   - V1: 3 ties vs the package; fails (kdiff at its upper bound in P04/P05).
-  - Verdict sets grid and sens_sd0 agree (fail).
+  - Verdict sets grid, sens_sd0 and sens_kd10 agree (fail).
 - **Exploratory diagnosis** (all in `results/phase7_dev_results.md`; critiques D, E1, E2, F, G in `results/`):
   - onset timing is the deficit;
   - setting only the initial climacteric state from the peak day: model 0.52 vs SITAR 0.58 (a draw, mixed by lab),

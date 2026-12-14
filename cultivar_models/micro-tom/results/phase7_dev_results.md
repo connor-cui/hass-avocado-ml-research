@@ -84,10 +84,14 @@ Computed with `scripts/micro_tom/summarise_dev_mt.py` (m = 0.076 in every set so
 | primary | +0.020 (tie) | +0.281 (loss) | +0.262 (loss) | fails | — |
 | temperature grid uniform 18-26 C | +0.046 (tie; d(T) -0.008 to +0.242) | +0.281 (loss) | +0.262 (loss) | fails | yes |
 | sens_sd0 (protocol section 12 set) | +0.019 (tie; d(T) +0.008 to +0.104) | +0.271 (loss) | +0.246 (loss) | fails | yes |
+| sens_kd10 (kdiff(25 C) fixed at 10) | +0.017 (tie; d(T) +0.005 to +0.100) | +0.269 (loss) | +0.289 (loss; P09 fit fails the convergence check) | fails | yes |
 
 The grid set changes only the folds with unstated temperatures (P04); every fold fit passes acceptance. sens_sd0
-(`summary_sens_sd0_mt.json`) also agrees: mean gain -0.179, 0 of 3 folds improved. Still to run: sens_sd2 (P04 fold
-done), sens_kd10, sens_kd25, sens_avo, sens_t4, fallback.
+(`summary_sens_sd0_mt.json`) also agrees: mean gain -0.179, 0 of 3 folds improved. sens_kd10 (`summary_sens_kd10_mt.json`) agrees: mean gain
+-0.192; its P09 fold fit fails the section 8 convergence check, which is disclosed here and does not change the category
+(all other checks pass). The kd10 and the first two kd25 folds ran after the 19:44 stop, because the queue loop moved
+on when sens_sd2 was killed; each fold file is written only when its fit completes. Still to run: sens_sd2 (P05, P09),
+sens_kd25 (P09), sens_avo, sens_t4, fallback (restarted 21:47).
 
 ## Post-hoc sensitivities (critique A; reported only, never change the verdict)
 
