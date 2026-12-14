@@ -118,5 +118,66 @@
   "criterion_2_laplace_sd_le_10": false,
   "criterion_3_not_at_bound": false,
   "criterion_4_recovery": "separate run (not yet computed)"
+ },
+ "e2_refit": {
+  "label": "E2 refit: Ea_clim fixed at 59 kJ/mol, all else free (section 7); the primary model only under E2",
+  "params": {
+   "ea": 59.0,
+   "log_theta": -3.846367299468189,
+   "log_kclim": -0.549762088148176,
+   "f0:A1-T1": -3.0445360968428163,
+   "f0:A1-T2": -3.1575782002537705,
+   "f0:A1-T3": -3.1226535653826715,
+   "f0:A1-T4": -3.1435746466440095,
+   "f0:A1-T5": -3.183819773334417,
+   "f0:A3": -2.200634012069286,
+   "ls:DEV": -2.3025850929940335,
+   "log_sigma": -0.20131087431450045
+  },
+  "weights": {
+   "A1-F2-T1": 0.8,
+   "A1-F2-T2": 0.8,
+   "A1-F2-T3": 0.8,
+   "A1-F2-T4": 0.8,
+   "A1-F2-T5": 0.8,
+   "A3-F2-15C": 1.3333333333333333,
+   "A3-F2-20C": 1.3333333333333333,
+   "A3-F2-25C": 1.3333333333333333
+  },
+  "objective": 54.28117370091074,
+  "success": true,
+  "verify_gain": -53.4783089996525,
+  "at_bound": {
+   "log_theta": false,
+   "log_kclim": false,
+   "f0:A1-T1": false,
+   "f0:A1-T2": false,
+   "f0:A1-T3": false,
+   "f0:A1-T4": false,
+   "f0:A1-T5": false,
+   "f0:A3": false,
+   "ls:DEV": true,
+   "log_sigma": false
+  },
+  "starts_reaching_best": 4,
+  "runtime_s": 116,
+  "thresholds": {
+   "15.0": {
+    "fstar": 0.06964042098058293,
+    "f0_A3": 0.09969356907335747,
+    "takes_off": true
+   },
+   "20.0": {
+    "fstar": 0.05137335884487476,
+    "f0_A3": 0.09969356907335747,
+    "takes_off": true
+   },
+   "25.0": {
+    "fstar": 0.038490076740287815,
+    "f0_A3": 0.09969356907335747,
+    "takes_off": true
+   }
+  },
+  "profiles": {}
  }
 }
