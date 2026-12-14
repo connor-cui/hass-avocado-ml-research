@@ -179,5 +179,65 @@
    }
   },
   "profiles": {}
+ },
+ "fallback": {
+  "label": "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed",
+  "params": {
+   "ea": 59.0,
+   "log_theta": -2.5865336518710964,
+   "log_kclim": -0.30719196697629375,
+   "f0:A1-T1": -1.970168149319209,
+   "f0:A1-T2": -2.0058783353254914,
+   "f0:A1-T3": -1.994373565141526,
+   "f0:A1-T4": -2.0010082192393814,
+   "f0:A1-T5": -2.015766511452573,
+   "f0:A3": -0.991772699119391,
+   "ls:DEV": -0.807929558311163,
+   "log_sigma": 0.07685538147350555
+  },
+  "weights": {
+   "A1-F2-T1": 0.8,
+   "A1-F2-T2": 0.8,
+   "A1-F2-T3": 0.8,
+   "A1-F2-T4": 0.8,
+   "A1-F2-T5": 0.8,
+   "A3-F2-15C": 1.3333333333333333,
+   "A3-F2-20C": 1.3333333333333333,
+   "A3-F2-25C": 1.3333333333333333
+  },
+  "objective": 89.78479752864614,
+  "success": true,
+  "verify_gain": 5.5848659030743875e-12,
+  "at_bound": {
+   "log_kclim": false,
+   "f0:A1-T1": false,
+   "f0:A1-T2": false,
+   "f0:A1-T3": false,
+   "f0:A1-T4": false,
+   "f0:A1-T5": false,
+   "f0:A3": false,
+   "ls:DEV": false,
+   "log_sigma": false
+  },
+  "starts_reaching_best": 1,
+  "runtime_s": 70,
+  "thresholds": {
+   "15.0": {
+    "fstar": 0.23389106390004882,
+    "f0_A3": 0.27056207861054077,
+    "takes_off": true
+   },
+   "20.0": {
+    "fstar": 0.16055917500164957,
+    "f0_A3": 0.27056207861054077,
+    "takes_off": true
+   },
+   "25.0": {
+    "fstar": 0.11574951414813811,
+    "f0_A3": 0.27056207861054077,
+    "takes_off": true
+   }
+  },
+  "profiles": {}
  }
 }
