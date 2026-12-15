@@ -19,6 +19,10 @@ local drafts are older. Read the Doc before editing it. Snapshot: `docs/model_it
 Citations (Gwanpua 2018, Erickson and Yamashita 1964, Strogatz 2024, Saltelli 2010) were added to tab 1 and it was cut
 from 308 to 297 words, counted by spaces.
 
+**Update 2026-12-15 02:50 EST:** abstract 1 was then revised several times with the student (299 words, new title). Tabs 2 and 3 were
+rewritten in the same style, fact-checked by an independent reviewer and given ISHS reference lists (300 words each).
+Nothing has been submitted by Claude. The latest text of each is at the end of the snapshot file.
+
 ## >>> EXACT RESUME POINT (2026-12-13 19:45 EST): STOPPED HERE ON THE STUDENT'S REQUEST <<<
 
 Start here. Everything for this branch is committed and pushed to `origin/ailsa-craig-tomato`.

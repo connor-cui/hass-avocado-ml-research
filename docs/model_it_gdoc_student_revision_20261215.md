@@ -237,3 +237,47 @@ Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated cha
 Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., and Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. Comput. Phys. Commun. *181*, 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
 
 Strogatz, S.H. (2024). Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering, 3rd edn (Boca Raton, FL, USA: Chapman and Hall/CRC). https://doi.org/10.1201/9780429398490
+
+---
+
+# Tab 2 after the edit in the style of abstract 1 (15 Dec 2026, current)
+
+Mechanistic cross-species transfer learning for out-of-sample forecasting of climacteric ethylene dynamics in tomato
+
+Rank 2 of 7 (AI referee). Likely verdict: Accept, oral likely (poster fallback). Preference: Oral. Words: 300 of 300 (revised; referee rank applies to previous draft).
+
+Keywords: Solanum lycopersicum, grouped cross-validation, kinetic parameters, external evaluation, biological feedback, forecast skill
+
+Note: Fact-checked and refereed before this editorial revision. The independent test consists of four curves from two laboratory groups, with the shape metric chosen after development. Do not submit together with X1 or X2. Claude should verify the final novelty wording and preferred benchmark terminology.
+
+Abstract
+
+Ripening forecasts help distributors schedule fruit transport, but calibrating separate models for every cultivar requires substantial data. Transfer learning could reduce this burden by adapting a model from one fruit to another, yet I found no previous study testing a transferred mechanistic fruit-ethylene model on laboratories excluded from its training data. I investigated whether the ‘Hass’ avocado model of Gwanpua et al. (2018) could forecast ethylene dynamics in ‘Ailsa Craig’ tomato (Solanum lycopersicum). I retained the avocado activation energies, which control temperature sensitivity, and refitted three shared kinetic parameters using nine experimental curves from four laboratories at 20 and 25 °C. To evaluate generalisation, I used leave-one-laboratory-out cross-validation (Roberts et al., 2017), withholding one laboratory at a time. I then fixed the model, four reference methods and evaluation criteria before testing once on four withheld curves from two independent laboratory groups. Forecasts used only initial ripeness and assumed temperature, while reference methods included a constant forecast and statistical average curves. I compared curve shapes using centred log-ethylene root-mean-square error, selected after cross-validation but before testing. During cross-validation, the model scored 0.58, slightly behind the strongest reference method at 0.53. On the test laboratories, however, the model outperformed all four reference methods, with errors of 0.49 and 0.29 versus 0.63 to 0.96. These errors were 49% and 67% lower than those of the strongest cross-validation method, suggesting that the avocado mechanism captured tomato ethylene curve shapes beyond its training laboratories. Exploratory analysis showed the advantage over this method persisted across all assumed temperatures from 19 to 25 °C. Mathematical analysis revealed that rapid ethylene diffusion, as assumed for tomato, produces symmetrical forecast peaks, identifying a target for model refinement. These findings suggest that transferring biological feedback mechanisms can enable cross-species ethylene forecasting without complete recalibration, supporting reusable models for transport scheduling.
+
+Literature cited (not part of the 300 words)
+
+Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. *136*, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+Roberts, D.R., Bahn, V., Ciuti, S., Boyce, M.S., Elith, J., Guillera-Arroita, G., Hauenstein, S., Lahoz-Monfort, J.J., Schröder, B., Thuiller, W., et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography *40*, 913–929. https://doi.org/10.1111/ecog.02881
+
+---
+
+# Tab 3 after the edit in the style of abstract 1 (15 Dec 2026, current)
+
+Profile likelihood and threshold-driven parameter identifiability for simulation-guided experimental design in tomato ethylene kinetics
+
+Rank 3 of 7 (AI referee). Likely verdict: Accept, poster. Preference: Poster. Words: 300 of 300 (revised; referee rank applies to previous draft).
+
+Keywords: Solanum lycopersicum, Momotaro, activation energy, Arrhenius kinetics, harvest maturity, uncertainty quantification
+
+Note: From the Momotaro session, after two fact-checks and a referee review before this editorial revision. Claude should confirm the exact profile interval interpretation and parameter-bound wording. Do not submit together with X1.
+
+Abstract
+
+Forecasting how quickly tomatoes ripen at different temperatures requires a reliable activation energy, which determines how strongly temperature controls the onset of rapid ethylene production. However, whether data can identify values transferred between fruits is rarely checked. I investigated whether sparse ethylene measurements can identify this parameter and which experiments would estimate it better. I adapted the avocado ethylene model of Gwanpua et al. (2018) to ‘Momotaro’ tomato (Solanum lycopersicum) using eight curves (154 observations) from one laboratory at 15, 20 and 25 °C. I applied profile likelihood analysis (Raue et al., 2009), which varies activation energy while refitting the remaining parameters to find values supported by the data. The estimate reached the lowest value allowed in my search, 20 kJ mol⁻¹, with a range reaching 24 kJ mol⁻¹. Because this range had no reliable lower limit, my predefined protocol retained the avocado value of 59 kJ mol⁻¹. I traced the low estimate to a single harvest lot whose ethylene peaked on days seven, seven and six at the three temperatures, revealing little temperature effect on timing. With the avocado value, the model predicted withheld curve shapes more accurately than a statistical curve at 15 and 20 °C, but with threefold higher error at 25 °C and higher error in one of two cross-experiment comparisons. To find informative designs, I simulated experiments assuming log-scale residual noise of 0.15, below the fitted 0.64. At the assumed maturity, activation energies above 62 kJ mol⁻¹ prevented ripening onset at 15 °C, widening uncertainty intervals up to fourfold. Beyond this threshold, colder measurements did not improve precision, whereas adding three riper lots split across 17.5, 20 and 25 °C more than halved expected uncertainty. This suggests harvest maturity, not only temperature range, determines how informative an experiment is, guiding experiments toward better ripening forecasts.
+
+Literature cited (not part of the 300 words)
+
+Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. *136*, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+Raue, A., Kreutz, C., Maiwald, T., Bachmann, J., Schilling, M., Klingmüller, U., and Timmer, J. (2009). Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics *25*, 1923–1929. https://doi.org/10.1093/bioinformatics/btp358
