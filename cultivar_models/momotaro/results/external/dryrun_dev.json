@@ -1,0 +1,396 @@
+{
+ "label": "DRY RUN on development stand-ins (in-sample); not a result",
+ "timestamp": "2026-12-15T03:56:49-05:00",
+ "git_head": "1ed286c306cf2b70cb3a65fdb8132145bd794947",
+ "normalisation": "SHA-256 of the file bytes with CRLF replaced by LF; sealed files are hashed raw",
+ "hashes": {
+  "cultivar_models/momotaro/evaluation/score_external.py": "54c0071c7b95dec385e473be4b1047e9563f9488feb5c71bf9ddf91c9df69ae6",
+  "cultivar_models/momotaro/docs/momotaro_protocol_FROZEN_20261210.md": "76180f41e5736b1fda269c825250fe3e1754ff89209f90f60a5475a279060759",
+  "cultivar_models/momotaro/momotaro/__init__.py": "b7b66fb9d8bdaa05ae55d5a9943595e856a975bc2ac31f2393900d2fe78ec44c",
+  "cultivar_models/momotaro/momotaro/score.py": "291a6940a3367a4c822ba1fdc9e7e56fd76f92d435303d6c3a8664b3077c2728",
+  "cultivar_models/momotaro/momotaro/sitar.py": "79c23c4ffdc49165d15f9df89e49ab72b985481826dec0db445b58798a39ccbc",
+  "cultivar_models/momotaro/momotaro/model.py": "e003a7d7ced4b5f9be25b1b5f4a8da7a5ff313abd3f86bfb0f1d5d7134d6102b",
+  "cultivar_models/momotaro/momotaro/fit.py": "d2bad13604540fe3c0aefe9aabdcfaaa8c08b9f29027414f5d3aaf857fec355b",
+  "cultivar_models/momotaro/momotaro/data.py": "59e2359dae3f37ce773d234a9b60b4801c9191f856cf71624ea26f170bc1e6eb",
+  "model/__init__.py": "4fd2eb68818f910fe1c43edbaab110f84de038243d050e79a42cee6422f8d7ec",
+  "model/ailsa_craig/__init__.py": "8fd363c7769d9dafe991c73bffafc518d8e32235c3f9c0b3faf61e57b1fa1b76",
+  "model/ailsa_craig/baseline_aligned.py": "3ac0ccade99615dabbe02fd0b9fbf127f4acd0132ac1c819f493023d912f47a6",
+  "model/ailsa_craig/baseline_sitar.py": "4e1e094dba74189959028181848f4f6dab8c61e74bc6ceba0d2d4cdd805bbba1",
+  "model/ailsa_craig/simulate_ac.py": "a60a52d04360da07740dd4b2596006a2eff0478871e0abe4a3d8dfca237638cd",
+  "model/ailsa_craig/fit_ac.py": "a7df8a362e300294feade3ad5b341487b2b5025a12f554b2d9fb4edbb53166e2",
+  "model/ailsa_craig/evaluate_ac.py": "799bca4ea1afbf88d4a884077779bacb335e85095885be7f782f6141b99a7806",
+  "model/ailsa_craig/baseline_meancurve.py": "502197707571f0f20a2a4d24bf297efc7a5525de1ee93a7a80f28617619b3f8b",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T1.csv": "43dad5ddca9aba02c09c1975f229e1dc77ba4b6e6e392dbbf12843187a243849",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T2.csv": "bf3315db3afe04e1323835237ce6dd15852ef063da4939d81acee8c45d0f4663",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T3.csv": "00c40f9ad9084f149c205cd7733aa1a671f76179959944358d97a5f7e738ad3a",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T4.csv": "865698afd36e323c5b85dd6d0022abe34735369b6801428a0c92ba775cd8ff58",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T5.csv": "2e37e9c167def0e1037af9ff9620cdd9aa54bb0792e199e180f3383b98c79780",
+  "cultivar_models/momotaro/data/development/final/A3-F2-15C.csv": "f0f6d4b64affb12d3b55669540c2b2861efe83dfd8f4f76ebd054a3407227373",
+  "cultivar_models/momotaro/data/development/final/A3-F2-20C.csv": "4c085c0162c5442c07b8bf7c7c2e791b7dc31e47bd99fb417e67258d9890228a",
+  "cultivar_models/momotaro/data/development/final/A3-F2-25C.csv": "a11a6a56d87056c063da931970b8c11e6cb90778156aa33efab39689898cb350",
+  "cultivar_models/momotaro/results/phase6/primary_fit.json": "bf1af55e364904704a532f587fa62edad791bbf38381fa6615272b852cf6e662",
+  "cultivar_models/momotaro/results/phase6/e1e2_decision.json": "3f104d5ee0d1959100176e6071df0f2dd0933f1d276d9fb10bfa9e8b73a03872"
+ },
+ "matches_SCORER_HASHES": true,
+ "unhashed_modules": [],
+ "e1e2": {
+  "outcome": "E2",
+  "model_key": "fallback",
+  "reason": "E1 criteria 1 and 3 fail on the primary fit (Ea-prior-free profile interval cut at 20; Ea_clim 20.3 kJ/mol, within 1 kJ/mol of the lower bound); criterion 2 also fails as coded, but only through the Hessian's finite-difference step (SD 1.6 kJ/mol with smaller steps), so it is not relied on, so Ea_clim is held at 59 kJ/mol (section 7). The E2 refit fails calibration acceptance D1: its DEV log lab scale sits at its lower bound (-ln 10). The calibration fallback (Ea_clim 59, theta at the Ailsa Craig value) passes its checks: no free parameter at a bound and a finite kclim profile interval (log kclim -0.533 to 0.035). Outcome E2, reason 'calibration fallback'.",
+  "criterion_4": "failed, outcome fixed at 12 of 150 replicates: at truth 35 the interval misses the truth in 4 of 4 (Hessian-free stop rule, deviations log 12-15). Not needed for the outcome; criteria 1 and 3 already fail",
+  "evidence": {
+   "e1": {
+    "criterion_1_interval_inside_and_contains_mode": false,
+    "criterion_2_laplace_sd_le_10": false,
+    "criterion_3_not_at_bound": false,
+    "criterion_4_recovery": "separate run (not yet computed)"
+   },
+   "e2_refit_at_bound": [
+    "ls:DEV"
+   ],
+   "fallback_checks": {
+    "no_free_parameter_at_bound": true,
+    "finite_profile_interval": {
+     "log_kclim": true
+    },
+    "recovery_bias": "not computed (section 7: E2 refit and fallback)"
+   }
+  },
+  "written": "Sun Dec 13 22:48:41 EST 2026",
+  "note": "AI-written (Claude). Read by evaluation/score_external.py, which cross-checks it against primary_fit.json.",
+  "amended": "2026-12-15 02:50 EST (first amended 02:02): reason and criterion_4 text only; outcome and model unchanged"
+ },
+ "model_key": "fallback",
+ "spec": {
+  "ea_fixed": 59.0,
+  "theta_fixed": 0.07528053688637174,
+  "ea_prior_sd": 20.0,
+  "drop_prior": [],
+  "per_series_f0": false,
+  "scale_groups": [
+   "DEV"
+  ],
+  "kdiff25": 15.0,
+  "fixed": {},
+  "time_re_sd": null,
+  "f0_re_sd": null,
+  "shift_re_sd": null,
+  "time_re_level": "series"
+ },
+ "decision_checks": {
+  "e1_criteria": {
+   "criterion_1_interval_inside_and_contains_mode": false,
+   "criterion_2_laplace_sd_le_10": false,
+   "criterion_3_not_at_bound": false,
+   "criterion_4_recovery": "separate run (not yet computed)"
+  },
+  "primary_checks": "not needed (E1 criteria fail)",
+  "e2_refit_checks": {
+   "no_free_parameter_at_bound": false,
+   "finite_profile_interval": {
+    "log_theta": true,
+    "log_kclim": true
+   },
+   "recovery_bias": "not computed (section 7: E2 refit and fallback)"
+  },
+  "fallback_checks": {
+   "no_free_parameter_at_bound": true,
+   "finite_profile_interval": {
+    "log_kclim": true
+   },
+   "recovery_bias": "not computed (section 7: E2 refit and fallback)"
+  }
+ },
+ "fit": {
+  "success": true,
+  "at_bound": {
+   "log_kclim": false,
+   "f0:A1-T1": false,
+   "f0:A1-T2": false,
+   "f0:A1-T3": false,
+   "f0:A1-T4": false,
+   "f0:A1-T5": false,
+   "f0:A3": false,
+   "ls:DEV": false,
+   "log_sigma": false
+  },
+  "objective": 89.78479752864614,
+  "checks": {
+   "no_free_parameter_at_bound": true,
+   "finite_profile_interval": {
+    "log_kclim": true
+   },
+   "recovery_bias": "not computed (section 7: E2 refit and fallback)"
+  }
+ },
+ "ea_used": 59.0,
+ "naive_level": 0.19884886715256417,
+ "t_br_20C": 2.476234511362991,
+ "sitar": {
+  "5": {
+   "df": 5,
+   "ea_kj": 59.0,
+   "success": true,
+   "starts_agree": 4,
+   "max_grad": 2.4608976403328597e-05,
+   "at_bound": [
+    false,
+    false,
+    false
+   ],
+   "nll": 93.79355434032061,
+   "s": 0.3743255255341904,
+   "b_bar": -0.5211489543041801
+  },
+  "4": {
+   "df": 4,
+   "ea_kj": 59.0,
+   "success": true,
+   "starts_agree": 4,
+   "max_grad": 2.9105059460299287e-06,
+   "at_bound": [
+    false,
+    false,
+    false
+   ],
+   "nll": 98.5448305594646,
+   "s": 0.38243021072854705,
+   "b_bar": -1.752918156003852
+  },
+  "6": {
+   "df": 6,
+   "ea_kj": 59.0,
+   "success": true,
+   "starts_agree": 4,
+   "max_grad": 4.588761678636644e-06,
+   "at_bound": [
+    false,
+    false,
+    false
+   ],
+   "nll": 92.44712849921862,
+   "s": 0.3712340467699235,
+   "b_bar": -0.056356930298967045
+  }
+ },
+ "per_series_f0_fit": {
+  "key": "per_series_f0_fallback",
+  "success": true,
+  "at_bound": {
+   "log_kclim": false,
+   "f0:A1-F2-T1": false,
+   "f0:A1-F2-T2": false,
+   "f0:A1-F2-T3": false,
+   "f0:A1-F2-T4": false,
+   "f0:A1-F2-T5": false,
+   "f0:A3-F2-15C": false,
+   "f0:A3-F2-20C": false,
+   "f0:A3-F2-25C": false,
+   "ls:DEV": false,
+   "log_sigma": false
+  },
+  "objective": 28.69927945308653
+ },
+ "sensitivities": {
+  "turning_offset_0, turning_offset_2": "turning anchor t_br + 0 d and + 2 d (sections 8, 11); GIF only",
+  "sitar_df4, sitar_df6": "SITAR-type comparator df 4 and 6 (sections 8, 9, 11); t_br from the same curve, used by model and comparator",
+  "per_series_f0": "per-series A3 f0 (sections 8, 11): weighted mean logit f0 of the A3 series from the Phase 6 per-series-f0 fit with the chosen model's fixed terms (loaded, never refitted); comparator and t_start as the chosen fit",
+  "warm naive": "mean of log(y + 0.1) over the first 2 points, scored on points 3 onward (section 9)",
+  "unconverged fits": "a sensitivity whose fit did not converge is classed 'not computable' (d and margin kept)"
+ },
+ "not_applied": {
+  "registered (peak-aligned) mean curve": "not computed: Momotaro adaptation unspecified in the frozen protocol",
+  "fruit mass 150 / 250 g": "not applicable: no nominal fruit mass used (deviations log 12-10)",
+  "other section 11 families (Ea_clim prior SD 40 and flat; Ea_diff 10 / 30; digitisation 0 / 1 / 2 x sd_dig; kdiff 10 / 25; parent source; Student-t; cumulative AR(1); quality weights 1; cultivar sets; flags F1-F5 dropped; A1 dropped)": "not applied to the external check (development-only sensitivities; declared before hashing)"
+ },
+ "versions": {
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "pandas": "2.2.3"
+ },
+ "scores": {
+  "GIF06-F2-CTRL": {
+   "stand_in": "A3-F2-20C",
+   "cleaning": {
+    "rows": 11,
+    "dropped_non_finite": 0,
+    "t_clipped_to_0": 0,
+    "sd_dig_finite_positive": true
+   },
+   "role": "1 exploratory external lab (not counted as G)",
+   "temp_c": 20.0,
+   "start": "turning",
+   "n_points": 11,
+   "model_key": "fallback",
+   "t_br": 2.476234511362991,
+   "t_start": 3.476234511362991,
+   "f_at_start": 0.41555074615607634,
+   "cold": {
+    "shape_model": 0.17609242472609254,
+    "shape_sitar": 1.063321547263482,
+    "d": -0.8872291225373895,
+    "margin": 0.10633215472634822,
+    "class": "better"
+   },
+   "cold_shape_naive": 0.5224025547164849,
+   "warm": {
+    "model": 0.13167085830246497,
+    "sitar": 0.37470979710342456,
+    "naive": 0.6261021826139731,
+    "d": -0.2430389388009596,
+    "margin": 0.03747097971034246,
+    "class": "better"
+   },
+   "sensitivities": {
+    "turning_offset_0": {
+     "model": "chosen",
+     "sitar_df": 5,
+     "turning_offset": 0.0,
+     "t_br": 2.476234511362991,
+     "t_start": 2.476234511362991,
+     "fit_success": true,
+     "f_at_start": 0.3656809576572293,
+     "shape_model": 0.1498548462525941,
+     "shape_sitar": 1.382777145269016,
+     "d": -1.232922299016422,
+     "margin": 0.1382777145269016,
+     "class": "better"
+    },
+    "turning_offset_2": {
+     "model": "chosen",
+     "sitar_df": 5,
+     "turning_offset": 2.0,
+     "t_br": 2.476234511362991,
+     "t_start": 4.476234511362991,
+     "fit_success": true,
+     "f_at_start": 0.46994887637102,
+     "shape_model": 0.2517392351791898,
+     "shape_sitar": 0.728142323295954,
+     "d": -0.4764030881167642,
+     "margin": 0.0728142323295954,
+     "class": "better"
+    },
+    "sitar_df4": {
+     "model": "chosen",
+     "sitar_df": 4,
+     "turning_offset": 1.0,
+     "t_br": 2.2211073192831674,
+     "t_start": 3.2211073192831674,
+     "fit_success": true,
+     "f_at_start": 0.40230892885062214,
+     "shape_model": 0.16152609943596757,
+     "shape_sitar": 1.1677021191236063,
+     "d": -1.0061760196876388,
+     "margin": 0.11677021191236064,
+     "class": "better"
+    },
+    "sitar_df6": {
+     "model": "chosen",
+     "sitar_df": 6,
+     "turning_offset": 1.0,
+     "t_br": 2.5662794026852813,
+     "t_start": 3.5662794026852813,
+     "fit_success": true,
+     "f_at_start": 0.4202977722878173,
+     "shape_model": 0.1820034195153995,
+     "shape_sitar": 1.0339186830320983,
+     "d": -0.8519152635166989,
+     "margin": 0.10339186830320984,
+     "class": "better"
+    },
+    "per_series_f0": {
+     "model": "per_series_f0",
+     "sitar_df": 5,
+     "turning_offset": 1.0,
+     "t_br": 2.476234511362991,
+     "t_start": 3.476234511362991,
+     "fit_success": true,
+     "f_at_start": 0.22066533320184287,
+     "shape_model": 0.31199027780701033,
+     "shape_sitar": 1.063321547263482,
+     "d": -0.7513312694564718,
+     "margin": 0.10633215472634822,
+     "class": "better"
+    }
+   }
+  },
+  "MIE01-F5B-NA25": {
+   "stand_in": "A3-F2-25C",
+   "cleaning": {
+    "rows": 15,
+    "dropped_non_finite": 0,
+    "t_clipped_to_0": 0,
+    "sd_dig_finite_positive": true
+   },
+   "role": "excluded by X3, shown for completeness",
+   "temp_c": 25.0,
+   "start": "mature_green",
+   "n_points": 15,
+   "model_key": "fallback",
+   "t_br": null,
+   "t_start": 0.0,
+   "f_at_start": 0.27056207861054077,
+   "cold": {
+    "shape_model": 1.9043315963833458,
+    "shape_sitar": 0.7208038608065997,
+    "d": 1.183527735576746,
+    "margin": 0.07208038608065997,
+    "class": "worse"
+   },
+   "cold_shape_naive": 1.1421022892952986,
+   "warm": {
+    "model": 3.0325844243634656,
+    "sitar": 1.0216922069445153,
+    "naive": 3.0759288877249467,
+    "d": 2.0108922174189505,
+    "margin": 0.10216922069445154,
+    "class": "worse"
+   },
+   "sensitivities": {
+    "sitar_df4": {
+     "model": "chosen",
+     "sitar_df": 4,
+     "turning_offset": null,
+     "t_br": null,
+     "t_start": 0.0,
+     "fit_success": true,
+     "f_at_start": 0.27056207861054077,
+     "shape_model": 1.9043315963833458,
+     "shape_sitar": 0.710592411180677,
+     "d": 1.1937391852026689,
+     "margin": 0.0710592411180677,
+     "class": "worse"
+    },
+    "sitar_df6": {
+     "model": "chosen",
+     "sitar_df": 6,
+     "turning_offset": null,
+     "t_br": null,
+     "t_start": 0.0,
+     "fit_success": true,
+     "f_at_start": 0.27056207861054077,
+     "shape_model": 1.9043315963833458,
+     "shape_sitar": 0.7231532188180708,
+     "d": 1.181178377565275,
+     "margin": 0.07231532188180709,
+     "class": "worse"
+    },
+    "per_series_f0": {
+     "model": "per_series_f0",
+     "sitar_df": 5,
+     "turning_offset": null,
+     "t_br": null,
+     "t_start": 0.0,
+     "fit_success": true,
+     "f_at_start": 0.1554507759813033,
+     "shape_model": 1.8349216133319952,
+     "shape_sitar": 0.7208038608065997,
+     "d": 1.1141177525253956,
+     "margin": 0.07208038608065997,
+     "class": "worse"
+    }
+   }
+  }
+ }
+}

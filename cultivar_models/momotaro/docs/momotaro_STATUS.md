@@ -12,7 +12,17 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## STATE Tue 15 Dec 2026, 01:46 EST (resume here)
+## SCORER HASHED, DRY RUN PASSED Tue 15 Dec 2026, 03:57 EST (resume here)
+
+- Phase 6 complete (all steps in `results/phase6/primary_fit.json`; commit 1ed286c). No model run is active.
+- `results/external/SCORER_HASHES.json` written; `dryrun_dev.json` passed at 03:56 (hashes match, no unhashed modules,
+  model_key fallback). Development stand-ins only, not a result. **The external check has NOT been scored.**
+- Before the single `--score`: rerun `tests/test_score_external.py` and finish the independent check of the fixes made
+  after the second scorer review (`docs/reviews/review_20261215_score_external_final.md`). If the scorer changes,
+  rewrite the hashes and repeat the dry run. Protocol deadline 2027-01-31.
+- Open with the student: whether abstract D adds "and failed simulated recovery" (v5.6 is accurate either way).
+
+## STATE Tue 15 Dec 2026, 01:46 EST
 
 - **Decision written** (`results/phase6/e1e2_decision.json`, 13 Dec 22:48): **E2, calibration fallback**. E1 criteria 1-3
   fail; the E2 refit (Ea 59) fails D1 because its DEV log lab scale sits at its lower bound (objective 54.3 vs 13.0 for the

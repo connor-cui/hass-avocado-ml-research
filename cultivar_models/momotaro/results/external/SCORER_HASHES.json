@@ -1,0 +1,33 @@
+{
+ "normalisation": "SHA-256 of the file bytes with CRLF replaced by LF; sealed files are hashed raw",
+ "written": "2026-12-15T03:56:31-05:00",
+ "git_head": "1ed286c306cf2b70cb3a65fdb8132145bd794947",
+ "files": {
+  "cultivar_models/momotaro/evaluation/score_external.py": "54c0071c7b95dec385e473be4b1047e9563f9488feb5c71bf9ddf91c9df69ae6",
+  "cultivar_models/momotaro/docs/momotaro_protocol_FROZEN_20261210.md": "76180f41e5736b1fda269c825250fe3e1754ff89209f90f60a5475a279060759",
+  "cultivar_models/momotaro/momotaro/__init__.py": "b7b66fb9d8bdaa05ae55d5a9943595e856a975bc2ac31f2393900d2fe78ec44c",
+  "cultivar_models/momotaro/momotaro/score.py": "291a6940a3367a4c822ba1fdc9e7e56fd76f92d435303d6c3a8664b3077c2728",
+  "cultivar_models/momotaro/momotaro/sitar.py": "79c23c4ffdc49165d15f9df89e49ab72b985481826dec0db445b58798a39ccbc",
+  "cultivar_models/momotaro/momotaro/model.py": "e003a7d7ced4b5f9be25b1b5f4a8da7a5ff313abd3f86bfb0f1d5d7134d6102b",
+  "cultivar_models/momotaro/momotaro/fit.py": "d2bad13604540fe3c0aefe9aabdcfaaa8c08b9f29027414f5d3aaf857fec355b",
+  "cultivar_models/momotaro/momotaro/data.py": "59e2359dae3f37ce773d234a9b60b4801c9191f856cf71624ea26f170bc1e6eb",
+  "model/__init__.py": "4fd2eb68818f910fe1c43edbaab110f84de038243d050e79a42cee6422f8d7ec",
+  "model/ailsa_craig/__init__.py": "8fd363c7769d9dafe991c73bffafc518d8e32235c3f9c0b3faf61e57b1fa1b76",
+  "model/ailsa_craig/baseline_aligned.py": "3ac0ccade99615dabbe02fd0b9fbf127f4acd0132ac1c819f493023d912f47a6",
+  "model/ailsa_craig/baseline_sitar.py": "4e1e094dba74189959028181848f4f6dab8c61e74bc6ceba0d2d4cdd805bbba1",
+  "model/ailsa_craig/simulate_ac.py": "a60a52d04360da07740dd4b2596006a2eff0478871e0abe4a3d8dfca237638cd",
+  "model/ailsa_craig/fit_ac.py": "a7df8a362e300294feade3ad5b341487b2b5025a12f554b2d9fb4edbb53166e2",
+  "model/ailsa_craig/evaluate_ac.py": "799bca4ea1afbf88d4a884077779bacb335e85095885be7f782f6141b99a7806",
+  "model/ailsa_craig/baseline_meancurve.py": "502197707571f0f20a2a4d24bf297efc7a5525de1ee93a7a80f28617619b3f8b",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T1.csv": "43dad5ddca9aba02c09c1975f229e1dc77ba4b6e6e392dbbf12843187a243849",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T2.csv": "bf3315db3afe04e1323835237ce6dd15852ef063da4939d81acee8c45d0f4663",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T3.csv": "00c40f9ad9084f149c205cd7733aa1a671f76179959944358d97a5f7e738ad3a",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T4.csv": "865698afd36e323c5b85dd6d0022abe34735369b6801428a0c92ba775cd8ff58",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T5.csv": "2e37e9c167def0e1037af9ff9620cdd9aa54bb0792e199e180f3383b98c79780",
+  "cultivar_models/momotaro/data/development/final/A3-F2-15C.csv": "f0f6d4b64affb12d3b55669540c2b2861efe83dfd8f4f76ebd054a3407227373",
+  "cultivar_models/momotaro/data/development/final/A3-F2-20C.csv": "4c085c0162c5442c07b8bf7c7c2e791b7dc31e47bd99fb417e67258d9890228a",
+  "cultivar_models/momotaro/data/development/final/A3-F2-25C.csv": "a11a6a56d87056c063da931970b8c11e6cb90778156aa33efab39689898cb350",
+  "cultivar_models/momotaro/results/phase6/primary_fit.json": "bf1af55e364904704a532f587fa62edad791bbf38381fa6615272b852cf6e662",
+  "cultivar_models/momotaro/results/phase6/e1e2_decision.json": "3f104d5ee0d1959100176e6071df0f2dd0933f1d276d9fb10bfa9e8b73a03872"
+ }
+}
