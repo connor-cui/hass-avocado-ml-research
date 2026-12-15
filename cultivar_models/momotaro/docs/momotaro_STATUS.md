@@ -12,6 +12,23 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
+## STATE Tue 15 Dec 2026, 01:46 EST (resume here)
+
+- **Decision written** (`results/phase6/e1e2_decision.json`, 13 Dec 22:48): **E2, calibration fallback**. E1 criteria 1-3
+  fail; the E2 refit (Ea 59) fails D1 because its DEV log lab scale sits at its lower bound (objective 54.3 vs 13.0 for the
+  free fit); the fallback (Ea 59, theta at the Ailsa Craig value) passes its checks (nothing at a bound, finite kclim
+  interval) but fits poorly (objective 89.8, residual SD about 1.08 on the log scale, 1 of 8 starts reached the best).
+- **Abstract D v5.6 unchanged and in the final set** (checked word for word against origin/ailsa-craig-tomato). Its
+  within-lab numbers use Ea 59 with theta and kclim refitted, which is what protocol section 9 asks for under E2, so the
+  fallback does not change them. Abstracts are due 15 Dec; only the student submits.
+- The PC slept on a critically low battery from 14 Dec 14:53 to 15 Dec 01:41, so the runs barely moved. Both still alive:
+  `phase6_primary.py 4` (log `phase6_run4.log`; on the E2 refit's theta profile, then its kclim profile and checks, its
+  per-series fit, the primary theta/kclim profiles, the "both" sensitivity, the free per-series fit) and
+  `phase7_recovery.py 4` (8 rows; one more miss at truth 59 or 90 fixes the criterion-4 failure).
+- **Next:** (1) when `phase7_recovery.py summary` lists `fail_already_fixed_at`, stop it and commit the summary;
+  (2) when Phase 6 prints `done`, commit, then `score_external.py --write-hashes` and `--dry-run-dev` (the hash covers
+  `primary_fit.json`, so not before), commit and push, then `--score` once.
+
 ## RESTARTED Sun 13 Dec 2026, 22:35 EST, after the PC rebooted at 22:26 (nothing new had been saved since 21:47)
 
 - Phase 6 runner reordered (commit f5336e9, no value changes): E1 criteria first (saved 22:35: criteria 1-3 all false,
