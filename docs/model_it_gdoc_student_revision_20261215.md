@@ -217,3 +217,9 @@ Gwanpua, S. G., Qian, Z., & East, A. R. (2018). Modelling ethylene regulated cha
 Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., & Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. *Computer Physics Communications*, *181*(2), 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
 
 Strogatz, S. H. (2024). *Nonlinear dynamics and chaos: With applications to physics, biology, chemistry, and engineering* (3rd ed.). Chapman and Hall/CRC. https://doi.org/10.1201/9780429398490
+
+---
+
+# Tab 1 title (15 Dec 2026, current)
+
+Discovery of a hidden thermal tipping point in autocatalytic ethylene feedback within a mechanistic avocado ripening model
