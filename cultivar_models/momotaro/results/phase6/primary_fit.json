@@ -448,5 +448,13 @@
     "takes_off": true
    }
   }
+ },
+ "sensitivity_both_profile_ea": {
+  "lo": 20.0,
+  "hi": 28.505875364754992,
+  "prior_free_min": 20.00001710920493,
+  "cut_lo": true,
+  "cut_hi": false,
+  "runtime_s": 1178
  }
 }
