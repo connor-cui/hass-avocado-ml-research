@@ -369,5 +369,13 @@
    "log_sigma": false
   },
   "runtime_s": 252
+ },
+ "profile_log_kclim": {
+  "lo": -0.40573643083230915,
+  "hi": -0.23253970975419894,
+  "prior_free_min": -0.37492711426203984,
+  "cut_lo": false,
+  "cut_hi": false,
+  "runtime_s": 3167
  }
 }
