@@ -186,7 +186,23 @@
     "cut_lo": false,
     "cut_hi": false,
     "runtime_s": 96895
+   },
+   "log_kclim": {
+    "lo": -0.5804715237307186,
+    "hi": -0.43174099862652077,
+    "prior_free_min": -0.5508649069149124,
+    "cut_lo": false,
+    "cut_hi": false,
+    "runtime_s": 1655
    }
+  },
+  "checks": {
+   "no_free_parameter_at_bound": false,
+   "finite_profile_interval": {
+    "log_theta": true,
+    "log_kclim": true
+   },
+   "recovery_bias": "not computed (section 7: E2 refit and fallback)"
   }
  },
  "fallback": {
