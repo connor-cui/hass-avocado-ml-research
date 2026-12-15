@@ -791,3 +791,20 @@ Two tomatoes can share the same maturity label at harvest yet start ripening day
 Pattern taken from abstracts 1 and 2: everyday opening and gap, named methods with a short plain gloss, a few numbers each followed by
 its meaning, one compact limitation, broad ending. An independent AI reviewer read all five cold and checked them against the result
 files; its fixes are in. Student choices in tab 3: no Raue citation, laboratory count not stated. (AI-written, Claude)
+
+---
+
+# Tab 3, rebuilt around the design recommendation (2026-12-15 05:13 EST, current)
+
+Uncovering a hidden climacteric threshold that reshapes experimental design for measuring temperature sensitivity in mechanistic tomato ethylene models
+
+Forecasting when tomatoes ripen depends heavily on one number. The Arrhenius activation energy describes how strongly temperature accelerates the climacteric, the ethylene surge that drives ripening. Models routinely borrow this number from other fruits, yet its practical identifiability, meaning whether experiments can actually measure it, is rarely tested. To confront this problem, I transferred the ‘Hass’ avocado model of Gwanpua et al. (2018) to ‘Momotaro’ tomato (Solanum lycopersicum). Profile likelihood analysis of eight ethylene curves pushed the estimate to my search limit of 20 kJ mol⁻¹, far below avocado’s 59, so these data could not determine it reliably. I therefore simulated the same experiment across many activation energies, using idealised measurement noise, and uncovered a hidden climacteric threshold. Beyond 62 kJ mol⁻¹, just above avocado’s value, simulated tomatoes at the assumed harvest maturity never began ripening at 15 °C. Without a climacteric, cold measurements revealed almost nothing about temperature sensitivity, making confidence intervals three to four times wider. To turn this discovery into practical guidance, I used Fisher information, which quantifies how much each experiment can reveal. The results challenge the classic strategy of testing ever colder temperatures. At 75 to 90 kJ mol⁻¹, adding a 12 °C treatment or extending 15 °C storage to 60 days provided virtually no new information. Crossing the threshold changed everything. At 75 kJ mol⁻¹, with three additional harvest lots, either raising the coldest treatment from 15 to 17.5 °C or using riper fruit reduced uncertainty by 61%. At 90 kJ mol⁻¹, only combining both strategies more than halved the original uncertainty. I therefore recommend designing temperature and harvest maturity together, so that even the coldest fruit undergo a measurable climacteric. This could spare laboratories uninformative trials, sharpen ripening forecasts, deliver fresher tomatoes and cut global food waste.
+
+Keywords: Solanum lycopersicum, Momotaro, activation energy, Arrhenius kinetics, harvest maturity, experimental design
+
+Sources (origin/claude/momotaro-054e9b, `results/evaluation/`): threshold 62.4 kJ/mol at 15 °C and f0 0.24 (fact-check v51 row 16); interval
+widths 3.1 to 3.9 times the width at 59 (`cliff_curve.json`); expected SD of the activation energy, frozen model (`design_high_ea.json`):
+at 75, three split lots 15/20/25 °C 7.22, with 17.5 °C 2.81, riper (f0 0.35) at 15/20/25 °C 2.81; at 90, real design 10.02, warmer only 7.79,
+riper only 6.70, both 4.54; 12 °C or 15 °C to day 60 changes the SD by under 0.1 % at 75, 85 and 90. Local Fisher information, synthetic.
+With an added per-series timing error (tau 0.3) the gains are smaller. The cross-validation results were left out, wins and losses alike.
+(AI-written, Claude)

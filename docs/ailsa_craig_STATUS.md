@@ -38,6 +38,9 @@ Nothing submitted by Claude. 2026-12-15 04:51: the simulation-recovery clause wa
 **Update 2026-12-15 05:01 EST:** abstracts 3 to 7 rebalanced (plain versus technical) after the student's feedback, reviewed and fact-checked.
 All at or under 300 words. Nothing submitted by Claude.
 
+**Update 2026-12-15 05:13 EST:** abstract 3 rebuilt around the climacteric threshold and the experiment design recommendation, with a new
+title. Nothing submitted by Claude.
+
 **Abstract set** (`docs/model_it_2027_abstracts_DRAFT.md`; due 15 Dec, the student submits from their own ROSA account):
 
 | Abstract | Status | Preference |
