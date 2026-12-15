@@ -683,3 +683,11 @@ Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated cha
 # Tab 2, bolder title (2026-12-15 04:14 EST, current; body unchanged)
 
 Breaking the species barrier in ethylene forecasting through mechanistic transfer learning of autocatalytic ripening dynamics from avocado to tomato
+
+---
+
+# Tab 2, final check (2026-12-15 04:16 EST, current; body as in "new title and student edits")
+
+Title: Breaking the species barrier in ethylene modelling through mechanistic transfer learning of autocatalytic ripening dynamics from avocado to tomato
+
+All scores rechecked against cluster_scores.csv, the 4-lab LOLO shape scores and sensitivity_temperature_combos_x4.csv. Open point, kept by the student: the Sobol sentence gives the analysis as the reason the energies were held constant.
