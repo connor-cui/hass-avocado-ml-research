@@ -736,3 +736,14 @@ Sources checked for the tab 3-7 rewrites: tab 3, origin/claude/momotaro-054e9b; 
 10-barrel reference repair) and model/hass_direct_ml/README.md on main; tab 5, results/dataset_audit/20261029_final/REPORT.md on main;
 tab 6, docs/ailsa_craig_error_budget_RESULTS_20261213.md; tab 7, phase7_dev_results.md on origin/claude/micro-tom-f6191f.
 Tabs 6 and 7 are exploratory development results. (AI-written, Claude)
+
+---
+
+# Tab 3, simulation clause removed (2026-12-15 04:51 EST, current)
+
+Uncovering a hidden ripening threshold that limits parameter identifiability in a mechanistic tomato ethylene model transferred from avocado
+
+Forecasting when tomatoes ripen helps distributors deliver fruit before it spoils. These forecasts depend on activation energy, which describes how strongly temperature controls the rapid ethylene production driving ripening. However, models often borrow this value from other fruits, and whether real data support it is rarely checked. To test this, I transferred the ‘Hass’ avocado model of Gwanpua et al. (2018) to ‘Momotaro’ tomato (Solanum lycopersicum) using eight ethylene curves from one laboratory at 15, 20 and 25 °C. I applied profile likelihood analysis (Raue et al., 2009), which refits the model at many activation energies to find which ones the data support. Surprisingly, the estimate fell to 20 kJ mol⁻¹, the lowest value my search allowed, so my predefined protocol retained avocado’s 59. I traced this low estimate to onje harvest lot whose ethylene peaked almost simultaneously at all three temperatures. In cross-validation, hiding one temperature at a time, the model predicted curve shapes better than a statistical benchmark at 15 and 20 °C, but had triple the error at 25 °C and lost one of two cross-experiment tests. To find better experiments, I simulated new ones with less noise than the real data, revealing a hidden threshold. At the assumed harvest maturity, activation energies above 62 kJ mol⁻¹, barely above the avocado value, stopped simulated fruit from ripening at 15 °C, widening uncertainty up to fourfold. Beyond this threshold, colder experiments added no precision, whereas three riper harvest lots split across 17.5, 20 and 25 °C more than halved expected uncertainty. This suggests harvest maturity, not only temperature, determines how informative experiments are. Designing experiments around this threshold could make ripening forecasts more reliable, helping growers deliver fresher tomatoes and cut global food waste.
+
+Removed: "and simulations later showed the method could underestimate a known value". It rested on the four true-35 recovery
+runs, whose intervals the Momotaro session is rechecking. (AI-written, Claude)
