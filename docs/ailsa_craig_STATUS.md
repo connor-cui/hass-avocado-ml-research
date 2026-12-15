@@ -23,6 +23,10 @@ from 308 to 297 words, counted by spaces.
 rewritten in the same style, fact-checked by an independent reviewer and given ISHS reference lists (300 words each).
 Nothing has been submitted by Claude. The latest text of each is at the end of the snapshot file.
 
+**Update 2026-12-15 03:10 EST:** abstract 2 rewritten again at the student's request with the model kinetics, fitting method and named
+benchmarks. A second literature search (15 Dec) found no study that breaks the full novelty claim; the scope words
+"mechanistic", "ethylene", "cross-species" and "laboratories excluded from training" must stay.
+
 ## >>> EXACT RESUME POINT (2026-12-13 19:45 EST): STOPPED HERE ON THE STUDENT'S REQUEST <<<
 
 Start here. Everything for this branch is committed and pushed to `origin/ailsa-craig-tomato`.
