@@ -17,7 +17,12 @@ GitHub. Last update: 2026-12-13 (08:30).
 - Phase 6 complete (all steps in `results/phase6/primary_fit.json`; commit 1ed286c). No model run is active.
 - `results/external/SCORER_HASHES.json` written; `dryrun_dev.json` passed at 03:56 (hashes match, no unhashed modules,
   model_key fallback). Development stand-ins only, not a result. **The external check has NOT been scored.**
-- Before the single `--score`: rerun `tests/test_score_external.py` and finish the independent check of the fixes made
+- 04:20: scorer tests pass (12 of 12). Final review: scorer code safe to run, no blocking code item. Its paperwork item
+  (section 10) and the fallback kclim correction are in the last two rows of the deviations log.
+- Still open before `--score`: (a) `evaluation/check_profile_starts.py` (is the primary Ea interval a local-minimum
+  artefact?); (b) whether a blind agent may check the sealed files' hashes and column names (review item S2; needs the
+  student's or coordinator's OK). Stop `autosave.sh` first, push everything, send output to a file, use mains power.
+- (Done, kept for the record) Before the single `--score`: rerun `tests/test_score_external.py` and finish the independent check of the fixes made
   after the second scorer review (`docs/reviews/review_20261215_score_external_final.md`). If the scorer changes,
   rewrite the hashes and repeat the dry run. Protocol deadline 2027-01-31.
 - Open with the student: whether abstract D adds "and failed simulated recovery" (v5.6 is accurate either way).
