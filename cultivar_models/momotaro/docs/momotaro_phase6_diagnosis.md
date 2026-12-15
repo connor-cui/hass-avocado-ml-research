@@ -115,3 +115,14 @@ estimate is the prior centre. The same threshold bears on the real interval (20-
 which this model allows at these parameters only below about 30. The 62 kJ/mol limit in abstract D is for the assumed
 maturity (f0 0.24). Nine replicates are too few for a bias or coverage figure.
 
+### Hessian check on three saved replicates (15 Dec 02:43; `results/phase6/recovery_hessian_diagnostic.json`)
+
+| Replicate | Smallest scaled eigenvalue, step k = 0.05 / 0.02 / 0.01 / 0.005 | Curvature in Ea (prior alone: 0.0025) |
+|---|---|---|
+| truth 59, rep 2 | -5e-5 / 5e-5 / -5e-5 / -3e-4 | 0.0025 |
+| truth 90, rep 1 | -8e-5 / -7e-6 / 3e-6 / 6e-6 | 0.0025 |
+| truth 35, rep 0 | -5e-5 / 6e-6 / 1e-5 / 1e-4 | 20.7 |
+
+All three fail at the frozen step. Truth 35 and truth 90 turn positive at smaller steps, by margins near zero at truth
+90; truth 59 has no stable sign. At truths 59 and 90 the curvature in Ea is the prior's; at truth 35 the data do
+inform Ea, yet the estimate (24.7) is low and its interval misses 35.
