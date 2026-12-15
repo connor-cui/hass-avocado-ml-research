@@ -31,6 +31,10 @@ benchmarks. A second literature search (15 Dec) found no study that breaks the f
 
 Start here. Everything for this branch is committed and pushed to `origin/ailsa-craig-tomato`.
 
+**Update 2026-12-15 04:28 EST:** abstracts 3 to 7 rewritten in the Doc in the style of the student's edits to 1 and 2 (bodies of 3 to 7, titles of
+5, 6 and 7). All are at or under 300 words. Current text and sources: end of `docs/model_it_gdoc_student_revision_20261215.md`.
+Nothing submitted by Claude.
+
 **Abstract set** (`docs/model_it_2027_abstracts_DRAFT.md`; due 15 Dec, the student submits from their own ROSA account):
 
 | Abstract | Status | Preference |
