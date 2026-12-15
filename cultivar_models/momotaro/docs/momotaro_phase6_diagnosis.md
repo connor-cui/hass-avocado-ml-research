@@ -101,3 +101,17 @@ Reported only, no verdict (protocol section 9); not external validation. With th
 
 The E1 reading was similar (A3 to A1: 1.69 vs 1.26). Transfer from the split lot to the second experiment is the
 weakest within-lab result, consistent with lot-to-lot differences in timing that the model's shared f0 cannot absorb.
+
+## What the recovery simulations show so far (15 Dec 02:25, 9 of 150 replicates; `results/phase6/recovery_takeoff.json`)
+
+| True Ea_clim | Replicates | Estimate | Interval contains truth | A3 temperatures that take off |
+|---|---|---|---|---|
+| 35 | 2 | 24.7, 25.6 | 0 of 2 | 20, 25 °C |
+| 59 | 4 | 58.9-59.1 | 4 of 4 (22.7-26.5 up to the 150 bound) | 25 °C |
+| 90 | 3 | 58.9-59.1 | 3 of 3 (24.6-31.0 up to the 150 bound) | 25 °C |
+
+At the fitted maturity (f0 0.100) 15 °C fruit stop taking off above 30 kJ/mol and 20 °C fruit above 41. Past that the
+estimate is the prior centre. The same threshold bears on the real interval (20-24): all three real curves peaked,
+which this model allows at these parameters only below about 30. The 62 kJ/mol limit in abstract D is for the assumed
+maturity (f0 0.24). Nine replicates are too few for a bias or coverage figure.
+

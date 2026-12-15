@@ -22,10 +22,5 @@
  },
  "criterion4_pass": false,
  "n_rows": 9,
- "fail_already_fixed_at": {
-  "59.0": {
-   "failed": 4,
-   "missed_of_first_20": 4
-  }
- }
+ "fail_already_fixed_at": {}
 }

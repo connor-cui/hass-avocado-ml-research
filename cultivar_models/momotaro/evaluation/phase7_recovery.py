@@ -30,15 +30,14 @@ def load_rows():
 
 
 def fail_already_fixed(rows):
-    """Truths at which criterion 4 has failed whatever the remaining replicates show (deviations log, 12-13 18:36):
-    more than 5 failed or non-positive-definite replicates, or more than 3 of the first 20 not covering."""
+    """Truths at which criterion 4 has failed whatever the remaining replicates show, judged without the Hessian
+    (deviations log, 12-15 02:25): the interval itself misses the truth in more than 3 of the first 20 replicates."""
     fixed = {}
     for ea in R.TRUTHS:
-        rs = [r for r in rows if r["truth"] == ea]
-        n_failed = sum(not (r.get("success") and r.get("hessian_pd")) for r in rs)
-        n_missed = sum(not r.get("covers") for r in rs if r["rep"] < R.N_COVER)
-        if n_failed > 5 or n_missed > R.N_COVER - 17:
-            fixed[str(ea)] = {"failed": n_failed, "missed_of_first_20": n_missed}
+        first = [r for r in rows if r["truth"] == ea and r["rep"] < R.N_COVER and "prof_lo" in r]
+        n_missed = sum(not r["prof_lo"] <= ea <= r["prof_hi"] for r in first)
+        if n_missed > R.N_COVER - 17:
+            fixed[str(ea)] = {"interval_misses_of_first_20": n_missed}
     return fixed
 
 
