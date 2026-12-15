@@ -19,11 +19,9 @@ GitHub. Last update: 2026-12-13 (08:30).
   model_key fallback). Development stand-ins only, not a result. **The external check has NOT been scored.**
 - 04:20: scorer tests pass (12 of 12). Final review: scorer code safe to run, no blocking code item. Its paperwork item
   (section 10) and the fallback kclim correction are in the last two rows of the deviations log.
-- 05:05: primary Ea interval confirmed by many starts (upper limit 23.7). **Criterion-4 failure is provisional:** one of
-  the 4 misses (truth 35, rep 1) is close to the cut; `check_profile_starts.py 4 decisive` is running to settle it
-  (log `profile_decisive.log` in the downloads folder). If rep 1 ends inside, resume `phase7_recovery.py 4`.
-- Still open before `--score`: (a) `evaluation/check_profile_starts.py` (is the primary Ea interval a local-minimum
-  artefact?); (b) whether a blind agent may check the sealed files' hashes and column names (review item S2; needs the
+- 05:05: primary Ea interval confirmed by many starts (upper limit 23.7). **Criterion-4
+  failure confirmed at 06:01** (`profile_starts_decisive.jsonl`): all 4 truth-35 misses stand; do not resume the study.
+- Still open before `--score`: whether a blind agent may check the sealed files' hashes and column names (review item S2; needs the
   student's or coordinator's OK). Stop `autosave.sh` first, push everything, send output to a file, use mains power.
 - (Done, kept for the record) Before the single `--score`: rerun `tests/test_score_external.py` and finish the independent check of the fixes made
   after the second scorer review (`docs/reviews/review_20261215_score_external_final.md`). If the scorer changes,
