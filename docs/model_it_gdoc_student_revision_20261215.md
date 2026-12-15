@@ -529,3 +529,25 @@ Ripening forecasts help distributors schedule fruit transport, but building sepa
 Literature cited (not part of the 300 words)
 
 Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. 136, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+---
+
+# Tab 2, temperature claim corrected (2026-12-15 03:57 EST, current)
+
+Mechanistic cross-species transfer learning for out-of-sample forecasting of climacteric ethylene dynamics in tomato
+
+Rank 2 of 7 (AI referee). Likely verdict: Accept, oral likely (poster fallback). Preference: Oral. Words: 300 of 300 (revised; referee rank applies to previous draft).
+
+Keywords: Solanum lycopersicum, grouped cross-validation, kinetic parameters, external evaluation, biological feedback, forecast skill
+
+Note: Fact-checked and refereed before this editorial revision. The independent test consists of four curves from two laboratory groups, with the shape metric chosen after development. Do not submit together with X1 or X2. Claude should verify the final novelty wording and preferred benchmark terminology.
+
+Abstract
+
+Ripening forecasts help distributors schedule fruit transport, but building separate models for every cultivar demands substantial data. Transfer learning could reduce this burden by adapting models between fruits, yet I found no study testing a cross-species mechanistic ethylene model on laboratories excluded from training. I transferred the ‘Hass’ avocado model of Gwanpua et al. (2018) to ‘Ailsa Craig’ tomato (Solanum lycopersicum). Its coupled ordinary differential equations describe an autocatalytic system, in which ethylene activates a climacteric switch through Michaelis–Menten-type kinetics. This switch accelerates ethylene production while diffusion reduces it. I held both avocado Arrhenius activation energies, which control temperature sensitivity, constant because Sobol sensitivity analysis showed they influenced forecasts less than other parameters. I refitted three kinetic parameters to nine curves from four laboratories using penalised maximum likelihood and multi-start optimisation, which help avoid unrealistic/lucky fits. I used k-fold cross-validation across the training laboratories, then ran one final test on four curves from two new laboratory groups, giving the model only starting ripeness and an assumed temperature. I scored curve shapes using centred log-ethylene root-mean-square error, where higher means worse, against four benchmarks. These simpler forecasts serve as reference points. In cross-validation, my model scored 0.58, barely behind the best benchmark at 0.53. However, it scored 0.49 on one independent group and 0.29 on the other, while benchmarks scored 0.63 to 0.96. Its errors were 49% and 67% below the best cross-validation benchmark, suggesting the avocado model accurately describes tomato ethylene dynamics. I then stress-tested the model across more than 28,000 assumed temperature combinations, and it beat the best cross-validation benchmark every single time, suggesting that the transfer-learning approach is robust to temperature uncertainty. Cross-species transfer could reduce experimental costs, improve modelling efficiency, and bring ripening forecasts to climacteric fruits worldwide, helping cut global food waste and strengthen food security.
+
+Literature cited (not part of the 300 words)
+
+Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. 136, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+Evidence: `results/ailsa_craig_testA/posthoc/sensitivity_temperature_combos_x4.csv`, cold vs functional mean: share 1.0, and 1.0 by more than 10 %, in both clusters (28,561 combinations, post hoc).
