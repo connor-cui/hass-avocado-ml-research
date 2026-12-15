@@ -141,3 +141,29 @@ Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated cha
 Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., and Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. Comput. Phys. Commun. 181, 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
 
 Strogatz, S.H. (2024). Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering (Chapman and Hall/CRC). https://doi.org/10.1201/9780429398490
+
+---
+
+# Tab 1 after the wording polish and new title (15 Dec 2026)
+
+Discovery of a hidden thermal tipping point: dynamical systems analysis of autocatalytic ethylene feedback in a mechanistic avocado ripening model
+
+Rank 1 of 7 (AI referee). Likely verdict: Accept, oral. Preference: Oral (Day 3, Modelling for post-harvest management and quality). Words: 299 of 300 (revised; referee rank applies to previous draft).
+
+Keywords: Persea americana, Arrhenius kinetics, cold storage, shelf life, model structure, temperature coefficient
+
+Note: Drafted in the Hass session and checked by two AI reviews before this editorial revision. The emphasis is the newly identified ethylene-feedback transition and its practical relevance to cold-storage forecasting.
+
+Abstract
+
+Accurate shelf-life forecasting underpins the cold chain, which preserves fruit through refrigerated storage and transport. Refrigeration, however, alters the ripening kinetics of climacteric fruit, complicating predictions of maturity. I evaluated the nonlinear ethylene-feedback model of Gwanpua et al. (2018) for ‘Hass’ avocado (Persea americana) against independent experiments spanning 1964 to 2025, using predefined metrics to compare predicted and observed ripening times relative to a reference temperature. Across four ripening-temperature datasets, the model outperformed temperature-independent predictions in only two. For Erickson and Yamashita (1964), its mean absolute log error was 80% lower than the temperature-independent baseline (0.077 versus 0.387). However, longer storage at cooler temperatures accelerated subsequent ripening in real fruit, whereas the model predicted delays near 0 °C. To explain this discrepancy, I applied Jacobian-based linear stability analysis (Strogatz, 2024) to the ethylene production and diffusion equations, linearised about the ethylene-free state. The resulting eigenvalue captures the balance between production and diffusion, determining whether small ethylene perturbations amplify, promoting ripening, or decay. Climacteric switching proved far more temperature-sensitive than diffusion, with Arrhenius activation energies of 59 and 19 kJ mol⁻¹, respectively. Consequently, at the original parameter values, feedback gain crosses unity at 3.9 °C, a thermal tipping point below which perturbations decay. Sobol sensitivity analysis (Saltelli et al., 2010) attributed approximately 99% of the variance in log-scale feedback changes between 2 and 10 °C to these activation energies. To quantify the consequences for cold-chain storage, I simulated four weeks in ethylene-free air. Internal ethylene fell by over 90% below 2.7 °C but rose by over 900% above 5.0 °C, demonstrating how crossing the tipping point reverses the model’s ethylene response. This hidden tipping point helps explain falsely predicted ripening delays after prolonged refrigeration and offers a mechanistic target for refining models to improve delivery forecasts and reduce food waste.
+
+References (not part of the 300 words)
+
+Erickson, L.C., and Yamashita, T. (1964). Effect of temperature on the ripening of Hass avocados. Calif. Avocado Soc. Yearb. 48, 92–95.
+
+Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. 136, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., and Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. Comput. Phys. Commun. 181, 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
+
+Strogatz, S.H. (2024). Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering (Chapman and Hall/CRC). https://doi.org/10.1201/9780429398490
