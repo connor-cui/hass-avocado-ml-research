@@ -677,3 +677,9 @@ Ripening forecasts help distributors schedule fruit transport, but building sepa
 Literature cited (not part of the 300 words)
 
 Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. 136, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+---
+
+# Tab 2, bolder title (2026-12-15 04:14 EST, current; body unchanged)
+
+Breaking the species barrier in ethylene forecasting through mechanistic transfer learning of autocatalytic ripening dynamics from avocado to tomato
