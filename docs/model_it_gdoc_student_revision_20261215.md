@@ -223,3 +223,17 @@ Strogatz, S. H. (2024). *Nonlinear dynamics and chaos: With applications to phys
 # Tab 1 title (15 Dec 2026, current)
 
 Discovery of a hidden thermal tipping point in autocatalytic ethylene feedback within a mechanistic avocado ripening model
+
+---
+
+# Tab 1 reference list back in ISHS style (15 Dec 2026, current)
+
+Literature cited (not part of the 300 words)
+
+Erickson, L.C., and Yamashita, T. (1964). Effect of temperature on the ripening of Hass avocados. California Avocado Society Yearbook *48*, 92–95. https://www.avocadosource.com/CAS_Yearbooks/CAS_48_1964/CAS_1964_PG_92-95.pdf
+
+Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. *136*, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., and Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. Comput. Phys. Commun. *181*, 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
+
+Strogatz, S.H. (2024). Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering, 3rd edn (Boca Raton, FL, USA: Chapman and Hall/CRC). https://doi.org/10.1201/9780429398490
