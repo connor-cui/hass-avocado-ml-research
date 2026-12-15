@@ -14,6 +14,11 @@ X2 never with A). X1-X3 are new: `docs/model_it_extra_candidates_DRAFT.md`, fact
 `docs/model_it_conference_abstracts_gdoc_copy.md` exactly. Nothing submitted. If any abstract text changes, update the Doc
 tab too.
 
+**Update 2026-12-15 02:09 EST:** the student has rewritten every tab in the Doc, so the Doc is now the current text and the
+local drafts are older. Read the Doc before editing it. Snapshot: `docs/model_it_gdoc_student_revision_20261215.md`.
+Citations (Gwanpua 2018, Erickson and Yamashita 1964, Strogatz 2024, Saltelli 2010) were added to tab 1 and it was cut
+from 308 to 297 words, counted by spaces.
+
 ## >>> EXACT RESUME POINT (2026-12-13 19:45 EST): STOPPED HERE ON THE STUDENT'S REQUEST <<<
 
 Start here. Everything for this branch is committed and pushed to `origin/ailsa-craig-tomato`.
