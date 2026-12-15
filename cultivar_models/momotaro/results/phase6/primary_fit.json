@@ -178,7 +178,16 @@
     "takes_off": true
    }
   },
-  "profiles": {}
+  "profiles": {
+   "log_theta": {
+    "lo": -3.992804536313412,
+    "hi": -3.7350485893780445,
+    "prior_free_min": -3.8525877473567673,
+    "cut_lo": false,
+    "cut_hi": false,
+    "runtime_s": 96895
+   }
+  }
  },
  "fallback": {
   "label": "calibration fallback (D2/D3): Ea_clim 59 kJ/mol and theta at the Ailsa Craig value; used only if needed",
