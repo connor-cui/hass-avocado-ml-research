@@ -35,6 +35,9 @@ Start here. Everything for this branch is committed and pushed to `origin/ailsa-
 3, 5, 6 and 7). All are at or under 300 words. Current text and sources: end of `docs/model_it_gdoc_student_revision_20261215.md`.
 Nothing submitted by Claude. 2026-12-15 04:51: the simulation-recovery clause was taken out of abstract 3 while those runs are rechecked.
 
+**Update 2026-12-15 05:01 EST:** abstracts 3 to 7 rebalanced (plain versus technical) after the student's feedback, reviewed and fact-checked.
+All at or under 300 words. Nothing submitted by Claude.
+
 **Abstract set** (`docs/model_it_2027_abstracts_DRAFT.md`; due 15 Dec, the student submits from their own ROSA account):
 
 | Abstract | Status | Preference |
