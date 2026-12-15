@@ -25,7 +25,10 @@ GitHub. Last update: 2026-12-13 (08:30).
   `phase6_primary.py 4` (log `phase6_run4.log`; on the E2 refit's theta profile, then its kclim profile and checks, its
   per-series fit, the primary theta/kclim profiles, the "both" sensitivity, the free per-series fit) and
   `phase7_recovery.py 4` (8 rows; one more miss at truth 59 or 90 fixes the criterion-4 failure).
-- **Next:** (1) when `phase7_recovery.py summary` lists `fail_already_fixed_at`, stop it and commit the summary;
+- **CORRECTION 15 Dec 02:02:** the recovery early stop fired at 9 rows but is WITHDRAWN. The non-positive-definite Hessians
+  come from the frozen finite-difference step (k = 0.05), at least for the primary fit; smaller steps give a valid Hessian
+  (Ea SD 1.6). E2 stands on criteria 1 and 3. Ignore `fail_already_fixed_at`; see the 12-15 row of the deviations log.
+- **Next:** (1) let `phase7_recovery.py 4` run on (frozen deadline 2027-01-17) and report frozen and small-step readings;
   (2) when Phase 6 prints `done`, commit, then `score_external.py --write-hashes` and `--dry-run-dev` (the hash covers
   `primary_fit.json`, so not before), commit and push, then `--score` once.
 
