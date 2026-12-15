@@ -441,3 +441,27 @@ Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated cha
 Roberts, D.R., Bahn, V., Ciuti, S., Boyce, M.S., Elith, J., Guillera-Arroita, G., Hauenstein, S., Lahoz-Monfort, J.J., Schröder, B., Thuiller, W., et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 40, 913–929. https://doi.org/10.1111/ecog.02881
 
 Note: the symmetrical-peak result was removed by the student. The temperature claim holds against the best cross-validation benchmark (functional mean), not against the kernel mean curve in every combination.
+
+---
+
+# Tab 2, student's rewording plus the "lucky fits" comment (2026-12-15 03:43 EST, current; over 300 words, student will trim)
+
+Mechanistic cross-species transfer learning for out-of-sample forecasting of climacteric ethylene dynamics in tomato
+
+Rank 2 of 7 (AI referee). Likely verdict: Accept, oral likely (poster fallback). Preference: Oral. Words: 300 of 300 (revised; referee rank applies to previous draft).
+
+Keywords: Solanum lycopersicum, grouped cross-validation, kinetic parameters, external evaluation, biological feedback, forecast skill
+
+Note: Fact-checked and refereed before this editorial revision. The independent test consists of four curves from two laboratory groups, with the shape metric chosen after development. Do not submit together with X1 or X2. Claude should verify the final novelty wording and preferred benchmark terminology.
+
+Abstract
+
+Ripening forecasts help distributors schedule fruit transport, but building separate models for every cultivar demands substantial data. Transfer learning could reduce this burden by adapting models between fruits, yet I found no study testing a cross-species mechanistic ethylene model on laboratories excluded from training. To test this approach, I transferred the ‘Hass’ avocado model of Gwanpua et al. (2018) to ‘Ailsa Craig’ tomato (Solanum lycopersicum). Its coupled ordinary differential equations describe an autocatalytic system, in which ethylene activates a climacteric switch through Michaelis–Menten-type kinetics. This switch accelerates ethylene production while a separate diffusion factor reduces it. I held both avocado Arrhenius activation energies, which control temperature sensitivity, constant because Sobol sensitivity analysis showed that they influenced forecasts less than other parameters. I then refitted three kinetic parameters to nine curves from four laboratories using penalised maximum likelihood and multi-start optimisation, which together help avoid unrealistic or lucky fits. To test generalisation, I used grouped k-fold cross-validation (Roberts et al., 2017), withholding one laboratory each time. I then tested the frozen model once on four curves from two independent laboratory groups, using only initial ripeness and assumed temperature. I scored curve shapes using centred log-ethylene root-mean-square error, where higher means worse performance, against four benchmarks. These simpler benchmarks/forecasts simply serve as reference points to compare against. In cross-validation, the model scored 0.58, barely behind the best benchmark at 0.53. However, it scored 0.49 on one independent group and 0.29 on the other, while benchmarks scored 0.63 to 0.96. Its errors were 49% and 67% below the best cross-validation benchmark, suggesting the avocado model accurately describes tomato ethylene dynamics. To ensure consistency, I ran over 28,000 assumed test-temperature combinations, and the model beat the benchmarks every time. Cross-species transfer could reduce experimental costs, improve modelling efficiency and bring ripening forecasts to climacteric fruits worldwide, helping cut global food waste and strengthen food security.
+
+Literature cited (not part of the 300 words)
+
+Gwanpua, S.G., Qian, Z., and East, A.R. (2018). Modelling ethylene regulated changes in ‘Hass’ avocado quality. Postharvest Biol. Technol. 136, 12–22. https://doi.org/10.1016/j.postharvbio.2017.10.002
+
+Roberts, D.R., Bahn, V., Ciuti, S., Boyce, M.S., Elith, J., Guillera-Arroita, G., Hauenstein, S., Lahoz-Monfort, J.J., Schröder, B., Thuiller, W., et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 40, 913–929. https://doi.org/10.1111/ecog.02881
+
+Open accuracy points raised with the student: "beat the benchmarks every time" (three benchmarks were checked: true for the functional mean and naive, 92% of combinations for the kernel mean; the template was not checked), "because Sobol" (analysis came after the choice), "accurately describes".
