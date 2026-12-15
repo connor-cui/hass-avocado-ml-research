@@ -29,8 +29,7 @@ GitHub. Last update: 2026-12-13 (08:30).
   come from the frozen finite-difference step (k = 0.05), at least for the primary fit; smaller steps give a valid Hessian
   (Ea SD 1.6). E2 stands on criteria 1 and 3. See the two 12-15 rows of
   the deviations log: from 02:25 `fail_already_fixed_at` uses a Hessian-free rule (interval misses only) and is valid again.
-- **Next:** (1) let `phase7_recovery.py 4` run until `summary` lists `fail_already_fixed_at` or it ends (frozen deadline
-  2027-01-17), then commit the summary;
+- **Next:** (1) DONE 02:50: criterion 4 failed, recovery stopped at 12 replicates (truth 35 missed in 4 of 4); do not restart it;
   (2) when Phase 6 prints `done`, commit, then `score_external.py --write-hashes` and `--dry-run-dev` (the hash covers
   `primary_fit.json`, so not before), commit and push, then `--score` once.
 

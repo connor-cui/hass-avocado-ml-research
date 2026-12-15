@@ -38,16 +38,19 @@
  },
  "rows": {
   "35.0": {
-   "n": 2,
-   "mode_over_truth": [
-    0.73,
-    0.71
-   ],
-   "interval_misses_truth": 2
-  },
-  "59.0": {
    "n": 4,
    "mode_over_truth": [
+    0.73,
+    0.71,
+    0.64,
+    0.7
+   ],
+   "interval_misses_truth": 4
+  },
+  "59.0": {
+   "n": 5,
+   "mode_over_truth": [
+    1.0,
     1.0,
     1.0,
     1.0,

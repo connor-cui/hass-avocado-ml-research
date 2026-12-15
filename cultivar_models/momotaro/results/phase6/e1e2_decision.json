@@ -2,7 +2,7 @@
  "outcome": "E2",
  "model_key": "fallback",
  "reason": "E1 criteria 1 and 3 fail on the primary fit (Ea-prior-free profile interval cut at 20; Ea_clim 20.3 kJ/mol, within 1 kJ/mol of the lower bound); criterion 2 also fails as coded, but only through the Hessian's finite-difference step (SD 1.6 kJ/mol with smaller steps), so it is not relied on, so Ea_clim is held at 59 kJ/mol (section 7). The E2 refit fails calibration acceptance D1: its DEV log lab scale sits at its lower bound (-ln 10). The calibration fallback (Ea_clim 59, theta at the Ailsa Craig value) passes its checks: no free parameter at a bound and a finite kclim profile interval (log kclim -0.533 to 0.035). Outcome E2, reason 'calibration fallback'.",
- "criterion_4": "not needed for the outcome (criteria 1 and 3 already fail); the recovery study is running, its early stop withdrawn on 12-15 (deviations log)",
+ "criterion_4": "failed, outcome fixed at 12 of 150 replicates: at truth 35 the interval misses the truth in 4 of 4 (Hessian-free stop rule, deviations log 12-15). Not needed for the outcome; criteria 1 and 3 already fail",
  "evidence": {
   "e1": {
    "criterion_1_interval_inside_and_contains_mode": false,
@@ -23,5 +23,5 @@
  },
  "written": "Sun Dec 13 22:48:41 EST 2026",
  "note": "AI-written (Claude). Read by evaluation/score_external.py, which cross-checks it against primary_fit.json.",
- "amended": "2026-12-15 02:02 EST: reason and criterion_4 text only; outcome and model unchanged"
+ "amended": "2026-12-15 02:50 EST (first amended 02:02): reason and criterion_4 text only; outcome and model unchanged"
 }

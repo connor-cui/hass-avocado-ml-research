@@ -1,14 +1,14 @@
 {
  "35.0": {
-  "n": 2,
-  "failed": 2,
+  "n": 4,
+  "failed": 4,
   "bias_median_ratio": NaN,
   "covered_of_first_20": 0,
   "pass": false
  },
  "59.0": {
-  "n": 4,
-  "failed": 4,
+  "n": 5,
+  "failed": 5,
   "bias_median_ratio": NaN,
   "covered_of_first_20": 0,
   "pass": false
@@ -21,6 +21,10 @@
   "pass": false
  },
  "criterion4_pass": false,
- "n_rows": 9,
- "fail_already_fixed_at": {}
+ "n_rows": 12,
+ "fail_already_fixed_at": {
+  "35.0": {
+   "interval_misses_of_first_20": 4
+  }
+ }
 }

@@ -126,3 +126,10 @@ maturity (f0 0.24). Nine replicates are too few for a bias or coverage figure.
 All three fail at the frozen step. Truth 35 and truth 90 turn positive at smaller steps, by margins near zero at truth
 90; truth 59 has no stable sign. At truths 59 and 90 the curvature in Ea is the prior's; at truth 35 the data do
 inform Ea, yet the estimate (24.7) is low and its interval misses 35.
+
+### Recovery stopped at 12 replicates (15 Dec 02:50)
+
+Truth 35, all four: 24.7 (21.4-31.3); 25.6 (21.7-30.0); 24.6 (20.7-29.6); 22.4 (20.7-26.0). Every interval is low and misses 35. Truths 59 (5) and 90 (3) all contain the truth
+but run to the 150 bound. Criterion 4 fails. In these simulations a true 35 gives estimates and intervals close to the
+real ones (20.3; 20-23.7), so the real interval should not be read as excluding values somewhat above 24.
+
