@@ -1,5 +1,31 @@
-# Cherry-tomato ethylene project
+# Avocado and tomato ripening: machine learning inside a mechanistic ethylene model
 
+By Connor Cui, high-school researcher in Dr. Zhaohui (Julene) Tong's computational biology lab at Georgia Tech.
+**Start at the project home page, [connor-cui/ethylene-modeling](https://github.com/connor-cui/ethylene-modeling),**
+which explains every part and links each branch of this repository.
+
+## Highlights
+
+- **An oral talk and a poster accepted at ISHS Model-IT 2027** (Stellenbosch, South Africa), both sole-authored.
+- **A 100,000-fold speed-up:** a neural network inside the Gwanpua (2018) avocado model returns a batch's ripening
+  parameters in about 8 ms, against 14 to 17 minutes for exact Bayesian fitting, and 27 of 32 real-batch estimates
+  closely matched the slow method.
+- **Blind temperature tests:** with its temperature factor frozen before testing, the model beat temperature-blind
+  forecasts on 3 of 4 external 'Hass' data sets.
+- **A cold-chain threshold near 4 °C** found in the model's ethylene feedback loop.
+
+## Where things are
+
+| Branch | What it holds |
+|---|---|
+| `main` (this one) | The 'Hass' avocado work. Results summary: [`reports/SUMMARY.md`](reports/SUMMARY.md) |
+| [`ailsa-craig-tomato`](https://github.com/connor-cui/hass-avocado-ml-research/tree/ailsa-craig-tomato) | The avocado model transferred to 'Ailsa Craig' tomato |
+| [`claude/momotaro-054e9b`](https://github.com/connor-cui/hass-avocado-ml-research/tree/claude/momotaro-054e9b) | 'Momotaro' tomato and the activation-energy threshold |
+| [`claude/micro-tom-f6191f`](https://github.com/connor-cui/hass-avocado-ml-research/tree/claude/micro-tom-f6191f) | 'Micro-Tom' tomato with a sealed test set |
+
+## The original cherry-tomato notebooks
+
+The notebooks below are the first cherry-tomato version of the model, kept at their original paths.
 Open [CODEX_EDITING.code-workspace](CODEX_EDITING.code-workspace) from File Explorer, or open this exact folder in a separate VS Code window, then choose a notebook below. Current notebooks stay at their established paths. Select the existing **.venv / Python 3.12** kernel, then **Run All**.
 
 ## Open a working notebook
