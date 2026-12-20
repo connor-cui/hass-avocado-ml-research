@@ -1,0 +1,3 @@
+D:\Connor's_Drive\Codex_Editing\model\hass_direct_ml\study3b.py:96: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  print("epoch", ep, float(loss), flush=True)

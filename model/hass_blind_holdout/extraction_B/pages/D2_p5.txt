@@ -1,0 +1,194 @@
+Hopkirk et al.—Postharvest rots and disorders of 'Hass' avocado 309
+variable in their rate of ripening. Typically individual
+fruit reached the minimally ripe stage over a period
+of about a week, between 5 and 12 days after
+removal from 7 days coolstorage. When the groups
+of fruit becoming minimally ripe on sequential days
+were considered separately (Fig. 2), the severity of
+internal browning remained similar, but the longer
+the fruit took to reach the minimally ripe stage, the
+more severe the stem end and body rots. This effect
+was even more pronounced in a further experiment,
+where all fruit were assessed at the same fully ripe
+stage. In this instance, the incidence of both stem
+end and body rots increased markedly as the time to
+ripen increased, in both early and late harvested
+fruit (Fig. 3). In the same experiment, fruit treated
+with ethylene for another purpose also showed a
+similar increasing severity of both stem end rot and
+body rot as the time to reach fully ripe increased,
+both early and late in the season (data not shown).
+This trend was first observed, but not recorded, in
+the earlier experiments investigating the effects of
+storage and ripening temperatures.
+Fungi causing postharvest rots
+Isolations made of fungi causing both body rots and
+stem end rots identified both Botryosphaeria spp.
+and Colletotrichum spp. as the major organisms
+involved. Stem end rots were caused predom-
+inantly by Botryosphaeria spp. These fungi have
+previously been shown to be responsible for most
+postharvest rots in avocados in New Zealand (Hartill
+1991).
+DISCUSSION
+The present trials have shown that 'Hass' avocado
+fruit are similar to 'Fuerte' fruit in that they contain
+more rots and disorders the riper they are at the time
+of evaluation. In addition, we have shown that
+individual fruit which ripen first have fewer stem
+end and body rots than fruit which are slower to
+ripen. Loss of tissue resistance to postharvest rot
+has been linked to the onset of ripening (Prusky et
+al. 1991), but it appears that the two processes are
+not tightly linked throughout, since our trials show
+that fungal rots make greater progress in fruit which
+ripen more slowly. Truter & Eksteen (1987) reported
+that controlled atmosphere storage increased the
+shelf life of fruit with a concomitant increase in
+anthracnose rot, and Darvas et al. (1990) has reported
+a positive correlation between "length of ripening
+time" and severity of postharvest diseases. Both
+studies used 'Fuerte' fruit growth in South Africa.
+The rapid development of disorders during the
+period of eating ripeness, and the variable ripening
+rate of individual fruit, make the selection of the
+time of fruit quality evaluation very important.
+Especially in the latter stages of ripening, disorder
+development was so rapid that selection of fruit
+according to ripeness only once a day is probably
+Table 3 Shelf life, incidence of postharvest rots, uneven ripening, internal browning, and vascular browning in
+'Hass' avocado fruit stored at various temperatures for 10 days and then ripened at various temperatures. (1992 data.)
+(Within a column, values within each group at the same storage temperature which are followed by the same letter
+do not differ significantly according to Duncan's multiple range test (P < 0.05); ANOVA = analysis of variance.)
+Storage
+temperature
+(°C)
+6
+6
+6
+6
+6
+15
+15
+15
+15
+20
+20
+20
+25
+ANOVA
+ANOVA
+ANOVA
+Ripening
+temperature
+(°C)
+15
+18
+20
+25
+ANOVA
+15
+20
+25
+ANOVA
+20
+25
+ANOVA
+25
+15
+20
+25
+Shelf life
+(days)
+11.3
+11.8
+10.0
+10.4
+10.3a
+6.9b
+9.1a
+P < 0.05
+5.0
+5.0
+6.1
+P < 0.001
+P < 0.001
+Stem end
+rot (%)
+2a
+14a
+15a
+50b
+P < 0.01
+19a
+15a
+60b
+P < 0.01
+37
+37
+76
+P < 0.05
+P < 0.05
+Body rots
+(%)
+la
+10a
+15ab
+43b
+P < 0.001
+8a
+24b
+50c
+P < 0.001
+30
+36
+55
+P < 0.05
+Uneven
+ripening
+(%)
+0a
+13b
+37c
+76d
+P < 0.001
+14a
+28a
+75b
+P < 0.001
+39
+44
+89
+P < 0.001
+P < 0.05
+Internal
+browning
+(%)
+42
+45
+44
+41
+36
+38
+42
+42
+46
+11
+P < 0.001
+Vascular
+browning
+(%)
+2a
+4a
+la
+20b
+P < 0.05
+4ab
+0a
+14b
+P < 0.05
+2a
+18b
+P < 0.05
+39
+P < 0.05

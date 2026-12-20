@@ -1,0 +1,133 @@
+308 New Zealand Journal of Crop and Horticultural Science, 1994, Vol. 22
+in shelf life with increasing storage time when fruit
+were held at lower temperatures. In 1991, fruit
+harvested early in the season took longer to reach
+the "fully ripe" stage after a period of storage than
+fruit harvested in the middle or the end of the season
+(data not shown).
+In both seasons, there were only small differences
+(which generally were not statistically significant)
+in the severity of the rots in fruit stored at 4, 6, or
+10°C, although fruit held at 10°C for 3 or 4 weeks
+in 1990 had more rots than fruit held at 4 or 6°C for
+the same period of storage (Table 1). Most fruit held
+at 4 or 6°C, were still of a relatively high quality
+after 3 weeks storage (Table 1), but with increasing
+storage, both the percentage of avocados affected
+by rots and the level of severity increased. After 5
+weeks storage, 30-45% of fruit had rots which we
+considered commercially significant (moderate or
+severe symptoms), c. 30% of fruit had some
+vascular browning, and several individual fruit also
+exhibited uneven ripening after this longer period
+of storage.
+Ripening temperatures
+Avocados stored at 6°C and then ripened at 30°C
+became rubbery in texture and failed to soften
+normally. Fruit ripened at 25 °C softened at the same
+rate as fruit ripened at 20°C, but this fruit, and that
+ripened at 30°C, had significantly higher levels of
+stem end rots, body rots, and vascular browning, but
+had less internal browning, than fruit ripened at
+20°C (Table 2). All fruit ripened at 25 and 30°C
+were commercially unacceptable. Fruit ripened at
+15°C, on the other hand, had significantly longer
+shelf life than fruit ripened at 20 or 25°C, and was
+generally of good quality, with only 18% of the fruit
+exhibiting stem end and/or body rots. In 1992 also,
+fruit stored at 6°C and then ripened at 25°C had
+significantly more stem end rot, body rot, uneven
+ripening and vascular browning than fruit ripened at
+20°C or lower (Table 3).
+Interaction between storage and ripening
+temperatures
+Of fruit ripened at 15 or 20°C, fruit stored at 6°C had
+a longer shelf life and generally contained less
+postharvest rots, and uneven ripening than fruit
+stored at 15 or 20°C (Table 3). For fruit ripened at
+25°C, storage at 6°C still resulted in increased shelf
+life, but the quality of the fruit was not necessarily
+better. For example, fruit stored at 6°C and ripened
+at 25 °C contained more uneven ripening than fruit
+stored at 20°C and then ripened at 25°C. These
+results were confirmed in two other seasons; for
+fruit ripened at 25°C, there was significantly more
+uneven ripening when they had previously been
+stored at 6°C than when previously stored at
+temperatures closer to the final ripening temperature
+(data not shown).
+Rate of internal disease and also disorder
+development and the time for individual fruit
+to ripen
+In all our trials we observed that the incidence of
+disorders increased markedly as the fruit became
+more fully ripe. For example, in both experiments
+undertaken to investigate the rate of disorder
+development, the incidence of rots and internal
+disorders was low when fruit were at the minimally
+ripe stage (e.g., Fig. 1). As ripening progressed,
+both rots and disorders developed rapidly, often
+becoming severe by the time the fruit were fully
+ripe. Internal browning increased rapidly between
+minimally ripe and the optimum stage of ripeness,
+whereas both stem end rot and body rot increased in
+severity only later in ripening.
+Fruit from a single orchard block, harvested,
+coolstored, and ripened together, were usually very
+Table 2 Shelf life, incidence of postharvest rots, uneven ripening, internal browning, and vascular
+browning in 'Hass' avocado fruit stored at 6°C for 10 days and then ripened at various temperatures.
+(1991 data.) (Values within a column followed by the same letter do not differ significantly according
+to Duncan's multiple range test (P< 0.05); ANOVA = analysis of variance.)
+Ripening
+temperature
+CO
+15
+20
+25
+30
+ANOVA
+Shelf life
+(days)
+15.8a
+9.2bc
+8.6c
+9.8b
+/><0.001
+Stem end
+rot (%)
+la
+12b
+80c
+66c
+P<0.001
+Body rots
+(%)
+18a
+30a
+96b
+96b
+P<0.001
+Uneven
+ripening
+(%)
+0a
+la
+77b
+100c
+P<0.001
+Internal
+browning
+(%)
+32b
+32b
+la
+la
+P<0.001
+Vascular
+browning
+(%)
+2a
+7ab
+lib
+51c
+/><0.001

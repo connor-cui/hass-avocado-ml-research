@@ -1,0 +1,100 @@
+306 New Zealand Journal of Crop and Horticultural Science, 1994, Vol. 22
+Zealand avocados are harvested and exported over
+the summer months (November-February), when
+temperatures in Australia are typically >25°C. It
+has been suggested that high Australian temperatures
+could be contributing towards the high levels of
+disorders in some lines of New Zealand fruit, and,
+to reduce these quality problems, it has been
+recommended that fruit should be held in coolstorage
+both before and after airfreight to Australia (NZ
+Avocado Export Council 1990).
+Much postharvest avocado research has focused
+on extending the storage or shelf life of fruit rather
+than increasing ripe fruit quality, using techniques
+such as low temperature (e.g., Zaubermann et al.
+1977; Vorster et al. 1987), or controlled atmosphere
+storage (e.g., Hatton & Reeder 1972; Truter &
+Eksteen 1987). Much of this research has used the
+cultivar 'Fuerte'. However, it is generally accepted
+that different cultivars have different postharvest
+characteristics and, in particular, different sensi-
+tivities to postharvest temperature (Zaubermann et
+al. 1973) and different susceptibilities to diseases
+and disorders (Darvas & Kotze 1987). Since the
+New Zealand avocado industry is based almost
+exclusively on the cultivar 'Hass', and there are
+reports of poor quality fruit in our overseas markets
+after relatively short periods of storage, we have
+investigated some factors affecting the quality of
+'Hass' fruit after only moderate periods of storage.
+Fruit were allowed to ripen fully before assessment
+of quality.
+METHODS
+Export-quality avocado (Persea americana) fruit
+'Hass', were harvested from mature trees
+commercially grown in the Bay of Plenty, New
+Zealand, dipped in prochloraz (250 ppm a.i., 1 min),
+size graded, and packed in pocket packs in single
+layer trays. Fruit were held for a period in coolstorage
+and then ripened at 20°C unless otherwise indicated.
+Temperature treatments were carried out in
+coolstores or temperature controlled rooms, as
+appropriate. During ripening, fruit was assessed
+daily by gentle hand-squeezing by one trained
+assessor, to gauge the state of ripeness. When each
+individual fruit was judged to be "fully ripe" (usually
+1-2 days after optimum eating firmness), it was cut
+into quarters longitudinally, the skin peeled away,
+and the exposed flesh evaluated visually for rots and
+internal disorders. Shelf life was the mean time (at
+the ripening temperature) for all fruit within a
+treatment to reach the fully ripe stage.
+Stem end rots were those which appeared to
+penetrate via the stem scar. Body rots were any rots
+developing from the skin into the body of the fruit.
+Isolations of fungi causing rots were occasionally
+made onto potato dextrose agar to aid identification.
+Internal browning refers to browning of the flesh, as
+distinct from vascular browning which was confined
+to browning of the vascular bundles. Uneven
+ripening was identified as failure of the flesh to
+soften normally, typically resulting in internal tissue
+remaining hard and attached to the stone. For each
+fruit, disorders were graded on a 0 (absent) -3
+(severe) scale, and results for each treatment were
+expressed as the percentage of fruit with moderate
+or severe symptoms (Grades 2 and 3), except in
+1990 when the percentage of fruit with slight
+symptoms (Grade 1) was also included. Analysis of
+variance was undertaken on angular transformations
+of these percentages; data presented in figures and
+tables are back-transformed means.
+Storage temperature
+In 1990, four replicates of 11 fruit were stored at 0,
+2,4,6, or 10°C for each of 2,3,4, or 5 weeks, before
+ripening at 20°C. On three occasions during the
+1991 season (early, mid, and late season), four
+replicates of 21 fruit were stored at 2, 4, or 6°C for
+3 weeks, before ripening at 20°C.
+Ripening temperature
+In 1991, fruit were held at 6°C for 10 days before
+ripening at 15, 20, 25, or 30°C. Three replicates of
+22 fruit were used.
+Interaction between storage and ripening
+temperatures
+In 1992,fourreplicatesof22fruitwereheldat6,15,
+20, or 25°C for 10 days before ripening at each of 15
+(following 6 and 15°C storage only), 18 (after 6°C
+only), 20, or 25°C.
+Rate of rot development and the time for
+individual fruit to ripen
+On two occasions, 400 (1992) or 1000 (1994) fruit
+were held at 6°C for 1 week, and then transferred to
+20°C to ripen. Each day, fruit judged to be just
+minimally ripe were selected, divided into groups,
+and one group evaluated on that day and each of the
+following 3 days in 1992 or following 5 days in
+1994.
+In another experiment, undertaken on two
+occasions during the 1992 season, eight replicates
