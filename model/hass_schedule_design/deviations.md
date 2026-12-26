@@ -11,3 +11,6 @@ Written before any run (26 Dec 2026):
   log det(I + J'J / 0.3^2) for the chosen days.
 - **Single-schedule comparisons with the network** use 300 batches spread over the nine conditions, each with a random
   schedule of 3 to 7 days.
+- **H4** is judged on the network's three days; the exact method's three days are reported beside them. H3 uses the exact
+  method's best three days. The number of readings needed is read from the schedules grown with the exact method.
+- **Bootstrap.** 2,000 resamples of the simulated batches.
