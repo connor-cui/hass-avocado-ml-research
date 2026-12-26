@@ -33,7 +33,7 @@ def personal_patterns(path):
 
 SOURCES = [{"series": "A1-F2-T1..T5", "paper": "Nakamura et al. 2010, Food Preservation Science 36(2):67-74",
             "doi": "10.5891/jafps.36.67"},
-           {"series": "A3-F2-15C/20C/25C", "paper": "Suga et al. 2014, Food Preservation Science 40(6):279-284",
+           {"series": "A3-F2-15C/20C/25C", "paper": "Suga et al. 2014, Food Preservation Science 40(6):279-283",
             "doi": "10.5891/jafps.40.279"}]
 LICENCE_NOTE = ("No licence field in Crossref and J-STAGE terms not checked (data/inventory/design_D3.csv). The "
                 "repository holds only digitised point values and generated figures, no page or figure crops.")

@@ -1,6 +1,6 @@
 {
  "note": "Dry-run release manifest for the Momotaro arm (brief Phase 10). AI-written (Claude), 2026-12-26.\n\nWrites lists only; copies, publishes, edits or deletes nothing. The repository has been public since 2026-12-20, so\nthis records what a tidy release would keep, what it would leave out and which personal details are already in the\ntracked files. Any scrub of those details is the student's decision (hashed files cannot change before the external\ncheck is scored, and history is never rewritten).\nRules: scope is the tracked files under cultivar_models/momotaro/; never PDFs, archives, publisher article files\n(.html, .xml), Word files, or anything under a sealed folder; digitised data are listed with their source licence.\nThe personal terms to search for are read from a local file outside the repository (one \"label<TAB>term\" per line),\nso this public script holds none of them.\nOutput: results/phase10/release_manifest.json\nUsage: python -I evaluation/release_manifest.py [terms_file]\n",
- "n_tracked": 218,
+ "n_tracked": 220,
  "include": [
   "cultivar_models/momotaro/README.md",
   "cultivar_models/momotaro/data/development/final/A1-F2-T1.csv",
@@ -112,6 +112,7 @@
   "cultivar_models/momotaro/evaluation/phase6_checks.py",
   "cultivar_models/momotaro/evaluation/phase6_primary.py",
   "cultivar_models/momotaro/evaluation/phase7_recovery.py",
+  "cultivar_models/momotaro/evaluation/release_manifest.py",
   "cultivar_models/momotaro/evaluation/score_external.py",
   "cultivar_models/momotaro/evaluation/scoreboard.py",
   "cultivar_models/momotaro/evaluation/summarise_recovery.py",
@@ -194,6 +195,7 @@
   "cultivar_models/momotaro/results/phase10/fig4_recovery.png",
   "cultivar_models/momotaro/results/phase10/parameter_table.csv",
   "cultivar_models/momotaro/results/phase10/parameter_table.json",
+  "cultivar_models/momotaro/results/phase10/release_manifest.json",
   "cultivar_models/momotaro/results/phase6/GATE_OPEN.json",
   "cultivar_models/momotaro/results/phase6/e1e2_decision.json",
   "cultivar_models/momotaro/results/phase6/explore_variants.json",
@@ -230,7 +232,7 @@
   },
   {
    "series": "A3-F2-15C/20C/25C",
-   "paper": "Suga et al. 2014, Food Preservation Science 40(6):279-284",
+   "paper": "Suga et al. 2014, Food Preservation Science 40(6):279-283",
    "doi": "10.5891/jafps.40.279"
   }
  ],
