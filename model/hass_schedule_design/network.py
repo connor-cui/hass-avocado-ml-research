@@ -63,6 +63,29 @@ def inputs(readings, mask, condition):
     return torch.cat([readings * mask, mask, hot(c // 3, 3).float(), hot(c % 3, 3).float()], 1)
 
 
+class Adam:
+    """Adam (Kingma and Ba 2015) with a cosine-decayed step and gradient clipping."""
+
+    def __init__(self, parameters, steps, rate=1e-3, clip=5.0):
+        self.parameters, self.steps, self.rate, self.clip = list(parameters), steps, rate, clip
+        self.first = [torch.zeros_like(p) for p in self.parameters]
+        self.second = [torch.zeros_like(p) for p in self.parameters]
+        self.step_count = 0
+
+    @torch.no_grad()
+    def update(self, loss):
+        gradients = torch.autograd.grad(loss, self.parameters)
+        norm = torch.sqrt(sum((g ** 2).sum() for g in gradients))
+        shrink = torch.clamp(self.clip / (norm + 1e-6), max=1.0)
+        rate = self.rate * (1 + np.cos(np.pi * self.step_count / self.steps)) / 2
+        self.step_count += 1
+        a, b = 1 - 0.9 ** self.step_count, 1 - 0.999 ** self.step_count
+        for p, g, m, v in zip(self.parameters, gradients, self.first, self.second):
+            m.mul_(0.9).add_(g * shrink, alpha=0.1)
+            v.mul_(0.999).add_((g * shrink) ** 2, alpha=0.001)
+            p.sub_(rate * (m / a) / (torch.sqrt(v / b) + 1e-8))
+
+
 def random_masks(n, generator):
     u = torch.rand(n, generator=generator)
     v = torch.rand(n, generator=generator)
@@ -88,31 +111,23 @@ def train():
         return inputs(noisy, random_masks(len(rows), g), condition[rows]), delta[rows]
 
     net = Posterior()
-    steps = EPOCHS * (len(used) // BATCH)
-    optimiser = torch.optim.Adam(net.parameters(), 1e-3)
-    schedule = torch.optim.lr_scheduler.CosineAnnealingLR(optimiser, steps)
+    optimiser = Adam(net.parameters(), EPOCHS * (len(used) // BATCH))
     check = batch(held, torch.Generator().manual_seed(SEED + 2))
     state = RESULTS / "training_state.pt"
     first, history = 0, []
     if state.exists():
         saved = torch.load(state)
         net.load_state_dict(saved["net"])
-        optimiser.load_state_dict(saved["optimiser"])
-        schedule.load_state_dict(saved["schedule"])
+        optimiser.first, optimiser.second, optimiser.step_count = saved["optimiser"]
         generator.set_state(saved["generator"])
         first, history = saved["epoch"] + 1, saved["history"]
     for epoch in range(first, EPOCHS):
         started = time.time()
         for rows in used[torch.randperm(len(used), generator=generator)].split(BATCH)[:len(used) // BATCH]:
-            loss = -net.log_prob(*batch(rows, generator)).mean()
-            optimiser.zero_grad()
-            loss.backward()
-            torch.nn.utils.clip_grad_norm_(net.parameters(), 5.0)
-            optimiser.step()
-            schedule.step()
+            optimiser.update(-net.log_prob(*batch(rows, generator)).mean())
         with torch.no_grad():
             history.append(-float(net.log_prob(*check).mean()))
-        torch.save(dict(net=net.state_dict(), optimiser=optimiser.state_dict(), schedule=schedule.state_dict(),
+        torch.save(dict(net=net.state_dict(), optimiser=(optimiser.first, optimiser.second, optimiser.step_count),
                         generator=generator.get_state(), epoch=epoch, history=history), state)
         print(f"epoch {epoch + 1} held-out loss {history[-1]:.4f} ({time.time() - started:.0f} s)", flush=True)
     torch.save(net.state_dict(), RESULTS / "net.pt")

@@ -14,3 +14,6 @@ Written before any run (26 Dec 2026):
 - **H4** is judged on the network's three days; the exact method's three days are reported beside them. H3 uses the exact
   method's best three days. The number of readings needed is read from the schedules grown with the exact method.
 - **Bootstrap.** 2,000 resamples of the simulated batches.
+- **Optimiser.** The network trains with a written-out Adam (same settings: step 0.001, cosine decay, gradient norm
+  clipped at 5) because an antivirus lock on this computer stops PyTorch's optimiser module from loading. It reaches the
+  least-squares solution on a small regression test.
