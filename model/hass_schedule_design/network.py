@@ -26,7 +26,10 @@ def load(role, k):
 
 
 class Posterior(torch.nn.Module):
-    """Readings, day mask and condition in; a Gaussian mixture over the squashed parameters out."""
+    """Readings, day mask and condition in; a Gaussian mixture over the squashed parameters out.
+
+    Each component is described by its mean and by the lower-triangular root of its precision matrix.
+    """
 
     def __init__(self):
         super().__init__()
@@ -37,23 +40,32 @@ class Posterior(torch.nn.Module):
         self.body = torch.nn.Sequential(*layers)
         self.logit = torch.nn.Linear(WIDTH, N_COMPONENTS)
         self.mean = torch.nn.Linear(WIDTH, N_COMPONENTS * 4)
-        self.scale = torch.nn.Linear(WIDTH, N_COMPONENTS * 10)
-        self.register_buffer("tril", torch.tril_indices(4, 4))
+        self.log_diagonal = torch.nn.Linear(WIDTH, N_COMPONENTS * 4)
+        self.below = torch.nn.Linear(WIDTH, N_COMPONENTS * 6)
+        self.register_buffer("tril", torch.tril_indices(4, 4, -1))
 
     def forward(self, x):
         h = self.body(x)
-        L = x.new_zeros(len(x), N_COMPONENTS, 4, 4)
-        L[:, :, self.tril[0], self.tril[1]] = self.scale(h).view(len(x), N_COMPONENTS, 10)
-        diagonal = torch.nn.functional.softplus(torch.diagonal(L, dim1=2, dim2=3)) + 1e-3
-        L = L.tril(-1) + torch.diag_embed(diagonal)
-        return torch.distributions.MixtureSameFamily(
-            torch.distributions.Categorical(logits=self.logit(h)),
-            torch.distributions.MultivariateNormal(self.mean(h).view(-1, N_COMPONENTS, 4), scale_tril=L))
+        log_diagonal = 7 * torch.tanh(self.log_diagonal(h) / 7).view(-1, N_COMPONENTS, 4)
+        root = torch.diag_embed(torch.exp(log_diagonal))
+        root[:, :, self.tril[0], self.tril[1]] = self.below(h).view(-1, N_COMPONENTS, 6)
+        return torch.log_softmax(self.logit(h), 1), self.mean(h).view(-1, N_COMPONENTS, 4), root, log_diagonal.sum(2)
 
     def log_prob(self, x, delta):
         """Log density of the parameter offsets themselves, including the change of variables."""
+        log_weight, mean, root, log_det = self(x)
         r = torch.clamp(delta / BOUND, -0.999999, 0.999999)
-        return self(x).log_prob(torch.atanh(r)) - torch.log(BOUND * (1 - r ** 2)).sum(1)
+        z = torch.matmul(root, (torch.atanh(r)[:, None] - mean)[..., None])[..., 0]
+        density = torch.logsumexp(log_weight + log_det - 0.5 * (z ** 2).sum(2), 1) - 2 * np.log(2 * np.pi)
+        return density - torch.log(BOUND * (1 - r ** 2)).sum(1)
+
+    def sample(self, x, n):
+        """n draws of the parameter offsets for each row of x, shape (n, rows, 4)."""
+        log_weight, mean, root, _ = self(x)
+        pick = torch.multinomial(log_weight.exp(), n, replacement=True)
+        rows = torch.arange(len(x))[:, None]
+        z = torch.linalg.solve_triangular(root[rows, pick], torch.randn(len(x), n, 4, 1), upper=False)[..., 0]
+        return (BOUND * torch.tanh(mean[rows, pick] + z)).transpose(0, 1)
 
 
 def inputs(readings, mask, condition):
@@ -172,7 +184,7 @@ def search():
 def sample(net, x, n, seed):
     torch.manual_seed(seed)
     with torch.no_grad():
-        return (BOUND * torch.tanh(net(x).sample((n,)))).numpy()
+        return net.sample(x, n).numpy()
 
 
 def test():

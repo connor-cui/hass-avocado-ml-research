@@ -18,27 +18,51 @@ def load(role, k, sd=1.0):
         return {name: f[name] for name in f.files}
 
 
+class FastTable:
+    """Likelihood on its uniform grid, by direct lookup in single precision."""
+
+    def __init__(self, n_readings, sigma):
+        exact = R.Likelihood(n_readings, sigma)
+        self.per_unit = np.float32((len(exact.x) - 1) / exact.x[-1])
+        self.y = exact.y.astype(np.float32)
+        self.rise = np.append(np.diff(self.y), 0).astype(np.float32)
+
+    def __call__(self, rss):
+        x = np.log1p(np.asarray(rss, np.float32) * 100) * self.per_unit
+        i = np.minimum(x.astype(np.int32), len(self.y) - 1)
+        return self.y[i] + (x - i) * self.rise[i]
+
+
 class Reference:
-    """The 200,000 prior simulations of one condition. prior_sd < 1 reweights them to a narrower prior."""
+    """The 200,000 prior simulations of one condition. prior_sd < 1 reweights them to a narrower prior.
+
+    Quantiles come from 3,000 equal bins across the prior's 6-unit range, so they are good to about 0.002.
+    """
+
+    BINS = 3000
 
     def __init__(self, k, prior_sd=1.0, sigma=None):
         bank = load("reference", k)
-        self.theta, self.clean, self.sigma = bank["theta"], bank["clean"].astype(float), sigma
-        self.order = np.argsort(self.theta, axis=0)
-        self.sorted = np.take_along_axis(self.theta, self.order, axis=0)
-        z2 = ((self.theta - R.PUBLISHED) ** 2).sum(1)
-        self.log_prior = -0.5 * z2 * (1 / prior_sd ** 2 - 1)
-        self.log_prior -= np.log(np.exp(self.log_prior).sum())
+        self.clean, self.sigma = np.ascontiguousarray(bank["clean"].T, np.float32), sigma
+        offset = bank["theta"] - R.PUBLISHED
+        self.bin = np.clip((offset.T + 3) / 6 * self.BINS, 0, self.BINS - 1).astype(np.intp)
+        self.log_prior = -0.5 * (offset ** 2).sum(1) * (1 / prior_sd ** 2 - 1)
+        self.log_prior = (self.log_prior - np.log(np.exp(self.log_prior).sum())).astype(np.float32)
         self.tables = {}
         self.prior_width = self.widths(np.exp(self.log_prior))
 
     def table(self, n):
         if n not in self.tables:
-            self.tables[n] = R.Likelihood(n, self.sigma)
+            self.tables[n] = FastTable(n, self.sigma)
         return self.tables[n]
 
     def quantiles(self, w):
-        return np.array([R.weighted_quantiles(self.sorted[:, p], w[self.order[:, p]], QUANTILES) for p in range(4)])
+        out = np.empty((4, 3))
+        edges = np.arange(self.BINS + 1) / self.BINS * 6 - 3
+        for p in range(4):
+            c = np.concatenate([[0], np.cumsum(np.bincount(self.bin[p], w, self.BINS))])
+            out[p] = R.PUBLISHED[p] + np.interp(np.array(QUANTILES) * c[-1], c, edges)
+        return out
 
     def widths(self, w):
         q = self.quantiles(w)
@@ -46,11 +70,15 @@ class Reference:
 
     def weights(self, reading, days):
         """Normalised posterior weights and log p(readings)."""
-        days = list(days)
-        logw = self.table(len(days))(((self.clean[:, days] - reading[days]) ** 2).sum(1)) + self.log_prior
+        rss = np.zeros(self.clean.shape[1], np.float32)
+        for d in days:
+            gap = self.clean[d] - np.float32(reading[d])
+            rss += gap * gap
+        logw = self.table(len(days))(rss) + self.log_prior
         top = logw.max()
         w = np.exp(logw - top)
-        return w / w.sum(), top + np.log(w.sum())
+        total = w.sum(dtype=float)
+        return w / total, float(top) + np.log(total)
 
     def summarise(self, reading, true_clean, days):
         days = list(days)
@@ -104,19 +132,18 @@ def triple_gains(k, prior_sd=1.0, sigma=None, batches=None):
 def grow(ref, k, start, size, batches=400):
     """Add the most informative next day until the schedule has `size` readings."""
     test = load("search", k)
-    keep = slice(0, SEARCH_DRAWS)
-    clean = ref.clean[keep]
+    clean = ref.clean[:, :SEARCH_DRAWS]
     schedules = {len(start): tuple(sorted(int(d) for d in start))}
     while len(schedules) + len(start) - 1 < size:
         current = schedules[max(schedules)]
         table = ref.table(len(current) + 1)
         gains = np.full((batches, 26), np.nan)
         for m in range(batches):
-            sq = (clean - test["readings"][m]) ** 2
+            sq = (clean - test["readings"][m].astype(np.float32)[:, None]) ** 2
             t = (test["clean"][m] - test["readings"][m]) ** 2
-            base, true_base = sq[:, list(current)].sum(1), t[list(current)].sum()
+            base, true_base = sq[list(current)].sum(0), t[list(current)].sum()
             for d in set(range(26)) - set(current):
-                logw = table(base + sq[:, d])
+                logw = table(base + sq[d])
                 top = logw.max()
                 gains[m, d] = table(true_base + t[d]) - top - np.log(np.exp(logw - top).mean())
         best = int(np.nanargmax(gains.mean(0)))

@@ -17,3 +17,7 @@ Written before any run (26 Dec 2026):
 - **Optimiser.** The network trains with a written-out Adam (same settings: step 0.001, cosine decay, gradient norm
   clipped at 5) because an antivirus lock on this computer stops PyTorch's optimiser module from loading. It reaches the
   least-squares solution on a small regression test.
+- **Faster code, 26 Dec 2026, 08:11.** The first run was stopped after one map condition (not looked at) and one training
+  epoch. The exact posterior now works in single precision with binned quantiles (largest change on seven test cases:
+  0.000002 nats, 0.0016 in a quantile), and the network describes each Gaussian by its precision instead of its
+  covariance, which is the same family. Everything is recomputed with the new code.
