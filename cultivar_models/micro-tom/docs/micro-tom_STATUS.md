@@ -1,7 +1,7 @@
 # Micro-Tom arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any session or device can resume
-from GitHub. Last update: 2026-12-13 19:44 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
+from GitHub. Last update: 2026-12-26 06:35 (Phase 7 development running; see "Exact resume point". Constraints: at most 2 CPU workers; compute in ~1 h saved pieces; commit after each step).
 
 - **Branch:** `claude/micro-tom-f6191f` (named by the app; it replaces the brief's `micro-tom-tomato`). Push with
   `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -42,6 +42,18 @@ from GitHub. Last update: 2026-12-13 19:44 (Phase 7 development running; see "Ex
 - Under the strict rule Toulouse and USP merge (Purgatto); La Plata joins Tsukuba (Ezura).
 
 ## How to resume
+
+**RESUMED 2026-12-26 06:35 EST** (coordinating session relayed the student's "continue the existing workflow and don't
+stop until you've finished the furutre steps"). Conditions: fits only on mains power; at most 3 worker processes;
+the repository is public (nothing from papers, nothing sealed, no personal details).
+- **Running:** `scripts/micro_tom/run_power_gated.sh` (background). It starts each remaining verdict-set fold only
+  on mains power, and skips saved folds. Order: sens_sd2 P09, sens_kd25 P09, sens_avo, sens_t4, fallback (one fold
+  at a time, 2 workers). To check progress, list `results/micro_tom_fit/lolo_lolo_sens_*`. To restart, run the same
+  command.
+- **Done 26 Dec:** parameter table (`results/micro_tom_fit/param_table_dev_full_mt.md`); AI log Phase 5-10 code
+  provenance; critique H fixes (robustness section).
+- **Then:** final development verdict, critique of the verdict-set record, facts sheet, identify recovery --reps 20
+  (on mains), Phase 10 figures and evidence pack.
 
 **Exact resume point (STOPPED 2026-12-13 19:44 EST at the student's request; everything committed and pushed).**
 - **Goal (13 Dec):** results for the strongest honest Model-IT abstract (due 15 Dec 2026); finish results before
