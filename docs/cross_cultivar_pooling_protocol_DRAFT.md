@@ -1,4 +1,4 @@
-# Cross-cultivar pooling protocol: DRAFT, not frozen (2026-12-08)
+# Cross-cultivar pooling protocol: DRAFT, not frozen (2026-12-08, revised 2026-12-26)
 
 AI-drafted (Claude) from `research_notes/Next two tomato cultivars pipeline/research_grade_pipeline.md` ("Pooling
 across cultivars legitimately afterwards"). It binds nothing until the student approves it in chat, it is copied to
@@ -31,21 +31,36 @@ first and unchanged; the pooled claim is reported separately with its own eviden
 
 - d_jk ~ Normal(mu + u_k, tau_lab^2 + se_jk^2); u_k ~ Normal(0, tau_cult^2); mu ~ Normal(0, 0.5^2) on the score
   scale.
-- Priors (R): tau_lab ~ half-normal(scale = the Ailsa Craig 4-lab development between-lab SD of d); tau_cult ~
-  half-normal(scale = 0.5 x that SD); sensitivity at 0.5x, 1x and 2x both scales. With 2-4 cultivars tau_cult is set
+- Priors (R): tau_lab ~ half-normal(scale = 0.32245), the Ailsa Craig 6-lab development between-lab SD of the cold d,
+  frozen by hash on 2026-12-13 (`results/ailsa_craig_testB_step3/T22/prior_scales.json`); tau_cult ~
+  half-normal(scale = 0.161225), half of it; sensitivity at 0.5x, 1x and 2x both scales. (The 8 Dec draft said "the
+  4-lab development SD", which was never saved as a number. The 6-lab value is the one test B already uses. The same
+  four labs inside the 6-lab run give 0.198, inside the sensitivity range.) With 2-4 cultivars tau_cult is set
   mostly by its prior (Friede et al. 2017), and the report says so.
 - Estimands: posterior of mu (average advantage across cultivars), and the posterior predictive distribution of d
   for a new lab of a new cultivar. Report P(mu < 0) and the predictive interval; no significance claim from these.
 - Check (frequentist): exact one-sided sign-flip test over all pooled labs (all 2^G sign patterns), labelled a check.
+  It treats labs as independent, so real differences between cultivars make it too eager: with three cultivars of two
+  labs each and no true advantage, it passes 0.05 in 6% of simulations when the cultivar SD is 0.16 and 9% when it is
+  0.32 (20,000 runs, 26 Dec 2026).
 - Accumulation: the betting e-value E = product over all pooled labs of (1 + 0.5 s_j) (s_j = +1 Gwanpua better, -1
   worse, 0 tie), reported after each scored test; E >= 20 corresponds to the 0.05 level and stays valid when the
   decision to add cultivars depends on earlier results (Vovk & Wang 2021; ter Schure & Grunwald 2022).
+  Six labs cannot reach 20 (the most they can give is 1.5^6 = 11.4). It takes at least eight, all in favour.
+- What six labs can show, simulated with a lab SD of 0.32 and a cultivar SD of 0.16: a true advantage of 0.15 passes the
+  sign-flip check 23% of the time and an advantage of 0.30 passes 53% of the time. A null pooled result is therefore
+  weak evidence of no advantage.
 
 ## 4. Computation
 
-Grid or Monte Carlo integration over (mu, tau_lab, tau_cult) in NumPy/SciPy (no install needed); a check against
-R `bayesmeta` only if the student approves installing it. Code written and hashed before any arm scores; run once
-after the last component included in the primary analysis is scored.
+`scripts/pool_cultivars.py` (NumPy/SciPy, no install): mu is integrated exactly and the two SDs over a 120 x 120
+equal-probability grid. `tests/test_pool_cultivars.py` checks it against 400,000 Monte Carlo draws, the prior-only
+limit, brute-force sign flips and the mean of the e-value under the null. A check against R `bayesmeta` happens only
+if the student approves installing it. Both file hashes are recorded with this protocol's hash when it is frozen, before
+any arm scores. The code runs once after the last component included in the primary analysis is scored.
+
+Input: one row per lab with cultivar, lab, d, se, component (primary or sensitivity) and the order in which the tests
+were scored. A tie (d = 0) counts as a factor of 1 in the e-value and stays in the sign-flip test.
 
 ## 5. Reporting
 
