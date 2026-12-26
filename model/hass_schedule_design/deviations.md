@@ -1,0 +1,13 @@
+# Clarifications and deviations
+
+Written before any run (26 Dec 2026):
+
+- **Inner draws in the search.** The 2,600-schedule search uses the first 40,000 of the 200,000 reference simulations to
+  save time. Every number that is reported comes from the evaluation step, which uses all 200,000.
+- **Which schedule goes to the real batches.** The network's choice is the primary one, because the question is whether
+  the network can do the designing. The exact method's choice is reported next to it.
+- **Ties.** If two sets of three readings are equally close to the recommended days, their ranks are averaged.
+- **Fisher information.** Noise SD 0.3 (the middle of its range), with the prior added as information, so the score is
+  log det(I + J'J / 0.3^2) for the chosen days.
+- **Single-schedule comparisons with the network** use 300 batches spread over the nine conditions, each with a random
+  schedule of 3 to 7 days.
