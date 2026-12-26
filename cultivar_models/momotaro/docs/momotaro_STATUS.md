@@ -127,7 +127,7 @@ Autosave: delete `D:/Connor's_Drive/Codex_Editing_downloads/momotaro/autosave.st
   prior pulls 2-10 low; intervals stay closed. "About 85" in the drafts -> cliff between 59 and 70 at this maturity.
 - Running: Phase 6 (old code; rerun afterwards to add e2_refit, fallback, per-series fits), criterion-4 recovery
   (`evaluation/phase7_recovery.py 4`, resumable), offset sensitivity c=0.5/1.0, variants phi0/drop01, map Ea 45.
-- Paused: lag2 at 18/32 (`eval_time_re.py lag2 4` resumes).
+- Paused: lag2 at 18/32. DROPPED 12-26 (deviations log): `both` wins the lag rule under every completion.
 - Scorer: rewritten, two reviews, all fixes in (12 tests pass). Before scoring: Phase 6 rerun -> e1e2_decision.json
   (E2, model_key by D1-D3) -> `score_external.py --write-hashes` -> `--dry-run-dev` -> commit/push -> `--score` once,
   only after criterion 4 finishes (section 10).
