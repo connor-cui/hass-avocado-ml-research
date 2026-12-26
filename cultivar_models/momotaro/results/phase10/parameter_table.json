@@ -1,0 +1,219 @@
+{
+ "note": "Phase 10 tables and figures from saved results (no fitting, no sealed data). AI-written (Claude), 2026-12-26.\n\nReads results/phase6 (primary fit, fallback, profiles, recovery rows, multi-start profile check) and the development\nCSVs; writes results/phase10/: parameter_table.csv and .json, one CSV of plotted numbers per figure, and\nfig1_fits.png (measured points against the primary fit and the E2 calibration fallback), fig2_ea_profile.png\n(real-data Ea profile from the multi-start check), fig3_takeoff.png (take-off threshold against Ea) and\nfig4_recovery.png (criterion-4 replicate intervals).\nUsage: python -I evaluation/phase10_products.py\n",
+ "parameters": [
+  {
+   "parameter": "theta25 (kdiff Km / Vmax at 25 C)",
+   "unit": "d-1",
+   "primary_estimate": 0.05308078674197961,
+   "primary_95_profile": "0.02506 to 0.08953",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.07528053688637172,
+   "fallback_status": "fixed (Ailsa Craig value)",
+   "fallback_95_profile": "fixed",
+   "e2_refit_estimate": 0.021357179927590574
+  },
+  {
+   "parameter": "kclim at 25 C",
+   "unit": "d-1",
+   "primary_estimate": 0.6876020186981722,
+   "primary_95_profile": "0.6665 to 0.7925",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.735509393839769,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "stored -0.533 to 0.035 (log) is invalid (worse local optimum); independent recomputation about exp(-0.40) to exp(-0.21) = 0.67 to 0.81, see deviations log 12-15",
+   "e2_refit_estimate": 0.5770870899078496
+  },
+  {
+   "parameter": "Ea_clim",
+   "unit": "kJ mol-1",
+   "primary_estimate": 20.28963986597122,
+   "primary_95_profile": "20 (cut at bound) to 23.71",
+   "primary_at_bound": true,
+   "fallback_estimate": 59.0,
+   "fallback_status": "fixed (avocado value)",
+   "fallback_95_profile": "fixed",
+   "e2_refit_estimate": 59.0
+  },
+  {
+   "parameter": "starting climacteric state f0, lot A1-T1",
+   "unit": "-",
+   "primary_estimate": 0.09083074586128605,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.12237082707711201,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.045453952810482735
+  },
+  {
+   "parameter": "starting climacteric state f0, lot A1-T2",
+   "unit": "-",
+   "primary_estimate": 0.08697825923713821,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.11858711474893449,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.040793712274502666
+  },
+  {
+   "parameter": "starting climacteric state f0, lot A1-T3",
+   "unit": "-",
+   "primary_estimate": 0.08814917369872072,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.11979492842063953,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.04218242930694546
+  },
+  {
+   "parameter": "starting climacteric state f0, lot A1-T4",
+   "unit": "-",
+   "primary_estimate": 0.08745656342065267,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.11909710610384737,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.041345202879233094
+  },
+  {
+   "parameter": "starting climacteric state f0, lot A1-T5",
+   "unit": "-",
+   "primary_estimate": 0.08591403369664706,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.1175574526786745,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.03977917410509828
+  },
+  {
+   "parameter": "starting climacteric state f0, lot A3",
+   "unit": "-",
+   "primary_estimate": 0.10005367676007401,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.27056207861054077,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.09969356907335747
+  },
+  {
+   "parameter": "lab scale (all development series)",
+   "unit": "-",
+   "primary_estimate": 0.2400062465882012,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 0.44578007306019507,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.10000000000000123
+  },
+  {
+   "parameter": "residual SD, log(y + 0.1)",
+   "unit": "-",
+   "primary_estimate": 0.6391592956818191,
+   "primary_95_profile": "not profiled",
+   "primary_at_bound": false,
+   "fallback_estimate": 1.0798858935926958,
+   "fallback_status": "fitted",
+   "fallback_95_profile": "not profiled",
+   "e2_refit_estimate": 0.8176582031059734
+  }
+ ],
+ "fixed_terms": {
+  "kdiff at 25 C (d-1)": 15.0,
+  "Km_clim (mol m-3)": 0.0005791912782048908,
+  "Ea of kdiff (J mol-1)": 19000.0,
+  "Ea of Vmax (J mol-1)": 0.0,
+  "initial efflux phi0 (nmol kg-1 s-1)": 2.2e-05,
+  "fruit density (kg m-3)": 1000.0,
+  "log offset c in log(y + c)": 0.1,
+  "Ailsa Craig theta25 (prior centre, fallback value)": 0.07528053688637174,
+  "Ailsa Craig kclim25 (prior centre)": 0.7582669266059215,
+  "Ea_clim prior": "N(59, 20^2) kJ mol-1"
+ },
+ "recovery_criterion4": {
+  "35.0": {
+   "replicates": 4,
+   "estimates": [
+    25.56,
+    24.68,
+    22.41,
+    24.61
+   ],
+   "estimate_over_truth": [
+    0.73,
+    0.71,
+    0.64,
+    0.7
+   ],
+   "intervals_containing_truth": 0
+  },
+  "59.0": {
+   "replicates": 5,
+   "estimates": [
+    59.07,
+    58.94,
+    58.98,
+    58.97,
+    59.23
+   ],
+   "estimate_over_truth": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "intervals_containing_truth": 5
+  },
+  "90.0": {
+   "replicates": 3,
+   "estimates": [
+    58.93,
+    59.1,
+    59.0
+   ],
+   "estimate_over_truth": [
+    0.65,
+    0.66,
+    0.66
+   ],
+   "intervals_containing_truth": 3
+  }
+ },
+ "real_ea_profile_multistart": {
+  "best_objective": 11.144774560659256,
+  "upper_limit": 23.739733230508314,
+  "points": {
+   "20.0": 0.0,
+   "21.0": 0.16722081929720822,
+   "23.0": 1.3105309511522787,
+   "24.0": 2.1344347906876724,
+   "26.0": 4.050424384073187,
+   "28.0": 6.170421430252388,
+   "30.0": 8.399843162789042,
+   "35.0": 14.303849908598663,
+   "45.0": 26.95127594149504,
+   "59.0": 43.136399139499794
+  }
+ },
+ "takeoff_cliff_ea": {
+  "Primary-fit kinetics, fitted maturity | 15 C": 29.99453825529074,
+  "Primary-fit kinetics, fitted maturity | 20 C": 41.370632583990805,
+  "Primary-fit kinetics, fitted maturity | 25 C": null,
+  "Prior-centre kinetics, assumed maturity | 15 C": 62.44633765694358,
+  "Prior-centre kinetics, assumed maturity | 20 C": 107.40044340887027,
+  "Prior-centre kinetics, assumed maturity | 25 C": null
+ },
+ "objectives": {
+  "primary": 13.030760346462705,
+  "e2_refit": 54.28117370091074,
+  "fallback": 89.78479752864614,
+  "per_series_f0": 11.743227006037959,
+  "sensitivity_both": 7.664570081315805
+ }
+}

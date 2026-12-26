@@ -1,0 +1,12 @@
+parameter,unit,primary_estimate,primary_95_profile,primary_at_bound,fallback_estimate,fallback_status,fallback_95_profile,e2_refit_estimate
+theta25 (kdiff Km / Vmax at 25 C),d-1,0.05308078674197961,0.02506 to 0.08953,False,0.07528053688637172,fixed (Ailsa Craig value),fixed,0.021357179927590574
+kclim at 25 C,d-1,0.6876020186981722,0.6665 to 0.7925,False,0.735509393839769,fitted,"stored -0.533 to 0.035 (log) is invalid (worse local optimum); independent recomputation about exp(-0.40) to exp(-0.21) = 0.67 to 0.81, see deviations log 12-15",0.5770870899078496
+Ea_clim,kJ mol-1,20.28963986597122,20 (cut at bound) to 23.71,True,59.0,fixed (avocado value),fixed,59.0
+"starting climacteric state f0, lot A1-T1",-,0.09083074586128605,not profiled,False,0.12237082707711201,fitted,not profiled,0.045453952810482735
+"starting climacteric state f0, lot A1-T2",-,0.08697825923713821,not profiled,False,0.11858711474893449,fitted,not profiled,0.040793712274502666
+"starting climacteric state f0, lot A1-T3",-,0.08814917369872072,not profiled,False,0.11979492842063953,fitted,not profiled,0.04218242930694546
+"starting climacteric state f0, lot A1-T4",-,0.08745656342065267,not profiled,False,0.11909710610384737,fitted,not profiled,0.041345202879233094
+"starting climacteric state f0, lot A1-T5",-,0.08591403369664706,not profiled,False,0.1175574526786745,fitted,not profiled,0.03977917410509828
+"starting climacteric state f0, lot A3",-,0.10005367676007401,not profiled,False,0.27056207861054077,fitted,not profiled,0.09969356907335747
+lab scale (all development series),-,0.2400062465882012,not profiled,False,0.44578007306019507,fitted,not profiled,0.10000000000000123
+"residual SD, log(y + 0.1)",-,0.6391592956818191,not profiled,False,1.0798858935926958,fitted,not profiled,0.8176582031059734
