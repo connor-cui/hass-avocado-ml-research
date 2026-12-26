@@ -1,0 +1,24 @@
+quantity,value,unit,status,at_bound,lo95,hi95
+Vmax,0.24623460380550274,model units,fitted (shared),False,,
+kclim_ref,0.19832665492171064,1/d at 283 K,fitted (shared),False,,
+Km_clim,0.0014400738217056105,model units,fitted (shared),False,,
+kdiff_ref,9.951453295824564,1/d at 283 K,fixed by protocol section 8 (15 /d at 25 C; reference 283 K),False,,
+Ea_clim,59000.0,J/mol,fixed (parent value),False,,
+theta25,0.08772571763571692,derived,derived; profile likelihood closed,False,0.01791996139903955,0.34015231437849985
+kclim25,0.7091755129303031,derived,derived; profile likelihood closed,False,0.32443136600531686,1.9064021468263832
+fstar22,0.17712080371597455,derived,derived; profile likelihood closed,False,0.04844813977458504,0.3243006954447519
+sigma (log-scale residual SD),0.7360386004031465,log units,fitted,False,,
+lab scale P04|fresh,0.8302,multiplier,fitted (lab),False,,
+lab scale P04|unresolved,0.9428,multiplier,fitted (lab),False,,
+lab scale P05|unresolved,1.4501,multiplier,fitted (lab),False,,
+lab scale P09|fresh,0.8625,multiplier,fitted (lab),False,,
+lab scale P10|fresh,1.0215,multiplier,fitted (lab),False,,
+f0 C020,0.1594,fraction,fitted (series),False,,
+f0 C111,0.1837,fraction,fitted (series),False,,
+f0 C106a,0.2267,fraction,fitted (series),False,,
+f0 C064a,0.1973,fraction,fitted (series),False,,
+f0 C064b,0.1892,fraction,fitted (series),False,,
+f0 C018a,0.397,fraction,fitted (series),False,,
+f0 C117,0.1941,fraction,fitted (series),False,,
+f0 C138,0.2578,fraction,fitted (series),False,,
+f0 C114,0.2197,fraction,fitted (series),False,,
