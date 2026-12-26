@@ -1,0 +1,412 @@
+{
+ "note": "Dry-run release manifest for the Momotaro arm (brief Phase 10). AI-written (Claude), 2026-12-26.\n\nWrites lists only; copies, publishes, edits or deletes nothing. The repository has been public since 2026-12-20, so\nthis records what a tidy release would keep, what it would leave out and which personal details are already in the\ntracked files. Any scrub of those details is the student's decision (hashed files cannot change before the external\ncheck is scored, and history is never rewritten).\nRules: scope is the tracked files under cultivar_models/momotaro/; never PDFs, archives, publisher article files\n(.html, .xml), Word files, or anything under a sealed folder; digitised data are listed with their source licence.\nThe personal terms to search for are read from a local file outside the repository (one \"label<TAB>term\" per line),\nso this public script holds none of them.\nOutput: results/phase10/release_manifest.json\nUsage: python -I evaluation/release_manifest.py [terms_file]\n",
+ "n_tracked": 218,
+ "include": [
+  "cultivar_models/momotaro/README.md",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T1.csv",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T2.csv",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T3.csv",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T4.csv",
+  "cultivar_models/momotaro/data/development/final/A1-F2-T5.csv",
+  "cultivar_models/momotaro/data/development/final/A3-F2-15C.csv",
+  "cultivar_models/momotaro/data/development/final/A3-F2-20C.csv",
+  "cultivar_models/momotaro/data/development/final/A3-F2-25C.csv",
+  "cultivar_models/momotaro/data/development/final/agreement.json",
+  "cultivar_models/momotaro/data/development/final/disputes.csv",
+  "cultivar_models/momotaro/data/development/pass3/disputes_pass3.csv",
+  "cultivar_models/momotaro/data/development/passA/A1-F2-T1.csv",
+  "cultivar_models/momotaro/data/development/passA/A1-F2-T2.csv",
+  "cultivar_models/momotaro/data/development/passA/A1-F2-T3.csv",
+  "cultivar_models/momotaro/data/development/passA/A1-F2-T4.csv",
+  "cultivar_models/momotaro/data/development/passA/A1-F2-T5.csv",
+  "cultivar_models/momotaro/data/development/passA/A3-F2-15C.csv",
+  "cultivar_models/momotaro/data/development/passA/A3-F2-20C.csv",
+  "cultivar_models/momotaro/data/development/passA/A3-F2-25C.csv",
+  "cultivar_models/momotaro/data/development/passB/A1-F2-T1.csv",
+  "cultivar_models/momotaro/data/development/passB/A1-F2-T2.csv",
+  "cultivar_models/momotaro/data/development/passB/A1-F2-T3.csv",
+  "cultivar_models/momotaro/data/development/passB/A1-F2-T4.csv",
+  "cultivar_models/momotaro/data/development/passB/A1-F2-T5.csv",
+  "cultivar_models/momotaro/data/development/passB/A3-F2-15C.csv",
+  "cultivar_models/momotaro/data/development/passB/A3-F2-20C.csv",
+  "cultivar_models/momotaro/data/development/passB/A3-F2-25C.csv",
+  "cultivar_models/momotaro/data/inventory/DESIGN_CHECK_RULES.md",
+  "cultivar_models/momotaro/data/inventory/SEARCH_AGENT_RULES.md",
+  "cultivar_models/momotaro/data/inventory/blind_series_list.csv",
+  "cultivar_models/momotaro/data/inventory/candidates_A1.csv",
+  "cultivar_models/momotaro/data/inventory/candidates_A2.csv",
+  "cultivar_models/momotaro/data/inventory/candidates_B1.csv",
+  "cultivar_models/momotaro/data/inventory/candidates_B2.csv",
+  "cultivar_models/momotaro/data/inventory/design_D1.csv",
+  "cultivar_models/momotaro/data/inventory/design_D2.csv",
+  "cultivar_models/momotaro/data/inventory/design_D3.csv",
+  "cultivar_models/momotaro/data/inventory/momotaro_clusters.csv",
+  "cultivar_models/momotaro/data/inventory/momotaro_duplicates.csv",
+  "cultivar_models/momotaro/data/inventory/momotaro_inventory.csv",
+  "cultivar_models/momotaro/data/inventory/momotaro_screening.csv",
+  "cultivar_models/momotaro/data/inventory/pointcounts.csv",
+  "cultivar_models/momotaro/data/inventory/search_log_A1.csv",
+  "cultivar_models/momotaro/data/inventory/search_log_A2.csv",
+  "cultivar_models/momotaro/data/inventory/search_log_B1.csv",
+  "cultivar_models/momotaro/data/inventory/search_log_B2.csv",
+  "cultivar_models/momotaro/data/inventory/verify_hokkaido_korea.csv",
+  "cultivar_models/momotaro/docs/abstract_D_end_goal.md",
+  "cultivar_models/momotaro/docs/model_it_abstract_D_v5_DRAFT.md",
+  "cultivar_models/momotaro/docs/momotaro_STATUS.md",
+  "cultivar_models/momotaro/docs/momotaro_ai_log.md",
+  "cultivar_models/momotaro/docs/momotaro_context_and_claims.md",
+  "cultivar_models/momotaro/docs/momotaro_cultivar_group.md",
+  "cultivar_models/momotaro/docs/momotaro_dev_digitisation_rules.md",
+  "cultivar_models/momotaro/docs/momotaro_deviations_log.md",
+  "cultivar_models/momotaro/docs/momotaro_evaluation_report.md",
+  "cultivar_models/momotaro/docs/momotaro_evidence_pack.md",
+  "cultivar_models/momotaro/docs/momotaro_hypothesis_STUDENT.md",
+  "cultivar_models/momotaro/docs/momotaro_inventory.md",
+  "cultivar_models/momotaro/docs/momotaro_phase6_diagnosis.md",
+  "cultivar_models/momotaro/docs/momotaro_protocol_DRAFT.md",
+  "cultivar_models/momotaro/docs/momotaro_protocol_FROZEN_20261210.md",
+  "cultivar_models/momotaro/docs/momotaro_protocol_hashes.md",
+  "cultivar_models/momotaro/docs/momotaro_sealed_digitisation_rules.md",
+  "cultivar_models/momotaro/docs/momotaro_search_protocol.md",
+  "cultivar_models/momotaro/docs/momotaro_test_clusters.md",
+  "cultivar_models/momotaro/docs/momotaro_threshold_derivation.md",
+  "cultivar_models/momotaro/docs/reviews/code_review_20261213_overnight.md",
+  "cultivar_models/momotaro/docs/reviews/factcheck_20261213_abstract_D_v51.md",
+  "cultivar_models/momotaro/docs/reviews/factcheck_20261213_abstract_D_v53.md",
+  "cultivar_models/momotaro/docs/reviews/referee_20261213_5i.md",
+  "cultivar_models/momotaro/docs/reviews/referee_20261213_8b_8c.md",
+  "cultivar_models/momotaro/docs/reviews/referee_20261213_abstract_D_v54.md",
+  "cultivar_models/momotaro/docs/reviews/review_20261213_lotclock_8d.md",
+  "cultivar_models/momotaro/docs/reviews/review_20261213_lotclock_8d_second.md",
+  "cultivar_models/momotaro/docs/reviews/review_20261213_score_external.md",
+  "cultivar_models/momotaro/docs/reviews/review_20261213_score_external_second.md",
+  "cultivar_models/momotaro/docs/reviews/review_20261215_score_external_final.md",
+  "cultivar_models/momotaro/evaluation/analyse_chain.py",
+  "cultivar_models/momotaro/evaluation/analyse_timing_noise_drivers.py",
+  "cultivar_models/momotaro/evaluation/check_profile_starts.py",
+  "cultivar_models/momotaro/evaluation/compare_time_re.py",
+  "cultivar_models/momotaro/evaluation/diag_hessian_steps.py",
+  "cultivar_models/momotaro/evaluation/diag_recovery_hessian.py",
+  "cultivar_models/momotaro/evaluation/diag_recovery_takeoff.py",
+  "cultivar_models/momotaro/evaluation/eval_aghq.py",
+  "cultivar_models/momotaro/evaluation/eval_calib.py",
+  "cultivar_models/momotaro/evaluation/eval_cliff_curve.py",
+  "cultivar_models/momotaro/evaluation/eval_design.py",
+  "cultivar_models/momotaro/evaluation/eval_design_highea.py",
+  "cultivar_models/momotaro/evaluation/eval_design_re.py",
+  "cultivar_models/momotaro/evaluation/eval_eig.py",
+  "cultivar_models/momotaro/evaluation/eval_explore_variants.py",
+  "cultivar_models/momotaro/evaluation/eval_figs.py",
+  "cultivar_models/momotaro/evaluation/eval_figs_overnight.py",
+  "cultivar_models/momotaro/evaluation/eval_influence.py",
+  "cultivar_models/momotaro/evaluation/eval_newlot.py",
+  "cultivar_models/momotaro/evaluation/eval_offset_sensitivity.py",
+  "cultivar_models/momotaro/evaluation/eval_recovery_design.py",
+  "cultivar_models/momotaro/evaluation/eval_reparam.py",
+  "cultivar_models/momotaro/evaluation/eval_starts.py",
+  "cultivar_models/momotaro/evaluation/eval_time_re.py",
+  "cultivar_models/momotaro/evaluation/eval_timing_noise.py",
+  "cultivar_models/momotaro/evaluation/eval_tol.py",
+  "cultivar_models/momotaro/evaluation/metrics_sweep.py",
+  "cultivar_models/momotaro/evaluation/phase10_products.py",
+  "cultivar_models/momotaro/evaluation/phase6_checks.py",
+  "cultivar_models/momotaro/evaluation/phase6_primary.py",
+  "cultivar_models/momotaro/evaluation/phase7_recovery.py",
+  "cultivar_models/momotaro/evaluation/score_external.py",
+  "cultivar_models/momotaro/evaluation/scoreboard.py",
+  "cultivar_models/momotaro/evaluation/summarise_recovery.py",
+  "cultivar_models/momotaro/evaluation/test_sampler.py",
+  "cultivar_models/momotaro/momotaro/__init__.py",
+  "cultivar_models/momotaro/momotaro/checks.py",
+  "cultivar_models/momotaro/momotaro/data.py",
+  "cultivar_models/momotaro/momotaro/fit.py",
+  "cultivar_models/momotaro/momotaro/merge_dev.py",
+  "cultivar_models/momotaro/momotaro/model.py",
+  "cultivar_models/momotaro/momotaro/predict.py",
+  "cultivar_models/momotaro/momotaro/recovery.py",
+  "cultivar_models/momotaro/momotaro/sampler.py",
+  "cultivar_models/momotaro/momotaro/score.py",
+  "cultivar_models/momotaro/momotaro/sitar.py",
+  "cultivar_models/momotaro/r.json",
+  "cultivar_models/momotaro/reports/Ethylene model identifiability methods.md",
+  "cultivar_models/momotaro/reports/Momotaro abstract novelty and gaps.md",
+  "cultivar_models/momotaro/reports/Momotaro bias lag and threshold fixes.md",
+  "cultivar_models/momotaro/reports/Momotaro random effect fixes.md",
+  "cultivar_models/momotaro/reports/Momotaro real fit misfit fixes.md",
+  "cultivar_models/momotaro/research_notes/Ethylene model identifiability methods/alternative_models.md",
+  "cultivar_models/momotaro/research_notes/Ethylene model identifiability methods/arrhenius_identifiability.md",
+  "cultivar_models/momotaro/research_notes/Ethylene model identifiability methods/project_design_findings.md",
+  "cultivar_models/momotaro/research_notes/Ethylene model identifiability methods/threshold_ode_inference.md",
+  "cultivar_models/momotaro/research_notes/Ethylene model identifiability methods/validation_metrics.md",
+  "cultivar_models/momotaro/research_notes/Momotaro abstract novelty and gaps/model_it_norms.md",
+  "cultivar_models/momotaro/research_notes/Momotaro abstract novelty and gaps/novelty_map.md",
+  "cultivar_models/momotaro/research_notes/Momotaro abstract novelty and gaps/tomato_ea_prior_values.md",
+  "cultivar_models/momotaro/research_notes/Momotaro abstract novelty and gaps/tomato_temperature_kinetics.md",
+  "cultivar_models/momotaro/research_notes/Momotaro bias lag and threshold fixes/joint_map_bias.md",
+  "cultivar_models/momotaro/research_notes/Momotaro bias lag and threshold fixes/new_lot_prediction.md",
+  "cultivar_models/momotaro/research_notes/Momotaro bias lag and threshold fixes/shift_scale_random_effects.md",
+  "cultivar_models/momotaro/research_notes/Momotaro bias lag and threshold fixes/threshold_identifiability.md",
+  "cultivar_models/momotaro/research_notes/Momotaro random effect fixes/design_separating_ea.md",
+  "cultivar_models/momotaro/research_notes/Momotaro random effect fixes/nlme_time_random_effects.md",
+  "cultivar_models/momotaro/research_notes/Momotaro random effect fixes/ripening_time_variability.md",
+  "cultivar_models/momotaro/research_notes/Momotaro random effect fixes/samplers_reparameterisation.md",
+  "cultivar_models/momotaro/research_notes/Momotaro real fit misfit fixes/onset_and_censoring.md",
+  "cultivar_models/momotaro/research_notes/Momotaro real fit misfit fixes/onset_temperature_insensitivity.md",
+  "cultivar_models/momotaro/research_notes/Momotaro real fit misfit fixes/postclimacteric_tail.md",
+  "cultivar_models/momotaro/results/evaluation/aghq_check.json",
+  "cultivar_models/momotaro/results/evaluation/cliff_curve.json",
+  "cultivar_models/momotaro/results/evaluation/design_high_ea.json",
+  "cultivar_models/momotaro/results/evaluation/design_identifiability.json",
+  "cultivar_models/momotaro/results/evaluation/design_identifiability_time_re.json",
+  "cultivar_models/momotaro/results/evaluation/fig_design_identifiability.png",
+  "cultivar_models/momotaro/results/evaluation/fig_overnight_8b_8d.png",
+  "cultivar_models/momotaro/results/evaluation/fisher_eigen.json",
+  "cultivar_models/momotaro/results/evaluation/influence_timing.json",
+  "cultivar_models/momotaro/results/evaluation/mcmc_test_chain_diagnostics.json",
+  "cultivar_models/momotaro/results/evaluation/metrics_sweep.csv",
+  "cultivar_models/momotaro/results/evaluation/metrics_sweep.json",
+  "cultivar_models/momotaro/results/evaluation/newlot_peak.json",
+  "cultivar_models/momotaro/results/evaluation/recovery_design_prior_centre.jsonl",
+  "cultivar_models/momotaro/results/evaluation/recovery_design_prior_centre_summary.json",
+  "cultivar_models/momotaro/results/evaluation/recovery_design_prior_centre_summary_v2.json",
+  "cultivar_models/momotaro/results/evaluation/reparam_reference_temperature.json",
+  "cultivar_models/momotaro/results/evaluation/scoreboard_synthetic.csv",
+  "cultivar_models/momotaro/results/evaluation/scoreboard_synthetic.json",
+  "cultivar_models/momotaro/results/evaluation/solver_tolerance_check.json",
+  "cultivar_models/momotaro/results/evaluation/starts_study.json",
+  "cultivar_models/momotaro/results/evaluation/starts_study.log",
+  "cultivar_models/momotaro/results/evaluation/time_re_recovery.jsonl",
+  "cultivar_models/momotaro/results/evaluation/time_re_recovery_summary.json",
+  "cultivar_models/momotaro/results/evaluation/time_re_vs_frozen_core.json",
+  "cultivar_models/momotaro/results/evaluation/timing_noise_drivers.json",
+  "cultivar_models/momotaro/results/evaluation/timing_noise_recovery.json",
+  "cultivar_models/momotaro/results/evaluation/timing_noise_recovery.jsonl",
+  "cultivar_models/momotaro/results/evaluation/timing_noise_recovery_summary.json",
+  "cultivar_models/momotaro/results/external/SCORER_HASHES.json",
+  "cultivar_models/momotaro/results/external/dryrun_dev.json",
+  "cultivar_models/momotaro/results/phase10/fig1_fits.csv",
+  "cultivar_models/momotaro/results/phase10/fig1_fits.png",
+  "cultivar_models/momotaro/results/phase10/fig2_ea_profile.csv",
+  "cultivar_models/momotaro/results/phase10/fig2_ea_profile.png",
+  "cultivar_models/momotaro/results/phase10/fig3_takeoff.csv",
+  "cultivar_models/momotaro/results/phase10/fig3_takeoff.png",
+  "cultivar_models/momotaro/results/phase10/fig4_recovery.csv",
+  "cultivar_models/momotaro/results/phase10/fig4_recovery.png",
+  "cultivar_models/momotaro/results/phase10/parameter_table.csv",
+  "cultivar_models/momotaro/results/phase10/parameter_table.json",
+  "cultivar_models/momotaro/results/phase6/GATE_OPEN.json",
+  "cultivar_models/momotaro/results/phase6/e1e2_decision.json",
+  "cultivar_models/momotaro/results/phase6/explore_variants.json",
+  "cultivar_models/momotaro/results/phase6/hessian_steps.json",
+  "cultivar_models/momotaro/results/phase6/offset_sensitivity.json",
+  "cultivar_models/momotaro/results/phase6/primary_fit.json",
+  "cultivar_models/momotaro/results/phase6/profile_starts_check.jsonl",
+  "cultivar_models/momotaro/results/phase6/profile_starts_decisive.jsonl",
+  "cultivar_models/momotaro/results/phase6/recovery_criterion4.jsonl",
+  "cultivar_models/momotaro/results/phase6/recovery_criterion4_summary.json",
+  "cultivar_models/momotaro/results/phase6/recovery_hessian_diagnostic.json",
+  "cultivar_models/momotaro/results/phase6/recovery_takeoff.json",
+  "cultivar_models/momotaro/results/phase6/within_lab_checks.json",
+  "cultivar_models/momotaro/tests/test_aghq.py",
+  "cultivar_models/momotaro/tests/test_fit_synthetic.py",
+  "cultivar_models/momotaro/tests/test_laplace_re.py",
+  "cultivar_models/momotaro/tests/test_loader_lock.py",
+  "cultivar_models/momotaro/tests/test_lot_clock.py",
+  "cultivar_models/momotaro/tests/test_maturity_re.py",
+  "cultivar_models/momotaro/tests/test_model_parity.py",
+  "cultivar_models/momotaro/tests/test_predict.py",
+  "cultivar_models/momotaro/tests/test_profile_curve.py",
+  "cultivar_models/momotaro/tests/test_score_external.py",
+  "cultivar_models/momotaro/tests/test_shift_re.py",
+  "cultivar_models/momotaro/tests/test_sitar_parity.py",
+  "cultivar_models/momotaro/tests/test_time_re.py"
+ ],
+ "exclude": [],
+ "data_sources": [
+  {
+   "series": "A1-F2-T1..T5",
+   "paper": "Nakamura et al. 2010, Food Preservation Science 36(2):67-74",
+   "doi": "10.5891/jafps.36.67"
+  },
+  {
+   "series": "A3-F2-15C/20C/25C",
+   "paper": "Suga et al. 2014, Food Preservation Science 40(6):279-284",
+   "doi": "10.5891/jafps.40.279"
+  }
+ ],
+ "licence_note": "No licence field in Crossref and J-STAGE terms not checked (data/inventory/design_D3.csv). The repository holds only digitised point values and generated figures, no page or figure crops.",
+ "personal_data": {
+  "searched_for": [
+   "Windows user name",
+   "e-mail address",
+   "first name in the drive path"
+  ],
+  "files": {
+   "cultivar_models/momotaro/README.md": {
+    "first name in the drive path": 2,
+    "Windows user name": 1
+   },
+   "cultivar_models/momotaro/docs/momotaro_STATUS.md": {
+    "first name in the drive path": 4,
+    "Windows user name": 2
+   },
+   "cultivar_models/momotaro/docs/momotaro_dev_digitisation_rules.md": {
+    "first name in the drive path": 2
+   },
+   "cultivar_models/momotaro/docs/momotaro_deviations_log.md": {
+    "first name in the drive path": 3
+   },
+   "cultivar_models/momotaro/docs/momotaro_protocol_DRAFT.md": {
+    "first name in the drive path": 2
+   },
+   "cultivar_models/momotaro/docs/momotaro_protocol_FROZEN_20261210.md": {
+    "first name in the drive path": 2
+   },
+   "cultivar_models/momotaro/docs/momotaro_sealed_digitisation_rules.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/docs/reviews/referee_20261213_5i.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/docs/reviews/review_20261213_lotclock_8d.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/docs/reviews/review_20261213_lotclock_8d_second.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/docs/reviews/review_20261213_score_external_second.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/docs/reviews/review_20261215_score_external_final.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/analyse_chain.py": {
+    "first name in the drive path": 2
+   },
+   "cultivar_models/momotaro/evaluation/analyse_timing_noise_drivers.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_aghq.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_calib.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_cliff_curve.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_design.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_design_highea.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_design_re.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_eig.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_explore_variants.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_figs.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_figs_overnight.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_influence.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_newlot.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_offset_sensitivity.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_recovery_design.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_reparam.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_starts.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_time_re.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_timing_noise.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/eval_tol.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/phase6_checks.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/phase7_recovery.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/score_external.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/evaluation/summarise_recovery.py": {
+    "first name in the drive path": 2
+   },
+   "cultivar_models/momotaro/evaluation/test_sampler.py": {
+    "first name in the drive path": 2
+   },
+   "cultivar_models/momotaro/momotaro/__init__.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/momotaro/data.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/research_notes/Ethylene model identifiability methods/alternative_models.md": {
+    "Windows user name": 1
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro abstract novelty and gaps/model_it_norms.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro abstract novelty and gaps/tomato_ea_prior_values.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro bias lag and threshold fixes/shift_scale_random_effects.md": {
+    "e-mail address": 2
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro bias lag and threshold fixes/threshold_identifiability.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro random effect fixes/ripening_time_variability.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro real fit misfit fixes/onset_and_censoring.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/research_notes/Momotaro real fit misfit fixes/postclimacteric_tail.md": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/tests/test_lot_clock.py": {
+    "first name in the drive path": 1
+   },
+   "cultivar_models/momotaro/tests/test_score_external.py": {
+    "first name in the drive path": 1
+   }
+  },
+  "n_files": 50,
+  "hashed_files_affected": [
+   "cultivar_models/momotaro/docs/momotaro_protocol_FROZEN_20261210.md",
+   "cultivar_models/momotaro/evaluation/score_external.py",
+   "cultivar_models/momotaro/momotaro/__init__.py",
+   "cultivar_models/momotaro/momotaro/data.py"
+  ],
+  "also_public_outside_files": "commit author name and no-reply address in git history"
+ },
+ "release_steps_needing_the_student": [
+  "check the J-STAGE terms of use for the two source papers",
+  "decide whether to scrub the personal details listed here (after the external check, because hashed files are affected)",
+  "choose a licence for the code and digitised data"
+ ]
+}
