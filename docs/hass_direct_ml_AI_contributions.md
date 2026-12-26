@@ -7,7 +7,8 @@ conclusions themselves (ICMJE; Elsevier's 2026 generative-AI policy; JEI and ISE
 
 ## Tools
 
-- **Model.** Anthropic Claude (Claude Code desktop app), model Claude Opus 5.5 (`claude-opus-5-5`), Dec 2026.
+- **Model.** Anthropic Claude (Claude Code desktop app): Claude Opus 5.5 (`claude-opus-5-5`) until 26 Dec 2026, then
+  Claude Opus 5.6 (`claude-opus-5-6`).
 - **How it was used.** One coding agent, plus subagents used as auditors and literature researchers. All of them are the same model family.
 - **Labels.** AI-written code and documents carry "AI-written (Claude)" in their header or commit message. Commits made by the agent end with a Co-Authored-By line for Claude.
 

@@ -14,7 +14,7 @@ git read-tree "$parent"
 git add -A -- "$@"
 tree="$(git write-tree)"
 if [ "$tree" = "$(git rev-parse "$parent^{tree}")" ]; then echo "hass_commit: nothing changed"; exit 0; fi
-commit="$(printf '%s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' "$msg" |
+commit="$(printf '%s\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n' "$msg" |
   git -c "user.name=David Cui" -c user.email=connor-cui@users.noreply.github.com commit-tree "$tree" -p "$parent")"
 git update-ref refs/heads/main "$commit" "$parent"
 GIT_TERMINAL_PROMPT=0 git push -q origin main
