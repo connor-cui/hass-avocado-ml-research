@@ -1,7 +1,7 @@
 # Momotaro arm: status and resume point
 
 AI-maintained (Claude). Updated in the same commit as every change of state, so any later session can resume from
-GitHub. Last update: 2026-12-13 (08:30).
+GitHub. Last update: Sat 26 Dec 2026, 07:08 EST.
 
 - **Arm branch:** `claude/momotaro-054e9b` (named by the app when it made this worktree; it replaces the brief's
   `momotaro-tomato`, see the deviations log). Push with `GIT_TERMINAL_PROMPT=0 git push -q -u origin HEAD`.
@@ -12,7 +12,32 @@ GitHub. Last update: 2026-12-13 (08:30).
   with the Momotaro values and the Momotaro cultivar block; the student's two adjustments (folder layout under
   `cultivar_models/momotaro/`, app-named branch) are in the deviations log.
 
-## SCORER HASHED, DRY RUN PASSED Tue 15 Dec 2026, 03:57 EST (resume here)
+## RESUMED Sat 26 Dec 2026, 07:08 EST (resume here): ungated steps after the coordinator's 12-26 request
+
+- **Done and pushed:** tail and floor tests coded and declared before any fit (deviations log 12-26; `cens<L>`,
+  `gate<E>` in `evaluation/eval_explore_variants.py`, sanity-checked); lag2 dropped (no completion can change the lag
+  decision); Phase 10: `results/phase10/` (parameter table, figs 1-4, release manifest), `docs/momotaro_evidence_pack.md`
+  (claim box), `docs/momotaro_ai_log.md` (updated; the student's chat messages are not copied into the public repo),
+  `docs/momotaro_modelit_paper_SCAFFOLD.md` (13 sources checked against Crossref; recovery failure stated).
+- **Waiting for mains power:** `tail_queue.sh` (downloads folder, pid in `tail_queue.pid`) starts phi0+btail2,
+  phi0+btail3, cens0.1/0.2/0.3, gate1/2/4, two at a time, only while the PC is plugged in; it skips variants already
+  saved in `results/phase6/explore_variants.json`. Stop it by creating `tail_queue.stop` in the downloads folder.
+- **Still to do (ungated):** run the queue; check any Ea that leaves the bound with more starts; re-verify the
+  fallback kclim interval (reviewer's 0.67-0.81 d-1); double critique of the new code and results; update
+  `docs/momotaro_evaluation_report.md`, the evidence pack (section 7) and the scaffold (3.5) with the tail results;
+  Code-Humanizer pass on the new scripts.
+- **Open approvals (the student's decisions; listed here, not asked separately):**
+  1. Scoring: one approval for the single `score_external.py --score` run (brief Phase 8).
+  2. Before scoring: may a separate agent open the sealed files to check only their format (hashes, column names,
+     series ids, usable numbers) and answer yes or no? (final scorer review, item S2)
+  3. Before scoring: the brief needs `docs/cross_cultivar_pooling_protocol_FROZEN_<date>.md` in the main folder and
+     its SHA-256 from the student. Only the DRAFT exists (checked 12-26), so scoring cannot happen yet.
+  4. Release: the public repository already holds the student's first name (in the drive path, about 60 times in 50
+     arm files, including 4 hashed files) and the Windows user name (4 times); whether and when to scrub them
+     (after the external check, since hashed files are affected). Also check the J-STAGE terms for the two source
+     papers and choose licences (`results/phase10/release_manifest.json`).
+
+## SCORER HASHED, DRY RUN PASSED Tue 15 Dec 2026, 03:57 EST
 
 - Phase 6 complete (all steps in `results/phase6/primary_fit.json`; commit 1ed286c). No model run is active.
 - `results/external/SCORER_HASHES.json` written; `dryrun_dev.json` passed at 03:56 (hashes match, no unhashed modules,
